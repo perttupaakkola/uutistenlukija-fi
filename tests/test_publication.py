@@ -211,6 +211,8 @@ class Publication(unittest.TestCase):
         self.assertIsNone(deploy_step_redispatch(runs,None,lambda _id:'Reject superseded main'))
         self.assertIsNone(deploy_step_redispatch(runs,None,lambda _id:'Verify exact fresh public bundle'))
         self.assertEqual(deploy_step_redispatch(runs,None,lambda _id:'Deploy to Cloudflare Pages (bounded retry on Cloudflare-side errors)'),'redispatch')
+        # 2 Dec 2026 real case run 46795823248: bind step hit Cloudflare HTTP 503 after a live deploy
+        self.assertEqual(deploy_step_redispatch(runs,None,lambda _id:'Bind successful production deployment to this packet and commit'),'redispatch')
 
     def test_cancelled_cloudflare_step_is_redispatched_bounded(self):
         # Real case 22 Nov 2026: run 45071017866 (article 81c3fc53) was cancelled by GitHub

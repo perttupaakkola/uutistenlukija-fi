@@ -235,6 +235,13 @@ DEPLOY_STEP_RETRY_LIMIT = 2
 # failure there: redeploying the same commit is idempotent, bounded by the same limit.
 DEPLOY_STEP_RETRY_CONCLUSIONS = ('failure','cancelled')
 CLOUDFLARE_DEPLOY_STEP = 'Deploy to Cloudflare Pages'
+# 2 Dec 2026 real case: article d5a5752d, run 46795823248. The deploy went live, then the
+# bind step's Cloudflare status read got HTTP 503 and the run failed; the publisher only
+# redispatched failures in the deploy step, so a live article was marked failed for good.
+# The bind step only reads Cloudflare state, so redeploying the same commit is just as safe;
+# it shares DEPLOY_STEP_RETRY_LIMIT.
+BIND_STEP = 'Bind successful production deployment'
+REDISPATCH_STEPS = (CLOUDFLARE_DEPLOY_STEP, BIND_STEP)
 
 
 def failed_step(run_id):
@@ -265,7 +272,7 @@ def deploy_step_redispatch(runs, previous_error, step_of):
     marker=_DISPATCHED.match(previous_error or '')
     if marker and marker.group(3)==str(newest['databaseId']):return 'wait'
     if sum(1 for r in runs if r.get('conclusion') in DEPLOY_STEP_RETRY_CONCLUSIONS)>DEPLOY_STEP_RETRY_LIMIT:return None
-    if not (step_of(newest['databaseId']) or '').startswith(CLOUDFLARE_DEPLOY_STEP):return None
+    if not (step_of(newest['databaseId']) or '').startswith(REDISPATCH_STEPS):return None
     return 'redispatch'
 
 

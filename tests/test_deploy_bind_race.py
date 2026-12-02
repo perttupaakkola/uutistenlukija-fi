@@ -24,7 +24,10 @@ class BindRace(unittest.TestCase):
         calls = []
         def urlopen(req, timeout=30):
             calls.append(1)
-            return io.BytesIO(json.dumps({'success': True, 'result': {'canonical_deployment': next(answers)}}).encode())
+            answer = next(answers)
+            if isinstance(answer, Exception):
+                raise answer
+            return io.BytesIO(json.dumps({'success': True, 'result': {'canonical_deployment': answer}}).encode())
         seen = {}
         def record(receipt, d, sha):
             seen['d'] = d
@@ -47,6 +50,21 @@ class BindRace(unittest.TestCase):
         d, calls = self.run_bind([dep(PREVIOUS, 'success'), dep(PREVIOUS, 'success'), dep(OURS, 'active'), dep(OURS, 'success')])
         self.assertEqual(d['deployment_trigger']['metadata']['commit_hash'], OURS)
         self.assertEqual(calls, 4)
+
+    def test_cloudflare_503_during_poll_is_retried(self):
+        # 2 Dec 2026 real case: run 46795823248 failed on 'HTTP Error 503: Service Unavailable'
+        # at the first status read although the deploy went live.
+        import urllib.error
+        e503 = urllib.error.HTTPError('https://api.cloudflare.com', 503, 'Service Unavailable', {}, None)
+        d, calls = self.run_bind([e503, e503, dep(OURS, 'success')])
+        self.assertEqual(d['deployment_trigger']['metadata']['commit_hash'], OURS)
+        self.assertEqual(calls, 3)
+
+    def test_auth_error_is_not_retried(self):
+        import urllib.error
+        e403 = urllib.error.HTTPError('https://api.cloudflare.com', 403, 'Forbidden', {}, None)
+        with self.assertRaises(urllib.error.HTTPError):
+            self.run_bind([e403, dep(OURS, 'success')])
 
     def test_genuine_failure_of_our_commit_still_fails(self):
         with self.assertRaises(AssertionError):
