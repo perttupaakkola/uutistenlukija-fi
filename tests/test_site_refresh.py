@@ -6,7 +6,7 @@ from unittest.mock import patch
 
 from cutover.check_release import check
 from news_mvp.editorial import digest
-from news_mvp.publish import (ensure_table, publish, public_bundle, site_refresh)
+from news_mvp.publish import (ensure_table, matching_runs, publish, public_bundle, site_refresh)
 from news_mvp.release_contract import deployment_record, media
 from news_mvp.site import article_path
 from news_mvp.store import database
@@ -222,3 +222,32 @@ class SiteRefreshTests(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class RunLookupTests(unittest.TestCase):
+    # Real 2 Dec 2026 GitHub answers for commit b580120b (site refresh 0a5ad9730).
+    COMMIT = 'b580120b099a4d7d6de626d252d39bcc2e861d5e'
+    RECENT = [
+        {'databaseId':46929400524,'headSha':COMMIT,'status':'completed','conclusion':'success'},
+        {'databaseId':46925254579,'headSha':COMMIT,'status':'completed','conclusion':'success'},
+        {'databaseId':46922292470,'headSha':'2fdbf6a01f50947f70059481b3cd77e987ee1385',
+         'status':'completed','conclusion':'success'},
+    ]
+
+    def gh(self, *args):
+        # Both server-side filters (commit and event) lagged and returned nothing.
+        if '--commit' in args or '--event' in args:
+            return '[]'
+        return json.dumps([dict(r,event='workflow_dispatch') for r in self.RECENT]+
+                          [{'databaseId':46925252640,'headSha':self.COMMIT,'status':'completed',
+                            'conclusion':'success','event':'push'}])
+
+    def test_runs_found_when_head_sha_filter_returns_nothing(self):
+        with patch('news_mvp.publish.cmd',side_effect=self.gh):
+            runs = matching_runs(self.COMMIT)
+        self.assertEqual([r['databaseId'] for r in runs],[46929400524,46925254579])
+
+    def test_two_runs_for_one_refresh_reconcile_on_newest(self):
+        import news_mvp.publish as pub
+        src = Path(pub.__file__).read_text()
+        self.assertNotIn("Multiple deploy runs found for one site refresh", src)

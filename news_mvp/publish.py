@@ -1157,9 +1157,31 @@ def is_missing_commit_tree(text):
     return bool(_MISSING_TREE.search(text or ''))
 
 
+RUN_LOOKUP_RECENT = 30
+
+
 def matching_runs(commit):
-    return json.loads(cmd('gh','run','list','--repo',REPO,'--workflow',WORKFLOW,'--commit',commit,
-                         '--event','workflow_dispatch','--limit','10','--json','databaseId,status,conclusion,headSha'))
+    """Deploy runs for one commit, newest first.
+
+    2 Dec 2026 real case: site refresh 0a5ad9730, commit b580120b. Two deploy runs
+    (46925254579, 46929400524) ran and succeeded for that commit, yet GitHub's
+    head_sha-filtered listing (`gh run list --commit`, the API's ?head_sha=) returned
+    zero runs for it, while the unfiltered workflow listing showed both. The publisher
+    took 'no run' as a lost dispatch and redeployed, and would have ended stuck in
+    'dispatched' with the live site never reconciled. The filtered index is not
+    trusted alone: recent runs are also listed unfiltered and matched on headSha here.
+    """
+    fields='databaseId,status,conclusion,headSha'
+    filtered=json.loads(cmd('gh','run','list','--repo',REPO,'--workflow',WORKFLOW,'--commit',commit,
+                            '--event','workflow_dispatch','--limit','10','--json',fields))
+    # The event filter lagged the same way (runs from 16:24 UTC on were missing from
+    # ?event=workflow_dispatch an hour later), so the fallback uses no server-side filter.
+    recent=json.loads(cmd('gh','run','list','--repo',REPO,'--workflow',WORKFLOW,
+                          '--limit',str(RUN_LOOKUP_RECENT),'--json',fields+',event'))
+    merged={r['databaseId']:{k:r[k] for k in r if k!='event'} for r in recent
+            if r.get('headSha')==commit and r.get('event')=='workflow_dispatch'}
+    merged.update({r['databaseId']:r for r in filtered if r.get('headSha') in (None,commit)})
+    return sorted(merged.values(),key=lambda r:r['databaseId'],reverse=True)
 
 
 def _site_refresh_anchor(store):
@@ -1383,8 +1405,10 @@ def site_refresh(config, config_path):
                 row['status'] = 'prepared'
                 row['run_id'] = failed_id
                 row['error'] = f'StartupFailure: run {failed_id} never started; redispatching'
-            if len(runs) > 1:
-                raise ValueError('Multiple deploy runs found for one site refresh')
+            # A lost-dispatch or deploy-step redispatch legitimately leaves several runs for
+            # one commit (2 Dec 2026: 0a5ad9730 had two successful runs). Deploying the same
+            # commit is idempotent, so the newest run decides, as on the article path.
+            runs = runs[:1]
             if not runs:
                 lost = 0
                 if row['status'] in ('dispatching','dispatched','unknown'):
