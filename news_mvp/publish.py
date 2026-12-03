@@ -974,6 +974,60 @@ def upload_blob(site,data,force=False,reachable=frozenset()):
     return expected
 
 
+_OID = re.compile(r'[0-9a-f]{40}')
+
+
+def existing_blobs(shas):
+    """Subset of blob ids GitHub still stores, via batched GraphQL lookups; empty on any doubt."""
+    # 2 Dec 2026 real case (site refresh 528a98c4c): a full-site refresh needs ~1,400
+    # changed blobs, more than one 24 min tick uploads (~55/min). The next tick starts
+    # ~40 min later, so every checkpoint from the previous tick was already older than
+    # CHECKPOINT_TRUST_SECONDS and was uploaded again: the same ~1,300 blobs every tick,
+    # PreparationDeferred forever, no articles. An old checkpoint is now re-verified
+    # (100 ids per request, seconds) instead of re-uploaded; a blob GitHub really lost
+    # (the 24 Nov case) is absent from the answer and is uploaded again as before.
+    owner, name = REPO.split('/')
+    wanted = sorted({sha for sha in shas if _OID.fullmatch(sha)})
+    found = set()
+    for offset in range(0, len(wanted), 100):
+        check_deadline('blob existence check')
+        chunk = wanted[offset:offset+100]
+        fields = ' '.join(f'b{i}:object(oid:"{sha}"){{... on Blob{{oid}}}}' for i, sha in enumerate(chunk))
+        try:
+            answer = json.loads(cmd('gh', 'api', 'graphql', '-f',
+                                    f'query={{repository(owner:"{owner}",name:"{name}"){{{fields}}}}}'))
+            repository = answer['data']['repository']
+            for i, sha in enumerate(chunk):
+                entry = repository.get(f'b{i}')
+                if isinstance(entry, dict) and entry.get('oid') == sha:
+                    found.add(sha)
+        except Exception:
+            continue  # unknown means "upload it again", the safe path
+    return found
+
+
+def refresh_old_checkpoints(site, shas, reachable=frozenset()):
+    """Re-trust old upload checkpoints whose blob GitHub confirms it still has."""
+    folder = Path(site).parent/'uploaded-git-blobs'
+    now = time.time()
+    old = []
+    for sha in set(shas) - set(reachable):
+        checkpoint = folder/sha
+        try:
+            if now - checkpoint.stat().st_mtime >= CHECKPOINT_TRUST_SECONDS and checkpoint.read_text() == sha+'\n':
+                old.append(sha)
+        except OSError:
+            continue
+    confirmed = existing_blobs(old)
+    for sha in confirmed:
+        os.utime(folder/sha)
+    return len(old), len(confirmed)
+
+
+def git_blob_sha(data):
+    return hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
+
+
 class UncommittedPreparationError(RuntimeError):
     """Only content-addressed objects were attempted; no commit/ref/dispatch."""
 
@@ -1092,6 +1146,9 @@ def reachable_blobs(tree):
 def prepare_commit_tree(site,receipt,distrust_checkpoints=False):
     parent=api('git/ref/heads/main')['object']['sha'];base=api('git/commits/'+parent)['tree']['sha']
     reachable=reachable_blobs(base)
+    if not distrust_checkpoints:
+        refresh_old_checkpoints(site,[git_blob_sha((site/name).read_bytes()) for name in receipt['files']]+
+                                [git_blob_sha((ROOT/name).read_bytes()) for name in cmd('git','ls-files').splitlines()],reachable)
     sources={}
     def blob(data):
         check_deadline('blob upload')
