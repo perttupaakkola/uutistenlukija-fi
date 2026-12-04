@@ -21,6 +21,9 @@ class ParallelBlobUpload(unittest.TestCase):
 
     def setUp(self):
         self.addCleanup(p.set_deadline, None)
+        # Real pacing (BLOB_POSTS_PER_MINUTE) is covered in test_blob_secondary_rate_limit;
+        # here the fake API is instant, so lift the cap to measure concurrency.
+        pacer = patch.object(p, 'BLOB_POSTS_PER_MINUTE', 10**7); pacer.start(); self.addCleanup(pacer.stop)
 
     def _fake_api(self, delay, calls, lock, active, peak):
         def api(path, body=None, method=None):
@@ -49,6 +52,11 @@ class ParallelBlobUpload(unittest.TestCase):
         self.assertGreater(peak[0], 1)
         # measured serial rate ~58/min overran 24 min; workers multiply it
         self.assertGreater(58 * p.BLOB_UPLOAD_WORKERS * p.TICK_BUDGET_SECONDS / 60, 1425 * 2)
+        # the 4 Dec secondary-limit pacing must still fit a real release twice per tick
+        patch.stopall()
+        self.assertGreater(p.BLOB_POSTS_PER_MINUTE * p.TICK_BUDGET_SECONDS / 60, 1425 * 2)
+        # after a limit hit stay under GitHub's documented 80 content-creating requests/min
+        self.assertLessEqual(p.BLOB_POSTS_PER_MINUTE_AFTER_LIMIT, 80)
 
     def test_deadline_stops_parallel_upload(self):
         p.set_deadline(0)

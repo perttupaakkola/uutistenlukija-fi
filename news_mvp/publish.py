@@ -968,10 +968,79 @@ def upload_blob(site,data,force=False,reachable=frozenset()):
     if checkpoint.exists() and not force and time.time()-checkpoint.stat().st_mtime<CHECKPOINT_TRUST_SECONDS:
         if checkpoint.read_text()!=expected+'\n':raise ValueError('Uploaded Git blob checkpoint changed')
         return expected
-    actual=api('git/blobs',{'content':base64.b64encode(data).decode(),'encoding':'base64'})['sha']
+    actual=paced_blob_post(data)
     if actual!=expected:raise ValueError('Uploaded Git blob identity mismatch')
     atomic_write(checkpoint,expected+'\n')
     return expected
+
+
+# 4 Dec 2026 real case (article 705f2e8b, tick 15:36 UTC): with 4 parallel
+# workers the blob upload ran at ~320 POST/min. After ~600 blobs GitHub
+# answered HTTP 403 "You have exceeded a secondary rate limit. Please wait a
+# few minutes" (limit on content-creating requests). api() did not retry 403,
+# so the tick crashed and burned one of the article's three preparation
+# attempts. Blob POSTs now go through one shared pacer: a steady rate cap,
+# and on a secondary-limit answer every worker pauses (GitHub asks for at
+# least a minute), the cap drops to GitHub's documented 80/min and the same
+# bytes are resent. Pauses are bounded per tick and deadline-aware.
+SECONDARY_LIMIT = re.compile(r'HTTP 403 .*secondary rate limit', re.S)
+BLOB_POSTS_PER_MINUTE = 240
+BLOB_POSTS_PER_MINUTE_AFTER_LIMIT = 75
+SECONDARY_LIMIT_PAUSE_SECONDS = 70
+SECONDARY_LIMIT_PAUSES = 3
+
+
+class _BlobPacer:
+    def __init__(self):
+        import threading
+        self.lock = threading.Lock()
+        self.reset()
+
+    def reset(self):
+        self.next_at = 0.0
+        self.interval = 60.0 / BLOB_POSTS_PER_MINUTE
+        self.pauses = 0
+
+    def _sleep_until(self, when, stage):
+        delay = when - time.monotonic()
+        if delay <= 0:
+            return
+        if _deadline is not None and when >= _deadline:
+            raise PreparationDeferred(f'Tick time budget reached during {stage}; resuming next tick')
+        time.sleep(delay)
+
+    def wait(self):
+        with self.lock:
+            now = time.monotonic()
+            slot = max(now, self.next_at)
+            self.next_at = slot + self.interval
+        self._sleep_until(slot, 'blob upload')
+
+    def limited(self, seen_pauses):
+        """Record a secondary-limit answer; False once the per-tick pause budget is spent."""
+        with self.lock:
+            if self.pauses == seen_pauses:  # first worker to see this limit hit
+                if self.pauses >= SECONDARY_LIMIT_PAUSES:
+                    return False
+                self.pauses += 1
+                self.interval = max(self.interval, 60.0 / BLOB_POSTS_PER_MINUTE_AFTER_LIMIT)
+                self.next_at = max(self.next_at, time.monotonic() + SECONDARY_LIMIT_PAUSE_SECONDS)
+            return True
+
+
+_blob_pacer = _BlobPacer()
+
+
+def paced_blob_post(data):
+    body = {'content': base64.b64encode(data).decode(), 'encoding': 'base64'}
+    while True:
+        seen = _blob_pacer.pauses
+        _blob_pacer.wait()
+        try:
+            return api('git/blobs', body)['sha']
+        except RuntimeError as error:
+            if not SECONDARY_LIMIT.search(str(error)) or not _blob_pacer.limited(seen):
+                raise
 
 
 _OID = re.compile(r'[0-9a-f]{40}')
@@ -1053,6 +1122,7 @@ def upload_blobs_parallel(site, datas, force_for, reachable=frozenset(), workers
             raise ValueError('Uploaded Git blob identity mismatch')
         return sha
 
+    _blob_pacer.reset()
     pool = concurrent.futures.ThreadPoolExecutor(max_workers=workers or BLOB_UPLOAD_WORKERS)
     try:
         for future in concurrent.futures.as_completed([pool.submit(one, item) for item in unique.items()]):
@@ -1872,7 +1942,9 @@ _TRANSIENT_PREFIX = re.compile(r'^Transient (\d+): ')
 def upstream_outage_count(error,store,job_id):
     """Next outage counter if `error` is an upstream outage before any commit, else None."""
     if not isinstance(error,UncommittedPreparationError) or isinstance(error,PreparationDeferred):return None
-    if not _OUTAGE.search(str(error)):return None
+    # A GitHub secondary rate limit that outlasts the in-tick pauses is still
+    # GitHub telling us to wait, not a fault of the article (4 Dec, 705f2e8b).
+    if not (_OUTAGE.search(str(error)) or SECONDARY_LIMIT.search(str(error))):return None
     previous=store.db.execute('SELECT error FROM publications WHERE job_id=?',(job_id,)).fetchone()
     match=_TRANSIENT_PREFIX.match((previous[0] if previous else None) or '')
     count=(int(match.group(1)) if match else 0)+1
