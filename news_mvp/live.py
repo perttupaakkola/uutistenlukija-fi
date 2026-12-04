@@ -66,12 +66,66 @@ def _related_searcher():
     return search
 
 
+# 4 Dec 2026 real case (articles 950a9421, 3a630e30): a tick that first spends
+# ~17 min writing and drawing a story has only ~7 min left for the ~6 min
+# blob upload of a release (~1,400 changed pages), so the budget stops it.
+# The rest of the upload then waited for the timer's full 15 min idle gap
+# (OnUnitInactiveSec) and the article went live ~20 min late, on most
+# articles. A budget stop now books one prompt continuation tick; that tick
+# goes straight to the pending publication (no new writing) and finishes from
+# the blob checkpoints. Bounded per article so it can never become a loop.
+RESUME_DELAY_SECONDS = 45
+RESUME_TICKS_PER_JOB = 3
+_RESUME_UNIT = 'uutistenlukija-mvp.service'
+
+
+def _budget_stop(result):
+    return (isinstance(result, dict) and result.get('status') == 'preparation_continues'
+            and 'Tick time budget reached' in str(result.get('reason') or ''))
+
+
+def schedule_prompt_resume(result, config_path, runner=None):
+    """After a budget stop, start the sole publisher again shortly (bounded)."""
+    if not _budget_stop(result) or not result.get('job_id'):
+        return None
+    import re, subprocess
+    job_id = re.sub(r'[^0-9a-f]', '', str(result['job_id']))[:16] or 'job'
+    try:
+        state = Path(load_config(config_path)['state_dir'])
+    except Exception:
+        return None
+    marker = state / 'tick-resumes' / job_id
+    try:
+        count = int(marker.read_text()) if marker.exists() else 0
+    except ValueError:
+        count = RESUME_TICKS_PER_JOB
+    if count >= RESUME_TICKS_PER_JOB:
+        return {'scheduled': False, 'reason': 'resume limit reached'}
+    marker.parent.mkdir(parents=True, exist_ok=True)
+    marker.write_text(str(count + 1))
+    command = ['systemd-run', '--user', '--collect', '--quiet',
+               f'--on-active={RESUME_DELAY_SECONDS}', '--timer-property=AccuracySec=5s',
+               f'--unit=uutistenlukija-resume-{job_id}-{count + 1}',
+               'systemctl', '--user', 'start', '--no-block', _RESUME_UNIT]
+    try:
+        done = (runner or subprocess.run)(command, capture_output=True, text=True, timeout=30)
+    except Exception as error:
+        return {'scheduled': False, 'reason': safe_error(error)}
+    if getattr(done, 'returncode', 1) != 0:
+        return {'scheduled': False, 'reason': (getattr(done, 'stderr', '') or '')[:200]}
+    return {'scheduled': True, 'attempt': count + 1}
+
+
 def live_tick(config_path):
     set_deadline(time.monotonic() + TICK_BUDGET_SECONDS)
     try:
-        return _live_tick(config_path)
+        result = _live_tick(config_path)
     finally:
         set_deadline(None)
+    resume = schedule_prompt_resume(result, config_path)
+    if resume is not None and isinstance(result, dict):
+        result = dict(result, prompt_resume=resume)
+    return result
 
 
 def _live_tick(config_path):
