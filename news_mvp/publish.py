@@ -1028,6 +1028,40 @@ def git_blob_sha(data):
     return hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
 
 
+# 4 Dec 2026 real case (article 4b3827ed): every new article changes the
+# "Uusimmat"/"Samasta osastosta" lists on ~1,250 article pages, so one article
+# release needs ~1,400 changed blobs. Uploaded one at a time (~55-60/min) that
+# is more than one 24 min tick: 24 of 26 articles since 2 Dec needed a second
+# tick, each adding ~40 min before the article went live, and a lost GitHub
+# commit (rebuild) doubled it to 3 h. Blobs are content addressed and
+# independent, so a few run in parallel (measured 4 Dec: 6 workers 465/min,
+# 0 errors). Bounded worker count stays well inside GitHub's limits.
+BLOB_UPLOAD_WORKERS = 4
+
+
+def upload_blobs_parallel(site, datas, force_for, reachable=frozenset(), workers=None):
+    """Upload distinct blobs concurrently; returns {sha: data}. Deadline-aware."""
+    import concurrent.futures
+    unique = {}
+    for data in datas:
+        unique.setdefault(git_blob_sha(data), data)
+
+    def one(item):
+        sha, data = item
+        check_deadline('blob upload')
+        if upload_blob(site, data, force=force_for(sha), reachable=reachable) != sha:
+            raise ValueError('Uploaded Git blob identity mismatch')
+        return sha
+
+    pool = concurrent.futures.ThreadPoolExecutor(max_workers=workers or BLOB_UPLOAD_WORKERS)
+    try:
+        for future in concurrent.futures.as_completed([pool.submit(one, item) for item in unique.items()]):
+            future.result()  # first failure (incl. PreparationDeferred) propagates
+    finally:
+        pool.shutdown(wait=True, cancel_futures=True)
+    return unique
+
+
 class UncommittedPreparationError(RuntimeError):
     """Only content-addressed objects were attempted; no commit/ref/dispatch."""
 
@@ -1150,17 +1184,22 @@ def prepare_commit_tree(site,receipt,distrust_checkpoints=False):
         refresh_old_checkpoints(site,[git_blob_sha((site/name).read_bytes()) for name in receipt['files']]+
                                 [git_blob_sha((ROOT/name).read_bytes()) for name in cmd('git','ls-files').splitlines()],reachable)
     sources={}
+    paths=cmd('git','ls-files').splitlines()
+    force_for=lambda sha:distrust_checkpoints and sha not in reachable
+    # Upload every changed blob up front in parallel; the tree build below then
+    # only looks the ids up (no second, serial upload pass).
+    uploaded=upload_blobs_parallel(site,[(site/name).read_bytes() for name in receipt['files']]+
+                                   [(ROOT/name).read_bytes() for name in paths],force_for,reachable)
     def blob(data):
         check_deadline('blob upload')
-        sha=upload_blob(site,data,force=distrust_checkpoints and
-                        hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest() not in reachable,
-                        reachable=reachable)
+        sha=git_blob_sha(data)
+        if sha not in uploaded:
+            sha=upload_blob(site,data,force=force_for(sha),reachable=reachable)
         sources[sha]=data;return sha
     def reupload(sha):
         if sha not in sources:raise ValueError('GitHub rejected an unknown blob')
         if upload_blob(site,sources[sha],force=True)!=sha:raise ValueError('Uploaded Git blob identity mismatch')
     public_tree=incremental_tree([{'path':name,'mode':'100644','type':'blob','sha':blob((site/name).read_bytes())} for name in receipt['files']],reupload=reupload)
-    paths=cmd('git','ls-files').splitlines()
     entries=[{'path':name,'mode':'100644','type':'blob','sha':blob((ROOT/name).read_bytes())} for name in paths]
     entries += [{'path':'public','mode':'040000','type':'tree','sha':public_tree},
         {'path':'release/release.json','mode':'100644','type':'blob','sha':blob(json.dumps(receipt,ensure_ascii=False,indent=2).encode())},
