@@ -1943,6 +1943,15 @@ WIKIMEDIA_IMAGE_HOST = 'upload.wikimedia.org'
 WIKIMEDIA_API_URL = 'https://commons.wikimedia.org/w/api.php'
 WIKIMEDIA_TIMEOUT = 30
 WIKIMEDIA_PER_PAGE = 10
+# 8 Dec 2026: downloading full-size Commons originals (often 3-12 MB, 6000 px) for every
+# candidate drew HTTP 429 from upload.wikimedia.org three times in a row. Commons serves
+# pre-scaled thumbnails from thumb.wikimedia.org; those are what we verify and store
+# (the original URL stays in provenance). After a 429 the image host is left alone for
+# WIKIMEDIA_BACKOFF_SECONDS instead of being asked again for the next candidate.
+WIKIMEDIA_THUMB_HOST = 'thumb.wikimedia.org'
+WIKIMEDIA_THUMB_WIDTH = 1536
+WIKIMEDIA_BACKOFF_SECONDS = 15 * 60
+_WIKIMEDIA_BACKOFF = {'until': 0.0}
 GOOGLE_API_HOST = 'www.googleapis.com'
 GOOGLE_SEARCH_URL = 'https://www.googleapis.com/customsearch/v1'
 GOOGLE_TIMEOUT = 30
@@ -3194,6 +3203,11 @@ def _commons_candidate(page):
     image_url = info.get('url')
     if _exact_https(image_url, WIKIMEDIA_IMAGE_HOST) is None:
         return None
+    download_url = image_url
+    for thumb_host in (WIKIMEDIA_THUMB_HOST, WIKIMEDIA_IMAGE_HOST):
+        if _exact_https(info.get('thumburl'), thumb_host) is not None:
+            download_url = info['thumburl']
+            break
     metadata = info.get('extmetadata') if isinstance(info.get('extmetadata'), dict) else {}
     name = _commons_value(metadata, 'Artist') or _commons_value(metadata, 'Credit')
     license_name = (_commons_value(metadata, 'LicenseShortName') or
@@ -3249,6 +3263,7 @@ def _commons_candidate(page):
         'profile': profile,
         'name': name,
         'image_url': image_url,
+        'download_url': download_url,
         'description': description or None,
         'title': _plain_metadata(page.get('title')).removeprefix('File:'),
         **({'attribution_credit':attribution_credit} if attribution_credit else {}),
@@ -3265,19 +3280,53 @@ def _wikimedia_search(query):
         # this image pipeline; filter at search time so actual photos are seen.
         'action': 'query', 'generator': 'search', 'gsrsearch': query + ' filetype:bitmap',
         'gsrnamespace': 6, 'gsrlimit': WIKIMEDIA_PER_PAGE,
-        'prop': 'imageinfo', 'iiprop': 'url|extmetadata|size', 'iiurlwidth': 1536,
+        'prop': 'imageinfo', 'iiprop': 'url|extmetadata|size', 'iiurlwidth': WIKIMEDIA_THUMB_WIDTH,
         'format': 'json', 'formatversion': 2,
     }
     url = WIKIMEDIA_API_URL + '?' + urllib.parse.urlencode(params)
     return _get_json(url, WIKIMEDIA_API_HOST, {'Accept': 'application/json'})
 
 
+def _wikimedia_backing_off():
+    return time.time() < _WIKIMEDIA_BACKOFF['until']
+
+
+def _get_wikimedia_bytes(candidate):
+    """Download the pre-scaled Commons thumbnail; a 429 pauses the image host for a while."""
+    if _wikimedia_backing_off():
+        return None
+    url = candidate.get('download_url') or candidate['image_url']
+    host = (WIKIMEDIA_THUMB_HOST if _exact_https(url, WIKIMEDIA_THUMB_HOST) is not None
+            else WIKIMEDIA_IMAGE_HOST)
+    if _exact_https(url, host) is None:
+        return None
+    try:
+        with _open(urllib.request.Request(url, headers={'Accept': 'image/*'}), host,
+                   timeout=WIKIMEDIA_TIMEOUT, credentialed=False) as response:
+            if _exact_https(response.geturl(), host) is None:
+                return None
+            if not 200 <= getattr(response, 'status', 200) < 300:
+                return None
+            raw = response.read(MAX_IMAGE_BYTES + 1)
+    except urllib.error.HTTPError as error:
+        if error.code == 429:
+            _WIKIMEDIA_BACKOFF['until'] = time.time() + WIKIMEDIA_BACKOFF_SECONDS
+        return None
+    except Exception:
+        return None
+    if not raw or len(raw) > MAX_IMAGE_BYTES:
+        return None
+    return raw
+
+
 def fetch_wikimedia(draft, state_dir, subject=None, decision=None, *, accept=None, article_review_fallback=False):
     """Search Commons for a licensed, attributable candidate after stock providers fail."""
-    if decision is None:
+    if decision is None or _wikimedia_backing_off():
         return None
     for query in ([subject] if isinstance(subject, str) and subject.strip()
                   else _decision_queries(decision, draft)):
+        if _wikimedia_backing_off():
+            return None
         payload = _wikimedia_search(query)
         pages = (payload or {}).get('query', {}).get('pages') if isinstance(payload, dict) else None
         if isinstance(pages, dict):
@@ -3295,8 +3344,10 @@ def fetch_wikimedia(draft, state_dir, subject=None, decision=None, *, accept=Non
                 candidates.append(candidate)
         candidates.sort(key=lambda item: item['relevance'], reverse=True)
         for candidate in candidates[:MAX_RELEVANCE_CANDIDATES]:
-            raw = _get_bytes(candidate['image_url'], WIKIMEDIA_IMAGE_HOST)
+            raw = _get_wikimedia_bytes(candidate)
             if raw is None:
+                if _wikimedia_backing_off():
+                    return None
                 continue
             try:
                 verify(raw)
