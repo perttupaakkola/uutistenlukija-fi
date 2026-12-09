@@ -57,6 +57,9 @@ def load_config(path):
     if (type(config["editorial_timeout_seconds"]) is not int or
             not 60 <= config["editorial_timeout_seconds"] <= 1800):
         raise ValueError("Invalid editorial_timeout_seconds")
+    cap = config.get("max_new_per_day")
+    if cap is not None and (type(cap) is not int or not 1 <= cap <= 30):
+        raise ValueError("Invalid max_new_per_day")
     if config.get("backend") not in ("fixture", "hermes"):
         raise ValueError("Choose fixture or hermes backend")
     explainers = config.get("explainers")

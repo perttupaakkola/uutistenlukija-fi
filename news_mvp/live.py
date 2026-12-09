@@ -19,6 +19,26 @@ from .store import database
 _RELATED_SEARCHER = None
 
 
+
+def daily_cap_reached(store, config, now=None):
+    """Owner rule 9 Dec 2026: fewer, fuller stories. True when max_new_per_day jobs were
+    already admitted in the last 24 h (fixture jobs excluded). No cap when unset."""
+    cap = config.get('max_new_per_day')
+    if cap is None:
+        return False
+    from datetime import datetime, timedelta, timezone
+    since = ((datetime.fromtimestamp(now, timezone.utc) if now is not None else datetime.now(timezone.utc))
+             - timedelta(hours=24)).isoformat()
+    count = 0
+    for row in store.db.execute('SELECT packet FROM jobs WHERE created_at>=?', (since,)):
+        try:
+            if json.loads(row[0]).get('fixture') is True:
+                continue
+        except (TypeError, ValueError):
+            pass
+        count += 1
+    return count >= cap
+
 def _advance_job(store, job, config, config_path, errors=None):
     """Advance one admitted job before considering another discovery candidate."""
     if job['status'] in ('ready', 'running', 'approved'):
@@ -203,7 +223,7 @@ def _live_tick(config_path):
             # attempted once; if no source-complete topic qualifies, the normal discovery
             # rotation keeps this tick instead of being displaced.
             explainer_settings = config.get('explainers') or {}
-            if explainer_settings.get('enabled') is True:
+            if explainer_settings.get('enabled') is True and not daily_cap_reached(store, config):
                 from .explainers import can_admit, capture_packet, discover_one
                 if can_admit(store, limit=explainer_settings.get('max_per_day', 2)):
                     searcher = _related_searcher()
@@ -282,6 +302,7 @@ def _live_tick(config_path):
                 job=store.get(job_id)
                 if job and job['status'] in ('rejected','failed'):continue
                 if job and job['status']=='ready' and _image_pending(job.get('error')):continue
+                if job is None and daily_cap_reached(store, config):continue
                 if job is None:
                     cap=config.get('migration_publication_limit')
                     if config.get('authorization_mode','migration')=='migration' and cap is not None:
