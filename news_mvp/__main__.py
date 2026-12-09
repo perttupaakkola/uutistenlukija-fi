@@ -92,11 +92,16 @@ def main():
                 with single_tick(config["state_dir"]) as locked:
                     if not locked:
                         raise ValueError("Another tick is running; retry shortly")
+                    from .junavahti import refresh as refresh_junavahti
+                    refresh_junavahti(config["state_dir"])
                     result = site_refresh(config, args.config)
             elif args.command == "render":
                 with single_tick(config["state_dir"]) as locked:
                     if not locked:
                         raise ValueError("Another tick is running")
+                    if config['backend'] != 'fixture':
+                        from .junavahti import refresh as refresh_junavahti
+                        refresh_junavahti(config["state_dir"])
                     with database(config["state_dir"]) as store:
                         result = {"articles": render_site(store, config["output_dir"], config["state_dir"])}
             else:

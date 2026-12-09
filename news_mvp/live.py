@@ -163,6 +163,8 @@ def _live_tick(config_path):
         if config.get('frontpage_snapshots', False):
             from .frontpage import refresh
             refresh(config['state_dir'])
+            from .junavahti import refresh as refresh_junavahti
+            refresh_junavahti(config['state_dir'])
         with database(config['state_dir']) as store:
             ensure_table(store)
             # Expire image-waiting stories before ANY branch can return: on 29 Oct upload

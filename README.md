@@ -128,6 +128,20 @@ selects the nearest forecast hour and suppresses forecasts older than 18 hours o
 older than seven days; source/model timestamps and the forecast/reference-rate labels
 stay visible. Provider outages do not stop article publication.
 
+Junavahti at `/junavahti/` uses yesterday's Finnish departure-date cohort from
+Fintraffic Digitraffic. The normal live snapshot refresh also fetches its data
+when `frontpage_snapshots` is enabled; `site-refresh` and non-fixture `render`
+commands refresh it under the same controller lock. Successful responses are cached
+for one hour in state `junavahti/day.json` so overnight arrivals can settle, with
+up to 60 calendar days of category totals
+in `junavahti/history.json`. Local rendering needs no network and exports the
+history to output `data/junavahti-history.json`, the page, and its per-train CSV.
+An upstream failure logs a warning and preserves the previous data and page date.
+Both passenger categories use arrival delay under five minutes as the on-time
+rule; cancellations and missing arrival observations are counted separately.
+The page credits Fintraffic and the CC BY 4.0 licence. No fetched data is stored
+in the repository.
+
 The newest story always occupies the original dark overlaid lead. The layout and CSS
 retain baseline `3b55192d7818214090f350fe7a210ddd84a05284`: weather uses the compact header
 surface, markets use the existing panel after the newsletter, and RSS uses the existing
