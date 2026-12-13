@@ -33,6 +33,13 @@ POLICE_PROVIDERS = ('poliisi-helsinki', 'poliisi-ita-uusimaa', 'poliisi-lansi-uu
 POLICE_FEEDS_PER_TICK = 3
 ADDITIONAL_PROVIDERS = ('kuntaliitto', 'ecb', 'ec-press', 'kuopio', 'vantaa', 'espoo',
                         'valtioneuvosto', 'oulu', 'sttinfo', 'epressi') + POLICE_PROVIDERS
+# Same-host HTML news listings used when a provider's RSS feed itself breaks.
+# 13 Dec 2026: www.espoo.fi/fi/rss/news began 301-redirecting to admin.espoo.fi, which
+# redirects to itself, so Espoo discovery failed every tick although its news pages and
+# rights page still served normally. Listing links carry no dates; collection re-verifies
+# freshness (48 h) and current rights for every candidate, exactly as for the feed.
+HTML_INDEX_FALLBACK = {'espoo': 'https://www.espoo.fi/fi/uutiset'}
+
 # Providers discovered from an RSS index (rather than an HTML link list).
 RSS_PROVIDERS = ('helsinki', 'ecb', 'ec-press', 'kuopio', 'vantaa', 'espoo',
                  'valtioneuvosto', 'oulu', 'sttinfo', 'epressi') + POLICE_PROVIDERS
@@ -205,6 +212,17 @@ def active_police_providers(now):
     return set(batches[int(now.timestamp() // 900) % len(batches)])
 
 
+def html_index_candidates(raw, spec, provider, excluded):
+    """Article links from a provider's own HTML news listing (feed-outage fallback)."""
+    page = parse(raw, lambda tag, attrs: tag == 'main')
+    rows = []
+    for link in page.links[:500]:
+        url = urljoin(spec['index'], link['href'])
+        if url not in excluded and re.fullmatch(spec['article_pattern'], url):
+            rows.append({'family': 'finnish-official', 'provider': provider, 'url': url})
+    return list({r['url']: r for r in rows}.values())[:50]
+
+
 def kuntaliitto_candidates(raw, spec, now, excluded):
     """Use teaser dates when Kuntaliitto supplies them; undated links fail closed later."""
     blocks = re.findall(r'<article\b[^>]*\blisting-item\b.*?</article>',
@@ -271,8 +289,19 @@ def discover(config, now=None, excluded=(), errors=None, provider_only=None):
                 index = epressi_feed_index(spec, now)
             raw = response(index, spec['hosts'])
         except (ValueError,OSError) as error:
-            if errors is None:raise
-            errors.append({'provider':provider,'stage':'discovery','error':safe_error(error)})
+            fallback = HTML_INDEX_FALLBACK.get(provider)
+            if fallback is None:
+                if errors is None:raise
+                errors.append({'provider':provider,'stage':'discovery','error':safe_error(error)})
+                continue
+            try:
+                listing = response(fallback, spec['hosts'])
+            except (ValueError,OSError) as fallback_error:
+                if errors is None:raise
+                errors.append({'provider':provider,'stage':'discovery','error':safe_error(error)})
+                errors.append({'provider':provider,'stage':'discovery-fallback','error':safe_error(fallback_error)})
+                continue
+            pools.append(html_index_candidates(listing, spec, provider, excluded)[:DEPTH_PER_PROVIDER])
             continue
         rows = []
         if provider in ('sttinfo', 'epressi'):

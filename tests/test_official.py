@@ -64,6 +64,29 @@ class Official(unittest.TestCase):
         self.assertLessEqual(len(rows),official.DEPTH_PER_PROVIDER*len(official.PROVIDER_ORDER),'bounded per provider')
         self.assertEqual(len({r['url'] for r in rows}),len(rows),'discovery must not repeat a URL')
         with patch.object(official,'response',side_effect=OSError('Unavailable')),self.assertRaises(OSError):discover(self.config,NOW)
+    def test_espoo_feed_redirect_loop_falls_back_to_news_listing(self):
+        # Real case 13 Dec 2026: the Espoo RSS feed redirected to admin.espoo.fi in a loop.
+        listing=(Path(__file__).parent/'fixtures/official_sources/espoo_uutiset_listing_20261213.html').read_bytes()
+        feed_url=official.policy()['providers']['espoo']['index']
+        def response(url,hosts):
+            if url==feed_url:raise OSError('HTTP Error 301: The HTTP server returned a redirect error that would lead to an infinite loop.')
+            if url==official.HTML_INDEX_FALLBACK['espoo']:return listing
+            raise OSError('other provider offline')
+        errors=[]
+        with patch.object(official,'response',side_effect=response):
+            rows=official.discover(self.config,NOW,errors=errors,provider_only='espoo')
+        self.assertEqual(errors,[])
+        self.assertEqual(len(rows),official.DEPTH_PER_PROVIDER)
+        self.assertIn('https://www.espoo.fi/fi/uutiset/2026/12/espoo-perustaa-uusia-suojelualueita',
+                      [r['url'] for r in official.html_index_candidates(listing,official.policy()['providers']['espoo'],'espoo',())])
+        for r in rows:
+            self.assertEqual(r['provider'],'espoo')
+            self.assertRegex(r['url'],official.policy()['providers']['espoo']['article_pattern'])
+        # Listing also broken: both failures are reported, nothing is invented.
+        errors=[]
+        with patch.object(official,'response',side_effect=OSError('down')):
+            self.assertEqual(official.discover(self.config,NOW,errors=errors,provider_only='espoo'),[])
+        self.assertEqual([e['stage'] for e in errors],['discovery','discovery-fallback'])
     def test_sqlite_dedupe_single_job(self):
         p=self.packet();a=ingest(load_config(self.cfg),p,NOW);b=ingest(load_config(self.cfg),p,NOW);self.assertTrue(a['admitted']);self.assertFalse(b['admitted']);self.assertEqual(a['id'],b['id'])
         with database(self.config['state_dir']) as store:self.assertEqual(store.db.execute('select count(*) from jobs').fetchone()[0],1)
