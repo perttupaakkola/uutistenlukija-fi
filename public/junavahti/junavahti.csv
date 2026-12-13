@@ -21,8 +21,8 @@ date,train,category,origin,destination,cancelled,arrival_station,arrival_delay_m
 2026-12-13,IC26,Long-distance,Rovaniemi,Helsinki,False,Helsinki,1,True,True
 2026-12-13,IC27,Long-distance,Helsinki,Rovaniemi,False,Rovaniemi,4,True,True
 2026-12-13,S28,Long-distance,Rovaniemi,Helsinki,False,Helsinki,4,True,True
-2026-12-13,IC29,Long-distance,Helsinki,Oulu,False,Kilpua,21,False,False
-2026-12-13,S32,Long-distance,Oulu,Helsinki,False,Palopuro,1,True,True
+2026-12-13,IC29,Long-distance,Helsinki,Oulu,False,Oulu,25,False,False
+2026-12-13,S32,Long-distance,Oulu,Helsinki,False,Helsinki,-1,True,True
 2026-12-13,IC33,Long-distance,Helsinki,Oulu,False,Oulu,6,False,True
 2026-12-13,IC34,Long-distance,Rovaniemi,Helsinki,False,Helsinki,0,True,True
 2026-12-13,IC36,Long-distance,Oulu,Helsinki,False,Helsinki,-1,True,True
@@ -38,7 +38,7 @@ date,train,category,origin,destination,cancelled,arrival_station,arrival_delay_m
 2026-12-13,IC49,Long-distance,Helsinki,Oulu,False,Oulu,14,False,True
 2026-12-13,IC50,Long-distance,Oulu,Helsinki,False,Helsinki,13,False,True
 2026-12-13,IC51,Long-distance,Helsinki,Oulu,False,Oulu,-2,True,True
-2026-12-13,IC53,Long-distance,Helsinki,Vaasa,False,Isokyrö,20,False,False
+2026-12-13,IC53,Long-distance,Helsinki,Vaasa,False,Vaasa,18,False,False
 2026-12-13,IC54,Long-distance,Vaasa,Helsinki,False,Helsinki,2,True,True
 2026-12-13,IC56,Long-distance,Oulu,Helsinki,False,Helsinki,3,True,True
 2026-12-13,S58,Long-distance,Vaasa,Seinäjoki,False,Seinäjoki,-2,True,True
@@ -53,7 +53,7 @@ date,train,category,origin,destination,cancelled,arrival_station,arrival_delay_m
 2026-12-13,IC70,Long-distance,Oulu,Helsinki,False,Helsinki,10,False,True
 2026-12-13,S71,Long-distance,Helsinki,Kuopio,False,Kuopio,11,False,True
 2026-12-13,S72,Long-distance,Kuopio,Helsinki,False,Helsinki,1,True,True
-2026-12-13,IC73,Long-distance,Helsinki,Kajaani,False,Siilinjärvi,-5,True,True
+2026-12-13,IC73,Long-distance,Helsinki,Kajaani,False,Murtomäki,2,True,True
 2026-12-13,IC74,Long-distance,Kuopio,Helsinki,False,Helsinki,4,True,True
 2026-12-13,S75,Long-distance,Helsinki,Kuopio,False,Kuopio,0,True,True
 2026-12-13,IC80,Long-distance,Tampere,Helsinki,False,Helsinki,-1,True,True
@@ -76,7 +76,7 @@ date,train,category,origin,destination,cancelled,arrival_station,arrival_delay_m
 2026-12-13,IC146,Long-distance,Pieksämäki,Helsinki,False,Helsinki,0,True,True
 2026-12-13,IC147,Long-distance,Helsinki,Kuopio,False,Kuopio,2,True,True
 2026-12-13,IC148,Long-distance,Pieksämäki,Helsinki,False,Helsinki,2,True,True
-2026-12-13,IC149,Long-distance,Helsinki,Jyväskylä,False,Muurame,28,False,False
+2026-12-13,IC149,Long-distance,Helsinki,Jyväskylä,False,Jyväskylä,27,False,False
 2026-12-13,IC151,Long-distance,Helsinki,Jyväskylä,False,Jyväskylä,1,True,True
 2026-12-13,S152,Long-distance,Kuopio,Tampere,False,Tampere,1,True,True
 2026-12-13,IC155,Long-distance,Helsinki,Pieksämäki,False,Pieksämäki,0,True,True
@@ -87,14 +87,14 @@ date,train,category,origin,destination,cancelled,arrival_station,arrival_delay_m
 2026-12-13,IC181,Long-distance,Helsinki,Tampere,False,Tampere,20,False,False
 2026-12-13,IC184,Long-distance,Tampere,Helsinki,False,Helsinki,22,False,False
 2026-12-13,IC187,Long-distance,Helsinki,Tampere,False,Tampere,1,True,True
-2026-12-13,IC189,Long-distance,Helsinki,Tampere,False,Hyvinkää Paavola,5,False,True
-2026-12-13,PYO265,Long-distance,Helsinki,Kemijärvi,False,Parkano,-1,True,True
-2026-12-13,PYO266,Long-distance,Rovaniemi,Helsinki,False,Kovjoki,2,True,True
-2026-12-13,PYO267,Long-distance,Helsinki,Rovaniemi,False,Mattila,0,True,True
-2026-12-13,PYO269,Long-distance,Helsinki,Kolari,False,Tampere,-6,True,True
-2026-12-13,PYO273,Long-distance,Helsinki,Rovaniemi,False,Pasila tavara,12,False,True
-2026-12-13,PYO274,Long-distance,Kemijärvi,Helsinki,False,Kempele,0,True,True
-2026-12-13,PYO276,Long-distance,Kolari,Helsinki,False,Oulu Tuira,-1,True,True
+2026-12-13,IC189,Long-distance,Helsinki,Tampere,False,Tampere,3,True,True
+2026-12-13,PYO265,Long-distance,Helsinki,Kemijärvi,False,Ruha,0,True,True
+2026-12-13,PYO266,Long-distance,Rovaniemi,Helsinki,False,Seinäjoki,-1,True,True
+2026-12-13,PYO267,Long-distance,Helsinki,Rovaniemi,False,Lamminkoski,-15,True,True
+2026-12-13,PYO269,Long-distance,Helsinki,Kolari,False,Peräseinäjoki,0,True,True
+2026-12-13,PYO273,Long-distance,Helsinki,Rovaniemi,False,Hämeenlinna,10,False,True
+2026-12-13,PYO274,Long-distance,Kemijärvi,Helsinki,False,Karhukangas,1,True,True
+2026-12-13,PYO276,Long-distance,Kolari,Helsinki,False,Kempele,9,False,True
 2026-12-13,IC403,Long-distance,Oulu,Haaparanta pohjoinen,False,Haaparanta pohjoinen,9,False,True
 2026-12-13,IC404,Long-distance,Haaparanta pohjoinen,Oulu,False,Oulu,1,True,True
 2026-12-13,IC407,Long-distance,Oulu,Haaparanta pohjoinen,False,Haaparanta pohjoinen,17,False,False
@@ -104,7 +104,7 @@ date,train,category,origin,destination,cancelled,arrival_station,arrival_delay_m
 2026-12-13,HDM426,Long-distance,Keuruu,Tampere,False,Tampere,3,True,True
 2026-12-13,HDM427,Long-distance,Tampere,Keuruu,False,Keuruu,0,True,True
 2026-12-13,HDM428,Long-distance,Keuruu,Tampere,False,Tampere,1,True,True
-2026-12-13,HDM429,Long-distance,Tampere,Jyväskylä,False,Keuruu,8,False,True
+2026-12-13,HDM429,Long-distance,Tampere,Jyväskylä,False,Jyväskylä,4,True,True
 2026-12-13,IC440,Long-distance,Vaasa,Seinäjoki,False,Seinäjoki,-2,True,True
 2026-12-13,IC441,Long-distance,Seinäjoki,Vaasa,False,Vaasa,0,True,True
 2026-12-13,S442,Long-distance,Vaasa,Seinäjoki,False,Seinäjoki,2,True,True
@@ -185,7 +185,7 @@ date,train,category,origin,destination,cancelled,arrival_station,arrival_delay_m
 2026-12-13,S968,Long-distance,Turku,Helsinki,False,Helsinki,1,True,True
 2026-12-13,S971,Long-distance,Helsinki,Turku,False,Turku,0,True,True
 2026-12-13,IC972,Long-distance,Turku satama,Helsinki,False,Helsinki,0,True,True
-2026-12-13,IC973,Long-distance,Helsinki,Turku,False,Pohjankuru,0,True,True
+2026-12-13,IC973,Long-distance,Helsinki,Turku,False,Turku,-1,True,True
 2026-12-13,IC974,Long-distance,Turku satama,Helsinki,False,Helsinki,0,True,True
 2026-12-13,S1009,Long-distance,Helsinki,Kouvola,False,Kouvola,42,False,False
 2026-12-13,HL1537,Commuter,Helsinki,Hanko,False,Hanko,2,True,True
@@ -441,9 +441,9 @@ date,train,category,origin,destination,cancelled,arrival_station,arrival_delay_m
 2026-12-13,HL8509,Commuter,Helsinki,Kirkkonummi,False,Kirkkonummi,0,True,True
 2026-12-13,HL8511,Commuter,Helsinki,Kirkkonummi,False,Kirkkonummi,-1,True,True
 2026-12-13,HL8546,Commuter,Kirkkonummi,Helsinki,False,Helsinki,0,True,True
-2026-12-13,HL8548,Commuter,Kirkkonummi,Helsinki,False,Kera,1,True,True
+2026-12-13,HL8548,Commuter,Kirkkonummi,Helsinki,False,Helsinki,1,True,True
 2026-12-13,HL8550,Commuter,Kirkkonummi,Helsinki,False,Helsinki,1,True,True
-2026-12-13,HL8551,Commuter,Helsinki,Kirkkonummi,False,Tuomarila,0,True,True
+2026-12-13,HL8551,Commuter,Helsinki,Kirkkonummi,False,Kirkkonummi,0,True,True
 2026-12-13,HL8552,Commuter,Kirkkonummi,Helsinki,False,Helsinki,2,True,True
 2026-12-13,HL8553,Commuter,Helsinki,Kirkkonummi,False,Kirkkonummi,0,True,True
 2026-12-13,HL8554,Commuter,Kirkkonummi,Helsinki,False,Helsinki,0,True,True
@@ -547,9 +547,9 @@ date,train,category,origin,destination,cancelled,arrival_station,arrival_delay_m
 2026-12-13,HL8746,Commuter,Helsinki,Helsinki,False,Helsinki,0,True,True
 2026-12-13,HL8748,Commuter,Helsinki,Helsinki,False,Helsinki,-1,True,True
 2026-12-13,HL8750,Commuter,Helsinki,Helsinki,False,Helsinki,0,True,True
-2026-12-13,HL8752,Commuter,Helsinki,Helsinki,False,Oulunkylä,0,True,True
-2026-12-13,HL8754,Commuter,Helsinki,Helsinki,False,Leinelä,0,True,True
-2026-12-13,HL8757,Commuter,Helsinki,Helsinki,False,Pohjois-Haaga,1,True,True
+2026-12-13,HL8752,Commuter,Helsinki,Helsinki,False,Helsinki,-1,True,True
+2026-12-13,HL8754,Commuter,Helsinki,Helsinki,False,Helsinki,0,True,True
+2026-12-13,HL8757,Commuter,Helsinki,Helsinki,False,Helsinki,10,False,True
 2026-12-13,HL8761,Commuter,Helsinki,Helsinki,False,Helsinki,2,True,True
 2026-12-13,HL8765,Commuter,Helsinki,Helsinki,False,Helsinki,0,True,True
 2026-12-13,HL8769,Commuter,Helsinki,Helsinki,False,Helsinki,0,True,True
@@ -644,8 +644,8 @@ date,train,category,origin,destination,cancelled,arrival_station,arrival_delay_m
 2026-12-13,HL8944,Commuter,Helsinki,Helsinki,False,Helsinki,-1,True,True
 2026-12-13,HL8946,Commuter,Helsinki,Helsinki,False,Helsinki,0,True,True
 2026-12-13,HL8948,Commuter,Helsinki,Helsinki,False,Helsinki,1,True,True
-2026-12-13,HL8952,Commuter,Helsinki,Helsinki,False,Ilmala,0,True,True
-2026-12-13,HL8956,Commuter,Helsinki,Helsinki,False,Leinelä,0,True,True
+2026-12-13,HL8952,Commuter,Helsinki,Helsinki,False,Helsinki,0,True,True
+2026-12-13,HL8956,Commuter,Helsinki,Helsinki,False,Helsinki,0,True,True
 2026-12-13,HL8960,Commuter,Helsinki,Helsinki,False,Helsinki,0,True,True
 2026-12-13,HL9000,Commuter,Kerava,Helsinki,False,Helsinki,2,True,True
 2026-12-13,HL9004,Commuter,Kerava,Helsinki,False,Helsinki,1,True,True
@@ -824,12 +824,12 @@ date,train,category,origin,destination,cancelled,arrival_station,arrival_delay_m
 2026-12-13,HL9371,Commuter,Helsinki,Kerava,False,Kerava,3,True,True
 2026-12-13,HL9372,Commuter,Kerava,Helsinki,False,Helsinki,0,True,True
 2026-12-13,HL9373,Commuter,Helsinki,Kerava,False,Kerava,0,True,True
-2026-12-13,HL9374,Commuter,Kerava,Helsinki,False,Pasila,0,True,True
+2026-12-13,HL9374,Commuter,Kerava,Helsinki,False,Helsinki,0,True,True
 2026-12-13,HL9375,Commuter,Helsinki,Kerava,False,Kerava,0,True,True
-2026-12-13,HL9376,Commuter,Kerava,Helsinki,False,Puistola,1,True,True
+2026-12-13,HL9376,Commuter,Kerava,Helsinki,False,Helsinki,0,True,True
 2026-12-13,HL9379,Commuter,Helsinki,Kerava,False,Kerava,0,True,True
 2026-12-13,HL9380,Commuter,Kerava,Helsinki,False,Helsinki,0,True,True
-2026-12-13,HL9381,Commuter,Helsinki,Kerava,False,Helsinki Veräjälaakso,0,True,True
+2026-12-13,HL9381,Commuter,Helsinki,Kerava,False,Kerava,0,True,True
 2026-12-13,HL9382,Commuter,Kerava,Helsinki,False,Helsinki,9,False,True
 2026-12-13,HL9383,Commuter,Helsinki,Kerava,False,Kerava,0,True,True
 2026-12-13,HL9384,Commuter,Kerava,Helsinki,False,Helsinki,1,True,True
@@ -904,12 +904,12 @@ date,train,category,origin,destination,cancelled,arrival_station,arrival_delay_m
 2026-12-13,HL9729,Commuter,Helsinki,Riihimäki,False,Riihimäki,0,True,True
 2026-12-13,HL9730,Commuter,Riihimäki,Helsinki,False,Helsinki,0,True,True
 2026-12-13,HL9731,Commuter,Helsinki,Riihimäki,False,Riihimäki,0,True,True
-2026-12-13,HL9733,Commuter,Helsinki,Tampere,False,Turenki,0,True,True
-2026-12-13,HL9734,Commuter,Tampere,Helsinki,False,Hyvinkää,0,True,True
+2026-12-13,HL9733,Commuter,Helsinki,Tampere,False,Tampere,0,True,True
+2026-12-13,HL9734,Commuter,Tampere,Helsinki,False,Helsinki,0,True,True
 2026-12-13,HL9736,Commuter,Riihimäki,Helsinki,False,Helsinki,0,True,True
-2026-12-13,HL9737,Commuter,Helsinki,Riihimäki,False,Savio,1,True,True
+2026-12-13,HL9737,Commuter,Helsinki,Riihimäki,False,Riihimäki,3,True,True
 2026-12-13,HL9738,Commuter,Riihimäki,Helsinki,False,Helsinki,0,True,True
-2026-12-13,HL9740,Commuter,Tampere,Riihimäki,False,Toijala,1,True,True
+2026-12-13,HL9740,Commuter,Tampere,Riihimäki,False,Riihimäki,2,True,True
 2026-12-13,HL9743,Commuter,Helsinki,Hämeenlinna,False,Hämeenlinna,1,True,True
 2026-12-13,HL9744,Commuter,Hämeenlinna,Riihimäki,False,Riihimäki,0,True,True
 2026-12-13,HL9745,Commuter,Helsinki,Riihimäki,False,Riihimäki,0,True,True
@@ -949,8 +949,8 @@ date,train,category,origin,destination,cancelled,arrival_station,arrival_delay_m
 2026-12-13,HL9871,Commuter,Helsinki,Lahti,False,Lahti,-1,True,True
 2026-12-13,HL9872,Commuter,Lahti,Helsinki,False,Helsinki,0,True,True
 2026-12-13,HL9875,Commuter,Helsinki,Lahti,False,Lahti,0,True,True
-2026-12-13,HL9876,Commuter,Lahti,Helsinki,False,Rekola,0,True,True
-2026-12-13,HL9879,Commuter,Helsinki,Lahti,False,Henna,0,True,True
+2026-12-13,HL9876,Commuter,Lahti,Helsinki,False,Helsinki,0,True,True
+2026-12-13,HL9879,Commuter,Helsinki,Lahti,False,Lahti,0,True,True
 2026-12-13,HL9880,Commuter,Lahti,Helsinki,False,Helsinki,0,True,True
 2026-12-13,HL9881,Commuter,Helsinki,Kouvola,False,Kouvola,0,True,True
 2026-12-13,HL9885,Commuter,Helsinki,Lahti,False,Lahti,1,True,True
