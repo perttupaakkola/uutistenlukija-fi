@@ -143,6 +143,10 @@ def _christmas_hours():
         ('Lahti', 'Tokmanni Karisma', '8–14', 'suljettu', '11–19', 'https://www.kauppakeskuskarisma.fi/liikkeet/groceries-and-department-stores/tokmanni/-/152', 'tarkistettu 12.12.2026'),
         ('Espoo', 'K-Citymarket Iso Omena', '7–18', '12–18', '10–21', 'https://www.k-ruoka.fi/artikkelit/aukioloajat', 'uudenvuodenaattona 7–21, uudenvuodenpäivänä 12–18, tarkistettu 12.12.2026'),
         ('Tampere', 'Lidl Ratina', '9–16', 'suljettu', '10–21', 'https://www.ratina.fi/liikkeet/lidl/', 'uudenvuodenaattona 7–21, uudenvuodenpäivänä 10–21, tarkistettu 12.12.2026'),
+        ('Mikkeli', 'Prisma Mikkeli', '7–18', '7–23', '7–23', 'https://suursavo.fi/artikkeli/enemman-aikaa-asiointiin-osuuskauppa-suur-savon-markettien-aukioloajat-laajenevat', 'Osuuskauppa Suur-Savon Prismoissa samat ajat ovat voimassa myös arkipyhinä, vain jouluaatto poikkeaa (tiedote 24.11.2026), tarkistettu 14.12.2026'),
+        ('Savonlinna', 'Prisma Savonlinna', '7–18', '7–23', '7–23', 'https://suursavo.fi/artikkeli/enemman-aikaa-asiointiin-osuuskauppa-suur-savon-markettien-aukioloajat-laajenevat', 'Osuuskauppa Suur-Savon Prismoissa samat ajat ovat voimassa myös arkipyhinä, vain jouluaatto poikkeaa (tiedote 24.11.2026), tarkistettu 14.12.2026'),
+        ('Pieksämäki', 'Prisma Pieksämäki', '7–18', '7–22', '7–22', 'https://suursavo.fi/artikkeli/enemman-aikaa-asiointiin-osuuskauppa-suur-savon-markettien-aukioloajat-laajenevat', 'Osuuskauppa Suur-Savon Prismoissa samat ajat ovat voimassa myös arkipyhinä, vain jouluaatto poikkeaa (tiedote 24.11.2026), tarkistettu 14.12.2026'),
+        ('Mikkeli', 'S-market Urpola', 'ei tietoa', '6–24', '6–24', 'https://suursavo.fi/artikkeli/enemman-aikaa-asiointiin-osuuskauppa-suur-savon-markettien-aukioloajat-laajenevat', 'auki päivittäin 6–24 joulu- ja juhannusaattoa lukuun ottamatta (Osuuskauppa Suur-Savo 24.11.2026), tarkistettu 14.12.2026'),
     )
     towns = sorted({row[0] for row in centres + shops})
     parts = ['<p>Jouluaatto on torstai 24.12., joulupäivä perjantai 25.12. ja tapaninpäivä lauantai 26.12.2026. '
