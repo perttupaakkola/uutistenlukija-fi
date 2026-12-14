@@ -12,6 +12,7 @@
   var MAX_RESULTS = 20;
   var MAX_INDEX_ITEMS = 5000;
   var ARTICLE_PATH = /^\/uutiset\/[a-z0-9][a-z0-9-]*\/$/;
+  var SERVICE_PATH = /^\/(?:oppaat\/[a-z0-9][a-z0-9-]*|syysloma-2026|junavahti)\/$/;
   var PUBLISHED = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$/;
 
   function boundedQuery(value) {
@@ -33,16 +34,27 @@
     }).slice(0, MAX_TERMS);
   }
 
-  function validEntry(item) {
+  function validEntry(item, servicePaths) {
     if (!item || typeof item !== "object" || Array.isArray(item)) return null;
     var keys = Object.keys(item).sort().join(",");
-    if (keys !== "path,published,summary,title") return null;
+    var service = keys === "current,path,places,summary,title";
+    if (!service && keys !== "path,published,summary,title") return null;
     if (typeof item.title !== "string" || !item.title.trim() || item.title.length > 500) return null;
     if (typeof item.summary !== "string" || item.summary.length > 2000) return null;
-    if (typeof item.path !== "string" || item.path.length > 300 || !ARTICLE_PATH.test(item.path)) return null;
-    if (typeof item.published !== "string" || !PUBLISHED.test(item.published)) return null;
-    var publishedTime = Date.parse(item.published);
-    if (!Number.isFinite(publishedTime)) return null;
+    if (typeof item.path !== "string" || item.path.length > 300) return null;
+    var publishedTime = 0;
+    if (service) {
+      if (!SERVICE_PATH.test(item.path) || servicePaths.indexOf(item.path) === -1) return null;
+      if (typeof item.current !== "boolean" || !Array.isArray(item.places) || item.places.length > 400) return null;
+      if (!item.places.every(function (place) {
+        return typeof place === "string" && place.length > 0 && place.length <= 80;
+      })) return null;
+    } else {
+      if (!ARTICLE_PATH.test(item.path)) return null;
+      if (typeof item.published !== "string" || !PUBLISHED.test(item.published)) return null;
+      publishedTime = Date.parse(item.published);
+      if (!Number.isFinite(publishedTime)) return null;
+    }
     var url;
     try { url = new window.URL(item.path, window.location.origin); } catch (error) { return null; }
     if (url.origin !== window.location.origin || url.pathname !== item.path || url.search || url.hash) return null;
@@ -50,9 +62,26 @@
       title: item.title,
       summary: item.summary,
       path: item.path,
+      service: service,
+      current: service && item.current,
+      places: service ? item.places.map(normalize) : [],
       published: item.published,
       publishedTime: publishedTime,
     };
+  }
+
+  function relevance(entry, phrase, terms) {
+    var title = normalize(entry.title);
+    var haystack = title + " " + normalize(entry.summary);
+    var missing = terms.filter(function (term) { return haystack.indexOf(term) === -1; });
+    // Match a whole municipality, never words from two different towns.
+    if (missing.length && entry.places.indexOf(missing.join(" ")) === -1) return 0;
+    if (!entry.service) return title === phrase ? 60 : 20;
+    var rank = entry.current ? 40 : 1;
+    if (title === phrase) return rank + 32;
+    if (title.indexOf(phrase + " ") === 0) return rank + 16;
+    if (entry.places.indexOf(phrase) !== -1) return rank + 8;
+    return rank + (title.indexOf(phrase) !== -1 ? 4 : 0);
   }
 
   function enhanceForms() {
@@ -101,7 +130,6 @@
     var body = document.createElement("span");
     var title = document.createElement("span");
     var meta = document.createElement("span");
-    var time = document.createElement("time");
     var summary = document.createElement("span");
     item.className = "search-result";
     link.className = "search-result-item";
@@ -110,11 +138,16 @@
     title.className = "search-result-item__title";
     title.textContent = entry.title;
     meta.className = "search-result-item__meta";
-    time.setAttribute("datetime", entry.published);
-    time.textContent = "Julkaistu " + dateFormatter.format(new Date(entry.publishedTime));
+    if (entry.service) {
+      meta.textContent = entry.path === "/junavahti/" ? "Tietopalvelu" : "Opas";
+    } else {
+      var time = document.createElement("time");
+      time.setAttribute("datetime", entry.published);
+      time.textContent = "Julkaistu " + dateFormatter.format(new Date(entry.publishedTime));
+      meta.appendChild(time);
+    }
     summary.className = "search-result-item__summary";
     summary.textContent = entry.summary;
-    meta.appendChild(time);
     body.appendChild(title);
     body.appendChild(meta);
     body.appendChild(summary);
@@ -148,11 +181,17 @@
       return response.json();
     }).then(function (data) {
       if (!Array.isArray(data)) throw new Error("invalid search index");
-      var matches = data.slice(0, MAX_INDEX_ITEMS).map(validEntry).filter(function (entry) {
+      var servicePaths = (list.getAttribute("data-service-paths") || "").split(/\s+/);
+      var phrase = normalize(query);
+      var matches = data.slice(0, MAX_INDEX_ITEMS).map(function (item) {
+        return validEntry(item, servicePaths);
+      }).filter(function (entry) {
         if (!entry) return false;
-        var haystack = normalize(entry.title + " " + entry.summary);
-        return terms.every(function (term) { return haystack.indexOf(term) !== -1; });
+        entry.rank = relevance(entry, phrase, terms);
+        return entry.rank > 0;
       }).sort(function (left, right) {
+        if (right.rank !== left.rank) return right.rank - left.rank;
+        if (left.service && right.service) return servicePaths.indexOf(left.path) - servicePaths.indexOf(right.path);
         if (right.publishedTime !== left.publishedTime) return right.publishedTime - left.publishedTime;
         return left.path < right.path ? -1 : (left.path > right.path ? 1 : 0);
       }).slice(0, MAX_RESULTS);
@@ -160,7 +199,7 @@
       clearResults(list);
       if (!matches.length) {
         count.textContent = "Ei tuloksia.";
-        emptyMessage(list, "Hakusanalla ei löytynyt julkaistuja uutisia:", query);
+        emptyMessage(list, "Hakusanalla ei löytynyt tuloksia:", query);
         var guideItem = document.createElement("li");
         guideItem.className = "search-dropdown__empty";
         var guideLink = document.createElement("a");

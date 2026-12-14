@@ -6,11 +6,12 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from news_mvp import site
+from news_mvp import holiday_reference, site, utility_guides
 from news_mvp.editorial import digest
 
 
 HELSINKI_ID = "9c818b9e83818ccf047a7fce9a4c2657f551f5abe743370f60b812af3bd5ed56"
+GUIDE_PATHS = set(utility_guides.GUIDE_PATHS) | {holiday_reference.PATH}
 VANTAA_ID = "f1f023667c0fcb8fd1fc1a0b600cb91c32c7d5717e765892463169e1c4aedcfa"
 OULU_URL = "https://www.ouka.fi/fiilis"
 OULU_HEADING = "Lisää syyslomatekemistä"
@@ -300,7 +301,8 @@ class GuidesDiscoveryRoute(unittest.TestCase):
         page, rss = self.render_guides([vantaa, unrelated, helsinki])
         original_links = ["/" + site.article_path(job) for job in (vantaa, helsinki)]
 
-        self.assertIn('<p class="archive-count">2 juttua</p>', page)
+        self.assertIn(f'<p class="archive-count">Oppaita ja palveluita yhteensä {len(GUIDE_PATHS)}</p>', page)
+        self.assertLess(page.index('Muut oppaat ja arkisto'), page.index(original_links[0]))
         self.assertEqual(page.count('<article class="portal-feed-item'), 2)
         for job in (vantaa, helsinki):
             self.assertEqual(
@@ -422,10 +424,8 @@ class GuidesDiscoveryRoute(unittest.TestCase):
         ]
         self.assertEqual([payload.get("@type") for payload in payloads], ["WebSite", "ItemList"])
         item_list = payloads[1]["itemListElement"]
-        self.assertEqual(
-            [item["url"] for item in item_list],
-            [site.SITE_URL.rstrip("/") + link for link in original_links],
-        )
+        self.assertCountEqual([item["url"] for item in item_list],
+                              [site.SITE_URL.rstrip("/") + path for path in GUIDE_PATHS])
         self.assertNotIn(OULU_URL, json.dumps(payloads))
         self.assertNotIn(TURKU_URL, json.dumps(payloads))
         self.assertNotIn(JYVASKYLA_URL, json.dumps(payloads))
@@ -454,11 +454,7 @@ class GuidesDiscoveryRoute(unittest.TestCase):
         for jobs, expected_count in (([unrelated], 0), ([unrelated, helsinki], 1)):
             with self.subTest(selected=expected_count):
                 page, rss = self.render_guides(jobs)
-                self.assertIn(
-                    f'<p class="archive-count">{expected_count} '
-                    f'{"juttu" if expected_count == 1 else "juttua"}</p>',
-                    page,
-                )
+                self.assertIn(f'<p class="archive-count">Oppaita ja palveluita yhteensä {len(GUIDE_PATHS)}</p>', page)
                 self.assertEqual(page.count('<article class="portal-feed-item'), expected_count)
                 self.assertEqual(page.count(f'href="{OULU_URL}"'), 1)
                 self.assertEqual(page.count(f'href="{TURKU_URL}"'), 1)
@@ -529,7 +525,7 @@ class GuidesDiscoveryRoute(unittest.TestCase):
                 ]
                 item_lists = [payload for payload in payloads if payload.get("@type") == "ItemList"]
                 self.assertEqual(len(item_lists), 1)
-                self.assertEqual(len(item_lists[0]["itemListElement"]), expected_count)
+                self.assertEqual(len(item_lists[0]["itemListElement"]), len(GUIDE_PATHS))
                 self.assertFalse(any(payload.get("@type") == "NewsArticle" for payload in payloads))
                 self.assertNotIn(OULU_URL, json.dumps(payloads))
                 self.assertNotIn(TURKU_URL, json.dumps(payloads))

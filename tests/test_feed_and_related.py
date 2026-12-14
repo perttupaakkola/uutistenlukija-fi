@@ -28,7 +28,8 @@ class FeedAndRelated(unittest.TestCase):
 
     def _two_articles(self):
         ids = []
-        for suffix, title in (("a", "Ensimmäinen aihe"), ("b", "Toinen aihe")):
+        # A specific shared issue is required. A shared generic noun is insufficient.
+        for suffix, title in (("a", "Inflaatio kiihtyi elokuussa"), ("b", "Inflaatio hidastui syyskuussa")):
             packet = json.loads((ROOT / "fixtures/source-packet.json").read_text())
             packet["story_key"] += "-" + suffix
             packet["sources"][0]["url"] += "-" + suffix

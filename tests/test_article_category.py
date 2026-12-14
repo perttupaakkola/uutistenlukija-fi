@@ -9,7 +9,7 @@ from datetime import datetime,timedelta,timezone
 from html.parser import HTMLParser
 from pathlib import Path
 
-from news_mvp import site
+from news_mvp import site, utility_guides
 from news_mvp.release_contract import check_article, check_related_thumbnails
 import test_generated_integrity as generated
 
@@ -194,9 +194,10 @@ class ArticleAndCategoryRendering(unittest.TestCase):
         urheilu=(output/'categories/urheilu/index.html').read_text()
         self.assertEqual(FEED_ITEM_RE.findall(urheilu),[])
         self.assertIn('Ei vielä tarkastettuja uutisia tässä kategoriassa.',urheilu)
-        # The guides hub publishes honestly empty.
+        # No reviewed archive stories. The dedicated guides are still available.
         oppaat=(output/'oppaat/index.html').read_text()
-        self.assertIn('Oppaita ei ole vielä julkaistu.',oppaat)
+        self.assertNotIn('Oppaita ei ole vielä julkaistu.',oppaat)
+        self.assertIn(f'Oppaita ja palveluita yhteensä {len(utility_guides.GUIDE_PATHS) + 1}', oppaat)
         self.assertEqual(FEED_ITEM_RE.findall(oppaat),[])
 
     def test_latest_page_lists_every_reviewed_item_and_uses_feed_markup(self):
@@ -226,7 +227,8 @@ class ArticleAndCategoryRendering(unittest.TestCase):
                 lists=[json.loads(block) for block in LD_RE.findall(html)]
                 item_lists=[data for data in lists if data.get('@type')=='ItemList']
                 self.assertEqual(len(item_lists),1)
-                expected=2 if path=='/tuoreimmat/' else 1 if path=='/categories/kotimaa/' else 0
+                expected={'/tuoreimmat/': 2, '/categories/kotimaa/': 1,
+                          '/oppaat/': len(utility_guides.GUIDE_PATHS) + 1}.get(path, 0)
                 self.assertEqual(len(item_lists[0]['itemListElement']),expected)
         latest=(output/'tuoreimmat/index.html').read_text()
         positions=[item['position'] for item in json.loads(LD_RE.findall(latest)[-1])['itemListElement']]

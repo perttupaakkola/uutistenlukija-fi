@@ -1,26 +1,38 @@
 import json
 import re
 import unittest, pathlib
+from datetime import datetime
 
-from news_mvp import site
+from news_mvp import services, site, utility_guides
 
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 
 
 class FrontGuidesRail(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        now = datetime.fromisoformat('2026-12-14T12:00+02:00')
+        guides = utility_guides.guides(now)
+        events = {guide["path"]: utility_guides.guide_events(guide) for guide in guides}
+        cls.catalogue = services.catalogue(now, guides, events)
+
     def test_home_rail_links_seasonal_guides(self):
-        s = pathlib.Path(__file__).resolve().parents[1].joinpath('news_mvp/site.py').read_text()
-        for href in ('/oppaat/kellojen-siirto-2026/', '/oppaat/talvirenkaat-2026/', '/syysloma-2026/'):
-            # The full guide archive keeps these routes even though the homepage rail is capped.
-            self.assertIn(href, s)
+        current = services.current(self.catalogue)
+        rail = site.guide_rail_html(current)
+        for href in ('/oppaat/kellojen-siirto-2026/', '/oppaat/halloween-tapahtumat-2026/', '/syysloma-2026/'):
+            self.assertIn(href, self.catalogue)
+            self.assertNotIn(href, rail)
+        for slug in ('joulumarkkinat-2026', 'lucian-paiva-2026', 'joulu-2026',
+                     'uudenvuoden-ilotulitukset-2026', 'kunnallisvero-2027'):
+            self.assertIn(f'href="/oppaat/{slug}/"', rail)
 
     def test_home_rail_is_capped_and_links_to_all_guides(self):
-        s = ROOT.joinpath('news_mvp/site.py').read_text()
-        rail = re.search(
-            r'<section class="portal-most-read portal-guides-rail".*?</section>', s, re.S
-        ).group(0)
+        current = services.current(self.catalogue)
+        rail = site.guide_rail_html(current)
+        self.assertIn('<section class="portal-most-read portal-guides-rail"', rail)
         self.assertEqual(rail.count('<li><a href='), 8)
+        self.assertEqual(re.findall(r'<li><a href="([^"]+)"', rail), [item.path for item in current[:8]])
         self.assertIn('href="/oppaat/">Kaikki oppaat</a>', rail)
 
     def test_three_desktop_rail_modules_stretch_to_one_row_height(self):

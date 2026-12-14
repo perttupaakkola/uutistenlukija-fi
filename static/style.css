@@ -68,6 +68,9 @@ dialog button{font:inherit;min-height:44px;margin:0;padding:.7rem 1rem;border:1p
 /* Text-only lead: keep the original native variant and its natural height. */
 .portal-front-grid--image-free-lead .portal-lead{min-height:0}
 .portal-front-grid--image-free-lead .portal-lead__body{position:relative;left:auto;right:auto;bottom:auto;padding:24px}
+/* The dark scrim and white text belong to the photo, never a text-only card. */
+:root:not([data-theme="dark"]) .portal-lead:is(.lead-story--text-only,:has(.image-unavailable))::after{display:none}
+:root:not([data-theme="dark"]) .portal-lead:is(.lead-story--text-only,:has(.image-unavailable)) :is(.portal-lead__body,.portal-lead__time,h2,p,.portal-meta-row){color:var(--portal-ink);text-shadow:none}
 
 @media(max-width:900px){
   .portal-lead__image{position:relative}

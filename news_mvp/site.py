@@ -4,14 +4,15 @@ import hashlib
 import json
 import re
 from copy import deepcopy
-from datetime import timezone
+from datetime import date as CalendarDate, timezone
 from difflib import SequenceMatcher
 from email.utils import format_datetime
 from pathlib import Path
 from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo
 
-from . import frontpage, index_policy, indexing, seo, slugs
+from . import continuations, frontpage, index_policy, indexing, seo, services, slugs
+from . import holiday_reference, junavahti, utility_guides
 from .editorial import ROOT, digest, timestamp, validate_draft, validate_review
 
 
@@ -261,56 +262,6 @@ def duplicate_story_ids(articles):
     return duplicates
 
 
-_RELATED_GENERIC_WORDS = frozenset({
-    "alue", "alueellinen", "alkaa", "aloittaa", "avaa", "avataan", "ennen", "ensi",
-    "esillä", "että", "hanke", "jatkaa", "jatkuu", "joka", "jälkeen", "kaupunki",
-    "kasvaa", "kasvoi", "kasvanut", "kasvavat", "kasvua", "kasvu",
-    "laskee", "laski", "laskenut", "laskivat", "pienenee", "pieneni",
-    "kertoo", "koskeva", "kunta", "kunnallinen", "kanssa", "liittyvä", "mukaan",
-    "muuttuu", "myös", "ovat", "palvelu", "päättyy", "päätös", "saa", "saavat",
-    "sanoo", "sekä", "suunnitelma", "sulkee", "suljetaan", "suomen", "suomessa",
-    "tiedote", "toiminta", "tulossa", "tänä", "uuden", "uudistaa", "uudistuu", "uusi",
-    "uusia", "uutta", "valmistuu", "vuoden", "vuoksi", "vuonna", "vuotta",
-})
-# A shared place names the coverage area, not the subject. Publisher-derived words
-# below catch other municipal names; this compact set also covers common cross-source
-# locality wording in the current Finnish inventory.
-_RELATED_LOCALITY_WORDS = frozenset({
-    "espoo", "helsinki", "hämeenlinna", "jyväskylä", "kauniainen", "kotka", "kuopio",
-    "lahti", "mikkeli", "oulu", "pori", "rovaniemi", "savonlinna", "tampere", "turku",
-    "vaasa", "vantaa",
-})
-
-
-def _topic_stem(word):
-    """Small Finnish title normalisation for nominative/genitive topic matches."""
-    word = str(word or "").casefold()
-    return word[:-1] if len(word) >= 5 and word.endswith("n") else word
-
-
-_RELATED_GENERIC_STEMS = frozenset(_topic_stem(word) for word in _RELATED_GENERIC_WORDS)
-_RELATED_LOCALITY_STEMS = frozenset(_topic_stem(word) for word in _RELATED_LOCALITY_WORDS)
-
-
-def _publisher_words(packet):
-    return {
-        _topic_stem(word)
-        for source in (packet or {}).get("sources", [])
-        for word in re.findall(r"[0-9a-zåäö]+", str(source.get("publisher") or "").casefold())
-        if len(word) >= 4
-    }
-
-
-def _topic_words(packet, draft):
-    """Substantive title terms; generic framing, places and publisher identity do not qualify."""
-    publisher_words = _publisher_words(packet)
-    words = re.findall(r"[0-9a-zåäö]+", str((draft or {}).get("title") or "").casefold())
-    # Years and amounts are context, never standalone evidence of a shared topic.
-    # Preserve named alphanumeric topics; exclude only wholly numeric tokens.
-    stems = {_topic_stem(word) for word in words if len(word) >= 4 and not word.isdecimal()}
-    return stems - _RELATED_GENERIC_STEMS - _RELATED_LOCALITY_STEMS - publisher_words
-
-
 """Individually reviewed directed-edge removals; no ranking changes or refill."""
 # Review of complete articles: scooter use does not continue in floodworks or
 # diplomacy. Municipal appeal rights do not continue in education/archipelago law.
@@ -360,30 +311,9 @@ def reviewed_related_picks(job, picks):
 
 
 def related_story_score(packet, draft, candidate_packet, candidate_draft):
-    """Small evidence-based relevance score; zero means the candidate is filler."""
-    if story_title_key(draft) == story_title_key(candidate_draft):
-        return 0
-    overlap = _topic_words(packet, draft) & _topic_words(candidate_packet, candidate_draft)
-    # Category, publisher and host only rank stories that already share a real
-    # subject term. They can never turn same-municipality miscellany into a link.
-    if not overlap:
-        return 0
-    score = 4 * len(overlap)
-    if draft.get("category") == candidate_draft.get("category"):
-        score += 2
-    publishers = {str(source.get("publisher") or "").casefold()
-                  for source in packet.get("sources", []) if source.get("publisher")}
-    candidate_publishers = {str(source.get("publisher") or "").casefold()
-                            for source in candidate_packet.get("sources", []) if source.get("publisher")}
-    if publishers & candidate_publishers:
-        score += 2
-    hosts = {urlsplit(str(source.get("url") or "")).hostname
-             for source in packet.get("sources", []) if source.get("url")}
-    candidate_hosts = {urlsplit(str(source.get("url") or "")).hostname
-                       for source in candidate_packet.get("sources", []) if source.get("url")}
-    if (hosts - {None}) & (candidate_hosts - {None}):
-        score += 1
-    return score
+    """Expose the same eligibility rule used for the precomputed render tags."""
+    return continuations.score(continuations.subject(packet, draft),
+                               continuations.subject(candidate_packet, candidate_draft))
 
 
 def paginated_listing_path(base_path, page_number):
@@ -591,8 +521,10 @@ def homepage_head_meta(articles, path="/", page_title="Uusimmat uutiset", start_
         f'<meta name="twitter:description" content="{esc(description)}">'
     ) + image_meta
     organization = jsonld_script(news_media_organization_jsonld()) if path == "/" else ""
-    return (metas + jsonld_script(website_jsonld()) + organization
-            + jsonld_script(home_item_list_jsonld(articles, start_position)))
+    listing = home_item_list_jsonld(articles, start_position)
+    if path == OPPAAT_PATH:
+        listing["numberOfItems"] = len(articles)
+    return metas + jsonld_script(website_jsonld()) + organization + jsonld_script(listing)
 
 
 def atomic_write(path, value):
@@ -769,119 +701,37 @@ def related_story_html(job, draft, state_dir, output_dir, assets):
             f'{thumbnail}<span class="related-story__title">{esc(draft["title"])}</span></a></li>')
 
 
-def article_context_html(job, draft, articles, related_ids=()):
-    """Truthful section and recency routes, distinct from evidence-based related news."""
-    excluded = {job["id"], *related_ids}
-
-    def visible(candidate):
-        candidate_job, candidate_packet, candidate_draft, _review = candidate
-        status = candidate_packet.get("article_status")
-        return (candidate_job["id"] not in excluded and
-                not (isinstance(status, dict) and status.get("kind") == "withdrawn") and
-                candidate_draft.get("title"))
-
-    candidates = [candidate for candidate in articles if visible(candidate)]
-    desk_slug = category_page_slug(draft.get("category"))
-    same_desk = [candidate for candidate in candidates
-                 if category_page_slug(candidate[2].get("category")) == desk_slug][:3]
-    excluded.update(candidate[0]["id"] for candidate in same_desk)
-    newest = [candidate for candidate in candidates if candidate[0]["id"] not in excluded][:4]
-
-    def story_rows(values):
-        rows = []
-        for candidate_job, _packet, candidate_draft, _review in values:
-            href = "/" + article_path(candidate_job)
-            rows.append(
-                f'<li><a href="{href}"><span class="article-context__title">'
-                f'{esc(candidate_draft["title"])}</span>'
-                f'<span class="article-context__meta">{esc(category_display(candidate_draft.get("category")))}'
-                f'<span aria-hidden="true"> · </span>{time_html(candidate_job["created_at"])}</span></a></li>')
-        return "".join(rows)
-
+def article_context_html(job, draft, articles, *, service=None, now=None):
+    """Stable archive routes and at most one matching service, even on a lone story."""
     blocks = []
     if job.get("id") in GUIDES_JOB_IDS:
-        from .holiday_reference import PATH as holiday_path, archived
-        label = ("Syysloma 2026: maksuttoman tekemisen arkisto" if archived(ClockDateTime.now(timezone.utc))
+        archived = holiday_reference.archived(now or ClockDateTime.now(timezone.utc))
+        label = ("Syysloma 2026: maksuttoman tekemisen arkisto" if archived
                  else "Syysloma 2026: vertaile 12 maksutonta tekemistä")
         blocks.append(
             '<section class="article-context__block">'
             '<div class="article-context__head"><h2>Syysloman opas</h2></div>'
-            f'<ul><li><a href="{holiday_path}"><span class="article-context__title">{label}</span>'
+            f'<ul><li><a href="{holiday_reference.PATH}"><span class="article-context__title">{label}</span>'
             '<span class="article-context__meta">Helsinki, Espoo, Vantaa, Tampere, Turku, Kuopio ja Oulu · ajat, ikärajat ja ilmoittautuminen</span>'
             '</a></li></ul></section>')
-    if same_desk:
+    elif service and service.current:
+        blocks.append(
+            '<section class="article-context__block article-context__block--guides">'
+            '<div class="article-context__head"><h2>Aiheeseen liittyvä palvelu</h2></div>'
+            f'<ul><li><a href="{esc(service.path)}"><span class="article-context__title">{esc(service.name)}</span>'
+            f'<span class="article-context__meta">{esc(service.summary)}</span></a></li></ul></section>')
+    if articles:
+        category = draft.get("category")
+        desk = category_route(category)
+        desk_link = (f'<li><a href="{esc(desk)}">{esc(category_display(category))}</a></li>'
+                     if desk != LATEST_PATH else "")
         blocks.append(
             '<section class="article-context__block">'
             '<div class="article-context__head"><h2>Samasta osastosta</h2></div>'
-            f'<ul>{story_rows(same_desk)}</ul>'
-            f'<p class="article-context__more"><a href="{esc(category_route(draft.get("category")))}">'
-            f'Kaikki {esc(category_display(draft.get("category"))).lower()}-uutiset</a></p></section>')
-    if newest:
-        blocks.append(
-            '<section class="article-context__block">'
-            '<div class="article-context__head"><h2>Uusimmat</h2></div>'
-            f'<ul>{story_rows(newest)}</ul>'
-            f'<p class="article-context__more"><a href="{LATEST_PATH}">Koko uutisvirta</a></p></section>')
-    if blocks:
-        guides = timely_guide_links(ClockDateTime.now(timezone.utc))
-        if guides:
-            rows = "".join(
-                f'<li><a href="{href}"><span class="article-context__title">{esc(title)}</span>'
-                f'<span class="article-context__meta">{esc(meta)}</span></a></li>'
-                for href, title, meta in guides)
-            blocks.append(
-                '<section class="article-context__block article-context__block--guides">'
-                '<div class="article-context__head"><h2>Ajankohtaiset oppaat</h2></div>'
-                f'<ul>{rows}</ul></section>')
+            f'<ul>{desk_link}</ul><p class="article-context__more"><a href="{LATEST_PATH}">Tuoreimmat</a></p></section>')
     if not blocks:
         return ""
     return '<aside class="article-context" aria-label="Jatka lukemista">' + "".join(blocks) + '</aside>'
-
-
-# Dated answer guides, shown on article pages until the day after their event.
-# (last useful date, path, title, meta)
-TIMELY_GUIDES = (
-    ("2026-10-25", "/oppaat/kellojen-siirto-2026/", "Kellojen siirto syksy 2026: milloin kellot käännetään?",
-     "Su 25.10. klo 4 → 3, tunti taaksepäin"),
-    ("2026-10-31", "/oppaat/pyhainpaiva-halloween-2026/", "Pyhäinpäivä ja halloween 2026",
-     "Lauantai 31.10. – aukioloajat ja juhlinta"),
-    ("2026-10-31", "/oppaat/halloween-tapahtumat-2026/", "Halloween 2026 tapahtumat",
-     "Heureka, Puotila, Kangasala, Puijo"),
-    ("2026-11-01", "/oppaat/talvirenkaat-2026/", "Renkaanvaihto 2026: talvirenkaat",
-     "Talvirenkaat 1.11. alkaen, urasyvyys ja nastarenkaat"),
-    ("2026-11-08", "/oppaat/isanpaiva-2026/", "Isänpäivä 2026 Suomessa",
-     "Sunnuntai 8.11. – liputus ja lahjaideat"),
-    ("2026-11-08", "/oppaat/isanpaiva-tervehdykset-2026/", "Isänpäivän tervehdykset 2026",
-     "Valmiit viestit ja korttitekstit isälle"),
-    ("2026-12-03", "/oppaat/veronpalautus-2026/", "Veronpalautus 2026: maksupäivät",
-     "3.11. ja 3.12."),
-    ("2026-11-29", "/oppaat/adventti-2026/", "Adventti 2026", "1. adventti sunnuntaina 29.11."),
-    ("2026-12-22", "/oppaat/joulumarkkinat-2026/", "Joulumarkkinat 2026",
-     "Tuomaan Markkinat 27.11.–22.12."),
-    ("2026-12-06", "/oppaat/itsenaisyyspaiva-2026/", "Itsenäisyyspäivä 2026",
-     "Sunnuntai 6.12. – liputus, paraati, Alko"),
-    ("2026-12-04", "/oppaat/laskettelukausi-2026-2027/", "Laskettelukausi 2026–2027",
-     "Ruka ja Levi auki, Tahko 13.11., Ylläs 21.11."),
-    ("2026-12-21", "/oppaat/joulupaketit-2026/", "Joulupaketit 2026: viimeiset lähetyspäivät",
-     "Posti 16.–21.12., Matkahuolto 21.12., PostNord 22.12."),
-    ("2026-12-20", "/oppaat/kauneimmat-joululaulut-2026/", "Kauneimmat Joululaulut 2026",
-     "Vilkkain päivä su 13.12., loppiaiseen asti"),
-    ("2026-12-13", "/oppaat/lucian-paiva-2026/", "Lucian päivä 2026",
-     "Su 13.12.: kruunajaiset ja Lucia-kulkueet"),
-    ("2026-12-26", "/oppaat/joulu-2026/", "Joulu 2026: välipäivät ja uusivuosi",
-     "Jouluaatto torstaina 24.12."),
-    ("2027-01-01", "/oppaat/uudenvuoden-ilotulitukset-2026/", "Uudenvuoden ilotulitukset 2026",
-     "To 31.12.: ajat ja paikat kaupungeittain"),
-    ("2027-12-31", "/oppaat/kelan-maksupaivat-2026-2027/", "Kelan maksupäivät 2026–2027",
-     "Lapsilisä, asumistuki, eläke"),
-)
-
-
-def timely_guide_links(now, limit=4):
-    """Next upcoming dated guides, soonest first; past events drop out automatically."""
-    today = now.astimezone(ClockZoneInfo("Europe/Helsinki")).date().isoformat()
-    upcoming = sorted((g for g in TIMELY_GUIDES if g[0] >= today), key=lambda g: g[0])
-    return [(path, title, meta) for _end, path, title, meta in upcoming[:limit]]
 
 
 def image_rights_html(image):
@@ -1036,7 +886,7 @@ def clock_guide_html(now):
     if now.tzinfo is None or now.utcoffset() is None:
         raise ValueError('Aware current time required')
     day=now.astimezone(HELSINKI).date()
-    if not (ClockDateTime(2026,10,8).date() <= day < ClockDateTime(2026,10,26).date()):
+    if not (CalendarDate(2026,10,8) <= day < CalendarDate(2026,10,26)):
         return ''
     return (
         '<section class="portal-list-page" aria-labelledby="oppaat-kellojen-siirto-title">'
@@ -1259,7 +1109,16 @@ def homepage_topic_strip(items, exclude_ids=None):
             f'<div class="portal-topic-strip__grid">{"".join(cards)}</div></section>')
 
 
-def listing_page_html(page_items, page_number, page_count, archive_items=None, snapshot=None):
+def guide_rail_html(current):
+    links = "".join(f'<li><a href="{esc(item.path)}">{esc(item.name)}</a></li>' for item in current[:8])
+    heading = "Ajankohtaiset oppaat" if links else "Oppaat"
+    listing = f"<ol>{links}</ol>" if links else ""
+    return ('<section class="portal-most-read portal-guides-rail" aria-labelledby="front-guides-title">'
+            f'<h2 id="front-guides-title">{heading}</h2>{listing}'
+            '<a class="portal-guides-rail__all" href="/oppaat/">Kaikki oppaat</a></section>')
+
+
+def listing_page_html(page_items, page_number, page_count, archive_items=None, snapshot=None, current=()):
     """Rendered listing for one page in the portal theme.
 
     Page 1 is the homepage: one promoted lead, the first eight remaining stories
@@ -1270,7 +1129,8 @@ def listing_page_html(page_items, page_number, page_count, archive_items=None, s
     The homepage also carries the branch's bounded, archive-backed topic strip.
     """
     if not page_items:
-        return '<p class="empty">Ei vielä tarkastettuja uutisluonnoksia.</p>'
+        return ('<p class="empty">Ei vielä tarkastettuja uutisluonnoksia.</p>'
+                + (guide_rail_html(current) if page_number == 1 else ""))
     is_homepage = page_number == 1
 
     def row_category(draft):
@@ -1349,17 +1209,7 @@ def listing_page_html(page_items, page_number, page_count, archive_items=None, s
             '</div>'
             '<p id="rss-copy-feedback" class="portal-rss-feedback" role="status" aria-live="polite"></p>'
             '</section>'
-            + '<section class="portal-most-read portal-guides-rail" aria-labelledby="front-guides-title">'
-            '<h2 id="front-guides-title">Ajankohtaiset oppaat</h2><ol>'
-            '<li><a href="/oppaat/influenssarokotus-2026/">Influenssarokotus 2026</a></li>'
-            '<li><a href="/oppaat/koronarokotus-2026/">Koronarokotus 2026</a></li>'
-            '<li><a href="/oppaat/kellojen-siirto-2026/">Kellojen siirto 2026</a></li>'
-            '<li><a href="/oppaat/halloween-tapahtumat-2026/">Halloween-tapahtumat 2026</a></li>'
-            '<li><a href="/oppaat/isanpaiva-2026/">Isänpäivä 2026</a></li>'
-            '<li><a href="/oppaat/pikkujoulut-2026/">Pikkujoulut 2026</a></li>'
-            '<li><a href="/oppaat/talvirenkaat-2026/">Talvirenkaat 2026</a></li>'
-            '<li><a href="/syysloma-2026/">Syysloma 2026</a></li>'
-            '</ol><a class="portal-guides-rail__all" href="/oppaat/">Kaikki oppaat</a></section>'
+            + guide_rail_html(current)
             + frontpage.markets(snapshot) + '</aside>')
     grid_label = ' aria-labelledby="front-lead-title"' if lead_html else ""
     grid_class = "portal-front-grid"
@@ -1546,9 +1396,9 @@ def page(title, body, canonical_path=None, head_meta="", readability_present=Tru
                  + '</ul></div></div>')
     if public:
         search_form_extra = ' data-first-party-action="/haku/"'
-        search_label = "Hae julkaistuista uutisista"
-        search_placeholder = "Hae uutisista"
-        search_submit_label = "Hae uutisia"
+        search_label = "Hae julkaistuista uutisista, oppaista ja palveluista"
+        search_placeholder = "Hae sivustolta"
+        search_submit_label = "Hae sivustolta"
         search_script = f'<script src="{asset_url(assets, "search.js")}" defer></script>'
     else:
         search_form_extra = ""
@@ -1569,7 +1419,7 @@ def page(title, body, canonical_path=None, head_meta="", readability_present=Tru
 <a class="portal-logo" href="/" aria-label="Uutistenlukija etusivulle">{brand_images("portal-logo__image", "eager")}</a>
 <div id="header-search" class="portal-search portal-search--wide site-search site-search--collapsed">
 <button id="header-search-toggle" class="portal-icon-button search-toggle-btn" type="button" aria-label="Avaa haku" aria-expanded="false" aria-controls="header-search-form"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4.2-4.2"/></svg><span class="visually-hidden">Haku</span></button>
-<form id="header-search-form" class="site-search__form" action="{esc(SEARCH_ACTION)}" method="get" role="search" aria-label="Etsi uutisia"{search_form_extra}>
+<form id="header-search-form" class="site-search__form" action="{esc(SEARCH_ACTION)}" method="get" role="search" aria-label="Hae sivustolta"{search_form_extra}>
 <label class="site-search__label" for="header-search-input">{esc(search_label)}</label>
 <input id="header-search-input" class="site-search__input" type="search" name="q" placeholder="{esc(search_placeholder)}" autocomplete="off" maxlength="200">
 <input type="hidden" name="sitesearch" value="{esc(SEARCH_SITE)}">
@@ -1645,28 +1495,30 @@ def search_form_html():
             '<p id="missing-search-note" class="search-note visually-hidden">Haku avautuu Googlen omalla sivulla.</p></form>')
 
 
-def search_page_body():
-    """Small public search surface whose form remains useful without JavaScript."""
+def search_page_body(catalogue=()):
+    """The HTML, independent of the fetched index, authorizes exact service paths."""
+    allowed_paths = " ".join(catalogue)
     return (f'<section class="portal-list-page search-page" aria-labelledby="search-title">'
             '<header class="portal-list-header"><p class="portal-list-header__eyebrow">Haku</p>'
-            '<div class="portal-list-header__title"><h1 id="search-title">Hae uutisia</h1></div>'
+            '<div class="portal-list-header__title"><h1 id="search-title">Hae uutisia, oppaita ja palveluita</h1></div>'
             '</header>'
             f'<form id="search-page-form" class="search search-box" action="{esc(SEARCH_ACTION)}" '
-            'method="get" role="search" aria-label="Hae julkaistuista uutisista" '
+            'method="get" role="search" aria-label="Hae sivustolta" '
             'data-first-party-action="/haku/">'
             '<label for="search-input">Hakusanat</label><div class="search-box__controls">'
             '<input id="search-input" type="search" name="q" autocomplete="off" maxlength="200" '
-            'placeholder="Hae uutisista">'
+            'placeholder="Hae sivustolta">'
             f'<input type="hidden" name="sitesearch" value="{esc(SEARCH_SITE)}">'
             '<button class="search-box__submit" type="submit">Hae</button></div>'
             '</form>'
             '<p id="search-count" class="search-count" role="status" aria-live="polite">'
-            'Kirjoita hakusana.</p><ol id="search-results" class="search-results"></ol></section>')
+            'Kirjoita hakusana.</p><ol id="search-results" class="search-results" '
+            f'data-service-paths="{esc(allowed_paths)}"></ol></section>')
 
 
-def search_index_json(listing_items):
-    """Project exactly the already eligible public listing into the client index."""
-    rows = []
+def search_index_json(listing_items, catalogue=None):
+    """Keep services within the client cap. Articles retain their four-field schema."""
+    rows = [entry.search_row() for entry in (catalogue or {}).values()]
     for job, draft, link, *_rest in listing_items:
         published, _visible = semantic_datetime(job["created_at"])
         rows.append({
@@ -1678,14 +1530,14 @@ def search_index_json(listing_items):
     return json.dumps(rows, ensure_ascii=False, separators=(",", ":")) + "\n"
 
 
-def render_search_surface(output_dir, listing_items, snapshot=None):
-    """Write the noindex search page and the exact eligible-listing projection."""
+def render_search_surface(output_dir, listing_items, snapshot=None, catalogue=None):
+    """Write the noindex page and the matching article and service projection."""
     output_dir = Path(output_dir)
     atomic_write(output_dir / "haku/index.html",
-                 page("Hae uutisia", search_page_body(), SEARCH_PATH,
+                 page("Hae sivustolta", search_page_body(catalogue or ()), SEARCH_PATH,
                       canonical=False, snapshot=snapshot))
     atomic_write(output_dir / SEARCH_INDEX_PATH.lstrip("/"),
-                 search_index_json(listing_items))
+                 search_index_json(listing_items, catalogue))
 
 
 def missing_page(archive_path="/"):
@@ -1748,6 +1600,46 @@ def render_paginated_archive(output_dir, base_path, items, heading, page_title, 
             snapshot=snapshot, active_section=active_section,
         ))
     return page_count
+
+
+def build_train_page(output_dir, state_dir, public, snapshot, links):
+    """Use the date of the rendered Dataset, never the fetch clock or a second state read."""
+    data_day = None
+
+    def with_reports(title, body, *args, **kwargs):
+        nonlocal data_day
+        meta = kwargs.get("head_meta", "")
+        match = re.search(r'"temporalCoverage"\s*:\s*"(\d{4}-\d{2}-\d{2})"', meta)
+        if match:
+            data_day = CalendarDate.fromisoformat(match[1])
+        if links:
+            rows = "".join(f'<li><a href="{esc(path)}">{esc(name)}</a></li>' for path, name in links)
+            body += ('<nav class="empty-recovery" aria-label="Junaliikenteen uutiset">'
+                     f'<h2>Lue myös</h2><ul>{rows}</ul></nav>')
+        return page(title, body, *args, **kwargs)
+
+    built = junavahti.build(output_dir, state_dir, with_reports, public, snapshot)
+    if built and (output_dir / junavahti.PATH.strip("/") / "index.html").is_file():
+        if isinstance(built, str) and built != (data_day.isoformat() if data_day else None):
+            raise ValueError("Junavahti data day differs from its public Dataset")
+        return data_day
+    return None
+
+
+def guide_directory_html(catalogue, note):
+    """The count covers standalone destinations only. Archive stories are a separate feed."""
+    body = ('<div class="portal-list-page"><header class="portal-list-header"><h1>Oppaat</h1>'
+            f'<p>{esc(note)}</p><p class="archive-count">Oppaita ja palveluita yhteensä {len(catalogue)}</p>'
+            '</header>')
+    for current, label in ((True, "Ajankohtaiset oppaat ja palvelut"), (False, "Muut oppaat ja arkisto")):
+        rows = []
+        for item in catalogue.values():
+            if item.current == current:
+                rows.append(f'<li><a href="{esc(item.path)}">{esc(item.name)}</a></li>')
+        if rows:
+            body += (f'<nav class="empty-recovery" aria-label="{label}"><h2>{label}</h2>'
+                     f'<ul>{"".join(rows)}</ul></nav>')
+    return body + "</div>"
 
 
 def render_site(store, output_dir, state_dir=None, public=False, include_ids=None, verify_policy_ids=None, snapshot=None):
@@ -1829,12 +1721,26 @@ def render_site(store, output_dir, state_dir=None, public=False, include_ids=Non
     # "Lue myös": evidence-based links only. A quota never creates unrelated filler.
     related_for = {}
     duplicate_ids = duplicate_story_ids(articles)
+    eligible = []
+    for row in articles:
+        status = row[1].get("article_status")
+        if row[0]["id"] not in duplicate_ids and not (isinstance(status, dict) and status.get("kind") == "withdrawn"):
+            eligible.append(row)
+    subjects = {job["id"]: continuations.subject(packet, draft)
+                for job, packet, draft, _review in articles}
+    guide_now = ClockDateTime.now(timezone.utc)
+    guides = utility_guides.guides(guide_now)
+    events = {guide["path"]: utility_guides.guide_events(guide) for guide in guides}
+    reports = continuations.recent_reports(eligible, subjects, guide_now, article_path)
+    train_day = build_train_page(output_dir, state_dir, public, snapshot, continuations.report_links(reports, "rail"))
+    catalogue = services.catalogue(guide_now, guides, events, train_day)
+    current = services.current(catalogue)
     for job, packet, draft, _review in articles:
         scored = []
-        for position, (candidate_job, candidate_packet, candidate_draft, _candidate_review) in enumerate(articles):
-            if candidate_job["id"] == job["id"] or candidate_job["id"] in duplicate_ids:
+        for position, (candidate_job, _, candidate_draft, _) in enumerate(eligible):
+            if candidate_job["id"] == job["id"]:
                 continue
-            score = related_story_score(packet, draft, candidate_packet, candidate_draft)
+            score = continuations.score(subjects[job["id"]], subjects[candidate_job["id"]])
             if score >= 4:
                 scored.append((score, position, candidate_job, candidate_draft))
         scored.sort(key=lambda item: (-item[0], item[1]))
@@ -1863,7 +1769,6 @@ def render_site(store, output_dir, state_dir=None, public=False, include_ids=Non
         image_note = "" if image else '<p class="image-note">Ei kuvaa: tekstiversion yksityinen esikatselu.</p>'
         image_rights = image_rights_html(image)
         picks = reviewed_related_picks(job, related_for[job["id"]])
-        related_ids = {related_job["id"] for related_job, _related_draft in picks}
         related_html = ""
         if picks:
             related_items = "".join(related_story_html(j, d, state_dir, output_dir, assets) for j, d in picks)
@@ -1880,7 +1785,8 @@ def render_site(store, output_dir, state_dir=None, public=False, include_ids=Non
         source_count = len(packet["sources"])
         source_label = "1 uutislähde" if source_count == 1 else f"{source_count} uutislähdettä"
         actions = article_actions_html(link, draft["category"], public, draft["title"])
-        context = article_context_html(job, draft, articles, related_ids | duplicate_ids)
+        service = continuations.match_service(subjects[job["id"]], current)
+        context = article_context_html(job, draft, articles, service=service, now=guide_now)
         reading = (f'{figure}{image_note}<div class="content">{paragraphs}</div>'
                    f'{earnings_baseline_html(packet)}')
         afterword = (f'<div class="article-afterword"><div class="article-evidence">'
@@ -1947,7 +1853,7 @@ def render_site(store, output_dir, state_dir=None, public=False, include_ids=Non
         page_title = "Uusimmat uutiset" if page_number == 1 else f"Uusimmat uutiset – sivu {page_number}"
         listing = listing_page_html(
             page_items, page_number, page_count,
-            archive_items=listing_items if page_number == 1 else None, snapshot=snapshot)
+            archive_items=listing_items if page_number == 1 else None, snapshot=snapshot, current=current)
         intro_class = "intro homepage-intro visually-hidden" if page_number == 1 else "intro"
         body = f'''<section class="{intro_class}"><h1>{esc(page_title)}</h1></section>
 {listing}'''
@@ -1982,11 +1888,14 @@ def render_site(store, output_dir, state_dir=None, public=False, include_ids=Non
         active_section=LATEST_PATH, recovery_html=recovery_links_html(),
     )
     guides_title = "Oppaat"
-    guides_items = guides_listing_items(listing_items)
-    guides_note = guides_description(guides_items)
-    guides_body = category_page_body("Oppaat", guides_note,
-                                     guides_items, "Oppaita ei ole vielä julkaistu.",
-                                     recovery_html=recovery_links_html())
+    guides_note = "Tapahtumat, arjen ohjeet ja tietopalvelut paikkakunnittain ja aiheittain."
+    guides_items = [(None, {"title": item.name}, item.path) for item in catalogue.values()]
+    directory = guide_directory_html(catalogue, guides_note)
+    archive = guides_listing_items(listing_items)
+    guides_body = '<div class="portal-list-page"><h2>Syysloma 2026 – arkisto</h2>'
+    if archive:
+        guides_body += listing_feed_html(archive, "")
+    guides_body += '</div>'
     guides_body += (
         '<section class="portal-list-page" aria-labelledby="oppaat-lisaa-title">'
         '<header class="portal-list-header">'
@@ -2068,30 +1977,21 @@ def render_site(store, output_dir, state_dir=None, public=False, include_ids=Non
         'rel="noopener noreferrer">Kokeile näkyvyyttä havaintotestissä</a></p>'
         '</header></section>'
     )
-    guides_body += clock_guide_html(ClockDateTime.now(timezone.utc))
+    guides_body += clock_guide_html(guide_now)
     # Derive contents from rendered section IDs: retired guidance has no stale link.
     guides_body += '<section class="portal-list-page" aria-labelledby="oppaat-sahkokatko-title"><header class="portal-list-header"><p class="portal-list-header__eyebrow">Varautuminen</p><div class="portal-list-header__title"><h2 id="oppaat-sahkokatko-title">Sähkökatko: katkaise virta laitteista ja tarkista paikalliset ohjeet</h2></div><p>72 tuntia -ohje neuvoo sammuttamaan sähkölaitteet katkon alettua. Veden ja wc:n käytössä seuraa oman vesihuoltolaitoksesi ohjeita. Tarkista toimintaohjeet alkuperäiseltä sivulta.</p><p class="empty-recovery"><a href="https://72tuntia.fi/sahkokatko/" rel="noopener noreferrer">72 tuntia: toiminta sähkökatkossa</a></p></header></section>'
     guides_body += '<section class="portal-list-page" aria-labelledby="oppaat-palovaroitin-title">\n  <header class="portal-list-header">\n    <p class="portal-list-header__eyebrow">Kodin turvallisuus</p>\n    <div class="portal-list-header__title"><h2 id="oppaat-palovaroitin-title">Palovaroittimen testinappi ei mittaa savuherkkyyttä</h2></div>\n    <p>Tarkista palovaroittimen valmistajan ilmoittama uusimisajankohta. Tukesin mukaan tieto löytyy yleensä laitteen pohjasta. Testinappi tarkistaa pariston ja hälytysäänen toiminnan, mutta ei sitä, havaitseeko varoitin savua.</p>\n    <p class="empty-recovery"><a href="https://tukes.fi/tuotteet-ja-palvelut/pelastustoimen-laitteet/palovaroittimet" rel="noopener noreferrer">Tukesin ohje palovaroittimista</a></p>\n  </header>\n</section>\n'
     guides_body += '<section class="portal-list-page" aria-labelledby="oppaat-ajokeli-title"><header class="portal-list-header"><p class="portal-list-header__eyebrow">Liikenne</p><div class="portal-list-header__title"><h2 id="oppaat-ajokeli-title">Tarkista ajokeli ennen matkaa</h2></div><p>Fintrafficin Liikennetilanne-palvelussa voit tarkistaa ajokelin ja tiesääasemien tiedot. Valitse kartalta oman reittisi alue ja tarkista, mille ajankohdalle tieto on annettu. Palvelussa voi olla myös alueita, joista kelitietoa ei ole saatavilla.</p><p class="empty-recovery"><a href="https://liikennetilanne.fintraffic.fi/tie/saa_ja_keliolosuhteet/" rel="noopener noreferrer">Tarkista ajokeli Fintrafficin palvelussa</a></p></header></section>'
     guides_body += '<section class="portal-list-page" aria-labelledby="oppaat-saavaroitukset-title"><header class="portal-list-header"><p class="portal-list-header__eyebrow">Sää</p><div class="portal-list-header__title"><h2 id="oppaat-saavaroitukset-title">Tarkista säävaroituksen alue ja voimassaoloaika</h2></div><p>Valitse Ilmatieteen laitoksen varoituskartasta päivä, jota haluat tarkastella. Avaa kartan alapuolelta oman alueesi tekstilaatikko ja tarkista varoituksen voimassaoloaika sekä vaikutuskuvaus. Pelkkä kartan väri ei kerro kaikkia varoituksen tietoja.</p><p class="empty-recovery"><a href="https://www.ilmatieteenlaitos.fi/varoitukset" rel="noopener noreferrer">Ilmatieteen laitoksen ajantasaiset säävaroitukset</a></p><p class="empty-recovery"><a href="https://www.ilmatieteenlaitos.fi/tietoa-varoituksista" rel="noopener noreferrer">Näin luet varoituskarttaa</a></p></header></section>'
-    from . import utility_guides, holiday_reference, junavahti
-    guide_now = ClockDateTime.now(timezone.utc)
-    guides_body += utility_guides.discovery_html(guide_now)
-    guides_body += holiday_reference.discovery_html(guide_now)
-    train_day = junavahti.build(output_dir, state_dir, page, public, snapshot)
-    if train_day:
-        guides_body += ('<nav class="empty-recovery" aria-label="Junaliikenteen tiedot">'
-                        '<h2>Junaliikenne</h2><ul><li><a href="/junavahti/">'
-                        f'{junavahti.title(train_day)}</a></li></ul></nav>')
     atomic_write(output_dir / holiday_reference.PATH.strip('/') / 'index.html',
                  holiday_reference.render(guide_now, page, public, snapshot))
-    for guide in utility_guides.guides(guide_now):
+    for guide in guides:
+        guide = {**guide, "related": services.guide_links(guide, catalogue, reports)}
         atomic_write(output_dir / guide['path'].strip('/') / 'index.html',
-                     utility_guides.render_guide(guide, page, public, snapshot))
+                     utility_guides.render_guide(guide, page, public, snapshot, events=events[guide["path"]]))
         for filename, contents in guide.get('downloads', {}).items():
             atomic_write(output_dir / guide['path'].strip('/') / filename, contents)
-    contents = guides_contents_html(guides_body)
-    guides_body = guides_body.replace('</header>', contents + '</header>', 1)
+    guides_body = directory + guides_contents_html(guides_body) + guides_body
     guides_meta = (homepage_head_meta(
         guides_items, path=OPPAAT_PATH, page_title=guides_title,
         description=guides_note,
@@ -2116,10 +2016,10 @@ def render_site(store, output_dir, state_dir=None, public=False, include_ids=Non
                       EARNINGS_METHOD_PATH if public else None, snapshot=snapshot,
                       active_section="/categories/talous/"))
     if public:
-        # This noindex page and its bounded four-field index are deliberately absent
+        # This noindex page and its bounded index are deliberately absent
         # from the sitemap and RSS. `listing_items` already excludes withdrawn and
         # conservatively detected duplicate records.
-        render_search_surface(output_dir, listing_items, snapshot=snapshot)
+        render_search_surface(output_dir, listing_items, snapshot=snapshot, catalogue=catalogue)
 
     # Shell assets. The imported theme and everything it loads relatively is copied
     # byte-for-byte into the current assets namespace, so the CSS keeps resolving its

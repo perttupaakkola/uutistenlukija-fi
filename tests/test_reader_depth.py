@@ -57,16 +57,16 @@ class ReaderDepthContracts(unittest.TestCase):
                      for index in range(2, 9)]
         candidates = [(item[0], {}, item[1], {})
                       for item in [current, related, *remaining]]
-        text = site.article_context_html(
-            current[0], current[1], candidates, related_ids={related[0]["id"]},
-        )
+        text = site.article_context_html(current[0], current[1], candidates)
         self.assertIn("Samasta osastosta", text)
-        self.assertIn("Uusimmat", text)
+        self.assertIn('href="/tuoreimmat/">Tuoreimmat</a>', text)
+        self.assertIn('href="/categories/talous/">Talous</a>', text)
         self.assertNotIn(related[1]["title"], text)
         self.assertNotIn(current[1]["title"], text)
-        self.assertEqual(text.count('<li><a href="/uutiset/'), 7)
-        self.assertEqual(text.count('</ul><p class="article-context__more"><a '), 2)
-        self.assertLess(text.index('Samasta osastosta'), text.index('Uusimmat'))
+        self.assertNotIn('href="/uutiset/', text)
+        self.assertEqual(text.count('</ul><p class="article-context__more"><a '), 1)
+        self.assertLess(text.index('Samasta osastosta'), text.index('Tuoreimmat'))
+        self.assertEqual(text, site.article_context_html(current[0], current[1], candidates[1:]))
 
     def test_public_shell_and_article_exclude_removed_saved_story_controls(self):
         shell = site.page("Etusivu", "<p>Uutiset</p>", "/")

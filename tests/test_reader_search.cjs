@@ -74,6 +74,7 @@ async function run(search, payload, options) {
   const pageForm = form("search-page-form", "search-input");
   const count = register("p", "search-count");
   const list = register("ol", "search-results");
+  if (options.servicePaths) list.setAttribute("data-service-paths", options.servicePaths);
   const document = {
     querySelectorAll(selector) {
       return selector === "form[data-first-party-action]" ? [headerForm, pageForm] : [];
@@ -162,6 +163,47 @@ async function run(search, payload, options) {
   assert.strictEqual(failed.count.textContent, "Haku ei ole juuri nyt käytettävissä.");
   assert.strictEqual(descendants(failed.list, "a").length, 0);
   assert.strictEqual(descendants(empty.list, "a").length, 0);
+
+  const service = { path: "/oppaat/joulu-2026/", title: "Joulu 2026", summary: "Aukioloajat.",
+                    current: true, places: ["Helsinki"] };
+  const hostile = [
+    { ...service, path: "/oppaat/unlisted/" }, { ...service, path: "/junavahti/" },
+    { ...service, path: "/oppaat/../debug/" }, { ...service, path: "//evil.invalid/path/" },
+    { ...service, path: "/oppaat/joulu-2026/?q=x" }, { ...service, path: "/oppaat/joulu-2026/#x" },
+    { ...service, places: [42] }, { ...service, places: Array(401).fill("a") },
+    { ...service, current: 1 }, { ...service, path: "/uutiset/joulu/" },
+    { ...service, published }, { ...service, private: "private" },
+    { path: service.path, published, title: service.title, summary: "" },
+  ];
+  const safe = await run("?q=joulu", [...hostile, service], { servicePaths: service.path });
+  assert.deepStrictEqual(descendants(safe.list, "a").map(a => a.getAttribute("href")), [service.path]);
+  assert.strictEqual(descendants(safe.list, "time").length, 0);
+  assert(!textTree(safe.list).includes("Julkaistu"));
+  const closed = await run("?q=joulu", [service]);
+  assert.strictEqual(closed.count.textContent, "Ei tuloksia.");
+  const archive = { ...service, path: "/oppaat/joulu-2025/", title: "Joulu", current: false };
+  const ranked = await run("?q=joulu", [archive, service], { servicePaths: archive.path + " " + service.path });
+  assert.deepStrictEqual(descendants(ranked.list, "a").map(a => a.getAttribute("href")), [service.path, archive.path]);
+
+  // The Python integration test supplies real generated page and index bytes.
+  if (process.argv[3]) {
+    const root = process.argv[3];
+    const rows = JSON.parse(fs.readFileSync(root + "/assets/search-index.json", "utf8"));
+    const html = fs.readFileSync(root + "/haku/index.html", "utf8");
+    const paths = html.match(/data-service-paths="([^"]+)"/)[1];
+    for (const [query, expected] of [
+      ["Junavahti", "/junavahti/"], ["kunnallisvero", "/oppaat/kunnallisvero-2027/"],
+      ["joulu", "/oppaat/joulu-2026/"], ["Vihti", "/oppaat/uudenvuoden-ilotulitukset-2026/"],
+      ["Vihti ilotulitukset", "/oppaat/uudenvuoden-ilotulitukset-2026/"],
+      ["Koski Tl kunnallisvero", "/oppaat/kunnallisvero-2027/"],
+      ["Raasepori Lucia", "/oppaat/lucian-paiva-2026/"],
+      ["Helsinki aukioloajat", "/oppaat/joulu-2026/"],
+    ]) {
+      const result = await run("?q=" + encodeURIComponent(query), rows, { servicePaths: paths });
+      assert.strictEqual(descendants(result.list, "a")[0].getAttribute("href"), expected, query);
+      assert.strictEqual(result.fetchCalls.length, 1);
+    }
+  }
 
   process.stdout.write("PASS: empty, Enter/Back navigation, safe Finnish multiword, malformed index, no-hit, cap and fallback cases\n");
 })().catch((error) => {

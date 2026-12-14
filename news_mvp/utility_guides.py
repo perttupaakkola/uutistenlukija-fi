@@ -761,9 +761,10 @@ def _item_list(g, events):
             'name': g['title'], 'numberOfItems': len(elements), 'itemListElement': elements}
 
 
-def render_guide(g, page, public, snapshot=None):
+def render_guide(g, page, public, snapshot=None, *, events=None):
     e = html.escape
-    events = guide_events(g)
+    if events is None:
+        events = guide_events(g)
     event_html = _event_guide_html(g, events)
     editorial_sections = ''.join(
         f'<section><h2>{e(title)}</h2>{text}</section>'

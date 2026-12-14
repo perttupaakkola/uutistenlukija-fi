@@ -5,7 +5,7 @@
   --portal-ink: #071329;
   --portal-text: #111827;
   --portal-muted: #647084;
-  --portal-soft: #f6f8fb;
+  --portal-soft: #fff;
   --portal-line: #d8dee8;
   --portal-line-dark: #aeb8c7;
   --portal-blue: #082867;
@@ -196,7 +196,7 @@ main.container { padding-top: 0; padding-bottom: 48px; }
   position: relative;
   overflow: hidden;
   border-radius: 8px;
-  background: #071329;
+  background: #fff;
 }
 .portal-lead__image, .portal-lead__image .article-image-link, .portal-lead__image picture, .portal-lead__image img {
   position: absolute;
@@ -263,7 +263,7 @@ main.container { padding-top: 0; padding-bottom: 48px; }
   border-radius: 8px;
   background: #fff;
 }
-.portal-newsletter { display: flex; flex-direction: column; justify-content: center; padding: 22px; background: linear-gradient(135deg, #eef5ff, #fff); text-align: center; }
+.portal-newsletter { display: flex; flex-direction: column; justify-content: center; padding: 22px; text-align: center; }
 .portal-newsletter__icon { width: 58px; height: 58px; border-radius: 50%; margin: 0 auto 12px; display: grid; place-items: center; background: #d9e7ff; color: var(--portal-blue); font-size: 26px; }
 .portal-newsletter h2 { margin: 0 0 8px; font-size: 22px; line-height: 1.1; color: #0b1324; }
 .portal-newsletter p { margin: 0 0 18px; color: #4b5566; font-size: 14px; line-height: 1.45; }

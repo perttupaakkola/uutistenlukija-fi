@@ -1,0 +1,187 @@
+"""One ordered catalogue per build. Promotion windows are Helsinki time, end exclusive."""
+from dataclasses import dataclass
+from datetime import date, datetime, timedelta
+from zoneinfo import ZoneInfo
+
+from . import continuations, holiday_reference, junavahti, kunnallisvero, utility_guides
+
+HELSINKI = ZoneInfo("Europe/Helsinki")
+
+
+@dataclass(frozen=True)
+class Window:
+    topic: str
+    name: str
+    summary: str
+    start: str
+    end: str
+    priority: int
+    lead_from: str = ""
+    places: tuple[str, ...] = ()
+
+    def includes(self, local):
+        return (datetime.fromisoformat(self.start).replace(tzinfo=HELSINKI) <= local
+                < datetime.fromisoformat(self.end).replace(tzinfo=HELSINKI))
+
+    def rank(self, local):
+        return 0 if self.lead_from and local.date().isoformat() >= self.lead_from else self.priority
+
+
+# These are discovery windows, never publication dates or a claim that a venue
+# is open. The guide itself carries the exceptions, sessions and sources.
+WINDOWS = {
+    "/oppaat/joulumarkkinat-2026/": Window(
+        "markets", "Joulumarkkinat 2026", "Joulutorit ja myyjäiset paikkakunnittain.",
+        "2026-11-01", "2027-01-11", 10),  # Vallila through 10 January
+    "/oppaat/lucian-paiva-2026/": Window(
+        "lucia", "Lucian päivän tapahtumat 2026", "Lucia-tilaisuuksien paikat ja päivät kunnittain.",
+        "2026-12-01", "2026-12-23", 20),  # Raasepori, 22 December
+    "/oppaat/joulu-2026/": Window(
+        "hours", "Joulu 2026 ja kauppojen aukioloajat", "Kauppakeskusten ja myymälöiden poikkeusajat 24.–26.12.",
+        "2026-12-01", "2026-12-27", 30, lead_from="2026-12-23",
+        places=("Espoo", "Helsinki", "Hämeenlinna", "Joensuu", "Jyväskylä", "Kempele", "Kerava",
+                "Kokkola", "Kouvola", "Kuopio", "Lahti", "Lappeenranta", "Lempäälä", "Oulu", "Pori",
+                "Porvoo", "Raisio", "Rovaniemi", "Salo", "Tampere", "Turku", "Vaasa", "Vantaa")),
+    "/oppaat/uudenvuoden-ilotulitukset-2026/": Window(
+        "new-year", "Uudenvuoden ilotulitukset 2026", "Uusivuosi 31.12.2026–1.1.2027. Kaupunkien ohjelma ja paikat.",
+        "2026-12-07", "2027-01-01T01:00", 40, lead_from="2026-12-27"),  # Joensuu light installation
+    "/oppaat/kunnallisvero-2027/": Window(
+        "municipal-tax", "Kunnallisvero 2027", "Kuntien tuloveroprosentit, muutokset ja ladattava taulukko.",
+        "2026-12-09", "2028-01-01", 50),
+    "/oppaat/joulupaketit-2026/": Window(
+        "parcels", "Joulupaketit 2026", "Viimeiset lähetyspäivät kuljetusyhtiöittäin.",
+        "2026-12-01", "2026-12-23", 70),
+    "/oppaat/kauneimmat-joululaulut-2026/": Window(
+        "carols", "Kauneimmat Joululaulut 2026", "Tilaisuudet paikkakunnittain.",
+        "2026-11-20", "2027-01-07", 80),
+    "/oppaat/kelan-maksupaivat-2026-2027/": Window(
+        "payments", "Kelan maksupäivät 2026–2027", "Lapsilisä, asumistuki ja eläkkeet kuukausittain.",
+        "2026-10-16", "2028-01-01", 90),
+    "/oppaat/pyhapaivat-2027/": Window(
+        "holidays", "Arkipyhät 2027", "Pyhäpäivät ja pitkät viikonloput.",
+        "2026-12-01", "2028-01-01", 100),
+    "/oppaat/koulujen-loma-ajat-2026-2027/": Window(
+        "school-break", "Hiihtoloma 2027", "Koulujen lomaviikot kaupungeittain.",
+        "2027-01-01", "2027-03-13", 110,
+        places=("Helsinki", "Espoo", "Vantaa", "Turku", "Pori", "Tampere", "Jyväskylä", "Lahti",
+                "Hämeenlinna", "Lappeenranta", "Kouvola", "Kotka", "Mikkeli", "Vaasa", "Seinäjoki",
+                "Kokkola", "Oulu", "Kuopio", "Joensuu", "Kajaani", "Rovaniemi")),
+    "/oppaat/talvirenkaat-2026/": Window(
+        "tyres", "Talvirenkaat 2026–2027", "Renkaanvaihto ja urasyvyys.",
+        "2026-10-15", "2027-04-01", 120),
+    "/oppaat/elakkeet-2027/": Window(
+        "pensions", "Eläkkeet 2027", "Takuueläke, kansaneläke ja työeläke.",
+        "2026-12-01", "2028-01-01", 130),
+    "/oppaat/paasiainen-2027/": Window(
+        "easter", "Pääsiäinen 2027", "Pitkäperjantai ja pääsiäispyhät.",
+        "2027-02-01", "2027-03-30", 140),
+    "/oppaat/eduskuntavaalit-2027/": Window(
+        "elections", "Eduskuntavaalit 2027", "Vaalipäivä ja ennakkoäänestys.",
+        "2027-01-01", "2027-04-19", 150),
+    "/oppaat/kellojen-siirto-2026/": Window(
+        "clock", "Kellojen siirto syksyllä 2026", "Talviaikaan siirtyminen 25.10.",
+        "2026-10-08", "2026-10-26", 10),
+    "/oppaat/halloween-tapahtumat-2026/": Window(
+        "halloween", "Halloween-tapahtumat 2026", "Tapahtumien päivät ja paikat.",
+        "2026-10-15", "2026-11-02", 20),
+    "/oppaat/isanpaiva-2026/": Window(
+        "fathers-day", "Isänpäivä 2026", "Tapahtumat ja brunssit.",
+        "2026-10-25", "2026-11-09", 30),
+    holiday_reference.PATH: Window(
+        "autumn-break", "Syysloma 2026", "Maksutonta tekemistä lapsille ja perheille.",
+        "2026-10-09", holiday_reference.EXPIRES.replace(tzinfo=None).isoformat(), 40),
+}
+
+
+@dataclass(frozen=True)
+class Service:
+    path: str
+    name: str
+    summary: str
+    updated: str
+    window: Window | None
+    places: tuple[str, ...]
+    current: bool
+    evidence: str
+
+    @property
+    def topic(self):
+        return self.window.topic if self.window else None
+
+    def search_row(self):
+        # No guide body, source material, downloads or artificial published time.
+        return {"path": self.path, "title": self.name, "summary": self.summary,
+                "current": self.current, "places": self.places}
+
+
+def _guide_entry(guide, local, events):
+    path = guide["path"]
+    window = WINDOWS.get(path)
+    current = bool(window and window.includes(local))
+    places = {row["town"] for row in events}
+    # A town with no dates left must not trigger a current local recommendation.
+    # This is the last listed date, not the set of individual opening days.
+    if current and "event_sections" in guide:
+        if window.topic == "new-year" and local.date() == date(2027, 1, 1):
+            places &= {"Helsinki", "Joensuu"} if local.hour == 0 and local.minute < 15 else {"Joensuu"}
+        else:
+            places = {row["town"] for row in events
+                      if (row.get("endDate") or row.get("startDate", "")) >= local.date().isoformat()}
+        current = bool(places)
+    if window and window.topic == "municipal-tax":
+        places = {row["kunta"] for row in kunnallisvero.load_data()}
+    if window:
+        places.update(window.places)
+    return Service(path, window.name if window else guide["title"],
+                   window.summary if window else guide["description"][:320], guide["updated"],
+                   window, tuple(sorted(places)), current, "reviewed-guide")
+
+
+def catalogue(now, guides, events, train_day=None):
+    """Include only canonical guide records and a successfully built, dated train page."""
+    if now.tzinfo is None or now.utcoffset() is None:
+        raise ValueError("Aware current time required")
+    local = now.astimezone(HELSINKI)
+    entries = []
+    for guide in guides:
+        if guide["path"] not in utility_guides.GUIDE_PATHS:
+            raise ValueError("Unknown guide route")
+        entries.append(_guide_entry(guide, local, events.get(guide["path"], ())))
+    holiday = WINDOWS[holiday_reference.PATH]
+    entries.append(Service(holiday_reference.PATH, holiday.name, holiday.summary, "2026-10-18",
+                           holiday, (), holiday.includes(local), "reviewed-guide"))
+    if train_day is not None and train_day < local.date():
+        # A retained day stays findable under its actual date. Only the most
+        # recent complete calendar day qualifies for a current slot.
+        day = f"{train_day.day}.{train_day.month}.{train_day.year}"
+        window = Window("rail", f"Junavahti: junien täsmällisyys {day}",
+                        f"Myöhästymiset ja peruutukset lähtöpäivän {day} mukaan.",
+                        (train_day + timedelta(days=1)).isoformat(),
+                        (train_day + timedelta(days=2)).isoformat(), 60)
+        entries.append(Service(junavahti.PATH, window.name, window.summary, train_day.isoformat(),
+                               window, (), window.includes(local), "built-snapshot"))
+    entries.sort(key=lambda item: (not item.current, item.window.rank(local) if item.current else 0))
+    result = {item.path: item for item in entries}
+    if len(result) != len(entries):
+        raise ValueError("Duplicate service route")
+    return result
+
+
+def current(catalogue):
+    return [entry for entry in catalogue.values() if entry.current]
+
+
+def guide_links(guide, catalogue, reports):
+    """Use reviewed cross-links, omitting expired seasonal shortcuts."""
+    entry = catalogue[guide["path"]]
+    links = continuations.report_links(reports, entry.topic, entry)
+    for path, label in guide["related"]:
+        target = catalogue.get(path)
+        if target:
+            if target.current or path in {"/oppaat/sahkokatko/", "/oppaat/palovaroittimen-tarkistus/"}:
+                links.append((path, target.name))
+        elif path == "/oppaat/#oppaat-junamatka-title":
+            continue
+        elif path.startswith(("/categories/", "/oppaat/#")):
+            links.append((path, label))
+    return tuple(links)
