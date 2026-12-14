@@ -213,6 +213,8 @@ def feed_decisions(feeds, now=None, excluded=()):
     for row in rows:
         company, period, rejection = classify_title(
             row["title"], corrected_companies=corrected, spec=spec)
+        if rejection is None and row["provider"] == "sttinfo":
+            rejection = "corporate STT Info release"
         provider = spec["feeds"].get(row["provider"])
         if rejection is None and (provider is None or
                 not re.fullmatch(provider["article_pattern"], row["url"])):
@@ -236,6 +238,8 @@ def discover(config, now=None, excluded=(), errors=None):
     spec = policy()
     feeds = {}
     for provider, feed in spec["feeds"].items():
+        if provider == "sttinfo":  # Corporate feeds cannot meet the public-issuer condition.
+            continue
         try:
             raw, mime, final = fetch(feed["url"], feed["hosts"])
             if final != feed["url"] or mime not in ("application/rss+xml", "application/xml",
@@ -894,6 +898,8 @@ def collect(recipe, state_dir, now=None):
     now = now or datetime.now(timezone.utc)
     spec = policy()
     provider = recipe.get("provider")
+    if provider == "sttinfo":
+        raise ValueError("STT Info earnings are not public-body releases")
     feed = spec["feeds"].get(provider)
     url = web_url(recipe.get("url"))
     if feed is None or not re.fullmatch(feed["article_pattern"], url):

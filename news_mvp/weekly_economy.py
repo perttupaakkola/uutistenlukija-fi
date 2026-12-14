@@ -359,9 +359,18 @@ def parse_company_calendar(feeds, start, end, allowed_companies=None):
     allowed = list(allowed_companies or [])
     allowed += [row["name"] for row in earnings_policy()["companies"]]
     result, seen = [], set()
-    for raw in feeds.values():
+    from .source_policy import agency, check_search_url
+    for provider, raw in feeds.items():
+        if provider == "sttinfo":
+            continue
         for item in _rss_items(raw):
             combined = item["title"] + " " + item["description"]
+            try:
+                check_search_url(item["url"])
+            except ValueError:
+                continue
+            if agency(combined):
+                continue
             company = _calendar_company(item["title"], allowed)
             if (not company or not any(word in combined.casefold() for word in REPORT_WORDS) or
                     not re.search(r"julkais|julkist", combined, re.I)):
@@ -434,6 +443,8 @@ def stored_results(state_dir, start, end):
             packet, draft = json.loads(row["packet"]), json.loads(row["draft"])
             if packet.get("kind") != "earnings":
                 continue
+            from .source_policy import check_copy
+            check_copy(packet, draft)
             text = "\n".join([draft["summary"], *[p["text"] for p in draft["paragraphs"]]])
             url = "https://uutistenlukija.fi/uutiset/" + article_slug(row["id"], draft["title"]) + "/"
             result.append(result_summary(packet["earnings"], packet.get("earnings_baseline"),
@@ -629,6 +640,8 @@ def collect(recipe, state_dir, now=None):
     captures["stat-calendar.json"] = stat_calendar_raw
     feeds = {}
     for name, row in spec["company_feeds"].items():
+        if name == "sttinfo":  # Corporate feeds cannot meet the public-issuer condition.
+            continue
         try:
             feeds[name] = _fetch_exact(row["url"], row["hosts"],
                                        ("application/rss+xml", "application/xml", "text/xml", "text/html"))

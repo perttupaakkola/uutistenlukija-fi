@@ -17,9 +17,10 @@ from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo
 
 from .editorial import digest, timestamp, validate_packet, web_url
-from .related import (BLOCKED_DOMAINS, MAX_RELATED_CHARS, USER_AGENT,
+from .related import (BLOCKED_DOMAINS, MAX_RELATED_CHARS, USER_AGENT, _Redirects,
                       build_query, extract_article_text, extract_published)
 from .slugs import slugify
+from .source_policy import agency, check_page, check_search_url
 
 KIND = "explainer"
 POLICY = "explainer-sources-v2"
@@ -95,7 +96,6 @@ CRIME_AGAINST_PERSON = re.compile(
     r"\b(murh|tapp|henkirikos|raisk|seksuaalirikos|pahoinpit|puukot|ampu|kouluisku|"
     r"kurist|surma|siepp|ihmiskaupp)\w*", re.I
 )
-STT_COPY = re.compile(r"\b(?:STT|Suomen Tietotoimisto)\b", re.I)
 NON_REPORTING_HEADLINE = re.compile(r"\b(?:pääkirjoitus|kommentti|kolumni|analyysi)\b", re.I)
 
 
@@ -174,7 +174,7 @@ def parse_rss_headlines(raw, feed_url, now=None):
 
 def _fetch(url, limit=2_000_000):
     request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-    with urllib.request.urlopen(request, timeout=25) as response:
+    with urllib.request.build_opener(_Redirects()).open(request, timeout=25) as response:
         final = web_url(response.geturl())
         raw = response.read(limit + 1)
         if len(raw) > limit:
@@ -217,6 +217,9 @@ def _coverage_for(headline, search):
     for hit in hits:
         try:
             url = web_url((hit or {}).get("url") or (hit or {}).get("href"))
+            check_search_url(url)
+            if agency(hit.get("title", "")):
+                continue
         except (TypeError, ValueError):
             continue
         domain = _domain(url)
@@ -357,6 +360,12 @@ def pick_topics(headlines, search, covered_story_keys=(), *, max_topics=3,
     eligible = []
     for position, headline in enumerate(headlines):
         title = (headline or {}).get("title", "")
+        try:
+            check_search_url(headline.get("url"))
+        except ValueError:
+            continue
+        if agency(title):
+            continue
         key = story_key(title)
         impact = reader_impact(title)
         if (not key or key in covered or impact["score"] <= 0 or
@@ -429,6 +438,7 @@ def _usable_hit(hit, official=False, now=None, fetcher=None):
     fetcher = fetcher or _fetch
     try:
         url = web_url(hit.get("url") or hit.get("href"))
+        check_search_url(url)
     except (AttributeError, ValueError):
         return None
     domain = _domain(url)
@@ -443,6 +453,9 @@ def _usable_hit(hit, official=False, now=None, fetcher=None):
     if supplied_text is None:
         try:
             raw, mime, final = fetcher(url)
+            if check_search_url(final) != domain:
+                return None
+            check_page(raw)
         except (OSError, ValueError, urllib.error.URLError, TimeoutError):
             return None
         if "html" not in mime:
@@ -456,7 +469,7 @@ def _usable_hit(hit, official=False, now=None, fetcher=None):
         body = " ".join(str(supplied_text).split())[:MAX_RELATED_CHARS]
         published = supplied_date
         raw = body.encode()
-    if len(body) < 200 or STT_COPY.search(title) or STT_COPY.search(body[:500]):
+    if len(body) < 200 or agency(title) or agency(supplied_text or body):
         return None
     try:
         published_dt = timestamp(published)
@@ -512,18 +525,6 @@ def build_packet(topic, search, *, now=None, fetcher=None, relevance_checker=Non
         seen_urls.add(source["url"])
         reports.append(source)
 
-    # A directly relevant official document is preferred. If none exists, the first
-    # directly relevant open report becomes A; a tangential official text is never used to
-    # decorate the packet.
-    if primary is None:
-        for index, source in enumerate(reports):
-            deterministic = deterministic_relevance(query, source)
-            relevance = _model_relevance(relevance_checker, query, source, deterministic)
-            if relevance is not None and relevance["model"]["relevant"] is True:
-                primary = {**source, "primary_type": "original_reporting"}
-                primary_relevance = relevance
-                reports.pop(index)
-                break
     if primary is None:
         return None
 
@@ -595,7 +596,7 @@ def policy_document():
         "required_primary_id": "A", "headline_only_domains": ["yle.fi"],
         "blocked_text_domains": sorted(set(TEXT_BLOCKED_DOMAINS)),
         "official_domains": list(OFFICIAL_DOMAINS),
-        "allowed_primary_types": ["official_document", "original_reporting"],
+        "allowed_primary_types": ["official_document"],
         "requires_deterministic_overlap": True,
         "requires_model_relevance": True,
         "max_fetch_calls_per_tick": MAX_FETCH_CALLS,

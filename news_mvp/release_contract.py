@@ -673,12 +673,16 @@ def media(packet, draft, policy_gate=True):
             if stock['stock_provenance']['provider'] == 'helsinki':
                 from .source_news_images import validate_relation
                 validate_relation(stock['stock_provenance'], packet, draft)
+    if policy_gate:
+        from .source_policy import check_copy
+        check_copy(packet, draft)
+    if image is not None:
         # An official text source cannot authorise a third-party IMAGE: its reuse terms cover
         # its text, not its photography, so a scraped source image has no licence basis.
         # A generated image is different in kind: it has no third-party photograph right to
         # infer from the source text. It is admitted only
         # when it carries the full generation provenance recorded by news_mvp/imagery.py, and
-        # its article carries the exact AI disclosure, even for photographic rendering.
+        # its article carries the exact generated-image credit.
         generated = image.get('generated') is True
         if official and not generated and stock is None:
             raise ValueError('Text-only policy cannot authorize a third-party image')
@@ -1031,8 +1035,18 @@ def verify_intake(packet, state, *, archive_image_only=False):
         raise ValueError('Captured intake bytes changed')
     if rights_text(rights,provider) != packet['supporting_documents'][0]['text']:
         raise ValueError('Captured rights text changed')
-    parsed = source_fields(raw,provider,packet['sources'][0]['url'],
-                           datetime.fromisoformat(packet['supporting_documents'][0]['retrieved_at']))
+    retrieved = datetime.fromisoformat(packet['supporting_documents'][0]['retrieved_at'])
+    if provider == 'sttinfo' and 'sttinfo_publisher_id' not in packet['sources'][0]:
+        # Only reconstruct old, byte-bound receipts here. First release always
+        # requires the canonical issuer ID through media(policy_gate=True).
+        from .official_additional import _sttinfo_parts
+        parsed = _sttinfo_parts(raw, packet['sources'][0]['url'], retrieved, archive=True)[0]
+    else:
+        parsed = source_fields(raw, provider, packet['sources'][0]['url'], retrieved)
+    if 'secondary_sha256' in basis:
+        if (json.loads((directory/'packet.json').read_text()) != intake_packet or
+                json.loads((directory/'receipt.json').read_text()).get('packet_sha256') != digest(intake_packet)):
+            raise ValueError('Related evidence differs from captured intake')
     parsed = reconstruct_primary(packet, directory, parsed, raw, rights)
     if any(packet['sources'][0].get(k) != v for k,v in parsed.items()):
         if not (archive_image_only and _archived_source_matches(raw, provider, packet['sources'][0], parsed)):
@@ -1720,7 +1734,10 @@ def _check_amendment_article(html, packet, draft, canonical):
     corrections = optional(evidence, 'a', 'article-corrections')
     if corrections:
         equal(corrections[0], fragment_node(site.article_correction_html()))
-    if children(evidence) != [source_section] + reuse_nodes + [rights] + corrections:
+    reports = optional(evidence, 'a', 'article-report')
+    if reports:
+        equal(reports[0], fragment_node(site.article_report_html()))
+    if children(evidence) != [source_section] + reuse_nodes + [rights] + corrections + reports:
         raise ValueError('Unexpected amendment evidence prose/module')
     source_children = children(source_section)
     count = optional(source_section, 'p', 'source-count')
@@ -1801,6 +1818,17 @@ def check_article(html,packet,draft,canonical=None):
             raise ValueError('Explainer section order changed')
         if canonical is not None and '/uutiset/selittaja-' not in canonical:
             raise ValueError('Explainer canonical is not identifiable')
+    if (packet.get('publication_basis') or {}).get('secondary_sha256'):
+        sources = packet['sources']
+        numbers = {s['id']: i for i, s in enumerate(sources, 1)}
+        for paragraph in draft['paragraphs']:
+            refs = ' '.join(f'<a href="#lahde-{numbers[sid]}">[{numbers[sid]}]</a>'
+                            for sid in paragraph['source_ids'])
+            prose = site._paragraph_text_html(canonical or '', paragraph, sources)
+            if f'<p>{prose} <span class="citations">{refs}</span></p>' not in html:
+                raise ValueError('Changed secondary attribution or citation link')
+        if '<ol>' + site.source_list_html(sources) + '</ol>' not in html:
+            raise ValueError('Changed secondary evidence destination')
     expected_reuse = site.reuse_rights_html(packet['sources'])
     reuse_marker = '<section class="source-reuse">'
     if expected_reuse:
@@ -1828,7 +1856,8 @@ def check_article(html,packet,draft,canonical=None):
         )
         if stock_candidate:
             stock = stock_binding(image)
-        required += [image['license_url']]
+        if image.get('generated') is not True:
+            required += [image['license_url']]
         if image.get('generated') is True:
             from .image_wording import validate_generated_wording, contains_retired_word
             validate_generated_wording(image)
@@ -1843,10 +1872,18 @@ def check_article(html,packet,draft,canonical=None):
             heroes = [item for item in parsed_images.images if not item['chrome'] and not item['related']]
             if len(heroes) != 1 or heroes[0]['alt'] != image['alt']:
                 raise ValueError('Generated article must expose the exact reviewed image alt')
-            # Model/vendor remains internal; only normalized credit is reader-facing.
-            required += [image['caption']]
-            if esc(GENERATED_READER_CREDIT) not in html:
-                raise ValueError('Missing generated illustration credit')
+            # Bind the short credit to the hero, not a string elsewhere on the page.
+            # Unmodified archived markup still needs its complete former licence proof.
+            if '<figure class="article-hero">' in html:
+                from .image_wording import generated_credit_html
+                credit = generated_credit_html()
+                hero = re.findall(r'<figure class="article-hero">(.*?)</figure>', html, re.S)
+                if (len(hero) != 1 or not hero[0].endswith('>' + credit)
+                        or html.count(credit) != 1 or image['caption'] in html
+                        or html.count(image['license_url']) != 1):
+                    raise ValueError('Missing or changed generated illustration credit')
+            else:
+                required += [image['caption'], GENERATED_READER_CREDIT, image['license_url']]
         elif stock is not None:
             _check_rendered_stock(html, stock)
         else:

@@ -482,6 +482,10 @@ def collect(recipe, state_dir, now=None, search=None, *, primary_data=_AUTO_PRIM
                   if provider == 'epressi' else 'text reuse permission; not news or image evidence'),
                   'url': spec['rights_url'], 'retrieved_at': now.isoformat(), 'text': permission,
                   'sha256': hashlib.sha256(rights).hexdigest()}]}
+    if related_count:
+        from .source_policy import decision_digest
+        packet['publication_basis'].update(secondary_sha256=digest(sources[1:]),
+                                           source_policy_sha256=decision_digest())
     if primary_binding is not None:
         packet['publication_basis']['primary_data'] = primary_binding
     validate_packet(packet, now, 48)

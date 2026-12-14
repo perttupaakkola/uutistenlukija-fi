@@ -1,4 +1,4 @@
-import copy
+from tests.publication_fixtures import municipal_packet
 import json
 import tempfile
 import unittest
@@ -28,7 +28,7 @@ class TickBudget(unittest.TestCase):
         draft['image'] = {'sha256': 'a'*64, 'local_path': 'media/'+'a'*64+'.jpg', 'url': 'https://example.invalid/i.jpg',
                           'source_url': 'https://example.invalid/s', 'license_url': 'https://example.invalid/r',
                           'license': 'isolated test rights', 'alt': 'Test', 'credit': 'Test'}
-        packet = copy.deepcopy(packet); packet['image'] = draft['image']; packet['fixture'] = False
+        packet = municipal_packet(packet, draft)
         self.job = {'id': self.jid, 'packet': json.dumps(packet), 'draft': json.dumps(draft),
                     'review': json.dumps({'approved': True, 'draft_sha256': digest(draft), 'reasons': ['t']})}
         self.packet, self.draft = packet, draft

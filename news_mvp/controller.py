@@ -423,6 +423,10 @@ def tick(config_path, model=None, now=None, _already_locked=False, target_job_id
                             raise ValueError('Figure-check revision must be an object')
                         draft = repair_title(model, packet, revised)
                         figure_check(draft, packet)
+                # Stop source-dependent copy before image work, including on retries.
+                from .source_policy import check_copy
+                if packet.get("fixture") is not True:
+                    check_copy(packet, draft)
                 # Keep the completed writing work across image-provider outages.
                 store.save_draft(job["id"], draft, model.name)
                 # Understand the complete reviewed draft before searching for an image. The
@@ -496,6 +500,8 @@ def tick(config_path, model=None, now=None, _already_locked=False, target_job_id
                     if packet.get('kind') == 'explainer':
                         revised = {**revised, 'kind': 'explainer'}
                     revised = repair_title(model, packet, revised)
+                    if packet.get("fixture") is not True:
+                        check_copy(packet, revised)
                     if packet.get('kind') in ('earnings', 'weekly-economy'):
                         if packet.get('kind') == 'earnings':
                             from .earnings import figure_check

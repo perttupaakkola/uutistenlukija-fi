@@ -110,7 +110,9 @@ class HomepageImages(unittest.TestCase):
             # stories, so the relevance gate keeps only the article hero.
             self.assertEqual(len(editorial_images(article)),1)
             self.assertNotIn('<section class="related">',html)
-            self.assertEqual(article.captions,[stored['caption']])
+            self.assertEqual(article.captions,['AI-kuvitus'])
+            self.assertIn(f'<a href="{stored["license_url"]}">AI-kuvitus</a>',html)
+            self.assertNotIn(stored['caption'],html)
 
     def test_public_missing_image_refused_and_private_preview_never_promotes_older_story(self):
         case=generated.GeneratedIntegrity(SEED);case.setUp();self.addCleanup(case.doCleanups)

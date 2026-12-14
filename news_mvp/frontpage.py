@@ -198,7 +198,7 @@ def weather(snapshot=None, now=None):
     if not hour:
         return ''
     value = f'{hour["temperature"]:.0f} °C'
-    attribution = 'Sääennuste: Ilmatieteen laitos, CC BY 4.0'
+    attribution = 'Sääennuste: MET Norway, CC BY 4.0 (lämpötila pyöristetty)'
     return (f'<div class="portal-weather" title="{attribution}" aria-label="{attribution}">'
             '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="27" height="27" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>'
             f'<span><strong id="weather-value">{value}</strong><small id="weather-city">Helsinki</small></span>'

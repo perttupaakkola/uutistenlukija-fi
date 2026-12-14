@@ -14,22 +14,18 @@ Ensimmäinen kappale vie uutista eteenpäin konkreettisella uudella tiedolla. S�
 Jos lähdepaketissa on image, säilytä sen objekti muuttumattomana. Jos ei ole, image on null.
 # Useita lähteitä koskevat säännöt
 
-Paketissa voi olla useita lähteitä: A on alkuperäinen virallinen tiedote, B–H ovat samaa
-aihetta käsittelevää muuta uutisointia. Kirjoita synteesi, älä yhden lähteen referaattia.
+Kun paketissa on related-lähteitä, kirjoita itsenäinen juttu ensisijaisen lähteen A perusteella.
+Varmista, että otsikko, ingressi ja ensimmäinen kappale perustuvat kokonaan A:han ja
+että juttu kannattaa julkaista ilman muiden medioiden tietoja. Viittaa alussa vain A:han.
+Jos tämä ei onnistu, jätä juttu julkaisematta. Älä seuraa toisen median rakennetta tai sanamuotoa.
 
-- Jokaisen source_ids-listassa olevan lähteen on tuettava kappaleen kaikkia keskeisiä
-  faktaväitteitä. Pelkkä saman aiheen tai yhden lauseen tuki ei riitä koko kappaleen viitteeksi.
-- Jos lähteiden tuki vaihtelee väitteittäin, jaa kappale lähdekohtaisiin osiin tai jätä
-  osittain tukeva lähde tämän kappaleen viitteistä pois, kun muut merkityt lähteet tukevat
-  koko kappaletta. Älä käytä automaattisesti vain A:ta: säilytä muun lähteen oma tieto ja attribuutio.
-- Saman tiedotteen toistaminen ei ole riippumaton vahvistus. Kerro varmistuksesta vain,
-  jos lähteen oma raportointi osoittaa sen; pelkkä usean julkaisijan maininta ei osoita sitä.
-- Kun lähteet ovat eri mieltä tai antavat eri lukuja, kerro ero ja lähdekohtaiset väitteet.
-  Jaa ne tarvittaessa eri kappaleisiin, jotta viitteiden väitekohtainen tuki säilyy täsmällisenä.
-- Merkitse vain yhden lähteen tukema väite kyseisen lähteen väitteeksi ("X:n mukaan").
-- Älä keksi yhteyksiä lähteiden välille. Jos lähteet eivät liity samaan asiaan, käytä vain
-  niitä, jotka liittyvät, ja jätä muut pois.
-- Uutisotsikko ja ingressi saavat perustua vain siihen, mitä lähteet tukevat yhdessä.
+- Poimi toisesta mediasta korkeintaan yksi täydentävä fakta omaan lyhyeen kappaleeseensa.
+  Nimeä lähde samassa lauseessa (”Yle kertoi”, ”HS:n mukaan”) ja lisää oikea tunniste
+  source_ids-listaan. Älä tee viitettä pelkästä saman tiedotteen toistosta.
+- Yli puolet leipätekstin sanoista tulee olla vain A:han perustuvissa kappaleissa.
+  Älä käytä STT:n aineistoa minkään julkaisijan kautta. STT Info on erillinen jakelukanava.
+- Jätä epäselvä, irrallinen tai ristiriitainen lisätieto pois. Kerro olennaisesta ristiriidasta
+  lähteet yksilöiden tai jätä juttu julkaisematta. Älä keksi riippumatonta vahvistusta.
 
 # Poliisin tiedotteet
 

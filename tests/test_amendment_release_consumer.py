@@ -18,7 +18,10 @@ def ordinary():
              'url': 'https://example.org/photo.jpg', 'source_url': 'https://example.org/photo/',
              'license_url': 'https://example.org/license/', 'license': 'Synthetic permission',
              'alt': 'Synthetic museum image', 'credit': 'Synthetic photographer'}
-    packet = {'fixture': False, 'sources': [{'id': 'A'}], 'image': image}
+    source = {'id': 'A', 'url': 'https://example.org/programme/', 'publisher': 'Synthetic museum',
+              'title': 'Museum programme', 'published_at': '2026-10-01T10:00:00+00:00',
+              'text': 'Synthetic museum programme for the first and second paragraphs. ' * 4}
+    packet = {'fixture': False, 'sources': [source], 'image': image}
     draft = {'title': 'Museum programme', 'summary': 'Synthetic museum programme summary.',
              'category': 'Kulttuuri', 'image': image,
              'paragraphs': [{'text': 'Synthetic first paragraph.', 'source_ids': ['A']},

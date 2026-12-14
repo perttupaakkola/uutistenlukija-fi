@@ -178,11 +178,22 @@ class EarningsDiscoveryTests(unittest.TestCase):
         self.assertIn("insider", self.decision("Sisäpiiritieto: Raute")["reason"])
         self.assertIn("insider", self.decision("UPM-Kymmene Oyj: Johtohenkilöiden")["reason"])
 
-    def test_discovery_fetches_both_feeds_and_ranks_eligible_reports(self):
+    def test_no_corporate_stt_reuse_in_calendar_or_manual_collection(self):
+        from news_mvp import weekly_economy
+        from datetime import date
+        self.assertFalse(any(row["kept"] for row in self.decisions if row["provider"] == "sttinfo"))
+        with patch("news_mvp.earnings.fetch", side_effect=AssertionError), self.assertRaisesRegex(ValueError, "STT Info"):
+            earnings.collect({"provider": "sttinfo"}, None, NOW)
+        rows = weekly_economy.parse_company_calendar(
+            {"sttinfo": self.feeds["cision"]}, date(2026, 11, 2), date(2026, 11, 8), ["Teleste"])
+        self.assertEqual(rows, [])
+
+    def test_discovery_excludes_stt_info_corporate_announcements(self):
         feeds = earnings.policy()["feeds"]
 
         def fetched(url, _hosts):
             provider = next(name for name, row in feeds.items() if row["url"] == url)
+            self.assertEqual(provider, "cision")
             return self.feeds[provider], "application/rss+xml", url
 
         with patch("news_mvp.earnings.fetch", side_effect=fetched):

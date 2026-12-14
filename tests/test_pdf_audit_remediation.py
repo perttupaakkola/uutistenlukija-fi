@@ -82,9 +82,11 @@ class PdfAuditRemediation(unittest.TestCase):
         self.assertNotIn("vastuuvapaus", visible)
         self.assertLess(opening.index("<h1>"), opening.index('class="article-meta"'))
         self.assertLess(opening.index('class="article-meta"'), opening.index('class="lead"'))
-        self.assertEqual(html.count(CAPTION), 1)
+        self.assertNotIn(CAPTION, html)
+        self.assertEqual(html.count('>AI-kuvitus</a>'), 1)
         hero = re.search(r'<figure class="article-hero">(.*?)</figure>', html, re.S).group(1)
-        self.assertRegex(hero, rf'<img .*><figcaption class="article-hero-caption">{re.escape(CAPTION)}</figcaption>')
+        self.assertIn('<figcaption class="article-hero-caption">'
+                      '<a href="https://uutistenlukija.fi/ai-kuvat/">AI-kuvitus</a></figcaption>', hero)
         lower = html.split('</figure>', 1)[1]
         self.assertNotIn("Tuotantotiedot", lower)
         self.assertNotIn("Lähdetarkistus ja julkaisuportit ovat automatisoituja", lower)
@@ -256,6 +258,10 @@ class PdfAuditRemediation(unittest.TestCase):
         self.assertIn("Uutistenlukijan toimitus", about)
         article = (output / site.article_path(self.template) / "index.html").read_text()
         self.assertIn('href="/korjaukset/"', article)
+        self.assertIn('href="/korjaukset/#ilmoita">Ilmoita virheestä</a>', article)
+        corrections = (output / "korjaukset/index.html").read_text()
+        self.assertIn('id="ilmoita"', corrections)
+        self.assertIn(site.seo.BLUESKY_PROFILE, corrections)
         self.assertIn('data-share-url="https://uutistenlukija.fi/', article)
 
     def test_scoped_normal_text_contrast_rules_exceed_four_point_five(self):

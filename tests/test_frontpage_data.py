@@ -85,7 +85,7 @@ class FrontpageData(unittest.TestCase):
         self.assertIn('°C', text)
         self.assertIn('<small id="weather-city">Helsinki</small>', text)
         self.assertNotIn('ennuste</small>', text)
-        self.assertIn('title="Sääennuste: Ilmatieteen laitos, CC BY 4.0"', text)
+        self.assertIn('title="Sääennuste: MET Norway, CC BY 4.0 (lämpötila pyöristetty)"', text)
         self.assertIn('24.09.2026', text)
         self.assertIn('1,1300', text)
         self.assertIn('11,2600', text)

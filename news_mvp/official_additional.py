@@ -201,6 +201,7 @@ def press_wire_publisher_allowed(name,spec=None):
  explicit.update(value.casefold() for value in (spec or {}).get('allowed_publishers',[]))
  councils={value.casefold() for value in shared.get('regional_councils',[])}
  if folded in councils:return True,'regional council'
+ if folded == 'oma häme':return True,'wellbeing services county'
  if 'kuntayhtymä' in folded:return True,'joint municipal authority'
  if re.search(r'\b(?:ry|rf)\b|yhdistys|järjestö|liitto|säätiö',folded):
   return False,'association or foundation'
@@ -248,15 +249,22 @@ def press_wire_duplicate(title,page,excluded):
  return None
 
 
-# Backward-compatible names keep the STT Info contract importable while both wires use
-# exactly the same allowlist, non-news, restriction and duplicate-title policy.
+# Keep the legacy parser for exact archive reconstruction. New releases also need a verified ID.
 _sttinfo_title_key=press_wire_title_key
 _sttinfo_non_news=press_wire_non_news
-sttinfo_publisher_allowed=press_wire_publisher_allowed
+
+
+def sttinfo_publisher_allowed(name, issuer_id=None):
+ from .source_policy import PUBLIC_ISSUERS
+ if issuer_id is None or PUBLIC_ISSUERS.get(issuer_id) != name:
+  return False,'unverified public issuer'
+ return True,'verified public issuer'
+
+
 _sttinfo_restriction=press_wire_restriction
 
 
-def _sttinfo_parts(raw,url,now):
+def _sttinfo_parts(raw,url,now,*,archive=False):
  spec=policy()['providers']['sttinfo']
  if not re.fullmatch(spec['article_pattern'],url):raise ValueError('Unapproved article URL')
  page=Meta();page.feed(raw.decode('utf-8'))
@@ -306,8 +314,13 @@ def _sttinfo_parts(raw,url,now):
  own=lines[:lines.index(more)] if more in lines else lines
  restriction=press_wire_restriction('\n'.join(own),now,published)
  if restriction:raise ValueError('Restricted STT Info release: '+restriction)
- return {'id':'A','title':title,'published_at':published.isoformat(),'text':body,
-         'publisher':publisher+' / STT Info'},page,publisher,reason
+ fields={'id':'A','title':title,'published_at':published.isoformat(),'text':body,
+         'publisher':publisher+' / STT Info'}
+ if not archive:
+  from .source_policy import sttinfo_id, reject_wire
+  reject_wire(title + ' ' + body)
+  fields['sttinfo_publisher_id']=sttinfo_id(canonical_url, url, publisher)
+ return fields,page,publisher,reason
 
 
 def _sttinfo_duplicate(title,page,excluded):

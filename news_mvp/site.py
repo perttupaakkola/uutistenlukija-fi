@@ -733,8 +733,8 @@ def guides_description(items):
 
 def article_hero_figure(image, image_url):
     """Article hero with intrinsic dimensions and honest, quiet image disclosure."""
-    caption = (f'<figcaption class="article-hero-caption">{esc(image["caption"])}</figcaption>'
-               if image.get("generated") is True else "")
+    from .image_wording import generated_credit_html
+    caption = generated_credit_html() if image.get("generated") is True else ""
     return (f'<figure class="article-hero"><img src="{esc(image_url)}" alt="{esc(image["alt"])}" '
             f'{image_size_attributes(image)} data-image-fallback="hero" referrerpolicy="no-referrer">'
             f'{caption}</figure>')
@@ -885,26 +885,17 @@ def timely_guide_links(now, limit=4):
 
 
 def image_rights_html(image):
-    """Image credit/caption/licence/source section, rendered next to the sources.
-
-    A generated illustration shows the normalized reader credit "AI-kuvitus" and links
-    its illustration terms; the stored record (including the model name) is untouched
-    and stays internal. Stock photographs keep their stored credit, licence and source.
-    """
-    if not image:
+    """The generated credit belongs under the image. Keep the actual photo attribution."""
+    if not image or image.get("generated") is True:
         return ""
-    if image.get("generated") is True:
-        body = (f'AI-kuvitus · <a href="{esc(image["license_url"])}">'
-                f'AI-kuvien käyttöehdot</a>')
-    else:
-        body = (f'{esc(image.get("caption", ""))} {image_credit_html(image)} · '
-                f'<a href="{esc(image["license_url"])}">{esc(image["license"])}</a> · '
-                f'<a href="{esc(image["source_url"])}">Kuvan lähde</a>')
-        attribution = image.get('stock_provenance', {}).get('attribution')
-        if attribution:
-            body += f' · {esc(attribution["title"])}. {esc(attribution["changes"])}'
-            if attribution.get('source_credit'):
-                body += f' {esc(attribution["source_credit"])}.'
+    body = (f'{esc(image.get("caption", ""))} {image_credit_html(image)} · '
+            f'<a href="{esc(image["license_url"])}">{esc(image["license"])}</a> · '
+            f'<a href="{esc(image["source_url"])}">Kuvan lähde</a>')
+    attribution = image.get('stock_provenance', {}).get('attribution')
+    if attribution:
+        body += f' · {esc(attribution["title"])}. {esc(attribution["changes"])}'
+        if attribution.get('source_credit'):
+            body += f' {esc(attribution["source_credit"])}.'
     return f'<section class="image-rights"><h2>Kuvan käyttöoikeudet</h2><p>{body}</p></section>'
 
 
@@ -993,6 +984,10 @@ def article_actions_html(link, category, public, title=""):
 def article_correction_html():
     """Quiet process link placed after the article's evidence and rights."""
     return f'<a class="article-corrections" href="{CORRECTIONS_PATH}">Korjauskäytäntö</a>'
+
+
+def article_report_html():
+    return f'<a class="article-report" href="{CORRECTIONS_PATH}#ilmoita">Ilmoita virheestä</a>'
 
 
 def listing_feed_html(items, empty_text, recovery_html=""):
@@ -1102,14 +1097,12 @@ def sources_page_body():
             '<p>Jokaisen uutisen varsinaiset uutislähteet näkyvät jutun yhteydessä suorina linkkeinä. '
             'Jakelupeilit ja tekstin käyttöehdot esitetään erikseen, eikä niitä lasketa riippumattomaksi vahvistukseksi.</p></div></section>'
             '<section class="portal-feed-item"><div class="portal-feed-item__body">'
-            '<h2>Kuvat</h2>'
-            '<p>Valokuvien tekijä, lähde ja käyttöoikeus ilmoitetaan artikkelin kuvan käyttöoikeudet -osiossa. '
-            'Tekoälyllä tehtyjen kuvien alla artikkelissa lukee AI-generoitu kuva.</p></div></section>'
+            '<h2 id="kuvat">Kuvat</h2>'
+            '<p>Valokuvan tekijä, lähde ja käyttöoikeus löytyvät jutun yhteydestä.</p></div></section>'
             '<section class="portal-feed-item"><div class="portal-feed-item__body">'
-            '<h2>Automaattinen tuotanto</h2>'
-            '<p>Uutiset laaditaan tekoälyn avulla ja tarkastetaan erillisessä automatisoidussa lähdetarkistuksessa. '
-            'Järjestelmä voi silti tehdä virheitä. Prosessi, rajaukset ja korjauskäytäntö on kuvattu '
-            f'<a href="{ABOUT_PATH}">Tietoa Uutistenlukijasta</a> -sivulla.</p></div></section>'
+            '<h2>Toimitus</h2>'
+            f'<p><a href="{ABOUT_PATH}">Tietoa Uutistenlukijasta</a> · '
+            f'<a href="{CORRECTIONS_PATH}#ilmoita">Ilmoita virheestä</a></p></div></section>'
             '</div></div>')
 
 
@@ -1188,6 +1181,7 @@ def about_page_body():
             '<h2>Julkaisija</h2>'
             '<p>Vastaava julkaisija on <strong>Uutistenlukijan toimitus</strong>.</p>'
             '<p><a href="' + CORRECTIONS_PATH + '">Korjausperiaatteet</a> · '
+            f'<a href="{CORRECTIONS_PATH}#ilmoita">Ilmoita virheestä</a> · '
             '<a href="' + SOURCES_PATH + '">Lähteet ja tuotantotapa</a> · '
             '<a href="' + seo.BLUESKY_PROFILE + '" rel="me noopener noreferrer">Uutistenlukija Blueskyssa</a></p>'
             '</article>')
@@ -1203,7 +1197,7 @@ def corrections_page_body(articles):
     if corrected:
         rows = "".join(
             f'<li><a href="/{article_path(job)}">{esc(draft["title"])}</a> – '
-            f'korjattu {time_html(status["at"])}.</li>'
+            f'korjattu {time_html(status["at"])}. {esc(status["note"])}</li>'
             for job, draft, status in corrected
         )
         listing = f'<ul>{rows}</ul>'
@@ -1215,6 +1209,10 @@ def corrections_page_body(articles):
             'ja merkinnässä kerrotaan korjauksen päivämäärä sekä mitä muutettiin.</p>'
             '<p>Vanhentunutta juttua voidaan päivittää, jos uudet tiedot täydentävät sitä. Juttu voidaan '
             'myös poistaa, jos sen pitäminen julkaistuna ei enää ole perusteltua.</p>'
+            '<h2 id="ilmoita">Ilmoita virheestä</h2>'
+            f'<p>Kerro virheestä <a href="{esc(seo.BLUESKY_PROFILE)}" rel="noopener noreferrer">'
+            'Uutistenlukijalle Blueskyssa</a>. Liitä mukaan jutun tai oppaan linkki, '
+            'virheellinen kohta ja oikea tieto lähteineen. Jätä henkilötiedot pois julkisesta viestistä.</p>'
             '<h2>Korjatut jutut</h2>' + listing +
             '</article>')
 
@@ -1491,12 +1489,15 @@ def page(title, body, canonical_path=None, head_meta="", readability_present=Tru
                           '<div class="site-footer-col"><h3>Palvelu</h3><ul class="site-footer-links">'
                           f'<li><a href="{ABOUT_PATH}">Tietoa Uutistenlukijasta</a></li>'
                           f'<li><a href="{CORRECTIONS_PATH}">Korjausperiaatteet</a></li>'
+                          f'<li><a href="{CORRECTIONS_PATH}#ilmoita">Ilmoita virheestä</a></li>'
                           f'<li><a href="{SOURCES_PATH}">Lähteet ja tuotantotapa</a></li>'
                           f'<li><a href="{EARNINGS_METHOD_PATH}">Tulosuutisten menetelmä</a></li>'
-                          '<li><a href="/ai-kuvat/">AI-kuvien käyttöehdot</a></li>'
                           f'<li><a href="{PRIVACY_PATH}">Tietosuoja</a></li>'
                           '<li><a href="/rss.xml">RSS-syöte</a></li></ul>'
-                          '<p class="site-footer-weather-source">Säätiedot: Ilmatieteen laitos (CC BY 4.0)</p>'
+                          '<p class="site-footer-weather-source">Sääennuste: '
+                          '<a href="https://api.met.no/weatherapi/locationforecast/2.0/documentation">MET Norway</a> '
+                          '(<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). '
+                          'Lämpötila on pyöristetty.</p>'
                           '<button class="site-footer-consent-button" id="consent-settings" '
                           'data-consent-settings type="button">Evästeasetukset</button></div>')
     else:
@@ -1885,7 +1886,7 @@ def render_site(store, output_dir, state_dir=None, public=False, include_ids=Non
         afterword = (f'<div class="article-afterword"><div class="article-evidence">'
                      f'<section class="sources"><h2>Lähteet</h2>'
                      f'<p class="source-count">{esc(source_label)}</p><ol>{source_list}</ol></section>'
-                     f'{reuse_rights}{image_rights}{article_correction_html()}</div>{related_html}</div>')
+                     f'{reuse_rights}{image_rights}{article_correction_html()} {article_report_html()}</div>{related_html}</div>')
         story_content = "" if withdrawn else (
             f'<div class="article-reading-grid"><div class="article-reading-main">'
             f'{reading}</div>{actions}{afterword}{context}</div>')

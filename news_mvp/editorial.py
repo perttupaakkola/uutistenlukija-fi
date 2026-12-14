@@ -131,6 +131,9 @@ def validate_packet(packet, now, max_age_hours=48):
             raise ValueError("Explainer source-policy binding is missing or changed")
         validate_primary_relevance(basis.get("topic_title"), sources[0],
                                    basis.get("primary_relevance"))
+    if packet.get("fixture") is not True:
+        from .source_policy import check_sources
+        check_sources(packet)
     if len(encode(packet).encode()) > 200000:
         raise ValueError("Packet exceeds 200 KB")
     return packet
@@ -307,6 +310,10 @@ class HermesModel:
         profile = Path.home() / ".hermes/profiles/news-mvp/config.yaml"
         if not profile.is_file():
             raise ValueError("Configure the fresh news-mvp profile in the private-article phase first")
+        # Authoring roles do not receive complete outside articles or their outlines.
+        if role in ("writer", "reviser", "titler"):
+            from .source_policy import writer_view
+            packet = writer_view(packet)
         request = {"source_packet": packet}
         if context is not None:
             request['context'] = context

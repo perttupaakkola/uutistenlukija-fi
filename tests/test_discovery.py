@@ -1,4 +1,4 @@
-import copy,json,tempfile,unittest
+import json,tempfile,unittest
 from datetime import datetime,timezone
 from pathlib import Path
 from unittest.mock import patch
@@ -9,6 +9,7 @@ from news_mvp.live import live_tick
 from news_mvp.store import database
 from news_mvp.publish import ensure_table
 from news_mvp.authorization import authorize,proposed_policy
+from tests.publication_fixtures import municipal_packet
 
 class Discovery(unittest.TestCase):
     def setUp(self):
@@ -16,7 +17,7 @@ class Discovery(unittest.TestCase):
         self.path=self.root/'config.json';self.config={'enabled':True,'backend':'hermes','state_dir':str(self.root/'state'),'output_dir':str(self.root/'private'),'source_recipes':[],'discovery':{'family':'nasa-modis','max_candidates':5},'max_source_age_hours':48}
         self.path.write_text(json.dumps(self.config));self.packet=json.loads((ROOT/'fixtures/source-packet.json').read_text())
     def fixture_packet(self,url):
-        p=copy.deepcopy(self.packet);p['fixture']=False;p['story_key']='url:'+url
+        p=municipal_packet(self.packet);p['story_key']='url:'+url
         stamp=datetime.now(timezone.utc).isoformat()
         for s in p['sources']:s['published_at']=stamp
         p['sources'][0]['url']=url

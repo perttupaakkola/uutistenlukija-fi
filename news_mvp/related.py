@@ -24,6 +24,7 @@ import urllib.request
 from datetime import datetime, timezone
 
 from .editorial import web_url
+from .source_policy import check_search_url, check_page, domain_of, reject_wire
 
 # Keep the prompt inside a sane budget: the writer gets 1-8 sources, so cap the related set.
 MAX_RELATED = 3
@@ -77,16 +78,26 @@ def build_query(title, limit_words=9):
     return " ".join(kept[:limit_words])
 
 
+class _Redirects(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        destination = check_search_url(newurl)
+        if domain_of(destination, BLOCKED_DOMAINS) or destination != check_search_url(req.full_url):
+            raise ValueError("Blocked redirect")
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+
 def _fetch(url):
     request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-    with urllib.request.urlopen(request, timeout=FETCH_TIMEOUT) as response:
+    with urllib.request.build_opener(_Redirects()).open(request, timeout=FETCH_TIMEOUT) as response:
         final = response.geturl()
         if not final.startswith("https://"):
             raise ValueError("Related source redirected off HTTPS")
         ctype = (response.headers.get("Content-Type") or "").lower()
         if "html" not in ctype:
             raise ValueError("Related source is not HTML")
-        raw = response.read(2_000_000)
+        raw = response.read(2_000_001)
+        if len(raw) > 2_000_000:
+            raise ValueError("Truncated related evidence")
     return raw, final
 
 
@@ -321,6 +332,8 @@ def find_related(title, source_url, search, exclude_titles=(), max_results=MAX_R
             continue
         try:
             url = web_url(url)
+            check_search_url(url)
+            reject_wire(hit.get("title", ""))
         except ValueError:
             continue
         if url in seen_urls:
@@ -328,7 +341,9 @@ def find_related(title, source_url, search, exclude_titles=(), max_results=MAX_R
         domain = _registers(_domain(url))
         if not domain or domain == origin:
             continue
-        if any(blocked in domain for blocked in BLOCKED_DOMAINS):
+        if domain_of(domain, BLOCKED_DOMAINS + ("suomi24.fi", "vauva.fi", "murha.info",
+                                                 "bsky.app", "threads.net", "positv.fi",
+                                                 "nordenbladet.fi", "rikosuutiset.fi")):
             continue
         # A section/index page aggregates many stories and is not corroboration for one.
         if is_hub_page(url):
@@ -336,6 +351,12 @@ def find_related(title, source_url, search, exclude_titles=(), max_results=MAX_R
 
         try:
             raw, final = _fetch(url)
+            final = web_url(final)
+            domain = check_search_url(final)
+            if (domain == origin or domain_of(domain, BLOCKED_DOMAINS) or is_hub_page(final)
+                    or domain != check_search_url(url)):
+                continue
+            check_page(raw)
         except (urllib.error.URLError, ValueError, OSError, TimeoutError):
             continue
         if final in seen_urls:
@@ -348,6 +369,7 @@ def find_related(title, source_url, search, exclude_titles=(), max_results=MAX_R
         if fingerprint in seen_fingerprints:
             continue
         seen_fingerprints.add(fingerprint)
+        seen_urls.add(url)
         seen_urls.add(final)
 
         hit_title = (hit.get("title") or "").strip() or domain

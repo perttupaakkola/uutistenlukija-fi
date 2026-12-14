@@ -12,6 +12,11 @@ source_ids-listassa saa olla vain
 lähde, joka tukee kappaleen kaikkia keskeisiä väitteitä; korjaa puuttuvat ja perusteettomat
 lähdemerkinnät. Säilytä lähteiden epävarmuudet, rajaukset ja attribuutiot.
 
+Kun paketissa on related-lähteitä, pidä jutun ydin, otsikko, ingressi ja ensimmäinen
+kappale yksin A:n varassa. Käytä muusta lähteestä enintään yksi täydentävä fakta.
+Nimeä lähde samassa virkkeessä ja lisää sen tunniste. Älä seuraa toisen median
+sanamuotoja tai jäsennystä. Älä käytä STT:n aineistoa.
+
 Selittäjän "Mitä se tarkoittaa sinulle" puhuu lukijalle: lähteiden niin salliessa se kertoo,
 ketä asia koskee, mitä pitää tarkistaa tai tehdä ja mihin mennessä. Älä keksi näitä.
 Jos lähteissä ei ole suoraa lukijavaikutusta, osion pitää olla tasan yksi virke:

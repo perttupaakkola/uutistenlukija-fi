@@ -1,0 +1,20 @@
+# Guide evidence · 14 December 2026
+
+I checked the flagged guide entries separately from the deployed stories. The guide catalogue has 33 entries at this snapshot. [The item register](../../sources/guide-evidence.json) pins the guide path, public destination, visible credit and hash of each of the 38 matched media or distributor items. These links occur in six guides. This inventory covers the domains in the source gate. It cannot identify every possible local newsroom or independently authenticate each event listing.
+
+Guide | Evidence | Decision
+---|---|---
+`/oppaat/lucian-paiva-2026/` · Porvoo | [Svenska Yle, 7-10109580](https://yle.fi/a/7-10109580) | The planned 13 December crowning at 18 at the old town hall square is the local fact. Attribute it directly, retain the link, avoid claiming attendance or an observed outcome.
+`/oppaat/lucian-paiva-2026/` · Raasepori | [Svenska Yle, 7-10107175](https://yle.fi/a/7-10107175) | Keep the planned choir concert on 13 December at Tammisaari church and explicitly credit the report. Remove the unsubstantiated time, door opening, street address and admission details. The national guide stands on Folkhälsan independently.
+`/oppaat/itsenaisyyspaiva-2026/` · Helsinki | [Yle / RSO programme](https://yle.fi/aihe/a/20-10009418) | Retain the orchestra’s own programme link as an organiser listing. It supplies no national news narrative.
+`/oppaat/itsenaisyyspaiva-2026/` · Vaasa | [Vaasa release 72535671](https://www.sttinfo.fi/tiedote/72535671/itsenaisyyspaivaa-vietetaan-vaasassa-perinteisin-menoin?publisherId=67975446&lang=fi) | Two separate local programme entries cite the same city release. Keep both municipal credits and the exact link. Count once for source independence.
+`/oppaat/influenssarokotus-2026/` | [THL](https://thl.fi/ohjeita-ammattilaisille/influenssarokote) and [Oma Häme 72254521](https://www.sttinfo.fi/tiedote/72254521/syksyn-2026-influenssa-ja-koronarokotukset-alkavat-oma-hameessa-viikolla-44?publisherId=69820726&lang=fi) | Keep the linked, named THL source under its quotation and linking terms. The local timetable has a named public issuer. Preserve the region and its original link.
+`/oppaat/koronarokotus-2026/` | [THL](https://thl.fi/ohjeita-ammattilaisille/koronarokotteet) and [Oma Häme 72254521](https://www.sttinfo.fi/tiedote/72254521/syksyn-2026-influenssa-ja-koronarokotukset-alkavat-oma-hameessa-viikolla-44?publisherId=69820726&lang=fi) | Same regional timetable and disposition. Keep the credited THL link.
+`/oppaat/joulumarkkinat-2026/` and `/oppaat/uudenvuoden-ilotulitukset-2026/` | [Linked item register](../../sources/guide-evidence.json) | Retain attributed local calendar facts in the independently sourced collections. The register also includes local listings in the Lucia and Independence Day guides. Event lookup and freshness are separate work.
+
+The only changed guide text and update date are Lucia’s. Preserve the original material in the predecessor revision. During integration, any substantive edit to a registered item, including loss of its attribution or link, needs a fresh check and replacement of that item’s exact register row. Compare `list(guide_evidence.reviewed_links(guide))` on the proposed individual guide with its entries. A successful hash match records continuity of reviewed wording, not continuing accuracy of a changing external page.
+
+
+## THL
+
+[THL’s own terms](https://thl.fi/tietoa-sivustosta), under *Tekijänoikeudet ja linkittäminen*, updated 13 July 2026 and checked 14 December 2026, allow quotations from text and links with source attribution. THL reserves copyright unless otherwise stated. Images and other graphics need separate permission. Retain the named direct links for the two guides above. Do not treat this as a general licence for rewriting releases, reusing illustrations or republishing an entire page.

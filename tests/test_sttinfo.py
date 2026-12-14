@@ -1,5 +1,6 @@
 import copy
 import hashlib
+import json
 import tempfile
 import unittest
 from datetime import datetime, timezone
@@ -9,10 +10,10 @@ from unittest.mock import patch
 from news_mvp import official
 from news_mvp.authorization import proposed_policy_v2
 from news_mvp.editorial import digest
-from news_mvp.official_additional import (STTINFO_GRANT, _sttinfo_title_key,
+from news_mvp.official_additional import (STTINFO_GRANT, _sttinfo_parts, _sttinfo_title_key,
                                           source_fields,
                                           sttinfo_publisher_allowed)
-from news_mvp.release_contract import verify_intake
+from news_mvp.release_contract import media, verify_intake
 from news_mvp.site import source_list_html
 
 
@@ -26,7 +27,8 @@ class STTInfoTests(unittest.TestCase):
     def setUp(self):
         self.spec = official.policy()['providers']['sttinfo']
         self.feed = (FIXTURES / 'sttinfo_feed.xml').read_bytes()
-        self.page = (FIXTURES / 'sttinfo_release.html').read_bytes()
+        self.page = (FIXTURES / 'sttinfo_release.html').read_bytes().replace(
+            b'publisherId=100&', b'publisherId=69820426&')
         self.rights = (FIXTURES / 'sttinfo_rights.html').read_bytes()
         self.config = {'discovery': {'family': 'finnish-official', 'max_candidates': 5}}
 
@@ -41,13 +43,29 @@ class STTInfoTests(unittest.TestCase):
         return raw.replace('</div>\n<h2>Tietoja julkaisijasta',
                            '<p>' + extra + '</p></div>\n<h2>Tietoja julkaisijasta').encode()
 
-    def test_public_body_allowlist_keeps_explicit_and_deterministic_names(self):
+    def test_archive_parser_preserves_historical_names(self):
         cases = ('Kela/FPA', 'Lupa- ja valvontavirasto',
                  'Keski-Suomen hyvinvointialue', 'Tampereen kaupunki')
         for publisher in cases:
             with self.subTest(publisher=publisher):
-                fields = source_fields(self.publisher_page(publisher), 'sttinfo', URL, NOW)
+                fields = _sttinfo_parts(self.publisher_page(publisher), URL, NOW, archive=True)[0]
                 self.assertEqual(fields['publisher'], publisher + ' / STT Info')
+
+    def test_exact_publisher_id_required_on_first_use(self):
+        for publisher, issuer in (("Kela/FPA", "69820426"), ("Lupa- ja valvontavirasto", "69821631"),
+                                  ("Keski-Suomen hyvinvointialue", "69821063")):
+            page = self.publisher_page(publisher).replace(b'69820426', issuer.encode())
+            with self.subTest(publisher=publisher):
+                self.assertEqual(source_fields(page, 'sttinfo', URL, NOW)['sttinfo_publisher_id'], issuer)
+                self.assertTrue(sttinfo_publisher_allowed(publisher, issuer)[0])
+                for changed in (page.replace(issuer.encode(), b'100'),
+                                page.replace(b'publisherId=', b'publisherId=100&amp;publisherId='),
+                                page.replace(b'publisherId=', b'unknownId=')):
+                    with self.assertRaises(ValueError):
+                        source_fields(changed, 'sttinfo', URL, NOW)
+        for publisher in ('Tampereen kaupunki', 'Haaga-Helia ammattikorkeakoulu', 'Lupa- ja valvontavirasto'):
+            with self.subTest(publisher=publisher), self.assertRaises(ValueError):
+                source_fields(self.publisher_page(publisher), 'sttinfo', URL, NOW)
 
     def test_parties_companies_associations_and_unknown_publishers_are_rejected(self):
         cases = ('Suomen Sosialidemokraattinen Puolue SDP', 'Esimerkki Oy',
@@ -164,6 +182,54 @@ class STTInfoTests(unittest.TestCase):
             directory = Path(temp) / 'intake' / digest(packet)
             (directory / 'rights.html').write_bytes(
                 self.rights.replace(b'vapaasti', b'ehdollisesti'))
+            with self.assertRaises(ValueError):
+                verify_intake(packet, Path(temp))
+
+    def test_verified_primary_with_related_yle_is_bound_and_replay_stays_structural(self):
+        recipe = {'family': 'finnish-official', 'provider': 'sttinfo',
+                  'url': URL, '_source_raw': self.page}
+        search_url = "https://yle.fi/a/74-10012345"
+        def search(query, limit):
+            return [{"url": search_url, "title": "Kelan aikataulu muuttuu"}]
+
+        class FixedClock(datetime):
+            @classmethod
+            def now(cls, tz=None):
+                return NOW
+
+        raw = ('<meta property="article:published_time" content="' + NOW.isoformat() +
+               '"><article><p>' + 'Yle tavoitti asiakkaan, joka sai vastauksen jo maanantaina. ' * 10 +
+               '</p></article>').encode()
+        with tempfile.TemporaryDirectory() as temp, patch('news_mvp.related.datetime', FixedClock), \
+                patch('news_mvp.related._fetch', return_value=(raw, search_url)):
+            packet, receipt = official.collect(recipe, Path(temp), NOW, search)
+            self.assertEqual(len(packet['sources']), 2)
+            self.assertEqual(packet['sources'][1]['publisher'], 'yle.fi')
+            self.assertEqual(receipt['packet_sha256'], digest(packet))
+            draft = {'category': 'Kotimaa', 'title': 'Kelan aikataulu muuttuu',
+                     'summary': 'Muutos koskee asiakkaiden yhteydenottoja.',
+                     'paragraphs': [
+                         {'text': 'Marraskuun alusta alkaen Kela muuttaa palvelunsa aikataulua.',
+                          'source_ids': ['A']},
+                         {'text': 'Asiakkaiden ei tarvitse jättää uusia hakemuksia.',
+                          'source_ids': ['A']},
+                         {'text': 'Ylen mukaan yksi asiakas sai vastauksen maanantaina.',
+                          'source_ids': ['B']}]}
+            media(packet, draft)
+            verify_intake(packet, Path(temp))
+            old = copy.deepcopy(packet)
+            old['sources'][0].pop('sttinfo_publisher_id')
+            basis = old['publication_basis']
+            basis['source_fields_sha256'] = digest(old['sources'][0])
+            basis.pop('source_policy_sha256')
+            basis.pop('secondary_sha256')
+            media(old, draft, policy_gate=False)
+            with self.assertRaises(ValueError):
+                media(old, draft, policy_gate=True)
+            directory = Path(temp) / 'intake' / digest(packet)
+            altered = copy.deepcopy(packet)
+            altered['sources'][1]['url'] += '-changed'
+            (directory / 'packet.json').write_text(json.dumps(altered))
             with self.assertRaises(ValueError):
                 verify_intake(packet, Path(temp))
 

@@ -201,8 +201,16 @@ class ReleaseV2(unittest.TestCase):
     def test_provider_rotation_and_source_failure_reports(self):
         with patch('news_mvp.discovery.fetch',side_effect=OSError('nasa outage')),patch.object(official,'response',side_effect=OSError('official outage')),patch('news_mvp.data_sources.discover_family',side_effect=OSError('data outage')):
             errors=[];self.assertEqual(discover(self.config,self.now,errors=errors),[])
-            self.assertEqual(len(errors), len(official.PROVIDER_ORDER) -
-                             len(official.POLICE_PROVIDERS) + official.POLICE_FEEDS_PER_TICK + 2)
+            # Espoo has a second endpoint. A full outage must retain both stages
+            # without hiding a missing provider or double-counting another one.
+            active = official.active_police_providers(self.now)
+            self.assertEqual(len(active), official.POLICE_FEEDS_PER_TICK)
+            providers = (set(official.PROVIDER_ORDER) - set(official.POLICE_PROVIDERS)
+                         | active | {'fmi-warnings', 'fintraffic-traffic'})
+            self.assertCountEqual(
+                [(e['provider'], e['stage']) for e in errors],
+                [(provider, 'discovery') for provider in providers]
+                + [('espoo', 'discovery-fallback')])
         with patch('news_mvp.discovery.fetch',return_value=(b'not html','application/json','https://modis.gsfc.nasa.gov/gallery/showall.php')),patch.object(official,'response',return_value=b'<rss><channel/></rss>'),patch('news_mvp.data_sources.discover_family',return_value=[]):
             errors=[];discover(self.config,self.now,errors=errors);self.assertIn('nasa-modis',{e['provider'] for e in errors})
         nasa=b'<a href="individual.php?db_date='+self.now.date().isoformat().encode()+b'">story</a>'

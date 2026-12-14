@@ -12,6 +12,14 @@ AI_CAPTION = 'AI-generoitu kuva. Ei valokuva tapahtumasta.'
 AI_CREDIT = 'AI-kuvitus'
 AI_TERMS_PATH = '/ai-kuvat/'
 AI_TERMS_URL = 'https://uutistenlukija.fi' + AI_TERMS_PATH
+
+
+def generated_credit_html():
+    """Public projection only. Never change the signed caption or pixel evidence."""
+    return (f'<figcaption class="article-hero-caption"><a href="{AI_TERMS_URL}">'
+            f'{AI_CREDIT}</a></figcaption>')
+
+
 # Encode the retired vocabulary solely for rejection/migration compatibility:
 # the obsolete reader label itself must not remain in current source/fixtures.
 RETIRED_IMAGE_STEM = bytes.fromhex('6b7576697475736b7576').decode('ascii')

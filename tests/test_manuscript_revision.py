@@ -57,7 +57,7 @@ class ManuscriptRevision(unittest.TestCase):
                  "published_at": (NOW - timedelta(hours=1)).isoformat(),
                  "text": source_text},
                 {"id": "B", "url": "https://www.example.com/uutiset/testirokotukset",
-                 "publisher": "Esimerkkilehti", "title": "Rokotusaikataulu",
+                 "publisher": "example.com", "related": True, "title": "Rokotusaikataulu",
                  "published_at": (NOW - timedelta(minutes=30)).isoformat(),
                  "text": source_text + " Lehti kertoo samasta aikataulusta."},
             ],
@@ -68,6 +68,11 @@ class ManuscriptRevision(unittest.TestCase):
             }],
             "publication_basis": {"provider": "helsinki", "policy": "official-text-v1"},
         }
+        from news_mvp.source_policy import decision_digest
+        self.packet["publication_basis"].update(
+            source_fields_sha256=digest(self.packet["sources"][0]),
+            secondary_sha256=digest(self.packet["sources"][1:]), related_sources=1,
+            source_policy_sha256=decision_digest())
         old_text = {
             "category": "Kotimaa",
             "title": "Helsingin rokotukset alkoivat",
@@ -103,8 +108,10 @@ class ManuscriptRevision(unittest.TestCase):
             "title": old_text["title"],
             "summary": old_text["summary"],
             "paragraphs": [
-                copy.deepcopy(old_text["paragraphs"][0]),
+                {"text": "Helsingin kaupunki kertoi rokotusten alkaneen.", "source_ids": ["A"]},
                 {"text": "Ajanvaraus on avoinna kaupungin palvelussa.", "source_ids": ["A"]},
+                {"text": "Example.com kertoi saman aikataulun.",
+                 "source_ids": ["B"]},
             ],
         }
         self.job_id = ingest(self.config, self.packet, NOW)["id"]
@@ -311,6 +318,9 @@ class ManuscriptRevision(unittest.TestCase):
         current_packet = copy.deepcopy(self.packet)
         for source in current_packet["sources"]:
             source["published_at"] = (datetime.now(timezone.utc) - timedelta(minutes=1)).isoformat()
+        current_packet["publication_basis"].update(
+            source_fields_sha256=digest(current_packet["sources"][0]),
+            secondary_sha256=digest(current_packet["sources"][1:]))
         with database(self.config["state_dir"]) as store:
             with store.db:
                 store.db.execute(

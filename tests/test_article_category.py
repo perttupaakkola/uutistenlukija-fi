@@ -122,30 +122,29 @@ class ArticleAndCategoryRendering(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,'Related thumbnail differs'):
             check_related_thumbnails(changed,target)
 
-    def test_article_hero_has_small_generated_caption_and_rights_sit_after_prose(self):
+    def test_article_hero_has_one_linked_credit_and_sources_follow_the_prose(self):
         jobs,output,_=self.render([('Kulttuuri','a'),('Kulttuuri','b')])
         html=self.article_text(output,jobs[0])
         hero=HERO_RE.search(html)
         self.assertIsNotNone(hero,'hero must be figure.article-hero')
         self.assertIn('<figcaption class="article-hero-caption">',hero.group(1))
         scan=PageScan();scan.feed(html)
-        self.assertEqual(scan.captions,[self.packet['image']['caption']])
+        self.assertEqual(scan.captions,['AI-kuvitus'])
         self.assertIn('width="',hero.group(1));self.assertIn('height="',hero.group(1))
         self.assertIn('referrerpolicy="no-referrer"',hero.group(1))
         self.assertNotIn('portal-lead__image-label',hero.group(1))
         self.assertNotIn('AI-generoitu kuva · tekoälyllä luotu',html)
         prose_end=html.index('</div>',html.index('<div class="content">'))
-        rights=html.index('<section class="image-rights">')
         sources=html.index('<section class="sources">')
         related=html.index('<section class="related">')
-        self.assertLess(prose_end,rights,'image rights must follow the prose')
-        self.assertLess(sources,rights,'image rights sit alongside the sources')
-        self.assertLess(rights,related)
-        self.assertIn('AI-kuvitus',html)
-        self.assertIn('AI-kuvien käyttöehdot',html)
-        # The complete honest caption and the licence terms link both stay.
-        self.assertIn(self.packet['image']['caption'],html)
-        self.assertIn(self.packet['image']['license_url'],html)
+        self.assertLess(prose_end,sources)
+        self.assertLess(sources,related)
+        self.assertNotIn('<section class="image-rights">',html)
+        self.assertNotIn('AI-kuvien käyttöehdot',html)
+        self.assertNotIn(self.packet['image']['caption'],html)
+        url=self.packet['image']['license_url']
+        self.assertIn(f'<a href="{url}">AI-kuvitus</a>',hero.group(1))
+        self.assertEqual(html.count(url),1)
         # Stored model name is internal: it may never appear in reader markup.
         self.assertNotIn(IMAGE_MODEL,html)
         self.assertNotIn(CREDIT_FROM_MODEL,html)
@@ -160,7 +159,7 @@ class ArticleAndCategoryRendering(unittest.TestCase):
             '<nav class="article-breadcrumb"', '<h1>', 'class="article-meta"',
             '<p class="lead">', '<figure class="article-hero">', '<div class="content">',
             '<nav class="article-actions"', '<section class="sources">',
-            '<a class="article-corrections"', '<section class="related">',
+            '<a class="article-corrections"', '<a class="article-report"', '<section class="related">',
             '<h2>Samasta osastosta</h2>',
         )
         for marker in ordered:

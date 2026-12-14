@@ -786,17 +786,10 @@ def public_bundle(store,job,state,*,site_refresh=False):
                 verify_policy_ids=set() if site_refresh else {job['id']},snapshot=snapshot)
     privacy='''<article class="story"><h1>Tietosuoja ja evästeet</h1><p>Voit käyttää uutispalvelua sallimatta analytiikkaa. Luvallasi käytämme Google Analyticsia sivuston käytön mittaamiseen. Emme käytä mainonnan evästeitä.</p><p>Suostumus tallennetaan selaimeesi. Voit muuttaa valintaasi sivun Evästeasetukset-painikkeella. Analytiikan poistaminen käytöstä poistaa tämän sivuston Google Analytics -evästeet selaimesta.</p><p>Palvelun tuotantotapa kuvataan <a href="/tietoja/">Tietoa Uutistenlukijasta</a> -sivulla ja korjauskäytäntö <a href="/korjaukset/">Korjausperiaatteissa</a>.</p></article>'''
     atomic_write(site/'tietosuoja/index.html',page('Tietosuoja ja evästeet',privacy,'/tietosuoja/',snapshot=snapshot))
-    # Terms for AI images. This is the license_url/source_url of every generated article
-    # image, so it must exist and must actually describe the image rights - pointing that field
-    # at the privacy page was rejected by the independent reviewer, correctly.
-    illustrations = '''<article class="story"><h1>AI-generoidut kuvat</h1>
-<p>Osa uutisten kuvista on tekoälyn tuottamia. Ne eivät ole valokuvia todellisista tapahtumista eivätkä esitä todellisia henkilöitä.</p>
-<p>Artikkelissa tekoälyllä tuotettu kuva merkitään suoraan kuvan alla.</p>
-<p>AI-generoitu kuva perustuu tarkastetun uutisen sisältöön ja voi näyttää realistiselta. Se ei esitä keksittyä todellista henkilöä tai uutistapahtumaa.</p>
-<p>Ensin arvioimme 2–3 artikkeliin sopivaa kuva-aihetta ja etsimme niihin käyttöoikeudeltaan varmistettuja oikeita kuvia. Oikea kuva valitaan vain, jos sen näkyvä sisältö vastaa artikkelia vähintään 8/10. Muuten tuotamme parasta turvallista kuva-aihetta vastaavan AI-kuvan ja tarkastamme myös sen. Lähdetekstin käyttöehdot eivät yksin anna oikeutta lähteen valokuviin. Valokuvan tekijä, lähde ja käyttöehdot ilmoitetaan artikkelin käyttöoikeusosiossa.</p>
-<p>AI-kuvan tuottamiseen käytetty malli ja kehotteen tarkiste tallennetaan julkaisurekisteriin.</p>
-</article>'''
-    atomic_write(site/'ai-kuvat/index.html',page('AI-generoidut kuvat',illustrations,'/ai-kuvat/',snapshot=snapshot))
+    # Preserve the route in historic provenance without promoting a terms page.
+    illustrations = '<article class="story"><h1>Kuvat</h1><p><a href="/lahteet/#kuvat">Kuvien lähteet</a></p></article>'
+    atomic_write(site/'ai-kuvat/index.html',page('Kuvat', illustrations, '/ai-kuvat/',
+                 head_meta='<meta name="robots" content="noindex">', snapshot=snapshot))
     # A reused build directory must not re-publish the superseded generated
     # terms page. Remove only that known derived page after verifying its own
     # canonical identity; protected source/state/history is never touched.
@@ -828,8 +821,7 @@ def public_bundle(store,job,state,*,site_refresh=False):
              _sitemap_url_entry('https://uutistenlukija.fi'+ABOUT_PATH),
              _sitemap_url_entry('https://uutistenlukija.fi'+CORRECTIONS_PATH),
              _sitemap_url_entry('https://uutistenlukija.fi'+SOURCES_PATH),
-             _sitemap_url_entry('https://uutistenlukija.fi'+EARNINGS_METHOD_PATH),
-             _sitemap_url_entry('https://uutistenlukija.fi/ai-kuvat/')]
+             _sitemap_url_entry('https://uutistenlukija.fi'+EARNINGS_METHOD_PATH)]
     entries+=_article_sitemap_entries(ids,title_by_id,article_mod,news_by_id)
     # Rendered archive pages are published pages too; the sitemap must list them.
     # Symlinked roots/directories/index files and nonnumeric or leading-zero names are not pages.

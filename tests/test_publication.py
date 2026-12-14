@@ -1,4 +1,3 @@
-import copy
 import json
 import tempfile
 import unittest
@@ -13,6 +12,7 @@ from news_mvp.publish import ensure_table,publish
 from news_mvp.site import render_site
 from news_mvp.store import database
 from news_mvp.intake import ArticleHTML
+from tests.publication_fixtures import municipal_packet
 
 
 class Publication(unittest.TestCase):
@@ -20,7 +20,7 @@ class Publication(unittest.TestCase):
         from news_mvp.publish import UncommittedPreparationError
         draft=FixtureModel().call('writer',self.packet)
         draft['image']={'sha256':'a'*64,'local_path':'media/'+('a'*64)+'.jpg','url':'https://example.invalid/image.jpg','source_url':'https://example.invalid/story','license_url':'https://example.invalid/rights','license':'isolated test rights','alt':'Test','credit':'Test'}
-        packet=copy.deepcopy(self.packet);packet['image']=draft['image'];packet['fixture']=False
+        packet=municipal_packet(self.packet, draft)
         job={'id':self.job,'packet':json.dumps(packet),'draft':json.dumps(draft),'review':json.dumps({'approved':True,'draft_sha256':digest(draft),'reasons':['isolated test']})}
         with database(self.config['state_dir']) as store:
             ensure_table(store)
@@ -63,7 +63,7 @@ class Publication(unittest.TestCase):
 
     def test_dispatch_visibility_delay_never_dispatches_twice(self):
         draft=FixtureModel().call('writer',self.packet);draft['image']={'sha256':'a'*64,'local_path':'media/'+('a'*64)+'.jpg','url':'https://example.invalid/image.jpg','source_url':'https://example.invalid/story','license_url':'https://example.invalid/rights','license':'isolated test rights','alt':'Test','credit':'Test'}
-        packet=copy.deepcopy(self.packet);packet['image']=draft['image'];packet['fixture']=False
+        packet=municipal_packet(self.packet, draft)
         job={'id':self.job,'packet':json.dumps(packet),'draft':json.dumps(draft),'review':json.dumps({'approved':True,'draft_sha256':digest(draft),'reasons':['isolated test']})}
         with database(self.config['state_dir']) as store:
             ensure_table(store)
@@ -82,7 +82,7 @@ class Publication(unittest.TestCase):
         import subprocess
         from news_mvp import publish as pub
         draft=FixtureModel().call('writer',self.packet);draft['image']={'sha256':'a'*64,'local_path':'media/'+('a'*64)+'.jpg','url':'https://example.invalid/image.jpg','source_url':'https://example.invalid/story','license_url':'https://example.invalid/rights','license':'isolated test rights','alt':'Test','credit':'Test'}
-        packet=copy.deepcopy(self.packet);packet['image']=draft['image'];packet['fixture']=False
+        packet=municipal_packet(self.packet, draft)
         job={'id':self.job,'packet':json.dumps(packet),'draft':json.dumps(draft),'review':json.dumps({'approved':True,'draft_sha256':digest(draft),'reasons':['isolated test']})}
         with database(self.config['state_dir']) as store:
             ensure_table(store)
@@ -118,7 +118,7 @@ class Publication(unittest.TestCase):
         from news_mvp import publish as pub
         commit='d70eea416cec9dda735f5dbc5322d63e51fc98f8'
         draft=FixtureModel().call('writer',self.packet);draft['image']={'sha256':'a'*64,'local_path':'media/'+('a'*64)+'.jpg','url':'https://example.invalid/image.jpg','source_url':'https://example.invalid/story','license_url':'https://example.invalid/rights','license':'isolated test rights','alt':'Test','credit':'Test'}
-        packet=copy.deepcopy(self.packet);packet['image']=draft['image'];packet['fixture']=False
+        packet=municipal_packet(self.packet, draft)
         job={'id':self.job,'packet':json.dumps(packet),'draft':json.dumps(draft),'review':json.dumps({'approved':True,'draft_sha256':digest(draft),'reasons':['isolated test']})}
         runs=[{'databaseId':43096348961,'status':'completed','conclusion':'startup_failure','headSha':commit}]
         with database(self.config['state_dir']) as store:
@@ -151,7 +151,7 @@ class Publication(unittest.TestCase):
         from news_mvp import publish as pub
         commit='62137a850207b9f74386ce1c61fc4389a7562f01'
         draft=FixtureModel().call('writer',self.packet);draft['image']={'sha256':'a'*64,'local_path':'media/'+('a'*64)+'.jpg','url':'https://example.invalid/image.jpg','source_url':'https://example.invalid/story','license_url':'https://example.invalid/rights','license':'isolated test rights','alt':'Test','credit':'Test'}
-        packet=copy.deepcopy(self.packet);packet['image']=draft['image'];packet['fixture']=False
+        packet=municipal_packet(self.packet, draft)
         job={'id':self.job,'packet':json.dumps(packet),'draft':json.dumps(draft),'review':json.dumps({'approved':True,'draft_sha256':digest(draft),'reasons':['isolated test']})}
         with database(self.config['state_dir']) as store:
             ensure_table(store)
@@ -183,7 +183,7 @@ class Publication(unittest.TestCase):
         commit='7515f29a92537603eb87550d2b30f5231c87ea1d'
         step='Deploy to Cloudflare Pages (bounded retry on Cloudflare-side errors)'
         draft=FixtureModel().call('writer',self.packet);draft['image']={'sha256':'a'*64,'local_path':'media/'+('a'*64)+'.jpg','url':'https://example.invalid/image.jpg','source_url':'https://example.invalid/story','license_url':'https://example.invalid/rights','license':'isolated test rights','alt':'Test','credit':'Test'}
-        packet=copy.deepcopy(self.packet);packet['image']=draft['image'];packet['fixture']=False
+        packet=municipal_packet(self.packet, draft)
         job={'id':self.job,'packet':json.dumps(packet),'draft':json.dumps(draft),'review':json.dumps({'approved':True,'draft_sha256':digest(draft),'reasons':['isolated test']})}
         runs=[{'databaseId':43451905694,'status':'completed','conclusion':'failure','headSha':commit}]
         with database(self.config['state_dir']) as store:

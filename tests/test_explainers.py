@@ -49,9 +49,9 @@ class Explainers(unittest.TestCase):
         paragraphs = []
         for index, label in enumerate(SECTION_LABELS):
             # Exactly 100 words per section: the schema's lower bound is exercised.
-            words = [f"asia{index}"] * 100
+            words = ["päätöksen"] + [f"asia{index}"] * 99
             paragraphs.append({"section": label, "text": " ".join(words) + ".",
-                               "source_ids": ["A", "B"]})
+                               "source_ids": ["A"]})
         return {"kind": "explainer", "title": "Mitä Kelan päätös tarkoittaa – vaikutukset",
                 "summary": "Päätös muuttaa lähteissä kuvattuja etuuksia ja aikatauluja.",
                 "category": "Kotimaa", "paragraphs": paragraphs, "image": image}
@@ -123,7 +123,7 @@ class Explainers(unittest.TestCase):
         self.assertEqual(media(packet, draft)["text_only"]["policy"],
                          "explainer-sources-v2")
 
-    def test_he_157_2026_is_not_a_google_primary_and_reporting_falls_back_to_a(self):
+    def test_irrelevant_primary_does_not_promote_a_newsroom_to_a(self):
         fixture = json.loads((Path(__file__).parent / "fixtures" / "explainers" /
                               "he157-google.json").read_text())
         topic = fixture["topic"]
@@ -141,11 +141,8 @@ class Explainers(unittest.TestCase):
         self.assertFalse(overlap["passed"])
         self.assertEqual(overlap["matched_terms"], [])
         packet = build_packet(topic, search, now=NOW, relevance_checker=checker)
-        self.assertIsNotNone(packet)
-        self.assertEqual(packet["sources"][0]["primary_type"], "original_reporting")
-        self.assertNotEqual(packet["sources"][0]["url"], he["url"])
+        self.assertIsNone(packet)
         self.assertNotIn(he["url"], checked)
-        validate_packet(packet, NOW, 48)
 
     def test_reader_impact_outranks_and_filters_corporate_regulatory_dispute(self):
         headlines = [
@@ -175,7 +172,7 @@ class Explainers(unittest.TestCase):
         self.assertGreater(topics[0]["impact_score"], 0)
         self.assertIn("benefits", topics[0]["impact_reasons"])
 
-    def test_model_relevance_can_reject_overlap_and_force_reporting_fallback(self):
+    def test_rejected_official_match_withholds_instead_of_using_reporting(self):
         reports = [
             hit("https://www.mtv.fi/uutiset/asumistuki", "Kelan asumistuki muuttuu"),
             hit("https://www.iltalehti.fi/politiikka/a/asumistuki", "Asumistuen muutos"),
@@ -198,8 +195,11 @@ class Explainers(unittest.TestCase):
 
         self.assertIsNone(build_packet(topic, search, now=NOW))
         packet = build_packet(topic, search, now=NOW, relevance_checker=checker)
-        self.assertEqual(packet["sources"][0]["primary_type"], "original_reporting")
-        self.assertNotEqual(packet["sources"][0]["publisher"], "kela.fi")
+        self.assertIsNone(packet)
+
+    def test_official_primary_render_readback(self):
+        packet = self.packet()
+        self.assertEqual(packet["sources"][0]["primary_type"], "official_document")
         self.assertTrue(packet["publication_basis"]["primary_relevance"]["model"]["relevant"])
 
         raw = b"\xff\xd8\xffexplainer-test-image"

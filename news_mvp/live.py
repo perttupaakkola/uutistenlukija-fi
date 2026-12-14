@@ -319,7 +319,7 @@ def _live_tick(config_path):
                         # publisher. Best-effort by design: no searcher (or a failing one)
                         # leaves the packet exactly as it was.
                         collector_options = {}
-                        if collector is collect and config.get('related_sources', True):
+                        if collector is collect and config.get('related_sources') is True:
                             searcher = _related_searcher()
                             if searcher is not None:
                                 collector_options['search'] = searcher

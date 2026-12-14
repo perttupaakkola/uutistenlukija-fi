@@ -33,7 +33,11 @@ class EditorialFrontpageCorrection(unittest.TestCase):
         caption = 'AI-generoitu kuva. Ei valokuva tapahtumasta.'
         image = {'alt':'AI-generoitu kuva: neutraali rakennus.','caption':caption,
                  'generated':True,'license_url':'https://uutistenlukija.fi/ai-kuvat/'}
-        self.assertEqual(site.article_hero_figure(image,'/image.jpg').count(caption),1)
+        hero = site.article_hero_figure(image,'/image.jpg')
+        self.assertNotIn(caption,hero)
+        self.assertEqual(hero.count('<a href="https://uutistenlukija.fi/ai-kuvat/">AI-kuvitus</a>'),1)
+        self.assertEqual(image['caption'],caption)
+        self.assertNotIn('AI-kuvien käyttöehdot',site.page('Etusivu','', '/'))
         self.assertNotIn(caption,site.homepage_image_figure(image,'/image.jpg',False))
         self.assertNotIn(caption,site.image_rights_html(image))
 

@@ -19,8 +19,11 @@ class HeaderTidyTests(unittest.TestCase):
         self.assertNotIn("Tallenna", rendered)
         self.assertNotIn(">Lähde<", header)
         self.assertNotIn("ennuste</small>", header)
-        self.assertIn("Ilmatieteen laitos, CC BY 4.0", header)
-        self.assertIn("Säätiedot: Ilmatieteen laitos (CC BY 4.0)", rendered)
+        self.assertIn("MET Norway, CC BY 4.0", header)
+        self.assertNotIn("Ilmatieteen laitos", header)
+        self.assertIn('href="https://api.met.no/weatherapi/locationforecast/2.0/documentation">MET Norway</a>', rendered)
+        self.assertIn('href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>', rendered)
+        self.assertIn("Lämpötila on pyöristetty.", rendered)
 
     def test_missing_weather_is_hidden_and_search_uses_wide_class(self):
         rendered = site.page("Etusivu", "<p>Uutiset</p>", "/", snapshot={})
