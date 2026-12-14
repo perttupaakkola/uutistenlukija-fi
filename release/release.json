@@ -4,211 +4,166 @@
   "origin": "https://uutistenlukija.fi",
   "ga4_id": "G-35XERS8V6J",
   "source_commit": "b6a3e90abd83fc1b1745d8d0a7611be31a174f87",
-  "job_id": "9ef41153022dccef7f93d2caa18d4392ae0f6de22c40d3849d356939be543f66",
-  "packet_sha256": "0934f81a9ccc5f7c86b0356d550785c1e9ceb7f3a3109cebb5e2790ad009b078",
-  "draft_sha256": "914b08a8db069ea82b62a25a091baba24a1dcbb00aa1b83af9e91cbd40bbe205",
-  "image_sha256": "46c7daa2ac9b6ba17bf6a054b22aae8c874fa8da294fc364bfe1b7de9c05a5f1",
+  "job_id": "a8241d579205921e646ffb359b303cfc7a354ad7def7e8c2c2b2321576886987",
+  "packet_sha256": "8953c12ef77c4f4a74c55c5aa7bcba956d60b63ca4ceee7447056bb71b9fa26f",
+  "draft_sha256": "75afaa96885563d9a3373ad33368faf47ad0ec14142ffe61cbd6080577d31653",
+  "image_sha256": "e5a01b06c2f95c3d19e5a6c17e981278f8c460e0d16e6b63b2f12fdd55ea9ac4",
   "text_only": {
     "policy": "official-text-v1",
     "policy_sha256": "d01ef84b79a4da8fa0dfa006a670e7fcb06acd84f4a5adaa43a0536b0f4742c8",
-    "provenance_sha256": "309d2c95a39b24397134aefe5000f1db59acb9aac3be9597a0deb8e70714769f"
+    "provenance_sha256": "29eb72a5948990a92d5ecd301119805dc79eaa32519eb11500d658fe7d00c1f3"
   },
   "stock_image": {
-    "alt": "Kuvituskuva: Pyörillä kulkeva robottimönkijä seisoo harmaalla, kraatterisella pinnalla mustan taivaan alla.",
+    "alt": "Kuvituskuva: Leveät kiviportaat ja tummat metallikaiteet johtavat koristeellisen keltaisen rakennuksen kaarioville.",
     "caption": "Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.",
     "classifier_output": {
-      "category": "Tiede",
+      "category": "Kotimaa",
       "concepts": [
         {
-          "depictable_scene": "Kuusipyöräinen robottimönkijä seisoo harmaalla, pölyisellä ja kraatterien täplittämällä Kuun pinnalla; mönkijän rungossa näkyy aurinkopaneeli ja kameramasto, ja taustalla on musta avaruus ja kaukainen Kuun horisontti.",
+          "depictable_scene": "Lisensoitu todellinen valokuva Oulun kaupungintalon julkisivusta ja pääsisäänkäynnistä kadulta päin kuvattuna, rakennus kokonaan näkyvissä kuvan pääaiheena.",
           "must_avoid": [
-            "people",
-            "astronauts",
-            "faces",
-            "hands",
-            "readable text",
-            "logos",
-            "replica of a real named spacecraft"
+            "identifiable people in the foreground",
+            "unrelated buildings as the main subject"
           ],
           "must_show": [
-            "wheeled robotic rover",
-            "grey cratered lunar surface"
+            "Oulu city hall building facade",
+            "main entrance of the historic building"
           ],
           "rank": 1,
-          "safe_to_generate": true,
-          "search_queries": [
-            "lunar rover surface",
-            "robotic rover Moon surface",
-            "ESA lunar exploration rover",
-            "Kuu robottimönkijä",
-            "rover regolith craters"
-          ],
-          "subject": "Robottien avaruustutkimus Kuussa"
-        },
-        {
-          "depictable_scene": "Euroopan avaruusjärjestön jäsenmaiden edustajat istuvat pitkien kokouspöytien ääressä suuressa kokoussalissa Roomassa; pöydillä on mikrofoneja ja salissa näkyy jäsenmaiden lippuja.",
-          "must_avoid": [
-            "fabricated likeness of Timo Jaatinen",
-            "staged or unrelated conference"
-          ],
-          "must_show": [
-            "delegates seated at conference tables",
-            "row of national flags"
-          ],
-          "rank": 2,
           "safe_to_generate": false,
           "search_queries": [
-            "ESA ministerial council Rome",
-            "ESA ministerial meeting 2026",
-            "IMM26 Rome ESA",
-            "European Space Agency council delegates",
-            "conference table microphones flags"
+            "Oulun kaupungintalo",
+            "Oulu city hall",
+            "Oulun kaupungintalo julkisivu",
+            "Oulu city hall building exterior"
           ],
-          "subject": "ESA:n ministeritason kokous Roomassa"
+          "subject": "Oulun kaupungin hallintorakennus, kaupungintalo"
         },
         {
-          "depictable_scene": "Aurinkopaneelein varustettu satelliitti kiertää Maata; sen alla näkyy Maan kaareva horisontti, sininen ilmakehän reuna, pilviä ja meren pintaa, taustalla musta avaruus.",
+          "depictable_scene": "Suuret painetut kaupunkikarttapaperit levitettyinä vaalealle puupöydälle, katuverkon viivat, korttelirajat ja vesistöjen siniset alueet näkyvissä, osa arkeista rullalle käärittyinä pöydän reunalla, tasainen luonnonvalo ikkunasta.",
           "must_avoid": [
-            "people",
-            "astronauts",
-            "hands",
-            "readable text",
-            "logos",
-            "replica of a real named spacecraft"
+            "people, faces, hands or any body parts",
+            "readable text, place names or logos",
+            "computer screens or server equipment"
           ],
           "must_show": [
-            "satellite with solar panels",
-            "curved Earth horizon"
+            "large paper map sheet with street grid lines",
+            "rolled paper map sheets"
+          ],
+          "rank": 2,
+          "safe_to_generate": true,
+          "search_queries": [
+            "paper city map sheets",
+            "kaupunkisuunnittelu kartta paperi",
+            "printed street map on table",
+            "rolled city plan maps",
+            "Oulu kaupunkikartta paperi"
+          ],
+          "subject": "kaupunkisuunnittelu ja kartta-aineistojen kauppa"
+        },
+        {
+          "depictable_scene": "Tyhjä tasainen rakennustontti, jonka kulmiin on lyöty maahan puiset merkkipaalut, paalujen välillä kiristetty merkintänaru, taustalla matalaa pensaikkoa ja harmaa pilvinen taivas.",
+          "must_avoid": [
+            "people, faces, hands or any body parts",
+            "construction machinery",
+            "readable signs or text"
+          ],
+          "must_show": [
+            "wooden survey marker stakes in the ground",
+            "empty flat building plot"
           ],
           "rank": 3,
           "safe_to_generate": true,
           "search_queries": [
-            "satellite Earth orbit",
-            "satellite solar panels orbit",
-            "ESA satellite Earth orbit",
-            "Maan kiertorata satelliitti"
+            "empty building plot stakes",
+            "tyhjä rakennustontti",
+            "wooden survey stakes plot",
+            "rakennustontti merkkipaalut",
+            "Oulu rakennustontti"
           ],
-          "subject": "Avaruustutkimus Maan kiertoradalla"
+          "subject": "tonttipalvelua koskeva rakennustontti"
         }
       ],
       "version": "article-first-v1"
     },
-    "credit": "Photo by NASA on Wikimedia Commons",
+    "credit": "Photo by Estormiz on Wikimedia Commons",
     "depicted": null,
     "generated": false,
     "hotlink": false,
-    "license": "Public domain",
-    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-    "local_path": "media/46c7daa2ac9b6ba17bf6a054b22aae8c874fa8da294fc364bfe1b7de9c05a5f1.jpg",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "local_path": "media/e5a01b06c2f95c3d19e5a6c17e981278f8c460e0d16e6b63b2f12fdd55ea9ac4.jpg",
     "pixel_review": {
-      "alt_fi": "Pyörillä kulkeva robottimönkijä seisoo harmaalla, kraatterisella pinnalla mustan taivaan alla.",
+      "alt_fi": "Leveät kiviportaat ja tummat metallikaiteet johtavat koristeellisen keltaisen rakennuksen kaarioville.",
       "approved": true,
-      "article_text_sha256": "5d156fa339494a0bd065e6eb32b82bc309c07419875eb04b7df129c3fd046d0b",
-      "concept_sha256": "9a4b5b5427d29921b2478421586f8e616ecdc2a05b60f22ac8cd94f4fb514358",
-      "description": "A wheeled robotic rover with a rectangular body and camera mast stands on grey, uneven, cratered terrain beneath a black sky.",
+      "article_text_sha256": "d22ea3c37bcd0555163f0e870e9419dce0c9af975fbc5faeb5412a2246f096be",
+      "concept_sha256": "d15bdd63f7a4f2a1baee943543b3ef95a1677b7e7851a6c786f0222c13e7f73a",
+      "description": "Broad stone stairs with dark metal railings lead to three arched wooden doorways in an ornate ochre building facade. No people are visible.",
+      "face_audit": {
+        "children_faces_present": false,
+        "reason": "The image shows a building entrance and stairs with no visible people or faces.",
+        "recognizable_faces_present": false,
+        "visible_people_count": 0
+      },
       "fit_score": 8,
-      "image_sha256": "46c7daa2ac9b6ba17bf6a054b22aae8c874fa8da294fc364bfe1b7de9c05a5f1",
+      "image_sha256": "e5a01b06c2f95c3d19e5a6c17e981278f8c460e0d16e6b63b2f12fdd55ea9ac4",
       "model": "codex-oauth:gpt-6.1-sol",
       "must_show_visible": [
         true,
         true
       ],
       "no_people": true,
-      "reason": "The visible rover and lunar terrain match the selected concept and concretely illustrate the article's discussion of robotic exploration of the Moon. The scene does not document the ministerial meeting or establish an ESA connection.",
-      "reviewed_at": "2026-12-14T12:26:28.732995+00:00",
+      "reason": "The visible historic facade and entrance are compatible with the supplied Oulu City Hall identity, providing a concrete municipal subject relevant to the city's service outage. The photograph shows only part of the building rather than the entire building requested in the concept, and does not document the suspected breach or outage.",
+      "reviewed_at": "2026-12-14T16:33:44.315762+00:00",
       "source_context": {
-        "image_sha256": "46c7daa2ac9b6ba17bf6a054b22aae8c874fa8da294fc364bfe1b7de9c05a5f1",
-        "license": "Public domain",
-        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "photo_id": "wikimedia-192392643",
-        "photo_url": "https://commons.wikimedia.org/wiki/File:Lunar%20Logistics%20Rover%20(logistics-rover-beautyshot).png",
-        "photographer": "NASA",
+        "image_sha256": "e5a01b06c2f95c3d19e5a6c17e981278f8c460e0d16e6b63b2f12fdd55ea9ac4",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "photo_id": "wikimedia-84557847",
+        "photo_url": "https://commons.wikimedia.org/wiki/File:Oulu%20City%20Hall%20Stairs%2020180520.jpg",
+        "photographer": "Estormiz",
         "provider": "wikimedia",
-        "title": "Lunar Logistics Rover (logistics-rover-beautyshot).png"
+        "title": "Oulu City Hall Stairs 20180520.jpg"
       },
-      "source_context_sha256": "b848c36c18831f0a32e381419d592db78e2e4e37389c6976476ce136fccc5331",
-      "text_audit": {
-        "examples": [],
-        "readable_text_present": false
-      }
+      "source_context_sha256": "ab3b00b80674beca613510e8f4180866e461d0785032293b61c7d72adf124266"
     },
     "pixels": {
-      "height": 1080,
+      "height": 1173,
       "mode": "RGB",
-      "variance": 2430.7,
+      "variance": 6134.0,
       "width": 1920
     },
     "relevance_check": {
       "accepted": true,
-      "evidence": "A wheeled robotic rover with a rectangular body and camera mast stands on grey, uneven, cratered terrain beneath a black sky.",
+      "evidence": "Broad stone stairs with dark metal railings lead to three arched wooden doorways in an ornate ochre building facade. No people are visible.",
       "matched": [
-        "cratered",
-        "grey",
-        "robotic",
-        "rover",
-        "wheeled"
+        "building",
+        "facade"
       ],
       "method": "vision",
       "reason": "Exact-pixel full-article score meets the 8/10 threshold"
     },
     "selection_evidence": {
-      "article_text_sha256": "5d156fa339494a0bd065e6eb32b82bc309c07419875eb04b7df129c3fd046d0b",
-      "decision_sha256": "3815ec34a0418f1036f93416e89eff708071da0620cd0aa77990d06be917ff6f",
+      "article_text_sha256": "d22ea3c37bcd0555163f0e870e9419dce0c9af975fbc5faeb5412a2246f096be",
+      "decision_sha256": "f575ed62e56a5e3bb0c47e3c8e53083a62720d3736c2fb0212f012f3195ec384",
       "minimum_real_fit": 8,
       "searches": [
         {
           "candidates": [],
           "concept_rank": 1,
           "outcome": "no_qualifying_candidate",
-          "provider": "pexels",
+          "provider": "archive-image",
           "queries": [
-            "lunar rover surface",
-            "robotic rover Moon surface",
-            "ESA lunar exploration rover"
+            "already deployed rights-pinned image"
           ]
         },
         {
-          "candidates": [
-            {
-              "approved": false,
-              "fit_score": 6,
-              "image_sha256": "f444f5cc0025d8bffc4eedf7e637c2ef96898a2fe06f820bd66176a470db7afa",
-              "license": "Unsplash License",
-              "reason": "The vehicle relates broadly to lunar exploration mentioned in the article, but its seats and controls suggest a crewed vehicle rather than a clearly robotic rover. The staged rocky surface has no clearly visible craters, so the selected scene's required elements are not established. One or more required concept elements are not visible.",
-              "source_url": "https://unsplash.com/photos/lunar-rover-on-cratered-surface-TtNkNfggLGY?utm_source=uutistenlukija&utm_medium=referral"
-            },
-            {
-              "approved": false,
-              "fit_score": 6,
-              "image_sha256": "03c13f492b63111cd48dafd47f14fddd14a0747eb99319e57a71fbf391ac2689",
-              "license": "Unsplash License",
-              "reason": "The scene relates to lunar exploration, which the article mentions, but the vehicle is not clearly a robotic rover and the visible terrain lacks clear craters. The prominent flag emblems and recognizable lunar vehicle design also conflict with the concept's exclusions. One or more required concept elements are not visible.",
-              "source_url": "https://unsplash.com/photos/lunar-rover-on-dusty-grey-surface-w5cUmcsz8Z8?utm_source=uutistenlukija&utm_medium=referral"
-            },
-            {
-              "approved": false,
-              "fit_score": 6,
-              "image_sha256": "d0e7bcaf4ea03ca2546e2b1cdc0f243e31a58739250e0158fe5800c29ea31995",
-              "license": "Unsplash License",
-              "reason": "The scene relates to the article's mention of human exploration of the Moon, but it shows an astronaut-operated vehicle rather than the selected robotic rover. An astronaut is prominently visible despite the concept's exclusion of people, and clear craters are absent. One or more required concept elements are not visible.",
-              "source_url": "https://unsplash.com/photos/astronaut-on-lunar-rover-Ed2AELHKYBw?utm_source=uutistenlukija&utm_medium=referral"
-            },
-            {
-              "approved": false,
-              "fit_score": 6,
-              "image_sha256": "f444f5cc0025d8bffc4eedf7e637c2ef96898a2fe06f820bd66176a470db7afa",
-              "license": "Unsplash License",
-              "reason": "The vehicle has seats and controls and does not clearly depict a robotic rover. The grey rocky display lacks clearly visible craters. It broadly relates to lunar exploration mentioned in the article but does not show the selected robotic exploration scene or the ESA meeting. One or more required concept elements are not visible.",
-              "source_url": "https://unsplash.com/photos/lunar-rover-on-cratered-surface-TtNkNfggLGY?utm_source=uutistenlukija&utm_medium=referral"
-            }
-          ],
+          "candidates": [],
           "concept_rank": 1,
           "outcome": "no_qualifying_candidate",
-          "provider": "unsplash",
+          "provider": "source-news",
           "queries": [
-            "lunar rover surface",
-            "robotic rover Moon surface",
-            "ESA lunar exploration rover"
+            "cited source image"
           ]
         },
         {
@@ -216,41 +171,37 @@
             {
               "approved": true,
               "fit_score": 8,
-              "image_sha256": "46c7daa2ac9b6ba17bf6a054b22aae8c874fa8da294fc364bfe1b7de9c05a5f1",
-              "license": "Public domain",
-              "reason": "The visible rover and lunar terrain match the selected concept and concretely illustrate the article's discussion of robotic exploration of the Moon. The scene does not document the ministerial meeting or establish an ESA connection.",
-              "source_url": "https://commons.wikimedia.org/wiki/File:Lunar%20Logistics%20Rover%20(logistics-rover-beautyshot).png"
+              "image_sha256": "e5a01b06c2f95c3d19e5a6c17e981278f8c460e0d16e6b63b2f12fdd55ea9ac4",
+              "license": "CC0",
+              "reason": "The visible historic facade and entrance are compatible with the supplied Oulu City Hall identity, providing a concrete municipal subject relevant to the city's service outage. The photograph shows only part of the building rather than the entire building requested in the concept, and does not document the suspected breach or outage.",
+              "source_url": "https://commons.wikimedia.org/wiki/File:Oulu%20City%20Hall%20Stairs%2020180520.jpg"
             }
           ],
           "concept_rank": 1,
           "outcome": "accepted",
           "provider": "wikimedia",
           "queries": [
-            "lunar rover surface",
-            "robotic rover Moon surface",
-            "ESA lunar exploration rover"
+            "Oulun kaupungintalo",
+            "Oulu city hall",
+            "Oulun kaupungintalo julkisivu"
           ]
         },
         {
           "candidates": [],
           "concept_rank": 2,
           "outcome": "no_qualifying_candidate",
-          "provider": "pexels",
+          "provider": "archive-image",
           "queries": [
-            "ESA ministerial council Rome",
-            "ESA ministerial meeting 2026",
-            "IMM26 Rome ESA"
+            "already deployed rights-pinned image"
           ]
         },
         {
           "candidates": [],
           "concept_rank": 2,
           "outcome": "no_qualifying_candidate",
-          "provider": "unsplash",
+          "provider": "source-news",
           "queries": [
-            "ESA ministerial council Rome",
-            "ESA ministerial meeting 2026",
-            "IMM26 Rome ESA"
+            "cited source image"
           ]
         },
         {
@@ -259,9 +210,64 @@
           "outcome": "no_qualifying_candidate",
           "provider": "wikimedia",
           "queries": [
-            "ESA ministerial council Rome",
-            "ESA ministerial meeting 2026",
-            "IMM26 Rome ESA"
+            "paper city map sheets",
+            "kaupunkisuunnittelu kartta paperi",
+            "printed street map on table"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 2,
+          "outcome": "no_qualifying_candidate",
+          "provider": "pexels",
+          "queries": [
+            "paper city map sheets",
+            "kaupunkisuunnittelu kartta paperi",
+            "printed street map on table"
+          ]
+        },
+        {
+          "candidates": [
+            {
+              "approved": false,
+              "fit_score": 6,
+              "image_sha256": "906e205f86c926df89a85451a0e76e68455e9cacbdd8f5e267f6c156dee85413",
+              "license": "Unsplash License",
+              "reason": "The paper street map has a contextual connection to the affected mapping services, but it does not illustrate Oulu's online services or their outage. Rolled map sheets are absent, and the readable place names conflict with the selected concept. One or more required concept elements are not visible.",
+              "source_url": "https://unsplash.com/photos/a-close-up-of-a-map-of-a-city-w3D1rG0W7yI?utm_source=uutistenlukija&utm_medium=referral"
+            },
+            {
+              "approved": false,
+              "fit_score": 5,
+              "image_sha256": "02f0132ca0f6faa05a2b3e692484d0eb6555dbc9f98987b051d5735eeff04522",
+              "license": "Unsplash License",
+              "reason": "The paper map has a contextual connection to the affected mapping services, but it does not depict the online service outage or the selected city-map scene. No street grid or rolled map sheets are clearly visible, and readable place names conflict with the concept's restrictions. One or more required concept elements are not visible.",
+              "source_url": "https://unsplash.com/photos/a-close-up-of-a-map-with-red-lines-r9mw4_XkUwY?utm_source=uutistenlukija&utm_medium=referral"
+            },
+            {
+              "approved": false,
+              "fit_score": 6,
+              "image_sha256": "5bd40d6fe6d7971cf20848d616163c6f7b6a126768822763ff5c09a7e98e323e",
+              "license": "Unsplash License",
+              "reason": "The paper map has a contextual connection to the affected mapping services, but it does not depict the city's online services or suspected breach. Rolled map sheets are absent, and readable place names conflict with the selected concept's restrictions. One or more required concept elements are not visible.",
+              "source_url": "https://unsplash.com/photos/a-close-up-of-a-map-of-a-city-hyUnY1oXthA?utm_source=uutistenlukija&utm_medium=referral"
+            },
+            {
+              "approved": false,
+              "fit_score": 6,
+              "image_sha256": "92671c36ad559349785ecfbc9759e493a7911b8a1596a685f8a9f0e10533a793",
+              "license": "Unsplash License",
+              "reason": "The paper map relates to the mapping and urban planning services affected by the outage, but provides only contextual relevance to the suspected data breach. The selected concept requires rolled map sheets, which are absent; the cylindrical objects are marker pens. One or more required concept elements are not visible.",
+              "source_url": "https://unsplash.com/photos/markers-on-detailed-city-map-tmXQhvsdLAg?utm_source=uutistenlukija&utm_medium=referral"
+            }
+          ],
+          "concept_rank": 2,
+          "outcome": "no_qualifying_candidate",
+          "provider": "unsplash",
+          "queries": [
+            "paper city map sheets",
+            "kaupunkisuunnittelu kartta paperi",
+            "printed street map on table"
           ]
         },
         {
@@ -270,9 +276,38 @@
           "outcome": "no_qualifying_candidate",
           "provider": "google",
           "queries": [
-            "ESA ministerial council Rome",
-            "ESA ministerial meeting 2026",
-            "IMM26 Rome ESA"
+            "paper city map sheets",
+            "kaupunkisuunnittelu kartta paperi",
+            "printed street map on table"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 3,
+          "outcome": "no_qualifying_candidate",
+          "provider": "archive-image",
+          "queries": [
+            "already deployed rights-pinned image"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 3,
+          "outcome": "no_qualifying_candidate",
+          "provider": "source-news",
+          "queries": [
+            "cited source image"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 3,
+          "outcome": "no_qualifying_candidate",
+          "provider": "wikimedia",
+          "queries": [
+            "empty building plot stakes",
+            "tyhjä rakennustontti",
+            "wooden survey stakes plot"
           ]
         },
         {
@@ -281,89 +316,53 @@
           "outcome": "no_qualifying_candidate",
           "provider": "pexels",
           "queries": [
-            "satellite Earth orbit",
-            "satellite solar panels orbit",
-            "ESA satellite Earth orbit"
+            "empty building plot stakes",
+            "tyhjä rakennustontti",
+            "wooden survey stakes plot"
           ]
         },
         {
           "candidates": [
             {
               "approved": false,
-              "fit_score": 6,
-              "image_sha256": "bb27169fac4527418b0248b8fdd76876742f943a4a904b69f8aae5ac8929fe2c",
+              "fit_score": 4,
+              "image_sha256": "2db91b6615aea98670b711370f15d774001613812f748fb083b9fd1fad9b46cf",
               "license": "Unsplash License",
-              "reason": "The scene relates broadly to space activity in Earth orbit, but it does not show the selected satellite with solar panels. It provides only contextual relevance to the ESA funding and exploration policy meeting. One or more required concept elements are not visible.",
-              "source_url": "https://unsplash.com/photos/satellite-orbiting-earth-with-clouds-below--KkCYytNb1s?utm_source=uutistenlukija&utm_medium=referral"
+              "reason": "The visible posts are not clearly survey markers, and the grassy field is not visibly an empty flat building plot. The rural scene does not concretely illustrate Oulu's municipal service outage or suspected data breach; its connection to plot services is only thematic. One or more required concept elements are not visible.",
+              "source_url": "https://unsplash.com/photos/grayscale-photo-of-wooden-post-on-grass-field-QLKgcQwlmjY?utm_source=uutistenlukija&utm_medium=referral"
             },
             {
               "approved": false,
-              "fit_score": 5,
-              "image_sha256": "fcdb75a051a5bedb9610939442f72cefc7b44e587b59fbfe5d7a35b9bb610de0",
+              "fit_score": 3,
+              "image_sha256": "68973ac5cbdbab11c860cbd546debbd830607d029a1c9b76aa8f2da4e7c39567",
               "license": "Unsplash License",
-              "reason": "The scene broadly relates to space exploration and Earth orbit discussed in the article, but it does not clearly show the required satellite with solar panels. The curved Earth horizon is visible, while the unfamiliar surrounding structures do not establish the selected concrete scene. One or more required concept elements are not visible.",
-              "source_url": "https://unsplash.com/photos/earth-and-mars-with-orbital-rings-in-space-jCsuOw8IHmQ?utm_source=uutistenlukija&utm_medium=referral"
+              "reason": "The posts visibly form fencing rather than clearly identifiable survey markers, and the grassland is not visibly an empty building plot. The scene does not concretely illustrate the municipal online service outage or suspected data breach, and its connection to the affected plot service is only speculative. One or more required concept elements are",
+              "source_url": "https://unsplash.com/photos/wooden-fence-posts-in-a-dry-open-field-1kLlCMoTN3E?utm_source=uutistenlukija&utm_medium=referral"
             },
             {
               "approved": false,
-              "fit_score": 6,
-              "image_sha256": "3edf9d1112e54ff1095918c458c2a7f2e66a95598df234fa74f019ae316664d1",
+              "fit_score": 2,
+              "image_sha256": "b8c38a38c21fa345aeb97d6a518fd06f906b89c4b49f9db420df359237bc53a7",
               "license": "Unsplash License",
-              "reason": "The spacecraft relates to the article's space research theme, but the selected scene requires a curved Earth horizon, which is absent. The pixels do not establish a connection to ESA or the ministerial meeting. One or more required concept elements are not visible.",
-              "source_url": "https://unsplash.com/photos/a-satellite-with-solar-panels-against-a-black-background-6Jq_Fj80D0Y?utm_source=uutistenlukija&utm_medium=referral"
+              "reason": "The pixels show a wooden post, but do not establish it as a survey marker or show an empty flat building plot. There is no concrete visible connection to Oulu's municipal online services or their closure over a suspected data breach. One or more required concept elements are not visible.",
+              "source_url": "https://unsplash.com/photos/brown-wooden-post-with-green-grass-So8g_oU4P5k?utm_source=uutistenlukija&utm_medium=referral"
             },
             {
               "approved": false,
-              "fit_score": 6,
-              "image_sha256": "bb27169fac4527418b0248b8fdd76876742f943a4a904b69f8aae5ac8929fe2c",
+              "fit_score": 1,
+              "image_sha256": "a1efb127bcd54586916d4711c24aff58302e3444592da46882f8ec8366de8151",
               "license": "Unsplash License",
-              "reason": "The scene relates broadly to space activity in Earth orbit, but the satellite lacks the required solar panels. Its spherical body and antennas also resemble a recognizable historical spacecraft, rather than a concrete ESA subject discussed in the article. One or more required concept elements are not visible.",
-              "source_url": "https://unsplash.com/photos/satellite-orbiting-earth-with-clouds-below--KkCYytNb1s?utm_source=uutistenlukija&utm_medium=referral"
+              "reason": "The image shows an existing timber building, not an empty flat building plot or wooden survey marker stakes. It has no concrete visible connection to the municipal online service outage or suspected data breach described in the article. Readable signage also conflicts with the selected concept. One or more required concept elements are not visible.",
+              "source_url": "https://unsplash.com/photos/an-old-wooden-building-stands-in-a-forest-wDlaed29go4?utm_source=uutistenlukija&utm_medium=referral"
             }
           ],
           "concept_rank": 3,
           "outcome": "no_qualifying_candidate",
           "provider": "unsplash",
           "queries": [
-            "satellite Earth orbit",
-            "satellite solar panels orbit",
-            "ESA satellite Earth orbit"
-          ]
-        },
-        {
-          "candidates": [
-            {
-              "approved": false,
-              "fit_score": 5,
-              "image_sha256": "47d4a7d63a51742196d28e74b830f1aae0613f3d43460e827cc3c74d2de11a39",
-              "license": "Public domain",
-              "reason": "The spacecraft provide a broad connection to space exploration, but the scene does not clearly show the selected concept of a solar-panel satellite above Earth's curved horizon. The crescent body has no clearly visible clouds, ocean or atmospheric rim identifying Earth, and the scene does not specifically illustrate ESA's funding decisions. One or ",
-              "source_url": "https://commons.wikimedia.org/wiki/File:NASA%20solar%20power%20satellite%20concept%201976.jpg"
-            },
-            {
-              "approved": false,
-              "fit_score": 6,
-              "image_sha256": "e444a5db0a8a02f6dc875af9bff76e9c5cb72c3e41a38aa4913efc2c38f0be83",
-              "license": "Public domain",
-              "reason": "The spacecraft hardware relates to space research, but the visible scene is indoors rather than in Earth orbit. No curved Earth horizon is visible, so the selected concept is only partially represented. One or more required concept elements are not visible.",
-              "source_url": "https://commons.wikimedia.org/wiki/File:THEMIS%20solar%20array%20undergoes%20a%20light%20test.jpg"
-            },
-            {
-              "approved": false,
-              "fit_score": 6,
-              "image_sha256": "e04cc61a4135e94df74b461bb1c6d436747d247388fb9031d501a061f75fa3f7",
-              "license": "Public domain",
-              "reason": "The spacecraft relates to the article's space research theme, but the indoor scene does not depict a satellite orbiting Earth, and no curved Earth horizon is visible. One or more required concept elements are not visible.",
-              "source_url": "https://commons.wikimedia.org/wiki/File:One%20of%20five%20THEMIS%20satellites%20undergoes%20a%20solar%20array%20test.jpg"
-            }
-          ],
-          "concept_rank": 3,
-          "outcome": "unavailable",
-          "provider": "wikimedia",
-          "queries": [
-            "satellite Earth orbit",
-            "satellite solar panels orbit",
-            "ESA satellite Earth orbit"
+            "empty building plot stakes",
+            "tyhjä rakennustontti",
+            "wooden survey stakes plot"
           ]
         },
         {
@@ -372,79 +371,81 @@
           "outcome": "no_qualifying_candidate",
           "provider": "google",
           "queries": [
-            "satellite Earth orbit",
-            "satellite solar panels orbit",
-            "ESA satellite Earth orbit"
+            "empty building plot stakes",
+            "tyhjä rakennustontti",
+            "wooden survey stakes plot"
           ]
         }
       ],
       "selected": {
         "concept_rank": 1,
         "fit_score": 8,
-        "image_sha256": "46c7daa2ac9b6ba17bf6a054b22aae8c874fa8da294fc364bfe1b7de9c05a5f1",
+        "image_sha256": "e5a01b06c2f95c3d19e5a6c17e981278f8c460e0d16e6b63b2f12fdd55ea9ac4",
         "kind": "real"
       },
       "version": "article-first-v1"
     },
-    "sha256": "46c7daa2ac9b6ba17bf6a054b22aae8c874fa8da294fc364bfe1b7de9c05a5f1",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Lunar%20Logistics%20Rover%20(logistics-rover-beautyshot).png",
+    "sha256": "e5a01b06c2f95c3d19e5a6c17e981278f8c460e0d16e6b63b2f12fdd55ea9ac4",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Oulu%20City%20Hall%20Stairs%2020180520.jpg",
     "stock_provenance": {
       "attribution": {
         "changes": "Tallennettu JPEG-muodossa; kuvan sisältöä ei muokattu.",
-        "title": "Lunar Logistics Rover (logistics-rover-beautyshot).png"
+        "title": "Oulu City Hall Stairs 20180520.jpg"
       },
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Lunar_Logistics_Rover_%28logistics-rover-beautyshot%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "license": "Public domain",
-      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "photo_id": "wikimedia-192392643",
-      "photo_url": "https://commons.wikimedia.org/wiki/File:Lunar%20Logistics%20Rover%20(logistics-rover-beautyshot).png",
-      "photographer": "NASA",
-      "photographer_url": "https://commons.wikimedia.org/wiki/File:Lunar%20Logistics%20Rover%20(logistics-rover-beautyshot).png",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Oulu_City_Hall_Stairs_20180520.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "photo_id": "wikimedia-84557847",
+      "photo_url": "https://commons.wikimedia.org/wiki/File:Oulu%20City%20Hall%20Stairs%2020180520.jpg",
+      "photographer": "Estormiz",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:Oulu%20City%20Hall%20Stairs%2020180520.jpg",
       "provider": "wikimedia",
-      "query": "lunar rover surface",
-      "retrieved_at": "2026-12-14T12:26:17Z"
+      "query": "Oulun kaupungintalo",
+      "retrieved_at": "2026-12-14T16:33:28Z"
     },
-    "stock_provenance_sha256": "d3a701bea7c02d01354d329950767af5fd5cacc6e19cd4820588d185da987439",
-    "url": "https://uutistenlukija.fi/media/46c7daa2ac9b6ba17bf6a054b22aae8c874fa8da294fc364bfe1b7de9c05a5f1.jpg"
+    "stock_provenance_sha256": "7ba335ea1a7d6a25ebb18c582e2103afe1f5355af91efcb83f83e3c00b336019",
+    "url": "https://uutistenlukija.fi/media/e5a01b06c2f95c3d19e5a6c17e981278f8c460e0d16e6b63b2f12fdd55ea9ac4.jpg"
   },
-  "new_article_files": [],
+  "new_article_files": [
+    "uutiset/oulun-palautepalvelu-yha-kiinni-epaillyn-tietomurron-vuoksi-a8241d579205/index.html"
+  ],
   "files": {
     "0bce47347326f83e8507a46c6b0c3bdb.txt": "f1a2b584ad8690f8447736e1c18c93360e63182fd2e6fe49ec7359a97c9b40c5",
     "404.html": "69068c498496e5757328c521d0a6481f1ae7b1e942798317b11518e46825d63a",
-    "_redirects": "09ab290941fc2d11356717d448ec1adcfc56b124d37ad5386feaa77ed4ce4212",
+    "_redirects": "528706da7d64805ac694504565135daec58502419f703da5c40c94fec2386322",
     "ai-kuvat/index.html": "d5406b1fcb8df3f02deb7f23af954333f7cf96587f25ed432a3ee7ea74a4acd3",
-    "assets/search-index.json": "a0b64cc38453ed37a6ea424f743fc0f5c530ad798ab6b711dd6962ff6ffeaeec",
-    "categories/kotimaa/index.html": "9abec8b49d7a42171a5cf5d3256cc2ee3a913592a7ba934de0aa6ab712ca426e",
-    "categories/kotimaa/sivu/10/index.html": "952835d4f442f4b12919dd2b8804999fa91832ca98ba370ae66dc8dabf36ad23",
-    "categories/kotimaa/sivu/11/index.html": "41d21437600ef153b31278bc4efc5f260807a9d35a3ffa710dcc452ee2002128",
-    "categories/kotimaa/sivu/12/index.html": "6004c73282c7832115a8c32e50dd2ff9803a0440d8b94e730e4ef066ad77af7a",
-    "categories/kotimaa/sivu/13/index.html": "d8c02b20296fe773316a2b57ccb3616023cdb37731d34a5614bb12a6bbc4d2d1",
-    "categories/kotimaa/sivu/14/index.html": "375091e5c3c8fda824bb5cda0612ceb02dfa9124fa91754839c39d7c8f1540b5",
-    "categories/kotimaa/sivu/15/index.html": "f7b2849f84fc973a7f2ceee4b5b96396cec3d562a6008c62f0a2baf31217afd0",
-    "categories/kotimaa/sivu/16/index.html": "58f439660ebee15130f6acad63cae7f2f45ea0b4d18d79a3563a82de86a30418",
-    "categories/kotimaa/sivu/17/index.html": "18320b93b02e02f8c3af218f54448cab811cf3f34dcd9db65987a4f7b123db1a",
-    "categories/kotimaa/sivu/18/index.html": "dfdc8126d63567c2e2639840d08d7793900634adb5852e1fb2b00da06f11edb1",
-    "categories/kotimaa/sivu/19/index.html": "a652bd80a27346848fd1adf1bb629ba299cace8465136f1048e980bf4df6e949",
-    "categories/kotimaa/sivu/2/index.html": "0210d8461c8c8def0eac3e152734f9c47272500f40e6cd6f260ea10260271c2d",
-    "categories/kotimaa/sivu/20/index.html": "fa15df71eb4fc197625cec213dfee410fa13866f5421132acb43d1404b6ca2b8",
-    "categories/kotimaa/sivu/21/index.html": "2f03a3ef61a68d0d1954867c203d02299a8d00dcf098dd7258c5ea7a541683d0",
-    "categories/kotimaa/sivu/22/index.html": "81ae21ecb6908e15645b0dca71a1e111247614cab638e6039a3f9216f4507e38",
-    "categories/kotimaa/sivu/23/index.html": "87deffd0e05a6ab42f60eff821e3c10dd6f9edbc1bde3a0d8a0fa76ef246e5ca",
-    "categories/kotimaa/sivu/24/index.html": "45d7592497d35d66e69f3b4eb5c0695f485b06c64e1bc04c84287809431851ae",
-    "categories/kotimaa/sivu/25/index.html": "12c676630b262ea613e5455c180725a0a0538ddf3596db7949e170d0fa5870f7",
-    "categories/kotimaa/sivu/26/index.html": "717d2ee47c60155374a77267d2841359d15411f87049b31f25ad67b9ce6c5e9a",
-    "categories/kotimaa/sivu/27/index.html": "f3357e721b15290f31e2fb7858e06f6c54d00193a84c86070bfe3841da985486",
-    "categories/kotimaa/sivu/28/index.html": "14cf9490c499ab43a2fae3a0a663b4fe0883b5080b1db2bfdf288151e89fc4d5",
-    "categories/kotimaa/sivu/29/index.html": "6175714185175998d1aa1c9cbcab872a87d561559baf2e22f35c751178746d99",
-    "categories/kotimaa/sivu/3/index.html": "9cab0fbb9fbebf59b91d293e8c886630bd712d77de01405207f777c62de0dc6b",
-    "categories/kotimaa/sivu/30/index.html": "b06acd4daa063e39d63272c45aeb8e2972ecd8b4303a7d2b73831f4cd11905e0",
-    "categories/kotimaa/sivu/31/index.html": "b18ea6f41054f3113071f7e2a9d24dbf642dffc25857aea61b23c6ff106963af",
-    "categories/kotimaa/sivu/4/index.html": "b891d095f2f9228099a986ac12fb9045f9e3b6412181e6df2c887aa2e8e2a55d",
-    "categories/kotimaa/sivu/5/index.html": "dc0aa81630996a9485be24a6222e2f4c4ca9bb122156c8fdcd7b607635366733",
-    "categories/kotimaa/sivu/6/index.html": "5eb17f2d382d452c0673d1788c56b842efad28248606792293eceb6c9c09854d",
-    "categories/kotimaa/sivu/7/index.html": "cfec7cba51dda9e779f2556c738bf5986b30fae686e18f4c710ecb845e2737ec",
-    "categories/kotimaa/sivu/8/index.html": "465e1976a4f282b07a88ae949259a2324a05d2eb7bbbc4a35fa871569270d3ac",
-    "categories/kotimaa/sivu/9/index.html": "38a9ec38a211a89c010d34ab1095a4c0b5a6d68193bd8f809742eb208c1663b9",
+    "assets/search-index.json": "240305c91bb6108c261b8d299a9fe06cb0099037cb2a77d4bfa21504979b0534",
+    "categories/kotimaa/index.html": "db1854dc6833724e46fa70dd92f5d14c70461d3e3dbde67a16b374b426e33354",
+    "categories/kotimaa/sivu/10/index.html": "dc84ba4063c43188e82bd78d6be912ffc73c33ea483696b06d69ebba79b7bf2d",
+    "categories/kotimaa/sivu/11/index.html": "6b0114cf1f00ca4fd41a860e37ff25df6019b6f4029c26441ceca93c36485b71",
+    "categories/kotimaa/sivu/12/index.html": "46113acff9fc128f7290f39bc3957cf8c8bf4dfd3e407b2413fb9718a945fad2",
+    "categories/kotimaa/sivu/13/index.html": "e9aad2c42ba4bec8346a4dd0d2162d25d776470fc9a29601b13808f63de8f068",
+    "categories/kotimaa/sivu/14/index.html": "3ffee0956c672eadbaa624b29e82ba311edfe674b0db7e7cf5619688f4a3a3d6",
+    "categories/kotimaa/sivu/15/index.html": "8fb08d7336b4325d86392b921b4b5258cb3058bdb4217d7d28fb5d3952a2a356",
+    "categories/kotimaa/sivu/16/index.html": "12b3294d1c072f511daf9055621053501617222eb6b17e22f1962dfeddf2d52c",
+    "categories/kotimaa/sivu/17/index.html": "27bf8a66dd6a6f04c4c9f541b840edaeeba5e09707fd9bd0f3e87a2f95692635",
+    "categories/kotimaa/sivu/18/index.html": "b6ffb387164a8e8b7c09da6d1f875298c963954ae4fdfd4b33a16d367397ff7c",
+    "categories/kotimaa/sivu/19/index.html": "50ab6f87c0bb39f0433f92114cfeb525af418efdcad6194b51e30ff0a024c1bf",
+    "categories/kotimaa/sivu/2/index.html": "3698226bfb41ab252d9aabffcac97601b22bfdd1918a53d2376055f752382a7d",
+    "categories/kotimaa/sivu/20/index.html": "176ce3bcf99fffc67adcebaee13825bf9c00c40a723c156d4384cfcf41bdce5c",
+    "categories/kotimaa/sivu/21/index.html": "b605754aba5634f18e70424f2b40a46184dd69c268eeb31874010df68f2cd0f6",
+    "categories/kotimaa/sivu/22/index.html": "53c9e65ec45dbfcb017a017c2c99a02df5e8299f81ad598179c7196455974ec3",
+    "categories/kotimaa/sivu/23/index.html": "ee9784076bff1edd689a32d915368fc15be661828985b0414be4ee4877011f15",
+    "categories/kotimaa/sivu/24/index.html": "734ff3a0bfd24c56760325e21bb7414027e27f4355e041229cee79edcf33b838",
+    "categories/kotimaa/sivu/25/index.html": "ab40b0098509a1bb1e8df8897f55590542dc776b68b932d87059975fa01ae5d4",
+    "categories/kotimaa/sivu/26/index.html": "b3f457db841b74a18682ea0ccac79d5427e20239c4d697480d9aca616912cc53",
+    "categories/kotimaa/sivu/27/index.html": "bb46e3ee2a91f174f19c0d3875c7f2cf699229fad7e933702287ea948164ffba",
+    "categories/kotimaa/sivu/28/index.html": "50a113b1597b754505132e8222fe3f3958bf82fb407e6978f14a0a629865415c",
+    "categories/kotimaa/sivu/29/index.html": "3615e239f28f96f6678f8e2ae405c022d5222187a1bd22c78b41eb102890bd8e",
+    "categories/kotimaa/sivu/3/index.html": "253b33402f56fe438fa9aca12a40b0c4e864e985c2a6df998ebd2b58dd71ddc6",
+    "categories/kotimaa/sivu/30/index.html": "cfb7fd56ee94dd1390c919d4946bf7d4e09b74732299c58dd880f38441aa6d42",
+    "categories/kotimaa/sivu/31/index.html": "d654fa5c69589d6a3ab4f141acedbb024c4830c4c4bdd6a931c58df4fe59e8b1",
+    "categories/kotimaa/sivu/4/index.html": "153baea2a685cffc9b55d3d57ede4811466aa59bfc57412c354b34077b069542",
+    "categories/kotimaa/sivu/5/index.html": "6c254b05bf2c0c650faa1a080229e49b90ea41f352aacf2927f7aee9dd67dac2",
+    "categories/kotimaa/sivu/6/index.html": "b041585f41a80099f32ef7a677463959c2b703db669805e1d3afd26ae4db5bc2",
+    "categories/kotimaa/sivu/7/index.html": "42c9618a57717d7889daf577990b616c1596431450a1ec71077d426aae1e7474",
+    "categories/kotimaa/sivu/8/index.html": "b6f7152c8ba228c9fa4d6ae2bd69f0cdb30a0b6c17e87cf15238f5ecfcbb3119",
+    "categories/kotimaa/sivu/9/index.html": "bb1ca20c352106eec7f3af5e9c310408c4243b0eae60d32869602e4c26c68af1",
     "categories/kulttuuri/index.html": "a9c503afbdf4a842a06b19d78ca8f643888e2900f78871a7df82cb60df60fcfe",
     "categories/kulttuuri/sivu/2/index.html": "f975f43df62f1297986b124b49152f9844cd8357424bbec0f4da1385fa1fb2fc",
     "categories/kulttuuri/sivu/3/index.html": "52a781f3082fdebb41918cede361387cee5188bb3ba76d66fc2a07f3d3fa5983",
@@ -466,7 +467,7 @@
     "data/junavahti-history.json": "26686dfd9ef5b678dac4140825b0963f37671e6c797b4e336121bba89b0adcb9",
     "favicon.ico": "a3e9191f39ad1a254e6e26137eb27fc6d897c45aab4d70c57aa3bfd30848be9f",
     "haku/index.html": "787db79a1d1a7ded6ed7cde04f823dc33127ae8481f6bda35790f5d02d9aa42d",
-    "index.html": "b27e68750fb9fa417c3243a51bc7428b438635c43e3ae1e040ade6aaa18945ef",
+    "index.html": "bcdd0ecb92d0c77d3724515d746d7d773ebd2690fdb105d93be395967c32d632",
     "junavahti/index.html": "8ee27d4dc949fb1253e51b4eb92b5e779bcae8771c15af0e7f3f65845754e51d",
     "junavahti/junavahti.csv": "7a259a22936a550b470bbf65b363f1e1ff4f95033a6f81aa7e7c37b3e0bfeb23",
     "kalenteri/suomen-pyhapaivat.ics": "5358af11273e69df47f7d9e8cb5eaa5b9d9e3a0a2cd1aec8686130637aa0e736",
@@ -1811,6 +1812,7 @@
     "mvp-assets/e53372f5780a0ac1cc28c8a5ec6339ba409f0674e3038daff50a32706e530b23.jpg": "e53372f5780a0ac1cc28c8a5ec6339ba409f0674e3038daff50a32706e530b23",
     "mvp-assets/e56f7877cd8334be622da6091208fb8f759dc953c7a7edd8d915b6489e342d27.jpg": "e56f7877cd8334be622da6091208fb8f759dc953c7a7edd8d915b6489e342d27",
     "mvp-assets/e59f6fa6aa493b868ad8ffe53b360716573139cf14ba2a7aa93a5a45ac94aab5.jpg": "e59f6fa6aa493b868ad8ffe53b360716573139cf14ba2a7aa93a5a45ac94aab5",
+    "mvp-assets/e5a01b06c2f95c3d19e5a6c17e981278f8c460e0d16e6b63b2f12fdd55ea9ac4.jpg": "e5a01b06c2f95c3d19e5a6c17e981278f8c460e0d16e6b63b2f12fdd55ea9ac4",
     "mvp-assets/e5f621b4c387091ea44e9c2d3fb8c45ce5f867601449ee9d28bc402ea7853a56.jpg": "e5f621b4c387091ea44e9c2d3fb8c45ce5f867601449ee9d28bc402ea7853a56",
     "mvp-assets/e5fa933c35ce2a76a6eff61a6a846eb49d09500380c80f7aced0bc143cbf6a48.jpg": "e5fa933c35ce2a76a6eff61a6a846eb49d09500380c80f7aced0bc143cbf6a48",
     "mvp-assets/e672d5f58af1e9d664c3c9a82139f3874f33ada6497827bb637884e2def6cc99.jpg": "e672d5f58af1e9d664c3c9a82139f3874f33ada6497827bb637884e2def6cc99",
@@ -1997,7 +1999,7 @@
     "mvp-assets/ffd38ad3ccfa538d38b43baba1f42c1d9d00c6a1f9c4b027ab925a61d5f80974.jpg": "ffd38ad3ccfa538d38b43baba1f42c1d9d00c6a1f9c4b027ab925a61d5f80974",
     "mvp-assets/ffe1ad8b8cdf278f466f2f1d643cd6aea5028a774b62856acac2220d502d66da.jpg": "ffe1ad8b8cdf278f466f2f1d643cd6aea5028a774b62856acac2220d502d66da",
     "mvp-assets/fff5bba226ac75008c92d270c58cb9a1aa786cb9706b34fcea217b81add872c3.jpg": "fff5bba226ac75008c92d270c58cb9a1aa786cb9706b34fcea217b81add872c3",
-    "mvp-assets/header-data.json": "8450d20e5a867544e1572dbd5ceeffe1a05ad962a7975914585a3080fc55aa01",
+    "mvp-assets/header-data.json": "1f8beaa05e850613b684a04a77c07f38e02689a3c891415a4ed4c02c5b6833c4",
     "mvp-assets/header.js": "6d91ae8a3f03735a6e433cf345f9fe013ec24627be5b3e892a52c3dfaefb763c",
     "mvp-assets/images/apple-touch-icon.png": "5fadb5f25ffc7825df52d47d65a79cba7e0d04f057a29c7e4d03262900aac2f7",
     "mvp-assets/images/categories/kotimaa.jpg": "b6c59392b7191645fe4686781c8ba119a308afba16fbae0980d9c49e5d02c623",
@@ -2060,103 +2062,103 @@
     "oppaat/valityspalkkiot-2026/index.html": "760aef28f74fb1565c5f3025ac61ce5e07490cc725ce6bb77fc4c7af35f5cae3",
     "oppaat/veronpalautus-2026/index.html": "c9c2b5ed0d284a9df6bdacb979b8be0962bbc21502e3c102ea871f4722dfdcb1",
     "robots.txt": "6dc23d5568c5bc8604aa1f40cc531e4ba269d6434cad28e660c4d327f2527a13",
-    "rss.xml": "54a0a8a07bd509d25482e9b12d357c9fe6abe3a5f9c7fc4e1e3fef509decdf41",
-    "sitemap.xml": "569e118d01f1ea92d2c8b49cd57e34e34eb282d979ea07153ddb4e683666e70a",
-    "sivu/10/index.html": "92d131aa6afffcebbba7eff6c366e7a31d7f249a34e26204e4455a103e313d94",
-    "sivu/11/index.html": "c9128ca86d8a8c85c099f78118f5413643135817d19adfdda7f076781fa8d197",
-    "sivu/12/index.html": "fc38d185e29937d1dd15a494e48f97f0a589e6eb7c3d789c1d60237f22ac25ed",
-    "sivu/13/index.html": "375c6dc047b5c42daf5b57aba9df72e0d352fadc1615c7bf1f2e8021b64d22fd",
-    "sivu/14/index.html": "45f03326d7a6e2dfa8e8f272a135d30f60834a4b77fb6ab09d3c4749afada8af",
-    "sivu/15/index.html": "835d811b99185d70c19cdf121cb3647037dbd2d0b7aab932e40c182a451f5a32",
-    "sivu/16/index.html": "49c6a9b6b3f86d45c7209c9dc2a49524b692f49ee6c3f9887d30c69d79f695c1",
-    "sivu/17/index.html": "901da47e88dd9445c596e8b5d94d53219fcc299f5f891c2c2f793d2d92987a38",
-    "sivu/18/index.html": "154cb7dfcb876aea36ecb0f96cad246004d1491cf96e02ccf97370285d9a4e87",
-    "sivu/19/index.html": "0e7813fcb87cd4b93993b32e8eb8a69709649f30d4c5b03ceb9b818d691800f9",
-    "sivu/2/index.html": "eb56fff5fff3eb653b9825b2a0b195de601b9dbe16be352d8bee262532b12ec7",
-    "sivu/20/index.html": "cdfb8d0a7b9449746b908052d109177ba6b60e95a9056f119a4fc57f2f855000",
-    "sivu/21/index.html": "854a0dac1f604a3e220accfc63ee4b2da28a1b2ce08b51cb01509c0eb1cd8e9d",
-    "sivu/22/index.html": "4624a524e308f4be913d61d604325b262793c69d4f61c05f734c057f0d3bfdf1",
-    "sivu/23/index.html": "51ebf4b7927118de4f02178e998a09b7bba6611b6b82a145a3e308557e506ca1",
-    "sivu/24/index.html": "4982c1b921a31f4cf8781a80196e4fd0ae8e7cbe15ddca7178dc72cc255da3b2",
-    "sivu/25/index.html": "541629ea964894d4d641a5c9456bf9d160be6159209c7abd6f67b03d4c3bc9c9",
-    "sivu/26/index.html": "a88fa1838a0ebb0a63dab8f9ec04d400fe01c4ab5b57d598ddfedd52953a27b8",
-    "sivu/27/index.html": "aaa265ffb061412a40e0b59e0895973a8a0db43913d485cbcac1060e7882963a",
-    "sivu/28/index.html": "42257818d7168a83bf561da2c0757d31f6be2485503c243babf98d1c7b2747cd",
-    "sivu/29/index.html": "6252c3cbc7c0b5dae265c49af1a41d3e92cc6bc2aede5b852909b7e6da66a293",
-    "sivu/3/index.html": "73abad3a3f7935b84e526bd86902d25ebe557ab9666e6c58eecb0bf36ff17f8e",
-    "sivu/30/index.html": "91f7c05eaa8d8ef2fc3d5a77ddb127bd2aa33cc291267444936c009b83369d10",
-    "sivu/31/index.html": "3806355c7d71bf067fdc39fd32fe4ab5961bc41645e46d25128f52a1b984e57e",
-    "sivu/32/index.html": "43222331e94d20fcf49cfea1d6f0d7da5d056ae00640a767f1a9826c86445aec",
-    "sivu/33/index.html": "2f1bffb8e68cd42c34da0086a4a6a61812845c8c16d0d4dde2478a2c093a7e54",
-    "sivu/34/index.html": "e1ed566057c3c841f5b4ae42cb64c4c08fc1a6116d9a17342a821bdc98d2d5ed",
-    "sivu/35/index.html": "480d4a9d8fadca3e4139ed7d73935d3aa853f2672f2956ca305d4f032a7abb3e",
-    "sivu/36/index.html": "8fb11378632d84b5d12bda5052d389a9820cfd45ebeb678b02ad7b65a89cf350",
-    "sivu/37/index.html": "8fb0742e539c705f51ec3e1809d2768512e5c74b81ca21074c85456edc968385",
-    "sivu/38/index.html": "1e4c33be450b45764933bc90dc8c0f6c6ebed3e1210b3250c5bf023c06702c84",
-    "sivu/39/index.html": "e4cd1a7382b9587f4722190e7e84ff48d389b83edbb84bde09c6c6014f8f4ac4",
-    "sivu/4/index.html": "77da33938c10179f530a28fb13f6d6c0da50e87303bf87ce4d77c03f66b7b3cb",
-    "sivu/40/index.html": "7dd93222e8cd2f27be70c57a4cdb115ee310da63e8e8d61ef622f8e93a898062",
-    "sivu/41/index.html": "dfe9a7f3d7febbebb06b4db16dfffb6937e36a27dddd90384ea6c7ecdd24a989",
-    "sivu/42/index.html": "2ed1f5fa9c97a4c5e4a100e090ca69c8c339e85ecac2a355749b90c3e22f654f",
-    "sivu/43/index.html": "d33d44d1f9514ed2ad75f50c8fdd13b3628fcc0ae2fb5ff05bd39f6abeecb148",
-    "sivu/44/index.html": "11710deab50cffa695198e2f0c9c8691328c6dbf9f3b40216769be07d4ebdb65",
-    "sivu/45/index.html": "e00a6f1cf57d60ff9bd49f48bf992955759e432c4fa3efb0da3064dc90a69236",
-    "sivu/46/index.html": "abaa1f8d1c649f4766d8f1273680f087cd69f69fb66a3ca3790f660e741cf168",
-    "sivu/5/index.html": "df436295f2f6a8770ce99c7bf30693a9a8b884cb311069612269b3bc068b7b31",
-    "sivu/6/index.html": "f5b1f2ebf2df5e8d39e0df47012075aefb937d825bf013d0f51f91ed9716efa0",
-    "sivu/7/index.html": "6e96f5a016802820470b387d6fe4d145d33c5c6e7c85eb760f5ee10fb00e5a4c",
-    "sivu/8/index.html": "46ba1b1c5d7122415cddec76d28f56aa625ccbe0501243efaae906d562546c83",
-    "sivu/9/index.html": "148545f7e7b08ca45d65de2a0be41e1944ee1a7b959afdc8d9a854456e44ecc7",
+    "rss.xml": "75d77f1759723bae97b28cbd4ec125172c3b920306d8b7bceb78ef253fba10c8",
+    "sitemap.xml": "d1b9e8a6c47e7884eb7928039024bd17dacc9df482e50f4cbeda0a62918512bd",
+    "sivu/10/index.html": "5f39be4d91732eac8fb2b3b01edeb51785878c57139ac2fc2bb1459365e85c50",
+    "sivu/11/index.html": "98e23027be9a4cf4575e4ab25a11d4b9026d69cf8cd3722b81e6ceda829c991e",
+    "sivu/12/index.html": "5d6eceebc2f84b3820b110c00c171e0263a721e3e0aeaf97af8234e73f699bea",
+    "sivu/13/index.html": "e2b0a2cbffb91814623b3ca684e2dfe0d41238e1af45e564586d8f9f090cadf1",
+    "sivu/14/index.html": "b157109cec3073b5ce43920a69a33b1afdbd596105722579668e96919d7e7a1c",
+    "sivu/15/index.html": "d45d945d78fab9160400e874f49b6a81087867fb49934d2b89b31d2dae4916b0",
+    "sivu/16/index.html": "9a65fb0a5915e5bfa72be33b565fb3b7cbf74fa3613297d3d76e2cfe194964dd",
+    "sivu/17/index.html": "2fadccd4ac8753bce04b87b02d950795a53673f28e0b030bab4996aa1536829e",
+    "sivu/18/index.html": "2be573d0e114a486f6f88aedaafe4c3806305b1b0acab0709b1e9e54ad3c5e3c",
+    "sivu/19/index.html": "699570b38918367f9afe41ba05c6149c3299acc9d47ba570c2f2e8489904f440",
+    "sivu/2/index.html": "9b2621e3c954e09a617aac306af2488a6825f5f825f88f4f301573c93cbaecdb",
+    "sivu/20/index.html": "04e1d90a50472073bd41b190485aaae57307fe1f3dd92c7f0f2bd4b80545050c",
+    "sivu/21/index.html": "bdeda0c3704cd017f42d567fea58b24614eebcb47fd874c8cb9b82a4258a636f",
+    "sivu/22/index.html": "75032280bc77e86982c433456c65beb27dc584575c8595d2ab849f4a768709c4",
+    "sivu/23/index.html": "9a032847cdd6b310992effd470629495d5b351c9e57b258ef26778342574a8c9",
+    "sivu/24/index.html": "18d5a2f3921694222ec706c2bbeea9a2a98f2c949b45c01caf48c501e33a2085",
+    "sivu/25/index.html": "b2750c8e1304f7a837aa684725afd0bdd4fa2ce2ab1e7a16adf48f6786a1a8c0",
+    "sivu/26/index.html": "149721528a893ff87f87263ea84705a89acd30cb3591eb0ad0630615572cbc80",
+    "sivu/27/index.html": "23bd4ece52deccb9eaef7494694c45bbed6632aca1345d8a6c41d24cd1d29f03",
+    "sivu/28/index.html": "f7f21be1fa43fb063c7f4ae63fdd134c9892740f0f538ccebf0a2a059dee9f00",
+    "sivu/29/index.html": "3759b34d46f7f6332e96dc4b544283110f08e217083779835398d49669ff6ddc",
+    "sivu/3/index.html": "badaa63d9dc3826cdfbc1ac7b6aceb46d71ae2af94937fcee1fa0155a3282020",
+    "sivu/30/index.html": "2e680cc9a45262b3a973eb7e26ac6d2e93f1dbd945dbd1b25f2ff8f2f97e5f9f",
+    "sivu/31/index.html": "b77df59e58b3ebe924834311a6ec6fe7a2734cf5939c66998e3fbbf08ecff296",
+    "sivu/32/index.html": "7e28cba9082cc9584d8015d767dda18e46559ede63bd3f97d4932b0cca1631e5",
+    "sivu/33/index.html": "329278692363e83c2c95b20aea8872c901950a00cb3937bbb16e0b1c49ccfa67",
+    "sivu/34/index.html": "eb7158070dff4133b39c4b7ac9f43831b48f0958bf5ad16891c5b368e99c78e5",
+    "sivu/35/index.html": "44e40aed2616a1b3ba5f03d945406320ca2b8502772868c5a224db35604eb1f7",
+    "sivu/36/index.html": "e3a63c3aa854e14e3794fcdc24f6458f563f9d32960bd916557ea3ca8e9e47d8",
+    "sivu/37/index.html": "9f9e4174f3f3bd0edcbfe9cc328f32888fa6fdffae451be14a41d40aed8e402d",
+    "sivu/38/index.html": "bd73813b14e46590d5b49c39f8ddb37bd73c763ce68ba85bd9897b9792f9579b",
+    "sivu/39/index.html": "7c4877ceb26b069bd5ce6436e2ea883c9b958556373b12d3a4be1e1cbffa0014",
+    "sivu/4/index.html": "55b90a3ffaf2ab2c49370bacc32c488ed6d041336e7c1c422054167bac30fbd4",
+    "sivu/40/index.html": "e48025a8c69c6e36a0f93ea2ded403c2dc55192de6a320a8a62c761b51fe638f",
+    "sivu/41/index.html": "5e073aed9da7123fbe959467dbbd048970311ceeef7f0d9f6fb170aa7a2aac49",
+    "sivu/42/index.html": "0bd7b52d0041eb8e6aa29331b47451d1d6fcaf03bd664681b760fe02fe18c608",
+    "sivu/43/index.html": "486e36126443a4d7c6befe9c152993e987a92c58a89345df0448f9374ea8f6f4",
+    "sivu/44/index.html": "32c10c3031d1ff329ebdbcc4a6dd50bdbdfda2cc76559fa0314beca06771e618",
+    "sivu/45/index.html": "cb3c16e79171ee5a7770d8c6c619cfedb2b2487c3f0e95bac7c2b200321902ae",
+    "sivu/46/index.html": "9280dfd4b3a69f35fb757298a677ce3068ba72fae7086f9cb10be5945632bcf5",
+    "sivu/5/index.html": "b47ce1436fc6bebef20fc5c518e4a38f7eaaa1ac825145e43c2e18101ed1094e",
+    "sivu/6/index.html": "06ddf2c0fec38ab6309145860d6379f1bbb2ce9451bc96ae3cf4ee95f1d715e0",
+    "sivu/7/index.html": "05881748ccf62cf4faab1b7bc36d193826c4381cd7ad0b3b35c71ddd24cfb08d",
+    "sivu/8/index.html": "6d06070351986afca5b568041fbb2d0942734b1df17757574fedb9f305d3ac72",
+    "sivu/9/index.html": "14d8053178bfcc8faecfe6373efafe23cf3e169451c9f6a5bddeee08fdd2ce40",
     "syysloma-2026/index.html": "699734d481c2e16c3c22b365c41d96d9499cd4f091136272f871600f1d071f00",
     "talous/menetelma/index.html": "d0bed9cb587612233949e8167662dc1a6f33e4a92bdb0ac13e88f7178ae0a2e1",
     "tietoja/index.html": "99f90a8cf7d948a80cfa2d2db427fc51768e9ba4ae49b1f41f34bde7df735b62",
     "tietosuoja/index.html": "7e174c46fe9b6fecf8c3e196cd1cf633fecebeb6f0cd9c9ffcd0df2bf6536acf",
-    "tuoreimmat/index.html": "75d069b37e14c6a73498964d9c7c893479b9a55f6acba88b118ffe7915941ecc",
-    "tuoreimmat/sivu/10/index.html": "a6e5b66aaf822fcc8d9c033b2276713cb9f9accdc5b40db5ad7883c4be8e199f",
-    "tuoreimmat/sivu/11/index.html": "760349fea5109678b14134e2451e86042a9399fbd26bfb3df5dce00df4bff185",
-    "tuoreimmat/sivu/12/index.html": "9540e7e0a7d40937bdf6fd87c69df92f015dda1c2b44cbf767fddcf2e43fa177",
-    "tuoreimmat/sivu/13/index.html": "1f21fcd546954c99d01da0b6ad14cdc6d6c087146031b0ba07801ae4d692355c",
-    "tuoreimmat/sivu/14/index.html": "c8aac9f82557784aaa1cd0f02eca47bc113e3651d5edfca432e26d90e181fca3",
-    "tuoreimmat/sivu/15/index.html": "15275308e9584f02c5bd29ecbbeedc768e853994329c483be65b4a81ebbb5d41",
-    "tuoreimmat/sivu/16/index.html": "a565b1dc1de82329d739c34d6473cc78c36f1a221a0a523420eb96e0aea07feb",
-    "tuoreimmat/sivu/17/index.html": "41090eb86ba67f83f31ceee7eabd50dcf97a9fa59f48a08b30e121b2aae51aa6",
-    "tuoreimmat/sivu/18/index.html": "9914fe2ba111896e80d1cf263c3b3b5eccc22d333599947cd82d577828446b55",
-    "tuoreimmat/sivu/19/index.html": "8e6da5153b1b466ad7bb97f50d4f899f51fdbe5f965a5ddac7020cc7340b84d2",
-    "tuoreimmat/sivu/2/index.html": "9a8644d6f090c79cd9854c72d24b5bdde6bd40021c46f3ef66e86b4c25b21947",
-    "tuoreimmat/sivu/20/index.html": "7643b3e1ccd40691c6b618c38037dbceb57a7819de152552c5339f3336fbd64a",
-    "tuoreimmat/sivu/21/index.html": "926c3d29db918dc5b387b4249c0f7fbd5af52272e8148b408be99848e71ce791",
-    "tuoreimmat/sivu/22/index.html": "634e72c07f1eec36a9866e3c827927344c9ac762d98674c8d90737719bc3a597",
-    "tuoreimmat/sivu/23/index.html": "7ad7d8eb854b633286512af60e5aefc0959cd96f0146b1424df3e1c610221405",
-    "tuoreimmat/sivu/24/index.html": "f40f228524b34b970e96a26e183c5dc14b07e2d3650bc07e110143ff73553ccb",
-    "tuoreimmat/sivu/25/index.html": "81937fc89ffc48da5de85dd93624e1554269082633865d1b777b5a267cd0b982",
-    "tuoreimmat/sivu/26/index.html": "ab8b37041bd3337136f316487a94bf1741978649b861b1dc1ac641580b80ca49",
-    "tuoreimmat/sivu/27/index.html": "3444dbeb78e709315fa798d27dda9618354ef5242db76a7e827f7fb6b6d6018a",
-    "tuoreimmat/sivu/28/index.html": "a2986f33b00c1f8aa38987c9e31ce774d09ddd906b520b033beff99b47267060",
-    "tuoreimmat/sivu/29/index.html": "642b9ee943f8ebe6bb536c367d41cbccf7828c7c3b994fcf67f445d9022c677d",
-    "tuoreimmat/sivu/3/index.html": "dbb18b369f45eecd89d51bd483cc29ed354b28326e39418dd1d60a81475f2230",
-    "tuoreimmat/sivu/30/index.html": "e5488ed7b1ff24d61bf042784c8379bf7138125625324cd33758a74306b155d4",
-    "tuoreimmat/sivu/31/index.html": "3516df4ff32923dad7bf9ae4f984f0c68953800693c52466302f82ec571b65d8",
-    "tuoreimmat/sivu/32/index.html": "7212121a070c6e43a0abc86c840c68d603d03de19797a390e337d373cbdac379",
-    "tuoreimmat/sivu/33/index.html": "d306ddde1faecd78c122c16545de9bee6563c5843bdba64aaebd948695c73785",
-    "tuoreimmat/sivu/34/index.html": "ff92a7725d40df711347c212c873208fa70cc3cc599553f6a718243980870826",
-    "tuoreimmat/sivu/35/index.html": "caf8b83c9fc743b86f0dafb1a06aaae0383d86c1aecd0629b4381ae76b805458",
-    "tuoreimmat/sivu/36/index.html": "0b8a308a61299265a9d15306bede2abd710783b51f19feae7bbd6058819aafff",
-    "tuoreimmat/sivu/37/index.html": "474091580f4dc8d4d4638cf41c326fc8045ad5310b05ce14a9b0ea60ebedd5a4",
-    "tuoreimmat/sivu/38/index.html": "5f7363481c363b3a576f984bc5836c33e0d40a2eb959fc4023652c106f52d307",
-    "tuoreimmat/sivu/39/index.html": "d296fcd1db0f932516f101dc6b9ce59691da676c68b3f33ce61df09779acb37d",
-    "tuoreimmat/sivu/4/index.html": "9b2d589f1cac4b77e8f7d6ee23a1c775485e4ae280a08ffd85567401f3ca08eb",
-    "tuoreimmat/sivu/40/index.html": "d511773f33d0b66985c1be8c2e5e623b7ecc77959933c860179e3aadb16974e3",
-    "tuoreimmat/sivu/41/index.html": "9fd9f657ae58d698226346d28f6a9ec04c40ee427568703c0e22885013a94d5b",
-    "tuoreimmat/sivu/42/index.html": "06a676518186bd10feec3364d9ad8157dfe77fc94e9c22064949892760644cab",
-    "tuoreimmat/sivu/43/index.html": "5021f68cfc171495f1e148d80496d78ff2210eddb073e3e6de28412438287243",
-    "tuoreimmat/sivu/44/index.html": "430a600ca8fbebbf97f454aad8447b09756c9b571b6842765dfd2f8b04c63603",
-    "tuoreimmat/sivu/45/index.html": "5dc391110d03dfaf553fdb909f92fcb413ea972b28d5f1eca2e65b4511151f04",
-    "tuoreimmat/sivu/46/index.html": "5f3f23105ab47ce77006f60410f7605b92e90adec5a8026f879a2840ef71c989",
-    "tuoreimmat/sivu/5/index.html": "71c12e9d60c0bf9f9747574ce2151a589b60d07428c9ae9b095804375439c4ef",
-    "tuoreimmat/sivu/6/index.html": "dc5a992740d11f49cd5e45e34273535682ceda362c6d08c9928581146a5dbee1",
-    "tuoreimmat/sivu/7/index.html": "61ba51c9e7084db8500ee4728d84ef29c511868136ae18753df34b486c5eaa29",
-    "tuoreimmat/sivu/8/index.html": "3bf3bce2b785d93d8b159ca6ceb6218b694730443beedf7fae08264399177a3e",
-    "tuoreimmat/sivu/9/index.html": "7c6b1fac43eaf474781273581985f880a9ef6c258bacb1372b3647b7be9afd58",
+    "tuoreimmat/index.html": "4ccc97c584ca75919ac0074082dad3735388f77faab0f6c9607c10f749ce653a",
+    "tuoreimmat/sivu/10/index.html": "1437cfb2151399194d8af6801caa38679eaadaba73f99cab3b4d50084409067e",
+    "tuoreimmat/sivu/11/index.html": "9ca87c699626b71b7d96dd53c3fb20cb20400266f9773ead4cdc39b7a8236e8a",
+    "tuoreimmat/sivu/12/index.html": "be834edb35878f92d5119b5f4a7939e45689f6ea1a43e96646ac695c3b9bee68",
+    "tuoreimmat/sivu/13/index.html": "1ab0a45db3ab362b8ef89852bd09b676ab827b97f9038886c7e6a67a34455cc1",
+    "tuoreimmat/sivu/14/index.html": "33df17f7b1d41f76626886e6d813eaa1e860458b1373b2bb167189fdb96f76f6",
+    "tuoreimmat/sivu/15/index.html": "92f4941b0489db23ee3faa149006ebf8cb0f48108c37bac40ef25e3784232496",
+    "tuoreimmat/sivu/16/index.html": "0de1851e2b8cf7135137faa3836ab68b0430b38415c7eb138db79de1f9514f78",
+    "tuoreimmat/sivu/17/index.html": "0e880c4c7f7a763a83d14d56d0838e92ad7806e415ee9825a5bac82ee1b303ce",
+    "tuoreimmat/sivu/18/index.html": "7301ca04f7d2c4123d5035a053c551b6352dfeec32e55fd8bc272ab31035294d",
+    "tuoreimmat/sivu/19/index.html": "d1c635cd3e8534d44f8085fa6ad9d9e50f0cabb1241f2f04f36ea2018707f8d5",
+    "tuoreimmat/sivu/2/index.html": "b8b3d95ff2b0501b887478eb515b490fb5d946582558c17bc629367380277db3",
+    "tuoreimmat/sivu/20/index.html": "5e26767634aef6dab6a227d64bd0e731c28812cddb9afa883dd5ce50fb3f7536",
+    "tuoreimmat/sivu/21/index.html": "f36ea27df594260ef7186b9cb3ceb16768e78d7536f834c9cf88d8fb78e65fe0",
+    "tuoreimmat/sivu/22/index.html": "1ab40b3c2b9ed9e0a37e5b1c24cc994e09eda1d2ddc2c1fb7fe0cc33fa310f80",
+    "tuoreimmat/sivu/23/index.html": "f64cf08966008a0642137fc8a8c8dee91532612256d53a2996819471c16e8ca7",
+    "tuoreimmat/sivu/24/index.html": "a024aef9728caa5d92454bfa0961da22b6f9b3d7eec94a84af0e6135a3592466",
+    "tuoreimmat/sivu/25/index.html": "c92347066fc073cfd8eb825d65b988ecf57bfe26d6ed4d1f1a8f28778c9ad137",
+    "tuoreimmat/sivu/26/index.html": "31ee60e5b6b66d3cea81555540a122e1a3db7b6e9d48932e0843ffe506afa7c2",
+    "tuoreimmat/sivu/27/index.html": "216653e1b399b069c56e1fda3235161ff79ac594daf623a8ab078fe46a000a34",
+    "tuoreimmat/sivu/28/index.html": "b31f41f8969ccfb78e371dd9997beca37c2fd445e4df1c515d81dbfd479952af",
+    "tuoreimmat/sivu/29/index.html": "0299c904650a4a64d771a75594ae8b65b762f3375f7403aa75bba4a03b22898a",
+    "tuoreimmat/sivu/3/index.html": "468c2c9336c79aa3859b544cbf85c88dbf91226c35c2500ec4d7048cd673af2f",
+    "tuoreimmat/sivu/30/index.html": "759831af5addc1362e5255230971774cdd361a324853b695dfa296afd1d46c2a",
+    "tuoreimmat/sivu/31/index.html": "bee1d7f8e92d99f24d908fdcc69e99ed70efbc180703a4437c5a214c51f47f0a",
+    "tuoreimmat/sivu/32/index.html": "cd1ed485749caadfdede680642adaf176e83b1dd7783b91ee713a9c7b86f2c86",
+    "tuoreimmat/sivu/33/index.html": "8380ed2b764f659d3589b5cb6157f58e2d5064912ced9e97032e37c73c6e9a2f",
+    "tuoreimmat/sivu/34/index.html": "6d929ef4aa1a7321c2a1837d7e9133641b6890d06967b039118f83202fb63238",
+    "tuoreimmat/sivu/35/index.html": "4d5e7707cd10d6bf45f88cc26ebd392c061d48ec2907c8899ef9b3a930463f2b",
+    "tuoreimmat/sivu/36/index.html": "8cad8286871c45252da980f4c262d569de4b86c5625d0c8f6e5d49c8f73c27a5",
+    "tuoreimmat/sivu/37/index.html": "dde95f372cc40f5ad26dacd467cb07d0301a8aa32a67889c99a346c06fae53e6",
+    "tuoreimmat/sivu/38/index.html": "63d9089fc36b52bf87626467b8724b4ac33aed9b0f17b10f6e14b9c92c87e06b",
+    "tuoreimmat/sivu/39/index.html": "64aa93ef632c8abd005e9c06aff912a41b4d6af39f3b41608fbd868b0d0b5e37",
+    "tuoreimmat/sivu/4/index.html": "8aff4370b8866b8508fe33e90fb9a22f5ec30eb5ec6ea0ba49bfbb65d1c30b59",
+    "tuoreimmat/sivu/40/index.html": "88a80396fd28064ef954637b3782aea5b0286caea6b3dabf4b999a1e86c344f6",
+    "tuoreimmat/sivu/41/index.html": "a1a8421aef9996b4ce8a5c3e96384d860ee825512730b7fcbdd249a4701d6f0b",
+    "tuoreimmat/sivu/42/index.html": "11effc18e338fbe72aa50a1da9f2a4d252873060e9afe6c21af52ee869dee73c",
+    "tuoreimmat/sivu/43/index.html": "0567fc8a37a836dc764866b524f5e4272e6fa02efd2ed2d2227c33fefe0e1ec3",
+    "tuoreimmat/sivu/44/index.html": "74f2c1cb75723ae65fe4748bdb01a8c26776611e621aa554775e977f42c4eba2",
+    "tuoreimmat/sivu/45/index.html": "2729d184c2c75e4cd6e54597eb2a1564c291fd90cc958de41939fd986d7f22e9",
+    "tuoreimmat/sivu/46/index.html": "4c0f66ab8ca5d450e57b7565009df83c320e4e6e8e396a0878d5f6a6cbb306bb",
+    "tuoreimmat/sivu/5/index.html": "d34327557185ecb67021d11b9bd5a9f049732eed28d7ed4fc5c5120b668d4bfd",
+    "tuoreimmat/sivu/6/index.html": "17502d29c93dd1e29e08c480304285c8d9b025c636bfbbbf319144492207e240",
+    "tuoreimmat/sivu/7/index.html": "b2ec15620ee8d0f903ceaa36493d1e28fd2df060f6fc9dfcfa4487efb5417caa",
+    "tuoreimmat/sivu/8/index.html": "4e6936c5084e9708959e8910da39c199bbd093ae046d333138964061e0c93a07",
+    "tuoreimmat/sivu/9/index.html": "fdee8c02bf52b3ce680e7fd50fec753507203c7e06f776fc47903b4019ada051",
     "uutiset/17f3a9e55a5d4d88935f20a8572a23b2522e0894cb422211d2e7f4022b290d36/index.html": "f8bba59d140818710fd0b40e5ea2acd3f6d2506cbd877d3547afff9fc7ca7049",
     "uutiset/23759dbb8476ae59710577bdfd0d4cba3960e107147aed62bf13cbb38659c5c1/index.html": "4e8b636f577e02f15669e12445b1ab4b6ea95f13bc60ac86179b39f96ce0dc64",
     "uutiset/38c33234e1a7981b6f66bfd1545876e5e55061ef2fe11e6664dfa123c3800986/index.html": "1b3db1560585175d085bebc71afb133498c294c57a408510c54ed527f8695b68",
@@ -2974,6 +2976,7 @@
     "uutiset/oulun-osallistuvan-budjetoinnin-aanestys-paattyy-sunnuntaina-b46385fe582c/index.html": "31a06abb2b9c18503ac52dfe57acb3c2a61a46b268732b506ee7f2dcc96b6d39",
     "uutiset/oulun-paivakodeissa-tutkitaan-ilmanpuhdistimien-vaikutuksia-412c858710af/index.html": "3beb03f31039ec290fbdcbd762ea6a733491f82cec19caa807b5d339b533fce5",
     "uutiset/oulun-paivakotien-ilmoittamattomat-poissaolot-vahenivat-f1af70509906/index.html": "7bae4453a275c135177446b832e812fcf0b1d741e57f4ff89365f37a9eeda501",
+    "uutiset/oulun-palautepalvelu-yha-kiinni-epaillyn-tietomurron-vuoksi-a8241d579205/index.html": "c05e6fa84919165f6f48ad98fdd07c6caac07eff9be9fea0d71c182d90621ee0",
     "uutiset/oulun-pohjantiella-kolmen-auton-ketjukolari-sunnuntaina-20e0c1fb8ed3/index.html": "fb9d4f115428a8a3aead856dff56e4ad602bafa1761d5034e7b2a6fd735aaf04",
     "uutiset/oulun-poliisi-epailee-kahta-kuljettajaa-rattijuopumuksesta-5919fda635b3/index.html": "1dc6aab8d63aaf7f42a709a6555480f0b6d656870e021babea9febedff8ade2d",
     "uutiset/oulun-poliisi-epailee-kolmea-torkeasta-rattijuopumuksesta-38031221dc71/index.html": "008de6bed1dc727343c3825ccc869d2194a4f976ecc30d093c8578968b9564b9",
@@ -3549,209 +3552,160 @@
     "uutiset/zelenskyin-vierailu-katkaisee-liikennetta-helsingissa-6d2e6fa949b4/index.html": "0bbf4871a8ea4f63b8412da2aa86fa8d3990277c3420a617fa9a1648edac8e33",
     "uutiset/zelenskyin-vierailu-paattyi-liikenne-palautuu-normaaliksi-6fab564c2db2/index.html": "999ebcf85d2b9bb3fb951d2b9cebd10b30bcedff9f154b1162a591fd212f41ec"
   },
-  "schema_version": 4,
-  "release_kind": "site_refresh",
-  "anchor_job_id": "9ef41153022dccef7f93d2caa18d4392ae0f6de22c40d3849d356939be543f66",
-  "anchor_article_file": "uutiset/esa-n-ministerikokous-jakaa-uudelleen-260-miljoonaa-euroa-9ef41153022d/index.html",
-  "style_sha256": "fc1bc4ff6b7154aa1154c271b0d4fc45f320a2443633c972ad01f4ca4385ca43",
+  "schema_version": 2,
   "packet": {
     "fixture": false,
     "image": {
-      "alt": "Kuvituskuva: Pyörillä kulkeva robottimönkijä seisoo harmaalla, kraatterisella pinnalla mustan taivaan alla.",
+      "alt": "Kuvituskuva: Leveät kiviportaat ja tummat metallikaiteet johtavat koristeellisen keltaisen rakennuksen kaarioville.",
       "caption": "Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.",
       "classifier_output": {
-        "category": "Tiede",
+        "category": "Kotimaa",
         "concepts": [
           {
-            "depictable_scene": "Kuusipyöräinen robottimönkijä seisoo harmaalla, pölyisellä ja kraatterien täplittämällä Kuun pinnalla; mönkijän rungossa näkyy aurinkopaneeli ja kameramasto, ja taustalla on musta avaruus ja kaukainen Kuun horisontti.",
+            "depictable_scene": "Lisensoitu todellinen valokuva Oulun kaupungintalon julkisivusta ja pääsisäänkäynnistä kadulta päin kuvattuna, rakennus kokonaan näkyvissä kuvan pääaiheena.",
             "must_avoid": [
-              "people",
-              "astronauts",
-              "faces",
-              "hands",
-              "readable text",
-              "logos",
-              "replica of a real named spacecraft"
+              "identifiable people in the foreground",
+              "unrelated buildings as the main subject"
             ],
             "must_show": [
-              "wheeled robotic rover",
-              "grey cratered lunar surface"
+              "Oulu city hall building facade",
+              "main entrance of the historic building"
             ],
             "rank": 1,
-            "safe_to_generate": true,
-            "search_queries": [
-              "lunar rover surface",
-              "robotic rover Moon surface",
-              "ESA lunar exploration rover",
-              "Kuu robottimönkijä",
-              "rover regolith craters"
-            ],
-            "subject": "Robottien avaruustutkimus Kuussa"
-          },
-          {
-            "depictable_scene": "Euroopan avaruusjärjestön jäsenmaiden edustajat istuvat pitkien kokouspöytien ääressä suuressa kokoussalissa Roomassa; pöydillä on mikrofoneja ja salissa näkyy jäsenmaiden lippuja.",
-            "must_avoid": [
-              "fabricated likeness of Timo Jaatinen",
-              "staged or unrelated conference"
-            ],
-            "must_show": [
-              "delegates seated at conference tables",
-              "row of national flags"
-            ],
-            "rank": 2,
             "safe_to_generate": false,
             "search_queries": [
-              "ESA ministerial council Rome",
-              "ESA ministerial meeting 2026",
-              "IMM26 Rome ESA",
-              "European Space Agency council delegates",
-              "conference table microphones flags"
+              "Oulun kaupungintalo",
+              "Oulu city hall",
+              "Oulun kaupungintalo julkisivu",
+              "Oulu city hall building exterior"
             ],
-            "subject": "ESA:n ministeritason kokous Roomassa"
+            "subject": "Oulun kaupungin hallintorakennus, kaupungintalo"
           },
           {
-            "depictable_scene": "Aurinkopaneelein varustettu satelliitti kiertää Maata; sen alla näkyy Maan kaareva horisontti, sininen ilmakehän reuna, pilviä ja meren pintaa, taustalla musta avaruus.",
+            "depictable_scene": "Suuret painetut kaupunkikarttapaperit levitettyinä vaalealle puupöydälle, katuverkon viivat, korttelirajat ja vesistöjen siniset alueet näkyvissä, osa arkeista rullalle käärittyinä pöydän reunalla, tasainen luonnonvalo ikkunasta.",
             "must_avoid": [
-              "people",
-              "astronauts",
-              "hands",
-              "readable text",
-              "logos",
-              "replica of a real named spacecraft"
+              "people, faces, hands or any body parts",
+              "readable text, place names or logos",
+              "computer screens or server equipment"
             ],
             "must_show": [
-              "satellite with solar panels",
-              "curved Earth horizon"
+              "large paper map sheet with street grid lines",
+              "rolled paper map sheets"
+            ],
+            "rank": 2,
+            "safe_to_generate": true,
+            "search_queries": [
+              "paper city map sheets",
+              "kaupunkisuunnittelu kartta paperi",
+              "printed street map on table",
+              "rolled city plan maps",
+              "Oulu kaupunkikartta paperi"
+            ],
+            "subject": "kaupunkisuunnittelu ja kartta-aineistojen kauppa"
+          },
+          {
+            "depictable_scene": "Tyhjä tasainen rakennustontti, jonka kulmiin on lyöty maahan puiset merkkipaalut, paalujen välillä kiristetty merkintänaru, taustalla matalaa pensaikkoa ja harmaa pilvinen taivas.",
+            "must_avoid": [
+              "people, faces, hands or any body parts",
+              "construction machinery",
+              "readable signs or text"
+            ],
+            "must_show": [
+              "wooden survey marker stakes in the ground",
+              "empty flat building plot"
             ],
             "rank": 3,
             "safe_to_generate": true,
             "search_queries": [
-              "satellite Earth orbit",
-              "satellite solar panels orbit",
-              "ESA satellite Earth orbit",
-              "Maan kiertorata satelliitti"
+              "empty building plot stakes",
+              "tyhjä rakennustontti",
+              "wooden survey stakes plot",
+              "rakennustontti merkkipaalut",
+              "Oulu rakennustontti"
             ],
-            "subject": "Avaruustutkimus Maan kiertoradalla"
+            "subject": "tonttipalvelua koskeva rakennustontti"
           }
         ],
         "version": "article-first-v1"
       },
-      "credit": "Photo by NASA on Wikimedia Commons",
+      "credit": "Photo by Estormiz on Wikimedia Commons",
       "depicted": null,
       "generated": false,
       "hotlink": false,
-      "license": "Public domain",
-      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "local_path": "media/46c7daa2ac9b6ba17bf6a054b22aae8c874fa8da294fc364bfe1b7de9c05a5f1.jpg",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "local_path": "media/e5a01b06c2f95c3d19e5a6c17e981278f8c460e0d16e6b63b2f12fdd55ea9ac4.jpg",
       "pixel_review": {
-        "alt_fi": "Pyörillä kulkeva robottimönkijä seisoo harmaalla, kraatterisella pinnalla mustan taivaan alla.",
+        "alt_fi": "Leveät kiviportaat ja tummat metallikaiteet johtavat koristeellisen keltaisen rakennuksen kaarioville.",
         "approved": true,
-        "article_text_sha256": "5d156fa339494a0bd065e6eb32b82bc309c07419875eb04b7df129c3fd046d0b",
-        "concept_sha256": "9a4b5b5427d29921b2478421586f8e616ecdc2a05b60f22ac8cd94f4fb514358",
-        "description": "A wheeled robotic rover with a rectangular body and camera mast stands on grey, uneven, cratered terrain beneath a black sky.",
+        "article_text_sha256": "d22ea3c37bcd0555163f0e870e9419dce0c9af975fbc5faeb5412a2246f096be",
+        "concept_sha256": "d15bdd63f7a4f2a1baee943543b3ef95a1677b7e7851a6c786f0222c13e7f73a",
+        "description": "Broad stone stairs with dark metal railings lead to three arched wooden doorways in an ornate ochre building facade. No people are visible.",
+        "face_audit": {
+          "children_faces_present": false,
+          "reason": "The image shows a building entrance and stairs with no visible people or faces.",
+          "recognizable_faces_present": false,
+          "visible_people_count": 0
+        },
         "fit_score": 8,
-        "image_sha256": "46c7daa2ac9b6ba17bf6a054b22aae8c874fa8da294fc364bfe1b7de9c05a5f1",
+        "image_sha256": "e5a01b06c2f95c3d19e5a6c17e981278f8c460e0d16e6b63b2f12fdd55ea9ac4",
         "model": "codex-oauth:gpt-6.1-sol",
         "must_show_visible": [
           true,
           true
         ],
         "no_people": true,
-        "reason": "The visible rover and lunar terrain match the selected concept and concretely illustrate the article's discussion of robotic exploration of the Moon. The scene does not document the ministerial meeting or establish an ESA connection.",
-        "reviewed_at": "2026-12-14T12:26:28.732995+00:00",
+        "reason": "The visible historic facade and entrance are compatible with the supplied Oulu City Hall identity, providing a concrete municipal subject relevant to the city's service outage. The photograph shows only part of the building rather than the entire building requested in the concept, and does not document the suspected breach or outage.",
+        "reviewed_at": "2026-12-14T16:33:44.315762+00:00",
         "source_context": {
-          "image_sha256": "46c7daa2ac9b6ba17bf6a054b22aae8c874fa8da294fc364bfe1b7de9c05a5f1",
-          "license": "Public domain",
-          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-          "photo_id": "wikimedia-192392643",
-          "photo_url": "https://commons.wikimedia.org/wiki/File:Lunar%20Logistics%20Rover%20(logistics-rover-beautyshot).png",
-          "photographer": "NASA",
+          "image_sha256": "e5a01b06c2f95c3d19e5a6c17e981278f8c460e0d16e6b63b2f12fdd55ea9ac4",
+          "license": "CC0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "photo_id": "wikimedia-84557847",
+          "photo_url": "https://commons.wikimedia.org/wiki/File:Oulu%20City%20Hall%20Stairs%2020180520.jpg",
+          "photographer": "Estormiz",
           "provider": "wikimedia",
-          "title": "Lunar Logistics Rover (logistics-rover-beautyshot).png"
+          "title": "Oulu City Hall Stairs 20180520.jpg"
         },
-        "source_context_sha256": "b848c36c18831f0a32e381419d592db78e2e4e37389c6976476ce136fccc5331",
-        "text_audit": {
-          "examples": [],
-          "readable_text_present": false
-        }
+        "source_context_sha256": "ab3b00b80674beca613510e8f4180866e461d0785032293b61c7d72adf124266"
       },
       "pixels": {
-        "height": 1080,
+        "height": 1173,
         "mode": "RGB",
-        "variance": 2430.7,
+        "variance": 6134.0,
         "width": 1920
       },
       "relevance_check": {
         "accepted": true,
-        "evidence": "A wheeled robotic rover with a rectangular body and camera mast stands on grey, uneven, cratered terrain beneath a black sky.",
+        "evidence": "Broad stone stairs with dark metal railings lead to three arched wooden doorways in an ornate ochre building facade. No people are visible.",
         "matched": [
-          "cratered",
-          "grey",
-          "robotic",
-          "rover",
-          "wheeled"
+          "building",
+          "facade"
         ],
         "method": "vision",
         "reason": "Exact-pixel full-article score meets the 8/10 threshold"
       },
       "selection_evidence": {
-        "article_text_sha256": "5d156fa339494a0bd065e6eb32b82bc309c07419875eb04b7df129c3fd046d0b",
-        "decision_sha256": "3815ec34a0418f1036f93416e89eff708071da0620cd0aa77990d06be917ff6f",
+        "article_text_sha256": "d22ea3c37bcd0555163f0e870e9419dce0c9af975fbc5faeb5412a2246f096be",
+        "decision_sha256": "f575ed62e56a5e3bb0c47e3c8e53083a62720d3736c2fb0212f012f3195ec384",
         "minimum_real_fit": 8,
         "searches": [
           {
             "candidates": [],
             "concept_rank": 1,
             "outcome": "no_qualifying_candidate",
-            "provider": "pexels",
+            "provider": "archive-image",
             "queries": [
-              "lunar rover surface",
-              "robotic rover Moon surface",
-              "ESA lunar exploration rover"
+              "already deployed rights-pinned image"
             ]
           },
           {
-            "candidates": [
-              {
-                "approved": false,
-                "fit_score": 6,
-                "image_sha256": "f444f5cc0025d8bffc4eedf7e637c2ef96898a2fe06f820bd66176a470db7afa",
-                "license": "Unsplash License",
-                "reason": "The vehicle relates broadly to lunar exploration mentioned in the article, but its seats and controls suggest a crewed vehicle rather than a clearly robotic rover. The staged rocky surface has no clearly visible craters, so the selected scene's required elements are not established. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/lunar-rover-on-cratered-surface-TtNkNfggLGY?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 6,
-                "image_sha256": "03c13f492b63111cd48dafd47f14fddd14a0747eb99319e57a71fbf391ac2689",
-                "license": "Unsplash License",
-                "reason": "The scene relates to lunar exploration, which the article mentions, but the vehicle is not clearly a robotic rover and the visible terrain lacks clear craters. The prominent flag emblems and recognizable lunar vehicle design also conflict with the concept's exclusions. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/lunar-rover-on-dusty-grey-surface-w5cUmcsz8Z8?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 6,
-                "image_sha256": "d0e7bcaf4ea03ca2546e2b1cdc0f243e31a58739250e0158fe5800c29ea31995",
-                "license": "Unsplash License",
-                "reason": "The scene relates to the article's mention of human exploration of the Moon, but it shows an astronaut-operated vehicle rather than the selected robotic rover. An astronaut is prominently visible despite the concept's exclusion of people, and clear craters are absent. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/astronaut-on-lunar-rover-Ed2AELHKYBw?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 6,
-                "image_sha256": "f444f5cc0025d8bffc4eedf7e637c2ef96898a2fe06f820bd66176a470db7afa",
-                "license": "Unsplash License",
-                "reason": "The vehicle has seats and controls and does not clearly depict a robotic rover. The grey rocky display lacks clearly visible craters. It broadly relates to lunar exploration mentioned in the article but does not show the selected robotic exploration scene or the ESA meeting. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/lunar-rover-on-cratered-surface-TtNkNfggLGY?utm_source=uutistenlukija&utm_medium=referral"
-              }
-            ],
+            "candidates": [],
             "concept_rank": 1,
             "outcome": "no_qualifying_candidate",
-            "provider": "unsplash",
+            "provider": "source-news",
             "queries": [
-              "lunar rover surface",
-              "robotic rover Moon surface",
-              "ESA lunar exploration rover"
+              "cited source image"
             ]
           },
           {
@@ -3759,41 +3713,37 @@
               {
                 "approved": true,
                 "fit_score": 8,
-                "image_sha256": "46c7daa2ac9b6ba17bf6a054b22aae8c874fa8da294fc364bfe1b7de9c05a5f1",
-                "license": "Public domain",
-                "reason": "The visible rover and lunar terrain match the selected concept and concretely illustrate the article's discussion of robotic exploration of the Moon. The scene does not document the ministerial meeting or establish an ESA connection.",
-                "source_url": "https://commons.wikimedia.org/wiki/File:Lunar%20Logistics%20Rover%20(logistics-rover-beautyshot).png"
+                "image_sha256": "e5a01b06c2f95c3d19e5a6c17e981278f8c460e0d16e6b63b2f12fdd55ea9ac4",
+                "license": "CC0",
+                "reason": "The visible historic facade and entrance are compatible with the supplied Oulu City Hall identity, providing a concrete municipal subject relevant to the city's service outage. The photograph shows only part of the building rather than the entire building requested in the concept, and does not document the suspected breach or outage.",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Oulu%20City%20Hall%20Stairs%2020180520.jpg"
               }
             ],
             "concept_rank": 1,
             "outcome": "accepted",
             "provider": "wikimedia",
             "queries": [
-              "lunar rover surface",
-              "robotic rover Moon surface",
-              "ESA lunar exploration rover"
+              "Oulun kaupungintalo",
+              "Oulu city hall",
+              "Oulun kaupungintalo julkisivu"
             ]
           },
           {
             "candidates": [],
             "concept_rank": 2,
             "outcome": "no_qualifying_candidate",
-            "provider": "pexels",
+            "provider": "archive-image",
             "queries": [
-              "ESA ministerial council Rome",
-              "ESA ministerial meeting 2026",
-              "IMM26 Rome ESA"
+              "already deployed rights-pinned image"
             ]
           },
           {
             "candidates": [],
             "concept_rank": 2,
             "outcome": "no_qualifying_candidate",
-            "provider": "unsplash",
+            "provider": "source-news",
             "queries": [
-              "ESA ministerial council Rome",
-              "ESA ministerial meeting 2026",
-              "IMM26 Rome ESA"
+              "cited source image"
             ]
           },
           {
@@ -3802,9 +3752,64 @@
             "outcome": "no_qualifying_candidate",
             "provider": "wikimedia",
             "queries": [
-              "ESA ministerial council Rome",
-              "ESA ministerial meeting 2026",
-              "IMM26 Rome ESA"
+              "paper city map sheets",
+              "kaupunkisuunnittelu kartta paperi",
+              "printed street map on table"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 2,
+            "outcome": "no_qualifying_candidate",
+            "provider": "pexels",
+            "queries": [
+              "paper city map sheets",
+              "kaupunkisuunnittelu kartta paperi",
+              "printed street map on table"
+            ]
+          },
+          {
+            "candidates": [
+              {
+                "approved": false,
+                "fit_score": 6,
+                "image_sha256": "906e205f86c926df89a85451a0e76e68455e9cacbdd8f5e267f6c156dee85413",
+                "license": "Unsplash License",
+                "reason": "The paper street map has a contextual connection to the affected mapping services, but it does not illustrate Oulu's online services or their outage. Rolled map sheets are absent, and the readable place names conflict with the selected concept. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/a-close-up-of-a-map-of-a-city-w3D1rG0W7yI?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 5,
+                "image_sha256": "02f0132ca0f6faa05a2b3e692484d0eb6555dbc9f98987b051d5735eeff04522",
+                "license": "Unsplash License",
+                "reason": "The paper map has a contextual connection to the affected mapping services, but it does not depict the online service outage or the selected city-map scene. No street grid or rolled map sheets are clearly visible, and readable place names conflict with the concept's restrictions. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/a-close-up-of-a-map-with-red-lines-r9mw4_XkUwY?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 6,
+                "image_sha256": "5bd40d6fe6d7971cf20848d616163c6f7b6a126768822763ff5c09a7e98e323e",
+                "license": "Unsplash License",
+                "reason": "The paper map has a contextual connection to the affected mapping services, but it does not depict the city's online services or suspected breach. Rolled map sheets are absent, and readable place names conflict with the selected concept's restrictions. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/a-close-up-of-a-map-of-a-city-hyUnY1oXthA?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 6,
+                "image_sha256": "92671c36ad559349785ecfbc9759e493a7911b8a1596a685f8a9f0e10533a793",
+                "license": "Unsplash License",
+                "reason": "The paper map relates to the mapping and urban planning services affected by the outage, but provides only contextual relevance to the suspected data breach. The selected concept requires rolled map sheets, which are absent; the cylindrical objects are marker pens. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/markers-on-detailed-city-map-tmXQhvsdLAg?utm_source=uutistenlukija&utm_medium=referral"
+              }
+            ],
+            "concept_rank": 2,
+            "outcome": "no_qualifying_candidate",
+            "provider": "unsplash",
+            "queries": [
+              "paper city map sheets",
+              "kaupunkisuunnittelu kartta paperi",
+              "printed street map on table"
             ]
           },
           {
@@ -3813,9 +3818,38 @@
             "outcome": "no_qualifying_candidate",
             "provider": "google",
             "queries": [
-              "ESA ministerial council Rome",
-              "ESA ministerial meeting 2026",
-              "IMM26 Rome ESA"
+              "paper city map sheets",
+              "kaupunkisuunnittelu kartta paperi",
+              "printed street map on table"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 3,
+            "outcome": "no_qualifying_candidate",
+            "provider": "archive-image",
+            "queries": [
+              "already deployed rights-pinned image"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 3,
+            "outcome": "no_qualifying_candidate",
+            "provider": "source-news",
+            "queries": [
+              "cited source image"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 3,
+            "outcome": "no_qualifying_candidate",
+            "provider": "wikimedia",
+            "queries": [
+              "empty building plot stakes",
+              "tyhjä rakennustontti",
+              "wooden survey stakes plot"
             ]
           },
           {
@@ -3824,89 +3858,53 @@
             "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "satellite Earth orbit",
-              "satellite solar panels orbit",
-              "ESA satellite Earth orbit"
+              "empty building plot stakes",
+              "tyhjä rakennustontti",
+              "wooden survey stakes plot"
             ]
           },
           {
             "candidates": [
               {
                 "approved": false,
-                "fit_score": 6,
-                "image_sha256": "bb27169fac4527418b0248b8fdd76876742f943a4a904b69f8aae5ac8929fe2c",
+                "fit_score": 4,
+                "image_sha256": "2db91b6615aea98670b711370f15d774001613812f748fb083b9fd1fad9b46cf",
                 "license": "Unsplash License",
-                "reason": "The scene relates broadly to space activity in Earth orbit, but it does not show the selected satellite with solar panels. It provides only contextual relevance to the ESA funding and exploration policy meeting. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/satellite-orbiting-earth-with-clouds-below--KkCYytNb1s?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The visible posts are not clearly survey markers, and the grassy field is not visibly an empty flat building plot. The rural scene does not concretely illustrate Oulu's municipal service outage or suspected data breach; its connection to plot services is only thematic. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/grayscale-photo-of-wooden-post-on-grass-field-QLKgcQwlmjY?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
-                "fit_score": 5,
-                "image_sha256": "fcdb75a051a5bedb9610939442f72cefc7b44e587b59fbfe5d7a35b9bb610de0",
+                "fit_score": 3,
+                "image_sha256": "68973ac5cbdbab11c860cbd546debbd830607d029a1c9b76aa8f2da4e7c39567",
                 "license": "Unsplash License",
-                "reason": "The scene broadly relates to space exploration and Earth orbit discussed in the article, but it does not clearly show the required satellite with solar panels. The curved Earth horizon is visible, while the unfamiliar surrounding structures do not establish the selected concrete scene. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/earth-and-mars-with-orbital-rings-in-space-jCsuOw8IHmQ?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The posts visibly form fencing rather than clearly identifiable survey markers, and the grassland is not visibly an empty building plot. The scene does not concretely illustrate the municipal online service outage or suspected data breach, and its connection to the affected plot service is only speculative. One or more required concept elements are",
+                "source_url": "https://unsplash.com/photos/wooden-fence-posts-in-a-dry-open-field-1kLlCMoTN3E?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
-                "fit_score": 6,
-                "image_sha256": "3edf9d1112e54ff1095918c458c2a7f2e66a95598df234fa74f019ae316664d1",
+                "fit_score": 2,
+                "image_sha256": "b8c38a38c21fa345aeb97d6a518fd06f906b89c4b49f9db420df359237bc53a7",
                 "license": "Unsplash License",
-                "reason": "The spacecraft relates to the article's space research theme, but the selected scene requires a curved Earth horizon, which is absent. The pixels do not establish a connection to ESA or the ministerial meeting. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/a-satellite-with-solar-panels-against-a-black-background-6Jq_Fj80D0Y?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The pixels show a wooden post, but do not establish it as a survey marker or show an empty flat building plot. There is no concrete visible connection to Oulu's municipal online services or their closure over a suspected data breach. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/brown-wooden-post-with-green-grass-So8g_oU4P5k?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
-                "fit_score": 6,
-                "image_sha256": "bb27169fac4527418b0248b8fdd76876742f943a4a904b69f8aae5ac8929fe2c",
+                "fit_score": 1,
+                "image_sha256": "a1efb127bcd54586916d4711c24aff58302e3444592da46882f8ec8366de8151",
                 "license": "Unsplash License",
-                "reason": "The scene relates broadly to space activity in Earth orbit, but the satellite lacks the required solar panels. Its spherical body and antennas also resemble a recognizable historical spacecraft, rather than a concrete ESA subject discussed in the article. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/satellite-orbiting-earth-with-clouds-below--KkCYytNb1s?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The image shows an existing timber building, not an empty flat building plot or wooden survey marker stakes. It has no concrete visible connection to the municipal online service outage or suspected data breach described in the article. Readable signage also conflicts with the selected concept. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/an-old-wooden-building-stands-in-a-forest-wDlaed29go4?utm_source=uutistenlukija&utm_medium=referral"
               }
             ],
             "concept_rank": 3,
             "outcome": "no_qualifying_candidate",
             "provider": "unsplash",
             "queries": [
-              "satellite Earth orbit",
-              "satellite solar panels orbit",
-              "ESA satellite Earth orbit"
-            ]
-          },
-          {
-            "candidates": [
-              {
-                "approved": false,
-                "fit_score": 5,
-                "image_sha256": "47d4a7d63a51742196d28e74b830f1aae0613f3d43460e827cc3c74d2de11a39",
-                "license": "Public domain",
-                "reason": "The spacecraft provide a broad connection to space exploration, but the scene does not clearly show the selected concept of a solar-panel satellite above Earth's curved horizon. The crescent body has no clearly visible clouds, ocean or atmospheric rim identifying Earth, and the scene does not specifically illustrate ESA's funding decisions. One or ",
-                "source_url": "https://commons.wikimedia.org/wiki/File:NASA%20solar%20power%20satellite%20concept%201976.jpg"
-              },
-              {
-                "approved": false,
-                "fit_score": 6,
-                "image_sha256": "e444a5db0a8a02f6dc875af9bff76e9c5cb72c3e41a38aa4913efc2c38f0be83",
-                "license": "Public domain",
-                "reason": "The spacecraft hardware relates to space research, but the visible scene is indoors rather than in Earth orbit. No curved Earth horizon is visible, so the selected concept is only partially represented. One or more required concept elements are not visible.",
-                "source_url": "https://commons.wikimedia.org/wiki/File:THEMIS%20solar%20array%20undergoes%20a%20light%20test.jpg"
-              },
-              {
-                "approved": false,
-                "fit_score": 6,
-                "image_sha256": "e04cc61a4135e94df74b461bb1c6d436747d247388fb9031d501a061f75fa3f7",
-                "license": "Public domain",
-                "reason": "The spacecraft relates to the article's space research theme, but the indoor scene does not depict a satellite orbiting Earth, and no curved Earth horizon is visible. One or more required concept elements are not visible.",
-                "source_url": "https://commons.wikimedia.org/wiki/File:One%20of%20five%20THEMIS%20satellites%20undergoes%20a%20solar%20array%20test.jpg"
-              }
-            ],
-            "concept_rank": 3,
-            "outcome": "unavailable",
-            "provider": "wikimedia",
-            "queries": [
-              "satellite Earth orbit",
-              "satellite solar panels orbit",
-              "ESA satellite Earth orbit"
+              "empty building plot stakes",
+              "tyhjä rakennustontti",
+              "wooden survey stakes plot"
             ]
           },
           {
@@ -3915,276 +3913,230 @@
             "outcome": "no_qualifying_candidate",
             "provider": "google",
             "queries": [
-              "satellite Earth orbit",
-              "satellite solar panels orbit",
-              "ESA satellite Earth orbit"
+              "empty building plot stakes",
+              "tyhjä rakennustontti",
+              "wooden survey stakes plot"
             ]
           }
         ],
         "selected": {
           "concept_rank": 1,
           "fit_score": 8,
-          "image_sha256": "46c7daa2ac9b6ba17bf6a054b22aae8c874fa8da294fc364bfe1b7de9c05a5f1",
+          "image_sha256": "e5a01b06c2f95c3d19e5a6c17e981278f8c460e0d16e6b63b2f12fdd55ea9ac4",
           "kind": "real"
         },
         "version": "article-first-v1"
       },
-      "sha256": "46c7daa2ac9b6ba17bf6a054b22aae8c874fa8da294fc364bfe1b7de9c05a5f1",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Lunar%20Logistics%20Rover%20(logistics-rover-beautyshot).png",
+      "sha256": "e5a01b06c2f95c3d19e5a6c17e981278f8c460e0d16e6b63b2f12fdd55ea9ac4",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Oulu%20City%20Hall%20Stairs%2020180520.jpg",
       "stock_provenance": {
         "attribution": {
           "changes": "Tallennettu JPEG-muodossa; kuvan sisältöä ei muokattu.",
-          "title": "Lunar Logistics Rover (logistics-rover-beautyshot).png"
+          "title": "Oulu City Hall Stairs 20180520.jpg"
         },
-        "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Lunar_Logistics_Rover_%28logistics-rover-beautyshot%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license": "Public domain",
-        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "photo_id": "wikimedia-192392643",
-        "photo_url": "https://commons.wikimedia.org/wiki/File:Lunar%20Logistics%20Rover%20(logistics-rover-beautyshot).png",
-        "photographer": "NASA",
-        "photographer_url": "https://commons.wikimedia.org/wiki/File:Lunar%20Logistics%20Rover%20(logistics-rover-beautyshot).png",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Oulu_City_Hall_Stairs_20180520.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "photo_id": "wikimedia-84557847",
+        "photo_url": "https://commons.wikimedia.org/wiki/File:Oulu%20City%20Hall%20Stairs%2020180520.jpg",
+        "photographer": "Estormiz",
+        "photographer_url": "https://commons.wikimedia.org/wiki/File:Oulu%20City%20Hall%20Stairs%2020180520.jpg",
         "provider": "wikimedia",
-        "query": "lunar rover surface",
-        "retrieved_at": "2026-12-14T12:26:17Z"
+        "query": "Oulun kaupungintalo",
+        "retrieved_at": "2026-12-14T16:33:28Z"
       },
-      "stock_provenance_sha256": "d3a701bea7c02d01354d329950767af5fd5cacc6e19cd4820588d185da987439",
-      "url": "https://uutistenlukija.fi/media/46c7daa2ac9b6ba17bf6a054b22aae8c874fa8da294fc364bfe1b7de9c05a5f1.jpg"
+      "stock_provenance_sha256": "7ba335ea1a7d6a25ebb18c582e2103afe1f5355af91efcb83f83e3c00b336019",
+      "url": "https://uutistenlukija.fi/media/e5a01b06c2f95c3d19e5a6c17e981278f8c460e0d16e6b63b2f12fdd55ea9ac4.jpg"
     },
     "publication_basis": {
       "policy": "official-text-v1",
       "policy_sha256": "d01ef84b79a4da8fa0dfa006a670e7fcb06acd84f4a5adaa43a0536b0f4742c8",
-      "provider": "valtioneuvosto",
+      "provider": "oulu",
       "related_sources": 0,
-      "source_fields_sha256": "dcaab673c119f84d18b11cf05ee45f52b8cc4edb83b5d1fa9d8ea8201525f817",
-      "source_sha256": "5f1c3dd7dffca16bb9afe7fe48e1c82d862caf3dba8bbffd217b5a8f91a76b22"
+      "source_fields_sha256": "6419a7daa09cba3f7ad28521e7b1fb36388ddfe2f4595c91eac9793033941368",
+      "source_sha256": "651fc26f350e3318f05e1ed38c91f4935150e2e437c159d890490a0a3f49b0cc"
     },
     "sources": [
       {
         "id": "A",
-        "published_at": "2026-12-14T10:10+0200",
-        "publisher": "Valtioneuvoston kanslia",
+        "published_at": "2026-12-14T00:00:00+02:00",
+        "publisher": "Oulun kaupunki",
         "reuse": {
           "changes": "Itsenäinen suomenkielinen uutisteksti; lähteen tietoja on tiivistetty.",
-          "license": "Valtioneuvoston sivuston käyttöehdot: tekstiaineiston käyttö ja siihen linkitys on sallittu hyvän tavan mukaisissa asiayhteyksissä, kun lähde mainitaan; aineiston käytöstä kaupalliseen tarkoitukseen on sovittava erikseen",
-          "license_url": "https://valtioneuvosto.fi/tietoa-sivustosta",
-          "notice": "Lähde: Valtioneuvosto. Tekstin uudelleenkäyttö sallittu lähde mainiten; kaupallinen käyttö vaatii erillisen sopimuksen.",
-          "url": "https://valtioneuvosto.fi/tietoa-sivustosta"
+          "license": "Oulun kaupungin käyttöehdot (avoin data): Nimeä-lisenssi (CC BY 4.0) — kopiointi, levittäminen, esittäminen ja muokkaaminen sallittu, myös kaupallisesti, kun lähde mainitaan.",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "url": "https://www.ouka.fi/avoin-data/kayttoehdot"
         },
-        "text": "Kansliapäällikkö Jaatinen Euroopan avaruusjärjestön ministerikokoukseen Roomassa\ntyö- ja elinkeinoministeriö\nJulkaisuajankohta\n14.12.2026\n10.10\nTyyppi:Tiedote\nTyö- ja elinkeinoministeriön kansliapäällikkö Timo Jaatinen osallistuu Euroopan avaruusjärjestön (ESA) ministeritason kokoukseen (IMM26) Roomassa 14.–15.12.2026. Kokouksen keskeisenä aiheena on Euroopan avaruustutkimuksen tulevaisuus muuttuneessa kansainvälisessä toimintaympäristössä.\nKokouksessa käsitellään Euroopan avaruustutkimuksen tulevia painopisteitä ja päätetään 260 miljoonan euron rahoituksen uudelleenkohdentamisesta. Linjaukset vaikuttavat myös vuoden 2028 ESA:n ministerikokouksen valmisteluun.\nSuomelle on tärkeää vahvistaa eurooppalaista avaruusosaamista ja kilpailukykyä sekä suomalaisten yritysten mahdollisuuksia osallistua kansainvälisiin hankkeisiin. Suomi korostaa myös vastuullista ja kestävää avaruustoimintaa.\nSuomi liittyi ESA:n eksploraatio-ohjelmaan vuonna 2022. Ohjelma kattaa ihmisten ja robottien tekemän avaruustutkimuksen Maan kiertoradalla, Kuussa ja Marsissa.\nLisätiedot:\nerityisasiantuntija Simo Lehtinen, TEM, p. 0295 047 010 ja sposti [email protected]",
-        "title": "Kansliapäällikkö Jaatinen Euroopan avaruusjärjestön ministerikokoukseen Roomassa",
-        "url": "https://valtioneuvosto.fi/-/1410877/kansliapaallikko-jaatinen-euroopan-avaruusjarjeston-ministerikokoukseen-roomassa"
+        "text": "14.12.2026\nTiedote julkaistu Ouka.fi 10.12.2026. Tiedotetta päivitetty viimeksi 14.12.2026 klo 15.00\nOulun kaupungin palautepalvelu ja rakennetun ympäristön lupapalvelut ovat poissa käytöstä toistaiseksi.\nPalvelujen avaamiseen ei päästy vielä maanantaina 14.12.2026. Palvelut pyritään palauttamaan käyttöön heti, kun tarvittavat varmistukset on tehty.\nKaupunki sulki palvelut varotoimena epäillyn tietomurron selvittämiseksi.\nKaupunki tiedottaa palvelujen palautumisesta tällä sivulla Ouka.fi:ssä.\nPahoittelemme käyttökatkosta aiheutunutta haittaa.\nMitä palveluja käyttökatko koskee?\nKäyttökatko koskee muun muassa seuraavia palveluja:\nkaupungin palautepalvelu\nrakentamisen ja maankäytön sähköinen asiointipalvelu\nKarttatie-opaskarttapalvelu\nvarauspalvelu\nkartta-aineistojen kauppapalvelu\ntonttipalvelu\nasiointi ja neuvonta\nasuminen ja rakentaminen\nkadut kartat ja liikenne\nkaupunkisuunnittelu\npäätöksenteko ja hallinto\nympäristö",
+        "title": "Palautepalvelu ja osa muista kaupungin sähköisistä palveluista ovat edelleen poissa käytöstä",
+        "url": "https://www.ouka.fi/uutiset/palautepalvelu-ja-osa-muista-kaupungin-sahkoisista-palveluista-ovat-edelleen-poissa"
       }
     ],
-    "story_key": "url:https://valtioneuvosto.fi/-/1410877/kansliapaallikko-jaatinen-euroopan-avaruusjarjeston-ministerikokoukseen-roomassa",
+    "story_key": "url:https://www.ouka.fi/uutiset/palautepalvelu-ja-osa-muista-kaupungin-sahkoisista-palveluista-ovat-edelleen-poissa",
     "supporting_documents": [
       {
         "id": "RIGHTS",
         "purpose": "text reuse permission; not news or image evidence",
-        "retrieved_at": "2026-12-14T11:59:49.721699+00:00",
-        "sha256": "d529b23697dafe1af400facd2d967bd6ebf39813f3e578053937316ea73303d5",
-        "text": "Tekijänoikeudet\nValtioneuvoston kanslialla tai muulla aineiston yhteydessä ilmoitetulla tiedontuottajalla on oikeudet sivustossa julkaistavaan teksti- ja kuva-aineistoon. Tekstiaineiston käyttö ja siihen linkitys on sallittu hyvän tavan mukaisissa asiayhteyksissä, kun lähde mainitaan. Aineiston käytöstä kaupalliseen tarkoitukseen on sovittava erikseen.\nValtioneuvoston kuvia välitetään Creative Commons -lisensseillä valtioneuvoston aineistopankissa ja Flickr-kuvapalvelussa. Niissä tarjottavat kuvat on tarkoitettu vapaaseen viestinnälliseen käyttöön. Kuvien tarkat käyttöehdot on ilmoitettu kunkin kuvan kohdalla.\n",
-        "url": "https://valtioneuvosto.fi/tietoa-sivustosta"
+        "retrieved_at": "2026-12-14T16:08:34.418123+00:00",
+        "sha256": "9a77aeee0e5a2dc9d0f1f78f97f23b2ce809fbb5b6c0d3ec8b738c2040db23b3",
+        "text": "Oulun kaupungin julkaiseman avoimen datan käyttö edellyttää Nimeä-lisenssin noudattamista. Lisenssi on tyyliltään salliva, ja sillä halutaan edistää tiedon hyödyntämistä, läpinäkyvyyttä ja innovaatioita.\nLisenssi mahdollistaa avoimen datan kopioimisen, levittämisen, näyttämisen ja esittämisen julkisesti. Aineistosta saa luoda johdannaisteoksia, kunhan aineiston tuottajan tai oikeuden omistajan nimi mainitaan asianmukaisesti. Alkuperäisen aineiston omistusoikeus säilyy aineiston tuottajalla. Lisenssi perustuu Creative Commons-lisenssiin (CC 4.0 BY, ByAttribution).\nLisenssi sallii\njakaa, kopioida ja levittää aineistoa edelleen missä tahansa välineessä ja muodossa.\nmuunnella, yhdistellä ja muokata aineistoa sekä luoda sen pohjalta uusia aineistoja.\nkäyttää aineistoa missä tahansa tarkoituksessa, myös kaupallisesti.\nLisenssinantaja ei voi peruuttaa näitä oikeuksia niin kauan kuin noudatat lisenssin ehtoja.\nLisenssin ehdot\nNimeä. Sinun on mainittava lähde asianmukaisesti, tarjottava linkki lisenssiin sekä merkittävä, mikäli olet tehnyt muutoksia. Voit tehdä yllä olevan millä tahansa kohtuullisella tavalla, mutta et siten, että annat ymmärtää lisenssinantajan suosittelevan sinua tai teoksen käyttöäsi. Lisenssin myöntäjällä on oikeus pyytää aineiston julkaisijaa poistamaan maininnan aineiston tuottajasta.\nEi muita rajoituksia. Et voi asettaa sellaisia oikeudellisia ehtoja tai teknisiä estoja, jotka estävät oikeudellisesti muita tekemästä mitään sellaista, minkä lisenssi sallii.\n",
+        "url": "https://www.ouka.fi/avoin-data/kayttoehdot"
       }
     ]
   },
   "draft": {
-    "category": "Tiede",
+    "category": "Kotimaa",
     "image": {
-      "alt": "Kuvituskuva: Pyörillä kulkeva robottimönkijä seisoo harmaalla, kraatterisella pinnalla mustan taivaan alla.",
+      "alt": "Kuvituskuva: Leveät kiviportaat ja tummat metallikaiteet johtavat koristeellisen keltaisen rakennuksen kaarioville.",
       "caption": "Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.",
       "classifier_output": {
-        "category": "Tiede",
+        "category": "Kotimaa",
         "concepts": [
           {
-            "depictable_scene": "Kuusipyöräinen robottimönkijä seisoo harmaalla, pölyisellä ja kraatterien täplittämällä Kuun pinnalla; mönkijän rungossa näkyy aurinkopaneeli ja kameramasto, ja taustalla on musta avaruus ja kaukainen Kuun horisontti.",
+            "depictable_scene": "Lisensoitu todellinen valokuva Oulun kaupungintalon julkisivusta ja pääsisäänkäynnistä kadulta päin kuvattuna, rakennus kokonaan näkyvissä kuvan pääaiheena.",
             "must_avoid": [
-              "people",
-              "astronauts",
-              "faces",
-              "hands",
-              "readable text",
-              "logos",
-              "replica of a real named spacecraft"
+              "identifiable people in the foreground",
+              "unrelated buildings as the main subject"
             ],
             "must_show": [
-              "wheeled robotic rover",
-              "grey cratered lunar surface"
+              "Oulu city hall building facade",
+              "main entrance of the historic building"
             ],
             "rank": 1,
-            "safe_to_generate": true,
-            "search_queries": [
-              "lunar rover surface",
-              "robotic rover Moon surface",
-              "ESA lunar exploration rover",
-              "Kuu robottimönkijä",
-              "rover regolith craters"
-            ],
-            "subject": "Robottien avaruustutkimus Kuussa"
-          },
-          {
-            "depictable_scene": "Euroopan avaruusjärjestön jäsenmaiden edustajat istuvat pitkien kokouspöytien ääressä suuressa kokoussalissa Roomassa; pöydillä on mikrofoneja ja salissa näkyy jäsenmaiden lippuja.",
-            "must_avoid": [
-              "fabricated likeness of Timo Jaatinen",
-              "staged or unrelated conference"
-            ],
-            "must_show": [
-              "delegates seated at conference tables",
-              "row of national flags"
-            ],
-            "rank": 2,
             "safe_to_generate": false,
             "search_queries": [
-              "ESA ministerial council Rome",
-              "ESA ministerial meeting 2026",
-              "IMM26 Rome ESA",
-              "European Space Agency council delegates",
-              "conference table microphones flags"
+              "Oulun kaupungintalo",
+              "Oulu city hall",
+              "Oulun kaupungintalo julkisivu",
+              "Oulu city hall building exterior"
             ],
-            "subject": "ESA:n ministeritason kokous Roomassa"
+            "subject": "Oulun kaupungin hallintorakennus, kaupungintalo"
           },
           {
-            "depictable_scene": "Aurinkopaneelein varustettu satelliitti kiertää Maata; sen alla näkyy Maan kaareva horisontti, sininen ilmakehän reuna, pilviä ja meren pintaa, taustalla musta avaruus.",
+            "depictable_scene": "Suuret painetut kaupunkikarttapaperit levitettyinä vaalealle puupöydälle, katuverkon viivat, korttelirajat ja vesistöjen siniset alueet näkyvissä, osa arkeista rullalle käärittyinä pöydän reunalla, tasainen luonnonvalo ikkunasta.",
             "must_avoid": [
-              "people",
-              "astronauts",
-              "hands",
-              "readable text",
-              "logos",
-              "replica of a real named spacecraft"
+              "people, faces, hands or any body parts",
+              "readable text, place names or logos",
+              "computer screens or server equipment"
             ],
             "must_show": [
-              "satellite with solar panels",
-              "curved Earth horizon"
+              "large paper map sheet with street grid lines",
+              "rolled paper map sheets"
+            ],
+            "rank": 2,
+            "safe_to_generate": true,
+            "search_queries": [
+              "paper city map sheets",
+              "kaupunkisuunnittelu kartta paperi",
+              "printed street map on table",
+              "rolled city plan maps",
+              "Oulu kaupunkikartta paperi"
+            ],
+            "subject": "kaupunkisuunnittelu ja kartta-aineistojen kauppa"
+          },
+          {
+            "depictable_scene": "Tyhjä tasainen rakennustontti, jonka kulmiin on lyöty maahan puiset merkkipaalut, paalujen välillä kiristetty merkintänaru, taustalla matalaa pensaikkoa ja harmaa pilvinen taivas.",
+            "must_avoid": [
+              "people, faces, hands or any body parts",
+              "construction machinery",
+              "readable signs or text"
+            ],
+            "must_show": [
+              "wooden survey marker stakes in the ground",
+              "empty flat building plot"
             ],
             "rank": 3,
             "safe_to_generate": true,
             "search_queries": [
-              "satellite Earth orbit",
-              "satellite solar panels orbit",
-              "ESA satellite Earth orbit",
-              "Maan kiertorata satelliitti"
+              "empty building plot stakes",
+              "tyhjä rakennustontti",
+              "wooden survey stakes plot",
+              "rakennustontti merkkipaalut",
+              "Oulu rakennustontti"
             ],
-            "subject": "Avaruustutkimus Maan kiertoradalla"
+            "subject": "tonttipalvelua koskeva rakennustontti"
           }
         ],
         "version": "article-first-v1"
       },
-      "credit": "Photo by NASA on Wikimedia Commons",
+      "credit": "Photo by Estormiz on Wikimedia Commons",
       "depicted": null,
       "generated": false,
       "hotlink": false,
-      "license": "Public domain",
-      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "local_path": "media/46c7daa2ac9b6ba17bf6a054b22aae8c874fa8da294fc364bfe1b7de9c05a5f1.jpg",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "local_path": "media/e5a01b06c2f95c3d19e5a6c17e981278f8c460e0d16e6b63b2f12fdd55ea9ac4.jpg",
       "pixel_review": {
-        "alt_fi": "Pyörillä kulkeva robottimönkijä seisoo harmaalla, kraatterisella pinnalla mustan taivaan alla.",
+        "alt_fi": "Leveät kiviportaat ja tummat metallikaiteet johtavat koristeellisen keltaisen rakennuksen kaarioville.",
         "approved": true,
-        "article_text_sha256": "5d156fa339494a0bd065e6eb32b82bc309c07419875eb04b7df129c3fd046d0b",
-        "concept_sha256": "9a4b5b5427d29921b2478421586f8e616ecdc2a05b60f22ac8cd94f4fb514358",
-        "description": "A wheeled robotic rover with a rectangular body and camera mast stands on grey, uneven, cratered terrain beneath a black sky.",
+        "article_text_sha256": "d22ea3c37bcd0555163f0e870e9419dce0c9af975fbc5faeb5412a2246f096be",
+        "concept_sha256": "d15bdd63f7a4f2a1baee943543b3ef95a1677b7e7851a6c786f0222c13e7f73a",
+        "description": "Broad stone stairs with dark metal railings lead to three arched wooden doorways in an ornate ochre building facade. No people are visible.",
+        "face_audit": {
+          "children_faces_present": false,
+          "reason": "The image shows a building entrance and stairs with no visible people or faces.",
+          "recognizable_faces_present": false,
+          "visible_people_count": 0
+        },
         "fit_score": 8,
-        "image_sha256": "46c7daa2ac9b6ba17bf6a054b22aae8c874fa8da294fc364bfe1b7de9c05a5f1",
+        "image_sha256": "e5a01b06c2f95c3d19e5a6c17e981278f8c460e0d16e6b63b2f12fdd55ea9ac4",
         "model": "codex-oauth:gpt-6.1-sol",
         "must_show_visible": [
           true,
           true
         ],
         "no_people": true,
-        "reason": "The visible rover and lunar terrain match the selected concept and concretely illustrate the article's discussion of robotic exploration of the Moon. The scene does not document the ministerial meeting or establish an ESA connection.",
-        "reviewed_at": "2026-12-14T12:26:28.732995+00:00",
+        "reason": "The visible historic facade and entrance are compatible with the supplied Oulu City Hall identity, providing a concrete municipal subject relevant to the city's service outage. The photograph shows only part of the building rather than the entire building requested in the concept, and does not document the suspected breach or outage.",
+        "reviewed_at": "2026-12-14T16:33:44.315762+00:00",
         "source_context": {
-          "image_sha256": "46c7daa2ac9b6ba17bf6a054b22aae8c874fa8da294fc364bfe1b7de9c05a5f1",
-          "license": "Public domain",
-          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-          "photo_id": "wikimedia-192392643",
-          "photo_url": "https://commons.wikimedia.org/wiki/File:Lunar%20Logistics%20Rover%20(logistics-rover-beautyshot).png",
-          "photographer": "NASA",
+          "image_sha256": "e5a01b06c2f95c3d19e5a6c17e981278f8c460e0d16e6b63b2f12fdd55ea9ac4",
+          "license": "CC0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "photo_id": "wikimedia-84557847",
+          "photo_url": "https://commons.wikimedia.org/wiki/File:Oulu%20City%20Hall%20Stairs%2020180520.jpg",
+          "photographer": "Estormiz",
           "provider": "wikimedia",
-          "title": "Lunar Logistics Rover (logistics-rover-beautyshot).png"
+          "title": "Oulu City Hall Stairs 20180520.jpg"
         },
-        "source_context_sha256": "b848c36c18831f0a32e381419d592db78e2e4e37389c6976476ce136fccc5331",
-        "text_audit": {
-          "examples": [],
-          "readable_text_present": false
-        }
+        "source_context_sha256": "ab3b00b80674beca613510e8f4180866e461d0785032293b61c7d72adf124266"
       },
       "pixels": {
-        "height": 1080,
+        "height": 1173,
         "mode": "RGB",
-        "variance": 2430.7,
+        "variance": 6134.0,
         "width": 1920
       },
       "relevance_check": {
         "accepted": true,
-        "evidence": "A wheeled robotic rover with a rectangular body and camera mast stands on grey, uneven, cratered terrain beneath a black sky.",
+        "evidence": "Broad stone stairs with dark metal railings lead to three arched wooden doorways in an ornate ochre building facade. No people are visible.",
         "matched": [
-          "cratered",
-          "grey",
-          "robotic",
-          "rover",
-          "wheeled"
+          "building",
+          "facade"
         ],
         "method": "vision",
         "reason": "Exact-pixel full-article score meets the 8/10 threshold"
       },
       "selection_evidence": {
-        "article_text_sha256": "5d156fa339494a0bd065e6eb32b82bc309c07419875eb04b7df129c3fd046d0b",
-        "decision_sha256": "3815ec34a0418f1036f93416e89eff708071da0620cd0aa77990d06be917ff6f",
+        "article_text_sha256": "d22ea3c37bcd0555163f0e870e9419dce0c9af975fbc5faeb5412a2246f096be",
+        "decision_sha256": "f575ed62e56a5e3bb0c47e3c8e53083a62720d3736c2fb0212f012f3195ec384",
         "minimum_real_fit": 8,
         "searches": [
           {
             "candidates": [],
             "concept_rank": 1,
             "outcome": "no_qualifying_candidate",
-            "provider": "pexels",
+            "provider": "archive-image",
             "queries": [
-              "lunar rover surface",
-              "robotic rover Moon surface",
-              "ESA lunar exploration rover"
+              "already deployed rights-pinned image"
             ]
           },
           {
-            "candidates": [
-              {
-                "approved": false,
-                "fit_score": 6,
-                "image_sha256": "f444f5cc0025d8bffc4eedf7e637c2ef96898a2fe06f820bd66176a470db7afa",
-                "license": "Unsplash License",
-                "reason": "The vehicle relates broadly to lunar exploration mentioned in the article, but its seats and controls suggest a crewed vehicle rather than a clearly robotic rover. The staged rocky surface has no clearly visible craters, so the selected scene's required elements are not established. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/lunar-rover-on-cratered-surface-TtNkNfggLGY?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 6,
-                "image_sha256": "03c13f492b63111cd48dafd47f14fddd14a0747eb99319e57a71fbf391ac2689",
-                "license": "Unsplash License",
-                "reason": "The scene relates to lunar exploration, which the article mentions, but the vehicle is not clearly a robotic rover and the visible terrain lacks clear craters. The prominent flag emblems and recognizable lunar vehicle design also conflict with the concept's exclusions. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/lunar-rover-on-dusty-grey-surface-w5cUmcsz8Z8?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 6,
-                "image_sha256": "d0e7bcaf4ea03ca2546e2b1cdc0f243e31a58739250e0158fe5800c29ea31995",
-                "license": "Unsplash License",
-                "reason": "The scene relates to the article's mention of human exploration of the Moon, but it shows an astronaut-operated vehicle rather than the selected robotic rover. An astronaut is prominently visible despite the concept's exclusion of people, and clear craters are absent. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/astronaut-on-lunar-rover-Ed2AELHKYBw?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 6,
-                "image_sha256": "f444f5cc0025d8bffc4eedf7e637c2ef96898a2fe06f820bd66176a470db7afa",
-                "license": "Unsplash License",
-                "reason": "The vehicle has seats and controls and does not clearly depict a robotic rover. The grey rocky display lacks clearly visible craters. It broadly relates to lunar exploration mentioned in the article but does not show the selected robotic exploration scene or the ESA meeting. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/lunar-rover-on-cratered-surface-TtNkNfggLGY?utm_source=uutistenlukija&utm_medium=referral"
-              }
-            ],
+            "candidates": [],
             "concept_rank": 1,
             "outcome": "no_qualifying_candidate",
-            "provider": "unsplash",
+            "provider": "source-news",
             "queries": [
-              "lunar rover surface",
-              "robotic rover Moon surface",
-              "ESA lunar exploration rover"
+              "cited source image"
             ]
           },
           {
@@ -4192,41 +4144,37 @@
               {
                 "approved": true,
                 "fit_score": 8,
-                "image_sha256": "46c7daa2ac9b6ba17bf6a054b22aae8c874fa8da294fc364bfe1b7de9c05a5f1",
-                "license": "Public domain",
-                "reason": "The visible rover and lunar terrain match the selected concept and concretely illustrate the article's discussion of robotic exploration of the Moon. The scene does not document the ministerial meeting or establish an ESA connection.",
-                "source_url": "https://commons.wikimedia.org/wiki/File:Lunar%20Logistics%20Rover%20(logistics-rover-beautyshot).png"
+                "image_sha256": "e5a01b06c2f95c3d19e5a6c17e981278f8c460e0d16e6b63b2f12fdd55ea9ac4",
+                "license": "CC0",
+                "reason": "The visible historic facade and entrance are compatible with the supplied Oulu City Hall identity, providing a concrete municipal subject relevant to the city's service outage. The photograph shows only part of the building rather than the entire building requested in the concept, and does not document the suspected breach or outage.",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Oulu%20City%20Hall%20Stairs%2020180520.jpg"
               }
             ],
             "concept_rank": 1,
             "outcome": "accepted",
             "provider": "wikimedia",
             "queries": [
-              "lunar rover surface",
-              "robotic rover Moon surface",
-              "ESA lunar exploration rover"
+              "Oulun kaupungintalo",
+              "Oulu city hall",
+              "Oulun kaupungintalo julkisivu"
             ]
           },
           {
             "candidates": [],
             "concept_rank": 2,
             "outcome": "no_qualifying_candidate",
-            "provider": "pexels",
+            "provider": "archive-image",
             "queries": [
-              "ESA ministerial council Rome",
-              "ESA ministerial meeting 2026",
-              "IMM26 Rome ESA"
+              "already deployed rights-pinned image"
             ]
           },
           {
             "candidates": [],
             "concept_rank": 2,
             "outcome": "no_qualifying_candidate",
-            "provider": "unsplash",
+            "provider": "source-news",
             "queries": [
-              "ESA ministerial council Rome",
-              "ESA ministerial meeting 2026",
-              "IMM26 Rome ESA"
+              "cited source image"
             ]
           },
           {
@@ -4235,9 +4183,64 @@
             "outcome": "no_qualifying_candidate",
             "provider": "wikimedia",
             "queries": [
-              "ESA ministerial council Rome",
-              "ESA ministerial meeting 2026",
-              "IMM26 Rome ESA"
+              "paper city map sheets",
+              "kaupunkisuunnittelu kartta paperi",
+              "printed street map on table"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 2,
+            "outcome": "no_qualifying_candidate",
+            "provider": "pexels",
+            "queries": [
+              "paper city map sheets",
+              "kaupunkisuunnittelu kartta paperi",
+              "printed street map on table"
+            ]
+          },
+          {
+            "candidates": [
+              {
+                "approved": false,
+                "fit_score": 6,
+                "image_sha256": "906e205f86c926df89a85451a0e76e68455e9cacbdd8f5e267f6c156dee85413",
+                "license": "Unsplash License",
+                "reason": "The paper street map has a contextual connection to the affected mapping services, but it does not illustrate Oulu's online services or their outage. Rolled map sheets are absent, and the readable place names conflict with the selected concept. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/a-close-up-of-a-map-of-a-city-w3D1rG0W7yI?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 5,
+                "image_sha256": "02f0132ca0f6faa05a2b3e692484d0eb6555dbc9f98987b051d5735eeff04522",
+                "license": "Unsplash License",
+                "reason": "The paper map has a contextual connection to the affected mapping services, but it does not depict the online service outage or the selected city-map scene. No street grid or rolled map sheets are clearly visible, and readable place names conflict with the concept's restrictions. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/a-close-up-of-a-map-with-red-lines-r9mw4_XkUwY?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 6,
+                "image_sha256": "5bd40d6fe6d7971cf20848d616163c6f7b6a126768822763ff5c09a7e98e323e",
+                "license": "Unsplash License",
+                "reason": "The paper map has a contextual connection to the affected mapping services, but it does not depict the city's online services or suspected breach. Rolled map sheets are absent, and readable place names conflict with the selected concept's restrictions. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/a-close-up-of-a-map-of-a-city-hyUnY1oXthA?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 6,
+                "image_sha256": "92671c36ad559349785ecfbc9759e493a7911b8a1596a685f8a9f0e10533a793",
+                "license": "Unsplash License",
+                "reason": "The paper map relates to the mapping and urban planning services affected by the outage, but provides only contextual relevance to the suspected data breach. The selected concept requires rolled map sheets, which are absent; the cylindrical objects are marker pens. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/markers-on-detailed-city-map-tmXQhvsdLAg?utm_source=uutistenlukija&utm_medium=referral"
+              }
+            ],
+            "concept_rank": 2,
+            "outcome": "no_qualifying_candidate",
+            "provider": "unsplash",
+            "queries": [
+              "paper city map sheets",
+              "kaupunkisuunnittelu kartta paperi",
+              "printed street map on table"
             ]
           },
           {
@@ -4246,9 +4249,38 @@
             "outcome": "no_qualifying_candidate",
             "provider": "google",
             "queries": [
-              "ESA ministerial council Rome",
-              "ESA ministerial meeting 2026",
-              "IMM26 Rome ESA"
+              "paper city map sheets",
+              "kaupunkisuunnittelu kartta paperi",
+              "printed street map on table"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 3,
+            "outcome": "no_qualifying_candidate",
+            "provider": "archive-image",
+            "queries": [
+              "already deployed rights-pinned image"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 3,
+            "outcome": "no_qualifying_candidate",
+            "provider": "source-news",
+            "queries": [
+              "cited source image"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 3,
+            "outcome": "no_qualifying_candidate",
+            "provider": "wikimedia",
+            "queries": [
+              "empty building plot stakes",
+              "tyhjä rakennustontti",
+              "wooden survey stakes plot"
             ]
           },
           {
@@ -4257,89 +4289,53 @@
             "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "satellite Earth orbit",
-              "satellite solar panels orbit",
-              "ESA satellite Earth orbit"
+              "empty building plot stakes",
+              "tyhjä rakennustontti",
+              "wooden survey stakes plot"
             ]
           },
           {
             "candidates": [
               {
                 "approved": false,
-                "fit_score": 6,
-                "image_sha256": "bb27169fac4527418b0248b8fdd76876742f943a4a904b69f8aae5ac8929fe2c",
+                "fit_score": 4,
+                "image_sha256": "2db91b6615aea98670b711370f15d774001613812f748fb083b9fd1fad9b46cf",
                 "license": "Unsplash License",
-                "reason": "The scene relates broadly to space activity in Earth orbit, but it does not show the selected satellite with solar panels. It provides only contextual relevance to the ESA funding and exploration policy meeting. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/satellite-orbiting-earth-with-clouds-below--KkCYytNb1s?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The visible posts are not clearly survey markers, and the grassy field is not visibly an empty flat building plot. The rural scene does not concretely illustrate Oulu's municipal service outage or suspected data breach; its connection to plot services is only thematic. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/grayscale-photo-of-wooden-post-on-grass-field-QLKgcQwlmjY?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
-                "fit_score": 5,
-                "image_sha256": "fcdb75a051a5bedb9610939442f72cefc7b44e587b59fbfe5d7a35b9bb610de0",
+                "fit_score": 3,
+                "image_sha256": "68973ac5cbdbab11c860cbd546debbd830607d029a1c9b76aa8f2da4e7c39567",
                 "license": "Unsplash License",
-                "reason": "The scene broadly relates to space exploration and Earth orbit discussed in the article, but it does not clearly show the required satellite with solar panels. The curved Earth horizon is visible, while the unfamiliar surrounding structures do not establish the selected concrete scene. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/earth-and-mars-with-orbital-rings-in-space-jCsuOw8IHmQ?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The posts visibly form fencing rather than clearly identifiable survey markers, and the grassland is not visibly an empty building plot. The scene does not concretely illustrate the municipal online service outage or suspected data breach, and its connection to the affected plot service is only speculative. One or more required concept elements are",
+                "source_url": "https://unsplash.com/photos/wooden-fence-posts-in-a-dry-open-field-1kLlCMoTN3E?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
-                "fit_score": 6,
-                "image_sha256": "3edf9d1112e54ff1095918c458c2a7f2e66a95598df234fa74f019ae316664d1",
+                "fit_score": 2,
+                "image_sha256": "b8c38a38c21fa345aeb97d6a518fd06f906b89c4b49f9db420df359237bc53a7",
                 "license": "Unsplash License",
-                "reason": "The spacecraft relates to the article's space research theme, but the selected scene requires a curved Earth horizon, which is absent. The pixels do not establish a connection to ESA or the ministerial meeting. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/a-satellite-with-solar-panels-against-a-black-background-6Jq_Fj80D0Y?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The pixels show a wooden post, but do not establish it as a survey marker or show an empty flat building plot. There is no concrete visible connection to Oulu's municipal online services or their closure over a suspected data breach. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/brown-wooden-post-with-green-grass-So8g_oU4P5k?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
-                "fit_score": 6,
-                "image_sha256": "bb27169fac4527418b0248b8fdd76876742f943a4a904b69f8aae5ac8929fe2c",
+                "fit_score": 1,
+                "image_sha256": "a1efb127bcd54586916d4711c24aff58302e3444592da46882f8ec8366de8151",
                 "license": "Unsplash License",
-                "reason": "The scene relates broadly to space activity in Earth orbit, but the satellite lacks the required solar panels. Its spherical body and antennas also resemble a recognizable historical spacecraft, rather than a concrete ESA subject discussed in the article. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/satellite-orbiting-earth-with-clouds-below--KkCYytNb1s?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The image shows an existing timber building, not an empty flat building plot or wooden survey marker stakes. It has no concrete visible connection to the municipal online service outage or suspected data breach described in the article. Readable signage also conflicts with the selected concept. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/an-old-wooden-building-stands-in-a-forest-wDlaed29go4?utm_source=uutistenlukija&utm_medium=referral"
               }
             ],
             "concept_rank": 3,
             "outcome": "no_qualifying_candidate",
             "provider": "unsplash",
             "queries": [
-              "satellite Earth orbit",
-              "satellite solar panels orbit",
-              "ESA satellite Earth orbit"
-            ]
-          },
-          {
-            "candidates": [
-              {
-                "approved": false,
-                "fit_score": 5,
-                "image_sha256": "47d4a7d63a51742196d28e74b830f1aae0613f3d43460e827cc3c74d2de11a39",
-                "license": "Public domain",
-                "reason": "The spacecraft provide a broad connection to space exploration, but the scene does not clearly show the selected concept of a solar-panel satellite above Earth's curved horizon. The crescent body has no clearly visible clouds, ocean or atmospheric rim identifying Earth, and the scene does not specifically illustrate ESA's funding decisions. One or ",
-                "source_url": "https://commons.wikimedia.org/wiki/File:NASA%20solar%20power%20satellite%20concept%201976.jpg"
-              },
-              {
-                "approved": false,
-                "fit_score": 6,
-                "image_sha256": "e444a5db0a8a02f6dc875af9bff76e9c5cb72c3e41a38aa4913efc2c38f0be83",
-                "license": "Public domain",
-                "reason": "The spacecraft hardware relates to space research, but the visible scene is indoors rather than in Earth orbit. No curved Earth horizon is visible, so the selected concept is only partially represented. One or more required concept elements are not visible.",
-                "source_url": "https://commons.wikimedia.org/wiki/File:THEMIS%20solar%20array%20undergoes%20a%20light%20test.jpg"
-              },
-              {
-                "approved": false,
-                "fit_score": 6,
-                "image_sha256": "e04cc61a4135e94df74b461bb1c6d436747d247388fb9031d501a061f75fa3f7",
-                "license": "Public domain",
-                "reason": "The spacecraft relates to the article's space research theme, but the indoor scene does not depict a satellite orbiting Earth, and no curved Earth horizon is visible. One or more required concept elements are not visible.",
-                "source_url": "https://commons.wikimedia.org/wiki/File:One%20of%20five%20THEMIS%20satellites%20undergoes%20a%20solar%20array%20test.jpg"
-              }
-            ],
-            "concept_rank": 3,
-            "outcome": "unavailable",
-            "provider": "wikimedia",
-            "queries": [
-              "satellite Earth orbit",
-              "satellite solar panels orbit",
-              "ESA satellite Earth orbit"
+              "empty building plot stakes",
+              "tyhjä rakennustontti",
+              "wooden survey stakes plot"
             ]
           },
           {
@@ -4348,100 +4344,97 @@
             "outcome": "no_qualifying_candidate",
             "provider": "google",
             "queries": [
-              "satellite Earth orbit",
-              "satellite solar panels orbit",
-              "ESA satellite Earth orbit"
+              "empty building plot stakes",
+              "tyhjä rakennustontti",
+              "wooden survey stakes plot"
             ]
           }
         ],
         "selected": {
           "concept_rank": 1,
           "fit_score": 8,
-          "image_sha256": "46c7daa2ac9b6ba17bf6a054b22aae8c874fa8da294fc364bfe1b7de9c05a5f1",
+          "image_sha256": "e5a01b06c2f95c3d19e5a6c17e981278f8c460e0d16e6b63b2f12fdd55ea9ac4",
           "kind": "real"
         },
         "version": "article-first-v1"
       },
-      "sha256": "46c7daa2ac9b6ba17bf6a054b22aae8c874fa8da294fc364bfe1b7de9c05a5f1",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Lunar%20Logistics%20Rover%20(logistics-rover-beautyshot).png",
+      "sha256": "e5a01b06c2f95c3d19e5a6c17e981278f8c460e0d16e6b63b2f12fdd55ea9ac4",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Oulu%20City%20Hall%20Stairs%2020180520.jpg",
       "stock_provenance": {
         "attribution": {
           "changes": "Tallennettu JPEG-muodossa; kuvan sisältöä ei muokattu.",
-          "title": "Lunar Logistics Rover (logistics-rover-beautyshot).png"
+          "title": "Oulu City Hall Stairs 20180520.jpg"
         },
-        "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Lunar_Logistics_Rover_%28logistics-rover-beautyshot%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license": "Public domain",
-        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "photo_id": "wikimedia-192392643",
-        "photo_url": "https://commons.wikimedia.org/wiki/File:Lunar%20Logistics%20Rover%20(logistics-rover-beautyshot).png",
-        "photographer": "NASA",
-        "photographer_url": "https://commons.wikimedia.org/wiki/File:Lunar%20Logistics%20Rover%20(logistics-rover-beautyshot).png",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Oulu_City_Hall_Stairs_20180520.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "photo_id": "wikimedia-84557847",
+        "photo_url": "https://commons.wikimedia.org/wiki/File:Oulu%20City%20Hall%20Stairs%2020180520.jpg",
+        "photographer": "Estormiz",
+        "photographer_url": "https://commons.wikimedia.org/wiki/File:Oulu%20City%20Hall%20Stairs%2020180520.jpg",
         "provider": "wikimedia",
-        "query": "lunar rover surface",
-        "retrieved_at": "2026-12-14T12:26:17Z"
+        "query": "Oulun kaupungintalo",
+        "retrieved_at": "2026-12-14T16:33:28Z"
       },
-      "stock_provenance_sha256": "d3a701bea7c02d01354d329950767af5fd5cacc6e19cd4820588d185da987439",
-      "url": "https://uutistenlukija.fi/media/46c7daa2ac9b6ba17bf6a054b22aae8c874fa8da294fc364bfe1b7de9c05a5f1.jpg"
+      "stock_provenance_sha256": "7ba335ea1a7d6a25ebb18c582e2103afe1f5355af91efcb83f83e3c00b336019",
+      "url": "https://uutistenlukija.fi/media/e5a01b06c2f95c3d19e5a6c17e981278f8c460e0d16e6b63b2f12fdd55ea9ac4.jpg"
     },
     "paragraphs": [
       {
         "source_ids": [
           "A"
         ],
-        "text": "Euroopan avaruusjärjestön ESA:n ministeritason kokous pidetään Roomassa 14.–15. joulukuuta. Työ- ja elinkeinoministeriön (TEM) tiedotteen mukaan kokouksessa päätetään 260 miljoonan euron rahoituksen kohdentamisesta uudelleen."
+        "text": "Oulun kaupungin palautepalvelu ja rakennetun ympäristön lupapalvelut eivät olleet vielä maanantaina 14. joulukuuta käytössä. Kaupungin mukaan palvelut ovat poissa käytöstä toistaiseksi."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Ministeriön mukaan kokouksen pääaihe on Euroopan avaruustutkimuksen tulevaisuus, kun kansainvälinen tilanne on muuttunut. Kokouksessa käsitellään myös avaruustutkimuksen tulevia painopisteitä."
+        "text": "Kaupunki sulki palvelut varotoimena. Se haluaa selvittää epäillyn tietomurron. Kaupungin tiedotteessa ei kerrota, onko tietomurto varmistunut."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Tiedotteen mukaan nyt tehtävät linjaukset vaikuttavat myös vuoden 2028 ESA:n ministerikokouksen valmisteluun."
+        "text": "Kaupunki pyrkii palauttamaan palvelut käyttöön heti, kun tarvittavat varmistukset on tehty. Palvelujen palautumisesta kerrotaan kaupungin verkkosivulla Ouka.fi:ssä."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Suomea kokouksessa edustaa TEM:n kansliapäällikkö Timo Jaatinen."
+        "text": "Käyttökatko koskee kaupungin mukaan muun muassa palautepalvelua, rakentamisen ja maankäytön sähköistä asiointia, Karttatie-opaskarttaa, varauspalvelua, kartta-aineistojen kauppaa ja tonttipalvelua."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Ministeriön mukaan Suomi haluaa parantaa eurooppalaisen avaruusalan osaamista ja kilpailukykyä. Suomi tavoittelee myös suomalaisyrityksille parempia mahdollisuuksia päästä mukaan kansainvälisiin hankkeisiin ja korostaa vastuullista ja kestävää avaruustoimintaa."
+        "text": "Samassa kaupungin luettelossa palveluista, joita katko koskee, mainitaan lisäksi asiointi ja neuvonta, asuminen ja rakentaminen, kadut, kartat ja liikenne, kaupunkisuunnittelu, päätöksenteko ja hallinto sekä ympäristö."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Suomi liittyi ESA:n eksploraatio-ohjelmaan vuonna 2022. Ohjelmassa avaruutta tutkitaan sekä ihmisten että robottien avulla Maan kiertoradalla, Kuussa ja Marsissa."
+        "text": "Kaupunki julkaisi tiedotteen alun perin 10. joulukuuta ja päivitti sitä viimeksi maanantaina kello 15."
       }
     ],
-    "summary": "Euroopan avaruusjärjestön jäsenmaat linjaavat Roomassa avaruustutkimuksen painopisteitä, ja Suomea edustaa työ- ja elinkeinoministeriön kansliapäällikkö Timo Jaatinen.",
-    "title": "ESA:n ministerikokous jakaa uudelleen 260 miljoonaa euroa"
+    "summary": "Oulun kaupunki ei saanut maanantaina avattua palautepalveluaan ja rakennetun ympäristön lupapalveluja, jotka se sulki epäillyn tietomurron selvittämiseksi. Palvelujen avaamiselle ei ole kerrottu päivää.",
+    "title": "Oulun palautepalvelu yhä kiinni epäillyn tietomurron vuoksi"
   },
   "review": {
     "approved": true,
-    "draft_sha256": "914b08a8db069ea82b62a25a091baba24a1dcbb00aa1b83af9e91cbd40bbe205",
+    "draft_sha256": "75afaa96885563d9a3373ad33368faf47ad0ec14142ffe61cbd6080577d31653",
     "fixable": false,
     "reasons": [
-      "Otsikko 'ESA:n ministerikokous jakaa uudelleen 260 miljoonaa euroa' on 57 merkkiä, ja tärkein asia on alussa. Lähde A tukee sitä: 'päätetään 260 miljoonan euron rahoituksen uudelleenkohdentamisesta'. Preesens viittaa kokouksessa tehtävään päätökseen, eikä otsikko väitä päätöstä jo tehdyksi.",
-      "Kappale 1: lähde A tukee paikkaa (Rooma), aikaa (14.–15.12.2026) ja 260 miljoonan euron uudelleenkohdentamista. Väite on attribuoitu TEM:n tiedotteelle. Tiedote julkaistiin 14.12.2026 klo 10.10 valtioneuvosto.fi-sivustolla, joten aineisto on ajankohtainen.",
-      "Kappale 2: lähde A tukee tekstiä ('keskeisenä aiheena on Euroopan avaruustutkimuksen tulevaisuus muuttuneessa kansainvälisessä toimintaympäristössä'; 'käsitellään ... tulevia painopisteitä'). 'Pääaihe' on lievä tiivistys sanoista 'keskeinen aihe' eikä muuta asiasisältöä olennaisesti.",
-      "Kappale 3: vaikutus vuoden 2028 ministerikokouksen valmisteluun on lähteen A mukainen ja attribuoitu tiedotteelle.",
-      "Kappale 4: lähde A nimeää TEM:n kansliapäällikkö Timo Jaatisen kokoukseen osallistujaksi. Hän on julkisessa virassa toimiva virkamies, joten nimeäminen ei ole arkaluonteista. Tieto, että hän edustaa Suomea, seuraa suoraan tiedotteen asiayhteydestä.",
-      "Kappale 5: Suomen tavoitteet (osaaminen ja kilpailukyky, suomalaisyritysten mahdollisuudet osallistua kansainvälisiin hankkeisiin, vastuullinen ja kestävä avaruustoiminta) on muotoiltu omin sanoin ja attribuoitu ministeriölle lähteen A mukaisesti.",
-      "Kappale 6: Suomen liittyminen eksploraatio-ohjelmaan vuonna 2022 sekä ohjelman kattavuus (ihmiset ja robotit Maan kiertoradalla, Kuussa ja Marsissa) vastaavat lähdettä A.",
-      "Ingressi pysyy lähteen A rajoissa: painopisteet käsitellään Roomassa ja Jaatinen osallistuu kokoukseen. Lisättyjä syy-seuraussuhteita, yleistyksiä tai mainoksellisia johtopäätöksiä ei ole. Kaikki kappaleet on merkitty lähteeksi A, joka on paketin ainoa lähde, joten lähdemerkinnät ovat oikein eikä riippumatonta vahvistusta väitetä.",
-      "Kategoria Tiede sopii aiheeseen. Teksti on neutraalia ja ymmärrettävää suomea, ja muotoilu on omaa. Tekstin uudelleenkäytön ehdot on dokumentoitu RIGHTS-asiakirjaan ja reuse-kenttään. Ne ovat lupanäyttöä, eivät uutisväitteiden tukea.",
-      "Kuva on Wikimedia Commonsin NASA-aineisto (Lunar Logistics Rover), jonka lisenssi on Public domain ja jonka alkuperä on kirjattu stock_provenance-kenttään. Kuvaa ei ole luotu tekoälyllä. Kuvateksti 'Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.' ja alt-teksti eivät väitä kuvan esittävän kokousta tai ESA:n kalustoa.",
-      "Kuvan relevanssi: pikselitarkastuksen mukaan kuvassa on pyörillä kulkeva robottimönkijä kraatterisella Kuun kaltaisella pinnalla. Tämä on konkreettinen yhteys kappaleen 6 mainintaan robottien avaruustutkimuksesta Kuussa, ei pelkkä yleinen kategoriayhteys. Koko artikkelin sopivuuspisteet ovat 8/10. Kuvassa ei ole ihmisiä eikä luettavaa tekstiä. Must_avoid-rajaus 'replica' koskee jäljitelmiä, ei aitoa NASA-aineistoa.",
-      "Kuvan valintaprosessi täyttää vaatimukset: konsepteja on kolme ja ne on järjestetty, jokaiselle konseptille on tehty haut, valittu kuva on korkeimmalle sijoitettu konsepti 1, ja draft.image on identtinen source_packet.imagen kanssa. Kuvan sha256-arvot vastaavat toisiaan kentissä local_path, pixel_review, selected ja sha256. Artikkelitekstin hashia en pysty laskemaan itse, joten sitoumusta ei ole tarkistettu laskennallisesti.",
-      "Tämä hyväksyntä koskee vain tätä täsmällistä versiota. Se on arvio eikä julkaisulupa tai todiste lähteen totuudesta."
+      "Paketissa on yksi lähde, A: Oulun kaupungin oma tiedote Ouka.fi:ssä. Related-lähteitä ei ole (related_sources 0), joten otsikko, ingressi, avaus ja jutun ydin perustuvat kokonaan A:han eivätkä nojaa toisen median uutisointiin.",
+      "Otsikko 'Oulun palautepalvelu yhä kiinni epäillyn tietomurron vuoksi' on 59 merkkiä, ja tärkein asia on alussa. Sen tukee A: 'Palvelujen avaamiseen ei päästy vielä maanantaina 14.12.2026' ja 'Kaupunki sulki palvelut varotoimena epäillyn tietomurron selvittämiseksi'. Otsikossa tietomurto on säilytetty epäiltynä.",
+      "Ingressi vastaa A:ta. Palveluja ei saatu avattua maanantaina, ja ne suljettiin epäillyn tietomurron selvittämiseksi. Väite, ettei avaamiselle ole kerrottu päivää, on linjassa A:n sanojen 'toistaiseksi' ja 'heti, kun tarvittavat varmistukset on tehty' kanssa. Avaamispäivää A ei mainitse.",
+      "Kappaleet 1–3 vastaavat A:ta. Mukana ovat maanantai 14.12., toistaiseksi kestävä katko, sulkeminen varotoimena, palautus varmistusten jälkeen ja tiedottaminen Ouka.fi:ssä. Lause 'tiedotteessa ei kerrota, onko tietomurto varmistunut' kuvaa A:ta oikein, koska A puhuu vain epäillystä murrosta. Epävarmuus on säilynyt.",
+      "Kappaleiden 4–5 palveluluettelo vastaa A:n luetteloa sisällöltään ja järjestykseltään. A:n rajaus 'muun muassa' on säilytetty. Lisättyjä palveluja tai vaikutuksia ei ole.",
+      "Kappaleen 6 aikatiedot vastaavat A:ta: tiedote julkaistiin 10.12.2026 ja päivitettiin viimeksi 14.12.2026 klo 15.00. Kaikki source_ids-merkinnät (A) ovat tuettuja.",
+      "Juttu on ajankohtainen, koska lähde on päivitetty tänään. Teksti on omin sanoin tiivistetty, neutraalia ja ymmärrettävää suomea. Juttu ei esitä syy-seurausväitteitä tai yleistyksiä lähteen ulkopuolelta, ja maantieteellinen rajaus pysyy Oulussa. Tekstin uudelleenkäytön perusteena on Oulun kaupungin CC BY 4.0 -käyttöehto (RIGHTS), joka on lupanäyttöä eikä uutisväitteen näyttöä.",
+      "Kuva on todellinen Wikimedia Commons -valokuva 'Oulu City Hall Stairs 20180520.jpg' (Estormiz), lisenssi CC0, ja kuvaus on merkitty kuvaan oikein. Kuvassa näkyvät Oulun kaupungintalon julkisivu ja sisäänkäynti ilman ihmisiä. Kuva liittyy jutun konkreettiseen toimijaan, Oulun kaupunkiin, eikä yhteys ole pelkkä yleinen paikka- tai kategoriayhteys. Kokonaiskuvan puuttuminen sommittelusta ei yksin hylkää kuvaa. Must_avoid-rajat täyttyvät.",
+      "Kuvateksti 'Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.' ei väitä kuvan dokumentoivan katkoa. Kuvaa varten on kolme ranking-konseptia, ja jokaiselle on tehty haut. Valitun kuvan exact-pixel-sopivuuspisteet ovat 8/10, mikä täyttää vähimmäisvaatimuksen. Draftin ja source_packetin kuvatietueet ovat sisällöltään yhtenevät.",
+      "Päätös koskee vain tätä täsmällistä versiota. Se on arvio eikä itsenäinen todiste lähteen totuudesta tai julkaisulupa."
     ]
   }
 }
