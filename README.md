@@ -128,19 +128,25 @@ selects the nearest forecast hour and suppresses forecasts older than 18 hours o
 older than seven days; source/model timestamps and the forecast/reference-rate labels
 stay visible. Provider outages do not stop article publication.
 
-Junavahti at `/junavahti/` uses yesterday's Finnish departure-date cohort from
-Fintraffic Digitraffic. The normal live snapshot refresh also fetches its data
-when `frontpage_snapshots` is enabled; `site-refresh` and non-fixture `render`
-commands refresh it under the same controller lock. Successful responses are cached
-for one hour in state `junavahti/day.json` so overnight arrivals can settle, with
-up to 60 calendar days of category totals
-in `junavahti/history.json`. Local rendering needs no network and exports the
-history to output `data/junavahti-history.json`, the page, and its per-train CSV.
-An upstream failure logs a warning and preserves the previous data and page date.
-Both passenger categories use arrival delay under five minutes as the on-time
-rule; cancellations and missing arrival observations are counted separately.
-The page credits Fintraffic and the CC BY 4.0 licence. No fetched data is stored
-in the repository.
+Junavahti at `/junavahti/` requests the previous Finnish departure date from
+Fintraffic Digitraffic. Only a measured arrival at the scheduled terminal counts,
+including on overnight trains. Both passenger categories use a delay under five
+minutes for punctuality. A partial cancellation counts as a run. A cancelled
+terminal or missing delay leaves a gap in its denominator. Full cancellations
+are separate. The public page, guide link, Dataset and CSV use the data date.
+The history export keeps 60 calendar days of category and directional route
+counts. The chart excludes entries marked `last-observed-v1` from the new series.
+
+The live snapshot tick, `site-refresh` and non-fixture `render` share the controller
+lock and hourly retry budget in state `junavahti/attempts.json` (24 attempts per
+requested day). Unfinished overnight trips, invalid days and outages retain
+`day.json` and `history.json`. Local rendering uses only that cache. The existing
+steady-state news scheduler with `frontpage_snapshots` enabled can request a
+guarded site refresh after reconciliation and due jobs, even at the article cap.
+The normalized CSV and history hashes identify changes independently of fetch
+times. The deployed commit's artifact supplies the exact HTML, CSV and history
+hashes for readback. A verified article or refresh updates `junavahti/published.json`
+so the next tick can skip an unchanged product. No fetched data belongs in Git.
 
 The newest story always occupies the original dark overlaid lead. The layout and CSS
 retain baseline `3b55192d7818214090f350fe7a210ddd84a05284`: weather uses the compact header

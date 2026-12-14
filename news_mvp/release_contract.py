@@ -1903,6 +1903,10 @@ def deployment_record(receipt, deployment, commit):
             'canonical_origin':'https://uutistenlukija.fi','remote_commit':commit,
             'source_commit':receipt['source_commit'],'packet_sha256':receipt['packet_sha256'],
             'draft_sha256':receipt['draft_sha256'],'job_id':receipt['job_id'],**binding}
+    from .junavahti_release import receipt_files
+    train_files = receipt_files(receipt.get('files') or {})
+    if train_files:
+        record['junavahti_files'] = train_files
     if receipt.get('release_kind') == 'site_refresh':
         record.update(release_kind='site_refresh', anchor_job_id=receipt['anchor_job_id'],
                       style_sha256=receipt['style_sha256'])

@@ -13,7 +13,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 from cutover.check_release import check
-from . import index_policy
+from . import index_policy, junavahti_release
 from .authorization import authorize
 from .diagnostics import safe_error
 from .editorial import ROOT, digest, timestamp, validate_review, validate_packet
@@ -940,6 +940,9 @@ def public_bundle(store,job,state,*,site_refresh=False):
         receipt.update(schema_version=2,packet=packet,draft=draft,review=json.loads(job['review']))
     if corrections:
         receipt.update(image_backfill=corrections,image_backfill_sha256=digest(corrections))
+    train_files = junavahti_release.receipt_files(receipt['files'])
+    if junavahti_release.product_digest(train_files) != junavahti_release.snapshot_digest(state):
+        raise ValueError('Junavahti exports differ from the selected snapshot')
     check(site,receipt)
     atomic_write(Path(state)/'release.json',json.dumps(receipt,ensure_ascii=False,indent=2)+'\n')
     return site,receipt
@@ -1428,6 +1431,21 @@ def site_refresh_ref_failure(store, row, error, created_now):
             'remote_commit':row['remote_commit'],'reason':safe_error(error)}
 
 
+def _refresh_bundle(store, job, publication, state, source_commit, refresh_id):
+    """Validate both initial and resumed preparations before any remote write."""
+    site, receipt = public_bundle(store, job, state, site_refresh=True)
+    if (receipt['source_commit'] != source_commit or
+            receipt['packet_sha256'] != publication['packet_sha'] or
+            receipt['draft_sha256'] != publication['draft_sha'] or
+            receipt['image_sha256'] != publication['image_sha']):
+        raise ValueError('Site refresh receipt differs from its deployed anchor')
+    files = junavahti_release.receipt_files(receipt['files'])
+    product = junavahti_release.product_digest(files)
+    if refresh_id != junavahti_release.refresh_id(source_commit, job['id'], product):
+        raise ValueError('Junavahti changed during site refresh preparation')
+    return site, receipt
+
+
 def site_refresh(config, config_path):
     """Ship the committed renderer/assets with a deployed article as immutable anchor."""
     state = config['state_dir']
@@ -1448,8 +1466,13 @@ def site_refresh(config, config_path):
 
         job, publication, binding = _site_refresh_anchor(store)
         source_commit = cmd('git','rev-parse','HEAD')
-        refresh_id = digest({'release_kind':'site_refresh','source_commit':source_commit,
-                             'anchor_job_id':job['id']})
+        # A recorded remote commit is immutable. Its deployment artifact, not
+        # today's on-disk train snapshot, will be checked against the row.
+        if active and active[0]['remote_commit']:
+            refresh_id = active[0]['id']
+        else:
+            refresh_id = junavahti_release.refresh_id(
+                source_commit, job['id'], junavahti_release.snapshot_digest(state))
         if active and _superseded_preparation(dict(active[0]), refresh_id):
             # 3 Nov: refresh d433e567 was left in 'preparing' (no remote commit) when its
             # run was interrupted; the next guide commit moved HEAD and every refresh and
@@ -1466,8 +1489,7 @@ def site_refresh(config, config_path):
             row = dict(active[0])
             # A newer commit after dispatch must not strand the earlier refresh: once it
             # has a remote commit its outcome no longer depends on HEAD, so reconcile it.
-            if row['id'] != refresh_id and not (row['remote_commit'] and
-                                                row['anchor_job_id'] == job['id']):
+            if row['id'] != refresh_id or row['anchor_job_id'] != job['id']:
                 raise ValueError('An earlier site refresh must be reconciled first')
         else:
             previous = store.db.execute('SELECT * FROM site_refreshes WHERE id=?',
@@ -1480,12 +1502,7 @@ def site_refresh(config, config_path):
                 return {'status':status,'site_refresh_id':row['id'],
                         'anchor_job_id':row['anchor_job_id'],
                         'remote_commit':row['remote_commit'],'run_id':row['run_id']}
-            site, receipt = public_bundle(store, job, state, site_refresh=True)
-            if (receipt['source_commit'] != source_commit or
-                    receipt['packet_sha256'] != publication['packet_sha'] or
-                    receipt['draft_sha256'] != publication['draft_sha'] or
-                    receipt['image_sha256'] != publication['image_sha']):
-                raise ValueError('Site refresh receipt differs from its deployed anchor')
+            site, receipt = _refresh_bundle(store, job, publication, state, source_commit, refresh_id)
             with store.db:
                 store.db.execute(
                     "INSERT INTO site_refreshes VALUES(?,?,?,NULL,NULL,'preparing',NULL,?,?)",
@@ -1520,7 +1537,7 @@ def site_refresh(config, config_path):
                 if source_commit != row['source_commit']:
                     raise ValueError('Site refresh source changed during preparation')
                 if receipt is None:
-                    site, receipt = public_bundle(store, job, state, site_refresh=True)
+                    site, receipt = _refresh_bundle(store, job, publication, state, source_commit, refresh_id)
                 if receipt['style_sha256'] != row['style_sha256']:
                     raise ValueError('Site refresh stylesheet changed during preparation')
                 guard(config_path)
@@ -1647,12 +1664,14 @@ def site_refresh(config, config_path):
             style = _read_live('https://uutistenlukija.fi/mvp-assets/style.css')
             if hashlib.sha256(style).hexdigest() != row['style_sha256']:
                 raise ValueError('Live stylesheet differs from site refresh bundle')
+            junavahti_release.verify_live(live, _read_live, row)
             live.update(live_home_sha256=hashlib.sha256(home).hexdigest(),
                         live_style_sha256=hashlib.sha256(style).hexdigest())
             atomic_write(receipt_dir/'live-readback.json',json.dumps(live,indent=2)+'\n')
             with store.db:
                 store.db.execute("UPDATE site_refreshes SET status='deployed',error=NULL WHERE id=?",
                                  (row['id'],))
+                junavahti_release.confirm(state, live)
             submit_changed_guides(
                 store, site_refresh_guide_hashes(store, row['id']), result_callback=lambda result:
                 atomic_write(receipt_dir/'guide-indexnow-notification.json',
@@ -1886,10 +1905,13 @@ def publish(store,job,state,config_path):
             image_sha=hashlib.sha256(image).hexdigest()
             assert image_sha==row['image_sha']
         check_article(html.decode(),packet,draft,canonical=url)
+        junavahti_release.verify_live(live, _read_live, confirmed=junavahti_release.published(state))
         complete_backfill(store,job['id'],row['remote_commit'],run['databaseId'],read)
         live.update(canonical_article=url,live_html_sha256=hashlib.sha256(html).hexdigest(),live_image_sha256=image_sha)
         atomic_write(receipt_dir/'live-readback.json',json.dumps(live,indent=2)+'\n')
-        with store.db:store.db.execute("UPDATE publications SET status='deployed' WHERE job_id=?",(job['id'],))
+        with store.db:
+            store.db.execute("UPDATE publications SET status='deployed' WHERE job_id=?",(job['id'],))
+            junavahti_release.confirm(state, live)
         # Best-effort search-engine ping; must never affect the publication outcome.
         try:
             from .indexing import ping

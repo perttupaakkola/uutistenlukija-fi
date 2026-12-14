@@ -19,9 +19,14 @@ ORIGIN = 'https://uutistenlukija.fi'
 LICENSE = 'https://creativecommons.org/licenses/by/4.0/'
 HELSINKI = ZoneInfo('Europe/Helsinki')
 CATEGORIES = {'Long-distance': 'Kaukoliikenne', 'Commuter': 'Lähiliikenne'}
-TITLE = 'Junavahti: junien täsmällisyys eilen'
+TITLE = 'Junavahti: junien täsmällisyys'
+METHOD = 'scheduled-terminal-v2'
+LEGACY_METHOD = 'last-observed-v1'
+MAX_DAILY_ATTEMPTS = 24
+RECHECK = timedelta(hours=1)
 CSV_FIELDS = ('date', 'train', 'category', 'origin', 'destination', 'cancelled',
-              'arrival_station', 'arrival_delay_minutes', 'on_time', 'within_15_minutes')
+              'arrival_station', 'arrival_delay_minutes', 'on_time', 'within_15_minutes',
+              'origin_code', 'destination_code', 'arrival_station_code', 'partly_cancelled')
 LOG = logging.getLogger(__name__)
 
 
@@ -70,6 +75,7 @@ def _totals(rows):
     on_time = sum(row['on_time'] for row in measured)
     within_15 = sum(row['within_15_minutes'] for row in measured)
     return {'trains': len(ran), 'arrivals': count, 'missing_arrivals': len(ran) - count,
+            'partly_cancelled': sum(row['partly_cancelled'] for row in ran),
             'cancelled': len(rows) - len(ran), 'on_time': on_time, 'within_15': within_15,
             'on_time_pct': 100 * on_time / count if count else None,
             'within_15_pct': 100 * within_15 / count if count else None}
@@ -78,9 +84,8 @@ def _totals(rows):
 def compute(trains, stations, day):
     """Aggregate a Finnish departure-date cohort, keeping observation gaps explicit.
 
-    Overnight trains stay in their API departureDate cohort. The last observed
-    ARRIVAL is selected in timetable order, never by maximum delay or timestamp.
-    Freight and other non-passenger categories are excluded throughout.
+    Overnight trains stay in their API departureDate cohort. The final scheduled
+    stop owns the observation, even if its station also occurred earlier.
     """
     date.fromisoformat(day)
     names = station_names(stations)
@@ -93,22 +98,25 @@ def compute(trains, stations, day):
             continue
         timetable = train.get('timeTableRows', [])
         cancelled = bool(train.get('cancelled', False))
-        arrivals = [row for row in timetable if row.get('type') == 'ARRIVAL' and row.get('actualTime')]
-        arrival = arrivals[-1] if arrivals and not cancelled else {}
-        delay = _delay(arrival)
+        terminal = timetable[-1] if timetable else {}
+        observed = (not cancelled and terminal.get('type') == 'ARRIVAL'
+                    and not terminal.get('cancelled') and terminal.get('actualTime'))
+        delay = _delay(terminal) if observed else None
         origin = timetable[0]['stationShortCode'] if timetable else ''
-        destination = timetable[-1]['stationShortCode'] if timetable else ''
+        destination = terminal.get('stationShortCode', '')
         row = {'date': day, 'train': f"{train['trainType']}{train['trainNumber']}",
                'category': category, 'origin': names.get(origin, origin),
                'destination': names.get(destination, destination), 'cancelled': cancelled,
-               'arrival_station': names.get(arrival.get('stationShortCode'), arrival.get('stationShortCode', '')),
+               'origin_code': origin, 'destination_code': destination,
+               'partly_cancelled': not cancelled and any(stop.get('cancelled') for stop in timetable),
+               'arrival_station': names.get(destination, destination) if observed else '',
+               'arrival_station_code': destination if observed else '',
                'arrival_delay_minutes': delay,
                'on_time': delay < 5 if delay is not None else None,
                'within_15_minutes': delay <= 15 if delay is not None else None}
         rows.append(row)
+        routes[(origin, destination)].append(row)
         if not cancelled:
-            if delay is not None:
-                routes[(origin, destination)].append(row)
             for departure in timetable:
                 value = _delay(departure)
                 if (departure.get('type') == 'DEPARTURE' and departure.get('actualTime')
@@ -116,26 +124,31 @@ def compute(trains, stations, day):
                     departures[departure['stationShortCode']].append(value)
     totals = {category: _totals([row for row in rows if row['category'] == category])
               for category in CATEGORIES}
-    route_rows = [{'origin': names.get(first, first), 'destination': names.get(last, last),
-                   **_totals(items)} for (first, last), items in routes.items() if len(items) >= 5]
+    route_totals = [{'origin': names.get(first, first), 'destination': names.get(last, last),
+                     'origin_code': first, 'destination_code': last, **_totals(items)}
+                    for (first, last), items in sorted(routes.items())]
+    route_rows = [route for route in route_totals if route['arrivals'] >= 5]
     station_rows = [{'station': names.get(code, code), 'departures': len(values),
-                     'average_delay_minutes': sum(values) / len(values)}
-                    for code, values in departures.items() if len(values) >= 20]
+                     'average_delay_minutes': math.fsum(values) / len(values)}
+                    for code, values in sorted(departures.items()) if len(values) >= 20]
     worst = sorted((row for row in rows if row['category'] == 'Long-distance'
                     and row['arrival_delay_minutes'] is not None and row['arrival_delay_minutes'] > 0),
                    key=lambda row: (-row['arrival_delay_minutes'], row['train']))[:10]
-    return {'date': day, 'totals': totals, 'trains': rows, 'worst_trains': worst,
+    return {'date': day, 'method': METHOD, 'totals': totals, 'trains': rows, 'worst_trains': worst,
+            'route_totals': route_totals,
             'routes': sorted(route_rows, key=lambda row: (row['on_time_pct'], row['origin'], row['destination']))[:8],
             'stations': sorted(station_rows, key=lambda row: (-row['average_delay_minutes'], row['station']))[:8]}
 
 
 def update_history(history, result):
-    """At most 60 calendar days, with missing days left missing."""
-    updated = {**history, result['date']: result['totals']}
-    latest = date.fromisoformat(max(updated))
+    """Keep 60 calendar days. Never silently mix old last-observation percentages in."""
+    latest = date.fromisoformat(result['date'])
     cutoff = latest - timedelta(days=59)
-    return {day: updated[day] for day in sorted(updated)
-            if cutoff <= date.fromisoformat(day) <= latest}
+    updated = {day: {'method': LEGACY_METHOD, **history[day]} for day in sorted(history)
+               if cutoff <= date.fromisoformat(day) < latest}
+    updated[result['date']] = {**result['totals'], 'method': result.get('method', LEGACY_METHOD),
+                               'routes': result.get('route_totals', []), 'stations': result['stations']}
+    return updated
 
 
 def _read(path, default):
@@ -143,6 +156,57 @@ def _read(path, default):
         return json.loads(Path(path).read_text(encoding='utf-8'))
     except (OSError, ValueError):
         return default
+
+
+def _validate_day(trains, day, now):
+    """Wait for overnight services, but allow a genuinely missing terminal report."""
+    seen = set()
+    for train in trains:
+        if train.get('trainCategory') not in CATEGORIES:
+            continue
+        key = (train['trainType'], train['trainNumber'])
+        if train.get('departureDate') != day or key in seen:
+            raise ValueError('Wrong departure date or duplicate passenger train')
+        seen.add(key)
+        if train.get('cancelled'):
+            continue
+        terminal = train['timeTableRows'][-1]
+        if terminal.get('type') != 'ARRIVAL' or not terminal.get('stationShortCode'):
+            raise ValueError('Incomplete passenger timetable')
+        if terminal.get('cancelled'):
+            continue
+        if train.get('runningCurrently'):
+            raise ValueError('Train still running')
+        if terminal.get('actualTime'):
+            if datetime.fromisoformat(terminal['actualTime']).tzinfo is None:
+                raise ValueError('Terminal observation lacks a time zone')
+        else:
+            # An estimate is useful only for deciding when to retry. It is
+            # never an observation, even when differenceInMinutes is present.
+            if not terminal.get('scheduledTime'):
+                raise ValueError('Missing terminal schedule')
+            for field in ('scheduledTime', 'liveEstimateTime'):
+                if terminal.get(field) and datetime.fromisoformat(terminal[field]) + RECHECK > now:
+                    raise ValueError('Terminal report not due yet')
+
+
+def load(state_dir):
+    """day.json is the commit point, also across an interrupted history write."""
+    if state_dir is None:
+        return None, {}
+    directory = Path(state_dir) / 'junavahti'
+    result = _read(directory / 'day.json', None)
+    if not result:
+        return None, {}
+    return result, update_history(_read(directory / 'history.json', {}), result)
+
+
+def current(state_dir, result):
+    """Only the successful response to the latest attempt may trigger a release."""
+    attempts = _read(Path(state_dir) / 'junavahti/attempts.json', {})
+    return bool(result and result.get('method') == METHOD and result.get('fetched_at')
+                and result.get('date') == yesterday() == attempts.get('date')
+                and attempts.get('at') == result['fetched_at'])
 
 
 def refresh(state_dir, now=None, reader=None):
@@ -157,18 +221,30 @@ def refresh(state_dir, now=None, reader=None):
     try:
         now = now or datetime.now(timezone.utc)
         day = yesterday(now)
-        if previous and previous['date'] == day and previous.get('fetched_at'):
-            age = (now - datetime.fromisoformat(previous['fetched_at'])).total_seconds()
-            if 0 <= age < 3600:
+        attempts = _read(directory / 'attempts.json', {})
+        count = 0
+        if attempts.get('date') == day:
+            count = attempts['count']
+            if count >= MAX_DAILY_ATTEMPTS or now - datetime.fromisoformat(attempts['at']) < RECHECK:
                 return previous
+        # A failed response must not replace the good day or reset the retry
+        # budget. The timer, manual refresh and render share the same lock.
+        atomic_write(directory / 'attempts.json', json.dumps(
+            {'date': day, 'at': now.isoformat(), 'count': count + 1}) + '\n')
         reader = reader or fetch_json
         trains = reader(f'{API}/trains/{day}')
+        _validate_day(trains, day, now)
         stations = reader(f'{API}/metadata/stations')
         if not trains or not stations:
             raise ValueError('Empty Digitraffic daily data or station metadata')
         result = compute(trains, stations, day)
-        if not any(row['arrivals'] for row in result['totals'].values()):
-            raise ValueError('No observed passenger arrivals for the requested day')
+        for totals in result['totals'].values():
+            if not totals['arrivals'] and (totals['trains'] or not totals['cancelled']):
+                raise ValueError('Missing passenger category or all observations absent')
+        if previous and previous['date'] == day:
+            old = {row['train'] for row in previous['trains']}
+            if old.difference(row['train'] for row in result['trains']):
+                raise ValueError('Incomplete repeat of passenger cohort')
         result['fetched_at'] = now.isoformat()
         history = update_history(_read(directory / 'history.json', {}), result)
         atomic_write(directory / 'history.json', json.dumps(history, ensure_ascii=False) + '\n')
@@ -183,8 +259,23 @@ def csv_data(result):
     output = io.StringIO(newline='')
     writer = csv.DictWriter(output, fieldnames=CSV_FIELDS)
     writer.writeheader()
-    writer.writerows(result['trains'])
+    writer.writerows(sorted(result['trains'], key=lambda row: (row['category'], row['train'])))
     return output.getvalue()
+
+
+def exports(result, history):
+    """Deterministic public inputs for the reader tables and release identity."""
+    return {'junavahti/junavahti.csv': csv_data(result),
+            'data/junavahti-history.json': json.dumps(history, ensure_ascii=False, sort_keys=True) + '\n'}
+
+
+def display_date(day):
+    value = date.fromisoformat(day)
+    return f'{value.day}.{value.month}.{value.year}'
+
+
+def title(day):
+    return f'{TITLE} {display_date(day)}'
 
 
 def _number(value):
@@ -198,11 +289,16 @@ def _percent(value):
 def summary(result):
     long = result['totals']['Long-distance']
     commuter = result['totals']['Commuter']
-    first = (f"Kaukojunista {_percent(long['on_time_pct'])} saapui määränpäähän ajallaan (alle 5 min myöhässä)."
-             if long['arrivals'] else 'Kaukojunien toteutuneita saapumisia ei ollut aineistossa.')
-    second = (f"Lähiliikenteessä osuus oli {_percent(commuter['on_time_pct'])}."
+    if result.get('method') != METHOD:
+        return (f"{display_date(result['date'])} viimeisen havaitun saapumisen mukaan ajallaan oli "
+                f"kaukojunista {_percent(long['on_time_pct'])} ja lähijunista {_percent(commuter['on_time_pct'])}. "
+                "Havainto voi olla väliasemalta.")
+    first = (f"kaukojunista {_percent(long['on_time_pct'])} saapui määränpäähän ajallaan (alle 5 min myöhässä)."
+             if long['arrivals'] else 'kaukojunien toteutuneita saapumisia ei ollut aineistossa.')
+    second = (f"Lähijunista ajallaan saapui {_percent(commuter['on_time_pct'])}."
               if commuter['arrivals'] else 'Lähijunien toteutuneita saapumisia ei ollut aineistossa.')
-    return f"{first} {second} Junia peruttiin {long['cancelled'] + commuter['cancelled']}."
+    return (f"{display_date(result['date'])} {first} {second} "
+            f"Junia peruttiin {long['cancelled'] + commuter['cancelled']}.")
 
 
 def _table(caption, headings, rows):
@@ -219,7 +315,9 @@ def _table(caption, headings, rows):
 def render(result, history, page, public=True, snapshot=None):
     e = html.escape
     day = date.fromisoformat(result['date'])
-    display = f'{day.day}.{day.month}.{day.year}'
+    display = display_date(result['date'])
+    heading = title(result['date'])
+    method = result.get('method', LEGACY_METHOD)
     intro = summary(result)
     boxes = ''
     for category, label in CATEGORIES.items():
@@ -228,6 +326,8 @@ def render(result, history, page, public=True, snapshot=None):
                  ('Enintään 15 min myöhässä', _percent(totals['within_15_pct'])),
                  ('Ajetut junat', totals['trains']), ('Perutut junat', totals['cancelled']),
                  ('Saapumishavainnot', totals['arrivals']), ('Ilman saapumishavaintoa', totals['missing_arrivals'])]
+        if totals.get('partly_cancelled'):
+            facts.append(('Ajetuista osittain peruttuja', totals['partly_cancelled']))
         boxes += (f'<section class="article-key-facts"><h2 class="article-key-facts__title">{e(label)}</h2>'
                   '<dl class="article-key-facts__grid">' + ''.join(
                       f'<div class="article-key-facts__row"><dt class="article-key-facts__label">{e(key)}</dt>'
@@ -236,8 +336,8 @@ def render(result, history, page, public=True, snapshot=None):
                    [(row['train'], row['origin'] + ' → ' + row['destination'], _number(row['arrival_delay_minutes']))
                     for row in result['worst_trains']])
     routes = _table('Reittien heikoin täsmällisyys (vähintään 5 saapumishavaintoa)',
-                    ('Reitti', 'Junia', 'Ajallaan', 'Enintään 15 min'),
-                    [(row['origin'] + ' → ' + row['destination'], row['arrivals'],
+                    ('Reitti', 'Ajallaan / havainnot', 'Ajallaan', 'Enintään 15 min'),
+                    [(row['origin'] + ' → ' + row['destination'], f"{row['on_time']} / {row['arrivals']}",
                       _percent(row['on_time_pct']), _percent(row['within_15_pct'])) for row in result['routes']])
     stations = _table('Asemien suurimmat keskimääräiset lähtöviiveet (vähintään 20 lähtöä)',
                       ('Asema', 'Lähtöjä', 'Keskiviive (min)'),
@@ -246,12 +346,26 @@ def render(result, history, page, public=True, snapshot=None):
     for offset in range(14):
         history_day = day - timedelta(days=offset)
         totals = history.get(history_day.isoformat(), {})
+        if totals.get('method', LEGACY_METHOD) != method:
+            totals = {}
         long, commuter = totals.get('Long-distance', {}), totals.get('Commuter', {})
         history_rows.append((f'{history_day.day}.{history_day.month}.{history_day.year}',
                              _percent(long.get('on_time_pct')), _percent(commuter.get('on_time_pct')),
                              long.get('cancelled', 0) + commuter.get('cancelled', 0) if totals else '–'))
     trend = _table('Viimeiset 14 päivää', ('Päivä', 'Kaukojunat ajallaan', 'Lähijunat ajallaan', 'Peruttuja'), history_rows)
-    body = (f'<article class="story single-article"><header><p>Junaliikenne</p><h1>{TITLE}</h1>'
+    if method == METHOD:
+        rule = ('<p>ajallaan = alle 5 min myöhässä määränpäässä. '
+                'Viive on aikataulun pääteaseman viimeisen ARRIVAL-rivin differenceInMinutes. '
+                'Rivillä pitää olla toteutunut saapumisaika (actualTime). Aikaisempi käynti samalla asemalla, '
+                'väliaseman havainto tai arvio ei korvaa puuttuvaa pääteaseman havaintoa. ')
+        if any(item.get('method') == LEGACY_METHOD for item in history.values()):
+            start = min(key for key, item in history.items() if item.get('method') == METHOD)
+            trend += (f'<p>Pääteaseman havaintoihin perustuva sarja alkaa {display_date(start)}. '
+                      'Aiemmat luvut perustuivat viimeiseen havaittuun saapumiseen, joten ne on jätetty vertailusta pois.</p>')
+    else:
+        rule = (f'<p>Aineistopäivän {display} luvut perustuvat aikataulun viimeiseen havaittuun saapumiseen, '
+                'joka voi olla väliasemalta. Ajallaan tarkoittaa alle viiden minuutin viivettä. ')
+    body = (f'<article class="story single-article"><header><p>Junaliikenne</p><h1>{heading}</h1>'
             f'<p class="guide-updated">Aineistopäivä: <time datetime="{day.isoformat()}">{display}</time></p>'
             f'<p class="lead">{e(intro)}</p></header><div class="article-reading-grid">'
             '<div class="article-reading-main"><div class="content article-body">' + boxes +
@@ -260,61 +374,50 @@ def render(result, history, page, public=True, snapshot=None):
             '<section><h2>Reittivertailu</h2>' + routes + '</section>'
             '<section><h2>Asemien lähtöviiveet</h2>' + stations + '</section>'
             '<section><h2>Täsmällisyys viime päivinä</h2>' + trend + '</section>'
-            '<section><h2>Näin luvut lasketaan</h2>'
-            '<p>ajallaan = alle 5 min myöhässä määränpäässä. Sama raja koskee kauko- ja lähijunia. '
+            '<section><h2>Näin luvut lasketaan</h2>' + rule +
+            'Sama raja koskee kauko- ja lähijunia. '
             'Toinen osuus sisältää enintään 15 minuuttia myöhässä saapuneet, myös tasan 15 minuuttia. '
             'Etuajassa saapuneet ovat ajallaan.</p>'
             '<p>Päivä on junan lähtöpäivä Suomen ajassa (Europe/Helsinki), Digitrafficin departureDate-kentän mukaan. '
             'Yön yli kulkevan junan saapuminen kuuluu sen lähtöpäivään. Mukana ovat vain '
             'Long-distance- ja Commuter-luokat, eivät tavarajunat.</p>'
-            '<p>Saapumisviive on aikataulun viimeisen toteutuneen ARRIVAL-rivin differenceInMinutes. '
-            'Jos pääteaseman havainto puuttuu, viimeinen toteutunut saapuminen voi olla väliasemalta. '
-            'Junat ilman saapumisviivettä näkyvät erikseen ja jäävät prosenttien ulkopuolelle. '
-            'Kokonaan perutut junat (cancelled) lasketaan erikseen; osittaiset peruutukset eivät ole tässä peruttuja junia.</p>'
+            '<p>Jos saapumisaika tai viivetieto puuttuu, juna näkyy erikseen ja jää prosenttien ulkopuolelle. '
+            'Kokonaan perutut junat (cancelled) lasketaan erikseen. Osittain perutut junat luetaan ajettuihin. '
+            'Perutulta pääteasemalta ei lasketa saapumista.</p>'
             '<p>Reitti määräytyy aikataulun ensimmäisen ja viimeisen aseman mukaan, ja suunnat lasketaan erikseen. '
             'Reittivertailu yhdistää kauko- ja lähijunat. Asemavertailu käyttää näiden junien toteutuneita '
             'DEPARTURE-rivejä ja viiveiden aritmeettista keskiarvoa; negatiivinen viive tarkoittaa etuajassa lähtöä. '
             'Reiteiltä vaaditaan vähintään 5 saapumishavaintoa ja asemilta 20 lähtöhavaintoa. '
-            'Prosentit on pyöristetty yhteen desimaaliin. Historiataulukon viiva tarkoittaa puuttuvaa päivää.</p></section>'
+            'Prosentit on pyöristetty yhteen desimaaliin. Viiva tarkoittaa, ettei vertailukelpoista lukua ole.</p></section>'
             '<p>Lähde: <a href="https://www.digitraffic.fi/rautatieliikenne/">Fintraffic / digitraffic.fi</a>, '
             f'lisenssi <a href="{LICENSE}">CC BY 4.0</a>.</p>'
             '<p><a href="/oppaat/">Kaikki oppaat</a></p></div></div></div></article>')
-    description = f'Junien täsmällisyys {display}: {intro}'
-    schema = {'@context': 'https://schema.org', '@type': 'Dataset', 'name': 'Junavahti: junien täsmällisyys',
+    description = intro
+    schema = {'@context': 'https://schema.org', '@type': 'Dataset', 'name': heading,
               'description': description, 'url': ORIGIN + PATH, 'license': LICENSE,
               'creator': {'@type': 'Organization', 'name': 'Fintraffic'}, 'dateModified': day.isoformat(),
               'temporalCoverage': day.isoformat(), 'inLanguage': 'fi',
               'distribution': {'@type': 'DataDownload', 'encodingFormat': 'text/csv',
                                'contentUrl': ORIGIN + PATH + 'junavahti.csv'}}
     meta = (f'<meta name="description" content="{e(description)}">'
-            f'<meta property="og:title" content="{e(TITLE)}">'
+            f'<meta property="og:title" content="{e(heading)}">'
             f'<meta property="og:description" content="{e(description)}">'
             f'<meta property="og:url" content="{ORIGIN + PATH}">'
             '<meta property="og:type" content="website"><meta property="og:locale" content="fi_FI">'
             '<meta property="og:site_name" content="Uutistenlukija">'
             '<script type="application/ld+json">' + json.dumps(schema, ensure_ascii=False).replace('<', '\\u003c') + '</script>')
-    return page(TITLE, body, PATH if public else None, head_meta=meta,
+    return page(heading, body, PATH if public else None, head_meta=meta,
                 snapshot=snapshot, active_section='/oppaat/', article_page=True)
 
 
 def build(output_dir, state_dir, page, public=True, snapshot=None):
-    """Purely local build, consuming the daily snapshot just like the site shell."""
+    """Render one dated snapshot. A partial write must never become a release."""
     from .site import atomic_write
-    if state_dir is None:
-        return False
-    directory = Path(state_dir) / 'junavahti'
-    result = _read(directory / 'day.json', None)
+    result, history = load(state_dir)
     if not result:
         return False
-    try:
-        history = _read(directory / 'history.json', {})
-        rendered = render(result, history, page, public, snapshot)
-        csv_text = csv_data(result)
-        output = Path(output_dir)
-        atomic_write(output / 'junavahti/index.html', rendered)
-        atomic_write(output / 'junavahti/junavahti.csv', csv_text)
-        atomic_write(output / 'data/junavahti-history.json', json.dumps(history, ensure_ascii=False) + '\n')
-        return True
-    except Exception as error:
-        LOG.warning('Junavahti build failed (%s); retaining last good page', type(error).__name__)
-        return False
+    files = exports(result, history)
+    files['junavahti/index.html'] = render(result, history, page, public, snapshot)
+    for path, contents in files.items():
+        atomic_write(Path(output_dir) / path, contents)
+    return result['date']

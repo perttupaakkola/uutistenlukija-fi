@@ -160,11 +160,12 @@ def _live_tick(config_path):
         # edits hold the same lock while their tree is dirty. On 30 Oct (06:52, 20:00) the
         # guard ran before the lock and crashed the tick mid guide commit.
         if config.get('discovery',{}).get('family')=='news-reviewed-v2':guard(config_path)
+        train_day = None
         if config.get('frontpage_snapshots', False):
             from .frontpage import refresh
             refresh(config['state_dir'])
             from .junavahti import refresh as refresh_junavahti
-            refresh_junavahti(config['state_dir'])
+            train_day = refresh_junavahti(config['state_dir'])
         with database(config['state_dir']) as store:
             ensure_table(store)
             # Expire image-waiting stories before ANY branch can return: on 29 Oct upload
@@ -220,6 +221,16 @@ def _live_tick(config_path):
                     break
             if retry:
                 return _advance_job(store, store.get(retry['id']), config, config_path)
+            # A complete passenger day can ship even after the article cap.
+            # Existing dispatches, corrections and due jobs keep priority.
+            # An optional image wait must not strand the morning service.
+            if train_day:
+                from .junavahti_release import due
+                from .publish import site_refresh
+                if due(config, store, train_day):
+                    result = site_refresh(config, config_path)
+                    if result['status'] not in ('idle', 'failed'):
+                        return {'status': 'junavahti_refresh', 'date': train_day['date'], 'result': result}
             errors=[]
             # An explainer uses the same job and publisher state machine.  Topic detection is
             # attempted once; if no source-complete topic qualifies, the normal discovery

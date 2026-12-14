@@ -2078,11 +2078,11 @@ def render_site(store, output_dir, state_dir=None, public=False, include_ids=Non
     guide_now = ClockDateTime.now(timezone.utc)
     guides_body += utility_guides.discovery_html(guide_now)
     guides_body += holiday_reference.discovery_html(guide_now)
-    junavahti.build(output_dir, state_dir, page, public, snapshot)
-    if (Path(output_dir) / 'junavahti/index.html').is_file():
+    train_day = junavahti.build(output_dir, state_dir, page, public, snapshot)
+    if train_day:
         guides_body += ('<nav class="empty-recovery" aria-label="Junaliikenteen tiedot">'
                         '<h2>Junaliikenne</h2><ul><li><a href="/junavahti/">'
-                        'Junavahti: junien täsmällisyys eilen</a></li></ul></nav>')
+                        f'{junavahti.title(train_day)}</a></li></ul></nav>')
     atomic_write(output_dir / holiday_reference.PATH.strip('/') / 'index.html',
                  holiday_reference.render(guide_now, page, public, snapshot))
     for guide in utility_guides.guides(guide_now):
