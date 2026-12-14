@@ -4,11 +4,55 @@
   const id = 'G-35XERS8V6J', key = 'cookie_consent_v2';
   window['ga-disable-' + id] = true;
   let loaded = false;
-  function apply() {
+  function hasConsent() {
     let prefs = null;
     try { prefs = JSON.parse(localStorage.getItem(key)); } catch (_) {}
-    const allowed = location.origin === 'https://uutistenlukija.fi' &&
-      prefs && prefs.v === 2 && prefs.analytics === true;
+    return location.origin === 'https://uutistenlukija.fi' &&
+      prefs !== null && prefs.v === 2 && prefs.analytics === true;
+  }
+  // Only low-cardinality categories. Never send text, town, search or target URL.
+  function product(path) {
+    if (path === '/') return 'home';
+    if (path === '/junavahti/') return 'trains';
+    if (path === '/oppaat/') return 'guide_index';
+    if (path.startsWith('/oppaat/')) return 'guide';
+    if (path.startsWith('/uutiset/')) return 'story';
+    return 'other';
+  }
+  function record(event) {
+    if (!event.isTrusted || window['ga-disable-' + id] || !hasConsent()) return;
+    const target = event.target;
+    if (!target || !target.closest) return;
+    // Clicks describe reader intent. A subsequent page load is measured by GA4.
+    let name, surface;
+    if (event.type === 'change') {
+      if (!target.matches('select[data-town-select]') || !target.value) return;
+      name = 'town_select';
+      surface = 'selector';
+    } else {
+      const link = target.closest('a[href], button[data-rss-copy-url]');
+      if (!link) return;
+      const href = link.getAttribute('href') || '';
+      if (link.matches('[data-rss-copy-url]') || href === '/rss.xml') {
+        name = 'follow_action';
+        surface = 'rss';
+      } else if (link.closest('.calendar-subscribe')) {
+        name = 'follow_action';
+        surface = 'calendar';
+      } else if (href.startsWith('#') && link.closest('.guide-town-jump, .guide-summary-table')) {
+        name = 'town_select';
+        surface = 'anchor';
+      } else if (/^\/(?:oppaat|junavahti|uutiset)\//.test(href) &&
+                 link.pathname !== location.pathname && link.origin === location.origin &&
+                 link.closest('.related, .article-context__block, .portal-guides-rail, main nav, main .article-body')) {
+        name = 'related_click';
+        surface = product(link.pathname);
+      } else return;
+    }
+    window.gtag('event', name, {product: product(location.pathname), surface});
+  }
+  function apply() {
+    const allowed = hasConsent();
     window['ga-disable-' + id] = !allowed;
     if (!allowed || loaded) return;
     loaded = true;
@@ -16,6 +60,8 @@
     window.gtag = function () { window.dataLayer.push(arguments); };
     window.gtag('js', new Date());
     window.gtag('config', id, {anonymize_ip: true});
+    document.addEventListener('click', record);
+    document.addEventListener('change', record);
     const s = document.createElement('script');
     s.async = true;
     s.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
