@@ -198,36 +198,20 @@
   });
 })();
 
-/* Refresh only the original header forecast and existing market panel. */
+/* Explicit, keyboard-friendly fragment navigation. The links work without JS. */
 (function () {
   'use strict';
-  var source = document.getElementById('frontpage-data');
-  if (!source) return;
-  var data;
-  try { data = JSON.parse(source.textContent); } catch (_) { return; }
-  function update() {
-    var now = Date.now(), weather = data.helsinki || {};
-    var age = now - Date.parse(weather.updated_at);
-    var hour = (weather.hours || []).reduce(function (best, item) {
-      return !best || Math.abs(Date.parse(item.time) - now) < Math.abs(Date.parse(best.time) - now) ? item : best;
-    }, null);
-    var value = document.getElementById('weather-value');
-    if (value) {
-      var surface = value.closest('.portal-weather');
-      if (hour && age >= 0 && age <= 18 * 3600000 && Math.abs(Date.parse(hour.time) - now) <= 5400000) {
-        value.textContent = Math.round(hour.temperature) + ' °C';
-        surface.hidden = false;
-      } else {
-        surface.hidden = true;
-      }
-    }
-    var market = data.markets || {}, values = document.getElementById('market-values'), label = document.getElementById('market-time');
-    var marketAge = Math.floor(now / 86400000) - Math.floor(Date.parse(market.date) / 86400000);
-    if (values && label && !(marketAge >= 0 && marketAge <= 7)) {
-      values.textContent = '';
-      label.textContent = 'Valuuttakurssit eivät ole nyt saatavilla.';
-    }
-  }
-  update();
-  setInterval(update, 60000);
+  var picker = document.getElementById('guide-picker');
+  var town = document.getElementById('guide-town');
+  var go = document.getElementById('guide-go');
+  if (!picker || !town || !go) return;
+  go.addEventListener('click', function () {
+    var target = document.getElementById(town.value);
+    if (!target) return;
+    window.location.hash = target.id;
+    target.setAttribute('tabindex', '-1');
+    target.focus({preventScroll: true});
+    target.scrollIntoView({block: 'start'});
+  });
+  picker.hidden = false;
 })();

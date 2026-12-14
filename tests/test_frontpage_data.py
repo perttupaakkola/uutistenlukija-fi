@@ -33,7 +33,8 @@ class FrontpageData(unittest.TestCase):
             reader = Mock(side_effect=lambda url: MARKETS if url == f.ECB_URL else
                           json.dumps(FINNISH_INFLATION if url == f.STATFI_URL else WEATHER).encode())
             snapshot = f.refresh(state, NOW, reader)
-            self.assertEqual(reader.call_count, 6)
+            self.assertEqual(reader.call_count, 3)
+            self.assertEqual(set(snapshot), {'helsinki', 'markets', 'finnish_inflation'})
             self.assertEqual(snapshot['markets']['date'], '2026-09-24')
             self.assertEqual(snapshot['finnish_inflation']['value'], 2.2)
             self.assertEqual(snapshot['helsinki']['updated_at'], NOW.isoformat())
@@ -59,7 +60,7 @@ class FrontpageData(unittest.TestCase):
         self.assertTrue(f.current_inflation(inflation, NOW))
         self.assertFalse(f.current_inflation(inflation, NOW + timedelta(days=51)))
         self.assertFalse(f.current_inflation(inflation, NOW - timedelta(days=1)))
-        text = (lambda data, now: f.weather(data, now)+f.markets(data, now)+f.data_script(data))({'helsinki': item, 'markets': market}, NOW + timedelta(days=8))
+        text = (lambda data, now: f.weather(data, now)+f.markets(data, now)+f.header_data(data))({'helsinki': item, 'markets': market}, NOW + timedelta(days=8))
         self.assertNotIn('class="portal-weather"', text)
         self.assertIn('Valuuttakurssit eivät ole nyt saatavilla', text)
         self.assertNotIn('<dd>', text)
@@ -74,14 +75,14 @@ class FrontpageData(unittest.TestCase):
         with self.assertRaises(ValueError): f.parse_inflation(json.dumps(bad))
         bad = json.loads(json.dumps(FINNISH_INFLATION));bad['value'] = [float('nan')]
         with self.assertRaises(ValueError): f.parse_inflation(json.dumps(bad))
-        text = (lambda data, now: f.weather(data, now)+f.markets(data, now)+f.data_script(data))({'unexpected': '</script><script>alert(1)</script>'}, NOW)
+        text = (lambda data, now: f.weather(data, now)+f.markets(data, now)+f.header_data(data))({'unexpected': '</script><script>alert(1)</script>'}, NOW)
         self.assertNotIn('<script>alert', text)
         self.assertNotIn('class="portal-weather"', text)
         self.assertIn('Valuuttakurssit eivät ole nyt saatavilla', text)
         self.assertNotIn('weather-city', text)
 
     def test_readable_real_values_with_source_date(self):
-        text = (lambda data, now: f.weather(data, now)+f.markets(data, now)+f.data_script(data))({'helsinki': f.parse_weather(json.dumps(WEATHER)), 'markets': f.parse_markets(MARKETS), 'finnish_inflation':f.parse_inflation(json.dumps(FINNISH_INFLATION))}, NOW)
+        text = (lambda data, now: f.weather(data, now)+f.markets(data, now)+f.header_data(data))({'helsinki': f.parse_weather(json.dumps(WEATHER)), 'markets': f.parse_markets(MARKETS), 'finnish_inflation':f.parse_inflation(json.dumps(FINNISH_INFLATION))}, NOW)
         self.assertIn('°C', text)
         self.assertIn('<small id="weather-city">Helsinki</small>', text)
         self.assertNotIn('ennuste</small>', text)
@@ -112,7 +113,8 @@ class FrontpageData(unittest.TestCase):
         import re
         first = site.page('T', 'Body', '/')
         urls = re.findall(r'(?:src|href)="([^"]+\.(?:css|js)[^"]*)"', first)
-        self.assertEqual(len(urls), 14)
+        self.assertEqual(len(urls), 15)
+        self.assertEqual(sum('/mvp-assets/header.js?v=' in url for url in urls), 1)
         self.assertTrue(all(re.search(r'\?v=[0-9a-f]{12}$', url) for url in urls))
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)

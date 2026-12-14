@@ -104,7 +104,8 @@ class UtilityGuides(unittest.TestCase):
                 anchor = guides._anchor(first['town'])
                 self.assertIn(f'href="#{anchor}"', rendered)
                 self.assertIn(f'<section id="{anchor}">', rendered)
-                self.assertIn('<th scope="col">Kaupunki</th>', rendered)
+                place_column = 'Kunta' if path == '/oppaat/uudenvuoden-ilotulitukset-2026/' else 'Kaupunki'
+                self.assertIn(f'<th scope="col">{place_column}</th>', rendered)
                 self.assertIn(html.escape(first['place']), rendered)
                 schemas = [json.loads(raw) for raw in re.findall(
                     r'<script type="application/ld\+json">(.*?)</script>', rendered)]

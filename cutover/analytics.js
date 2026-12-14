@@ -30,10 +30,14 @@
       name = 'town_select';
       surface = 'selector';
     } else {
-      const link = target.closest('a[href], button[data-rss-copy-url]');
+      const link = target.closest('a[href], button[data-rss-copy-url], #guide-picker #guide-go');
       if (!link) return;
       const href = link.getAttribute('href') || '';
-      if (link.matches('[data-rss-copy-url]') || href === '/rss.xml') {
+      if (link.id === 'guide-go') {
+        // The seasonal picker requires confirmation. Count only the jump.
+        name = 'town_select';
+        surface = 'selector';
+      } else if (link.matches('[data-rss-copy-url]') || href === '/rss.xml') {
         name = 'follow_action';
         surface = 'rss';
       } else if (link.closest('.calendar-subscribe')) {

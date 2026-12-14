@@ -10,10 +10,8 @@ from datetime import datetime, timezone, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-CITIES = {'helsinki': ('Helsinki', 60.1699, 24.9384),
-          'tampere': ('Tampere', 61.4978, 23.7610),
-          'oulu': ('Oulu', 65.0121, 25.4651),
-          'rovaniemi': ('Rovaniemi', 66.5039, 25.7294)}
+HEADER_FILE = 'header-data.json'
+HELSINKI_URL = 'https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=60.1699&lon=24.9384'
 ECB_URL = 'https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml'
 ECB_SOURCE = 'https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html'
 STATFI_URL = 'https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/khi/122p.px'
@@ -27,6 +25,8 @@ FI = ZoneInfo('Europe/Helsinki')
 
 
 def date(value):
+    if not isinstance(value, str):
+        raise ValueError('Timestamp required')
     result = datetime.fromisoformat(value.replace('Z', '+00:00'))
     if result.tzinfo is None:
         raise ValueError('Timezone required')
@@ -120,8 +120,7 @@ def refresh(state_dir, now=None, reader=fetch):
         cache = {}
     if not isinstance(cache, dict):
         cache = {}
-    targets = {key: (f'https://api.met.no/weatherapi/locationforecast/2.0/compact?lat={lat}&lon={lon}', parse_weather, 3600)
-               for key, (_, lat, lon) in CITIES.items()}
+    targets = {'helsinki': (HELSINKI_URL, parse_weather, 3600)}
     targets['markets'] = (ECB_URL, parse_markets, 21600)
     targets['finnish_inflation'] = (STATFI_URL, parse_inflation, 86400)
 
@@ -171,7 +170,7 @@ def current_weather(item, now):
 
 def current_markets(item, now):
     try:
-        age = (now.date() - datetime.strptime(item['date'], '%Y-%m-%d').date()).days
+        age = (now.astimezone(FI).date() - datetime.strptime(item['date'], '%Y-%m-%d').date()).days
         return 0 <= age <= 7 and all(0 < float(item['rates'][s]) < 1000000 for s in ('USD','SEK','GBP'))
     except (KeyError, TypeError, ValueError):
         return False
@@ -181,6 +180,9 @@ def current_inflation(item, now):
     try:
         updated = date(item['updated_at'])
         month = item['month']
+        if not isinstance(month, str) or not re.fullmatch(r'20[0-9]{2}M(?:0[1-9]|1[0-2])', month):
+            return False
+        now = now.astimezone(FI)
         year, number_month = int(month[:4]), int(month[-2:])
         age = (now - updated).total_seconds()
         return (0 <= age <= 50 * 86400 and (year, number_month) <= (now.year, now.month)
@@ -189,17 +191,19 @@ def current_inflation(item, now):
         return False
 
 
-def weather(snapshot=None, now=None):
-    """Render the compact Helsinki header surface only for a current forecast."""
-    snapshot = snapshot or {}
-    now = now or datetime.now(timezone.utc)
-    item = snapshot.get('helsinki') or {}
-    hour = current_weather(item, now)
-    if not hour:
-        return ''
-    value = f'{hour["temperature"]:.0f} °C'
+def weather(snapshot=None, now=None, *, assets=None):
+    """The site shell always uses the same hidden slot, including on an outage."""
+    if assets is not None:
+        attrs = f'id="header-forecast" data-url="/{assets}/{HEADER_FILE}" hidden'
+        value = ''
+    else:
+        hour = current_weather((snapshot or {}).get('helsinki'), now or datetime.now(timezone.utc))
+        if not hour:
+            return ''
+        attrs = 'class="portal-weather"'
+        value = f'{hour["temperature"]:.0f} °C'
     attribution = 'Sääennuste: MET Norway, CC BY 4.0 (lämpötila pyöristetty)'
-    return (f'<div class="portal-weather" title="{attribution}" aria-label="{attribution}">'
+    return (f'<div {attrs} title="{attribution}" aria-label="{attribution}">'
             '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="27" height="27" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>'
             f'<span><strong id="weather-value">{value}</strong><small id="weather-city">Helsinki</small></span>'
             '</div>')
@@ -213,12 +217,16 @@ def markets(snapshot=None, now=None):
     now = now or datetime.now(timezone.utc)
     rows = ''
     if current_markets(market, now):
-        rows += ''.join(f'<div><dt>EUR / {symbol}</dt><dd>{fi_decimal(market["rates"][symbol], 4)}</dd></div>' for symbol in ('USD','SEK','GBP'))
+        start = datetime.strptime(market['date'], '%Y-%m-%d').replace(tzinfo=FI)
+        expiry = (start + timedelta(days=8)).isoformat()
+        rows += ''.join(f'<div data-rate-until="{expiry}" data-rate-from="{start.isoformat()}"><dt>EUR / {symbol}</dt><dd>{fi_decimal(market["rates"][symbol], 4)}</dd></div>' for symbol in ('USD','SEK','GBP'))
     label = ('EKP · 1 euro · ' + datetime.strptime(market['date'], '%Y-%m-%d').strftime('%d.%m.%Y') + ' · päiväkurssit') if rows else 'Valuuttakurssit eivät ole nyt saatavilla.'
     if current_inflation(finnish, now):
-        rows += f'<div><dt>Suomen inflaatio</dt><dd>{fi_decimal(finnish["value"], 1)} %</dd></div>'
+        release = date(finnish['updated_at'])
+        validity = f'data-cpi-from="{release.isoformat()}" data-cpi-until="{(release + timedelta(days=50)).isoformat()}"'
+        rows += f'<div {validity}><dt>Suomen inflaatio</dt><dd>{fi_decimal(finnish["value"], 1)} %</dd></div>'
         month_label = datetime.strptime(finnish['month'], '%YM%m').strftime('%m/%Y')
-        inflation_note = (f'<p class="portal-market__note"><a href="{STATFI_SOURCE}">'
+        inflation_note = (f'<p class="portal-market__note" {validity}><a href="{STATFI_SOURCE}">'
                           f'Tilastokeskus · kuluttajahintojen vuosimuutos · {month_label} · CC BY 4.0</a></p>')
     else:
         inflation_note = ''
@@ -227,6 +235,20 @@ def markets(snapshot=None, now=None):
             f'<div id="market-values">{values}</div><p class="portal-market__note"><a id="market-time" href="{ECB_SOURCE}">{html.escape(label)}</a></p>{inflation_note}</section>')
 
 
-def data_script(snapshot=None):
-    data = json.dumps(snapshot or {}, ensure_ascii=False).replace('<', '\\u003c').replace('&', '\\u0026')
-    return f'<script type="application/json" id="frontpage-data">{data}</script>'
+def header_data(snapshot=None):
+    """Public allowlist. Keep cache metadata and unrelated feeds out of the asset."""
+    try:
+        item = snapshot['helsinki']
+        hours = item['hours']
+        if not isinstance(hours, list) or not 1 <= len(hours) <= 60:
+            raise ValueError('Invalid forecast length')
+        readings = []
+        for hour in hours:
+            if type(hour['temperature']) not in (int, float):
+                raise ValueError('Invalid temperature')
+            readings.append({'time': date(hour['time']).isoformat(),
+                             'temperature': number(hour['temperature'], -70, 60)})
+        data = {'helsinki': {'updated_at': date(item['updated_at']).isoformat(), 'hours': readings}}
+    except (TypeError, KeyError, ValueError, OverflowError):
+        data = {}
+    return json.dumps(data, separators=(',', ':'), allow_nan=False) + '\n'

@@ -1442,7 +1442,7 @@ def page(title, body, canonical_path=None, head_meta="", readability_present=Tru
 </form>
 </div>
 <div class="portal-actions" aria-label="Pikatoiminnot">
-{frontpage.weather(snapshot)}
+{frontpage.weather(assets=assets)}
 {theme_button}
 <button id="hamburger" class="portal-icon-button hamburger-btn" type="button" aria-label="Avaa valikko" aria-expanded="false" aria-controls="main-nav-menu"><svg class="portal-menu-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span class="portal-mobile-label">Valikko</span></button>
 </div>
@@ -1460,7 +1460,7 @@ def page(title, body, canonical_path=None, head_meta="", readability_present=Tru
 <div class="site-footer-copyright"><div class="container"><p>{footer_tagline}</p></div></div>
 </footer>
 {consent}
-{frontpage.data_script(snapshot)}
+<script src="{asset_url(assets, 'header.js')}" defer></script>
 <script src="{asset_url(assets, 'portal.js')}" defer></script>
 {search_script}
 </body></html>'''
@@ -2047,6 +2047,8 @@ def render_site(store, output_dir, state_dir=None, public=False, include_ids=Non
         if source_image.is_file():
             relative = source_image.relative_to(static_root / "images")
             atomic_write(output_dir / assets / "images" / relative, source_image.read_bytes())
+    atomic_write(output_dir / assets / frontpage.HEADER_FILE, frontpage.header_data(snapshot))
+    atomic_write(output_dir / assets / "header.js", (static_root / "header.js").read_bytes())
     atomic_write(output_dir / assets / "portal.js", (static_root / "portal.js").read_bytes())
     if public:
         atomic_write(output_dir / assets / "search.js", (static_root / "search.js").read_bytes())

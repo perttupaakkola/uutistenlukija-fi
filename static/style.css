@@ -327,3 +327,27 @@ dialog button{font:inherit;min-height:44px;margin:0;padding:.7rem 1rem;border:1p
 .article-kicker{margin:1.1rem 0 .35rem;color:var(--portal-blue,#082867);font:800 .76rem/1.2 var(--font-sans,system-ui,sans-serif);letter-spacing:.08em;text-transform:uppercase}
 .content .explainer-section{margin:2rem 0 .65rem;font-size:1.3rem;line-height:1.25}
 :root[data-theme="dark"] .article-kicker{color:#8ab4ff}
+
+/* The imported sheet makes all phone tables 42rem wide. Keep guide
+   columns together at narrow widths and keep the header in the scroll area. */
+.single-article .content .guide-lookup table{display:table;table-layout:fixed;width:100%;border-collapse:collapse;overflow:visible}
+.single-article .content .guide-lookup table>thead{display:table-header-group}
+.single-article .content .guide-lookup table>tbody{display:table-row-group}
+.single-article .content .guide-lookup table>thead,
+.single-article .content .guide-lookup table>tbody{min-width:0;width:auto}
+.single-article .content .guide-lookup :is(td,th){padding:.45rem .35rem;overflow-wrap:anywhere;hyphens:auto;text-align:left;background:var(--portal-bg,#fff);border-bottom:1px solid var(--portal-line,#d8dee8)}
+.single-article .content .guide-lookup thead th{position:sticky;top:0}
+.single-article .content .guide-lookup th:first-child{width:28%}
+.guide-lookup,.guide-lookup :is(table,thead,tbody,tr,details,summary){background:var(--portal-bg,#fff)}
+.guide-lookup{max-width:100%;overflow-wrap:anywhere}
+.guide-lookup summary,.guide-lookup a{min-height:44px;padding-block:.5rem}
+.guide-lookup a{display:inline-block}
+.guide-lookup summary,.guide-lookup button{cursor:pointer}
+.guide-lookup select,.guide-lookup button{max-width:100%;min-height:44px;padding:.35rem .65rem;background:var(--portal-bg,#fff);color:inherit;border:1px solid var(--portal-line-dark,#aeb8c7);border-radius:5px;font:inherit}
+.guide-lookup :focus-visible,.guide-lookup:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+.guide-lookup label{display:block}
+.guide-lookup select{max-width:calc(100% - 5.5em)}
+#header-forecast[hidden],.portal-market [hidden],#guide-picker[hidden]{display:none!important}
+@media(max-width:520px){
+  .single-article .content .guide-lookup :is(th,td){font-size:.94rem;padding:.4rem .18rem}
+}
