@@ -5,7 +5,8 @@ from pathlib import Path
 import sys
 # The actual script invocation starts with cutover/ on sys.path.
 sys.path.insert(0,str(Path(__file__).resolve().parent.parent))
-from news_mvp.release_contract import receipt_media, check_article, check_related_thumbnails
+from news_mvp import text_only
+from news_mvp.release_contract import deployment_media, check_article, check_related_thumbnails
 
 
 def check(root, receipt):
@@ -14,7 +15,7 @@ def check(root, receipt):
         raise ValueError('Public release has not been authorized')
     if receipt.get('origin') != 'https://uutistenlukija.fi' or receipt.get('ga4_id') != 'G-35XERS8V6J':
         raise ValueError('Canonical site/analytics identity changed')
-    binding=receipt_media(receipt)
+    binding=deployment_media(receipt)
     site_refresh = receipt.get('release_kind') == 'site_refresh'
     canonical = None
     if receipt.get('schema_version') == 3:
@@ -22,10 +23,9 @@ def check(root, receipt):
         article_file = canonical.removeprefix('https://uutistenlukija.fi/').rstrip('/')+'/index.html'
         if receipt.get('new_article_files') != [article_file] or article_file not in receipt.get('files', {}):
             raise ValueError('Amendment requires exact nonempty canonical article list')
-    # Historical text-only receipts remain readable by release_contract, but the
-    # deployment entrypoint may never authorize a new text-only publication.
-    if not site_refresh and receipt.get('schema_version') == 2 and not receipt['draft'].get('image'):
-        raise ValueError('Text-only publication is prohibited; image preparation must retry')
+    if text_only.REVIEW_SHA in binding:
+        canonical = receipt['origin'] + '/' + text_only.article_file(
+            receipt['packet'], receipt['draft']).removesuffix('index.html')
     files=receipt['files']
     if not files or 'index.html' not in files:
         raise ValueError('Missing release files')
@@ -54,7 +54,7 @@ def check(root, receipt):
         image='mvp-assets/'+binding['image_sha256']+'.jpg'
         if image not in files or files[image]!=binding['image_sha256']:
             raise ValueError('Required reviewed image missing from bundle')
-    if receipt.get('schema_version') in (2, 3, 4):
+    if receipt.get('schema_version') in (2, 3, 4, text_only.SCHEMA):
         for name in article_files:
             check_article((root/name).read_text(),receipt['packet'],receipt['draft'],
                           canonical=canonical)

@@ -13,7 +13,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 from cutover.check_release import check
-from . import index_policy, junavahti_release
+from . import index_policy, junavahti_release, text_only
 from .authorization import authorize
 from .diagnostics import safe_error
 from .editorial import ROOT, digest, timestamp, validate_review, validate_packet
@@ -747,6 +747,11 @@ def public_bundle(store,job,state,*,site_refresh=False):
     ids.update(r['job_id'] for r in corrections)
     packet,draft=json.loads(job['packet']),json.loads(job['draft'])
     binding=media(packet,draft,policy_gate=not site_refresh)
+    if 'publication_variant' in draft:
+        binding = text_only.reviewed_binding(binding, packet, draft, json.loads(job['review']))
+        text_only.check_state(store, job, packet, draft, deployed=site_refresh)
+        if not site_refresh:
+            text_only.original_packet(packet, state)
     from .release_contract import AMENDMENT_RELEASE
     amendment_mod = {}
     # Reconstruct archived amendments too: an ordinary next release must not
@@ -755,11 +760,14 @@ def public_bundle(store,job,state,*,site_refresh=False):
     amendment_rows[job['id']] = job
     for row in amendment_rows.values():
         row_packet = json.loads(row['packet'])
+        row_draft = json.loads(row['draft'])
+        if row['id'] != job['id'] and 'publication_variant' in row_draft:
+            text_only.check_state(store, row, row_packet, row_draft, deployed=True)
         if row_packet.get('schema') != AMENDMENT_RELEASE:
             continue
         if corrections:
             raise ValueError('Amendment and image backfill cannot share a release')
-        row_binding = media(row_packet, json.loads(row['draft']), policy_gate=True)
+        row_binding = media(row_packet, row_draft, policy_gate=True)
         if json.loads(row['review']) != row_packet['final_review_result']['review']:
             raise ValueError('Amendment row review differs from combined review')
         from .amendment_preparation import _reconstruct
@@ -770,7 +778,8 @@ def public_bundle(store,job,state,*,site_refresh=False):
             _reconstruct(capture['packet'], capture['validation_draft'],
                          raw['packet'].encode(), raw['receipt'].encode(), state)
         amendment_mod[row['id']] = row_binding['amendment']['public_metadata']['dateModified']
-    if 'amendment' not in binding and packet.get('publication_basis') is not None:
+    if ('amendment' not in binding and packet.get('publication_basis') is not None
+            and (site_refresh or text_only.REVIEW_SHA not in binding)):
         verify_intake(packet,state,archive_image_only=bool(corrections))
     site=Path(state)/'live-site'  # Never reads or overlays the abandoned public-history tree.
     # The reviewed legacy demand inventory is loaded before anything is written: a missing
@@ -923,29 +932,40 @@ def public_bundle(store,job,state,*,site_refresh=False):
         stale=site/'_redirects'
         if stale.is_symlink() or stale.exists():
             stale.unlink()
-    packet,draft=json.loads(job['packet']),json.loads(job['draft'])
-    receipt={'public_release_authorized':True,'hermes_step':5,'origin':'https://uutistenlukija.fi','ga4_id':'G-35XERS8V6J',
-        'source_commit':cmd('git','rev-parse','HEAD'),'job_id':job['id'],'packet_sha256':digest(packet),
-        'draft_sha256':digest(draft),**binding,
-        'new_article_files':[article_path(job)+'index.html'],
-        'files':{str(p.relative_to(site)):hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(site.rglob('*')) if p.is_file()}}
-    if site_refresh:
-        receipt.update(schema_version=4,release_kind='site_refresh',anchor_job_id=job['id'],
-                       anchor_article_file=article_path(job)+'index.html',new_article_files=[],
-                       style_sha256=receipt['files']['mvp-assets/style.css'],packet=packet,
-                       draft=draft,review=json.loads(job['review']))
-    elif 'amendment' in binding:
-        receipt.update(schema_version=3,packet=packet,draft=draft,review=json.loads(job['review']))
-    elif binding.get('text_only') or binding.get('text_provenance'):
-        receipt.update(schema_version=2,packet=packet,draft=draft,review=json.loads(job['review']))
-    if corrections:
-        receipt.update(image_backfill=corrections,image_backfill_sha256=digest(corrections))
+    files = {str(p.relative_to(site)): hashlib.sha256(p.read_bytes()).hexdigest()
+             for p in sorted(site.rglob('*')) if p.is_file()}
+    receipt = bundle_receipt(job, binding, files, cmd('git','rev-parse','HEAD'),
+                             site_refresh=site_refresh, corrections=corrections)
     train_files = junavahti_release.receipt_files(receipt['files'])
     if junavahti_release.product_digest(train_files) != junavahti_release.snapshot_digest(state):
         raise ValueError('Junavahti exports differ from the selected snapshot')
     check(site,receipt)
     atomic_write(Path(state)/'release.json',json.dumps(receipt,ensure_ascii=False,indent=2)+'\n')
     return site,receipt
+
+
+def bundle_receipt(job, binding, files, source_commit, *, site_refresh=False, corrections=()):
+    """Pure serialization shared by the release writer and offline contract tests."""
+    packet,draft=json.loads(job['packet']),json.loads(job['draft'])
+    receipt={'public_release_authorized':True,'hermes_step':5,'origin':'https://uutistenlukija.fi','ga4_id':'G-35XERS8V6J',
+        'source_commit':source_commit,'job_id':job['id'],'packet_sha256':digest(packet),
+        'draft_sha256':digest(draft),**binding,
+        'new_article_files':[article_path(job)+'index.html'],
+        'files':files}
+    if site_refresh:
+        receipt.update(schema_version=4,release_kind='site_refresh',anchor_job_id=job['id'],
+                       anchor_article_file=article_path(job)+'index.html',new_article_files=[],
+                       style_sha256=receipt['files']['mvp-assets/style.css'],packet=packet,
+                       draft=draft,review=json.loads(job['review']))
+    elif text_only.REVIEW_SHA in binding:
+        receipt.update(schema_version=text_only.SCHEMA,packet=packet,draft=draft,review=json.loads(job['review']))
+    elif 'amendment' in binding:
+        receipt.update(schema_version=3,packet=packet,draft=draft,review=json.loads(job['review']))
+    elif binding.get('text_only') or binding.get('text_provenance'):
+        receipt.update(schema_version=2,packet=packet,draft=draft,review=json.loads(job['review']))
+    if corrections:
+        receipt.update(image_backfill=corrections,image_backfill_sha256=digest(corrections))
+    return receipt
 
 
 # 24 Nov 2026 real case (article f8bf45e1): blobs uploaded for a release that
@@ -1360,6 +1380,9 @@ def _site_refresh_anchor(store):
         raise ValueError('Site refresh anchor job is missing its reviewed draft')
     packet, draft = json.loads(job['packet']), json.loads(job['draft'])
     binding = media(packet, draft, policy_gate=False)
+    if 'publication_variant' in draft:
+        binding = text_only.reviewed_binding(binding, packet, draft, json.loads(job['review']))
+        text_only.check_state(store, job, packet, draft, deployed=True)
     if (publication['packet_sha'] != digest(packet) or
             publication['draft_sha'] != digest(draft) or
             publication['image_sha'] != binding['image_sha256'] or
@@ -1660,6 +1683,11 @@ def site_refresh(config, config_path):
             if any(live.get(key) != value for key,value in expected.items()):
                 raise ValueError('Site refresh deployment artifact binding mismatch')
             check_deployment_amendment(live,binding)
+            text_only.check_deployment(live, binding, job['id'])
+            if text_only.REVIEW_SHA in binding:
+                url = 'https://uutistenlukija.fi/' + article_path(job)
+                check_article(_read_live(url).decode(), json.loads(job['packet']),
+                              json.loads(job['draft']), canonical=url)
             home = _read_live('https://uutistenlukija.fi/')
             style = _read_live('https://uutistenlukija.fi/mvp-assets/style.css')
             if hashlib.sha256(style).hexdigest() != row['style_sha256']:
@@ -1701,6 +1729,14 @@ def check_deployment_amendment(live, binding):
         raise ValueError('Deployment amendment binding mismatch')
 
 
+def _require_text_only_config(config_path, state):
+    from .controller import load_config
+    config = load_config(config_path)
+    if (not config['enabled'] or not text_only.enabled(config) or config['backend'] != 'hermes'
+            or config['state_dir'] != Path(state).resolve()):
+        raise ValueError('Text-only publication is disabled for this state')
+
+
 def publish(store,job,state,config_path):
     ensure_table(store);guard(config_path)
     if unresolved_site_refreshes(store):
@@ -1708,9 +1744,17 @@ def publish(store,job,state,config_path):
                 'reason':'An unresolved site refresh requires operator reconciliation'}
     packet,draft=json.loads(job['packet']),json.loads(job['draft'])
     from .site import display_image
-    if not display_image(draft.get('image')):
-        return {'status': 'image_pending', 'job_id': job['id'], 'retryable': True}
-    binding=media(packet,draft)
+    if 'publication_variant' in draft:
+        binding = text_only.reviewed_binding(media(packet, draft), packet, draft, json.loads(job['review']))
+        existing = text_only.check_state(store, job, packet, draft)
+        # Disabling new text-only work must not strand an already dispatched release.
+        if existing is None or existing['status'] in ('preparing', 'prepared') or not existing['remote_commit']:
+            _require_text_only_config(config_path, state)
+        text_only.original_packet(packet, state)
+    else:
+        if not display_image(draft.get('image')):
+            return {'status': 'image_pending', 'job_id': job['id'], 'retryable': True}
+        binding=media(packet,draft)
     if not validate_review(json.loads(job['review']),draft)['approved']:raise ValueError('Unapproved publication')
     from .release_contract import AMENDMENT_RELEASE
     if packet.get('schema') == AMENDMENT_RELEASE:
@@ -1735,7 +1779,7 @@ def publish(store,job,state,config_path):
                 store.db.execute("UPDATE jobs SET status='failed',error=? WHERE id=?",
                                  ('Source aged out before publication: '+str(error),job['id']))
             return {'status':'stale_at_publish','job_id':job['id']}
-    if packet.get('publication_basis') is not None:
+    if packet.get('publication_basis') is not None and text_only.REVIEW_SHA not in binding:
         from .backfill import active
         verify_intake(packet,state,archive_image_only=active(store,job['id']) is not None)
     with store.db:
@@ -1750,12 +1794,19 @@ def publish(store,job,state,config_path):
         return {'status':'publication_blocked','job_id':job['id'],'reason':'Unknown publication state'}
     if row['status']=='unknown' and not row['remote_commit']:
         return {'status':'publication_blocked','job_id':job['id'],'reason':'Unknown remote commit outcome'}
+    def guard_text_dispatch():
+        if text_only.REVIEW_SHA in binding:
+            _require_text_only_config(config_path, state)
+            text_only.check_state(store, job, packet, draft, remote_commit=row['remote_commit'])
+            text_only.original_packet(packet, state)
+
     external_started=False
     try:
         if not row['remote_commit']:
             check_deadline('bundle preparation')
             with store.db:store.db.execute('UPDATE publications SET attempts=attempts+1 WHERE job_id=?',(job['id'],))
             site,receipt=public_bundle(store,job,state);guard(config_path)
+            guard_text_dispatch()
             external_started=True
             # A rebuild after a commit GitHub could not fast-forward to re-uploads
             # every blob not reachable from main instead of trusting checkpoints.
@@ -1763,6 +1814,7 @@ def publish(store,job,state,config_path):
             with store.db:store.db.execute('UPDATE publications SET remote_commit=?,status=? WHERE job_id=?',(row['remote_commit'],'prepared',job['id']))
         guard(config_path)
         if row['status'] in ('preparing','prepared'):
+            guard_text_dispatch()
             try:
                 current=api('git/ref/heads/main')['object']['sha']
                 if current!=row['remote_commit']:
@@ -1823,6 +1875,7 @@ def publish(store,job,state,config_path):
                 previous=_DISPATCHED.match(row.get('error') or '')
                 lost=int(previous.group(2)) if previous else 0
             guard(config_path)
+            guard_text_dispatch()
             cmd('gh','workflow','enable',WORKFLOW,'--repo',REPO)
             with store.db:store.db.execute("UPDATE publications SET status='dispatching' WHERE job_id=?",(job['id'],))
             try:
@@ -1845,6 +1898,7 @@ def publish(store,job,state,config_path):
         if retry=='redispatch':
             answered=runs[0]['databaseId']
             guard(config_path)
+            guard_text_dispatch()
             cmd('gh','workflow','enable',WORKFLOW,'--repo',REPO)
             with store.db:store.db.execute("UPDATE publications SET status='dispatching',run_id=? WHERE job_id=?",(answered,job['id']))
             try:
@@ -1868,8 +1922,11 @@ def publish(store,job,state,config_path):
         if not (receipt_dir/'live-deployment.json').exists():
             cmd('gh','run','download',str(run['databaseId']),'--repo',REPO,'--name','live-deployment','--dir',str(receipt_dir))
         live=json.loads((receipt_dir/'live-deployment.json').read_text())
-        assert live['remote_commit']==row['remote_commit'] and live['packet_sha256']==row['packet_sha'] and live['draft_sha256']==row['draft_sha'] and live['image_sha256']==row['image_sha']
+        if (live['remote_commit'] != row['remote_commit'] or live['packet_sha256'] != row['packet_sha']
+                or live['draft_sha256'] != row['draft_sha'] or live['image_sha256'] != row['image_sha']):
+            raise ValueError('Deployment article identity mismatch')
         check_deployment_amendment(live, binding)
+        text_only.check_deployment(live, binding, job['id'])
         if (('stock_image' in live) != ('stock_image' in binding) or
                 live.get('stock_image') != binding.get('stock_image')):
             raise ValueError('Deployment stock binding mismatch')
@@ -1895,7 +1952,7 @@ def publish(store,job,state,config_path):
         try:
             html=read(url)
         except urllib.error.HTTPError as error:
-            if error.code!=404 or url==legacy_url:
+            if error.code!=404 or url==legacy_url or text_only.REVIEW_SHA in binding:
                 raise
             html=read(legacy_url)
             url=legacy_url
@@ -1906,6 +1963,8 @@ def publish(store,job,state,config_path):
             assert image_sha==row['image_sha']
         check_article(html.decode(),packet,draft,canonical=url)
         junavahti_release.verify_live(live, _read_live, confirmed=junavahti_release.published(state))
+        if text_only.REVIEW_SHA in binding:
+            text_only.check_state(store, job, packet, draft, remote_commit=row['remote_commit'])
         complete_backfill(store,job['id'],row['remote_commit'],run['databaseId'],read)
         live.update(canonical_article=url,live_html_sha256=hashlib.sha256(html).hexdigest(),live_image_sha256=image_sha)
         atomic_write(receipt_dir/'live-readback.json',json.dumps(live,indent=2)+'\n')
@@ -1993,7 +2052,13 @@ def requeue_failed(config, job_id=None):
             try:
                 packet,draft=json.loads(job['packet']),json.loads(job['draft'])
                 binding=media(packet,draft)
-            except (ValueError,TypeError,KeyError) as error:
+                if 'publication_variant' in draft:
+                    if not text_only.enabled(config):
+                        raise ValueError('Text-only publication disabled')
+                    text_only.reviewed_binding(binding, packet, draft, json.loads(job['review']))
+                    text_only.check_state(store, job, packet, draft)
+                    text_only.original_packet(packet, state)
+            except (ValueError,TypeError,KeyError,OSError) as error:
                 skipped.append({'job_id':identifier,'reason':safe_error(error)})
                 continue
             with store.db:

@@ -78,6 +78,10 @@ IMAGE_RETRY_WINDOW = 3 * 3600
 # so attempt counting alone can leave it waiting forever; 29 Oct).
 IMAGE_PENDING_MAX_AGE = 4 * 3600
 
+class ReviewInputChanged(ValueError):
+    """The claimed row no longer belongs to this review attempt."""
+
+
 class Store:
     def __init__(self, db):
         self.db = db
@@ -174,8 +178,32 @@ class Store:
                 raise ValueError("Attached packet must keep the job's primary source")
             self.db.execute("UPDATE jobs SET packet=? WHERE id=?", (encode(packet), job_id))
 
-    def finish_review(self, job_id, review):
+    def _lock_review_input(self, expected):
+        """Compare and swap the claimed version, never a published or superseded job."""
+        self.db.execute('BEGIN IMMEDIATE')
+        if (expected['status'] != 'running' or self.get(expected['id']) != expected
+                or self.has_publication(expected['id'])):
+            raise ReviewInputChanged('Job changed during editorial review')
+
+    def save_review_input(self, expected, packet, draft, adapter):
+        """Persist a coherent pair and invalidate the preceding decision atomically."""
+        if (digest(packet['story_key']) != expected['id']
+                or packet['story_key'] != expected['story_key']
+                or web_url(packet['sources'][0]['url']) != expected['source_url']
+                or packet.get('image') != draft.get('image')):
+            raise ValueError('Review input identity mismatch')
         with self.db:
+            self._lock_review_input(expected)
+            self.db.execute("UPDATE jobs SET packet=?,draft=?,adapter=?,review=NULL WHERE id=?",
+                            (encode(packet), encode(draft), adapter, expected['id']))
+            return self.get(expected['id'])
+
+    def finish_review(self, job_id, review, *, expected=None):
+        with self.db:
+            if expected is not None:
+                if job_id != expected['id']:
+                    raise ValueError('Review belongs to another job')
+                self._lock_review_input(expected)
             self.db.execute("UPDATE jobs SET review=?, status=?, error=NULL WHERE id=?",
                             (encode(review), "approved" if review["approved"] else "rejected", job_id))
 
@@ -194,12 +222,15 @@ class Store:
                      else None)
         packet_json, draft_json, review_json = encode(packet), encode(draft), encode(review)
         with self.db:
-            row = self.db.execute("SELECT packet,draft,status FROM jobs WHERE id=?",
+            row = self.db.execute("SELECT packet,draft,status,review FROM jobs WHERE id=?",
                                   (job_id,)).fetchone()
             if row is None:
                 raise ValueError("Cannot attach an image to an unknown job")
             if digest(json.loads(row["packet"])) != previous_packet_sha:
                 raise ValueError("Image backfill packet changed during preparation")
+            if ('publication_variant' in json.loads(row['draft'])
+                    or 'publication_variant' in json.loads(row['review'] or '{}')):
+                raise ValueError('Intentional text-only publication cannot be backfilled')
             if digest(json.loads(row["draft"])) != previous_draft_sha:
                 raise ValueError("Image backfill draft changed during preparation")
             if row["status"] not in ("approved", "rendered"):

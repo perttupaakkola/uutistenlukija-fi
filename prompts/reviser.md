@@ -23,5 +23,7 @@ Jos lähteissä ei ole suoraa lukijavaikutusta, osion pitää olla tasan yksi vi
 "Lähteissä ei kerrota suorasta vaikutuksesta tavallisen lukijan arkeen."
 
 Otsikon on oltava enintään 60 merkkiä ja tärkeimmän asian alussa. Säilytä lähdepaketin image
-täsmälleen muuttumattomana. Älä lisää withhold-kenttää tai selitystä JSONin ulkopuolelle.
+täsmälleen muuttumattomana. Jos luonnoksessa on publication_variant, säilytä se
+muuttumattomana ja pidä image arvossa null. Älä lisää kuvan puuttumisesta kertovaa tekstiä.
+Älä lisää withhold-kenttää tai selitystä JSONin ulkopuolelle.
 Palauta koko korjattu luonnos, ei muutoslistaa tai osittaista katkelmaa.

@@ -1,4 +1,4 @@
-"""Missing/rejected imagery withholds publication while keeping writing work retryable."""
+"""Default mode withholds missing imagery. Only explicit text-only review can opt out."""
 import copy
 import hashlib
 import json
@@ -55,6 +55,14 @@ class RequiredImages(unittest.TestCase):
                     self.assertEqual(store.db.execute('SELECT count(*) FROM publications').fetchone()[0],0)
         self.assertEqual(calls,['writer'])
         self.assertFalse((c.root/'private').exists())
+
+    def test_illustrations_false_alone_does_not_opt_into_text_only(self):
+        from news_mvp import text_only
+        self.assertFalse(text_only.enabled(load_config(self.case.cfg)))
+        for invalid in (1, "true", None, {}, []):
+            self.case.cfg.write_text(json.dumps({**self.case.config, 'allow_text_only': invalid}))
+            with self.subTest(invalid=invalid), self.assertRaisesRegex(ValueError, 'allow_text_only'):
+                load_config(self.case.cfg)
 
     def test_direct_publisher_refuses_an_approved_text_only_job(self):
         c=self.case;job=c.ready(c.packet,c.draft)

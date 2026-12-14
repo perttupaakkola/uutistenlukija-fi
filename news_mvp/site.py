@@ -13,6 +13,7 @@ from zoneinfo import ZoneInfo
 
 from . import continuations, frontpage, index_policy, indexing, seo, services, slugs
 from . import holiday_reference, junavahti, utility_guides
+from . import text_only
 from .editorial import ROOT, digest, timestamp, validate_draft, validate_review
 
 
@@ -771,6 +772,20 @@ def article_status_html(status):
     return (f'<section class="article-status article-status--{kind}" role="status">'
             f'<h2>{heading}</h2><p><strong>{short} '
             f'<time datetime="{esc(machine)}">{esc(visible)}</time>.</strong> {esc(note)}</p></section>')
+
+
+def article_paragraphs_html(link, packet, draft):
+    source_numbers = {s["id"]: i + 1 for i, s in enumerate(packet["sources"])}
+    explainer = packet.get("kind") == "explainer"
+    paragraphs = "".join(
+        ((f'<h2 class="explainer-section">{esc(p["section"])}</h2>'
+          if explainer and p.get("section") else "") +
+         '<p>' + _paragraph_text_html(link, p, packet["sources"]) +
+         ' <span class="citations">' +
+         " ".join(f'<a href="#lahde-{source_numbers[s]}">[{source_numbers[s]}]</a>'
+                  for s in p["source_ids"]) + '</span></p>')
+        for p in draft["paragraphs"])
+    return paragraphs
 
 
 def source_list_html(sources):
@@ -1707,7 +1722,11 @@ def render_site(store, output_dir, state_dir=None, public=False, include_ids=Non
                 else:
                     media(packet, draft, policy_gate=False)
         if public and not display_image(draft.get('image')):
-            raise ValueError('Published article requires a reviewed relevant image')
+            if 'publication_variant' not in draft:
+                raise ValueError('Published article requires a reviewed relevant image')
+            text_only.validate_variant(packet, draft)
+            if job['id'] != digest(packet['story_key']):
+                raise ValueError('Text-only story identity changed')
         validate_review(review, draft)
         if not review["approved"]:
             raise ValueError("Unapproved record cannot be rendered")
@@ -1750,28 +1769,22 @@ def render_site(store, output_dir, state_dir=None, public=False, include_ids=Non
         link = "/" + article_path(job)
         _machine_date, date = semantic_datetime(job["created_at"])
         fixture = '<p class="fixture">Testiaineisto: keksitty uutinen, ei oikea julkaisu.</p>' if packet.get("fixture") else ""
-        source_numbers = {s["id"]: i + 1 for i, s in enumerate(packet["sources"])}
         explainer = packet.get("kind") == "explainer"
-        paragraphs = "".join(
-            ((f'<h2 class="explainer-section">{esc(p["section"])}</h2>'
-              if explainer and p.get("section") else "") +
-             '<p>' + _paragraph_text_html(link, p, packet["sources"]) +
-             ' <span class="citations">' +
-             " ".join(f'<a href="#lahde-{source_numbers[s]}">[{source_numbers[s]}]</a>'
-                      for s in p["source_ids"]) + '</span></p>')
-            for p in draft["paragraphs"])
+        paragraphs = article_paragraphs_html(link, packet, draft)
         source_list = source_list_html(packet["sources"])
         reuse_rights = reuse_rights_html(packet["sources"])
         image = display_image(draft.get("image"))
         image_url = resolved_image_url(image, state_dir, output_dir, assets) if image else None
-        # A missing image is allowed only in the private draft preview.
+        # Public text-only articles have neither a placeholder nor a preview note.
         figure = article_hero_figure(image, image_url) if image else ""
-        image_note = "" if image else '<p class="image-note">Ei kuvaa: tekstiversion yksityinen esikatselu.</p>'
+        image_note = "" if image or public or "publication_variant" in draft else '<p class="image-note">Ei kuvaa: tekstiversion yksityinen esikatselu.</p>'
         image_rights = image_rights_html(image)
         picks = reviewed_related_picks(job, related_for[job["id"]])
         related_html = ""
         if picks:
-            related_items = "".join(related_story_html(j, d, state_dir, output_dir, assets) for j, d in picks)
+            related_items = "".join(related_story_html(
+                j, {**d, "image": None} if "publication_variant" in draft else d,
+                state_dir, output_dir, assets) for j, d in picks)
             related_html = f'<section class="related"><h2>Lue myös</h2><ul>{related_items}</ul></section>'
         breadcrumb = (f'<nav class="article-breadcrumb" aria-label="Murupolku"><ol>'
                       f'<li><a href="/">Etusivu</a></li>'
@@ -1838,6 +1851,8 @@ def render_site(store, output_dir, state_dir=None, public=False, include_ids=Non
         rendered_page = page(draft["title"], body, link if public else None, head_meta=head_meta,
                              snapshot=snapshot, active_section=category_route(draft["category"]), article_page=True)
         amendment = amendments.get(job["id"])
+        if public and "publication_variant" in draft:
+            check_article(rendered_page, packet, draft, canonical=SITE_URL.rstrip("/") + link)
         if public and amendment is not None:
             original_packet, canonical = amendment
             check_article(rendered_page, original_packet, draft, canonical=canonical)

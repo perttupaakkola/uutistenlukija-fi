@@ -24,7 +24,7 @@ the in-pipeline chain below, and every decision is recorded in the plans docs.
 - Text releases bind packet/source/rights hashes; before release, stored intake bytes
   must reproduce the reviewed source and rights, and live-page readback must match the
   reviewed text (reversible CDN e-mail obfuscation excepted).
-- Every new public article needs one relevant reviewed image. Verified licensed real
+- By default each new public article needs one relevant reviewed image. Verified licensed real
   imagery is attempted first; otherwise the complete draft grounds a clearly labelled AI
   illustration. Actual pixels are checked independently against the final article and
   bound by hash. Sensitive and named-person stories use safe objects, places or processes;
@@ -32,7 +32,7 @@ the in-pipeline chain below, and every decision is recorded in the plans docs.
   Official text permissions never imply permission to reuse the source's photography.
 - Image-provider failures retain the saved draft for a later attempt. An image-only
   editorial rejection preserves the refused candidate and review in `image-rejections/`
-  and retries imagery. Public rendering and publication both refuse missing images.
+  and retries imagery in the default mode. Unmarked missing images cannot be published.
 - Archive image corrections preserve old job/publication records in
   `image_backfill_batches`. One guarded batch has one deployment anchor; every corrected
   article and exact image must pass immutable-release and live readback checks before
@@ -42,6 +42,30 @@ the in-pipeline chain below, and every decision is recorded in the plans docs.
   fits over-long ones, and the reviewer checks the final draft.
 - The public bundle includes RSS (`/rss.xml`), sitemap, canonical links, OG/Twitter/
   JSON-LD metadata, and an IndexNow key file; deploys ping IndexNow best-effort.
+
+## Optional imagery
+
+Install the controller, prompts, renderer and release consumer together. For the existing
+`news-reviewed-v2` Hermes scheduler, set the top-level JSON boolean `"allow_text_only": true`
+in its private `config.json`. The next tick reads it. Existing source-policy authorization
+and freshness limits still apply. No database or policy migration is needed.
+
+- Keep `"illustrations": true` (the default) for ranked selection. Exhausted candidates,
+  an unusable concept or a solely image-related refusal lead to a separate text review.
+  A corrected story is reviewed again against the corrected text.
+- Set `"illustrations": false` **with** `"allow_text_only": true` to skip image lookup
+  and generation for new eligible text stories. This does not disable editorial review.
+  Image-dependent sources such as NASA MODIS retain the ranked image pipeline.
+- Omit `allow_text_only` or set it to false to require images again. Finish pending
+  reviews and preparations first. Already dispatched work can reconcile and deployed
+  text stories remain renderable without automatic image backfill. No expired job is reopened.
+
+The original null-image intake, source and rights captures must verify. The controller
+marks the exact draft with `publication_variant.mode = "text-only-v1"` and the packet hash.
+The reviewer must explicitly approve that variant and draft hash. Invalid or altered
+attached media stop the attempt. The v5 receipt and deployment record bind the decision
+in `text_only_review_sha256`. The older `text_only` field identifies the source policy
+for illustrated stories too. A refresh retains schema 4 and its original anchor.
 
 ## Operations
 

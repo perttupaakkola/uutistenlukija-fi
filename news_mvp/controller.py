@@ -1,4 +1,5 @@
 """One bounded local tick: intake -> write -> review -> private render."""
+from copy import deepcopy
 import fcntl
 import json
 import subprocess
@@ -6,17 +7,22 @@ from contextlib import contextmanager, nullcontext
 from datetime import datetime, timezone
 from pathlib import Path
 
+from . import text_only
 from .diagnostics import safe_error
 from .editorial import (FixtureModel, HermesModel, ModelUnavailable, digest, explainer_word_count, text,
                         validate_packet, validate_draft, validate_review)
 from .site import render_site
-from .store import database
+from .store import ReviewInputChanged, database
 
 
 # Image provider calls are deliberately bounded per scheduler tick. A failed candidate remains
 # unpublished and can be retried by a later tick.
 IMAGE_BACKFILL_LIMIT = 3
 MAX_CORRECTION_ROUNDS = 2
+
+
+class ImageConceptUnavailable(ValueError):
+    """The classifier could not supply a usable concept before any media lookup."""
 
 
 class ImagePending(RuntimeError):
@@ -42,6 +48,7 @@ def archive_rejection(state_dir, job_id, packet, draft, review, round_number):
 def load_config(path):
     path = Path(path).resolve()
     config = json.loads(path.read_text())
+    text_only.enabled(config)
     if type(config.get("enabled")) is not bool:
         raise ValueError("Configuration must explicitly set enabled to true or false")
     for key in ("state_dir", "output_dir"):
@@ -218,11 +225,15 @@ def _missing_image_jobs(store):
             continue
         try:
             packet, draft = json.loads(job["packet"]), json.loads(job["draft"])
+            # Only legacy, genuinely image-null pairs can request provider work.
+            if (not isinstance(packet, dict) or not isinstance(draft, dict)
+                    or packet.get("image", False) is not None or draft.get("image", False) is not None
+                    or "publication_variant" in packet or "publication_variant" in draft):
+                continue
+            review = json.loads(job["review"])
+            if not validate_review(review, draft)["approved"]:
+                continue
         except (TypeError, ValueError, KeyError):
-            continue
-        # A mismatched packet/draft is a structural failure, not an invitation to fetch a new
-        # provider image. render_site/release validation remains the authority for that case.
-        if packet.get("image") is not None or draft.get("image") is not None:
             continue
         publication_status = _publication_status(store, job["id"])
         if publication_status not in (None, "deployed"):
@@ -309,14 +320,18 @@ def _run_image_backfill(config, store, state_dir, model=None, limit=IMAGE_BACKFI
 
 
 
-def _defer_image_only_rejection(store, config, job, packet, draft, review, model):
-    """Archive an image-only refusal, drop the image and defer the job for a new image."""
-    store.finish_review(job["id"], review)
+def _archive_image_rejection(config, job, packet, draft, review):
     from .site import atomic_write
     history = Path(config['state_dir'])/'image-rejections'/job['id']/(digest(draft)+'.json')
     atomic_write(history,json.dumps({'packet':packet,'draft':draft,'review':review},ensure_ascii=False)+'\n')
     from .imagery import discard_generated_candidate
     discard_generated_candidate(draft.get('image'), draft, config['state_dir'])
+
+
+def _defer_image_only_rejection(store, config, job, packet, draft, review, model):
+    """Archive an image-only refusal, drop the image and defer the job for a new image."""
+    store.finish_review(job["id"], review)
+    _archive_image_rejection(config, job, packet, draft, review)
     packet={**packet,'image':None};draft={**draft,'image':None}
     store.save_packet(job['id'],packet);store.save_draft(job['id'],draft,model.name)
     raise ImagePending('Image pending: editorial image-only rejection; candidate retained for audit')
@@ -333,7 +348,10 @@ def article_first_image(draft, packet, state_dir, model, *, classifier_feedback=
     # (13 Nov 2026: the correction path re-chose the same refused meeting-table scene).
     feedback = concept_refusal_feedback(load_concept_refusals(state_dir, story_key),
                                         classifier_feedback) or classifier_feedback
-    decision = classify_draft(text_draft, model=model, packet=text_packet, feedback=feedback)
+    try:
+        decision = classify_draft(text_draft, model=model, packet=text_packet, feedback=feedback)
+    except (ValueError, TypeError) as error:
+        raise ImageConceptUnavailable(str(error)) from error
     # The rights-pinned intake photo is only one candidate in the ranked search.
     candidate_draft = {**text_draft, 'image': packet.get('image')}
     refusals = []
@@ -347,6 +365,73 @@ def article_first_image(draft, packet, state_dir, model, *, classifier_feedback=
             save_concept_refusals(state_dir, story_key, refusals)
         except OSError:
             pass
+
+
+def _optional_input(store, job, config, model, packet, draft, *, previous=None):
+    """Save corrected text before lookup, then the exact pair the reviewer will see."""
+    state = config['state_dir']
+    old_draft = previous if previous is not None else draft
+    if draft.get('image') != packet['image'] and not (previous is not None and draft.get('image') is None):
+        raise ValueError('Writer or reviser changed the image record')
+    if 'publication_variant' in draft:
+        text_only.validate_variant(packet, draft)
+        if 'publication_variant' not in old_draft or not job['draft']:
+            raise ValueError('Only the controller can select a publication variant')
+    if packet['image'] is not None:
+        text_only.validate_candidate(packet, old_draft, state)
+    if previous is None and packet['image'] is None and job.get('review'):
+        original = text_only.deferred_original(job, packet, draft, state)
+        draft = {**draft, 'publication_variant': text_only.variant(original)}
+        old_draft = draft
+    else:
+        original = text_only.original_packet(packet, state)
+    # A resumed image-bearing input retains its validated image. A revision invalidates
+    # the previous pixel decision. An already typed text-only revision stays text-only.
+    if packet['image'] is not None and previous is None:
+        return store.save_review_input(job, packet, draft, model.name), packet, draft
+    draft = {**draft, 'image': None}
+    validate_draft(draft, original)
+    job = store.save_review_input(job, original, draft, model.name)
+    image = None
+    if config.get('illustrations', True) and 'publication_variant' not in old_draft:
+        try:
+            image = article_first_image(deepcopy(draft), deepcopy(original), state, model)
+        except (ImageConceptUnavailable, TimeoutError, ConnectionError):
+            pass
+    if image is None:
+        packet = original
+        draft = {**draft, 'publication_variant': text_only.variant(packet)}
+    else:
+        packet = {**original, 'image': image}
+        packet.pop('image_note', None)
+        draft = {**draft, 'image': image}
+    text_only.validate_candidate(packet, draft, state)
+    return store.save_review_input(job, packet, draft, model.name), packet, draft
+
+
+def _review_candidate(store, job, config, config_path, model, packet, draft, optional):
+    """At most one image refusal and one new, independent text-only decision."""
+    while True:
+        current = load_config(config_path)
+        if not current['enabled']:
+            return job, packet, draft, None
+        if optional and (not text_only.enabled(current) or current['state_dir'] != config['state_dir']
+                         or current['backend'] != config['backend']):
+            raise ValueError('Optional publication settings changed during review')
+        review = validate_review(model.call('reviewer', deepcopy(packet), deepcopy(draft)), draft)
+        if optional:
+            # Recheck both the selected asset and the original evidence after the model call.
+            text_only.validate_candidate(packet, draft, config['state_dir'])
+            if draft['image'] is None:
+                text_only.original_packet(packet, config['state_dir'])
+        if not optional or review.get('image_retryable') is not True:
+            return job, packet, draft, review
+        original = text_only.original_packet(packet, config['state_dir'])
+        _archive_image_rejection(config, job, packet, draft, review)
+        packet = original
+        draft = {**draft, 'image': None, 'publication_variant': text_only.variant(packet)}
+        text_only.validate_candidate(packet, draft, config['state_dir'])
+        job = store.save_review_input(job, packet, draft, model.name)
 
 
 def tick(config_path, model=None, now=None, _already_locked=False, target_job_id=None,
@@ -427,13 +512,22 @@ def tick(config_path, model=None, now=None, _already_locked=False, target_job_id
                 from .source_policy import check_copy
                 if packet.get("fixture") is not True:
                     check_copy(packet, draft)
-                # Keep the completed writing work across image-provider outages.
-                store.save_draft(job["id"], draft, model.name)
+                optional = text_only.enabled(config) and text_only.eligible(packet)
+                if optional:
+                    job, packet, draft = _optional_input(store, job, config, model, packet, draft)
+                else:
+                    # Keep the completed writing work across image-provider outages.
+                    if 'publication_variant' in draft:
+                        raise ValueError('Text-only publication is disabled for this input')
+                    store.save_draft(job["id"], draft, model.name)
                 # Understand the complete reviewed draft before searching for an image. The
                 # classifier and provider tree must produce a reviewed relevant image.
                 # Fixture packets are deliberately network-free; their model adapter is only a
                 # contract test and must never make a provider or generation request.
-                if config.get("illustrations", True) and not packet.get("fixture", False):
+                # The opt-in is scoped to verified text sources. Image-dependent sources
+                # retain the full ranked path even when optional lookups are disabled.
+                ranked = config.get("illustrations", True) or text_only.enabled(config)
+                if not optional and ranked and not packet.get("fixture", False):
                     try:
                         prior_review = None
                         raw_prior_review = (job.get('review') if isinstance(job, dict)
@@ -462,7 +556,7 @@ def tick(config_path, model=None, now=None, _already_locked=False, target_job_id
                         packet = {**packet, "image": illustration}
                         job = {**job, "packet": json.dumps(packet)}
                         store.save_packet(job["id"], packet)
-                elif packet.get('image') and not packet.get('fixture', False):
+                elif not optional and packet.get('image') and not packet.get('fixture', False):
                     # Retain the explicitly disabled legacy controller mode used by
                     # isolated migration tests. The live production config enables
                     # illustrations and always takes the ranked article-first path.
@@ -473,19 +567,18 @@ def tick(config_path, model=None, now=None, _already_locked=False, target_job_id
                     except (ValueError, KeyError, RuntimeError, OSError):
                         packet = {**packet, 'image': None}
                     store.save_packet(job['id'], packet)
-                draft["image"] = packet.get("image")
-                if not packet.get('fixture') and not draft['image']:
-                    raise ImagePending('Image pending: no relevant reviewed candidate; publication withheld')
-                validate_draft(draft, packet)
-                store.save_draft(job["id"], draft, model.name)
-                if not load_config(config_path)["enabled"]:
-                    # Save the draft and stop before starting an additional model call.
+                if not optional:
+                    draft["image"] = packet.get("image")
+                    if not packet.get('fixture') and not draft['image']:
+                        raise ImagePending('Image pending: no relevant reviewed candidate; publication withheld')
+                    validate_draft(draft, packet)
+                    store.save_draft(job["id"], draft, model.name)
+                job, packet, draft, review = _review_candidate(
+                    store, job, config, config_path, model, packet, draft, optional)
+                if review is None:
                     return {"status": "stopped", "id": job["id"]}
-                review = validate_review(model.call("reviewer", packet, draft), draft)
-                if review.get('image_retryable') is True:
-                    _defer_image_only_rejection(store, config, job, packet, draft, review, model)
                 correction_round = 0
-                while not review['approved']:
+                while not review['approved'] and review.get('image_retryable') is not True:
                     archive_rejection(config['state_dir'], job['id'], packet, draft, review,
                                       correction_round)
                     # A missing fixable field is deliberately the legacy, fail-closed case.
@@ -493,7 +586,7 @@ def tick(config_path, model=None, now=None, _already_locked=False, target_job_id
                             correction_round >= MAX_CORRECTION_ROUNDS):
                         break
                     correction_round += 1
-                    revised = model.call('reviser', packet, draft, context={
+                    revised = model.call('reviser', deepcopy(packet), deepcopy(draft), context={
                         'review': review, 'correction_round': correction_round})
                     if not isinstance(revised, dict):
                         raise ValueError('Revised draft must be an object')
@@ -508,7 +601,10 @@ def tick(config_path, model=None, now=None, _already_locked=False, target_job_id
                         else:
                             from .weekly_economy import figure_check
                         figure_check(revised, packet)
-                    if config.get("illustrations", True) and not packet.get("fixture", False):
+                    if optional:
+                        job, packet, revised = _optional_input(
+                            store, job, config, model, packet, revised, previous=draft)
+                    elif ranked and not packet.get("fixture", False):
                         # Image reviews are bound to the exact article text, so a corrected
                         # article needs its image chosen and pixel-reviewed again.
                         try:
@@ -523,16 +619,23 @@ def tick(config_path, model=None, now=None, _already_locked=False, target_job_id
                         revised = {**revised, "image": illustration}
                     validate_draft(revised, packet)
                     draft = revised
-                    store.save_draft(job['id'], draft, model.name)
-                    if not load_config(config_path)['enabled']:
-                        # The corrected draft is durable; recovery can review this exact version.
+                    if not optional:
+                        store.save_draft(job['id'], draft, model.name)
+                    job, packet, draft, review = _review_candidate(
+                        store, job, config, config_path, model, packet, draft, optional)
+                    if review is None:
                         return {'status': 'stopped', 'id': job['id']}
-                    review = validate_review(model.call('reviewer', packet, draft), draft)
-                    if review.get('image_retryable') is True:
-                        # The corrected text passed; only the image was refused. Keep the
-                        # corrected text and retry imagery later instead of rejecting the story.
-                        _defer_image_only_rejection(store, config, job, packet, draft, review, model)
-                store.finish_review(job["id"], review)
+                if optional:
+                    store.finish_review(job['id'], review, expected=job)
+                elif review.get('image_retryable') is True:
+                    # Preserve the required-image queue for both an initial
+                    # image refusal and one following the last text revision.
+                    _defer_image_only_rejection(store, config, job, packet, draft, review, model)
+                else:
+                    store.finish_review(job['id'], review)
+            except ReviewInputChanged:
+                # A stale review must never overwrite the new owner's state, even as a failure.
+                return {'status': 'review_input_changed', 'id': job['id']}
             except ImagePending as error:
                 store.defer_image(job['id'], now.timestamp(), max(900, config['retry_seconds']), str(error))
                 return {'status': 'image_pending', 'id': job['id'], 'retryable': True}

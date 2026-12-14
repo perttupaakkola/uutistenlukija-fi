@@ -1,4 +1,5 @@
 """Explicit official-text provenance; legacy imaged releases keep their original meaning."""
+from . import text_only
 from .primary_data import reconstruct_primary, validate_binding
 import hashlib
 import json
@@ -1067,7 +1068,7 @@ def verify_intake(packet, state, *, archive_image_only=False):
 
 def receipt_media(receipt):
     if receipt.get('release_kind') == 'site_refresh':
-        if receipt.get('schema_version') != 4:
+        if type(receipt.get('schema_version')) is not int or receipt['schema_version'] != 4:
             raise ValueError('Unknown site-refresh receipt schema version')
         required = {'public_release_authorized', 'hermes_step', 'origin', 'ga4_id',
                     'source_commit', 'release_kind', 'schema_version', 'job_id',
@@ -1086,6 +1087,8 @@ def receipt_media(receipt):
                 not validate_review(review, draft)['approved']):
             raise ValueError('Site-refresh anchor identity mismatch')
         expected = media(packet, draft, policy_gate=False)
+        if 'publication_variant' in draft:
+            return text_only.receipt_binding(receipt, expected, refresh=True)
         actual = {'image_sha256': receipt['image_sha256']}
         for key in ('stock_image', 'text_only', 'text_provenance', 'amendment'):
             if key in receipt:
@@ -1114,6 +1117,13 @@ def receipt_media(receipt):
         if set(receipt)!=legacy or not isinstance(sha,str) or not re.fullmatch(SHA,sha):
             raise ValueError('Ambiguous or invalid legacy receipt')
         return {'image_sha256':sha}
+    if type(receipt['schema_version']) is int and receipt['schema_version'] == text_only.SCHEMA:
+        if not all(isinstance(receipt.get(k), dict) for k in ('packet', 'draft', 'review')):
+            raise ValueError('Missing text-only review input')
+        return text_only.receipt_binding(receipt, media(receipt['packet'], receipt['draft']))
+    if (text_only.REVIEW_SHA in receipt or
+            any('publication_variant' in (receipt.get(k) or {}) for k in ('packet', 'draft', 'review'))):
+        raise ValueError('Text-only receipt downgrade')
     if type(receipt['schema_version']) is not int or receipt['schema_version'] not in (2, 3):
         raise ValueError('Unknown receipt schema version')
     if receipt['schema_version'] == 3:
@@ -1796,6 +1806,9 @@ def check_article(html,packet,draft,canonical=None):
     if any(key in packet for key in ('preparation_json', 'capture_json', 'final_review_input',
                                       'final_review_result', 'version')):
         raise ValueError('Amendment article marker missing or unsupported')
+    if 'publication_variant' in draft:
+        validate_draft(draft, packet)
+        return text_only.check_html(html, packet, draft, canonical)
     required=[draft['title'],draft['summary']]+[p['text'] for p in draft['paragraphs']]
     from . import site
     if packet.get('kind') == 'explainer':
@@ -1894,9 +1907,18 @@ def check_article(html,packet,draft,canonical=None):
         raise ValueError('Canonical article URL mismatch')
 
 
+def deployment_media(receipt):
+    # Legacy provenance is readable but cannot authorize a new image-free deployment.
+    binding = receipt_media(receipt)
+    if ('draft' in receipt and receipt['draft'].get('image') is None
+            and text_only.REVIEW_SHA not in binding):
+        raise ValueError('Text-only publication is prohibited without explicit text-only review')
+    return binding
+
+
 def deployment_record(receipt, deployment, commit):
     """Used by the actual Actions command and isolated tests."""
-    binding = receipt_media(receipt)
+    binding = deployment_media(receipt)
     if deployment['environment'] != 'production' or deployment['latest_stage']['status'] != 'success' or deployment['deployment_trigger']['metadata']['commit_hash'] != commit:
         raise ValueError('Deployment identity mismatch')
     record = {'deployment_id':deployment['id'],'deployment_url':deployment['url'],
