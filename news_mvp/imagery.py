@@ -2967,6 +2967,9 @@ def fetch_pexels(draft, state_dir, subject=None, decision=None, *, accept=None, 
         key = provider_key('pexels')
         if not key:
             return None
+        from .pexels_rights import routes_blocked
+        if routes_blocked(state_dir):
+            return None
         queries = ([re.sub(r'\s+', ' ', subject).strip()]
                    if isinstance(subject, str) and subject.strip()
                    else _decision_queries(decision, draft))
@@ -2986,6 +2989,8 @@ def fetch_pexels(draft, state_dir, subject=None, decision=None, *, accept=None, 
                           if candidate is not None and candidate['relevance'] > 0]
             candidates.sort(key=lambda candidate: candidate['relevance'], reverse=True)
             for candidate in candidates[:MAX_RELEVANCE_CANDIDATES]:
+                if routes_blocked(state_dir):
+                    return None
                 raw = _get_bytes(candidate['image_url'], PEXELS_IMAGE_HOST)
                 if raw is None:
                     continue

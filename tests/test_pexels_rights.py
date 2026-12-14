@@ -114,3 +114,64 @@ class ExactPexelsRights(unittest.TestCase):
 
 
 if __name__ == '__main__': unittest.main()
+
+
+CHALLENGE = (Path(__file__).parent / 'fixtures' / 'pexels_jina_cloudflare_challenge.html').read_bytes()
+
+
+class BlockedLicenceRoutes(unittest.TestCase):
+    """14 Dec 2026: direct 403 + reader 200 challenge page on every candidate until Jina 429."""
+
+    def test_real_challenge_page_is_recognised(self):
+        self.assertTrue(rights.is_challenge(CHALLENGE))
+        self.assertFalse(rights.is_challenge(photo_html(CANDIDATE, 'CC0')))
+
+    def test_all_routes_refused_pauses_lookups_for_later_candidates(self):
+        denied = urllib.error.HTTPError(CANDIDATE['photo_page'], 403, 'blocked', {}, None)
+        other = {**CANDIDATE, 'photo_id': '257775'}
+        with tempfile.TemporaryDirectory() as state, \
+                mock.patch.object(imagery, '_open', side_effect=[denied, Response(CHALLENGE)]) as opened:
+            self.assertIsNone(rights.fetch(CANDIDATE, state))
+            self.assertTrue(rights.routes_blocked(state))
+            self.assertIsNone(rights.fetch(other, state))
+            self.assertEqual(opened.call_count, 2)
+
+    def test_pause_is_bounded_and_one_probe_follows(self):
+        raw = photo_html(CANDIDATE, 'CC0')
+        denied = urllib.error.HTTPError(CANDIDATE['photo_page'], 403, 'blocked', {}, None)
+        with tempfile.TemporaryDirectory() as state:
+            with mock.patch.object(imagery, '_open', side_effect=[denied, Response(CHALLENGE)]):
+                rights.fetch(CANDIDATE, state)
+            block = Path(state) / 'pexels-rights' / rights.BLOCK_FILE
+            block.write_text(json.dumps({'until': 0}))
+            self.assertFalse(rights.routes_blocked(state))
+            with mock.patch.object(imagery, '_open', side_effect=[denied, Response(raw)]):
+                self.assertEqual(rights.fetch(CANDIDATE, state)['transport'], 'jina_reader')
+
+    def test_reader_rate_limit_pauses_briefly(self):
+        denied = urllib.error.HTTPError(CANDIDATE['photo_page'], 403, 'blocked', {}, None)
+        limited = urllib.error.HTTPError('https://r.jina.ai/', 429, 'limited', {}, None)
+        with tempfile.TemporaryDirectory() as state, \
+                mock.patch.object(imagery, '_open', side_effect=[denied, limited]):
+            self.assertIsNone(rights.fetch(CANDIDATE, state))
+            until = json.loads((Path(state) / 'pexels-rights' / rights.BLOCK_FILE).read_text())['until']
+            import time
+            self.assertLessEqual(until - time.time(), rights.LIMIT_SECONDS + 5)
+
+    def test_network_error_does_not_pause(self):
+        with tempfile.TemporaryDirectory() as state, \
+                mock.patch.object(imagery, '_open', side_effect=OSError('reset')):
+            self.assertIsNone(rights.fetch(CANDIDATE, state))
+            self.assertFalse(rights.routes_blocked(state))
+
+    def test_picture_finder_skips_pexels_without_downloads_while_paused(self):
+        with tempfile.TemporaryDirectory() as state:
+            (Path(state) / 'pexels-rights').mkdir()
+            import time
+            (Path(state) / 'pexels-rights' / rights.BLOCK_FILE).write_text(json.dumps({'until': time.time() + 600}))
+            with mock.patch.object(imagery, 'provider_key', return_value='k'), \
+                    mock.patch.object(imagery, '_pexels_search') as search, \
+                    mock.patch.object(imagery, '_get_bytes') as download:
+                self.assertIsNone(imagery.fetch_pexels({'title': 'x'}, state, subject='euro coins'))
+                search.assert_not_called(); download.assert_not_called()
+

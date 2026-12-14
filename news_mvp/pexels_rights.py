@@ -14,6 +14,14 @@ LICENSES = {
     'CC0': ('CC0 1.0', 'https://creativecommons.org/publicdomain/zero/1.0/'),
 }
 MAX_HTML = 2 * 1024 * 1024
+# 14 Dec 2026: Pexels put its photo pages behind a Cloudflare challenge for the direct route and
+# the r.jina.ai reader alike. Each story then made ~44 doomed licence lookups (each after a
+# picture download and a vision call) until Jina answered 429. Once every route is refused the
+# licence check pauses for all stories, bounded, then one probe decides whether it is back.
+BLOCK_FILE = 'routes-blocked.json'
+BLOCK_SECONDS = 6 * 3600
+LIMIT_SECONDS = 3600
+_CHALLENGE = re.compile(rb'<title>\s*Just a moment\.\.\.|challenges\.cloudflare\.com/|cf-browser-verification|__cf_chl_')
 FIELDS = {'version', 'photo_id', 'photo_url', 'photographer', 'photographer_url',
           'image_path', 'license_code', 'license', 'license_url', 'retrieved_at',
           'response_sha256', 'transport'}
@@ -99,6 +107,30 @@ def from_html(raw, candidate, transport, retrieved_at=None):
     return validate(evidence, candidate)
 
 
+def is_challenge(raw):
+    """A bot-challenge page instead of the photo page: the route is blocked, not contradictory."""
+    return bool(raw) and b'__NEXT_DATA__' not in raw and bool(_CHALLENGE.search(raw[:MAX_HTML]))
+
+
+def routes_blocked(state_dir):
+    """True while the licence routes are paused after every route refused us."""
+    import time
+    try:
+        until = json.loads((Path(state_dir) / 'pexels-rights' / BLOCK_FILE).read_text())['until']
+        return isinstance(until, (int, float)) and time.time() < until
+    except (OSError, ValueError, KeyError, TypeError):
+        return False
+
+
+def _block(state_dir, seconds, reasons):
+    import time
+    from .site import atomic_write
+    folder = Path(state_dir) / 'pexels-rights'
+    folder.mkdir(parents=True, exist_ok=True)
+    atomic_write(folder / BLOCK_FILE, json.dumps(
+        {'until': time.time() + seconds, 'reasons': sorted(set(reasons))}, sort_keys=True))
+
+
 def fetch(candidate, state_dir):
     """Bounded public read with a hash-checked cache; no API key is sent to pages/proxy."""
     from .imagery import _open
@@ -116,6 +148,9 @@ def fetch(candidate, state_dir):
                 return previous
         except (ValueError, KeyError, TypeError, OSError):
             pass
+    if routes_blocked(state_dir):
+        return None
+    refused = []
     routes = [('pexels_https', candidate['photo_page'], 'www.pexels.com', {}),
               ('jina_reader', 'https://r.jina.ai/' + candidate['photo_page'], 'r.jina.ai', {'X-Return-Format': 'html'})]
     for transport, url, host, extra in routes:
@@ -127,9 +162,15 @@ def fetch(candidate, state_dir):
                 raw = response.read(MAX_HTML + 1)
         except urllib.error.HTTPError as error:
             if error.code == 429:
+                _block(state_dir, LIMIT_SECONDS, refused + [f'{host} 429'])
                 return None
+            if error.code in (401, 403):
+                refused.append(f'{host} {error.code}')
             continue
         except (OSError, ValueError):
+            continue
+        if is_challenge(raw):
+            refused.append(f'{host} challenge')
             continue
         try:
             evidence = from_html(raw, candidate, transport)
@@ -142,4 +183,6 @@ def fetch(candidate, state_dir):
         body.write_bytes(raw)
         atomic_write(receipt, json.dumps(evidence, ensure_ascii=False, sort_keys=True))
         return evidence
+    if len(refused) == len(routes):
+        _block(state_dir, BLOCK_SECONDS, refused)
     return None
