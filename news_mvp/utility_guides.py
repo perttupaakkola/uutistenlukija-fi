@@ -8,7 +8,8 @@ from datetime import date, datetime, timedelta
 from functools import lru_cache
 from zoneinfo import ZoneInfo
 
-from . import kunnallisvero
+from . import kunnallisvero, new_year
+from .local_links import bookmark
 
 ORIGIN = 'https://uutistenlukija.fi'
 CLOCK_SOURCE = 'https://www.finlex.fi/fi/lainsaadanto/2001/753'
@@ -51,12 +52,11 @@ GUIDE_UPDATED = (
     '2026-10-14', '2026-10-18', '2026-10-15', '2026-10-15', '2026-10-16',
     '2026-10-16', '2026-12-14', '2026-11-19', '2026-12-11', '2026-11-01',
     '2026-11-03', '2026-12-08', '2026-11-17', '2026-11-02', '2026-12-14', '2026-11-18',
-    '2026-12-07', kunnallisvero.UPDATED,
+    None, kunnallisvero.UPDATED,  # New Year carries its own reviewed revision.
 )
 
-# Event guides are intentionally first in llms.txt.  Section indexes point at
-# the existing editorial event data; the town table, anchors and JSON-LD are all
-# projected from those same list items rather than maintained as a second list.
+# Event guides are intentionally first in llms.txt. Legacy guides reference
+# editorial section indexes. The New Year guide already has structured rows.
 EVENT_GUIDES = {
     GUIDE_PATHS[23]: ('Joulumarkkinat', (0, 1)),
     GUIDE_PATHS[8]: ('Isänpäivä', tuple(range(2, 24))),
@@ -64,134 +64,14 @@ EVENT_GUIDES = {
     GUIDE_PATHS[24]: ('Halloween-tapahtumat', tuple(range(1, 21))),
     GUIDE_PATHS[27]: ('Kauneimmat joululaulut', tuple(range(1, 27))),
     GUIDE_PATHS[29]: ('Lucian päivän tapahtumat', (2, 3)),
-    GUIDE_PATHS[31]: ('Uudenvuoden ilotulitus', (0,)),
+    GUIDE_PATHS[31]: ('Uudenvuoden ilotulitus', ()),
 }
 EVENT_GUIDE_PATHS = tuple(EVENT_GUIDES)
 # Single-day guides: the row heading carries the event date. Body text also holds
 # sign-up deadlines and ticket-distribution dates ('ilmoittaudutaan 22.11. mennessä',
 # 'vapaaliput jaetaan la 21.11. alkaen'), which must not become the event date;
 # rows whose heading has no date are on the day itself.
-EVENT_DAY = {GUIDE_PATHS[22]: (6, 12, 2026), GUIDE_PATHS[29]: (13, 12, 2026), GUIDE_PATHS[31]: (31, 12, 2026)}
-
-
-# Keep each short programme beside the original, attributed list item. The
-# evidence gate still checks the exact same <li> bytes before projection.
-_NEW_YEAR_PROGRAMMES = {
-    '<strong>Helsinki, Kansalaistori</strong>: to 31.12.2026 – kaupungin uudenvuoden juhla, maksuton. Lasten uusivuosi klo 17–18 (Willamomafia DJ:t ja Hevisaurus), pyroshow ja laservalot hieman ennen klo 18. Uudenvuoden konsertti klo 22.15–00.15: DJ Seben, Sexmane, Ida, ibe ja Linda Lampenius, pormestari Daniel Sazonovin uudenvuodenpuhe ja puolenyön pyro- ja lasershow, jota voi seurata myös Mannerheimintieltä ja Töölönlahden tapahtumapuistosta. Konsertti näkyy suorana Ylellä ja Yle Areenassa. Keskustassa on poikkeavia liikennejärjestelyjä, joten paikalle kannattaa tulla ajoissa. (<a href="https://www.hel.fi/fi/uutiset/linda-lampenius-ibe-ida-ja-sexmane-helsingin-uudenvuoden-juhlan-tahdet" rel="noopener noreferrer">Helsingin kaupunki 9.12.2026</a>, <a href="https://helsinginuusivuosi.fi/" rel="noopener noreferrer">Helsingin uusivuosi</a>)':
-        'Klo 17–18 lasten juhla, 22.15–1.1. klo 00.15 konsertti, vuodenvaihteessa pyro- ja lasershow',
-    '<strong>Espoo, Tapiolan keskus</strong>: to 31.12.2026 klo 18–22 – kaupungin uudenvuoden tapahtuma Espoon uusivuosi 2027: Tapiolan valot, vapaa pääsy. Lastenohjelma alkaa klo 17 Espoon kulttuurikeskuksessa (myös hevoskaruselli Aarne Ervin aukiolla), klo 18 uudenvuoden avaus ja puhe Tuulikinsillalla ja valoteokset syttyvät Tapiolan kävelykeskukseen; tapahtuma päättyy klo 22. Ohjelmassa ei mainita ilotulitusta, ja ohjelmatiedot täydentyvät joulukuun aikana. Valopolku on auki 6.1.2027 asti päivittäin klo 16–22. (<a href="https://www.espoo.fi/fi/espoon-uusivuosi-2026" rel="noopener noreferrer">Espoon kaupunki</a>)':
-        'Klo 17 lastenohjelmaa, 18–22 Tapiolan valot. Ilotulitusta ei ole ilmoitettu.',
-    '<strong>Tampere, Ratinan suvanto</strong>: to 31.12.2026 – ilotulitus klo 22.00, maksuton; paikallisten yrittäjien yhdessä järjestämä. Parhaat katselupaikat ovat Ratinan, Laukontorin, Koskikeskuksen ja Hatanpään rannoilla. Omien ilotulitteiden käyttö on ydinkeskustassa kielletty. (<a href="https://tampereenilotulitus.fi/" rel="noopener noreferrer">Tampereen uudenvuoden ilotulitus</a>)':
-        'Klo 22 ilotulitus',
-    '<strong>Kangasala, Kuhmalahti</strong>: to 31.12.2026 – Kuhmalahden Yrittäjien uudenvuoden ilotulitustapahtuma Pullinkipellolla: ohjelma alkaa klo 20, ilotulitus klo 21 (toteuttaja Liekkitiimi Forssa) ja valoshow; ohjelmaa klo 21.30 asti. (<a href="https://kuhmalahdelle.fi/tapahtuma/uudenvuoden-ilotulitus/" rel="noopener noreferrer">Kuhmalahdelle.fi</a>)':
-        'Klo 20 ohjelma alkaa, 21 ilotulitus ja valoshow',
-    '<strong>Ylöjärvi, Liikuntakeskus ja jäähalli</strong>: to 31.12.2026 – kaupungin koko perheen uudenvuoden tapahtuma klo 16–20 (Elotie 14): maksuton yleisöluistelu, salibandyn ja sulkapallon kokeilu, pomppulinna ja klo 18.45 lastenyhtye Sähköankerias; tapahtuma huipentuu ilotulitukseen klo 20. Jäähallin pysäköintialue on suljettu ilotulituksen vuoksi. (<a href="https://www.ylojarvi.fi/tapahtuma/uusivuosi-ylojarvi/" rel="noopener noreferrer">Ylöjärven kaupunki</a>)':
-        'Klo 16–20 perhetapahtuma, 20 ilotulitus',
-    '<strong>Kaarina, keskusta</strong>: to 31.12.2026 – lasten iloksi muutama tunti etuajassa ammuttava ilotulitus klo 20.00–20.10; näkyy parhaiten Kaarinan keskustasta (Lautakunnankatu 1). Vapaa pääsy. (<a href="https://kaarina.fi/fi/kulttuuri-ja-vapaa-aika/joulu-kaarinassa" rel="noopener noreferrer">Kaarinan kaupunki</a>)':
-        'Klo 20.00–20.10 ilotulitus',
-    '<strong>Naantali, Kylpylän edusta</strong>: to 31.12.2026 – Naantalin Kylpylän uudenvuoden ilotulitus klo 24 Kylpylän vastarannalta Pappilan laiturilta; näkyy rannoilta Kylpylän edustalla. Kylpylässä livemusiikkia Lobby Barissa klo 18–21 (vapaa pääsy) ja Paviljongin uudenvuodenjuhlat (K-18). (<a href="https://www.naantalispa.fi/tarjous/uusi-vuosi-naantalissa/" rel="noopener noreferrer">Naantalin Kylpylä, uusi vuosi 2026</a>)':
-        '1.1. klo 00.00 ilotulitus',
-    '<strong>Raisio, Playa del Raisio (Hahdenniemi)</strong>: to 31.12.2026 – kaupungin maksuton Uusi vuosi Raisiossa -tapahtuma: mehutarjoilu klo 19 alkaen ja tulishow Kuumotus klo 19.30 (noin 20 min, Circus Duo Nerg &amp; Nivala); ilotulitusta ei ole ilmoitettu. Maksuton bussi kaupungintalolta klo 18.30, paluu Hahdenniemestä klo 20.15 (enintään 40 hlö). (<a href="https://kalenteri.turku.fi/fi-FI/page/6b05793e200dfc4d42e6fdf2" rel="noopener noreferrer">Turun seudun tapahtumakalenteri / Raision kaupunki</a>)':
-        'Klo 19.30 tulishow Kuumotus. Ilotulitusta ei ole ilmoitettu.',
-    '<strong>Oripää, Mahdollisuuksien aukio</strong>: to 31.12.2026 – MLL:n uudenvuoden ilotulitus klo 18.00–18.15. (<a href="https://oripaantapahtumat.fi/tapahtumat/uuden-vuoden-ilotulitus" rel="noopener noreferrer">Oripään tapahtumat</a>)':
-        'Klo 18.00–18.15 ilotulitus',
-    '<strong>Laitila, vanhan jätevedenpuhdistamon alue</strong>: to 31.12.2026 – uudenvuoden ilotulitus klo 19.30–20.00, toteuttaja Suomen Pyrotekniikka; kaupunki myönsi alueen käyttöön luvan 2.12.2026. (<a href="https://laitila.cloudnc.fi/fi-FI/Viranhaltijat/Tekninen_johtaja/Lupa_ilotulituksen_jarjestamiselle_31122(29987)" rel="noopener noreferrer">Laitilan kaupunki, päätös 2.12.2026</a>)':
-        'Alueen käyttölupa ilotulitukselle klo 19.30–20.00',
-    '<strong>Kirkkonummi, keskusta</strong>: to 31.12.2026 – ilotulitus klo 18.00 Kirkkonummen keskustassa; järjestäjänä Kirkkonummen Ilotulitustaideyhdistys, tukijoina kunta ja paikalliset yritykset. (<a href="https://www.kity.fi/" rel="noopener noreferrer">Kirkkonummen Ilotulitustaideyhdistys KITY</a>)':
-        'Klo 18 ilotulitus',
-    '<strong>Järvenpää, Haarajoki</strong>: to 31.12.2026 – Haarajoen Asukasyhdistyksen perinteinen uudenvuoden ilotulitus klo 17 (tapahtuma klo 17–19) Haarajoen koululla, Haarajoenkatu 2. Vapaa pääsy. (<a href="https://menojalka.fi/jarvenpaa/tapahtumat/haarajoen-ilotulitus-jarvenpaa-6ae484b747933536950e9f41" rel="noopener noreferrer">Järvenpään tapahtumakalenteri / Menojalka</a>)':
-        'Klo 17 ilotulitus, tapahtuma 17–19',
-    '<strong>Vihti, Nummela</strong>: to 31.12.2026 – Nummelan Killan uudenvuoden ilotulitus klo 19, yhteistyössä Vihdin kunnan ja K-Citymarket Nummelan kanssa (Papulintie 5). Hyviä katselupaikkoja ovat Porintien Enäjärven puoli, K-Citymarketin piha ja kattoparkki, Tuusankaari ja linja-autoaseman ympäristö; autoa ei saa pysäyttää Porintien varteen. Maksuton. (<a href="https://tapahtumat.vihti.fi/fi-FI/page/6afef5d9230f4c00071ef210" rel="noopener noreferrer">Vihdin tapahtumakalenteri</a>)':
-        'Klo 19 ilotulitus',
-    '<strong>Lohja, tori</strong>: to 31.12.2026 – kaupungin ja Lohjan Yrittäjien maksuton uudenvuodenaaton juhla torilla (Kalevankatu 3) klo 16–24: avaus ja trubaduurimusiikkia klo 16, lasten Tenavat Torilla klo 18–20 (Mölyapinat, Skidit-disko ja Rönni-Peikko, Taikuri Jari ja Valosirkus Spektrin LED-valoshow) ja Lohjan Yrittäjien aikuisempi ilta klo 20–24. Ilotulitusta kaupunki ei ole ohjelmassa ilmoittanut. Keskustan pysäköinti on pääosin maksutonta kiekkopaikoilla. (<a href="https://www.lohja.fi/muut-uutiset/uudenvuoden-karkelot-lohjan-torilla-to-31-12-2026" rel="noopener noreferrer">Lohjan kaupunki</a>, <a href="https://www.lohja.fi/kulttuuri-vapaa-aika-liikunta/yleinen-kulttuuri/uusivuosi-2026/" rel="noopener noreferrer">Tenavat Torilla 2026</a>)':
-        'Klo 16–1.1. klo 00.00 torijuhla, 18–20 lasten ohjelmaa. Ilotulitusta ei ole ilmoitettu.',
-    '<strong>Nurmijärvi, Krannila</strong>: to 31.12.2026 – Krannilan asukasyhdistyksen perinteinen uudenvuoden ilotulitus noin klo 21 Kirkonkylän liikuntapuistossa (Suojalantie 2), kesto noin 10 minuuttia. Seurata voi liikuntapuiston pysäköintialueelta ja Loutinpuistosta, glögimyynti klo 20 alkaen; tule mieluiten jalan tai pysäköi kunnantalon tai virastotalon alueelle. Maksuton. (<a href="https://tapahtumat.nurmijarvi.fi/fi-FI/page/645b3550ad19c54b292fb2cd/ilotulitus-krannilassa-ke-31-12-2025-klo-21" rel="noopener noreferrer">Nurmijärven tapahtumakalenteri</a>)':
-        'Noin klo 21 ilotulitus',
-    '<strong>Kerava, Aurinkomäki</strong>: to 31.12.2026 – kaupungin uudenvuoden ilotulitus klo 18 Aurinkomäellä (Otavankuja 1), kesto noin 7–8 minuuttia; näytös on ajoitettu lapsille ja koko perheelle. Vapaa pääsy. (<a href="https://tapahtumat.kerava.fi/fi-FI/page/6b06aeec0d9e144d559431d5" rel="noopener noreferrer">Keravan tapahtumakalenteri</a>)':
-        'Klo 18 ilotulitus',
-    '<strong>Sipoo, Nikkilä</strong>: to 31.12.2026 – kunnan koko perheen ilotulitus klo 18.00, kesto muutama minuutti. Ilotulitus ammutaan Jokilaaksontieltä, ja se näkyy parhaiten K-Supermarket Basilikan edustan puistosta; pysäköinti esimerkiksi pääkirjaston, Nikkilän Sydämen ja Juhlatalon luona, ja tiet Nikkilään ruuhkautuvat ennen näytöstä. Toteuttaja JoHo Pyro. (<a href="https://www.sipoo.fi/fi/uutiset/koko-perheen-ilotulitus-uudenvuodenaattona-31-12-klo-18-00" rel="noopener noreferrer">Sipoon kunta</a>)':
-        'Klo 18 ilotulitus',
-    '<strong>Kouvola, Kauppakeskus Veturi</strong>: to 31.12.2026 – Veturin musiikkiin sovitettu uudenvuoden ilotulitus klo 18.15 kauppakeskuksen ulkoalueella; ennen sitä lasten uudenvuoden ohjelmaa lavalla (taikashow klo 15 ja 17, lastendisko klo 16). Vapaa pääsy. (<a href="https://www.kauppakeskusveturi.fi/joulu/ohjelma" rel="noopener noreferrer">Kauppakeskus Veturi</a>)':
-        'Klo 18.15 musiikki-ilotulitus',
-    '<strong>Heinola, satama</strong>: to 31.12.2026 – kaupungin uudenvuoden tapahtuma klo 17–19 satama-alueella ja osin Rantapuistossa: ohjelmaa osana kaupungin 250-vuotisjuhlavuotta. Ilotulitus klo 18.00–18.10: raketit ammutaan Sepänniemen rannasta, ja ne näkyvät parhaiten Rantapuistosta ja Sepänniemen rannasta. Vapaa pääsy. (<a href="https://www.heinola.fi/tapahtumat/uuden-vuoden-ilotulitus-2/" rel="noopener noreferrer">Heinolan kaupunki</a>, <a href="https://www.heinola.fi/ajankohtaista/viela-ehdit-mukaan-toteuttamaan-heinolan-uudenvuoden-tapahtumaa" rel="noopener noreferrer">tiedote 18.11.2026</a>)':
-        'Klo 17–19 juhla, 18.00–18.10 ilotulitus',
-    '<strong>Heinola, Vierumäki</strong>: to 31.12.2026 – Vierumäen urheiluopiston kaikille avoin ilotulitus klo 21, jolla aloitetaan Vierumäen 100-vuotisjuhlavuosi; Ravintola V:ssä uudenvuoden juhlaillallinen klo 17–23 (pöytävaraus) ja livemusiikkia. (<a href="https://vierumaki.fi/ajankohtaista/uusi-vuosi" rel="noopener noreferrer">Vierumäki, uusi vuosi 2026</a>)':
-        'Klo 21 ilotulitus',
-    '<strong>Lappeenranta, Satamatori</strong>: to 31.12.2026 – kaupungin uuden vuoden vastaanotto: toppahousudisko ja ilotulitukset klo 20.00 ja 24.00; ennen ilotulituksia tanssitaan tunnin verran. (<a href="https://www.lappeenranta.fi/fi/tapahtumat-tilat-ja-torit/meilla-tapahtuu/kaupungin-tapahtumat/uuden-vuoden-vastaanotto" rel="noopener noreferrer">Lappeenrannan kaupunki</a>)':
-        'Klo 20 ja 1.1. klo 00.00 ilotulitukset',
-    '<strong>Imatra, Imatrankoski</strong>: to 31.12.2026 – kaupungin uudenvuoden koskinäytös klo 20, jossa ilotulitus ammutaan padolta; koskinäytös kestää noin 16 minuuttia. Paras esteetön katselupaikka on Alapaviljonki (Imatrankoskentie 3), ja Imatrankoskensilta on suljettu liikenteeltä noin 45 minuuttia näytöksen ajan. (<a href="https://kansallisihme.fi/fi/imatrankoski" rel="noopener noreferrer">Imatran kaupunki / Kansallisihme</a>)':
-        'Klo 20 koskinäytös ja ilotulitus',
-    '<strong>Mikkeli, Kaihun silta</strong>: to 31.12.2026 – ammatti-ilotulitus klo 24.00 Kaihun uimarannalle johtavalta sillalta, kesto noin 5–10 minuuttia; yleisöalue on Mikkelipuiston suunnalla. Paikallisten yritysten kustantama, kaikille avoin ja ilmainen. Pursialankadun varteen ei saa pysäköidä. (<a href="https://mikkeli.cloudnc.fi/fi-FI/Viranhaltijat/PalvelujohtajaVuokraus_ja_kaumlyttoumlpalvelut/Ilotulitus_31122026_Kaihun_sillalla(86545)" rel="noopener noreferrer">Mikkelin kaupunki, päätös 23.11.2026</a>)':
-        '1.1. klo 00.00 ilotulitus (kaupungin päätös)',
-    '<strong>Hirvensalmi, Lahnaniemi</strong>: to 31.12.2026 – koko perheen uudenvuodenjuhla klo 16.30–18.30 Lahnaniemen Erän majalla (Lelkolantie 192), ilotulitus klo 18.00; tarjolla makkaraa, mehua ja glögiä sekä heijastinten metsästystä (omat lamput mukaan). (<a href="https://www.hirvensalmi.fi/tapahtuma/uudenvuodenjuhla-lahnaniemella/" rel="noopener noreferrer">Hirvensalmen kunta</a>)':
-        'Klo 16.30–18.30 perhejuhla, 18 ilotulitus',
-    '<strong>Iisalmi, Kirkkoaukio</strong>: to 31.12.2026 – kaupungin ja seurakunnan Tervetuloa uusi vuosi 2027! -tapahtuma klo 17–18 Pyhän Ristin kirkon edustalla: musiikkia, kaupungin ja seurakunnan tervehdykset ja klo 18.00 kirkonkellot ja ilotulitus. (<a href="https://www.sokoshotels.fi/hotellit/iisalmi/original-sokos-hotel-koljonvirta/uusivuosi-koljonvirrassa" rel="noopener noreferrer">tapahtuman ohjelma, Original Sokos Hotel Koljonvirta</a>, <a href="https://www.iisalmensanomat.fi/paikalliset/9862999" rel="noopener noreferrer">Iisalmen Sanomat</a>)':
-        'Klo 17–18 juhla, 18 kirkonkellot ja ilotulitus',
-    '<strong>Kuopio, Rahusenkangas</strong>: to 31.12.2026 – Rahusenkankaan asukasyhdistyksen ammattilaisilta tilaama ilotulitus klo 21, kesto noin 15 minuuttia; ammutaan Pitkälammen uimaranta- ja vesialueelta, ja jos jää ei ole turvallinen, Saarijärven rannalta. (<a href="https://kuopio.oncloudos.com/vhp/2026262123.PDF" rel="noopener noreferrer">Kuopion kaupunki, päätös 16.11.2026</a>)':
-        'Klo 21 ilotulitus (kaupungin päätös)',
-    '<strong>Kuopio (Nilsiä), Tahko</strong>: to 31.12.2026 – Tahkon uudenvuoden ilotulitus klo 21.00 Event Parkissa; ennen sitä SuperParkin Uuden vuoden Sparkle-ilta perheille klo 19–21. Rinteet auki päivällä, ravintoloissa uudenvuoden illallisia. (<a href="https://tahkospa.fi/uusi-vuosi-tahkolla/" rel="noopener noreferrer">Tahko Spa, uuden vuoden ohjelma 2026</a>)':
-        'Klo 21 ilotulitus',
-    '<strong>Varkaus, Huruslahti</strong>: to 31.12.2026 – kaupungin ilotulitusnäytös klo 21.00, kesto 5–6 minuuttia. Ammutaan Savon Painon alueelta (Taipaleentie 17) Huruslahden yläpuolelle; toteuttaja Suomen Ilotulitus Oy, ja päästöt kompensoidaan. Aika ja paikka valittiin kaupunkilaisille tehdyn kyselyn toiveiden mukaan. (<a href="https://varkaus.fi/en/node/4285" rel="noopener noreferrer">Varkauden kaupunki</a>)':
-        'Klo 21 ilotulitus',
-    '<strong>Joensuu, keskusta</strong>: to 31.12.2026 – ei perinteistä ilotulitusta: sen sijaan Kari Kolan Light From Joensuu -valotaideteos värjää keskustan taivaan vihreäksi klo 18.00–01.00, ja torilla on HALO-valotaideteos klo 18 ja 20. (<a href="https://www.joensuu.fi/ajankohtaista/tiedotteet/joensuussa-juhlitaan-uutta-vuotta-vihrean-taivaan-alla-kari-kola-toteuttaa-ainutlaatuisen-light-from-joensuu-teoksen/" rel="noopener noreferrer">Joensuun kaupunki 26.11.2026</a>)':
-        'Klo 18–1.1. klo 01.00 valotaidetta, torilla klo 18 ja 20. Ei perinteistä ilotulitusta.',
-    '<strong>Lieksa, Vuonislahti</strong>: to 31.12.2026 – kylän yhteinen ilotulitus klo 19 seurojentalon pihalla (Vuonislahdentie 181); kyläseuran glögiä ja grillimakkaraa, ja illassa julkistetaan vuoden 2026 Äänitorvi. (<a href="https://pohjoiskarjala.com/kunnat/lieksa/tapahtumat/1000217-uudenvuoden-ilotulet-vuonislahti" rel="noopener noreferrer">Pohjoiskarjala.com</a>)':
-        'Klo 19 ilotulitus',
-    '<strong>Kajaani, linnanrauniot</strong>: to 31.12.2026 klo 18 – koko kaupungin uudenvuoden juhla Kajaanin linnan raunioiden ympäristössä: tulitaidetta ja erikoistehosteita (tulitaideduo Tuluxxia) sekä kaupunginvaltuuston puheenjohtajan Peppiina Kahakan uudenvuodenpuhe. Kesto noin 30 minuuttia; juhlaa voi seurata Kajaaninjoen rannoilta. (<a href="https://kajaani.fi/tiedotteet/kajaanin-joulurauhan-julistus-ja-uudenvuoden-vastaanotto/" rel="noopener noreferrer">Kajaanin kaupunki 10.12.2026</a>)':
-        'Klo 18 tulitaidetta ja erikoistehosteita',
-    '<strong>Pomarkku, keskusta</strong>: to 31.12.2026 – koko perheen uudenvuoden ilotulitus klo 18, jo kahdeksatta vuotta paikallisten yritysten ja yhdistysten yhteistyönä. Ammutaan Pitkäkujan alkupään pelloilta (pelloille pääsy kielletty); parhaat katselupaikat ovat Pitkäkujan pyörätie, Vanhan kivisillan alue, Saarenmäki, Postinmäki ja Harjantien–Koulutien risteyksen pyörätie. Toteuttaja Livisti Festival / Megaraketti / Suomen Pyrotekniikka; tule ajoissa. (<a href="https://www.satakunnankansa.fi/menokone/events/321754" rel="noopener noreferrer">Satakunnan Kansa Menokone, järjestäjän ilmoitus</a>)':
-        'Klo 18 ilotulitus',
-    '<strong>Seinäjoki, Lakeudenpuisto</strong>: to 31.12.2026 – kaupungin koko perheen uuden vuoden tilaisuus klo 19 alkaen: kaupunginjohtajan ja kirkkoherran tervehdykset kaupungintalon parvekkeelta, sen jälkeen ilotulitus Lakeudenpuistosta. Erillistä keskiyön ilotulitusta ei ole. Katsomaan pääsee Koulukadulta (suljettu liikenteeltä klo 18–20) ja Lakeuden ristin pysäköintialueelta; Lakeudenpuiston parkkipaikka Torikadun varressa suljetaan jo ke 30.12. klo 17. Maksuton. (<a href="https://www.seinajoki.fi/uuden-vuoden-ilotulitus-jarjestetaan-jalleen-seinajoella" rel="noopener noreferrer">Seinäjoen kaupunki</a>)':
-        'Klo 19 juhla alkaa, puheiden jälkeen ilotulitus. Ei keskiyön näytöstä.',
-    '<strong>Vaasa, kaupungintalo</strong>: to 31.12.2026 – kaupungin maksuton uudenvuoden valo- ja musiikkiesitys kaupungintalon edustalla, ilman ilotulitteita: julkisivu valaistaan laservaloin ja projisoinnein kahdeksan kertaa, noin 10 minuutin esitykset alkavat klo 18, 18.30, 19, 19.30, 20, 20.30, 21 ja 21.30. Tapahtuman avaa klo 18 kaupunginvaltuuston puheenjohtaja Frans Villanen; musiikki Janne Hyöty, mukana Inga-Maret Gaup-Juuso ja Five o Land. Senaatinkatu on suljettu ke 30.12. aamusta tapahtuman loppuun. Keskiyön ilotulitusta ei ole. (<a href="https://www.vaasa.fi/ajankohtaista/uudenvuodenaattona-valon-ja-musiikin-juhlaa-kaupungintalon-edustalla-vaasan-green-leaf-vuosi-paattyy-nayttavasti/" rel="noopener noreferrer">Vaasan kaupunki 10.12.2026</a>)':
-        'Klo 18–21.30 valo- ja musiikkiesityksiä puolen tunnin välein. Ei ilotulitusta.',
-    '<strong>Oulu, Rotuaari</strong>: to 31.12.2026 – koko perheen Lasten uusivuosi klo 19–20, maksuton: DJ klo 18.30, kaupungin tervehdys klo 19, sirkus-, vatsastapuhuja- ja klovniesityksiä, ja klo 19.50 FlowingLindan ja Efektipajan tuli- ja pyroshow, joka päättää illan. Järjestäjät Wadessa Oy ja Oulun kaupunki. (<a href="https://www.ouka.fi/uutiset/lasten-uuttavuotta-tahdittaa-vatsastapuhuja-sari-aalto" rel="noopener noreferrer">Oulun kaupunki 9.12.2026</a>)':
-        'Klo 19–20 lasten juhla, 19.50 tuli- ja pyroshow',
-    '<strong>Raahe, Härkätori</strong>: to 31.12.2026 – kaupungin kaikille avoin ja maksuton uudenvuoden vastaanotto Härkätorilla, järjestäjänä JL Boomer; kellonaika ja ohjelma täsmentyvät myöhemmin. (<a href="https://raahe.fi/ajankohtaista" rel="noopener noreferrer">Raahen kaupunki 20.11.2026</a>)':
-        'Uudenvuoden vastaanotto. Aika ja ohjelma vielä avoinna.',
-    '<strong>Jämsä, Himos</strong>: to 31.12.2026 – perinteinen uudenvuodenaaton ilotulitus klo 22.00 Patalahden rannalla; paras katselupaikka on Himos Parkin kenttä (Säyryläntie 445) Himos Areenan lähellä. (<a href="https://himoslomat.fi/tapahtumat/tapahtumakalenteri/ilotulitus-31-12-2026/" rel="noopener noreferrer">HimosLomat</a>)':
-        'Klo 22 ilotulitus',
-    '<strong>Laukaa, Peurunka</strong>: to 31.12.2026 – kylpylän uudenvuoden ilotulitus klo 21 ranta-alueella (Peurungantie 85); ennen sitä juhlaillallinen klo 17–21 ja jälkeen bilebändi (K18, liput erikseen). (<a href="https://keskisuomievents.fi/" rel="noopener noreferrer">Keski-Suomen tapahtumakalenteri / Peurunka</a>)':
-        'Klo 21 ilotulitus',
-    '<strong>Äänekoski, Monitoimiaukio ja Rantapuisto</strong>: to 31.12.2026 – kaupungin maksuton uudenvuodenjuhla klo 18.00–18.40 Monitoimiaukiolla: uuden esiintymislavan avajaiset ja nimen julkistus, kaupunginvaltuuston puheenjohtajan juhlapuhe ja Mieskuoro Metsot. Ilotulitus klo 18.30 alkaen Äänejärven rannasta (Rantapuisto, paloaseman puoli); toteuttaja Suomen Ilotulitus Oy. (<a href="https://www.aanekoski.fi/uutiset/aanekosken-kaupunki-juhlistaa-uutta-vuotta-uuden-esiintymislavan-avajaisilla-ja-perinteisella-ilotulituksella" rel="noopener noreferrer">Äänekosken kaupunki 10.12.2026</a>, <a href="https://web28.aanekoski.fi/dynasty10/vhp/202649684.PDF" rel="noopener noreferrer">lupapäätös 4.12.2026</a>)':
-        'Klo 18.00–18.40 juhla, 18.30 ilotulitus',
-    '<strong>Jyväskylä, Mäki-Matin perhepuisto</strong>: to 31.12.2026 – kaupungin lapsiperheiden uusi vuosi klo 14–17 (Oikokatu 7): Mimi ja Kuku, Lastenteatteri Loihun Kämminkäiset, grilli omille eväille, urheiluseuran kahvio ja lettukahvila; vapaa pääsy. Kaupunki ei ole viime vuosina ampunut omaa ilotulitusta vaan käyttänyt rahat lasten ja nuorten tapahtumiin, ja keskustassa omien ilotulitteiden käyttö on ollut kielletty. (<a href="https://kalenteri.jyvaskyla.fi/tapahtuma/07474ce6-aa0e-44d2-b136-450337faacd9" rel="noopener noreferrer">Jyväskylän tapahtumakalenteri</a>, <a href="https://www.sjl.fi/paikalliset/9080395" rel="noopener noreferrer">Sisä-Suomen Lehti 2025</a>)':
-        'Klo 14–17 lapsiperheiden juhla. Ilotulitusta ei ole ilmoitettu.',
-    '<strong>Vihti, kirkonkylä</strong>: to 31.12.2026 – SuurVihdin Killan uudenvuoden vastaanotto Kyläaukiolla Vihdin museon edessä: glögitarjoilu klo 23.30 alkaen ja ilotulitus klo 24.00. (<a href="https://hame.menoinfo.fi/fi-FI/page/6ab291df30c0870007fb0170" rel="noopener noreferrer">Menoinfo / Vihdin kunta</a>)':
-        'Klo 23.30 glögitarjoilu, 1.1. klo 00.00 ilotulitus',
-    '<strong>Tammela, Liesjärvi</strong>: to 31.12.2026 – Liesjärven kyläyhdistyksen uuden vuoden vastaanotto kylätalon kentällä (Liesjärventie 758) klo 19 alkaen: makkaranpaistoa, glögiä ja Vuoden kyläläisen palkitseminen; ilotulitus klo 21. Maksuton. (<a href="https://hame.menoinfo.fi/fi-FI/page/6b0ffbe99a8d5900070e8e3c" rel="noopener noreferrer">Menoinfo / Liesjärven Kyläyhdistys</a>)':
-        'Klo 19 juhla alkaa, 21 ilotulitus',
-    '<strong>Loppi, Läyliäinen</strong>: to 31.12.2026 – perinteinen keskiyön ilotulitus Läyliäisissä klo 23.55–24.00, Läyliäistenraitti 83. (<a href="https://www.loppi.fi/" rel="noopener noreferrer">Lopen kunnan tapahtumakalenteri</a>)':
-        'Klo 23.55–1.1. klo 00.00 ilotulitus',
-    '<strong>Hämeenlinna, Kalpalinna</strong>: to 31.12.2026 – uudenvuoden ilotulitus noin klo 21.15 Kilparinteessä, kun iltalaskettelu (klo 16–21) ja ilmainen pulkkamäki ovat päättyneet; parhaat katselupaikat Ravintola Kalpalinnan edustalla. (<a href="https://kalpalinna.fi/2026-27-uusi-vuosi-ilotulitus-ja-iltalaskettelu-2026-27-new-year-fireworks-and-night-skiing-tervetuloa-kalpalinnaan-uutta-vuotta-viettamaan/" rel="noopener noreferrer">Kalpalinna</a>)':
-        'Noin klo 21.15 ilotulitus',
-    '<strong>Kurikka (Jalasjärvi), Kiuaskallio</strong>: to 31.12.2026 – uudenvuoden ilotulitus Kiuaskallion laskettelurinteellä klo 20 alkaen; makkara- ja mehutarjoilu klo 19 alkaen ja rinnekahvila auki. (<a href="https://www.satakunnankansa.fi/menokone/events/313021" rel="noopener noreferrer">Menokone / Kiuaskallio Bike- ja Snowpark</a>)':
-        'Klo 20 alkaen ilotulitus',
-    '<strong>Sotkamo, Vuokatti</strong>: to 31.12.2026 – uudenvuoden ilotulitus klo 21.00 Vuokatinrinteiden Pohjoisrinteillä (Veikontie 3); näkyy parhaiten Pohjoisrinteiden alueelta, ja paikalle kannattaa tulla ajoissa ruuhkan takia. (<a href="https://vuokatti.fi/vinkki/49335" rel="noopener noreferrer">Vuokatti / Vuokatinrinteet</a>)':
-        'Klo 21 ilotulitus',
-    '<strong>Kuusamo, Ruka</strong>: to 31.12.2026 – Rukan Salonki Resortin (Salongintie 8) lasten uudenvuodenjuhla, jossa pulkkamäki, lasten disco ja ilotulitus klo 17–18, sekä illan juhla klo 23–00, jossa ilotulitus keskiyöllä klo 00.00. Molemmat ovat kaikille avoimia. (<a href="https://tapahtumat.kuusamo.fi/fi-FI/page/6b101e98831a864c59484ea5" rel="noopener noreferrer">Kuusamon tapahtumakalenteri</a>, <a href="https://tapahtumat.kuusamo.fi/fi-FI/page/6b103a0d831a864c59488fe2" rel="noopener noreferrer">illan juhla</a>)':
-        'Klo 17–18 lasten juhla ja ilotulitus, toinen ilotulitus 1.1. klo 00.00',
-    '<strong>Rovaniemi, kaupungin ilotulitus</strong>: to 31.12.2026 – kaupunki järjestää uudenvuodenaaton yleisöilotulituksen, joka alkaa klo 23.59; toteuttaja Suomen Ilotulitus Oy. Ampumapaikkaa kaupunki ei ole päätöksessä kertonut, ja se ilmoitetaan myöhemmin. (<a href="https://rovaniemi.cloudnc.fi/fi-FI/content/296735/16783" rel="noopener noreferrer">Rovaniemen kaupunki, hankintapäätös 10.12.2026</a>)':
-        'Klo 23.59 ilotulitus (hankintapäätös)',
-    '<strong>Kemi, Sisäsatama</strong>: to 31.12.2026 – kaupungin perinteinen ilotulitus klo 21, kesto noin 6 minuuttia. Maksuttomat ilotulitusbussit lähtevät klo 20.20 Rytikarista ja Tervaharjusta keskustaan (Meripuistokatu 26) ja takaisin noin 10 minuuttia ilotulituksen jälkeen. Rantabulevardi suljetaan liikenteeltä noin 1,5 tunniksi. (<a href="https://www.kemi.fi/tapahtumat/uusivuosi2026/" rel="noopener noreferrer">Kemin kaupunki</a>)':
-        'Klo 21 ilotulitus',
-    '<strong>Kemi, Kontionkadun asukaspuisto</strong>: to 31.12.2026 – asukaspuiston perheille ajoitettu ilotulitus klo 19 (tapahtuma klo 19–19.30), Kontionkatu 37; kaikille avoin ja maksuton. Puistoon ei ole esteetöntä kulkua talvella. (<a href="https://www.kemi.fi/tapahtumat/kontionkadun-asukaspuiston-uuden-vuoden-ilotulitus-2026/" rel="noopener noreferrer">Kemin kaupungin tapahtumakalenteri</a>)':
-        'Klo 19 ilotulitus, tapahtuma 19–19.30',
-    '<strong>Tornio, Victoriantori</strong>: to 31.12.2026 – Tornion ja Haaparannan Happy New Twice: DJ-musiikkia, LED-seinät ja valoshow sekä kaksi ilotulitusta, ensin Suomen keskiyöllä klo 24 ja tuntia myöhemmin Ruotsin aikaa. Maksuton ja ilman ikärajaa; täysi-ikäisille oma anniskelualue. (<a href="https://tornio.fi/ajankohtaista/tornion-ja-haaparannan-yhteinen-happy-new-twice-uudistuu-kahden-keskiyon-juhlaan-uusi-lavakokonaisuus" rel="noopener noreferrer">Tornion kaupunki 13.11.2026</a>)':
-        '1.1. klo 00.00 ja 01.00 ilotulitukset Suomen aikaa',
-    '<strong>Kittilä, Levi</strong>: to 31.12.2026 – ilotulitus klo 24 Eturinteillä; Levi Glacierin iltamäki on auki klo 23.30 asti. Levin keskustan ja Eturinteen alueella omien ilotulitteiden käyttö on kielletty 31.12. klo 18.00–02.00. (<a href="https://levi.fi/tapahtumat/uusi-vuosi-2026" rel="noopener noreferrer">Levi</a>)':
-        '1.1. klo 00.00 ilotulitus',
-    '<strong>Kittilä, kirkonkylä</strong>: to 31.12.2026 – alkuillan ilotulitus perheille klo 18.10 Kittilän seurakunnan kirkkoherranviraston pihalla (Valtatie 100); kodalla voi lämmitellä ja evästellä, alue auki klo 19 asti. Järjestäjinä kunnan perhekeskus, seurakunta ja Agnico Eagle. (<a href="https://kittila.fi/2026/tervetuloa-mukaan-uuden-vuoden-alkuillan-ilotulitus-31122026-klo-18" rel="noopener noreferrer">Kittilän kunta</a>)':
-        'Klo 18.10 ilotulitus',
-    '<strong>Inari, Saariselkä</strong>: to 31.12.2026 – Saariselkä Ski & Sport Resortin uudenvuodenaatto: lasten ulkoilmadisco klo 18 ravintola Lieggâ Láávussa, soihtulasku ja ilotulitus klo 20.00 Kaunispään rinteessä (soihtulaskuun kokoontuminen klo 19.45 Service Centren vuokraamon edustalla; laskijoilta vaaditaan sinisen ja punaisen rinteen taidot). Hissit ja ravintola ovat auki klo 10–20. (<a href="https://skisaariselka.com/fi/joulu-ja-uusivuosi-saariselalla" rel="noopener noreferrer">Saariselkä Ski & Sport Resort</a>)':
-        'Klo 18 lasten disco, 20 soihtulasku ja ilotulitus',
-    '<strong>Kolari, Ylläs</strong>: to 31.12.2026 – ilotulitus ammutaan rinteessä Ylläsjärven puolella puolenyön aikaan; rinteet ovat auki puoleenyöhön (Iso-Ylläksentie 44). (<a href="https://yllas.fi/tapahtumat/yomaki-ja-ilotulitus" rel="noopener noreferrer">Ylläs</a>)':
-        '1.1. noin klo 00.00 ilotulitus',
-    '<strong>Pelkosenniemi, Pyhätunturi</strong>: to 31.12.2026 – ei ilotulitusta ympäristösyistä: koko perheen tulitaideshow klo 18.30 Tajukankaalla ja keskiyön soihtulasku Polar-rinteessä klo 23.55, jonka jälkeen tulishow Alavuokraamon edustalla. Ilotulitteiden ampuminen on kielletty hiihtokeskuksen alueella. (<a href="https://pyha.fi/fi/tapahtumat/pyhan-uusivuosi-2026-2027" rel="noopener noreferrer">Pyhä</a>)':
-        'Klo 18.30 tulitaidetta, 23.55 soihtulasku ja sen jälkeen tulishow. Ei ilotulitusta.',
-    '<strong>Maarianhamina, Miramarpuisto</strong>: to 31.12.2026 – kaupungin musiikki-ilotulitus keskiyöllä klo 24, toteuttajana ahvenanmaalainen JoHo Pyro. Paras katselupaikka on Miramarpuiston ylätasanne kaupunginkirjaston vieressä (Strandgatan 29). Liikennejärjestelyistä kaupunki tiedottaa ennen aattoa. (<a href="https://www.mariehamn.ax/kalender/nyarsfyrverkeri-0" rel="noopener noreferrer">Maarianhaminan kaupunki</a>)':
-        '1.1. klo 00.00 musiikki-ilotulitus',
-}
+EVENT_DAY = {GUIDE_PATHS[22]: (6, 12, 2026), GUIDE_PATHS[29]: (13, 12, 2026)}
 
 
 def _christmas_hours():
@@ -272,6 +152,7 @@ def _christmas_hours():
     for town in towns:
         parts.append(f'<section id="{_anchor(town)}"><h3>{html.escape(town)}</h3>')
         notes = []
+        direct_link = ''
         for label, rows in (('Kauppakeskus', centres), ('Myymälä', shops)):
             body = []
             for municipality, name, eve, christmas, boxing, url, note in rows:
@@ -279,6 +160,12 @@ def _christmas_hours():
                     continue
                 link = (f'<a href="{html.escape(url)}" rel="nofollow noopener">'
                         f'{html.escape(name)}</a>')
+                if (town, name) == ('Vaasa', 'Rewell'):
+                    parts.append(f'<p>Vaasan kauppakeskus {link} on joulupäivänä '
+                                 f'<time datetime="2026-12-25">25.12.2026</time> {html.escape(christmas)}. '
+                                 'Tarkista myös liikkeen oma aukioloaika.</p>')
+                    direct_link = bookmark(ORIGIN + GUIDE_PATHS[21] + '#' + _anchor(town),
+                                           'Suora linkki Vaasan joulun aukioloaikoihin')
                 cells = ''.join(f'<td>{html.escape(day)}</td>' for day in (eve, christmas, boxing))
                 body.append(f'<tr><th scope="row">{link}</th>{cells}</tr>')
                 if note:
@@ -287,7 +174,7 @@ def _christmas_hours():
                 parts.append(_lookup_table(town + ' · ' + label, (label, '24.12.', '25.12.', '26.12.'), body))
         if notes:
             parts.append('<ul>' + ''.join(notes) + '</ul>')
-        parts.append('</section>')
+        parts.append(direct_link + '</section>')
     parts.append('<h3 id="myymalat">Alko, HOK-Elanto ja Posti</h3><ul><li><strong>Alko:</strong> su 20.12. sunnuntaiaukiolon mukaan, ke 23.12. perjantain aukiolon mukaan (vähintään klo 18), <strong>jouluaattona to 24.12. kaikki myymälät klo 9–13</strong>, joulupäivänä pe 25.12. kaikki kiinni, tapaninpäivänä la 26.12. ja su 27.12. myymälän sunnuntaiaukiolon mukaan. Uudenvuodenaattona to 31.12. lauantaiaukiolon mukaan, vähintään klo 18, ja uudenvuodenpäivänä pe 1.1.2027 sunnuntaiaukiolon mukaan. (<a href="https://www.alko.fi/fi/palvelut/asiointi-myymalassa/aukioloajat" rel="nofollow noopener">Alko: aukioloajat juhlapyhinä 2026</a>)</li><li><strong>Ruokakaupat pääkaupunkiseudulla (HOK-Elanto):</strong> Prismat ovat auki 18.–23.12. klo 6–24, jouluaattona 6–18, joulupäivänä 10–21 ja tapaninpäivänä 6–24; Prismat Itäkeskus, Kaari, Kerava, Olari ja Tripla palvelevat ympäri vuorokauden. S-marketit ovat aattona auki vähintään 7–16 ja tapaninpäivänä lauantain ajoin; joulupäivänä useimmat ovat auki supistetusti, osa kiinni. Alepat ovat aattona auki vähintään 9–15 ja joulupäivänä kiinni (paitsi 24 h -myymälät). Sokos Helsinki on aattona auki 8–12, joulupäivänä kiinni ja tapaninpäivänä 12–18; Sokos Kaari aattona 8–12, joulupäivänä kiinni ja tapaninpäivänä 10–18; uudenvuodenaattona molemmat 9–18. Food Market Herkku on aattona auki 9–14, joulupäivänä kiinni, tapaninpäivänä 11–18 ja uudenvuodenaattona 8–18. Ruoan verkkokaupan (S-kaupat) kotiinkuljetuksia toimitetaan aattona klo 13 asti, joulupäivälle ei nouto- eikä toimitustilauksia. (<a href="https://hok-elanto.fi/artikkeli/joulun-ja-uuden-vuoden-aukioloajat-2026" rel="nofollow noopener">HOK-Elanto</a>)</li></ul><p><strong>Posti:</strong> valtaosa Posteista on kumppaniliikkeissä (kaupat, kioskit), ja ne palvelevat joulun ajan kumppanin omien aukioloaikojen mukaan; pakettiautomaatteja on yli 2 300. Postin omat myymälät (Helsingin Postitalo Elielinaukio 2 F, Runeberginkatu 58 ja Kauniaistentie 7) ovat aatonaattona ke 23.12. ja uudenvuodenaattona to 31.12. auki: Postitalo klo 8–18, Runeberginkatu ja Kauniainen klo 11–18. Jouluna 24.–27.12. sekä uudenvuodenpäivänä 1.1. ja loppiaisena 6.1. omat myymälät ovat kiinni. Kotimaan joulupakettien viimeiset jättöpäivät ovat <a href="/oppaat/joulupaketit-2026/">joulupakettioppaassa</a> (<a href="https://www.posti.fi/ajankohtaista-postilla/postin-aukioloajat-jouluna-ja-loppuvuoden-pyhina-2026" rel="noopener noreferrer">Posti 30.11.2026</a>). Tarkista apteekin pyhäpäivien aukioloajat apteekin omalta sivulta.</p>')
     return ''.join(parts)
 
@@ -743,20 +630,16 @@ def guides(now) -> tuple[dict, ...]:
              source='https://valittajatutka.fi/valityspalkkiot/', source_label='Välittäjätutka: välityspalkkiot kunnittain (aineisto 18.11.2026)',
              sections=(('Mistä luvut ovat?', '<p>Luvut ovat <a href="https://valittajatutka.fi/valityspalkkiot/" rel="noopener noreferrer">Välittäjätutkan</a> keräämistä kiinteistönvälitysliikkeiden julkaistuista hinnastoista. Välittäjätutka on tarkistanut liikkeiden omilla verkkosivuilla olevat hinnastot 28.8.–18.11.2026, ja aineisto on päivitetty 18.11.2026. Listatuista 855 toimistosta 821:lla on hinnasto verkossa.</p><p>Koko maan mediaani 4,4\xa0% on laskettu 670 hinnastosta, joissa osakehuoneiston palkkio on ilmoitettu yhtenä prosenttilukuna. Mukana on 163 ketjun valtakunnallista ohjehintaa, joista toimiston oma hinta voi poiketa. Kaikki luvut sisältävät arvonlisäveron (25,5\xa0%). Julkaistuissa hinnastoissa pienin prosenttipalkkio on 1,49\xa0% ja suurin 5,1\xa0%.</p><p>Luvut ovat listahintoja eivätkä toteutuneita palkkioita: ne kertovat, mitä liikkeet ilmoittavat hinnastoissaan, eivät sitä, mitä myyjät lopulta maksoivat. Välittäjätutkalla on sama julkaisija kuin Uutistenlukijalla (Hilla Markkinointi).</p>'), ('Helsingissä, Espoossa, Tampereella ja Oulussa mediaani jää alle 4 prosentin', '<p>Suurimmista kaupungeista Helsingissä, Espoossa, Tampereella ja Oulussa julkaistujen hinnastojen mediaani jää alle neljän prosentin. Helsingissä 98 hinnaston mediaani on 3,85\xa0%, ja hinnastot vaihtelevat 1,49 ja 5,02 prosentin välillä (<a href="https://valittajatutka.fi/kiinteistonvalittajat/helsinki/" rel="noopener noreferrer">Helsingin välitysliikkeet ja niiden hinnastot</a>). Oulussa mediaani on 3,9\xa0%, Espoossa 3,94\xa0% ja Tampereella 3,98\xa0%. Sama 3,9\xa0% on myös Järvenpäässä ja Nurmijärvellä, ja Savonlinna yltää Helsingin tasolle 3,85 prosentilla.</p><p>Monessa keskisuuressa kaupungissa hinnastojen mediaani on lähes viisi prosenttia. Jyväskylässä, Hämeenlinnassa, Kouvolassa ja Kokkolassa se on 4,96\xa0%, Lahdessa ja Seinäjoella 4,95\xa0% ja Raaseporissa 4,98\xa0%. Mikkelissä ja Varkaudessa mediaani on 5\xa0%. Turussa ja Vantaalla mediaani on 4,39\xa0%, lähellä koko maan lukua.</p>'), ('Mitä ero tarkoittaa euroina?', '<p>Prosenttipalkkio lasketaan asunnon kauppahinnasta. Alla oleva taulukko näyttää, paljonko Helsingin mediaani (3,85\xa0%), koko maan mediaani (4,4\xa0%) ja Jyväskylän mediaani (4,96\xa0%) tekisivät eri hintaisissa asunnoissa. Summat sisältävät arvonlisäveron.</p><table><thead><tr><th scope="col">Velaton hinta</th><th scope="col">3,85\xa0% (Helsinki)</th><th scope="col">4,4\xa0% (koko maa)</th><th scope="col">4,96\xa0% (Jyväskylä)</th><th scope="col">Ero</th></tr></thead><tbody><tr><td>100\xa0000\xa0€</td><td>3\xa0850\xa0€</td><td>4\xa0400\xa0€</td><td>4\xa0960\xa0€</td><td>1\xa0110\xa0€</td></tr><tr><td>200\xa0000\xa0€</td><td>7\xa0700\xa0€</td><td>8\xa0800\xa0€</td><td>9\xa0920\xa0€</td><td>2\xa0220\xa0€</td></tr><tr><td>300\xa0000\xa0€</td><td>11\xa0550\xa0€</td><td>13\xa0200\xa0€</td><td>14\xa0880\xa0€</td><td>3\xa0330\xa0€</td></tr></tbody></table><p>200\xa0000 euron asunnossa ero Helsingin ja Jyväskylän hinnastojen mediaanin välillä on 2\xa0220 euroa. Laskelmasta puuttuvat vähimmäispalkkiot ja erilliset kulut, jotka monessa hinnastossa tulevat prosentin lisäksi. Pienessä asunnossa vähimmäispalkkio voi nostaa kustannuksen selvästi prosenttia suuremmaksi.</p>'), ('Välityspalkkiot kunnittain', '<p>Taulukossa ovat kaikki kunnat, joissa vähintään viidessä hinnastossa on vertailukelpoinen prosenttipalkkio osakehuoneistolle, järjestettynä mediaanin mukaan edullisimmasta alkaen. Viimeinen sarake on oma laskelmamme: mediaani 200\xa0000 euron kauppahinnasta.</p><table><thead><tr><th scope="col">Kunta</th><th scope="col">Hinnastojen mediaani</th><th scope="col">Vaihteluväli</th><th scope="col">Hinnastoja (n)</th><th scope="col">Mediaani 200\xa0000\xa0€:n asunnosta</th></tr></thead><tbody><tr><td>Helsinki</td><td>3,85\xa0%</td><td>1,49–5,02\xa0%</td><td>98</td><td>7\xa0700\xa0€</td></tr><tr><td>Savonlinna</td><td>3,85\xa0%</td><td>3,7–5\xa0%</td><td>6</td><td>7\xa0700\xa0€</td></tr><tr><td>Oulu</td><td>3,9\xa0%</td><td>2,5–5\xa0%</td><td>29</td><td>7\xa0800\xa0€</td></tr><tr><td>Järvenpää</td><td>3,9\xa0%</td><td>2,9–4,96\xa0%</td><td>9</td><td>7\xa0800\xa0€</td></tr><tr><td>Nurmijärvi</td><td>3,9\xa0%</td><td>3,5–5\xa0%</td><td>5</td><td>7\xa0800\xa0€</td></tr><tr><td>Espoo</td><td>3,94\xa0%</td><td>1,49–5,02\xa0%</td><td>38</td><td>7\xa0880\xa0€</td></tr><tr><td>Salo</td><td>3,97\xa0%</td><td>2,9–5\xa0%</td><td>5</td><td>7\xa0940\xa0€</td></tr><tr><td>Tampere</td><td>3,98\xa0%</td><td>1,8–5\xa0%</td><td>26</td><td>7\xa0960\xa0€</td></tr><tr><td>Lappeenranta</td><td>3,99\xa0%</td><td>2,9–5\xa0%</td><td>9</td><td>7\xa0980\xa0€</td></tr><tr><td>Kuopio</td><td>4,1\xa0%</td><td>2,9–5\xa0%</td><td>14</td><td>8\xa0200\xa0€</td></tr><tr><td>Hyvinkää</td><td>4,11\xa0%</td><td>2,8–5\xa0%</td><td>8</td><td>8\xa0220\xa0€</td></tr><tr><td>Sipoo</td><td>4,3\xa0%</td><td>2,9–5\xa0%</td><td>5</td><td>8\xa0600\xa0€</td></tr><tr><td>Turku</td><td>4,39\xa0%</td><td>2,8–5,02\xa0%</td><td>27</td><td>8\xa0780\xa0€</td></tr><tr><td>Vantaa</td><td>4,39\xa0%</td><td>2,9–5\xa0%</td><td>26</td><td>8\xa0780\xa0€</td></tr><tr><td>Rovaniemi</td><td>4,39\xa0%</td><td>3,8–4,96\xa0%</td><td>9</td><td>8\xa0780\xa0€</td></tr><tr><td>Joensuu</td><td>4,39\xa0%</td><td>3,5–5\xa0%</td><td>7</td><td>8\xa0780\xa0€</td></tr><tr><td>Tornio</td><td>4,39\xa0%</td><td>3–5\xa0%</td><td>5</td><td>8\xa0780\xa0€</td></tr><tr><td>Riihimäki</td><td>4,4\xa0%</td><td>4,02–5,02\xa0%</td><td>7</td><td>8\xa0800\xa0€</td></tr><tr><td>Vaasa</td><td>4,45\xa0%</td><td>2,9–5\xa0%</td><td>12</td><td>8\xa0900\xa0€</td></tr><tr><td>Kotka</td><td>4,45\xa0%</td><td>2,9–5,02\xa0%</td><td>8</td><td>8\xa0900\xa0€</td></tr><tr><td>Porvoo</td><td>4,5\xa0%</td><td>2,9–5\xa0%</td><td>11</td><td>9\xa0000\xa0€</td></tr><tr><td>Vihti</td><td>4,5\xa0%</td><td>3,64–5\xa0%</td><td>7</td><td>9\xa0000\xa0€</td></tr><tr><td>Lohja</td><td>4,5\xa0%</td><td>2,9–5\xa0%</td><td>7</td><td>9\xa0000\xa0€</td></tr><tr><td>Kirkkonummi</td><td>4,5\xa0%</td><td>4,5–5\xa0%</td><td>5</td><td>9\xa0000\xa0€</td></tr><tr><td>Pori</td><td>4,6\xa0%</td><td>3,4–5,02\xa0%</td><td>8</td><td>9\xa0200\xa0€</td></tr><tr><td>Rauma</td><td>4,9\xa0%</td><td>3,97–5,02\xa0%</td><td>5</td><td>9\xa0800\xa0€</td></tr><tr><td>Lahti</td><td>4,95\xa0%</td><td>2,9–5,02\xa0%</td><td>13</td><td>9\xa0900\xa0€</td></tr><tr><td>Seinäjoki</td><td>4,95\xa0%</td><td>2,9–5,02\xa0%</td><td>11</td><td>9\xa0900\xa0€</td></tr><tr><td>Jyväskylä</td><td>4,96\xa0%</td><td>2,9–5,02\xa0%</td><td>18</td><td>9\xa0920\xa0€</td></tr><tr><td>Hämeenlinna</td><td>4,96\xa0%</td><td>2,9–5,02\xa0%</td><td>14</td><td>9\xa0920\xa0€</td></tr><tr><td>Kouvola</td><td>4,96\xa0%</td><td>3,4–5,02\xa0%</td><td>8</td><td>9\xa0920\xa0€</td></tr><tr><td>Kokkola</td><td>4,96\xa0%</td><td>3,5–5,02\xa0%</td><td>7</td><td>9\xa0920\xa0€</td></tr><tr><td>Raasepori</td><td>4,98\xa0%</td><td>4,5–5,02\xa0%</td><td>6</td><td>9\xa0960\xa0€</td></tr><tr><td>Mikkeli</td><td>5\xa0%</td><td>4,96–5\xa0%</td><td>5</td><td>10\xa0000\xa0€</td></tr><tr><td>Varkaus</td><td>5\xa0%</td><td>4,34–5\xa0%</td><td>5</td><td>10\xa0000\xa0€</td></tr></tbody></table><p>Muissa kunnissa vertailukelpoisia hinnastoja on alle viisi, joten mediaania ei näytetä. Toimistokohtaiset hinnat näkyvät Välittäjätutkan kuntasivuilla.</p>'), ('Välityspalkkiot maakunnittain', '<p>Maakunnista edullisimmat julkaistut hinnastot ovat Pohjois-Pohjanmaalla (mediaani 3,97\xa0%), Uudellamaalla ja Pirkanmaalla (molemmissa 4\xa0%). Kalleimmat ovat Päijät-Hämeessä, jossa mediaani on 4,98\xa0%. Etelä-Pohjanmaalla, Etelä-Savossa, Kainuussa, Keski-Pohjanmaalla ja <a href="https://valittajatutka.fi/valityspalkkiot/#maakunta-keski-suomi" rel="noopener noreferrer">Keski-Suomessa</a> mediaani on 4,96\xa0%.</p><table><thead><tr><th scope="col">Maakunta</th><th scope="col">Hinnastojen mediaani</th><th scope="col">Vaihteluväli</th><th scope="col">Hinnastoja (n)</th><th scope="col">Mediaani 200\xa0000\xa0€:n asunnosta</th></tr></thead><tbody><tr><td>Pohjois-Pohjanmaa</td><td>3,97\xa0%</td><td>2,5–5,02\xa0%</td><td>49</td><td>7\xa0940\xa0€</td></tr><tr><td>Uusimaa</td><td>4\xa0%</td><td>1,49–5,02\xa0%</td><td>251</td><td>8\xa0000\xa0€</td></tr><tr><td>Pirkanmaa</td><td>4\xa0%</td><td>1,8–5\xa0%</td><td>53</td><td>8\xa0000\xa0€</td></tr><tr><td>Pohjanmaa</td><td>4,27\xa0%</td><td>2,9–5\xa0%</td><td>18</td><td>8\xa0540\xa0€</td></tr><tr><td>Pohjois-Karjala</td><td>4,36\xa0%</td><td>3,5–5\xa0%</td><td>9</td><td>8\xa0720\xa0€</td></tr><tr><td>Pohjois-Savo</td><td>4,39\xa0%</td><td>2,9–5\xa0%</td><td>28</td><td>8\xa0780\xa0€</td></tr><tr><td>Etelä-Karjala</td><td>4,39\xa0%</td><td>2,9–5\xa0%</td><td>13</td><td>8\xa0780\xa0€</td></tr><tr><td>Lappi</td><td>4,5\xa0%</td><td>2,9–5,02\xa0%</td><td>25</td><td>9\xa0000\xa0€</td></tr><tr><td>Satakunta</td><td>4,77\xa0%</td><td>3,4–5,02\xa0%</td><td>21</td><td>9\xa0540\xa0€</td></tr><tr><td>Varsinais-Suomi</td><td>4,9\xa0%</td><td>2,8–5,1\xa0%</td><td>61</td><td>9\xa0800\xa0€</td></tr><tr><td>Kanta-Häme</td><td>4,95\xa0%</td><td>2,9–5,02\xa0%</td><td>25</td><td>9\xa0900\xa0€</td></tr><tr><td>Kymenlaakso</td><td>4,95\xa0%</td><td>2,9–5,02\xa0%</td><td>17</td><td>9\xa0900\xa0€</td></tr><tr><td>Keski-Suomi</td><td>4,96\xa0%</td><td>2,9–5,02\xa0%</td><td>29</td><td>9\xa0920\xa0€</td></tr><tr><td>Etelä-Pohjanmaa</td><td>4,96\xa0%</td><td>2,9–5,02\xa0%</td><td>22</td><td>9\xa0920\xa0€</td></tr><tr><td>Etelä-Savo</td><td>4,96\xa0%</td><td>3,7–5,02\xa0%</td><td>17</td><td>9\xa0920\xa0€</td></tr><tr><td>Keski-Pohjanmaa</td><td>4,96\xa0%</td><td>3,5–5,02\xa0%</td><td>7</td><td>9\xa0920\xa0€</td></tr><tr><td>Kainuu</td><td>4,96\xa0%</td><td>4,39–5\xa0%</td><td>5</td><td>9\xa0920\xa0€</td></tr><tr><td>Päijät-Häme</td><td>4,98\xa0%</td><td>2,9–5,02\xa0%</td><td>20</td><td>9\xa0960\xa0€</td></tr></tbody></table>'), ('Mitä luku ei kerro?', '<p>Mediaani ei ole hintasuositus, eikä se kerro, mitä yksittäinen välittäjä tarjoaa. Toteutuneet palkkiot neuvotellaan, ja monessa hinnastossa lukee prosentin vieressä, että palkkiosta voi sopia toisin. Vertailusta jäävät pois alkaen- ja enintään-prosentit, prosenttivälit sekä kiinteänä euromääränä ilmoitetut palkkiot. Kiinteä euromääräinen palkkio voi tulla prosenttipalkkiota edullisemmaksi, kun asunnon hinta on riittävän suuri.</p><p>Palkkio voi tulla maksettavaksi myös ilman kauppaa, jos toimeksiantosopimuksessa on ehto täyden hinnan tarjouksesta ja myyjä kieltäytyy sellaisesta. Lue siksi sopimus ennen allekirjoittamista.</p>'), ('Näin vertaat välittäjien tarjouksia', '<ul><li>Pyydä tarjous kirjallisena usealta välittäjältä ja vertaa kokonaissummaa euroina, älä pelkkää prosenttia.</li><li>Tarkista vähimmäispalkkio ja kaikki kiinteät kulut, kuten ilmoitus- ja asiakirjakulut.</li><li>Varmista, onko hinta ilmoitettu arvonlisäveron kanssa vai ilman.</li><li>Kysy, onko prosentista mahdollista neuvotella, ja kirjaa sovittu palkkio toimeksiantosopimukseen.</li></ul>')),
              related=(('/categories/talous/', 'Talousuutiset'), ('/oppaat/veronpalautus-2026/', 'Veronpalautus 2026: maksupäivät'), ('/oppaat/elakkeet-2027/', 'Eläkkeet 2027'))),
-        dict(path=GUIDE_PATHS[31], title='Uudenvuoden ilotulitukset 2026 kaupungeittain: ajat ja paikat to 31.12.',
-             description='Missä ja mihin aikaan uudenvuoden ilotulitus on 31.12.2026? Tampere Ratina klo 22, Lappeenranta klo 20 ja 24, Kemi klo 21, Mikkeli klo 24, Kirkkonummi klo 18, Kaarina klo 20, Levi klo 24, Tornio kahdesti. Kaupunkien ja järjestäjien ilmoitukset sekä lupapäätökset.',
-             answer='Tampereen ilotulitus on Ratinan suvannossa klo 22. Raisiossa nähdään tulishow ja Joensuussa valotaidetta. Taulukosta näet myös, missä ohjelma tai paikka on vielä avoinna. Tarkista mahdolliset muutokset järjestäjän sivulta.',
-             source='https://tapahtumat.hel.fi/fi/tapahtumat/helsinki:agqnqjjfku', source_label='Kaupunkien ja järjestäjien ilmoitukset; lähde jokaisen kohdan lopussa',
-             sections=(('Uudenvuoden ilotulitukset 2026 kaupungeittain', '<ul>' + ''.join(f'<li>{item}</li>' for item in _NEW_YEAR_PROGRAMMES) + '</ul>'),
-                       ('Paikalliset rajoitukset', '<p>Tarkista oman alueesi ajantasaiset rajoitukset pelastuslaitokselta. <a href="https://poliisi.fi/-/juhli-uutta-vuotta-turvallisesti-ilotulitteita-vain-taysi-ikaisen-kayttoon" rel="noopener noreferrer">Poliisi: Juhli uutta vuotta turvallisesti</a>.</p>'),
-                       ('Mitä tästä ei voi päätellä?', '<p>Tiedot on koottu kaupunkien, kuntien ja tapahtumajärjestäjien julkaisuista ja lupapäätöksistä 28.11.–13.12.2026. Kaikki kunnat eivät ole vielä julkaisseet uudenvuoden ohjelmaa, ja osa kaupungeista on luopunut ilotulituksesta. Järjestäjä voi siirtää tai perua ilotulituksen esimerkiksi kovan tuulen takia, joten tarkista tilanne järjestäjän sivulta vielä aattona. Lemmikit kannattaa ulkoiluttaa hyvissä ajoin ennen klo 18.</p>')),
-             related=(('/oppaat/joulu-2026/', 'Joulu 2026: välipäivät ja uusivuosi'), ('/oppaat/pyhapaivat-2027/', 'Kalenteri 2027: pyhäpäivät'), ('/oppaat/joulumarkkinat-2026/', 'Joulumarkkinat 2026 kaupungeittain'), ('/oppaat/lucian-paiva-2026/', 'Lucian päivä 2026'), ('/oppaat/kauneimmat-joululaulut-2026/', 'Kauneimmat Joululaulut 2026'))),
+        new_year.guide(GUIDE_PATHS[31], ORIGIN, _anchor, now),
         kunnallisvero.guide(GUIDE_PATHS[32], ORIGIN),
     )
     if len(result) != len(GUIDE_UPDATED):
         raise ValueError('Every utility guide needs a real editorial update date')
     for guide, updated in zip(result, GUIDE_UPDATED):
-        guide['updated'] = updated
+        if updated is not None:
+            guide['updated'] = updated
+        elif not guide.get('updated'):
+            raise ValueError('Missing reviewed guide revision')
         if guide['path'] in EVENT_GUIDES:
             guide['event_topic'], guide['event_sections'] = EVENT_GUIDES[guide['path']]
         if guide['path'] in (GUIDE_PATHS[23], GUIDE_PATHS[29]):
@@ -1007,7 +890,9 @@ def _date_label(start, end):
 
 
 def guide_events(g):
-    """Project event rows from the guide's canonical editorial list items."""
+    """Prefer approved records. Only legacy guides need the list-item adapter."""
+    if g['path'] == GUIDE_PATHS[31]:
+        return g['events']
     events = []
     for index in g.get('event_sections', ()):
         title, fragment = g['sections'][index]
@@ -1045,15 +930,6 @@ def guide_events(g):
                     last = max(end for _, end, _ in sessions)
                     end_date = last.isoformat() if last > sessions[0][0] else None
                     event['date_label'] = ', '.join(_date_label(a, b) for a, b, _ in sessions)
-            if g['path'] == GUIDE_PATHS[31]:
-                event['programme'] = _NEW_YEAR_PROGRAMMES[raw]
-                event['place'] = strong.split(', ', 1)[1]
-                if town == 'Rovaniemi':
-                    event['place'] = 'Paikkaa ei vielä ilmoitettu'
-                if strong == 'Vihti, kirkonkylä':
-                    event['place'] = 'Kirkonkylä, Kyläaukio'
-                if '1.1.' in event['programme']:
-                    end_date = '2027-01-01'
             if start_date:
                 event['startDate'] = start_date
             if end_date:
@@ -1171,8 +1047,7 @@ def _event_guide_html(g, events):
         if g['path'] == GUIDE_PATHS[31]:
             rows = [_event_row(event, event['programme'], event['place'])
                     for event in sorted(events, key=lambda event: event['town'])]
-            table = ('<p>Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. '
-                     'Ajat ovat Suomen aikaa.</p>' +
+            table = ('<p>' + e(g['calendar_note']) + '</p>' +
                      _lookup_table('Uudenvuoden ohjelma', ('Kunta', 'Aika ja ohjelma', 'Paikka'), rows))
         else:
             table, remaining = _session_summary(g, events)
@@ -1191,6 +1066,8 @@ def _event_guide_html(g, events):
                    '<thead><tr><th scope="col">Kaupunki</th><th scope="col">Päivä</th>'
                    '<th scope="col">Paikka</th></tr></thead><tbody>' + rows + '</tbody></table></div></section>')
     town_sections = []
+    locatives = ({event['town']: event['locative'] for event in events}
+                 if g['path'] == GUIDE_PATHS[31] else _TOWN_LOCATIVES)
     by_town = {town: [] for town in towns}
     for event in events:
         by_town[event['town']].append(event['html'])
@@ -1199,7 +1076,7 @@ def _event_guide_html(g, events):
         for detail in details:
             target = earlier if remaining is not None and detail not in remaining else items
             target.append('<li>' + detail + '</li>')
-        heading = f'{g["event_topic"]} {_TOWN_LOCATIVES[town]} 2026'
+        heading = f'{g["event_topic"]} {locatives[town]} 2026'
         body = '<ul>' + ''.join(items) + '</ul>' if items else ''
         if earlier:
             body += '<h3>Aiemmat ajankohdat</h3><ul>' + ''.join(earlier) + '</ul>'
@@ -1221,6 +1098,10 @@ def _town_share_html(g, town, heading):
 def _item_list(g, events):
     elements = []
     for position, event in enumerate(events, 1):
+        if g['path'] == GUIDE_PATHS[31]:
+            item = new_year.schema_item(event, ORIGIN + g['path'] + '#' + event['anchor'])
+            elements.append({'@type': 'ListItem', 'position': position, 'item': item})
+            continue
         item = {'@type': 'Event', 'name': event['name'],
                 'location': {'@type': 'Place', 'name': event['place'],
                              'address': {'@type': 'PostalAddress',
@@ -1237,14 +1118,6 @@ def _item_list(g, events):
             for field in ('startDate', 'endDate'):
                 if field in event:
                     item[field] = event[field]
-        if 'programme' in event:
-            item['description'] = event['programme']
-            if event['town'] == 'Laitila':
-                # Permission to use the space is not confirmation from an organiser.
-                item = {'@type': 'Thing', 'name': event['name'], 'url': item['url'],
-                        'description': event['programme']}
-            if event['town'] == 'Rovaniemi':
-                del item['location']['name']
         elements.append({'@type': 'ListItem', 'position': position, 'item': item})
     return {'@context': 'https://schema.org', '@type': 'ItemList',
             'name': g['title'], 'numberOfItems': len(elements), 'itemListElement': elements}
@@ -1293,5 +1166,8 @@ def render_guide(g, page, public, snapshot=None, *, events=None):
         '<script type="application/ld+json">' +
         json.dumps(schema, ensure_ascii=False).replace('<', '\\u003c') + '</script>'
         for schema in schemas)
+    if public and g.get('change_feed'):
+        meta += ('<link rel="alternate" type="application/rss+xml" title="Uudenvuoden ohjelman muutokset" '
+                 f'href="{e(g["path"] + g["change_feed"])}">')
     return page(g['title'], body, g['path'] if public else None, head_meta=meta,
                 snapshot=snapshot, active_section='/oppaat/', article_page=True)

@@ -1014,7 +1014,7 @@ def verify_intake(packet, state, *, archive_image_only=False):
                 basis.get('policy') != weekly_policy()['mode']):
             raise ValueError('Weekly economy intake capture identity mismatch')
         return
-    from .official import rights_text, source_fields, policy, ADDITIONAL_PROVIDERS
+    from .official import policy
     basis = packet['publication_basis'];provider = basis['provider']
     directory = Path(state)/'intake'/digest(packet)
     intake_packet = packet
@@ -1031,6 +1031,17 @@ def verify_intake(packet, state, *, archive_image_only=False):
     if provider in policy().get('data_providers', {}):
         from .data_sources import verify_intake as verify_data_intake
         return verify_data_intake(packet, directory, intake_packet)
+    raw, parsed = _reconstruct_official(packet, directory, intake_packet)
+    if any(packet['sources'][0].get(k) != v for k,v in parsed.items()):
+        if not (archive_image_only and _archived_source_matches(raw, provider, packet['sources'][0], parsed)):
+            raise ValueError('Captured source differs from reviewed packet')
+
+
+def _reconstruct_official(packet, directory, intake_packet):
+    """Return the raw and extracted source. Callers must still compare the reviewed fields."""
+    from .official import rights_text, source_fields, policy, ADDITIONAL_PROVIDERS
+    basis = packet['publication_basis']
+    provider = basis['provider']
     raw = (directory/'source.html').read_bytes();rights = (directory/'rights.html').read_bytes()
     if hashlib.sha256(raw).hexdigest() != basis['source_sha256'] or hashlib.sha256(rights).hexdigest() != packet['supporting_documents'][0]['sha256']:
         raise ValueError('Captured intake bytes changed')
@@ -1049,9 +1060,6 @@ def verify_intake(packet, state, *, archive_image_only=False):
                 json.loads((directory/'receipt.json').read_text()).get('packet_sha256') != digest(intake_packet)):
             raise ValueError('Related evidence differs from captured intake')
     parsed = reconstruct_primary(packet, directory, parsed, raw, rights)
-    if any(packet['sources'][0].get(k) != v for k,v in parsed.items()):
-        if not (archive_image_only and _archived_source_matches(raw, provider, packet['sources'][0], parsed)):
-            raise ValueError('Captured source differs from reviewed packet')
     if provider in ADDITIONAL_PROVIDERS:
         receipt = json.loads((directory/'receipt.json').read_text())
         expected = {'fixture':False, 'provider':provider, 'source_url':packet['sources'][0]['url'],
@@ -1063,10 +1071,15 @@ def verify_intake(packet, state, *, archive_image_only=False):
                     'retrieved_at':packet['supporting_documents'][0]['retrieved_at']}
         if receipt != expected or json.loads((directory/'packet.json').read_text()) != intake_packet:
             raise ValueError('Captured intake receipt/packet identity mismatch')
-
+    return raw, parsed
 
 
 def receipt_media(receipt):
+    if 'source_corrections' in receipt:
+        from .source_amendment import receipt_binding
+        return receipt_binding(receipt)
+    if 'correction_version' in receipt or 'source_corrections_sha256' in receipt:
+        raise ValueError('Missing reviewed correction history')
     if receipt.get('release_kind') == 'site_refresh':
         if type(receipt.get('schema_version')) is not int or receipt['schema_version'] != 4:
             raise ValueError('Unknown site-refresh receipt schema version')
@@ -1588,8 +1601,6 @@ def _amendment_fragment(html):
 
 def _check_amendment_article(html, packet, draft, canonical):
     from copy import deepcopy
-    from html import escape
-    from . import site, seo
     binding = media(packet, draft)
     envelope = packet['final_review_input']['source_packet']
     metadata = binding['amendment']['public_metadata']
@@ -1601,6 +1612,14 @@ def _check_amendment_article(html, packet, draft, canonical):
         source = deepcopy(citation['capture_source'])
         source['id'] = citation['id']
         sources.append(source)
+    return _check_reviewed_article(html, draft, sources, metadata,
+                                   '/mvp-assets/'+binding['image_sha256']+'.jpg')
+
+
+def _check_reviewed_article(html, draft, sources, metadata, image_url):
+    from html import escape
+    from . import site, seo
+    expected_canonical = metadata['canonical']
     if len(html) > 2_000_000:
         raise ValueError('Amendment article exceeds bounded markup limit')
     tree = _amendment_fragment(html)
@@ -1662,22 +1681,30 @@ def _check_amendment_article(html, packet, draft, canonical):
         raise ValueError('Relocated amendment sources')
     equal(_amendment_one(list(_amendment_nodes(source_section)), 'ol'),
           fragment_node('<ol>'+site.source_list_html(sources)+'</ol>'))
-    reuse = site.reuse_rights_html(sources)
+    reuse = site.reuse_rights_html(sources, correction=metadata.get('source_correction', False))
     if reuse:
         rights = _amendment_one(all_nodes, 'section', 'source-reuse')
         if rights not in descendants:
             raise ValueError('Relocated text rights')
         equal(rights, fragment_node(reuse))
     image = draft['image']
-    _check_rendered_stock(html, stock_binding(image))
-    rights = _amendment_one(all_nodes, 'section', 'image-rights')
-    if rights not in descendants:
-        raise ValueError('Relocated image rights')
-    equal(rights, fragment_node(site.image_rights_html(site.display_image(image))))
-    hero = _amendment_one(descendants, 'figure', 'article-hero')
-    equal(hero, fragment_node(site.article_hero_figure(site.display_image(image),
-        '/mvp-assets/'+binding['image_sha256']+'.jpg')))
-    protected = [article, h1, lead, main, content, meta, status, source_section, rights, hero]
+    image_rights = []
+    if image is None:
+        if not metadata.get('source_correction') or 'publication_variant' not in draft or not _only_branding_images(html):
+            raise ValueError('Unreviewed image omission')
+    elif image.get('generated') is not True:
+        _check_rendered_stock(html, stock_binding(image))
+        rights = _amendment_one(all_nodes, 'section', 'image-rights')
+        if rights not in descendants:
+            raise ValueError('Relocated image rights')
+        equal(rights, fragment_node(site.image_rights_html(site.display_image(image))))
+        image_rights.append(rights)
+    heroes = []
+    if image:
+        hero = _amendment_one(descendants, 'figure', 'article-hero')
+        equal(hero, fragment_node(site.article_hero_figure(site.display_image(image), image_url)))
+        heroes.append(hero)
+    protected = [article, h1, lead, main, content, meta, status, source_section] + heroes + image_rights
     protected += [n for n in descendants if n[0] == 'section' and
                   'source-reuse' in n[1].get('class', '').split()]
     for node in all_nodes:
@@ -1689,17 +1716,16 @@ def _check_amendment_article(html, packet, draft, canonical):
                     (node[0] == 'details' and 'open' not in node[1])):
                 raise ValueError('Hidden amendment article ancestor')
     grid = _amendment_one(descendants, 'div', 'article-reading-grid')
-    hero = _amendment_one(descendants, 'figure', 'article-hero')
     main_children = [n for n in main[2] if isinstance(n, list)]
-    if main_children != [hero, content] or any(isinstance(n, str) and n.strip() for n in main[2]):
+    if main_children != heroes + [content] or any(isinstance(n, str) and n.strip() for n in main[2]):
         raise ValueError('Amendment reading main has extra or relocated prose/image')
     evidence = _amendment_one(descendants, 'div', 'article-evidence')
     reuse_nodes = [n for n in descendants if n[0] == 'section' and
                    'source-reuse' in n[1].get('class', '').split()]
     evidence_children = [n for n in evidence[2] if isinstance(n, list)]
-    if (source_section not in evidence_children or rights not in evidence_children or
-            any(n not in evidence_children for n in reuse_nodes) or
-            evidence_children.index(source_section) >= evidence_children.index(rights)):
+    if (source_section not in evidence_children or
+            any(n not in evidence_children for n in reuse_nodes + image_rights) or
+            (image_rights and evidence_children.index(source_section) >= evidence_children.index(image_rights[0]))):
         raise ValueError('Amendment evidence/rights structure mismatch')
     if grid not in direct or main not in grid[2] or not (
             direct.index(h1) < direct.index(meta) < direct.index(status) <
@@ -1747,7 +1773,7 @@ def _check_amendment_article(html, packet, draft, canonical):
     reports = optional(evidence, 'a', 'article-report')
     if reports:
         equal(reports[0], fragment_node(site.article_report_html()))
-    if children(evidence) != [source_section] + reuse_nodes + [rights] + corrections + reports:
+    if children(evidence) != [source_section] + reuse_nodes + image_rights + corrections + reports:
         raise ValueError('Unexpected amendment evidence prose/module')
     source_children = children(source_section)
     count = optional(source_section, 'p', 'source-count')
@@ -1764,11 +1790,11 @@ def _check_amendment_article(html, packet, draft, canonical):
     if len(links) != 1 or links[0][1].get('href') != expected_canonical:
         raise ValueError('Amendment canonical link mismatch')
     json_nodes = [n for n in all_nodes if n[0] == 'script' and n[1].get('type') == 'application/ld+json']
-    expected = seo.news_article_jsonld(draft['title'], seo.meta_description(draft['summary'],
+    expected = seo.news_article_jsonld(draft['title'], seo.article_description(draft['title'], draft['summary'],
         [p['text'] for p in draft['paragraphs']]), route,
         published=site.timestamp(metadata['datePublished']).isoformat(),
         modified=site.timestamp(metadata['dateModified']).isoformat(), category=draft.get('category'),
-        image_url='/mvp-assets/'+binding['image_sha256']+'.jpg', sources=sources)
+        image_url=image_url, sources=sources)
     expected_node = fragment_node(expected)
     def unique_keys(pairs):
         result = {}
@@ -1792,7 +1818,7 @@ def _check_amendment_article(html, packet, draft, canonical):
         raise ValueError('Amendment NewsArticle metadata mismatch')
 
 
-def check_article(html,packet,draft,canonical=None):
+def check_article(html,packet,draft,canonical=None,*,source_correction=False):
     """Same reviewed content contract for bundle validation and canonical readback."""
     from html import escape
     esc=lambda value:escape(str(value),quote=True)
@@ -1842,7 +1868,7 @@ def check_article(html,packet,draft,canonical=None):
                 raise ValueError('Changed secondary attribution or citation link')
         if '<ol>' + site.source_list_html(sources) + '</ol>' not in html:
             raise ValueError('Changed secondary evidence destination')
-    expected_reuse = site.reuse_rights_html(packet['sources'])
+    expected_reuse = site.reuse_rights_html(packet['sources'], correction=source_correction)
     reuse_marker = '<section class="source-reuse">'
     if expected_reuse:
         if html.count(reuse_marker) != 1 or expected_reuse not in html:
@@ -1921,8 +1947,12 @@ def deployment_record(receipt, deployment, commit):
     binding = deployment_media(receipt)
     if deployment['environment'] != 'production' or deployment['latest_stage']['status'] != 'success' or deployment['deployment_trigger']['metadata']['commit_hash'] != commit:
         raise ValueError('Deployment identity mismatch')
-    record = {'deployment_id':deployment['id'],'deployment_url':deployment['url'],
-            'canonical_origin':'https://uutistenlukija.fi','remote_commit':commit,
+    return {'deployment_id': deployment['id'], 'deployment_url': deployment['url'],
+            **_deployment_fields(receipt, binding, commit)}
+
+
+def _deployment_fields(receipt, binding, commit):
+    record = {'canonical_origin':'https://uutistenlukija.fi','remote_commit':commit,
             'source_commit':receipt['source_commit'],'packet_sha256':receipt['packet_sha256'],
             'draft_sha256':receipt['draft_sha256'],'job_id':receipt['job_id'],**binding}
     from .junavahti_release import receipt_files

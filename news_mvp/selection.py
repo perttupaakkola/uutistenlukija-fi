@@ -1,0 +1,111 @@
+"""Private selection state, independent of signed packets and source failure backoff."""
+import json
+from dataclasses import asdict
+from datetime import datetime, timedelta, timezone
+
+from . import consequence
+from .editorial import timestamp
+
+
+def limits(store, config, now):
+    """Count all outcomes in (now - 24h, now], including retries' original slots."""
+    reviewed = config.get("discovery", {}).get("family") == "news-reviewed-v2"
+    cap = config.get("max_new_per_day")
+    if reviewed:
+        cap = min(cap or 5, 5)
+    if cap is None:
+        return False, False
+    current = datetime.fromtimestamp(now, timezone.utc)
+    local = current.astimezone(consequence.HELSINKI)
+    since = current - timedelta(hours=24)
+    rolling = routine = 0
+    # Narrow the scan, then compare actual instants (offsets, DST, microseconds).
+    rows = store.db.execute("SELECT created_at,packet FROM jobs WHERE created_at>=?",
+                            ((since.date() - timedelta(days=1)).isoformat(),))
+    for created_at, packet in rows:
+        created = timestamp(created_at)
+        if not since < created <= current:
+            continue
+        try:
+            if json.loads(packet).get("fixture") is True:
+                continue
+        except (AttributeError, TypeError, ValueError):
+            pass
+        rolling += 1
+        if created.astimezone(consequence.HELSINKI).date() == local.date():
+            routine += 1
+    return rolling >= cap, local.hour < 15 and routine >= 3
+
+
+def available(store, config, now):
+    if any(limits(store, config, now)):
+        return False
+    cap = config.get("migration_publication_limit")
+    if cap is not None and config.get("authorization_mode", "migration") == "migration":
+        return store.db.execute("SELECT count(*) FROM publications WHERE status='deployed'").fetchone()[0] < cap
+    return True
+
+
+def recent_holds(store, now):
+    """Give alternate feed entries a turn. A hold is neither a failure nor a job."""
+    with store.db:
+        store.db.execute("""CREATE TABLE IF NOT EXISTS editorial_selection (
+            identity TEXT PRIMARY KEY, checked REAL NOT NULL, outcome TEXT NOT NULL,
+            url TEXT NOT NULL, detail TEXT NOT NULL)""")
+        store.db.execute("DELETE FROM editorial_selection WHERE outcome!='admitted' AND checked<?",
+                         (now - 7 * 86400,))
+    return {row[0] for row in store.db.execute(
+        "SELECT url FROM editorial_selection WHERE outcome='held' AND checked>?",
+        (now - 6 * 3600,))}
+
+
+def record(store, identity, url, now, outcome, decision=None, reason=""):
+    detail = {}
+    if decision:
+        detail = dict(asdict(decision), score=decision.total)
+        reason = reason or decision.rejection or ("below-threshold" if not decision.eligible else "")
+    if reason:
+        detail["reason"] = reason
+    with store.db:
+        store.db.execute("""INSERT OR REPLACE INTO editorial_selection
+                         (identity,checked,outcome,url,detail) VALUES (?,?,?,?,?)""",
+                         (identity, now, outcome, url, json.dumps(detail, ensure_ascii=False)))
+
+
+def inventory(store):
+    """Combine the existing URL/title exclusions and event scan in a single pass."""
+    from .official_additional import press_wire_title_key
+    excluded, events = set(), set()
+    rows = store.db.execute(
+        "SELECT j.packet,j.source_url,j.story_key,j.status,p.status FROM jobs j "
+        "LEFT JOIN publications p ON j.id=p.job_id")
+    for raw, url, story_key, status, publication in rows:
+        terminal = status in ("rejected", "failed") or publication in ("deployed", "failed")
+        if terminal:
+            # Individual FMI keys remain distinct despite their shared source URL.
+            excluded.update((url, story_key))
+        try:
+            packet = json.loads(raw)
+            if packet.get("fixture") is True:
+                continue
+            if terminal:
+                for source in packet.get("sources", []):
+                    if isinstance(source.get("title"), str):
+                        excluded.add("title:" + press_wire_title_key(source["title"]))
+            key = consequence.event_key(packet)
+            if key:
+                events.add(key)
+        except (AttributeError, KeyError, TypeError, ValueError):
+            continue
+    return excluded, events
+
+
+def headline_hold(recipe):
+    title = recipe.get("_headline") or recipe.get("title") or ""
+    return consequence.hold(title)
+
+
+def rank(candidates):
+    # Stable ties preserve reviewed source rotation. An explainer has no priority
+    # over a stronger ordinary packet and can never bypass the same threshold.
+    return sorted(candidates, key=lambda row: -row[0].total if row[0] else 0)

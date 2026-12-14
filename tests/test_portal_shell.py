@@ -6,6 +6,7 @@ static/portal.js (executed under node against a stub DOM, so the assertions are
 about what the script does, not what it looks like). Brand-image and text-only
 gates live in the older suites and are deliberately not duplicated here.
 """
+import hashlib
 import json
 import re
 import shutil
@@ -33,7 +34,7 @@ PRIMARY_NAV_HREFS = ["/", "/categories/kotimaa/", "/categories/ulkomaat/",
                      "/categories/talous/", "/categories/kulttuuri/",
                      "/categories/tiede/", "/tuoreimmat/"]
 DIRECTORY_HREFS = ["/categories/kotimaa/", "/categories/ulkomaat/",
-                   "/categories/talous/", "/categories/teknologia/",
+                   "/categories/talous/",
                    "/categories/urheilu/", "/categories/kulttuuri/",
                    "/categories/tiede/", "/oppaat/", "/tuoreimmat/",
                    "/tietoja/", "/korjaukset/", "/lahteet/"]
@@ -276,10 +277,16 @@ class PortalShell(unittest.TestCase):
 
     def test_page_links_original_sheets_then_compatibility_layer(self):
         public = site.page("Uusimmat uutiset", "<p>x</p>", "/")
+        # One request, exactly the imported bytes in the original cascade.
+        original = b"\n".join((site.ROOT / "static/css" / name).read_bytes() for name in SHEETS)
+        bundle = self._render_public() / "mvp-assets/css/portal.bundle.css"
+        self.assertEqual(bundle.read_bytes(), original)
+        version = hashlib.sha256(original).hexdigest()[:12]
         self.assertEqual(
-            [url.split("?")[0] for url in SHEET_RE.findall(public)],
-            [f"/mvp-assets/css/{name}" for name in SHEETS]
-            + ["/mvp-assets/style.css", "/mvp-assets/style-readability.css"],
+            SHEET_RE.findall(public),
+            [f"/mvp-assets/css/portal.bundle.css?v={version}",
+             site.asset_url("mvp-assets", "style.css"),
+             site.asset_url("mvp-assets", "style-readability.css")],
         )
         private = site.page("Luonnos", "<p>x</p>", readability_present=False)
         self.assertEqual(
@@ -330,6 +337,11 @@ class PortalShell(unittest.TestCase):
         self.assertIsNotNone(directory)
         self.assertEqual(HREF_RE.findall(primary.group(1)), PRIMARY_NAV_HREFS)
         self.assertEqual(HREF_RE.findall(directory.group(0)), DIRECTORY_HREFS)
+        self.assertNotIn('/categories/teknologia/',home)
+        populated = site.page("T", "<p>x</p>", "/", technology_populated=True)
+        full = re.search(r'<div class="menu-directory".*?</nav>', populated, re.S)
+        self.assertEqual(HREF_RE.findall(full.group(0)), DIRECTORY_HREFS[:3] +
+                         ["/categories/teknologia/"] + DIRECTORY_HREFS[3:])
         # Footer uses the theme's own classes and keeps the three truthful destinations.
         footer, classes = self._footer_classes(home)
         self.assertTrue(FOOTER_CLASSES <= classes, f"missing footer classes: {FOOTER_CLASSES - classes}")

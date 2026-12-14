@@ -1,0 +1,305 @@
+"""Frozen release parity and offline, data-only programme edits."""
+from copy import deepcopy
+from datetime import datetime
+import html
+import json
+from pathlib import Path
+import re
+import tempfile
+import unittest
+from unittest.mock import Mock, patch
+from xml.etree import ElementTree as ET
+
+from news_mvp import guide_evidence, new_year, services, site, utility_guides as guides
+from news_mvp.editorial import digest
+
+PATH = '/oppaat/uudenvuoden-ilotulitukset-2026/'
+NOW = datetime.fromisoformat('2026-12-14T12:00+02:00')
+FEED = PATH + 'muutokset.xml'
+
+
+def entry(guide, when=NOW):
+    return services.catalogue(when, [guide], {PATH: guides.guide_events(guide)})[PATH]
+
+
+def items(guide):
+    schema = guides._item_list(guide, guides.guide_events(guide))
+    return {element['item']['identifier']: element['item'] for element in schema['itemListElement']}
+
+
+def feed(guide):
+    return ET.fromstring(guide['downloads'][new_year.FEED]).findall('channel/item')
+
+
+def approve(row):
+    # Synthetic editorial review in this test's private file only.
+    row.update(checked_at='2026-12-13T21:59Z', revised_at='2026-12-13T22:05Z',
+               permission_evidence={'basis': 'reviewed-attribution', 'reference': 'offline fixture'})
+    row['permission_evidence']['review_sha256'] = new_year.review_digest(row)
+
+
+class NewYear(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.original = json.loads(new_year.DATA_PATH.read_text(encoding='utf-8'))
+        cls.guide = guides.guides(NOW)[31]
+        cls.events = guides.guide_events(cls.guide)
+        cls.by_id = {event['id']: event for event in cls.events}
+
+    def setUp(self):
+        self.data = deepcopy(self.original)
+        self.rows = {row['id']: row for row in self.data['events']}
+
+    def build(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / 'programme.json'
+            path.write_text(json.dumps(self.data), encoding='utf-8')
+            with patch.object(new_year, 'DATA_PATH', path):
+                return guides.guides(NOW)[31]
+
+    def test_frozen_release_rows_anchors_and_article(self):
+        # Captured from F before migration. Decode entities for comparison:
+        # the two bare ampersands in Inari are now escaped in HTML.
+        self.assertEqual(len(self.events), 57)
+        self.assertEqual(len(self.by_id), 57)
+        self.assertEqual(sum(len(e['sources']) for e in self.events), 64)
+        self.assertEqual(sum(len(e['sessions']) for e in self.events), 95)
+        self.assertEqual(set(self.by_id), set(json.loads(new_year.RELEASE_PATH.read_text())['facts_sha256']))
+        fields = ('town', 'name', 'place', 'date_label', 'programme', 'startDate', 'endDate')
+        rows = [dict({k: e[k] for k in fields if k in e}, html=html.unescape(e['html']))
+                for e in self.events]
+        self.assertEqual(digest(rows), '42888938b4a65b2856bf9ba2af64ff57a57c5dae8c90e8f8bc0dd5987ceb190a')
+        body = guides.render_guide(self.guide, lambda title, body, path, **kw: body, True)
+        self.assertEqual(digest(html.unescape(body)),
+                         '08c4432d37f7cf47aaebff23a728c23f79a9fbf6fdba2d04f312feab28f4e06c')
+        links = re.findall(r'href="([^"]+)"', body)
+        self.assertEqual(digest(links), 'de1efd528e6cb2994466beab5d79b668af7581de69c87d8515d4418f8f9c9c4e')
+        anchors = re.findall(r'<section id="([^"]+)">', body)
+        self.assertEqual(len(set(anchors)), 52)
+        self.assertEqual(digest(anchors), '00b092f6cbd8757e4e2a7331142bfbded48a9dc5d5b9e7e93d0ebc7c3f9739d1')
+        self.assertEqual(digest(entry(self.guide).search_row()),
+                         '3686c7856c662e957f2f27f6820a54971c1a08390712139889d14bdc03677c11')
+        schema = items(self.guide)
+        self.assertEqual(list(schema), list(self.by_id))
+        for event in self.events:
+            with self.subTest(event=event['id']):
+                item = schema[event['id']]
+                self.assertEqual(item['name'], event['name'])
+                self.assertEqual(item['description'], event['programme'])
+                self.assertEqual(item['url'], guides.ORIGIN + PATH + '#' + event['anchor'])
+                self.assertIn(event['anchor'], anchors)
+                self.assertIn('<li>' + event['html'] + '</li>', body)
+                for source in event['sources']:
+                    self.assertIn('href="' + html.escape(source['url']) + '"', event['html'])
+                    self.assertIn('>' + html.escape(source['credit']) + '</a>', event['html'])
+
+    def test_no_html_adapter_or_town_dictionary_for_the_pilot(self):
+        with patch.object(guides, '_plain', side_effect=AssertionError), \
+                patch.object(guides, '_town_for_item', side_effect=AssertionError), \
+                patch.object(guides, '_event_dates', side_effect=AssertionError), \
+                patch.object(guides, '_TOWN_LOCATIVES', {}):
+            guide = self.build()
+            self.assertEqual(guide['event_sections'], ())
+            self.assertEqual(len(guides.guide_events(guide)), 57)
+            self.assertEqual(len(list(guide_evidence.reviewed_links(guide))), 4)
+            self.assertIn('id="vihti"', guides.render_guide(guide, site.page, True))
+
+    def test_permit_pending_programme_unknown_venue_and_alternatives(self):
+        schema = items(self.guide)
+        permit = schema['uv26-laitila-puhdistamo']
+        self.assertEqual(permit['@type'], 'Thing')
+        self.assertNotIn('startDate', permit)
+        self.assertIn('käyttölupa', permit['description'])
+        self.assertEqual(schema['uv26-raahe-harkatori']['startDate'], '2026-12-31')
+        self.assertEqual(self.by_id['uv26-raahe-harkatori']['sessions'], [])
+        rova = schema['uv26-rovaniemi-kaupunki']
+        self.assertNotIn('name', rova['location'])
+        self.assertEqual(rova['location']['address']['addressLocality'], 'Rovaniemi')
+        self.assertEqual(rova['startDate'], '2026-12-31T23:59+02:00')
+        self.assertEqual(self.by_id['uv26-raisio-hahdenniemi']['status'], 'fireworks-unannounced')
+        self.assertEqual(self.by_id['uv26-joensuu-keskusta']['status'], 'no-fireworks')
+        self.assertEqual(schema['uv26-kolari-yllas']['startDate'], '2027-01-01')
+        self.assertIn('noin', schema['uv26-kolari-yllas']['description'])
+
+    def test_midnight_and_multiple_sessions_do_not_become_a_continuous_range(self):
+        schema = items(self.guide)
+        for key, times in (('uv26-tornio-victoriantori', ['2027-01-01T00:00', '2027-01-01T01:00']),
+                           ('uv26-lappeenranta-satamatori', ['2026-12-31T20:00', '2027-01-01T00:00']),
+                           ('uv26-vihti-kirkonkyla', ['2026-12-31T23:30', '2027-01-01T00:00'])):
+            self.assertEqual([s['startDate'] for s in schema[key]['subEvent']], [t + '+02:00' for t in times])
+            self.assertNotIn('endDate', schema[key])
+        self.assertEqual(schema['uv26-vihti-nummela']['startDate'], '2026-12-31T19:00+02:00')
+        self.assertEqual(schema['uv26-loppi-layliainen']['endDate'], '2027-01-01T00:00+02:00')
+        self.assertEqual(schema['uv26-joensuu-keskusta']['subEvent'][0]['endDate'], '2027-01-01T01:00+02:00')
+        self.assertEqual(len(schema['uv26-vaasa-kaupungintalo']['subEvent']), 8)
+        self.assertEqual(schema['uv26-naantali-kylpyla']['startDate'], '2027-01-01T00:00+02:00')
+
+    def test_helsinki_discovery_cutoffs_keep_the_dated_archive_intact(self):
+        for when, places in [('2026-12-31T22:00Z', ('Helsinki', 'Joensuu', 'Tornio')),
+                             ('2026-12-31T22:15Z', ('Joensuu', 'Tornio')),
+                             ('2026-12-31T22:59:59Z', ('Joensuu', 'Tornio'))]:
+            current = entry(self.guide, datetime.fromisoformat(when))
+            self.assertTrue(current.current)
+            self.assertEqual(current.places, places)
+        for when in ('2026-12-06T21:59Z', '2026-12-31T23:00Z', '2027-01-02T00:00Z'):
+            archive = entry(self.guide, datetime.fromisoformat(when))
+            self.assertFalse(archive.current)
+            self.assertEqual(len(archive.places), 52)
+            self.assertEqual(archive.updated, '2026-12-07')
+
+    def test_recheck_is_not_an_edit_or_an_rss_item(self):
+        self.assertTrue(all(row['checked_at'] is None and row['revised_at'] is None
+                            for row in self.rows.values()))
+        self.assertFalse(feed(self.guide))
+        self.rows['uv26-vaasa-kaupungintalo']['checked_at'] = '2026-12-16T08:30:00+02:00'
+        self.assertEqual(self.build(), self.guide)
+        self.rows['uv26-vaasa-kaupungintalo']['revised_at'] = '2026-12-16T08:30:00+02:00'
+        with self.assertRaisesRegex(ValueError, 'artificial revision'):
+            self.build()
+
+    def test_a_review_cannot_distribute_a_future_change(self):
+        row = self.rows['uv26-tampere-ratina']
+        row['sessions'][0]['start'] = '2026-12-31T21:45+02:00'
+        approve(row)
+        row['revised_at'] = '2026-12-14T12:01+02:00'
+        row['permission_evidence']['review_sha256'] = new_year.review_digest(row)
+        with self.assertRaisesRegex(ValueError, 'Future factual revision'):
+            self.build()
+
+    def test_primary_link_must_be_an_independent_source(self):
+        self.data['source'] = 'https://yle.fi/a/1234'
+        with self.assertRaisesRegex(ValueError, 'independent primary'):
+            self.build()
+
+    def test_one_reviewed_data_edit_reaches_copy_index_schema_and_real_guide_download(self):
+        row = self.rows['uv26-tampere-ratina']
+        row['sessions'][0]['start'] = '2026-12-31T21:45+02:00'
+        approve(row)
+        guide = self.build()
+        self.assertEqual(entry(guide).updated, '2026-12-14')  # Finnish date of the UTC revision
+        self.assertIn('klo 21.45', guide['answer'])
+        self.assertIn('Tampere Ratina klo 21.45', guide['description'])
+        self.assertEqual(items(guide)[row['id']]['startDate'], row['sessions'][0]['start'])
+        item, = feed(guide)
+        self.assertEqual(item.findtext('link'), guides.ORIGIN + PATH + '#tampere')
+        self.assertIn('Klo 21.45 ilotulitus', item.findtext('description'))
+        self.assertIn(row['sources'][0]['url'], item.findtext('description'))
+        self.assertEqual(item.findtext('{http://purl.org/dc/terms/}modified'), row['revised_at'])
+        self.assertIsNone(item.find('pubDate'))
+        row['checked_at'] = '2026-12-17T10:00+02:00'
+        self.assertEqual(self.build(), guide)
+        store = Mock()
+        store.articles.return_value = []
+        with tempfile.TemporaryDirectory() as tmp, patch.object(guides, 'guides', return_value=(guide,)), \
+                patch.object(site, 'ClockDateTime', wraps=datetime) as clock:
+            clock.now.return_value = NOW
+            root = Path(tmp)
+            site.render_site(store, root, public=True)
+            page = (root / PATH.strip('/') / 'index.html').read_text()
+            self.assertIn('href="' + FEED + '"', page)
+            self.assertIn('<td>Klo 21.45 ilotulitus</td>', page)
+            self.assertIn('ilotulitus klo 21.45, maksuton', page)
+            self.assertIn('<time datetime="2026-12-14">14.12.2026</time>', page)
+            self.assertIn('"dateModified": "2026-12-14"', page)
+            self.assertEqual((root / FEED.lstrip('/')).read_text(), guide['downloads'][new_year.FEED])
+            self.assertNotIn(PATH, (root / 'rss.xml').read_text())
+            index = json.loads((root / 'assets/search-index.json').read_text())
+            self.assertEqual(next(row for row in index if row['path'] == PATH),
+                             json.loads(json.dumps(entry(guide).search_row())))
+        self.assertNotIn(FEED, guides.render_guide(guide, site.page, False))
+        row['revised_at'] = row['checked_at']
+        with self.assertRaisesRegex(ValueError, 'Missing factual review'):
+            self.build()
+
+    def test_reviewed_cancellation_survives_as_an_attributed_correction(self):
+        row = self.rows['uv26-tampere-ratina']
+        row['status'] = 'cancelled'
+        approve(row)
+        guide = self.build()
+        self.assertNotIn('Tampere', entry(guide).places)
+        self.assertNotIn('Tampereen ilotulitus on', guide['answer'])
+        self.assertEqual(items(guide)[row['id']]['eventStatus'], 'https://schema.org/EventCancelled')
+        self.assertIn('Peruttu.', feed(guide)[0].findtext('description'))
+        body = guides.render_guide(guide, site.page, True)
+        self.assertIn('<td>Peruttu. ', body)
+        self.assertIn('id="tampere"', body)
+        self.assertIn('href="' + row['sources'][0]['url'] + '"', body)
+
+    def test_held_new_rows_and_new_town_require_no_python_town_mapping(self):
+        row = deepcopy(self.rows['uv26-tampere-ratina'])
+        row.update(id='uv26-koekyla-tori', town='Koekylä', locative='Koekylässä', venue='Tori',
+                   issuer='Koekylä', sources=[{'url': 'https://example.invalid/fixture', 'credit': 'A & B'}],
+                   status='held', permission_evidence=None, detail='– Koe <testi> klo ${s1}.')
+        self.data['events'].insert(0, row)
+        self.assertEqual(self.build(), self.guide)
+        row['status'] = 'announced'
+        self.assertEqual(self.build(), self.guide)
+        approve(row)
+        guide = self.build()
+        self.assertIn('Koekylä', entry(guide).places)
+        self.assertEqual(len(guide['events']), 58)
+        self.assertEqual(guide['events'][1]['id'], self.events[0]['id'])
+        page = guides.render_guide(guide, site.page, True)
+        self.assertIn('id="koekyla"', page)
+        self.assertIn('Koekylässä', page)
+        self.assertIn('Koe &lt;testi&gt;', page)
+        self.assertIn('A &amp; B', page)
+        self.assertNotIn('<testi>', page)
+
+    def test_legacy_evidence_cannot_cover_new_or_reworded_claims(self):
+        row = self.rows['uv26-iisalmi-kirkkoaukio']
+        row['detail'] += ' Muutettu väite.'
+        with self.assertRaisesRegex(ValueError, 'Missing factual review'):
+            self.build()
+        approve(row)
+        with self.assertRaisesRegex(ValueError, 'unreviewed guide evidence'):
+            self.build()
+        row['sources'].pop()
+        approve(row)
+        with self.assertRaisesRegex(ValueError, 'unreviewed guide evidence'):
+            self.build()
+
+    def test_invalid_times_evidence_and_sources_fail_closed(self):
+        for updates in [
+                {'start': '2026-12-31T20:00'}, {'start': '2026-12-31T20:00+03:00'},
+                {'start': '2026-12-30T20:00+02:00'}, {'start': '2027-01-01T00:10+02:00'},
+                {'end': '2026-12-31T20:00+02:00'}, {'end': '2026-12-31T19:59+02:00'}]:
+            with self.subTest(updates=updates), self.assertRaises(ValueError):
+                row = self.rows['uv26-kaarina-keskusta']
+                row['sessions'] = [{'label': 'Koe', 'start': '2026-12-31T20:00+02:00',
+                                    'end': '2026-12-31T20:10+02:00', **updates}]
+                approve(row)
+                self.build()
+        self.data = deepcopy(self.original)
+        row = self.data['events'][0]
+        for url in ('http://example.invalid/', 'https://stt.fi/uutinen', 'https://www.yle.fi/a/123'):
+            with self.subTest(url=url), self.assertRaises(ValueError):
+                row['sources'][0]['url'] = url
+                approve(row)
+                self.build()
+        self.data = deepcopy(self.original)
+        row = self.data['events'][0]
+        row['issuer'] = 'STT'
+        approve(row)
+        with self.assertRaises(ValueError):
+            self.build()
+
+    def test_missing_duplicate_ids_stolen_review_and_anchor_collisions_are_rejected(self):
+        for kind in ('removed', 'duplicate', 'borrowed', 'collision', 'unchecked', 'undated'):
+            self.data = deepcopy(self.original)
+            row = self.data['events'][0]
+            if kind == 'removed':
+                self.data['events'].pop()
+            elif kind == 'duplicate':
+                self.data['events'].append(row)
+            elif kind == 'borrowed':
+                self.data['events'].append(dict(row, id='uv26-fake'))
+            elif kind == 'collision':
+                row['town'] = 'Éspoo'
+                approve(row)
+            else:
+                row['detail'] += ' Muutos.'
+                approve(row)
+                row['checked_at' if kind == 'unchecked' else 'revised_at'] = None
+            with self.subTest(kind=kind), self.assertRaises(ValueError):
+                self.build()

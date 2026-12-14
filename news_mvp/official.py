@@ -336,7 +336,12 @@ def discover(config, now=None, excluded=(), errors=None, provider_only=None):
                 except (ValueError, TypeError):
                     continue
                 if url not in excluded and 0 <= age <= 48*3600 and re.fullmatch(spec['article_pattern'], url):
-                    rows.append({'family': 'finnish-official', 'provider': provider, 'url': url})
+                    # Feed titles can reject or prioritise a fetch. They never enter
+                    # the article packet, which is reconstructed from captured bytes.
+                    row = {'family': 'finnish-official', 'provider': provider, 'url': url}
+                    if item.findtext('title'):
+                        row['_headline'] = item.findtext('title')[:400]
+                    rows.append(row)
         elif provider == 'kuntaliitto':
             rows = kuntaliitto_candidates(raw, spec, now, excluded)
         else:
@@ -447,28 +452,10 @@ def collect(recipe, state_dir, now=None, search=None, *, primary_data=_AUTO_PRIM
         if provider != 'stat': raise ValueError('Wrong primary-data provider')
         primary_binding, source['text'] = binding_and_text(primary_data, source, raw, rights, now)
     sources = [source]
-    # Corroboration. The originating official release is source A; independent coverage of the
-    # same story becomes B, C... so the writer can synthesise instead of restating one
-    # publisher. This is strictly best-effort: any failure leaves the single-source packet,
-    # which is the previous behaviour and always safe. `search` is injected by the caller so
-    # the pipeline stays testable and no backend is hardcoded here.
-    related_count = 0
-    if search is not None:
-        try:
-            from .related import find_related
-            found = find_related(source['title'], url, search,
-                                 exclude_titles={source['title']})
-            for item in found:
-                if len(sources) >= 8:  # validate_packet's hard cap
-                    break
-                sources.append(item)
-            related_count = len(sources) - 1
-        except Exception:
-            related_count = 0
     packet = {'story_key': 'url:'+url, 'fixture': False,
               'publication_basis': {'policy': 'official-text-v1', 'policy_sha256': digest(policy()),
                   'provider': provider, 'source_sha256': hashlib.sha256(raw).hexdigest(), 'source_fields_sha256': digest(source),
-                  'related_sources': related_count},
+                  'related_sources': 0},
               'sources': sources, 'image': None,
               # Explains the ABSENCE of a source image at collection time. The controller may
               # later attach a generated illustration, which replaces this note (see
@@ -482,12 +469,27 @@ def collect(recipe, state_dir, now=None, search=None, *, primary_data=_AUTO_PRIM
                   if provider == 'epressi' else 'text reuse permission; not news or image evidence'),
                   'url': spec['rights_url'], 'retrieved_at': now.isoformat(), 'text': permission,
                   'sha256': hashlib.sha256(rights).hexdigest()}]}
-    if related_count:
-        from .source_policy import decision_digest
-        packet['publication_basis'].update(secondary_sha256=digest(sources[1:]),
-                                           source_policy_sha256=decision_digest())
     if primary_binding is not None:
         packet['publication_basis']['primary_data'] = primary_binding
+    # In the scheduled pool an optional web query is only useful for a
+    # qualifying primary. Feed metadata cannot qualify one. Other collector
+    # callers keep their original, independently injected search contract.
+    if search is not None and '_excluded_events' in recipe:
+        from .consequence import assess
+        if not assess(packet, now, recipe['_excluded_events']).eligible:
+            search = None
+    if search is not None:
+        from .related import find_related
+        from .source_policy import decision_digest
+        try:
+            found = find_related(source['title'], url, search, exclude_titles={source['title']})
+        except Exception:
+            found = []
+        if found:
+            sources.extend(found[:7])
+            packet['publication_basis'].update(related_sources=len(sources) - 1,
+                                               secondary_sha256=digest(sources[1:]),
+                                               source_policy_sha256=decision_digest())
     validate_packet(packet, now, 48)
     directory = Path(state_dir)/'intake'/digest(packet)
     directory.mkdir(parents=True, exist_ok=True)

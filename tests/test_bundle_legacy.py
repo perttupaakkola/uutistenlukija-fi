@@ -276,7 +276,9 @@ class BundleLegacyRedirects(unittest.TestCase):
             self.assertFalse((self.state/'release.json').exists())
         # The same bundle without a colliding mapping publishes normally.
         site,receipt=self.bundle()
-        self.assertTrue((site/'sivu/2/index.html').is_file())
+        self.assertTrue((site/'tuoreimmat/sivu/2/index.html').is_file())
+        self.assertFalse((site/'sivu/2/index.html').exists())
+        self.assertIn('/sivu/2/ /tuoreimmat/sivu/2/ 301',self.lines())
         self.assertTrue((site/'tietosuoja/index.html').is_file())
         self.assertTrue((site/'ai-kuvat/index.html').is_file())
         self.assertTrue((site/article/'index.html').is_file())

@@ -198,12 +198,12 @@ def check_deployment(live, binding, job_id):
         raise ValueError('Deployment text-only decision mismatch')
 
 
-def check_html(html, packet, draft, canonical):
+def check_html(html, packet, draft, canonical, *, correction_route=None):
     """The same visible, cited story and image-free metadata at build and readback."""
     from . import site, seo
     from .release_contract import (_amendment_fragment, _amendment_nodes, _amendment_one,
                                    _only_branding_images)
-    route = '/' + article_file(packet, draft).removesuffix('index.html')
+    route = correction_route or '/' + article_file(packet, draft).removesuffix('index.html')
     url = seo.SITE + route
     if (canonical is not None and canonical != url) or len(html) > 2_000_000:
         raise ValueError('Text-only canonical or article size mismatch')
@@ -249,7 +249,7 @@ def check_html(html, packet, draft, canonical):
     evidence = match('div', 'article-evidence',
                      '<div class="article-evidence"><section class="sources"><h2>Lähteet</h2>'
                      f'<p class="source-count">{count}</p><ol>' + site.source_list_html(sources) +
-                     '</ol></section>' + site.reuse_rights_html(sources) +
+                     '</ol></section>' + site.reuse_rights_html(sources, correction=bool(correction_route)) +
                      site.article_correction_html() + ' ' + site.article_report_html() + '</div>')
     after = _amendment_one(children, 'div', 'article-afterword')
     if (title not in story[2] or lead not in story[2] or grid not in story[2]

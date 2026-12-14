@@ -13,7 +13,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 from cutover.check_release import check
-from . import index_policy, junavahti_release, text_only
+from . import archives, index_policy, junavahti_release, release_state, source_amendment, text_only
 from .authorization import authorize
 from .diagnostics import safe_error
 from .editorial import ROOT, digest, timestamp, validate_review, validate_packet
@@ -36,7 +36,7 @@ def cmd(*args):
 
 
 class DispatchRefused(RuntimeError):
-    """`gh workflow run` exited non-zero: GitHub did not accept the deploy dispatch."""
+    """The provider returned an explicit dispatch refusal."""
 
 
 DISPATCH_REFUSAL_LIMIT = 16  # ~4 h of 15-minute ticks
@@ -55,6 +55,10 @@ def dispatch_deploy():
         cmd('gh','workflow','run','deploy.yml','--repo',REPO,'--ref','main')
     except subprocess.CalledProcessError as error:
         detail=(error.stderr or error.output or '').strip()[-300:]
+        # An interrupted client can exit nonzero after GitHub has accepted
+        # the request. Only an explicit HTTP refusal takes the bounded retry.
+        if not release_state.explicit_refusal(error.returncode, detail):
+            raise RuntimeError('Deploy dispatch acknowledgement missing') from error
         raise DispatchRefused(f'gh workflow run exit {error.returncode}: {detail}') from error
 
 
@@ -669,7 +673,7 @@ def _sitemap_url_entry(url,lastmod=None,news=None):
     return '<url>'+body+'</url>'
 
 
-def _article_sitemap_entries(identifiers,title_by_id,article_mod,news_by_id):
+def _article_sitemap_entries(identifiers,title_by_id,article_mod,news_by_id,*,paths=None):
     """All ordinary article URLs, with news metadata on only the selected subset."""
     entries=[]
     for identifier in sorted(identifiers):
@@ -677,9 +681,9 @@ def _article_sitemap_entries(identifiers,title_by_id,article_mod,news_by_id):
         draft=title_by_id.get(identifier)
         if draft is not None and not isinstance(draft,(str,bytes,dict)):
             draft=None
-        path=article_path({'id':identifier,'draft':draft})
+        path=paths[identifier] if paths is not None else article_path({'id':identifier,'draft':draft})
         if not index_policy.indexable(path):
-            continue  # short article: served noindex, so not offered in the sitemap
+            continue  # reviewed exclusion: readable but not offered in the sitemap
         entries.append(_sitemap_url_entry('https://uutistenlukija.fi/'+path,
                                            article_mod.get(identifier),
                                            news_by_id.get(identifier)))
@@ -738,22 +742,37 @@ def _serves_public_content(source,files,pages):
     return any(path.startswith(source_path+'/') for path in files)
 
 
-def public_bundle(store,job,state,*,site_refresh=False):
-    ids={r[0] for r in store.db.execute("SELECT job_id FROM publications WHERE status='deployed'")}|{job['id']}
+def public_bundle(store,job,state,*,site_refresh=False,correction_version=None,prior_files=None):
+    index_policy.verify_policy()
+    if correction_version is None:
+        source_amendment.require_idle(store)
+    source_amendment.check_predecessors(store, [job])
+    versions = source_amendment.projections(store, state, correction_version)
+    current = versions.get(job['id'])
+    if correction_version is not None:
+        if (site_refresh or not current or digest(current) != correction_version or
+                current['view']['evidence']['job_sha256'] != digest(job)):
+            raise ValueError('Correction version does not own this predecessor')
+    elif current:
+        raise ValueError('Cannot release a superseded predecessor as a new article')
+    deployed_ids = {r[0] for r in store.db.execute("SELECT job_id FROM publications WHERE status='deployed'")}
+    ids = deployed_ids | {job['id']}
     from .backfill import release_records
     corrections = release_records(store,job['id'])
     if site_refresh and corrections:
         raise ValueError('Site refresh cannot own an archive correction')
+    if corrections and (current or any(r['job_id'] in versions for r in corrections)):
+        raise ValueError('Image backfill cannot own a source correction')
     ids.update(r['job_id'] for r in corrections)
     packet,draft=json.loads(job['packet']),json.loads(job['draft'])
-    binding=media(packet,draft,policy_gate=not site_refresh)
+    binding=media(packet,draft,policy_gate=not site_refresh and not current)
     if 'publication_variant' in draft:
         binding = text_only.reviewed_binding(binding, packet, draft, json.loads(job['review']))
         text_only.check_state(store, job, packet, draft, deployed=site_refresh)
         if not site_refresh:
             text_only.original_packet(packet, state)
     from .release_contract import AMENDMENT_RELEASE
-    amendment_mod = {}
+    amendment_mod = {key: record['review']['reviewed_at'] for key, record in versions.items()}
     # Reconstruct archived amendments too: an ordinary next release must not
     # silently drop their authenticated lastmod or exempt captured policy drift.
     amendment_rows = {row['id']: row for row in store.articles() if row['id'] in ids}
@@ -778,10 +797,13 @@ def public_bundle(store,job,state,*,site_refresh=False):
             _reconstruct(capture['packet'], capture['validation_draft'],
                          raw['packet'].encode(), raw['receipt'].encode(), state)
         amendment_mod[row['id']] = row_binding['amendment']['public_metadata']['dateModified']
-    if ('amendment' not in binding and packet.get('publication_basis') is not None
+    if (not current and 'amendment' not in binding and packet.get('publication_basis') is not None
             and (site_refresh or text_only.REVIEW_SHA not in binding)):
         verify_intake(packet,state,archive_image_only=bool(corrections))
     site=Path(state)/'live-site'  # Never reads or overlays the abandoned public-history tree.
+    if current:
+        site = Path(state) / 'source-corrections' / correction_version / 'site'
+        site.mkdir(parents=True, exist_ok=False)
     # The reviewed legacy demand inventory is loaded before anything is written: a missing
     # or malformed inventory fails the release closed rather than producing a bundle whose
     # redirects silently lost the reviewed mappings. Eligibility of each mapping is judged
@@ -792,13 +814,8 @@ def public_bundle(store,job,state,*,site_refresh=False):
     from .frontpage import load
     snapshot = load(state)
     render_site(store,site,state,public=True,include_ids=ids,
-                verify_policy_ids=set() if site_refresh else {job['id']},snapshot=snapshot)
-    privacy='''<article class="story"><h1>Tietosuoja ja evästeet</h1><p>Voit käyttää uutispalvelua sallimatta analytiikkaa. Luvallasi käytämme Google Analyticsia sivuston käytön mittaamiseen. Emme käytä mainonnan evästeitä.</p><p>Suostumus tallennetaan selaimeesi. Voit muuttaa valintaasi sivun Evästeasetukset-painikkeella. Analytiikan poistaminen käytöstä poistaa tämän sivuston Google Analytics -evästeet selaimesta.</p><p>Palvelun tuotantotapa kuvataan <a href="/tietoja/">Tietoa Uutistenlukijasta</a> -sivulla ja korjauskäytäntö <a href="/korjaukset/">Korjausperiaatteissa</a>.</p></article>'''
-    atomic_write(site/'tietosuoja/index.html',page('Tietosuoja ja evästeet',privacy,'/tietosuoja/',snapshot=snapshot))
-    # Preserve the route in historic provenance without promoting a terms page.
-    illustrations = '<article class="story"><h1>Kuvat</h1><p><a href="/lahteet/#kuvat">Kuvien lähteet</a></p></article>'
-    atomic_write(site/'ai-kuvat/index.html',page('Kuvat', illustrations, '/ai-kuvat/',
-                 head_meta='<meta name="robots" content="noindex">', snapshot=snapshot))
+                verify_policy_ids=set() if site_refresh else {job['id']},snapshot=snapshot,
+                **({'correction_version': correction_version} if current else {}))
     # A reused build directory must not re-publish the superseded generated
     # terms page. Remove only that known derived page after verifying its own
     # canonical identity; protected source/state/history is never touched.
@@ -831,8 +848,20 @@ def public_bundle(store,job,state,*,site_refresh=False):
              _sitemap_url_entry('https://uutistenlukija.fi'+CORRECTIONS_PATH),
              _sitemap_url_entry('https://uutistenlukija.fi'+SOURCES_PATH),
              _sitemap_url_entry('https://uutistenlukija.fi'+EARNINGS_METHOD_PATH)]
-    entries+=_article_sitemap_entries(ids,title_by_id,article_mod,news_by_id)
-    # Rendered archive pages are published pages too; the sitemap must list them.
+    # Use the exact rendered paths, including packet-only explainer prefixes.
+    # render_site validated every approval and its nonempty, draft-bound reasons.
+    article_paths = {identifier: article_path(row) for identifier, row in amendment_rows.items()}
+    article_urls = {'/' + path for path in article_paths.values()}
+    if article_paths.keys() != ids or len(article_urls) != len(ids):
+        raise ValueError('Incomplete or ambiguous news inventory')
+    index_policy.verify_deployed_paths(article_paths[identifier] for identifier in deployed_ids)
+    written = {identifier: path for identifier, path in article_paths.items()
+               if _published_page(site, path)}
+    if not deployed_ids <= written.keys():
+        raise ValueError('Previously deployed article lost its real canonical page')
+    eligible = ['/' + path for path in written.values()]
+    entries += _article_sitemap_entries(written, title_by_id, article_mod, news_by_id, paths=written)
+    # Inspect the home archives before removing any equivalent page.
     # Symlinked roots/directories/index files and nonnumeric or leading-zero names are not pages.
     archive_root=site/'sivu'
     archive_pages=[]
@@ -844,15 +873,20 @@ def public_bundle(store,job,state,*,site_refresh=False):
             index=child/'index.html'
             if index.is_symlink() or not index.is_file(): continue
             archive_pages.append(int(child.name))
-    # The public 404 body is a real page with usable exits, not a bare stub. It always
-    # names the newest listing, and names /sivu/2/ only when that archive page really
-    # exists in this bundle, judged by the same archive_pages validation the sitemap uses.
-    atomic_write(site/'404.html',missing_page('/sivu/2/' if 2 in archive_pages else '/'))
-    entries+=[_sitemap_url_entry('https://uutistenlukija.fi/sivu/'+str(n)+'/') for n in sorted(archive_pages)]
+    archive_redirects, distinct = archives.compare(site, archive_pages)
+    archive_exit = archive_redirects.get('/sivu/2/', '/sivu/2/' if 2 in archive_pages else '/')
+    entries += [_sitemap_url_entry('https://uutistenlukija.fi' + path) for path in distinct]
     # Category/latest/guides routes are sitemap entries only when the bundle really
     # contains a page whose canonical points back to that exact route. This keeps a
     # stale or tampered directory out without changing article/archive/legacy checks.
     listing_paths = [f'categories/{slug}/' for slug, _display in CATEGORY_PAGES]
+    technology = archives.listing(site, '/categories/teknologia/')
+    technology_populated = bool(technology.stories)
+    if technology_populated and not technology.inventory(1):
+        raise ValueError('Malformed technology inventory')
+    if not technology_populated:
+        listing_paths.remove('categories/teknologia/')
+    category_roots = list(listing_paths)
     listing_paths += [LATEST_PATH.lstrip('/'), OPPAAT_PATH.lstrip('/')]
     from .utility_guides import GUIDE_PATHS
     from .holiday_reference import PATH as HOLIDAY_REFERENCE_PATH
@@ -863,7 +897,7 @@ def public_bundle(store,job,state,*,site_refresh=False):
     # Category and latest archives use the same finite /sivu/N/ convention as the
     # homepage. Discover only real, canonical pages under renderer-owned roots;
     # numeric leftovers, links and mis-canonical files never enter the sitemap.
-    for root in [f'categories/{slug}/' for slug, _display in CATEGORY_PAGES] + [LATEST_PATH.lstrip('/')]:
+    for root in category_roots + [LATEST_PATH.lstrip('/')]:
         page_root = site/root/'sivu'
         if page_root.is_symlink() or not page_root.is_dir():
             continue
@@ -878,24 +912,20 @@ def public_bundle(store,job,state,*,site_refresh=False):
     entries += [_sitemap_url_entry('https://uutistenlukija.fi/'+path)
                 for path in listing_paths if _published_page(site, path)]
     atomic_write(site/'sitemap.xml','<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="'+NEWS_SITEMAP_NS+'">'+''.join(entries)+'</urlset>')
+    privacy='''<article class="story"><h1>Tietosuoja ja evästeet</h1><p>Voit käyttää uutispalvelua sallimatta analytiikkaa. Luvallasi käytämme Google Analyticsia sivuston käytön mittaamiseen. Emme käytä mainonnan evästeitä.</p><p>Suostumus tallennetaan selaimeesi. Voit muuttaa valintaasi sivun Evästeasetukset-painikkeella. Analytiikan poistaminen käytöstä poistaa tämän sivuston Google Analytics -evästeet selaimesta.</p><p>Palvelun tuotantotapa kuvataan <a href="/tietoja/">Tietoa Uutistenlukijasta</a> -sivulla ja korjauskäytäntö <a href="/korjaukset/">Korjausperiaatteissa</a>.</p></article>'''
+    atomic_write(site/'tietosuoja/index.html',page('Tietosuoja ja evästeet',privacy,'/tietosuoja/',snapshot=snapshot,
+                 technology_populated=technology_populated))
+    # Preserve the route in historic provenance without promoting a terms page.
+    illustrations = '<article class="story"><h1>Kuvat</h1><p><a href="/lahteet/#kuvat">Kuvien lähteet</a></p></article>'
+    atomic_write(site/'ai-kuvat/index.html',page('Kuvat', illustrations, '/ai-kuvat/',
+                 head_meta='<meta name="robots" content="noindex">', snapshot=snapshot,
+                 technology_populated=technology_populated))
+    atomic_write(site/'404.html',missing_page(archive_exit, technology_populated=technology_populated))
     atomic_write(site/'robots.txt','User-agent: *\nAllow: /\nSitemap: https://uutistenlukija.fi/sitemap.xml\n')
-    atomic_write(site/'llms.txt',_llms_txt(news_now))
+    atomic_write(site/'llms.txt',_llms_txt(news_now, technology_populated=technology_populated))
     from .calendar_feed import PATH as CALENDAR_PATH, ics as calendar_ics
     atomic_write(site/CALENDAR_PATH.lstrip('/'),calendar_ics(news_now))
     # --- Redirects: reviewed legacy mappings plus same-article hash aliases -----
-    # Eligibility is what THIS render actually wrote: the current job plus deployed ids
-    # render_site selected, each confirmed as a real, non-symlink index.html inside the
-    # real bundle root whose single canonical is exactly its own path. A deployed id this
-    # render did not write, or whose page is missing, linked or mis-canonical, is not a
-    # working 301 target and must never get a rule.
-    written=[]
-    for candidate in store.articles():
-        if candidate['id'] not in ids:
-            continue
-        path=article_path(candidate)
-        if _published_page(site,path):
-            written.append((candidate['id'],path))
-    eligible=['/'+path for _,path in written]
     # Reviewed legacy demand is data-driven and fail-closed: a malformed inventory, or a
     # mapping that is not a reviewed equivalence onto a page this bundle serves, fails the
     # release. An invalid mapping is never dropped so that a release can proceed without it.
@@ -916,14 +946,22 @@ def public_bundle(store,job,state,*,site_refresh=False):
     # resolving to its new one - but the union below still refuses duplicates, chains and
     # loops, and no rule may ever target the homepage or a wildcard.
     aliases=[]
-    for identifier,path in written:
+    for identifier,path in written.items():
         if not slugs.is_legacy_hash_path(identifier):
             continue
         source='/uutiset/'+identifier+'/'
         if source=='/'+path:
             continue  # a self-alias is not a redirect
         aliases.append((source,'/'+path))
-    lines=legacy_redirect_lines(mappings,eligible,aliases)
+    lines=archives.redirect_lines(legacy_redirect_lines(mappings,eligible,aliases), archive_redirects)
+    index_policy.quarantine_old_renders(site, (
+        (row['id'], '/' + article_path(row)) for row in store.articles() if row['id'] not in ids
+    ))
+    if current:
+        index_policy.preserve_reviewed_holds(Path(state)/'live-site', site, prior_files, article_urls)
+    index_policy.check_article_files(site, article_urls, aliases)
+    archives.consolidate(site, archive_redirects, distinct)
+    archives.verify_access(site, distinct, article_urls)
     if lines:
         atomic_write(site/'_redirects','\n'.join(lines)+'\n')
     else:
@@ -932,15 +970,25 @@ def public_bundle(store,job,state,*,site_refresh=False):
         stale=site/'_redirects'
         if stale.is_symlink() or stale.exists():
             stale.unlink()
+    # A linked or ambiguous page is never eligible for an alias or the sitemap.
+    # Check every deployed exclusion even if it is ineligible for a hash alias.
+    index_policy.check_bundle(site, set(eligible) | (article_urls & index_policy.NOINDEX_PATHS),
+                              archive_redirects, technology_populated)
     files = {str(p.relative_to(site)): hashlib.sha256(p.read_bytes()).hexdigest()
              for p in sorted(site.rglob('*')) if p.is_file()}
-    receipt = bundle_receipt(job, binding, files, cmd('git','rev-parse','HEAD'),
-                             site_refresh=site_refresh, corrections=corrections)
+    source_commit = cmd('git','rev-parse','HEAD')
+    if current:
+        receipt = source_amendment.release_receipt(versions, job['id'], files, source_commit)
+    else:
+        receipt = bundle_receipt(job, binding, files, source_commit,
+                                 site_refresh=site_refresh, corrections=corrections)
+        if versions:
+            receipt['source_corrections'] = versions
     train_files = junavahti_release.receipt_files(receipt['files'])
     if junavahti_release.product_digest(train_files) != junavahti_release.snapshot_digest(state):
         raise ValueError('Junavahti exports differ from the selected snapshot')
     check(site,receipt)
-    atomic_write(Path(state)/'release.json',json.dumps(receipt,ensure_ascii=False,indent=2)+'\n')
+    atomic_write(site.parent/'release.json',json.dumps(receipt,ensure_ascii=False,indent=2)+'\n')
     return site,receipt
 
 
@@ -1363,14 +1411,16 @@ def matching_runs(commit):
                           '--limit',str(RUN_LOOKUP_RECENT),'--json',fields+',event'))
     merged={r['databaseId']:{k:r[k] for k in r if k!='event'} for r in recent
             if r.get('headSha')==commit and r.get('event')=='workflow_dispatch'}
-    merged.update({r['databaseId']:r for r in filtered if r.get('headSha') in (None,commit)})
+    merged.update({r['databaseId']:r for r in filtered if r.get('headSha')==commit})
     return sorted(merged.values(),key=lambda r:r['databaseId'],reverse=True)
 
 
 def _site_refresh_anchor(store):
+    skip = ("AND NOT EXISTS (SELECT 1 FROM source_corrections c WHERE c.job_id=p.job_id "
+            "AND c.status='deployed') " if source_amendment.exists(store) else "")
     row = store.db.execute(
         "SELECT p.* FROM publications p JOIN jobs j ON j.id=p.job_id "
-        "WHERE p.status='deployed' ORDER BY j.created_at DESC,j.id DESC LIMIT 1"
+        "WHERE p.status='deployed' " + skip + "ORDER BY j.created_at DESC,j.id DESC LIMIT 1"
     ).fetchone()
     if row is None:
         raise ValueError('Site refresh requires an already-deployed article')
@@ -1430,7 +1480,7 @@ def site_refresh_ref_failure(store, row, error, created_now):
         except Exception:
             moved = None
         if moved is False:
-            with store.db:
+            with release_state.record(store.db, row):
                 store.db.execute(
                     "UPDATE site_refreshes SET remote_commit=NULL,status='preparing',error=? "
                     "WHERE id=? AND remote_commit=?",
@@ -1441,13 +1491,13 @@ def site_refresh_ref_failure(store, row, error, created_now):
                     'reason':'Commit objects missing on GitHub; rebuilding commit'}
     count = ref_update_retry_count(row.get('error'), error)
     if count is None:
-        with store.db:
+        with release_state.record(store.db, row):
             store.db.execute("UPDATE site_refreshes SET status='unknown',error=? WHERE id=?",
                              (safe_error(error), row['id']))
         return None
     orphan = _ORPHAN.search(row.get('error') or '')
     carried = f'OrphanCommit {orphan.group(1)}: ' if orphan else ''
-    with store.db:
+    with release_state.record(store.db, row):
         store.db.execute("UPDATE site_refreshes SET status='prepared',error=? WHERE id=?",
                          (f'RefUpdateRetry {count}: '+carried+safe_error(error), row['id']))
     return {'status':'ref_update_retry','site_refresh_id':row['id'],
@@ -1475,6 +1525,7 @@ def site_refresh(config, config_path):
     guard(config_path)
     site = receipt = None
     with database(state) as store:
+        source_amendment.require_idle(store)
         ensure_table(store)
         ensure_site_refresh_table(store)
         unresolved = store.db.execute(
@@ -1503,7 +1554,7 @@ def site_refresh(config, config_path):
             # first'. Nothing external happened for a row without a remote commit (the
             # ref update and dispatch only follow a recorded commit), so a newer source
             # supersedes it and the new refresh ships both changes.
-            with store.db:
+            with release_state.record(store.db, dict(active[0])):
                 store.db.execute(
                     "UPDATE site_refreshes SET status='failed',error='SupersededBeforeRemoteCommit' WHERE id=?",
                     (active[0]['id'],))
@@ -1526,7 +1577,7 @@ def site_refresh(config, config_path):
                         'anchor_job_id':row['anchor_job_id'],
                         'remote_commit':row['remote_commit'],'run_id':row['run_id']}
             site, receipt = _refresh_bundle(store, job, publication, state, source_commit, refresh_id)
-            with store.db:
+            with release_state.record(store.db, {'id': refresh_id}):
                 store.db.execute(
                     "INSERT INTO site_refreshes VALUES(?,?,?,NULL,NULL,'preparing',NULL,?,?)",
                     (refresh_id,source_commit,job['id'],datetime.now(timezone.utc).isoformat(),
@@ -1568,7 +1619,7 @@ def site_refresh(config, config_path):
                 created_now = True
                 remote_commit = make_commit(site, receipt, distrust_checkpoints=bool(
                     _ORPHAN.search(row.get('error') or '')))
-                with store.db:
+                with release_state.record(store.db, row):
                     store.db.execute(
                         "UPDATE site_refreshes SET remote_commit=?,status='prepared',error=NULL WHERE id=?",
                         (remote_commit,row['id']))
@@ -1577,7 +1628,7 @@ def site_refresh(config, config_path):
             guard(config_path)
             current = api('git/ref/heads/main')['object']['sha']
             if current != row['remote_commit']:
-                if row['status'] == 'unknown':
+                if row['status'] in ('dispatching', 'dispatched', 'unknown'):
                     return {'status':'site_refresh_blocked','site_refresh_id':row['id'],
                             'reason':'Remote ref update outcome is unresolved',
                             'remote_commit':row['remote_commit']}
@@ -1590,16 +1641,16 @@ def site_refresh(config, config_path):
                         return handled
                     raise
 
-            all_runs = matching_runs(row['remote_commit'])
+            all_runs = release_state.observe(store.db, row, matching_runs(row['remote_commit']))
             runs, startup, failed_id = startup_failure_redispatch(all_runs, row.get('error'), row['status'])
             if startup == 'exhausted':
-                with store.db:
+                with release_state.record(store.db, row):
                     store.db.execute(
                         "UPDATE site_refreshes SET status='failed',error='ConfirmedCompletedRunFailure' WHERE id=?",
                         (row['id'],))
                 raise ValueError('Site refresh deployment failed; no automatic redispatch')
             if startup == 'redispatch':
-                with store.db:
+                with release_state.record(store.db, row):
                     store.db.execute("UPDATE site_refreshes SET status='prepared',run_id=?,error=? WHERE id=?",
                                      (failed_id, f'StartupFailure: run {failed_id} never started; redispatching', row['id']))
                 row['status'] = 'prepared'
@@ -1616,28 +1667,24 @@ def site_refresh(config, config_path):
                     if lost is None:
                         return {'status':'awaiting_dispatch_visibility','site_refresh_id':row['id'],
                                 'remote_commit':row['remote_commit']}
-                    row['status'] = 'prepared'
                 else:
                     previous = _DISPATCHED.match(row.get('error') or '')
                     lost = int(previous.group(2)) if previous else 0
                 guard(config_path)
                 cmd('gh','workflow','enable',WORKFLOW,'--repo',REPO)
-                with store.db:
-                    store.db.execute("UPDATE site_refreshes SET status='dispatching' WHERE id=?",
-                                     (row['id'],))
                 external_started = True
                 try:
-                    dispatch_deploy()
+                    release_state.dispatch(store.db, row, dispatch_deploy, answered=failed_id, lost_retry=lost)
                 except DispatchRefused as refused:
                     count = refused_dispatch_count(row.get('error'))
                     if count is None:
                         raise
-                    with store.db:
+                    with release_state.record(store.db, row):
                         store.db.execute("UPDATE site_refreshes SET status='prepared',error=? WHERE id=?",
                                          (f'DispatchRefused {count}: '+safe_error(refused),row['id']))
                     return {'status':'dispatch_retry','site_refresh_id':row['id'],
                             'remote_commit':row['remote_commit'],'reason':safe_error(refused)}
-                with store.db:
+                with release_state.record(store.db, row):
                     store.db.execute("UPDATE site_refreshes SET status='dispatched',error=? WHERE id=?",
                                      (dispatched_marker(lost, failed_id),row['id']))
                 return {'status':'dispatched','site_refresh_id':row['id'],
@@ -1646,9 +1693,10 @@ def site_refresh(config, config_path):
             run = runs[0]
             if run.get('headSha') not in (None, row['remote_commit']):
                 raise ValueError('Site refresh deploy run commit mismatch')
-            with store.db:
-                store.db.execute("UPDATE site_refreshes SET run_id=?,status='dispatched' WHERE id=?",
-                                 (run['databaseId'],row['id']))
+            if row['run_id'] != run['databaseId'] or row['status'] != 'dispatched':
+                with release_state.record(store.db, row):
+                    store.db.execute("UPDATE site_refreshes SET run_id=?,status='dispatched' WHERE id=?",
+                                     (run['databaseId'],row['id']))
             if run['status'] != 'completed':
                 try:
                     cmd('gh','run','watch',str(run['databaseId']),'--repo',REPO,'--exit-status')
@@ -1662,7 +1710,7 @@ def site_refresh(config, config_path):
                     return {'status':'deploying','site_refresh_id':row['id'],
                             'run_id':run['databaseId'],'remote_commit':row['remote_commit']}
             if run['conclusion'] != 'success':
-                with store.db:
+                with release_state.record(store.db, row):
                     store.db.execute(
                         "UPDATE site_refreshes SET status='failed',error='ConfirmedCompletedRunFailure' WHERE id=?",
                         (row['id'],))
@@ -1682,6 +1730,7 @@ def site_refresh(config, config_path):
                         'style_sha256':row['style_sha256']}
             if any(live.get(key) != value for key,value in expected.items()):
                 raise ValueError('Site refresh deployment artifact binding mismatch')
+            source_amendment.check_history(store, state, live)
             check_deployment_amendment(live,binding)
             text_only.check_deployment(live, binding, job['id'])
             if text_only.REVIEW_SHA in binding:
@@ -1696,7 +1745,7 @@ def site_refresh(config, config_path):
             live.update(live_home_sha256=hashlib.sha256(home).hexdigest(),
                         live_style_sha256=hashlib.sha256(style).hexdigest())
             atomic_write(receipt_dir/'live-readback.json',json.dumps(live,indent=2)+'\n')
-            with store.db:
+            with release_state.record(store.db, row):
                 store.db.execute("UPDATE site_refreshes SET status='deployed',error=NULL WHERE id=?",
                                  (row['id'],))
                 junavahti_release.confirm(state, live)
@@ -1716,7 +1765,7 @@ def site_refresh(config, config_path):
                 outcome = 'unknown' if external_started or saved['remote_commit'] else 'failed'
             if isinstance(error,UncommittedPreparationError) and not saved['remote_commit']:
                 outcome = 'preparing'
-            with store.db:
+            with release_state.record(store.db, row):
                 store.db.execute('UPDATE site_refreshes SET status=?,error=? WHERE id=?',
                                  (outcome,safe_error(error),row['id']))
             raise
@@ -1739,6 +1788,7 @@ def _require_text_only_config(config_path, state):
 
 def publish(store,job,state,config_path):
     ensure_table(store);guard(config_path)
+    source_amendment.require_idle(store)
     if unresolved_site_refreshes(store):
         return {'status':'publication_blocked',
                 'reason':'An unresolved site refresh requires operator reconciliation'}
@@ -1804,14 +1854,15 @@ def publish(store,job,state,config_path):
     try:
         if not row['remote_commit']:
             check_deadline('bundle preparation')
-            with store.db:store.db.execute('UPDATE publications SET attempts=attempts+1 WHERE job_id=?',(job['id'],))
+            with release_state.record(store.db, row):store.db.execute('UPDATE publications SET attempts=attempts+1 WHERE job_id=?',(job['id'],))
             site,receipt=public_bundle(store,job,state);guard(config_path)
             guard_text_dispatch()
             external_started=True
             # A rebuild after a commit GitHub could not fast-forward to re-uploads
             # every blob not reachable from main instead of trusting checkpoints.
             row['remote_commit']=make_commit(site,receipt,distrust_checkpoints=bool(_ORPHAN.search(row.get('error') or '')))
-            with store.db:store.db.execute('UPDATE publications SET remote_commit=?,status=? WHERE job_id=?',(row['remote_commit'],'prepared',job['id']))
+            with release_state.record(store.db, row):store.db.execute('UPDATE publications SET remote_commit=?,status=? WHERE job_id=?',(row['remote_commit'],'prepared',job['id']))
+            row['status']='prepared'
         guard(config_path)
         if row['status'] in ('preparing','prepared'):
             guard_text_dispatch()
@@ -1844,7 +1895,7 @@ def publish(store,job,state,config_path):
                 rebuilds=orphan_rebuild_count(row.get('error'))
                 if not external_started and rebuilds is not None and ((previous and int(previous.group(1))>=2)
                                              or commit_objects_missing(row['remote_commit'])):
-                    with store.db:store.db.execute(
+                    with release_state.record(store.db, row):store.db.execute(
                         "UPDATE publications SET remote_commit=NULL,status='preparing',error=? WHERE job_id=? AND remote_commit=?",
                         (f'OrphanCommit {rebuilds}: GitHub cannot fast-forward to {row["remote_commit"][:12]} (lost objects); rebuilding',job['id'],row['remote_commit']))
                     return {'status':'preparation_continues','job_id':job['id'],'reason':'Commit tree missing on GitHub; rebuilding commit'}
@@ -1853,15 +1904,16 @@ def publish(store,job,state,config_path):
                 # Carry the rebuild count forward so rebuilds stay bounded.
                 orphan=_ORPHAN.search(row.get('error') or '')
                 carried=f'OrphanCommit {orphan.group(1)}: ' if orphan else ''
-                with store.db:store.db.execute("UPDATE publications SET status='prepared',error=? WHERE job_id=?",
+                with release_state.record(store.db, row):store.db.execute("UPDATE publications SET status='prepared',error=? WHERE job_id=?",
                                                (f'RefUpdateRetry {count}: '+carried+safe_error(error),job['id']))
                 return {'status':'ref_update_retry','job_id':job['id'],'remote_commit':row['remote_commit'],'reason':safe_error(error)}
-        runs,startup,failed_id=startup_failure_redispatch(matching_runs(row['remote_commit']),row.get('error'),row['status'])
+        all_runs = release_state.observe(store.db, row, matching_runs(row['remote_commit']))
+        runs,startup,failed_id=startup_failure_redispatch(all_runs,row.get('error'),row['status'])
         if startup=='exhausted':
-            with store.db:store.db.execute("UPDATE publications SET status='failed',error='ConfirmedCompletedRunFailure' WHERE job_id=?",(job['id'],))
+            with release_state.record(store.db, row):store.db.execute("UPDATE publications SET status='failed',error='ConfirmedCompletedRunFailure' WHERE job_id=?",(job['id'],))
             raise ValueError('Public deployment failed; no automatic redispatch')
         if startup=='redispatch':
-            with store.db:store.db.execute("UPDATE publications SET status='prepared',run_id=?,error=? WHERE job_id=?",
+            with release_state.record(store.db, row):store.db.execute("UPDATE publications SET status='prepared',run_id=?,error=? WHERE job_id=?",
                                            (failed_id,f'StartupFailure: run {failed_id} never started; redispatching',job['id']))
             row['status']='prepared';row['run_id']=failed_id;row['error']=f'StartupFailure: run {failed_id} never started; redispatching'
         if not runs:
@@ -1870,16 +1922,14 @@ def publish(store,job,state,config_path):
                 lost=lost_dispatch(row.get('error'),row['status'])
                 if lost is None:
                     return {'status':'awaiting_dispatch_visibility','job_id':job['id'],'remote_commit':row['remote_commit']}
-                row['status']='prepared'
             else:
                 previous=_DISPATCHED.match(row.get('error') or '')
                 lost=int(previous.group(2)) if previous else 0
             guard(config_path)
             guard_text_dispatch()
             cmd('gh','workflow','enable',WORKFLOW,'--repo',REPO)
-            with store.db:store.db.execute("UPDATE publications SET status='dispatching' WHERE job_id=?",(job['id'],))
             try:
-                dispatch_deploy()
+                release_state.dispatch(store.db, row, dispatch_deploy, answered=failed_id, lost_retry=lost)
             except DispatchRefused as refused:
                 # GitHub refused the dispatch, so no run exists: go back to
                 # 'prepared' so the next tick checks for a run first and then
@@ -1887,10 +1937,10 @@ def publish(store,job,state,config_path):
                 # 'unknown' and the problem monitor flags it.
                 count=refused_dispatch_count(row.get('error'))
                 if count is None:raise
-                with store.db:store.db.execute("UPDATE publications SET status='prepared',error=? WHERE job_id=?",
+                with release_state.record(store.db, row):store.db.execute("UPDATE publications SET status='prepared',error=? WHERE job_id=?",
                                                (f'DispatchRefused {count}: '+safe_error(refused),job['id']))
                 return {'status':'dispatch_retry','job_id':job['id'],'remote_commit':row['remote_commit'],'reason':safe_error(refused)}
-            with store.db:store.db.execute("UPDATE publications SET status='dispatched',error=? WHERE job_id=?",(dispatched_marker(lost,failed_id),job['id']))
+            with release_state.record(store.db, row):store.db.execute("UPDATE publications SET status='dispatched',error=? WHERE job_id=?",(dispatched_marker(lost,failed_id),job['id']))
             return {'status':'dispatched','job_id':job['id'],'remote_commit':row['remote_commit']}
         retry=deploy_step_redispatch(runs,row.get('error'),failed_step)
         if retry=='wait':
@@ -1900,22 +1950,24 @@ def publish(store,job,state,config_path):
             guard(config_path)
             guard_text_dispatch()
             cmd('gh','workflow','enable',WORKFLOW,'--repo',REPO)
-            with store.db:store.db.execute("UPDATE publications SET status='dispatching',run_id=? WHERE job_id=?",(answered,job['id']))
             try:
-                dispatch_deploy()
+                release_state.dispatch(store.db, row, dispatch_deploy, answered=answered)
             except DispatchRefused as refused:
                 count=refused_dispatch_count(row.get('error'))
                 if count is None:raise
-                with store.db:store.db.execute("UPDATE publications SET status='prepared',error=? WHERE job_id=?",
+                with release_state.record(store.db, row):store.db.execute("UPDATE publications SET status='prepared',error=? WHERE job_id=?",
                                                (f'DispatchRefused {count}: '+safe_error(refused),job['id']))
                 return {'status':'dispatch_retry','job_id':job['id'],'remote_commit':row['remote_commit'],'reason':safe_error(refused)}
-            with store.db:store.db.execute("UPDATE publications SET status='dispatched',error=? WHERE job_id=?",(dispatched_marker(0,answered),job['id']))
+            with release_state.record(store.db, row):store.db.execute("UPDATE publications SET status='dispatched',error=? WHERE job_id=?",(dispatched_marker(0,answered),job['id']))
             return {'status':'dispatched','job_id':job['id'],'remote_commit':row['remote_commit'],'reason':'Cloudflare deploy step failed; redispatched'}
         run=runs[0]
-        with store.db:store.db.execute('UPDATE publications SET run_id=? WHERE job_id=?',(run['databaseId'],job['id']))
+        if row['run_id'] != run['databaseId'] or row['status'] != 'dispatched':
+            with release_state.record(store.db, row):
+                store.db.execute("UPDATE publications SET run_id=?,status='dispatched' WHERE job_id=?",
+                                 (run['databaseId'], job['id']))
         if run['status']!='completed':return {'status':'deploying','job_id':job['id'],'run_id':run['databaseId']}
         if run['conclusion']!='success':
-            with store.db:store.db.execute("UPDATE publications SET status='failed',error='ConfirmedCompletedRunFailure' WHERE job_id=?",(job['id'],))
+            with release_state.record(store.db, row):store.db.execute("UPDATE publications SET status='failed',error='ConfirmedCompletedRunFailure' WHERE job_id=?",(job['id'],))
             raise ValueError('Public deployment failed; no automatic redispatch')
         receipt_dir=Path(state)/'deployments'/str(run['databaseId'])
         receipt_dir.mkdir(parents=True,exist_ok=True)
@@ -1925,6 +1977,7 @@ def publish(store,job,state,config_path):
         if (live['remote_commit'] != row['remote_commit'] or live['packet_sha256'] != row['packet_sha']
                 or live['draft_sha256'] != row['draft_sha'] or live['image_sha256'] != row['image_sha']):
             raise ValueError('Deployment article identity mismatch')
+        source_amendment.check_history(store, state, live)
         check_deployment_amendment(live, binding)
         text_only.check_deployment(live, binding, job['id'])
         if (('stock_image' in live) != ('stock_image' in binding) or
@@ -1968,8 +2021,8 @@ def publish(store,job,state,config_path):
         complete_backfill(store,job['id'],row['remote_commit'],run['databaseId'],read)
         live.update(canonical_article=url,live_html_sha256=hashlib.sha256(html).hexdigest(),live_image_sha256=image_sha)
         atomic_write(receipt_dir/'live-readback.json',json.dumps(live,indent=2)+'\n')
-        with store.db:
-            store.db.execute("UPDATE publications SET status='deployed' WHERE job_id=?",(job['id'],))
+        with release_state.record(store.db, row):
+            store.db.execute("UPDATE publications SET status='deployed',error=NULL WHERE job_id=?",(job['id'],))
             junavahti_release.confirm(state, live)
         # Best-effort search-engine ping; must never affect the publication outcome.
         try:
@@ -1994,18 +2047,18 @@ def publish(store,job,state,config_path):
             # ~45 min of outage). Refund the attempt and resume next tick, but
             # only TRANSIENT_OUTAGE_TICKS times; after that the normal attempt
             # count applies again so a persistent fault still stops.
-            with store.db:store.db.execute(
+            with release_state.record(store.db, row):store.db.execute(
                 "UPDATE publications SET status='preparing',error=?,attempts=CASE WHEN ? THEN max(attempts-1,0) ELSE attempts END WHERE job_id=?",
                 (f'Transient {transient}: '+safe_error(error),1 if external_started else 0,job['id']))
             return {'status':'preparation_continues','job_id':job['id'],'reason':'Upstream outage: '+safe_error(error)}
         if isinstance(error,PreparationDeferred) and not saved['remote_commit']:
             # A budget stop is not a failed attempt: blob checkpoints keep the
             # progress, so refund the attempt and let the next tick resume.
-            with store.db:store.db.execute(
+            with release_state.record(store.db, row):store.db.execute(
                 "UPDATE publications SET status='preparing',error=?,attempts=CASE WHEN ? THEN max(attempts-1,0) ELSE attempts END WHERE job_id=?",
                 ('Deferred: '+safe_error(error),1 if external_started else 0,job['id']))
             return {'status':'preparation_continues','job_id':job['id'],'reason':str(error)}
-        with store.db:store.db.execute("UPDATE publications SET status=?,error=? WHERE job_id=?",(outcome,safe_error(error),job['id']))
+        with release_state.record(store.db, row):store.db.execute("UPDATE publications SET status=?,error=? WHERE job_id=?",(outcome,safe_error(error),job['id']))
         raise
 
 
@@ -2040,6 +2093,7 @@ def requeue_failed(config, job_id=None):
     reset,skipped=[],[]
     with database(state) as store:
         ensure_table(store)
+        source_amendment.require_idle(store)
         query="SELECT job_id FROM publications WHERE status='failed'"
         rows=store.db.execute(query+(" AND job_id=?" if job_id else "")+" ORDER BY rowid",
                               ((job_id,) if job_id else ())).fetchall()
@@ -2061,7 +2115,7 @@ def requeue_failed(config, job_id=None):
             except (ValueError,TypeError,KeyError,OSError) as error:
                 skipped.append({'job_id':identifier,'reason':safe_error(error)})
                 continue
-            with store.db:
+            with release_state.record(store.db, {'job_id': identifier}):
                 store.db.execute("UPDATE publications SET packet_sha=?,draft_sha=?,image_sha=?,status='preparing',attempts=0,remote_commit=NULL,run_id=NULL,error=NULL WHERE job_id=?",
                                  (digest(packet),digest(draft),binding['image_sha256'],identifier))
             reset.append(identifier)
@@ -2069,7 +2123,7 @@ def requeue_failed(config, job_id=None):
     return {'reset':reset,'skipped':skipped,'remaining_failed':remaining}
 
 
-def _llms_txt(now):
+def _llms_txt(now, *, technology_populated=False):
     """Plain index for AI assistants (llms.txt convention): what the site is and its guides."""
     from .utility_guides import EVENT_GUIDE_PATHS, guides
     lines = ['# Uutistenlukija', '',
@@ -2094,6 +2148,8 @@ def _llms_txt(now):
               '- [Kaikki oppaat](https://uutistenlukija.fi' + OPPAAT_PATH + ')',
               '- [Tuoreimmat uutiset](https://uutistenlukija.fi' + LATEST_PATH + ')']
     for slug, display in CATEGORY_PAGES:
+        if slug == 'teknologia' and not technology_populated:
+            continue
         lines.append(f'- [{display}](https://uutistenlukija.fi/categories/{slug}/)')
     lines += ['- [Tietoa sivustosta](https://uutistenlukija.fi' + ABOUT_PATH + ')',
               '- [Lähteet](https://uutistenlukija.fi' + SOURCES_PATH + ')',

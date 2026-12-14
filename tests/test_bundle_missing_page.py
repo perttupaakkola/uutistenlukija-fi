@@ -3,7 +3,7 @@
 Drives the real public_bundle (real renderer, real release check) over temporary
 ReleaseV2 state and reads the actual published 404.html, so the assertions cover
 the file a reader would receive, not a fixture copy. The archive link appears only
-when the bundle really contains /sivu/2/, judged by the same archive_pages scan the
+when the bundle really contains archive 2, judged by the same archive_pages scan the
 sitemap uses; a symlinked archive page is not a real page.
 """
 import hashlib,json,re,unittest
@@ -84,9 +84,12 @@ class BundleMissingPage(unittest.TestCase):
                                  [(row['id'],digest(json.loads(row['packet'])),digest(json.loads(row['draft'])),None,base.COMMIT) for row in clones])
             store.db.commit()
         site,receipt=self.bundle()
-        self.assertTrue((site/'sivu/2/index.html').is_file())
+        self.assertTrue((site/'tuoreimmat/sivu/2/index.html').is_file())
+        self.assertFalse((site/'sivu/2/index.html').exists())
+        self.assertIn('/sivu/2/ /tuoreimmat/sivu/2/ 301',(site/'_redirects').read_text().splitlines())
         body=(site/'404.html').read_text()
-        self.assertIn('href="/sivu/2/"',body)
+        self.assertNotIn('href="/sivu/2/"',body)
+        self.assertIn('href="/tuoreimmat/sivu/2/"',body)
         self.assertIn('Arkiston sivu 2',body)
         self.assertIn('Siirry uusimpiin uutisiin',body)
         self.assertIn('name="robots" content="noindex',body)

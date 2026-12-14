@@ -1,6 +1,13 @@
 html {
   scroll-behavior: smooth;
 }
+/* A consent-choice reload must not restore a position halfway to the answer. */
+html:has(main :target) {
+  scroll-behavior: auto;
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
 .skip-link {
   position: absolute;
   top: -100%;

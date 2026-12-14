@@ -1,12 +1,14 @@
 """One scheduled controller: explicit source recipes -> draft/review -> one publisher."""
 import json
 import time
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+from . import consequence, editions, selection
 from .diagnostics import safe_error
 from .controller import (backfill_missing_images, has_missing_images, hermes_model, ingest,
                           load_config, single_tick, tick)
-from .editorial import ROOT, digest, web_url
+from .editorial import ROOT, digest, timestamp, web_url
 from .intake import collect
 from .discovery import discover,collect_modis
 from .data_sources import FAMILIES as DATA_FAMILIES, collect as collect_data
@@ -19,25 +21,10 @@ from .store import database
 _RELATED_SEARCHER = None
 
 
-
 def daily_cap_reached(store, config, now=None):
-    """Owner rule 9 Dec 2026: fewer, fuller stories. True when max_new_per_day jobs were
-    already admitted in the last 24 h (fixture jobs excluded). No cap when unset."""
-    cap = config.get('max_new_per_day')
-    if cap is None:
-        return False
-    from datetime import datetime, timedelta, timezone
-    since = ((datetime.fromtimestamp(now, timezone.utc) if now is not None else datetime.now(timezone.utc))
-             - timedelta(hours=24)).isoformat()
-    count = 0
-    for row in store.db.execute('SELECT packet FROM jobs WHERE created_at>=?', (since,)):
-        try:
-            if json.loads(row[0]).get('fixture') is True:
-                continue
-        except (TypeError, ValueError):
-            pass
-        count += 1
-    return count >= cap
+    """The absolute rolling cap, independent of the Helsinki morning allowance."""
+    return selection.limits(store, config, time.time() if now is None else now)[0]
+
 
 def _advance_job(store, job, config, config_path, errors=None):
     """Advance one admitted job before considering another discovery candidate."""
@@ -83,6 +70,20 @@ def _related_searcher():
         return results
 
     _RELATED_SEARCHER = search
+    return search
+
+
+def _one_related_search():
+    used = False
+
+    def search(query, limit):
+        nonlocal used
+        if used:
+            return []
+        used = True
+        backend = _related_searcher()
+        return backend(query, limit) if backend is not None else []
+
     return search
 
 
@@ -168,6 +169,11 @@ def _live_tick(config_path):
             train_day = refresh_junavahti(config['state_dir'])
         with database(config['state_dir']) as store:
             ensure_table(store)
+            from .source_amendment import pending as pending_correction
+            correction = pending_correction(store)
+            if correction:
+                return {'status':'publication_blocked', 'job_id':correction['job_id'],
+                        'reason':'An individual source correction needs operator reconciliation'}
             # Expire image-waiting stories before ANY branch can return: on 29 Oct upload
             # reconciliation ticks skipped the age limit (5 h 10 min wait), and on 31 Oct
             # site-refresh ticks did the same (story 3130617e past 5 h). Jobs with a
@@ -231,50 +237,33 @@ def _live_tick(config_path):
                     result = site_refresh(config, config_path)
                     if result['status'] not in ('idle', 'failed'):
                         return {'status': 'junavahti_refresh', 'date': train_day['date'], 'result': result}
+            reviewed = config.get('discovery', {}).get('family') == 'news-reviewed-v2'
+            if reviewed:
+                # A crash can land after review/render but before a publication
+                # row exists. A full cap must not strand that job or revive an
+                # ancient abandoned preview.
+                now = datetime.fromtimestamp(time.time(), timezone.utc)
+                for row in store.db.execute(
+                        "SELECT id,packet,created_at FROM jobs WHERE status IN ('approved','rendered') "
+                        "AND draft IS NOT NULL AND review IS NOT NULL "
+                        "AND NOT EXISTS (SELECT 1 FROM publications WHERE job_id=jobs.id) "
+                        "ORDER BY created_at,id"):
+                    if (timedelta(0) <= now - timestamp(row['created_at'])
+                            <= timedelta(hours=config.get('max_source_age_hours', 48))
+                            and json.loads(row['packet']).get('fixture') is False):
+                        return _advance_job(store, store.get(row['id']), config, config_path)
+                editions.check(store, now, train_day, state=config['state_dir'])
             errors=[]
-            # An explainer uses the same job and publisher state machine.  Topic detection is
-            # attempted once; if no source-complete topic qualifies, the normal discovery
-            # rotation keeps this tick instead of being displaced.
-            explainer_settings = config.get('explainers') or {}
-            if explainer_settings.get('enabled') is True and not daily_cap_reached(store, config):
-                from .explainers import can_admit, capture_packet, discover_one
-                if can_admit(store, limit=explainer_settings.get('max_per_day', 2)):
-                    searcher = _related_searcher()
-                    if searcher is not None:
-                        try:
-                            relevance_model = hermes_model(config)
-                            found = discover_one(
-                                store, searcher,
-                                relevance_checker=lambda request: relevance_model.call(
-                                    'explainer_source_relevance', request))
-                            if found is not None:
-                                _topic, packet = found
-                                capture_packet(packet, config['state_dir'])
-                                admission = ingest(config, packet)
-                                if admission['admitted']:
-                                    return _advance_job(store, store.get(admission['id']),
-                                                        config, config_path)
-                        except (ValueError, OSError) as error:
-                            errors = [{'provider':'explainer','stage':'collection',
-                                       'url':'headline-search','error':safe_error(error)}]
+            if not selection.available(store, config, time.time()):
+                return _finish(store, image_retry, config, config_path, errors)
+            candidates = []
+            events = set()
             recipes=[json.loads((ROOT/path).read_text()) for path in config.get('source_recipes',[])]
             collection_excluded=store.collection_failure_urls(time.time())
-            if config.get('discovery',{}).get('family')=='news-reviewed-v2':
-                excluded=collection_excluded|{r[0] for r in store.db.execute("SELECT source_url FROM jobs WHERE status IN ('rejected','failed') OR id IN (SELECT job_id FROM publications WHERE status IN ('deployed','failed'))")}
-                # FMI groups share one reader-facing warning page, so URL-only exclusion
-                # would suppress every other date/type group after the first publication.
-                # Carry exact story keys as well; ordinary URL-keyed sources are unchanged.
-                for row in store.db.execute(
-                        "SELECT packet FROM jobs WHERE status IN ('rejected','failed') OR "
-                        "id IN (SELECT job_id FROM publications WHERE status IN ('deployed','failed'))"):
-                    try:
-                        saved=json.loads(row[0]);excluded.add(saved['story_key'])
-                        for source in saved.get('sources',[]):
-                            title=source.get('title')
-                            if isinstance(title,str):
-                                from .official_additional import press_wire_title_key
-                                excluded.add('title:'+press_wire_title_key(title))
-                    except (TypeError,ValueError,KeyError): pass
+            if reviewed:
+                collection_excluded |= selection.recent_holds(store, time.time())
+                excluded, events = selection.inventory(store)
+                excluded.update(collection_excluded)
                 last=store.db.execute('SELECT packet FROM jobs ORDER BY created_at DESC,rowid DESC LIMIT 1').fetchone()
                 previous=json.loads(last[0]) if last else {}
                 after=previous.get('publication_basis',{}).get('provider') or ('nasa-modis' if previous.get('sources') and 'nasa.gov' in previous['sources'][0]['url'] else None)
@@ -296,6 +285,10 @@ def _live_tick(config_path):
                                 'rejected release: '+failure['error'],time.time())
                         except ValueError:pass
             else:recipes+=discover(config)
+            if reviewed:
+                recipes.sort(key=consequence.preview, reverse=True)
+            related_search = _one_related_search()
+            attempts = 0
             seen=set()
             for recipe in recipes:
                 if recipe.get('family') == 'earnings' and not can_admit_earnings(store):
@@ -315,62 +308,135 @@ def _live_tick(config_path):
                 job=store.get(job_id)
                 if job and job['status'] in ('rejected','failed'):continue
                 if job and job['status']=='ready' and _image_pending(job.get('error')):continue
-                if job is None and daily_cap_reached(store, config):continue
-                if job is None:
-                    cap=config.get('migration_publication_limit')
-                    if config.get('authorization_mode','migration')=='migration' and cap is not None:
-                        if store.db.execute("SELECT count(*) FROM publications WHERE status='deployed'").fetchone()[0]>=cap:continue
-                    try:
-                        collector=(collect_modis if recipe.get('family')=='nasa-modis' else
-                                   collect_earnings if recipe.get('family')=='earnings' else
-                                   collect_weekly_economy if recipe.get('family')=='weekly-economy' else
-                                   collect_data if recipe.get('family') in DATA_FAMILIES else collect)
-                        # Related-coverage search turns the single-source packet into a
-                        # multi-source one so the writer synthesises instead of restating one
-                        # publisher. Best-effort by design: no searcher (or a failing one)
-                        # leaves the packet exactly as it was.
-                        collector_options = {}
-                        if collector is collect and config.get('related_sources') is True:
-                            searcher = _related_searcher()
-                            if searcher is not None:
-                                collector_options['search'] = searcher
-                        packet,intake_receipt=collector(recipe,config['state_dir'],**collector_options)
-                    except (ValueError,OSError) as error:
-                        provider=recipe.get('provider',recipe.get('family','explicit'))
-                        detail=safe_error(error)
-                        store.record_collection_failure(failure_key,provider,detail,time.time())
-                        errors.append({'provider':provider,'stage':'collection','url':recipe['url'],'error':detail})
+                if job is not None:
+                    # An existing record uses its original slot. Deferred jobs
+                    # are advanced only by the due-queue pass above.
+                    if job['status'] in ('approved', 'rendered'):
+                        return _advance_job(store, job, config, config_path, errors)
+                    continue
+                if reviewed:
+                    reason = selection.headline_hold(recipe)
+                    if reason:
+                        selection.record(store, job_id, failure_key, time.time(), 'held', reason=reason)
                         continue
-                    store.clear_collection_failure(failure_key)
-                    # 8 Nov 14:15: a source collected at 47+ h passed the collector but hit the
-                    # 1 h admission freshness margin; the refusal escaped this loop and crashed
-                    # the run (and would repeat each tick). Remember it and move on instead.
-                    try:
-                        admission=ingest(config,packet)
-                    except ValueError as error:
-                        if 'too close to the freshness limit' not in str(error):raise
-                        provider=recipe.get('provider',recipe.get('family','explicit'))
-                        detail=safe_error(error)
-                        store.record_collection_failure(failure_key,provider,detail,time.time())
-                        errors.append({'provider':provider,'stage':'admission','url':recipe['url'],'error':detail})
+                    if attempts >= config['discovery'].get('max_candidates', 5):
+                        break
+                    attempts += 1
+                try:
+                    collector=(collect_modis if recipe.get('family')=='nasa-modis' else
+                               collect_earnings if recipe.get('family')=='earnings' else
+                               collect_weekly_economy if recipe.get('family')=='weekly-economy' else
+                               collect_data if recipe.get('family') in DATA_FAMILIES else collect)
+                    # No more than one optional web search per pool. Only
+                    # the primary can establish consequence or eligibility.
+                    collector_options = {}
+                    if collector is collect and config.get('related_sources') is True and not candidates:
+                        if reviewed:
+                            recipe = dict(recipe, _excluded_events=events)
+                        collector_options['search'] = related_search
+                    packet, _ = collector(recipe, config['state_dir'], **collector_options)
+                    if reviewed and digest(packet['story_key']) != job_id:
+                        raise ValueError('Source identity mismatch')
+                except (ValueError,OSError) as error:
+                    provider=recipe.get('provider',recipe.get('family','explicit'))
+                    detail=safe_error(error)
+                    store.record_collection_failure(failure_key,provider,detail,time.time())
+                    errors.append({'provider':provider,'stage':'collection','url':recipe['url'],'error':detail})
+                    continue
+                store.clear_collection_failure(failure_key)
+                if reviewed:
+                    decision = consequence.assess(packet, datetime.fromtimestamp(time.time(), timezone.utc), events)
+                    selection.record(store, job_id, failure_key, time.time(),
+                                     'candidate' if decision.eligible else 'held', decision)
+                    if not decision.eligible:
                         continue
-                    if admission['id']!=job_id:raise ValueError('Source identity mismatch')
-                    job=store.get(job_id)
-                # Public publication state is one-row-at-a-time; keep any image backfill
-                # attached to this live tick inside the same atomic release.
-                return _advance_job(store, job, config, config_path, errors)
-            if image_retry:
-                return _advance_job(store, store.get(image_retry['id']), config, config_path, errors)
-            # Existing published/text-only stories use the same reviewed image chain as new
-            # stories. A live release tracks one publication row at a time; the private
-            # controller may fill up to three, but the public tick attaches one atomically.
-            if config.get('illustrations', True) and has_missing_images(store):
-                model=hermes_model(config)
-                backfilled=backfill_missing_images(store,config['state_dir'],model,limit=1)
-                if backfilled:
-                    result=publish(store,backfilled[0],config['state_dir'],config_path)
-                    result['image_backfilled']=len(backfilled)
-                    return result
-            result={'status':'idle','publications':store.db.execute("SELECT count(*) FROM publications WHERE status='deployed'").fetchone()[0]}
-            if errors:result['source_errors']=errors
+                    candidates.append((decision, packet, failure_key, job_id))
+                    if decision.total == 8:
+                        break
+                else:
+                    candidates.append((None, packet, failure_key, job_id))
+                    break
+
+            settings = config.get('explainers') or {}
+            if (settings.get('enabled') is True and selection.available(store, config, time.time())
+                    and not any(row[0] and row[0].total == 8 for row in candidates)):
+                from .explainers import can_admit, discover_one
+                if can_admit(store, limit=settings.get('max_per_day', 2)):
+                    searcher = _related_searcher()
+                    if searcher is not None:
+                        try:
+                            relevance_model = hermes_model(config)
+                            found = discover_one(
+                                store, searcher,
+                                relevance_checker=lambda request: relevance_model.call(
+                                    'explainer_source_relevance', request))
+                            if found is not None:
+                                topic, packet = found
+                                if not consequence.hold(topic.get('title', '')):
+                                    job_id = digest(packet['story_key'])
+                                    url = packet['sources'][0]['url']
+                                    decision = consequence.assess(
+                                        packet, datetime.fromtimestamp(time.time(), timezone.utc), events)
+                                    if reviewed:
+                                        selection.record(store, job_id, url, time.time(),
+                                                         'candidate' if decision.eligible else 'held', decision)
+                                    if decision.eligible:
+                                        candidates.append((decision, packet, url, job_id))
+                        except (ValueError, OSError) as error:
+                            errors.append({'provider': 'explainer', 'stage': 'collection',
+                                           'url': 'headline-search', 'error': safe_error(error)})
+
+            for decision, packet, failure_key, job_id in selection.rank(candidates):
+                # Search and collection may cross midnight, the reserve cutoff
+                # or a source deadline. Recheck under the same controller lock.
+                now = time.time()
+                if not selection.available(store, config, now):
+                    break
+                if decision:
+                    decision = consequence.assess(packet, datetime.fromtimestamp(now, timezone.utc), events)
+                    if not decision.eligible:
+                        if reviewed:
+                            selection.record(store, job_id, failure_key, now, 'held', decision)
+                        continue
+                provider = (packet.get('publication_basis') or {}).get('provider', 'explicit')
+                try:
+                    if packet.get('kind') == 'explainer':
+                        from .explainers import capture_packet
+                        capture_packet(packet, config['state_dir'])
+                    if reviewed:
+                        admission = ingest(config, packet, now=datetime.fromtimestamp(now, timezone.utc))
+                    else:
+                        admission = ingest(config, packet)
+                except (ValueError, OSError) as error:
+                    if packet.get('kind') != 'explainer' and 'too close to the freshness limit' not in str(error):
+                        raise
+                    detail = safe_error(error)
+                    store.record_collection_failure(failure_key, provider, detail, time.time())
+                    errors.append({'provider': provider, 'stage': 'admission', 'url': failure_key, 'error': detail})
+                    continue
+                if not admission['admitted']:
+                    continue
+                if admission['id'] != job_id:
+                    raise ValueError('Source identity mismatch')
+                if reviewed:
+                    selection.record(store, job_id, failure_key, now, 'admitted', decision)
+                return _advance_job(store, store.get(job_id), config, config_path, errors)
+            return _finish(store, image_retry, config, config_path, errors)
+
+
+def _finish(store, image_retry, config, config_path, errors):
+    if image_retry:
+        return _advance_job(store, store.get(image_retry['id']), config, config_path, errors)
+    # Existing published/text-only stories use the same reviewed image chain as new
+    # stories. A live release tracks one publication row at a time; the private
+    # controller may fill up to three, but the public tick attaches one atomically.
+    if config.get('illustrations', True) and has_missing_images(store):
+        model=hermes_model(config)
+        backfilled=backfill_missing_images(store,config['state_dir'],model,limit=1)
+        if backfilled:
+            result=publish(store,backfilled[0],config['state_dir'],config_path)
+            result['image_backfilled']=len(backfilled)
             return result
+    result={'status':'idle','publications':store.db.execute("SELECT count(*) FROM publications WHERE status='deployed'").fetchone()[0]}
+    if errors:result['source_errors']=errors
+    return result

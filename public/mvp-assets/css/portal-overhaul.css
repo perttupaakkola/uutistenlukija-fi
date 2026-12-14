@@ -933,7 +933,10 @@ main.container { padding-top: 0; padding-bottom: 48px; }
   .portal-topic-strip__grid {
     grid-template-columns: minmax(0, 1fr);
     gap: 1px;
-    background: var(--portal-line);
+    background: #fff;
+  }
+  :root:not([data-theme="dark"]) .portal-topic-card + .portal-topic-card {
+    box-shadow: 0 -1px var(--portal-line);
   }
   .portal-topic-card {
     min-height: 146px;

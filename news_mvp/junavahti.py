@@ -13,10 +13,14 @@ from pathlib import Path
 from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
 
+from .local_links import bookmark
+
 API = 'https://rata.digitraffic.fi/api/v1'
 PATH = '/junavahti/'
 ORIGIN = 'https://uutistenlukija.fi'
 LICENSE = 'https://creativecommons.org/licenses/by/4.0/'
+SOURCE = 'https://www.digitraffic.fi/rautatieliikenne/'
+MIN_ROUTE_ARRIVALS = 5
 HELSINKI = ZoneInfo('Europe/Helsinki')
 CATEGORIES = {'Long-distance': 'Kaukoliikenne', 'Commuter': 'Lähiliikenne'}
 TITLE = 'Junavahti: junien täsmällisyys'
@@ -127,7 +131,7 @@ def compute(trains, stations, day):
     route_totals = [{'origin': names.get(first, first), 'destination': names.get(last, last),
                      'origin_code': first, 'destination_code': last, **_totals(items)}
                     for (first, last), items in sorted(routes.items())]
-    route_rows = [route for route in route_totals if route['arrivals'] >= 5]
+    route_rows = [route for route in route_totals if route['arrivals'] >= MIN_ROUTE_ARRIVALS]
     station_rows = [{'station': names.get(code, code), 'departures': len(values),
                      'average_delay_minutes': math.fsum(values) / len(values)}
                     for code, values in sorted(departures.items()) if len(values) >= 20]
@@ -312,6 +316,37 @@ def _table(caption, headings, rows):
             '</tr></thead><tbody>' + body + '</tbody></table></div>')
 
 
+def _kerava(result):
+    """Keep the direction and destination stable even outside the daily ranking."""
+    routes = result.get('route_totals', ()) if result.get('method') == METHOD else ()
+    route = next((row for row in routes
+                  if (row['origin_code'], row['destination_code']) == ('HKI', 'KE')), None)
+    if route is None:
+        text = 'Tälle suunnalle ei ole vertailukelpoisia pääteasematietoja.'
+    else:
+        count = route['arrivals']
+        text = (f'Keravalla mitattiin {count} junan saapuminen. ' if count else
+                'Keravalta ei saatu saapumishavaintoja. ')
+        if count >= MIN_ROUTE_ARRIVALS:
+            text += (f'Niistä {route["on_time"]} ({_percent(route["on_time_pct"])}) saapui ajallaan '
+                     'eli alle 5 minuuttia myöhässä. ')
+        else:
+            text += f'Osuuden laskemiseen tarvitaan vähintään {MIN_ROUTE_ARRIVALS} havaintoa. '
+        text += (f'Puuttuvia saapumishavaintoja oli {route["missing_arrivals"]} ja '
+                 f'kokonaan peruttuja junia {route["cancelled"]}.')
+        if route['partly_cancelled']:
+            text += (f' Osittain peruttuja vuoroja oli {route["partly_cancelled"]}. '
+                     'Ne sisältyvät edellä oleviin lukuihin.')
+    day = result['date']
+    return ('<section id="reitti-hki-ke"><h2>Helsinki → Kerava</h2>'
+            f'<p>Lähtöpäivä <time datetime="{day}">{display_date(day)}</time>. '
+            f'Mukana ovat junat, joiden aikataulun mukainen lähtöasema oli Helsinki ja pääteasema Kerava. '
+            f'{html.escape(text)}</p>'
+            f'<p>Lähteenä on <a href="{SOURCE}">Fintrafficin Digitraffic-aineisto</a>.</p>' +
+            bookmark(ORIGIN + PATH + '#reitti-hki-ke', 'Suora linkki reitille Helsinki → Kerava') +
+            '</section>')
+
+
 def render(result, history, page, public=True, snapshot=None):
     e = html.escape
     day = date.fromisoformat(result['date'])
@@ -335,7 +370,7 @@ def render(result, history, page, public=True, snapshot=None):
     worst = _table('Kaukojunien suurimmat saapumisviiveet', ('Juna', 'Reitti', 'Viive (min)'),
                    [(row['train'], row['origin'] + ' → ' + row['destination'], _number(row['arrival_delay_minutes']))
                     for row in result['worst_trains']])
-    routes = _table('Reittien heikoin täsmällisyys (vähintään 5 saapumishavaintoa)',
+    routes = _table(f'Reittien heikoin täsmällisyys (vähintään {MIN_ROUTE_ARRIVALS} saapumishavaintoa)',
                     ('Reitti', 'Ajallaan / havainnot', 'Ajallaan', 'Enintään 15 min'),
                     [(row['origin'] + ' → ' + row['destination'], f"{row['on_time']} / {row['arrivals']}",
                       _percent(row['on_time_pct']), _percent(row['within_15_pct'])) for row in result['routes']])
@@ -369,8 +404,10 @@ def render(result, history, page, public=True, snapshot=None):
             f'<p class="guide-updated">Aineistopäivä: <time datetime="{day.isoformat()}">{display}</time></p>'
             f'<p class="lead">{e(intro)}</p></header><div class="article-reading-grid">'
             '<div class="article-reading-main"><div class="content article-body">' + boxes +
-            '<p><a href="/junavahti/junavahti.csv" download>Lataa data (CSV)</a></p>'
-            '<section><h2>Eniten myöhästyneet kaukojunat</h2>' + worst + '</section>'
+            '<p><a href="#reitti-hki-ke">Helsinki → Kerava</a> · '
+            '<a href="/junavahti/junavahti.csv" download>Lataa data (CSV)</a></p>'
+            '<section><h2>Eniten myöhästyneet kaukojunat</h2>' + worst + '</section>' +
+            _kerava(result) +
             '<section><h2>Reittivertailu</h2>' + routes + '</section>'
             '<section><h2>Asemien lähtöviiveet</h2>' + stations + '</section>'
             '<section><h2>Täsmällisyys viime päivinä</h2>' + trend + '</section>'
@@ -387,9 +424,9 @@ def render(result, history, page, public=True, snapshot=None):
             '<p>Reitti määräytyy aikataulun ensimmäisen ja viimeisen aseman mukaan, ja suunnat lasketaan erikseen. '
             'Reittivertailu yhdistää kauko- ja lähijunat. Asemavertailu käyttää näiden junien toteutuneita '
             'DEPARTURE-rivejä ja viiveiden aritmeettista keskiarvoa; negatiivinen viive tarkoittaa etuajassa lähtöä. '
-            'Reiteiltä vaaditaan vähintään 5 saapumishavaintoa ja asemilta 20 lähtöhavaintoa. '
+            f'Reiteiltä vaaditaan vähintään {MIN_ROUTE_ARRIVALS} saapumishavaintoa ja asemilta 20 lähtöhavaintoa. '
             'Prosentit on pyöristetty yhteen desimaaliin. Viiva tarkoittaa, ettei vertailukelpoista lukua ole.</p></section>'
-            '<p>Lähde: <a href="https://www.digitraffic.fi/rautatieliikenne/">Fintraffic / digitraffic.fi</a>, '
+            f'<p>Lähde: <a href="{SOURCE}">Fintraffic / digitraffic.fi</a>, '
             f'lisenssi <a href="{LICENSE}">CC BY 4.0</a>.</p>'
             '<p><a href="/oppaat/">Kaikki oppaat</a></p></div></div></div></article>')
     description = intro

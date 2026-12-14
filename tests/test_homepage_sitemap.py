@@ -1,12 +1,6 @@
-"""Sitemap discovery for the paginated homepage: /sivu/N/ is listed exactly while it is live.
-
-Regression: the archive listing pages were rendered and linked from the pager, but the
-sitemap never named them, so a crawler (or a reader tool that trusts the sitemap as the
-discovery surface) could only reach page 2+ by following the pager. This test drives the
-real public_bundle (real renderer, real release check) over a store whose extra jobs are
-synthetic layout clones, and asserts the archive URLs, their canonical tags, and their
-removal from both the sitemap and the output tree when a smaller release shrinks the
-listing again.
+"""Only distinct archives have their own sitemap entry. Each equivalent home
+archive must have one direct, receipt-bound 301 to its exact latest listing.
+Exercise real rendering, pagination growth, and retirement on shrink.
 """
 import hashlib,json,re,unittest
 import xml.etree.ElementTree as ET
@@ -83,16 +77,27 @@ class HomepageSitemap(unittest.TestCase):
             self.assertTrue(all(loc and loc.startswith(SITE+'/') for loc in locs))
             relative=[loc[len(SITE):] for loc in locs]
             archives=[path for path in relative if ARCHIVE_RE.fullmatch(path)]
-            self.assertEqual(archives,expected_archives,'live archive pages, each once and in numeric order')
-            self.assertEqual(archives,sorted(archives,key=lambda path:int(ARCHIVE_RE.fullmatch(path).group(1))))
+            self.assertEqual(archives, [], 'equivalent archives leave the sitemap')
+            targets = ['/tuoreimmat' + path for path in expected_archives]
+            self.assertEqual([p for p in relative if p.startswith('/tuoreimmat/sivu/')], targets)
+            rules = (site/'_redirects').read_text().splitlines()
+            self.assertEqual([line for line in rules if line.startswith('/sivu/')],
+                             [f'{src} {dst} 301' for src,dst in zip(expected_archives,targets)])
+            self.assertFalse(set(line.split()[0] for line in rules) & set(relative))
+            for filename in ['_redirects','sitemap.xml']:
+                self.assertEqual(receipt['files'][filename],hashlib.sha256((site/filename).read_bytes()).hexdigest())
             self.assertNotIn('/sivu/1/',relative,'page 1 is the homepage, never an archive')
             self.assertFalse((site/'sivu/1').exists())
-            for archive in expected_archives:
+            for source,archive in zip(expected_archives,targets):
+                self.assertFalse((site/source.strip('/')).exists())
+                self.assertNotIn(source.lstrip('/')+'index.html',receipt['files'])
                 page=site/archive.strip('/')/'index.html'
                 self.assertTrue(page.is_file(),archive)
                 canonical=CANON_RE.search(page.read_text())
                 self.assertIsNotNone(canonical,archive)
                 self.assertEqual(canonical.group(1),SITE+archive)
+                self.assertEqual(receipt['files'][archive.lstrip('/')+'index.html'],
+                                 hashlib.sha256(page.read_bytes()).hexdigest())
             self.assertIn('/',relative);self.assertIn('/tietosuoja/',relative)
             article_urls=[path for path in relative if path.startswith('/uutiset/')]
             # Eligibility is deployment, not approval: the undeployed clone stays out while
@@ -119,3 +124,4 @@ class HomepageSitemap(unittest.TestCase):
         for stale in (2,3):
             self.assertFalse((site/f'sivu/{stale}/index.html').exists())
             self.assertFalse((site/f'sivu/{stale}').exists())
+            self.assertFalse((site/f'tuoreimmat/sivu/{stale}').exists())

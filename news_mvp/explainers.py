@@ -352,6 +352,7 @@ def validate_primary_relevance(topic_title, source, record):
 def pick_topics(headlines, search, covered_story_keys=(), *, max_topics=3,
                 min_outlets=3, max_searches=MAX_TOPIC_SEARCHES):
     """Rank current subjects by independent outlet count and ordinary-reader impact."""
+    from .consequence import hold
     covered = set(covered_story_keys)
     candidates, seen_keys = [], set()
     # Search calls are the scarce resource. Rank the raw headline signals first so a feed's
@@ -364,7 +365,7 @@ def pick_topics(headlines, search, covered_story_keys=(), *, max_topics=3,
             check_search_url(headline.get("url"))
         except ValueError:
             continue
-        if agency(title):
+        if agency(title) or hold(title):
             continue
         key = story_key(title)
         impact = reader_impact(title)

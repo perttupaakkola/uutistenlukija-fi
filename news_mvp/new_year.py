@@ -1,0 +1,263 @@
+"""Reviewed New Year programme. All views share the same approved rows."""
+from datetime import date, datetime, timedelta
+import html
+import json
+from pathlib import Path
+import re
+from string import Template
+from xml.etree import ElementTree as ET
+from zoneinfo import ZoneInfo
+
+from .editorial import digest, text, timestamp
+from .source_policy import OUTLETS, check_search_url, domain_of, reject_wire
+
+ROOT = Path(__file__).resolve().parents[1]
+DATA_PATH = ROOT / 'data/uusivuosi_2026.json'
+RELEASE_PATH = ROOT / 'sources/uusivuosi_2026_release.json'
+HELSINKI = ZoneInfo('Europe/Helsinki')
+FEED = 'muutokset.xml'
+STATUSES = {'announced', 'decision', 'permit', 'programme-pending', 'fireworks-unannounced',
+            'no-fireworks', 'cancelled'}
+
+
+def facts_digest(row):
+    """Reviews bind the facts and copy, independently of checks and promotion."""
+    return digest({k: v for k, v in row.items()
+                   if k not in ('checked_at', 'revised_at', 'permission_evidence', 'expires_at')})
+
+
+def review_digest(row):
+    """Changing an approved revision time also requires a fresh review."""
+    return digest([facts_digest(row), row['revised_at'], row['permission_evidence']['reference']])
+
+
+def _local(value):
+    dt = datetime.fromisoformat(text(value, 'programme time'))
+    if dt.tzinfo is None or dt.utcoffset() != dt.astimezone(HELSINKI).utcoffset():
+        raise ValueError(f'Expected a Helsinki date and offset: {value}')
+    return dt
+
+
+def _copy(value):
+    value = text(value, 'New Year copy')
+    reject_wire(value)
+    return value
+
+
+def _link(source, *, primary=False):
+    url = source['url']
+    host = check_search_url(url)
+    if primary and domain_of(host, OUTLETS):
+        raise ValueError('Independent primary evidence required')
+    credit = _copy(source['credit'])
+    return (f'<a href="{html.escape(url)}" rel="noopener noreferrer">'
+            f'{html.escape(credit)}</a>')
+
+
+def _times(row, day, expires):
+    """Give the two Finnish views named clocks from one schedule, in source order."""
+    clocks = {}
+    previous = None
+    tomorrow = day + timedelta(days=1)
+    if not isinstance(row['sessions'], list):
+        raise ValueError('Expected a session list')
+    if not row['sessions'] and row['status'] not in ('programme-pending', 'cancelled'):
+        raise ValueError('Missing programme time')
+    if row['sessions'] and row['status'] == 'programme-pending':
+        raise ValueError('Unconfirmed time cannot be scheduled')
+    if not day <= expires.date() <= tomorrow:
+        raise ValueError('Expiry outside this edition')
+    for n, session in enumerate(row['sessions'], 1):
+        _copy(session['label'])
+        start = _local(session['start'])
+        if previous and start < previous:
+            raise ValueError('Sessions out of order')
+        previous = start
+        if not isinstance(session.get('approximate', False), bool):
+            raise ValueError('Invalid time precision')
+        for field in ('start', 'end'):
+            if field == 'end' and field not in session:
+                continue
+            t = _local(session[field])
+            if (t.date() not in (day, tomorrow) or t > expires or t.second or t.microsecond
+                    or (field == 'end' and t <= start)):
+                raise ValueError('Invalid session bounds')
+            key = field[0] + str(n)
+            full = t.strftime('%H.%M')
+            clocks[key + '_full'] = full
+            clocks[key] = full if t.minute or t.hour < 10 else str(t.hour)
+            if t.date() == tomorrow and t.hour == t.minute == 0:
+                clocks[key + '_hour'] = '00'
+                clocks[key + '_eve'] = '24'
+                clocks[key + '_eve_full'] = '24.00'
+    return clocks
+
+
+def _event(row, day, release, clocks, anchor):
+    ident = row['id']
+    status = row['status']
+    if status not in STATUSES or not row['sources']:
+        raise ValueError(f'Invalid status or missing sources: {ident}')
+    _copy(row['issuer'])
+    town = _copy(row['town'])
+    venue = _copy(row['venue']) if row['venue'] is not None else None
+    name = _copy(row.get('heading') or (f'{town}, {venue}' if venue else town))
+    expires = _local(row['expires_at'])
+    values = _times(row, day, expires)
+    # The lead and meta description may cite an individual event's clock too.
+    prefix = ident.removeprefix('uv26-').replace('-', '_') + '_'
+    clocks.update({prefix + key: value for key, value in values.items()})
+    programme = Template(_copy(row['programme'])).substitute(values)
+    details = Template(_copy(row['detail'])).substitute(values)
+    if status == 'cancelled':
+        programme = 'Peruttu. ' + programme
+        details = '– Peruttu. ' + details.removeprefix('– ')
+    links = ', '.join(_link(source) for source in row['sources'])
+    label = f'{day.day}.{day.month}.{day.year}'
+    weekday = ('ma', 'ti', 'ke', 'to', 'pe', 'la', 'su')[day.weekday()]
+    body = (f'<strong>{html.escape(name)}</strong>: {weekday} {label} '
+            f'{html.escape(details)} ({links})')
+
+    # Only the exact released facts AND the exact attributed public item may
+    # retain unknown timestamps. A listing or permit is never a reuse grant.
+    evidence = row.get('permission_evidence') or {}
+    fingerprint = facts_digest(row)
+    if row['checked_at'] is not None:
+        timestamp(row['checked_at'])
+    if release.get(ident) == fingerprint:
+        if (evidence.get('basis') != 'released-attribution'
+                or evidence.get('item_sha256') != digest(html.unescape(f'<li>{body}</li>'))
+                or row['revised_at'] is not None):
+            raise ValueError(f'Changed release evidence or artificial revision: {ident}')
+    else:
+        if (evidence.get('basis') != 'reviewed-attribution' or not row['checked_at']
+                or not row['revised_at'] or not evidence.get('reference')
+                or evidence.get('review_sha256') != review_digest(row)):
+            raise ValueError(f'Missing factual review: {ident}')
+        text(evidence.get('reference'), 'review evidence')
+        timestamp(row['revised_at'])
+
+    event = dict(id=ident, facts_sha256=fingerprint, town=town, locative=_copy(row['locative']), name=name,
+                 venue=venue, place=venue or 'Paikkaa ei vielä ilmoitettu', status=status,
+                 sessions=row['sessions'], programme=programme, html=body, sources=row['sources'],
+                 anchor=anchor(town), expires_at=expires, revised_at=row['revised_at'],
+                 date_label=label, startDate=day.isoformat())
+    # startDate is the existing eve guide's grouping day. Schema and discovery
+    # consume the actual local instants, including displays on 1 January.
+    if any(_local(s.get('end', s['start'])).date() > day for s in row['sessions']):
+        event['endDate'] = (day + timedelta(days=1)).isoformat()
+    return event
+
+
+def _changes(url, title, events):
+    """A separate RSS feed of approved changes. No backfill or fabricated pubDate."""
+    root = ET.Element('rss', version='2.0', attrib={'xmlns:dcterms': 'http://purl.org/dc/terms/'})
+    channel = ET.SubElement(root, 'channel')
+    ET.SubElement(channel, 'title').text = title
+    ET.SubElement(channel, 'link').text = url
+    ET.SubElement(channel, 'description').text = 'Uudenvuoden ohjelman muutokset paikkakunnittain.'
+    changed = (event for event in events if event['revised_at'])
+    for event in sorted(changed, key=lambda e: (timestamp(e['revised_at']), e['id']), reverse=True):
+        item = ET.SubElement(channel, 'item')
+        ET.SubElement(item, 'title').text = event['name']
+        ET.SubElement(item, 'link').text = url + '#' + event['anchor']
+        ET.SubElement(item, 'description').text = (
+            '<p>' + html.escape(event['programme']) + '</p><p>' + event['html'] + '</p>')
+        ET.SubElement(item, 'guid', isPermaLink='false').text = (
+            event['id'] + '/' + event['facts_sha256'])
+        ET.SubElement(item, 'dcterms:modified').text = event['revised_at']
+    return ET.tostring(root, encoding='unicode', xml_declaration=True)
+
+
+def guide(path, origin, anchor, now):
+    data = json.loads(DATA_PATH.read_text(encoding='utf-8'))
+    original = json.loads(RELEASE_PATH.read_text(encoding='utf-8'))
+    if path != original['guide']:
+        raise ValueError('Mismatched guide evidence')
+    if domain_of(check_search_url(data['source']), OUTLETS):
+        raise ValueError('Guide requires an independent primary source')
+    release = original['facts_sha256']
+    day = date.fromisoformat(data['edition'])
+    updated = date.fromisoformat(original['updated'])
+    clocks, towns, ids, events = {}, {}, set(), []
+    for row in data['events']:
+        ident = row['id']
+        if not re.fullmatch(r'uv26-[a-z0-9]+(?:-[a-z0-9]+)*', ident) or ident in ids:
+            raise ValueError('Duplicate or malformed event ID')
+        ids.add(ident)
+        if ident not in release and (row.get('status') == 'held' or not row.get('permission_evidence')):
+            continue
+        event = _event(row, day, release, clocks, anchor)
+        key = event['anchor']
+        place = (event['town'], event['locative'])
+        if (not key or key in ('guide-picker', 'guide-town', 'guide-go', 'tapahtumat-lyhyesti')
+                or towns.setdefault(key, place) != place):
+            raise ValueError(f'Ambiguous town fragment: {key}')
+        if event['revised_at']:
+            revision = timestamp(event['revised_at'])
+            if revision > now:
+                raise ValueError('Future factual revision')
+            updated = max(updated, revision.astimezone(HELSINKI).date())
+        events.append(event)
+    if not release or release.keys() - ids or not events:
+        raise ValueError('Released events must be accounted for, including cancellations')
+
+    sections = []
+    for note in data['notes']:
+        body = html.escape(_copy(note['text']))
+        if 'source' in note:
+            body += ' ' + _link(note['source'], primary=True) + '.'
+        sections.append((_copy(note['heading']), f'<p>{body}</p>'))
+    if any(not re.fullmatch(r'/oppaat/[a-z0-9-]+/', url) for url, _ in data['related']):
+        raise ValueError('Invalid guide crosslink')
+    service = data['service']
+    _copy(service['name'])
+    _copy(service['summary'])
+    service['end'] = max(e['expires_at'] for e in events).isoformat()
+    title = _copy(data['title'])
+    # The released introduction and metadata highlight specific acts.
+    # Avoid advertising a cancelled performance there.
+    cancelled = any(event['status'] == 'cancelled' for event in events)
+    description = service['summary'] if cancelled else Template(_copy(data['description'])).substitute(clocks)
+    answer = service['summary'] if cancelled else Template(_copy(data['answer'])).substitute(clocks)
+    return dict(path=path, title=title, service=service, updated=updated.isoformat(),
+                description=description, answer=answer,
+                source=data['source'], source_label=_copy(data['source_label']),
+                calendar_note=_copy(data['calendar_note']), sections=tuple(sections),
+                events=tuple(events), related=tuple(map(tuple, data['related'])),
+                change_feed=FEED, downloads={FEED: _changes(origin + path, title, events)})
+
+
+def schema_item(event, url):
+    """Do not promote a land-use permit to an event or guess a time or venue."""
+    item = {'identifier': event['id'], 'name': event['name'], 'url': url,
+            'description': event['programme']}
+    if event['status'] == 'permit':
+        return {'@type': 'Thing', **item}
+    location = {'@type': 'Place', 'address': {'@type': 'PostalAddress', 'addressLocality': event['town']}}
+    if event['venue']:
+        location['name'] = event['venue']
+    item.update({'@type': 'Event', 'location': location})
+    if event['status'] == 'cancelled':
+        item['eventStatus'] = 'https://schema.org/EventCancelled'
+
+    def timing(session):
+        if session.get('approximate'):
+            return {'startDate': _local(session['start']).date().isoformat()}
+        result = {'startDate': session['start']}
+        if 'end' in session:
+            result['endDate'] = session['end']
+        return result
+
+    sessions = event['sessions']
+    if not sessions:
+        item['startDate'] = event['startDate']
+    elif len(sessions) == 1:
+        item.update(timing(sessions[0]))
+    else:
+        item['startDate'] = timing(sessions[0])['startDate']
+        item['subEvent'] = [
+            {'@type': 'Event', 'name': session['label'], **timing(session),
+             **({'eventStatus': item['eventStatus']} if 'eventStatus' in item else {})}
+            for session in sessions]
+    return item

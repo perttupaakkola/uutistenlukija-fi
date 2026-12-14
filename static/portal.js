@@ -122,7 +122,14 @@
   "use strict";
   var images = document.querySelectorAll ? document.querySelectorAll("img[data-image-fallback]") : [];
   Array.prototype.forEach.call(images, function (image) {
-    image.addEventListener("error", function () {
+    function imageError() {
+      // A cached home page can outlive a rendition. Retry the exact reviewed
+      // src once, including failures that occurred before this deferred script.
+      if (image.hasAttribute("srcset")) {
+        image.removeAttribute("srcset");
+        image.removeAttribute("sizes");
+        return;
+      }
       if (image.dataset.fallbackApplied === "true") return;
       image.dataset.fallbackApplied = "true";
       var surface = image.closest("figure, .portal-lead__image, .portal-feed-item__thumb, .portal-teaser__thumb, .portal-row-card__thumb, .related-story__thumb");
@@ -136,7 +143,9 @@
         message.textContent = "Kuva ei ole saatavilla.";
         surface.insertBefore(message, surface.firstChild);
       }
-    }, { once: true });
+    }
+    image.addEventListener("error", imageError);
+    if (image.complete && !image.naturalWidth && image.hasAttribute("srcset")) imageError();
   });
 
   function legacyCopy(value) {

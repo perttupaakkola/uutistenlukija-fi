@@ -1,0 +1,93 @@
+{
+  "reference": "f-lookups-full.log",
+  "tests_run": 1314,
+  "groups": [
+    {
+      "owner": "Amendment release maintainer",
+      "outcome": "ERROR",
+      "symptom": "ValueError: Amendment reviewer prompt source pin mismatch",
+      "tests": [
+        "test_amendment_article_gate.AmendmentArticleGateTests.test_actual_renderer_shell_and_supported_adjuncts",
+        "test_amendment_article_gate.AmendmentArticleGateTests.test_unmocked_shared_and_hosted_projection",
+        "test_amendment_bundle.AmendmentBundleTests.test_actual_renderer_and_hosted_check_emit_v3_with_actual_build_ref",
+        "test_amendment_bundle.AmendmentBundleTests.test_ordinary_next_release_preserves_amended_lastmod_and_intake",
+        "test_amendment_release_consumer.PortableAmendmentTests.test_unmocked_portable_v3_and_deployment_positive",
+        "test_amendment_renderer.AmendmentRendererTests.test_amendment_never_receives_archive_policy_exemption",
+        "test_amendment_renderer.AmendmentRendererTests.test_mixed_ordinary_and_amendment_render_keeps_both_routes",
+        "test_amendment_renderer.AmendmentRendererTests.test_real_render_site_and_hosted_gate_use_authenticated_projection",
+        "test_publication_consumer_gate.PublicationConsumerGateTests.test_amendment_admission_and_reconciliation_fail_closed_without_row_writes (status=None)",
+        "test_publication_consumer_gate.PublicationConsumerGateTests.test_amendment_admission_and_reconciliation_fail_closed_without_row_writes (status='preparing')",
+        "test_publication_consumer_gate.PublicationConsumerGateTests.test_amendment_admission_and_reconciliation_fail_closed_without_row_writes (status='dispatched')",
+        "test_publication_consumer_gate.PublicationConsumerGateTests.test_amendment_admission_and_reconciliation_fail_closed_without_row_writes (status='deployed')",
+        "test_publication_consumer_gate.PublicationConsumerGateTests.test_exact_amendment_hosted_helper_positive_missing_changed_and_no_mutation",
+        "test_publication_consumer_gate.PublicationConsumerGateTests.test_original_deployed_predecessor_identity_refusal_is_preserved"
+      ]
+    },
+    {
+      "owner": "Amendment release maintainer",
+      "outcome": "FAIL",
+      "symptom": "AssertionError: \"Synthetic reconstruction refusal\" does not match \"Amendment reviewer prompt source pin mismatch\"",
+      "tests": [
+        "test_amendment_bundle.AmendmentBundleTests.test_either_capture_failure_refuses_before_render (role_index=0)",
+        "test_amendment_bundle.AmendmentBundleTests.test_either_capture_failure_refuses_before_render (role_index=1)"
+      ]
+    },
+    {
+      "owner": "Amendment release maintainer",
+      "outcome": "FAIL",
+      "symptom": "AssertionError: \"row review\" does not match \"Amendment reviewer prompt source pin mismatch\"",
+      "tests": [
+        "test_amendment_bundle.AmendmentBundleTests.test_wrong_row_review_and_backfill_mix_refuse_before_render"
+      ]
+    },
+    {
+      "owner": "Amendment release maintainer",
+      "outcome": "FAIL",
+      "symptom": "AssertionError: \"same-call receipt\" does not match \"Amendment reviewer prompt source pin mismatch\"",
+      "tests": [
+        "test_amendment_release_consumer.PortableAmendmentTests.test_missing_foreign_relabel_raw_and_prompt_controls (mutation='missing')",
+        "test_amendment_release_consumer.PortableAmendmentTests.test_missing_foreign_relabel_raw_and_prompt_controls (mutation='foreign')",
+        "test_amendment_release_consumer.PortableAmendmentTests.test_missing_foreign_relabel_raw_and_prompt_controls (mutation='response')",
+        "test_amendment_release_consumer.PortableAmendmentTests.test_missing_foreign_relabel_raw_and_prompt_controls (mutation='bool_exit')",
+        "test_amendment_release_consumer.PortableAmendmentTests.test_missing_foreign_relabel_raw_and_prompt_controls (mutation='session')",
+        "test_amendment_release_consumer.PortableAmendmentTests.test_missing_foreign_relabel_raw_and_prompt_controls (mutation='rebound_envelope')"
+      ]
+    },
+    {
+      "owner": "Guide discovery maintainer",
+      "outcome": "FAIL",
+      "symptom": "AssertionError: 0 != 1",
+      "tests": [
+        "test_guides_discovery_route.GuidesDiscoveryRoute.test_rendered_reference_stays_separate_with_zero_or_one_selected_article (selected=0)",
+        "test_guides_discovery_route.GuidesDiscoveryRoute.test_rendered_reference_stays_separate_with_zero_or_one_selected_article (selected=1)",
+        "test_guides_discovery_route.GuidesDiscoveryRoute.test_rendered_route_keeps_curated_references_outside_two_article_inventory"
+      ],
+      "assertion": "self.assertEqual(page.count(TYRES_SECTION), 1)"
+    },
+    {
+      "owner": "Portal accessibility maintainer",
+      "outcome": "FAIL",
+      "symptom": "AssertionError: 'margin' not found in READABLE_PROPERTIES : .guide-updated margin is not an accessibility rule",
+      "tests": [
+        "test_portal_shell.PortalShell.test_readability_sheet_is_accessibility_rules_only"
+      ]
+    },
+    {
+      "owner": "Reader search maintainer",
+      "outcome": "FAIL",
+      "symptom": "AssertionError: 'Ilman JavaScriptiä lomake avaa sivustoon rajatun Google-haun.' not found in HTML",
+      "tests": [
+        "test_reader_search.ReaderSearch.test_surface_is_noindex_and_keeps_literal_google_fallbacks"
+      ]
+    },
+    {
+      "owner": "Correction release maintainer",
+      "outcome": "FAIL",
+      "symptom": "AssertionError: HTML == HTML after replacement",
+      "tests": [
+        "test_release_correction.Correction.test_actual_publish_refuses_summary_and_licence_omissions"
+      ],
+      "assertion": "self.assertNotEqual(html,original)"
+    }
+  ]
+}

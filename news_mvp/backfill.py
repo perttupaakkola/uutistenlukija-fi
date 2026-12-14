@@ -58,6 +58,8 @@ def pending(store):
 
 def install(store, entries, prepared_dir, state, source_commit, *, archive_evidence=None, live_read=None):
     """Caller owns controller.lock; apply only exact reviewed image-only changes."""
+    from . import source_amendment
+    source_amendment.require_idle(store)
     if not entries or len(entries) > 250 or pending(store):
         raise ValueError('Archive correction needs a bounded batch and an idle publisher')
     records = []
@@ -65,6 +67,8 @@ def install(store, entries, prepared_dir, state, source_commit, *, archive_evide
     images = set()
     for entry in entries:
         identifier = entry['job_id']
+        if source_amendment.reserved(identifier):
+            raise ValueError('Cannot backfill an immutable source correction predecessor')
         if identifier in seen:
             raise ValueError('Duplicate archive correction job')
         seen.add(identifier)

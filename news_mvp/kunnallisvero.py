@@ -4,8 +4,11 @@ import html
 import io
 import json
 import unicodedata
+from datetime import date
 from decimal import Decimal
 from pathlib import Path
+
+from .local_links import bookmark
 
 DATA_PATH = Path(__file__).resolve().parents[1] / 'data/kuntavero_2027.json'
 UPDATED = '2026-12-09'
@@ -82,6 +85,17 @@ def _extremes(rows, label):
     return label + ': ' + ', '.join(parts) + '.'
 
 
+def _koski(row, url):
+    updated = date.fromisoformat(UPDATED)
+    return (f'<section id="kunta-284"><h4>{html.escape(row["kunta"])}</h4>'
+            f'<p>Kunnallisvero on {_fi(row["v2026"])} % vuonna 2026 ja {_fi(row["v2027"])} % vuonna 2027. '
+            f'Muutos on {_signed(_change(row))} prosenttiyksikköä.</p>'
+            f'<p>Päivitetty <time datetime="{UPDATED}">{updated.day}.{updated.month}.{updated.year}</time>. '
+            f'Lähteinä <a href="{KUNTALIITTO_SOURCE}" rel="noopener noreferrer">Kuntaliitto</a> ja '
+            f'<a href="{FINLEX_SOURCE}" rel="noopener noreferrer">Verohallinnon päätös</a>.</p>' +
+            bookmark(url + '#kunta-284', 'Koski Tl – suora linkki veroprosentteihin') + '</section>')
+
+
 def csv_data(rows):
     output = io.StringIO(newline='')
     writer = csv.writer(output, delimiter=';', lineterminator='\n')
@@ -126,8 +140,13 @@ def guide(path, origin):
     regions = []
     for code, name in REGIONS.items():
         municipalities = sorted((r for r in rows if r['maakuntanumero'] == code), key=_name_key)
+        local = ''
+        for row in municipalities:
+            if row['kuntanumero'] == 284:
+                jump += '<p><a href="#kunta-284">Koski Tl – kunnallisveron muutos</a></p>'
+                local = _koski(row, origin + path)
         regions.append(f'<section><h3 id="{_anchor(name)}">{html.escape(name)}</h3>' +
-                       _table(municipalities, f'{name}: kunnallisvero 2026 ja 2027') + '</section>')
+                       _table(municipalities, f'{name}: kunnallisvero 2026 ja 2027') + local + '</section>')
     sections = (
         ('Siirry maakuntaan', jump),
         ('Kunnat, jotka nostavat veroa 2027',

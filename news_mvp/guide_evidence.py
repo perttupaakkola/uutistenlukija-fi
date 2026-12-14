@@ -18,6 +18,19 @@ def approved():
 
 def reviewed_links(guide):
     """Fingerprint the actual linked item, not the whole guide or the build clock."""
+    from .utility_guides import GUIDE_PATHS
+    if guide["path"] == GUIDE_PATHS[31]:
+        # Typed programmes have explicit sources. The same reviewed item hash
+        # and outlet list still apply, without parsing a generated list.
+        for event in guide["events"]:
+            for source in event["sources"]:
+                name = host(source["url"])
+                if domain_of(name, DISTRIBUTORS):
+                    raise ValueError("Unverified distributor in guide")
+                if domain_of(name, OUTLETS):
+                    yield {"guide": guide["path"], "url": source["url"], "credit": source["credit"],
+                           "item_sha256": digest(html.unescape("<li>" + event["html"] + "</li>"))}
+        return
     for _, fragment in guide["sections"]:
         reject_wire(re.sub(r"<[^>]*>", " ", fragment))
         for match in re.finditer(r"""<a\b[^>]*?\bhref\s*=\s*["']([^"']+)["'][^>]*>(.*?)</a>""",

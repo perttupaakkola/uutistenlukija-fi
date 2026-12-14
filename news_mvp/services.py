@@ -1,6 +1,6 @@
 """One ordered catalogue per build. Promotion windows are Helsinki time, end exclusive."""
 from dataclasses import dataclass
-from datetime import date, datetime, timedelta
+from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
 from . import continuations, holiday_reference, junavahti, kunnallisvero, utility_guides
@@ -42,9 +42,6 @@ WINDOWS = {
         places=("Espoo", "Helsinki", "Hämeenlinna", "Joensuu", "Jyväskylä", "Kempele", "Kerava",
                 "Kokkola", "Kouvola", "Kuopio", "Lahti", "Lappeenranta", "Lempäälä", "Oulu", "Pori",
                 "Porvoo", "Raisio", "Rovaniemi", "Salo", "Tampere", "Turku", "Vaasa", "Vantaa")),
-    "/oppaat/uudenvuoden-ilotulitukset-2026/": Window(
-        "new-year", "Uudenvuoden ilotulitukset 2026", "Uusivuosi 31.12.2026–1.1.2027. Kaupunkien ohjelma ja paikat.",
-        "2026-12-07", "2027-01-01T01:00", 40, lead_from="2026-12-27"),  # Joensuu light installation
     "/oppaat/kunnallisvero-2027/": Window(
         "municipal-tax", "Kunnallisvero 2027", "Kuntien tuloveroprosentit, muutokset ja ladattava taulukko.",
         "2026-12-09", "2028-01-01", 50),
@@ -116,14 +113,16 @@ class Service:
 
 def _guide_entry(guide, local, events):
     path = guide["path"]
-    window = WINDOWS.get(path)
+    window = (Window("new-year", priority=40, **guide["service"])
+              if path == utility_guides.GUIDE_PATHS[31] else WINDOWS.get(path))
     current = bool(window and window.includes(local))
     places = {row["town"] for row in events}
     # A town with no dates left must not trigger a current local recommendation.
     # This is the last listed date, not the set of individual opening days.
     if current and "event_sections" in guide:
-        if window.topic == "new-year" and local.date() == date(2027, 1, 1):
-            places &= {"Helsinki", "Joensuu"} if local.hour == 0 and local.minute < 15 else {"Joensuu"}
+        if window.topic == "new-year":
+            places = {row["town"] for row in events
+                      if row["status"] != "cancelled" and local < row["expires_at"]}
         else:
             places = {row["town"] for row in events
                       if (row.get("endDate") or row.get("startDate", "")) >= local.date().isoformat()}

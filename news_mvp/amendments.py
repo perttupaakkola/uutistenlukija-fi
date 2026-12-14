@@ -84,6 +84,11 @@ def predecessor_snapshot(db, evidence):
     """
     if type(evidence) is not AmendmentEvidence:
         raise ValueError('Typed amendment evidence required')
+    require_idle_publications(db)
+    return _snapshot(db, evidence)
+
+
+def require_idle_publications(db):
     expected = tuple(zip(PUBLICATION_COLUMNS,
                          ('TEXT', 'TEXT', 'TEXT', 'TEXT', 'TEXT', 'TEXT', 'INTEGER', 'TEXT', 'INTEGER', 'TEXT'),
                          (0, 1, 1, 0, 1, 0, 0, 1, 1, 0),
@@ -101,6 +106,9 @@ def predecessor_snapshot(db, evidence):
         actual_batch = tuple((r[1], r[2].upper(), r[3], r[5]) for r in db.execute('PRAGMA table_info(image_backfill_batches)'))
         if actual_batch != expected_batch or db.execute("SELECT 1 FROM image_backfill_batches WHERE typeof(status)='null' OR status!='deployed' LIMIT 1").fetchone():
             raise ValueError('Unknown or active archive batch blocks amendment preparation')
+
+
+def _snapshot(db, evidence):
     job_cursor = db.execute('SELECT * FROM jobs WHERE id=?', (evidence.job_id,))
     row = job_cursor.fetchone()
     if row is None:

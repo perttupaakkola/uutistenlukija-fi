@@ -5,7 +5,7 @@ from pathlib import Path
 import sys
 # The actual script invocation starts with cutover/ on sys.path.
 sys.path.insert(0,str(Path(__file__).resolve().parent.parent))
-from news_mvp import text_only
+from news_mvp import responsive, text_only
 from news_mvp.release_contract import deployment_media, check_article, check_related_thumbnails
 
 
@@ -63,15 +63,32 @@ def check(root, receipt):
         if name not in files:
             raise ValueError('Related story is absent from release')
         return (root/name).read_text()
+    reviewed = {}
+    if "draft" in receipt:
+        reviewed = {name: receipt["draft"].get("image") for name in article_files}
+    corrections = receipt.get('source_corrections', {})
+    corrected_files = {r['view']['route'][1:] + 'index.html' for r in corrections.values()}
+    if corrections:
+        from news_mvp.source_amendment import check_surfaces
+        for record in corrections.values():
+            check_surfaces(root, record, files)
+            view = record['view']
+            reviewed[view['route'][1:] + 'index.html'] = view['draft']['image']
     for name in files:
         if name.startswith('uutiset/') and name.endswith('/index.html'):
-            check_related_thumbnails((root/name).read_text(),related_target)
+            article = (root/name).read_text()
+            if ('data-source-correction="1"' in article) != (name in corrected_files):
+                raise ValueError('Missing or unexpected reviewed source correction')
+            check_related_thumbnails(article,related_target)
     if receipt.get('image_backfill'):
         from news_mvp.backfill import validate_records
         from news_mvp.editorial import digest
         if digest(receipt['image_backfill'])!=receipt.get('image_backfill_sha256'):
             raise ValueError('Archive correction receipt changed')
         validate_records(root,receipt['image_backfill'])
+        reviewed.update({row["article_file"]: row["draft"].get("image")
+                         for row in receipt["image_backfill"]})
+    responsive.check_home((root / "index.html").read_text(), files, related_target, reviewed)
     return len(files)
 
 

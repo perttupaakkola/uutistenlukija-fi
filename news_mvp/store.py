@@ -316,6 +316,12 @@ class Store:
         row = self.db.execute("SELECT * FROM jobs WHERE id=?", (job_id,)).fetchone()
         return dict(row) if row else None
 
+    def published_corrections(self, state):
+        from . import source_amendment
+        return {key: (dict(record['view']['packet'], article_status=source_amendment.notice(record)),
+                      record['view']['draft'])
+                for key, record in source_amendment.projections(self, state).items()}
+
     def articles(self):
         return [dict(r) for r in self.db.execute(
             "SELECT * FROM jobs WHERE status IN ('approved','rendered') ORDER BY created_at DESC, id")]

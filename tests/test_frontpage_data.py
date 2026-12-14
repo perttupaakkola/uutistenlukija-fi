@@ -113,9 +113,19 @@ class FrontpageData(unittest.TestCase):
         import re
         first = site.page('T', 'Body', '/')
         urls = re.findall(r'(?:src|href)="([^"]+\.(?:css|js)[^"]*)"', first)
-        self.assertEqual(len(urls), 15)
+        self.assertEqual(len(urls), 8)
+        self.assertEqual(sum('/mvp-assets/css/portal.bundle.css?v=' in url for url in urls), 1)
         self.assertEqual(sum('/mvp-assets/header.js?v=' in url for url in urls), 1)
         self.assertTrue(all(re.search(r'\?v=[0-9a-f]{12}$', url) for url in urls))
+        # A file-scoped directive prevents bundling. Every individual sheet
+        # must still be usable and independently versioned in that case.
+        with patch.object(site, 'theme_bundle', return_value=None):
+            fallback = site.page('T', 'Body', '/')
+        original = re.findall(r'(?:src|href)="([^"]+\.(?:css|js)[^"]*)"', fallback)
+        self.assertEqual(len(original), 15)
+        self.assertTrue(all(re.search(r'\?v=[0-9a-f]{12}$', url) for url in original))
+        self.assertEqual(original, [site.asset_url('mvp-assets', name) for name in site.THEME_SHEETS]
+                         + urls[1:])
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
             (root/'static').mkdir()

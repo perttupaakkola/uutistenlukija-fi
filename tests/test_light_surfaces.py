@@ -5,6 +5,12 @@ from pathlib import Path
 
 
 class LightSurfaces(unittest.TestCase):
+    def test_mobile_topic_container_is_white_between_cards(self):
+        css = (Path(__file__).resolve().parents[1] / 'static/css/portal-overhaul.css').read_text()
+        light = re.findall(r'(?m)^\s*\.portal-topic-strip__grid\s*\{([^}]+)\}', css)
+        narrow, = [rule for rule in light if 'gap: 1px;' in rule]
+        self.assertRegex(narrow, r'background:\s*#fff\s*;')
+
     def test_light_cards_and_tables_share_the_white_page(self):
         root = Path(__file__).resolve().parents[1] / 'static'
         for sheet, variable in (('css/style.css', '--surface-alt'),

@@ -7,13 +7,14 @@ from copy import deepcopy
 from datetime import date as CalendarDate, timezone
 from difflib import SequenceMatcher
 from email.utils import format_datetime
+from functools import partial
 from pathlib import Path
 from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo
 
-from . import continuations, frontpage, index_policy, indexing, seo, services, slugs
+from . import consequence, continuations, editions, frontpage, index_policy, indexing, seo, services, slugs
 from . import holiday_reference, junavahti, utility_guides
-from . import text_only
+from . import responsive, text_only
 from .editorial import ROOT, digest, timestamp, validate_draft, validate_review
 
 
@@ -21,7 +22,7 @@ SITE_NAME = "Uutistenlukija"
 SITE_URL = "https://uutistenlukija.fi/"
 HOME_DESCRIPTION = "Uutiset, niiden tausta ja alkuperäiset lähteet samassa paikassa."
 GENERATED_IMAGE_FALLBACK = (1536, 1024)
-# Hard cap on stories per listing. Page 1 promotes its newest story to a lead, and
+# Hard cap on stories per listing. Page 1 promotes one lead, and
 # that lead counts as one of the 30; later pages need no promoted lead.
 PAGE_SIZE = 30
 # The imported portal theme has room for a denser headline column than the old four-row slice.
@@ -387,28 +388,25 @@ def image_size_attributes(image):
     return size + ' decoding="async"'
 
 
-def homepage_image_figure(image, image_url, lazy):
-    """Homepage image wrapper for a reviewed image, sized like the article page.
-
-    Only images below the fold are lazy-loaded, so the lead never delays its own
-    paint. There are no srcset variants: exactly one reviewed asset is served.
-    The image has no listing credit; full real-image rights live inside its article.
-    """
-    loading = ' loading="lazy"' if lazy else ""
+def homepage_image_figure(image, image_url, lazy, candidates=()):
+    """Keep the original asset as fallback and reserve its exact display ratio."""
+    loading = ' loading="lazy"' if lazy else ' fetchpriority="high"'
+    alternatives = responsive.attributes(candidates, "lead", image_dimensions(image))
     return (f'<div class="portal-lead__image">'
             f'<img src="{esc(image_url)}" alt="{esc(image["alt"])}" '
-            f'{image_size_attributes(image)}{loading} data-image-fallback="lead" '
+            f'{image_size_attributes(image)}{loading}{alternatives} data-image-fallback="lead" '
             f'referrerpolicy="no-referrer"></div>')
 
 
-def listing_image_slot(image, image_url, slot, story_url, story_title, lazy=True):
+def listing_image_slot(image, image_url, slot, story_url, story_title, lazy=True, candidates=()):
     """Link a reviewed thumbnail to its story; rights remain in the article."""
     loading = ' loading="lazy"' if lazy else ""
+    alternatives = responsive.attributes(candidates, slot, image_dimensions(image))
     return (f'<div class="{slot}">'
             f'<a class="portal-thumb__story" href="{esc(story_url)}" '
             f'aria-label="Lue juttu: {esc(story_title)}">'
             f'<img src="{esc(image_url)}" alt="{esc(image["alt"])}" '
-            f'{image_size_attributes(image)}{loading} data-image-fallback="thumbnail" '
+            f'{image_size_attributes(image)}{loading}{alternatives} data-image-fallback="thumbnail" '
             f'referrerpolicy="no-referrer"></a></div>')
 
 
@@ -664,12 +662,13 @@ def guides_description(items):
     return "Toimitukselliset oppaat ja taustat."
 
 
-def article_hero_figure(image, image_url):
+def article_hero_figure(image, image_url, *, prioritize=False):
     """Article hero with intrinsic dimensions and honest, quiet image disclosure."""
     from .image_wording import generated_credit_html
     caption = generated_credit_html() if image.get("generated") is True else ""
+    priority = ' fetchpriority="high"' if prioritize else ""
     return (f'<figure class="article-hero"><img src="{esc(image_url)}" alt="{esc(image["alt"])}" '
-            f'{image_size_attributes(image)} data-image-fallback="hero" referrerpolicy="no-referrer">'
+            f'{image_size_attributes(image)}{priority} data-image-fallback="hero" referrerpolicy="no-referrer">'
             f'{caption}</figure>')
 
 
@@ -702,7 +701,7 @@ def related_story_html(job, draft, state_dir, output_dir, assets):
             f'{thumbnail}<span class="related-story__title">{esc(draft["title"])}</span></a></li>')
 
 
-def article_context_html(job, draft, articles, *, service=None, now=None):
+def article_context_html(job, draft, articles, *, service=None, now=None, primary=None):
     """Stable archive routes and at most one matching service, even on a lone story."""
     blocks = []
     if job.get("id") in GUIDES_JOB_IDS:
@@ -716,11 +715,31 @@ def article_context_html(job, draft, articles, *, service=None, now=None):
             '<span class="article-context__meta">Helsinki, Espoo, Vantaa, Tampere, Turku, Kuopio ja Oulu · ajat, ikärajat ja ilmoittautuminen</span>'
             '</a></li></ul></section>')
     elif service and service.current:
+        name, summary = service.name, service.summary
+        if service.path == junavahti.PATH:
+            # The archive points to the service, never to a moving observation.
+            name = "Junavahti"
+            summary = "Junien täsmällisyys, myöhästymiset ja peruutukset lähtöpäivittäin."
         blocks.append(
             '<section class="article-context__block article-context__block--guides">'
             '<div class="article-context__head"><h2>Aiheeseen liittyvä palvelu</h2></div>'
-            f'<ul><li><a href="{esc(service.path)}"><span class="article-context__title">{esc(service.name)}</span>'
-            f'<span class="article-context__meta">{esc(service.summary)}</span></a></li></ul></section>')
+            f'<ul><li><a href="{esc(service.path)}"><span class="article-context__title">{esc(name)}</span>'
+            f'<span class="article-context__meta">{esc(summary)}</span></a></li></ul></section>')
+    step = consequence.milestone(primary, draft) if primary else None
+    if step:
+        # A dated statement by the source, also in reviewed prose. There is
+        # no claim that the newsroom has rechecked it or will do so.
+        label = primary["publisher"]
+        if (step.kind == "deadline" and "Vastaa kyselyyn" in primary.get("text", "")
+                and any("kysely" in p["text"].casefold() and primary["id"] in p["source_ids"]
+                        for p in draft.get("paragraphs", ()))):
+            label += " · Sivulla kohta ”Vastaa kyselyyn”"
+        blocks.append(
+            '<section class="article-context__block">'
+            f'<div class="article-context__head"><h2>{step.label}</h2></div>'
+            f'<ul><li><a href="{esc(primary["url"])}" rel="noopener noreferrer">'
+            f'<span class="article-context__title">{calendar_day_html(step.day.isoformat())}</span>'
+            f'<span class="article-context__meta">{esc(label)}</span></a></li></ul></section>')
     if articles:
         category = draft.get("category")
         desk = category_route(category)
@@ -803,7 +822,7 @@ def source_list_html(sources):
     return "".join(rows)
 
 
-def reuse_rights_html(sources):
+def reuse_rights_html(sources, *, correction=False):
     """Distribution/text-reuse records are not additional editorial sources."""
     rows = []
     for source in sources:
@@ -814,6 +833,16 @@ def reuse_rights_html(sources):
         # decision remains hash-bound internal evidence; the reader sees only source
         # attribution, not a disclaimer or a misleading "Käyttöehdot" link.
         if source["publisher"].endswith(" / ePressi"):
+            continue
+        if correction and source["publisher"] == "Kuopion kaupunki":
+            date = timestamp(source["published_at"]).astimezone(HELSINKI)
+            rows.append(f'<li>© Kuopion kaupunki {date.day}.{date.month}.{date.year} · '
+                        f'<a href="{esc(reuse["url"])}">Käyttöehdot</a> · Muokattu ja tiivistetty.</li>')
+            continue
+        if correction and source["publisher"] == "Oulun kaupunki":
+            rows.append('<li><strong>Oulun kaupunki</strong> · '
+                        '<a href="https://www.ouka.fi/yhteystiedot-ja-palaute/tietoa-sivustosta">'
+                        'Käyttöehdot</a> · Muokattu ja tiivistetty.</li>')
             continue
         license_url = reuse.get("license_url")
         short_label = short_license_label(license_url)
@@ -1082,6 +1111,24 @@ def corrections_page_body(articles):
             '</article>')
 
 
+def calendar_day_html(value):
+    day = CalendarDate.fromisoformat(value)
+    return f'<time datetime="{day.isoformat()}">{day.day}.{day.month}.{day.year}</time>'
+
+
+def edition_time_html(job, edition, *, lead=False):
+    if edition and edition.change and edition.change[0] == job.get("id"):
+        change = edition.change[1]
+        label = "Korjattu" if change["kind"] == "corrected" else "Päivitetty"
+        return f'{label} {front_time_html(change["at"])}'
+    stamp = front_time_html(job["created_at"])
+    if lead:
+        stamp = "Pääuutinen · julkaistu " + stamp
+    if edition and edition.deadline and edition.deadline[0] == job.get("id"):
+        stamp += " · Määräpäivä " + calendar_day_html(edition.deadline[1])
+    return stamp
+
+
 def homepage_topic_items(items, exclude_ids=None):
     """One newest unseen item per populated category in taxonomy order."""
     excluded = set(exclude_ids or ())
@@ -1097,7 +1144,7 @@ def homepage_topic_items(items, exclude_ids=None):
             if slug in latest]
 
 
-def homepage_topic_strip(items, exclude_ids=None):
+def homepage_topic_strip(items, exclude_ids=None, edition=None):
     """Render one native topic card per category from the already loaded archive.
 
     This deliberately consumes ``listing_items`` rather than fetching or inventing content. The
@@ -1106,6 +1153,16 @@ def homepage_topic_strip(items, exclude_ids=None):
     """
     cards = []
     labels = dict(CATEGORY_PAGES)
+    if items and edition:
+        # No week-old previews filling today's topic strip. Anchor the window
+        # to reviewed records so identical replays leave the dated paper alone.
+        newest = timestamp(items[0][0]["created_at"])
+        changed = edition.change[0] if edition.change else None
+        items = [item for item in items if item[0]["id"] == changed or (
+            (newest - timestamp(item[0]["created_at"])).total_seconds() <= 48 * 3600
+            and not consequence.hold(item[1]["title"]))]
+        if changed:
+            items.sort(key=lambda item: item[0]["id"] != changed)
     for item in homepage_topic_items(items, exclude_ids):
         job, draft, link, date = item[:4]
         slug = category_page_slug(draft.get("category"))
@@ -1114,7 +1171,7 @@ def homepage_topic_strip(items, exclude_ids=None):
             f'<div class="portal-topic-card portal-topic-card--{esc(slug)}">'
             f'<a class="portal-topic-card__label" href="/categories/{esc(slug)}/">{esc(display)}</a>'
             f'<h3><a href="{link}">{headline_html(draft["title"])}</a></h3>'
-            f'<span class="portal-topic-card__time">{front_time_html(job["created_at"])}</span>'
+            f'<span class="portal-topic-card__time">{edition_time_html(job, edition)}</span>'
             f'</div>')
     if not cards:
         return ""
@@ -1133,10 +1190,11 @@ def guide_rail_html(current):
             '<a class="portal-guides-rail__all" href="/oppaat/">Kaikki oppaat</a></section>')
 
 
-def listing_page_html(page_items, page_number, page_count, archive_items=None, snapshot=None, current=()):
+def listing_page_html(page_items, page_number, page_count, archive_items=None, snapshot=None, current=(),
+                      candidates=None, edition=None):
     """Rendered listing for one page in the portal theme.
 
-    Page 1 is the homepage: one promoted lead, the first eight remaining stories
+    Page 1 is the homepage: one promoted lead, the next stories
     as center teaser rows, the right rail, and every later story as a row in the
     river outside the top grid. Reviewed images use the theme's existing thumbnail
     slots; text-only stories keep the matching no-image variant. The lead paints
@@ -1147,6 +1205,7 @@ def listing_page_html(page_items, page_number, page_count, archive_items=None, s
         return ('<p class="empty">Ei vielä tarkastettuja uutisluonnoksia.</p>'
                 + (guide_rail_html(current) if page_number == 1 else ""))
     is_homepage = page_number == 1
+    candidates = candidates or {}
 
     def row_category(draft):
         """Visible category label and colour slug, mapped without touching the draft.
@@ -1164,11 +1223,12 @@ def listing_page_html(page_items, page_number, page_count, archive_items=None, s
         job, draft, link, date, fixture, image, image_url = item[:7]
         category, slug = row_category(draft)
         modifier = "" if image else " portal-teaser--no-image"
-        thumb = listing_image_slot(image, image_url, "portal-teaser__thumb", link, draft["title"]) if image else ""
+        thumb = listing_image_slot(image, image_url, "portal-teaser__thumb", link, draft["title"],
+                                   candidates=candidates.get(link)) if image else ""
         return (f'<article class="portal-teaser{modifier}">{thumb}<div>'
                 f'<div class="portal-teaser__meta">'
                 f'<span class="portal-kicker portal-teaser__category portal-teaser__category--{slug}">{category}</span>'
-                f'<span>{front_time_html(job["created_at"])}</span></div>'
+                f'<span>{edition_time_html(job, edition)}</span></div>'
                 f'<h3><a href="{link}">{headline_html(draft["title"])}</a></h3></div>'
                 f'{fixture}</article>')
 
@@ -1177,43 +1237,53 @@ def listing_page_html(page_items, page_number, page_count, archive_items=None, s
         job, draft, link, date, fixture, image, image_url = item[:7]
         category, slug = row_category(draft)
         modifier = "" if image else " portal-row-card--no-image"
-        thumb = listing_image_slot(image, image_url, "portal-row-card__thumb", link, draft["title"]) if image else ""
+        thumb = listing_image_slot(image, image_url, "portal-row-card__thumb", link, draft["title"],
+                                   candidates=candidates.get(link)) if image else ""
         return (f'<article class="portal-row-card{modifier}">{thumb}<div>'
                 f'<div class="portal-row-card__meta">'
                 f'<span class="portal-kicker portal-row-card__category portal-row-card__category--{slug}">{category}</span>'
-                f'<span class="portal-row-card__time">{front_time_html(job["created_at"])}</span></div>'
+                f'<span class="portal-row-card__time">{edition_time_html(job, edition)}</span></div>'
                 f'<h3><a href="{link}">{headline_html(draft["title"])}</a></h3></div>'
                 f'{fixture}</article>')
 
     lead_html = ""
     rows = []
     river_rows = []
-    if is_homepage:
+    if is_homepage and (not edition or edition.lead):
         job, draft, link, date, fixture, image, image_url = page_items[0]
         category, slug = row_category(draft)
-        figure_html = homepage_image_figure(image, image_url, lazy=False) if image else ""
+        figure_html = homepage_image_figure(image, image_url, lazy=False,
+                                            candidates=candidates.get(link)) if image else ""
         lead_classes = "portal-lead lead-story" + ("" if image else " lead-story--text-only")
         minutes = reading_time_minutes(draft)
+        summary = draft["summary"]
+        if edition and edition.change and edition.change[0] == job["id"]:
+            summary = edition.change[1]["note"]
         lead_html = (f'<article class="{lead_classes}">{figure_html}'
                      f'<div class="portal-lead__body">'
                      f'<span class="portal-kicker portal-lead__category portal-lead__category--{slug}">{category}</span>'
-                     f'<a class="portal-lead__time" href="{link}">Uusin juttu · julkaistu '
-                     f'{front_time_html(job["created_at"])}</a>'
+                     f'<a class="portal-lead__time" href="{link}">'
+                     f'{edition_time_html(job, edition, lead=True)}</a>'
                      f'<h2 id="front-lead-title"><a href="{link}">{headline_html(draft["title"])}</a></h2>'
-                     f'<p>{esc(draft["summary"])}</p>{fixture}'
+                     f'<p>{esc(summary)}</p>{fixture}'
                      f'<div class="portal-meta-row">'
                      f'<a class="portal-save-link" href="{link}" aria-label="Lue juttu: {esc(draft["title"])}">Lue juttu</a>'
                      f'<span>{minutes} min lukuaika</span>'
                      f'</div></div></article>')
         rows = [teaser_row(item) for item in page_items[1:1 + HOMEPAGE_CENTER_ROWS]]
         river_rows = [river_row(item) for item in page_items[1 + HOMEPAGE_CENTER_ROWS:]]
+    elif is_homepage:
+        rows = [teaser_row(item) for item in page_items[:HOMEPAGE_CENTER_ROWS]]
+        river_rows = [river_row(item) for item in page_items[HOMEPAGE_CENTER_ROWS:]]
     else:
         rows = [teaser_row(item) for item in page_items]
     if not is_homepage:
         return "".join(rows) + pagination_nav(page_number, page_count)
+    center_title = ("Lisää otsikoita" if edition and (edition.deadline or edition.change)
+                    else "Uusimmat otsikot")
     center = (f'<div class="portal-center-list" aria-labelledby="front-top-stories-title">'
               f'<div class="portal-mobile-section-head"><span>Etusivu</span>'
-              f'<h2 id="front-top-stories-title">Uusimmat otsikot</h2></div>'
+              f'<h2 id="front-top-stories-title">{center_title}</h2></div>'
               f'{"".join(rows)}</div>') if rows else ""
     rail = ('<aside class="portal-right-rail" aria-label="Sivupalkki">'
             '<section class="portal-newsletter"><h2>Seuraa uutisia</h2>'
@@ -1241,7 +1311,7 @@ def listing_page_html(page_items, page_number, page_count, archive_items=None, s
     # A discovery card is additional only when inventory outside this homepage page
     # supports it. This prevents lead/supporting/river repetition without shortening
     # the chronological page itself.
-    topics = homepage_topic_strip(archive, {item[0].get("id") for item in page_items})
+    topics = homepage_topic_strip(archive, {item[0].get("id") for item in page_items}, edition)
     return grid + topics + river
 
 
@@ -1280,6 +1350,22 @@ def _job_title(job):
         return ""
 
 
+THEME_SHEETS = ("css/style.css", "css/homepage-polish.css", "css/article.css",
+                "css/category.css", "css/category-hero.css", "css/empty-state.css",
+                "css/search.css", "css/portal-overhaul.css")
+THEME_BUNDLE = "css/portal.bundle.css"
+
+
+def theme_bundle(static_root):
+    """Join only sibling sheets. Relative URLs keep the same CSS base directory."""
+    parts = [(static_root / name).read_bytes() for name in THEME_SHEETS]
+    # File-scoped directives could become invalid or affect neighbouring rules.
+    if any(part.startswith(b"\xef\xbb\xbf") or re.search(
+            rb"@(?:import|charset|namespace)\b", part, re.I) for part in parts):
+        return None
+    return b"\n".join(parts)
+
+
 def asset_url(assets, name):
     """Stable content version: returning browsers must not mix release assets."""
     source = ROOT / ('cutover' if name == 'analytics.js' else 'static') / name
@@ -1288,7 +1374,7 @@ def asset_url(assets, name):
 
 
 def page(title, body, canonical_path=None, head_meta="", readability_present=True, canonical=True,
-         snapshot=None, active_section=None, article_page=False):
+         snapshot=None, active_section=None, article_page=False, technology_populated=False):
     """Full public page shell. `canonical_path` alone selects the public build.
 
     `canonical=False` keeps the public shell (public assets and the consent/privacy
@@ -1327,13 +1413,15 @@ def page(title, body, canonical_path=None, head_meta="", readability_present=Tru
         return (f'<img src="/{assets}/images/logo-dark.png" alt="Uutistenlukija" '
                 f'class="site-footer-brand__image" loading="lazy" decoding="async" '
                 f'width="977" height="191">')
-    # The imported portal theme keeps its original sheet links and order; the assets
-    # root then carries the small compatibility layer render_site writes, and the
-    # reading-quality layer comes last so it can only add.
-    sheet_names = ("css/style.css", "css/homepage-polish.css", "css/article.css",
-                   "css/category.css", "css/category-hero.css", "css/empty-state.css",
-                   "css/search.css", "css/portal-overhaul.css")
-    style_links = "".join(f'<link rel="stylesheet" href="{asset_url(assets, name)}">' for name in sheet_names)
+    # Keep the separately reconciled compatibility layer and optional reading
+    # rules last. Private previews continue to use individual source sheets.
+    bundle = theme_bundle(ROOT / "static") if public else None
+    if bundle is not None:
+        version = hashlib.sha256(bundle).hexdigest()[:12]
+        style_links = f'<link rel="stylesheet" href="/{assets}/{THEME_BUNDLE}?v={version}">'
+    else:
+        style_links = "".join(f'<link rel="stylesheet" href="{asset_url(assets, name)}">'
+                              for name in THEME_SHEETS)
     style_links += f'<link rel="stylesheet" href="{asset_url(assets, "style.css")}">'
     if readability_present:
         style_links += f'<link rel="stylesheet" href="{asset_url(assets, "style-readability.css")}">'
@@ -1388,6 +1476,8 @@ def page(title, body, canonical_path=None, head_meta="", readability_present=Tru
     nav_links = "".join(nav_link_items)
     section_links = []
     for slug, label in CATEGORY_PAGES:
+        if public and slug == "teknologia" and not technology_populated:
+            continue
         href = f"/categories/{slug}/"
         aria_current = ' aria-current="page"' if current_section == href else ""
         section_links.append(f'<li><a href="{href}"{aria_current}>{esc(label)}</a></li>')
@@ -1475,13 +1565,13 @@ SEARCH_PATH = "/haku/"
 SEARCH_INDEX_PATH = "/assets/search-index.json"
 # Callers may name the archive listing the old link most plausibly belonged to. Only the
 # exact paths the renderer itself writes are accepted, so nothing else can be linked.
-ARCHIVE_PATH_RE = re.compile(r"/sivu/([0-9]+)/\Z")
+ARCHIVE_PATH_RE = re.compile(r"/(?:tuoreimmat/)?sivu/([0-9]+)/\Z")
 
 
 def archive_page_path(archive_path="/"):
     """The caller-supplied listing path if it is a real page, else the homepage.
 
-    Only "/" and "/sivu/<n>/" with n >= 2 and no leading zero are archive pages the
+    Only "/", "/sivu/<n>/" and "/tuoreimmat/sivu/<n>/" with n >= 2 and no leading zero are pages the
     renderer writes; anything else is a bug in the caller and is rejected instead of
     being rendered as a link readers cannot use.
     """
@@ -1545,17 +1635,17 @@ def search_index_json(listing_items, catalogue=None):
     return json.dumps(rows, ensure_ascii=False, separators=(",", ":")) + "\n"
 
 
-def render_search_surface(output_dir, listing_items, snapshot=None, catalogue=None):
+def render_search_surface(output_dir, listing_items, snapshot=None, catalogue=None, *, shell=page):
     """Write the noindex page and the matching article and service projection."""
     output_dir = Path(output_dir)
     atomic_write(output_dir / "haku/index.html",
-                 page("Hae sivustolta", search_page_body(catalogue or ()), SEARCH_PATH,
+                 shell("Hae sivustolta", search_page_body(catalogue or ()), SEARCH_PATH,
                       canonical=False, snapshot=snapshot))
     atomic_write(output_dir / SEARCH_INDEX_PATH.lstrip("/"),
                  search_index_json(listing_items, catalogue))
 
 
-def missing_page(archive_path="/"):
+def missing_page(archive_path="/", *, technology_populated=False):
     """Public 404 body for URLs this site no longer serves.
 
     The copy says plainly that the page is missing and the old link may be stale, then
@@ -1569,7 +1659,7 @@ def missing_page(archive_path="/"):
         archive_link = ""
         destinations = "uusimmat uutiset ja haku"
     else:
-        number = esc(archive.split("/")[2])
+        number = esc(archive.split("/")[-2])
         archive_link = f'<li><a href="{esc(archive)}">Arkiston sivu {number}</a></li>'
         destinations = "uusimmat uutiset, arkiston sivu {0} ja haku".format(number)
     body = f'''<section class="intro missing"><h1>Sivua ei löytynyt</h1>
@@ -1577,12 +1667,13 @@ def missing_page(archive_path="/"):
 <p>Voit jatkaa täältä: {destinations}.</p>
 <ul class="missing-links"><li><a href="/">Siirry uusimpiin uutisiin</a></li>{archive_link}</ul>
 {search_form_html()}</section>'''
-    return page("Sivua ei löytynyt", body, "/404.html", canonical=False)
+    return page("Sivua ei löytynyt", body, "/404.html", canonical=False,
+                technology_populated=technology_populated)
 
 
 def render_paginated_archive(output_dir, base_path, items, heading, page_title, note,
                              empty_text, public, snapshot=None, active_section=None,
-                             recovery_html=""):
+                             recovery_html="", *, shell=page):
     """Write one finite category/latest archive and remove only retired page children."""
     # Call the shared path validator before deriving a filesystem location. These
     # values are renderer-owned constants, but keeping the boundary explicit makes
@@ -1610,14 +1701,14 @@ def render_paginated_archive(output_dir, base_path, items, heading, page_title, 
         ) if public else "")
         relative = (archive_root / "index.html" if page_number == 1
                     else archive_root / "sivu" / str(page_number) / "index.html")
-        atomic_write(relative, page(
+        atomic_write(relative, shell(
             title, body, path if public else None, head_meta=head_meta,
             snapshot=snapshot, active_section=active_section,
         ))
     return page_count
 
 
-def build_train_page(output_dir, state_dir, public, snapshot, links):
+def build_train_page(output_dir, state_dir, public, snapshot, links, *, shell=page):
     """Use the date of the rendered Dataset, never the fetch clock or a second state read."""
     data_day = None
 
@@ -1631,7 +1722,7 @@ def build_train_page(output_dir, state_dir, public, snapshot, links):
             rows = "".join(f'<li><a href="{esc(path)}">{esc(name)}</a></li>' for path, name in links)
             body += ('<nav class="empty-recovery" aria-label="Junaliikenteen uutiset">'
                      f'<h2>Lue myös</h2><ul>{rows}</ul></nav>')
-        return page(title, body, *args, **kwargs)
+        return shell(title, body, *args, **kwargs)
 
     built = junavahti.build(output_dir, state_dir, with_reports, public, snapshot)
     if built and (output_dir / junavahti.PATH.strip("/") / "index.html").is_file():
@@ -1657,16 +1748,31 @@ def guide_directory_html(catalogue, note):
     return body + "</div>"
 
 
-def render_site(store, output_dir, state_dir=None, public=False, include_ids=None, verify_policy_ids=None, snapshot=None):
+def render_site(store, output_dir, state_dir=None, public=False, include_ids=None, verify_policy_ids=None, snapshot=None, correction_version=None):
+    if public:
+        index_policy.verify_policy()
     jobs = [j for j in store.articles() if include_ids is None or j["id"] in include_ids]
     assets = "mvp-assets" if public else "assets"
     # Re-check stored decisions before writing any page; source-derived HTML is always escaped.
     articles = []
+    from . import source_amendment
+    if public:
+        source_amendment.check_predecessors(store, jobs)
+    corrections = source_amendment.projections(store, state_dir, correction_version)
     amendments = {}
     from .release_contract import AMENDMENT_RELEASE, check_article, media
     for job in jobs:
         packet, draft, review = (json.loads(job[k]) for k in ("packet", "draft", "review"))
-        if packet.get("schema") == AMENDMENT_RELEASE:
+        if job["id"] in corrections:
+            record = corrections[job["id"]]
+            view = record["view"]
+            if (digest(job) != view["evidence"]["job_sha256"] or
+                    view["route"] != "/" + article_path(job)):
+                raise ValueError("Correction predecessor changed during render")
+            # Leave job.draft alone. Every route helper sees the predecessor title.
+            draft, review = view["draft"], record["review"]
+            packet = dict(view["packet"], article_status=source_amendment.notice(record))
+        elif packet.get("schema") == AMENDMENT_RELEASE:
             # The composite remains the authentication object. Only this local view is
             # shaped like an ordinary packet for established rendering/scoring helpers.
             binding = media(packet, draft, policy_gate=True)
@@ -1724,7 +1830,8 @@ def render_site(store, output_dir, state_dir=None, public=False, include_ids=Non
         if public and not display_image(draft.get('image')):
             if 'publication_variant' not in draft:
                 raise ValueError('Published article requires a reviewed relevant image')
-            text_only.validate_variant(packet, draft)
+            reviewed_packet = corrections[job['id']]['view']['packet'] if job['id'] in corrections else packet
+            text_only.validate_variant(reviewed_packet, draft)
             if job['id'] != digest(packet['story_key']):
                 raise ValueError('Text-only story identity changed')
         validate_review(review, draft)
@@ -1732,8 +1839,13 @@ def render_site(store, output_dir, state_dir=None, public=False, include_ids=Non
             raise ValueError("Unapproved record cannot be rendered")
         articles.append((job, packet, draft, review))
     validate_round1_related_text_pins(articles)
+    # Keep the manually curated guide references in their existing order.
+    guide_order = {row[0]["id"]: i for i, row in enumerate(articles)
+                   if row[0]["id"] in GUIDES_JOB_IDS}
+    # ISO strings with different UTC offsets do not sort by instant.
+    articles.sort(key=lambda item: timestamp(item[0]["created_at"]), reverse=True)
     # Listing cards are collected while the article pages are written, then split into
-    # pages of at most PAGE_SIZE stories. Page 1 promotes its newest story to a lead
+    # pages of at most PAGE_SIZE stories. Page 1 promotes one lead
     # (the lead counts toward that page's 30); later pages need no promoted lead.
     listing_items = []
     output_dir = Path(output_dir)
@@ -1745,13 +1857,18 @@ def render_site(store, output_dir, state_dir=None, public=False, include_ids=Non
         status = row[1].get("article_status")
         if row[0]["id"] not in duplicate_ids and not (isinstance(status, dict) and status.get("kind") == "withdrawn"):
             eligible.append(row)
+    # Bind this render's directory to the same visible rows used by the desk.
+    technology_populated = any(category_page_slug(draft.get("category")) == "teknologia"
+                               for _, _, draft, _ in eligible)
+    shell = partial(page, technology_populated=technology_populated)
     subjects = {job["id"]: continuations.subject(packet, draft)
                 for job, packet, draft, _review in articles}
     guide_now = ClockDateTime.now(timezone.utc)
     guides = utility_guides.guides(guide_now)
     events = {guide["path"]: utility_guides.guide_events(guide) for guide in guides}
     reports = continuations.recent_reports(eligible, subjects, guide_now, article_path)
-    train_day = build_train_page(output_dir, state_dir, public, snapshot, continuations.report_links(reports, "rail"))
+    train_day = build_train_page(output_dir, state_dir, public, snapshot, continuations.report_links(reports, "rail"),
+                                 shell=shell)
     catalogue = services.catalogue(guide_now, guides, events, train_day)
     current = services.current(catalogue)
     for job, packet, draft, _review in articles:
@@ -1772,11 +1889,13 @@ def render_site(store, output_dir, state_dir=None, public=False, include_ids=Non
         explainer = packet.get("kind") == "explainer"
         paragraphs = article_paragraphs_html(link, packet, draft)
         source_list = source_list_html(packet["sources"])
-        reuse_rights = reuse_rights_html(packet["sources"])
+        reuse_rights = reuse_rights_html(packet["sources"], correction=job["id"] in corrections)
         image = display_image(draft.get("image"))
         image_url = resolved_image_url(image, state_dir, output_dir, assets) if image else None
         # Public text-only articles have neither a placeholder nor a preview note.
-        figure = article_hero_figure(image, image_url) if image else ""
+        # Amendment markup is also an exact historical verification contract.
+        prioritize = public and job["id"] not in amendments and job["id"] not in corrections
+        figure = article_hero_figure(image, image_url, prioritize=prioritize) if image else ""
         image_note = "" if image or public or "publication_variant" in draft else '<p class="image-note">Ei kuvaa: tekstiversion yksityinen esikatselu.</p>'
         image_rights = image_rights_html(image)
         picks = reviewed_related_picks(job, related_for[job["id"]])
@@ -1795,11 +1914,14 @@ def render_site(store, output_dir, state_dir=None, public=False, include_ids=Non
         withdrawn = isinstance(status_data, dict) and status_data.get("kind") == "withdrawn"
         if status_data is not None and timestamp(status_data["at"]) < timestamp(job["created_at"]):
             raise ValueError("Article status cannot predate publication")
+        if status_data is not None and timestamp(status_data["at"]) > guide_now:
+            raise ValueError("Article status cannot be in the future")
         source_count = len(packet["sources"])
         source_label = "1 uutislähde" if source_count == 1 else f"{source_count} uutislähdettä"
         actions = article_actions_html(link, draft["category"], public, draft["title"])
         service = continuations.match_service(subjects[job["id"]], current)
-        context = article_context_html(job, draft, articles, service=service, now=guide_now)
+        context = article_context_html(job, draft, articles, service=service, now=guide_now,
+                                       primary=_primary_source(packet))
         reading = (f'{figure}{image_note}<div class="content">{paragraphs}</div>'
                    f'{earnings_baseline_html(packet)}')
         afterword = (f'<div class="article-afterword"><div class="article-evidence">'
@@ -1815,8 +1937,9 @@ def render_site(store, output_dir, state_dir=None, public=False, include_ids=Non
         reading_time = (f'<span class="article-reading-time">{reading_time_minutes(draft)} min lukuaika</span>'
                         if not withdrawn else "")
         kind_attribute = ' data-article-kind="explainer"' if explainer else ""
+        article_attribute = ' data-source-correction="1"' if job["id"] in corrections else kind_attribute
         kicker = '<p class="article-kicker">Selittäjä</p>' if explainer else ""
-        body = f'''<article class="story single-article"{kind_attribute}>{breadcrumb}{fixture}{kicker}
+        body = f'''<article class="story single-article"{article_attribute}>{breadcrumb}{fixture}{kicker}
 <h1>{esc(draft["title"])}</h1>
 <p class="article-meta" data-category="{esc(draft["category"])}"{kind_attribute}><span>{"Luonnos · " if not public else ""}Julkaistu&nbsp;{time_html(job["created_at"])}</span>{reading_time}</p>
 {status}{deck}{story_content}</article>'''
@@ -1837,6 +1960,7 @@ def render_site(store, output_dir, state_dir=None, public=False, include_ids=Non
                 link,
                 image_url=image_for_meta,
                 published=published_iso,
+                modified=modified_iso if job["id"] in corrections else None,
                 index=index_policy.indexable(link),
             ) + seo.news_article_jsonld(
                 draft["title"],
@@ -1848,10 +1972,10 @@ def render_site(store, output_dir, state_dir=None, public=False, include_ids=Non
                 image_url=image_for_meta,
                 sources=packet["sources"],
             )
-        rendered_page = page(draft["title"], body, link if public else None, head_meta=head_meta,
+        rendered_page = shell(draft["title"], body, link if public else None, head_meta=head_meta,
                              snapshot=snapshot, active_section=category_route(draft["category"]), article_page=True)
         amendment = amendments.get(job["id"])
-        if public and "publication_variant" in draft:
+        if public and "publication_variant" in draft and job["id"] not in corrections:
             check_article(rendered_page, packet, draft, canonical=SITE_URL.rstrip("/") + link)
         if public and amendment is not None:
             original_packet, canonical = amendment
@@ -1861,14 +1985,21 @@ def render_site(store, output_dir, state_dir=None, public=False, include_ids=Non
             listing_items.append((job, draft, link, date, fixture, image, image_url))
     pages = [listing_items[offset:offset + PAGE_SIZE] for offset in range(0, len(listing_items), PAGE_SIZE)] or [[]]
     page_count = len(pages)
+    # Only the home slice is curated. OG/ItemList share the visible ordering.
+    # RSS, search, categories, pagination boundaries and Tuoreimmat stay chronological.
+    edition = editions.choose(eligible, guide_now, PAGE_SIZE)
+    pages[0] = edition.order(pages[0])
     # A render with fewer stories must not leave its retired archive pages behind.
     prune_stale_listing_pages(output_dir, page_count)
     for page_number, page_items in enumerate(pages, 1):
         path = listing_page_path(page_number)
         page_title = "Uusimmat uutiset" if page_number == 1 else f"Uusimmat uutiset – sivu {page_number}"
+        candidates = (responsive.home_candidates(page_items, output_dir, atomic_write)
+                      if public and page_number == 1 else None)
         listing = listing_page_html(
             page_items, page_number, page_count,
-            archive_items=listing_items if page_number == 1 else None, snapshot=snapshot, current=current)
+            archive_items=listing_items if page_number == 1 else None, snapshot=snapshot, current=current,
+            candidates=candidates, edition=edition if page_number == 1 else None)
         intro_class = "intro homepage-intro visually-hidden" if page_number == 1 else "intro"
         body = f'''<section class="{intro_class}"><h1>{esc(page_title)}</h1></section>
 {listing}'''
@@ -1876,7 +2007,7 @@ def render_site(store, output_dir, state_dir=None, public=False, include_ids=Non
         head_meta = homepage_head_meta(page_items, path=path, page_title=page_title,
                                        start_position=(page_number - 1) * PAGE_SIZE + 1) if public else ""
         listing_path = "index.html" if page_number == 1 else f"sivu/{page_number}/index.html"
-        atomic_write(output_dir / listing_path, page(
+        atomic_write(output_dir / listing_path, shell(
             page_title, body, path if public else None, head_meta=head_meta,
             snapshot=snapshot, active_section="/" if page_number == 1 else LATEST_PATH,
         ))
@@ -1892,7 +2023,7 @@ def render_site(store, output_dir, state_dir=None, public=False, include_ids=Non
             f"Uusimmat {display.lower()}-aiheet.",
             "Ei vielä tarkastettuja uutisia tässä kategoriassa.",
             public, snapshot=snapshot, active_section=path,
-            recovery_html=recovery_links_html(),
+            recovery_html=recovery_links_html(), shell=shell,
         )
     latest_path = LATEST_PATH
     latest_title = "Tuoreimmat uutiset"
@@ -1900,13 +2031,14 @@ def render_site(store, output_dir, state_dir=None, public=False, include_ids=Non
         output_dir, latest_path, listing_items, "Tuoreimmat", latest_title,
         "Kaikki tarkastetut uutiset uusimmasta vanhimpaan.",
         "Ei vielä tarkastettuja uutisia.", public, snapshot=snapshot,
-        active_section=LATEST_PATH, recovery_html=recovery_links_html(),
+        active_section=LATEST_PATH, recovery_html=recovery_links_html(), shell=shell,
     )
     guides_title = "Oppaat"
     guides_note = "Tapahtumat, arjen ohjeet ja tietopalvelut paikkakunnittain ja aiheittain."
     guides_items = [(None, {"title": item.name}, item.path) for item in catalogue.values()]
     directory = guide_directory_html(catalogue, guides_note)
     archive = guides_listing_items(listing_items)
+    archive.sort(key=lambda item: guide_order[item[0]["id"]])
     guides_body = '<div class="portal-list-page"><h2>Syysloma 2026 – arkisto</h2>'
     if archive:
         guides_body += listing_feed_html(archive, "")
@@ -1999,11 +2131,11 @@ def render_site(store, output_dir, state_dir=None, public=False, include_ids=Non
     guides_body += '<section class="portal-list-page" aria-labelledby="oppaat-ajokeli-title"><header class="portal-list-header"><p class="portal-list-header__eyebrow">Liikenne</p><div class="portal-list-header__title"><h2 id="oppaat-ajokeli-title">Tarkista ajokeli ennen matkaa</h2></div><p>Fintrafficin Liikennetilanne-palvelussa voit tarkistaa ajokelin ja tiesääasemien tiedot. Valitse kartalta oman reittisi alue ja tarkista, mille ajankohdalle tieto on annettu. Palvelussa voi olla myös alueita, joista kelitietoa ei ole saatavilla.</p><p class="empty-recovery"><a href="https://liikennetilanne.fintraffic.fi/tie/saa_ja_keliolosuhteet/" rel="noopener noreferrer">Tarkista ajokeli Fintrafficin palvelussa</a></p></header></section>'
     guides_body += '<section class="portal-list-page" aria-labelledby="oppaat-saavaroitukset-title"><header class="portal-list-header"><p class="portal-list-header__eyebrow">Sää</p><div class="portal-list-header__title"><h2 id="oppaat-saavaroitukset-title">Tarkista säävaroituksen alue ja voimassaoloaika</h2></div><p>Valitse Ilmatieteen laitoksen varoituskartasta päivä, jota haluat tarkastella. Avaa kartan alapuolelta oman alueesi tekstilaatikko ja tarkista varoituksen voimassaoloaika sekä vaikutuskuvaus. Pelkkä kartan väri ei kerro kaikkia varoituksen tietoja.</p><p class="empty-recovery"><a href="https://www.ilmatieteenlaitos.fi/varoitukset" rel="noopener noreferrer">Ilmatieteen laitoksen ajantasaiset säävaroitukset</a></p><p class="empty-recovery"><a href="https://www.ilmatieteenlaitos.fi/tietoa-varoituksista" rel="noopener noreferrer">Näin luet varoituskarttaa</a></p></header></section>'
     atomic_write(output_dir / holiday_reference.PATH.strip('/') / 'index.html',
-                 holiday_reference.render(guide_now, page, public, snapshot))
+                 holiday_reference.render(guide_now, shell, public, snapshot))
     for guide in guides:
         guide = {**guide, "related": services.guide_links(guide, catalogue, reports)}
         atomic_write(output_dir / guide['path'].strip('/') / 'index.html',
-                     utility_guides.render_guide(guide, page, public, snapshot, events=events[guide["path"]]))
+                     utility_guides.render_guide(guide, shell, public, snapshot, events=events[guide["path"]]))
         for filename, contents in guide.get('downloads', {}).items():
             atomic_write(output_dir / guide['path'].strip('/') / filename, contents)
     guides_body = directory + guides_contents_html(guides_body) + guides_body
@@ -2012,29 +2144,29 @@ def render_site(store, output_dir, state_dir=None, public=False, include_ids=Non
         description=guides_note,
     ) if public else "")
     atomic_write(output_dir / "oppaat/index.html",
-                 page(guides_title, guides_body, OPPAAT_PATH if public else None, head_meta=guides_meta, snapshot=snapshot))
+                 shell(guides_title, guides_body, OPPAAT_PATH if public else None, head_meta=guides_meta, snapshot=snapshot))
     sources_title = "Lähteet ja toimitus"
     atomic_write(output_dir / "lahteet/index.html",
-                 page(sources_title, sources_page_body(), SOURCES_PATH if public else None, snapshot=snapshot))
+                 shell(sources_title, sources_page_body(), SOURCES_PATH if public else None, snapshot=snapshot))
     about_title = "Tietoa Uutistenlukijasta"
     atomic_write(output_dir / "tietoja/index.html",
-                 page(about_title, about_page_body(), ABOUT_PATH if public else None,
+                 shell(about_title, about_page_body(), ABOUT_PATH if public else None,
                       head_meta=jsonld_script(news_media_organization_jsonld()) if public else "",
                       snapshot=snapshot))
     corrections_title = "Korjausperiaatteet"
     atomic_write(output_dir / "korjaukset/index.html",
-                 page(corrections_title, corrections_page_body(articles),
+                 shell(corrections_title, corrections_page_body(articles),
                       CORRECTIONS_PATH if public else None, snapshot=snapshot))
     method_title = "Tulosuutisten trendiodotus"
     atomic_write(output_dir / "talous/menetelma/index.html",
-                 page(method_title, earnings_method_page_body(),
+                 shell(method_title, earnings_method_page_body(),
                       EARNINGS_METHOD_PATH if public else None, snapshot=snapshot,
                       active_section="/categories/talous/"))
     if public:
         # This noindex page and its bounded index are deliberately absent
         # from the sitemap and RSS. `listing_items` already excludes withdrawn and
         # conservatively detected duplicate records.
-        render_search_surface(output_dir, listing_items, snapshot=snapshot, catalogue=catalogue)
+        render_search_surface(output_dir, listing_items, snapshot=snapshot, catalogue=catalogue, shell=shell)
 
     # Shell assets. The imported theme and everything it loads relatively is copied
     # byte-for-byte into the current assets namespace, so the CSS keeps resolving its
@@ -2043,6 +2175,10 @@ def render_site(store, output_dir, state_dir=None, public=False, include_ids=Non
     atomic_write(output_dir / "favicon.ico", (static_root / "favicon.ico").read_bytes())
     for sheet in sorted((static_root / "css").glob("*.css")):
         atomic_write(output_dir / assets / "css" / sheet.name, sheet.read_bytes())
+    if public:
+        bundle = theme_bundle(static_root)
+        if bundle is not None:
+            atomic_write(output_dir / assets / THEME_BUNDLE, bundle)
     for source_image in sorted((static_root / "images").rglob("*")):
         if source_image.is_file():
             relative = source_image.relative_to(static_root / "images")
@@ -2079,5 +2215,6 @@ def render_site(store, output_dir, state_dir=None, public=False, include_ids=Non
             '<description>Selkeä suomenkielinen uutispalvelu.</description><language>fi</language>'
             + "".join(feed_items) + '</channel></rss>')
     atomic_write(output_dir / "rss.xml", feed)
-    store.mark_rendered([j["id"] for j, _, _, _ in articles])
+    if correction_version is None:
+        store.mark_rendered([j["id"] for j, _, _, _ in articles if j["id"] not in corrections])
     return len(articles)
