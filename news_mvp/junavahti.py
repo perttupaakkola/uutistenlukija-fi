@@ -28,6 +28,7 @@ METHOD = 'scheduled-terminal-v2'
 LEGACY_METHOD = 'last-observed-v1'
 MAX_DAILY_ATTEMPTS = 24
 RECHECK = timedelta(hours=1)
+STALE_RUNNING = timedelta(hours=6)
 CSV_FIELDS = ('date', 'train', 'category', 'origin', 'destination', 'cancelled',
               'arrival_station', 'arrival_delay_minutes', 'on_time', 'within_15_minutes',
               'origin_code', 'destination_code', 'arrival_station_code', 'partly_cancelled')
@@ -162,6 +163,17 @@ def _read(path, default):
         return default
 
 
+def _still_running(rows, now):
+    """Digitraffic can leave runningCurrently set for good on an ad-hoc train
+    that never reports its terminal arrival (MV10411, 14 Dec 2026: the whole
+    day was rejected for 15+ hours). Trust the flag only while the train's
+    latest schedule, estimate or observation is recent; after that it is a
+    genuinely missing terminal report, counted as a gap, not an observation."""
+    times = [datetime.fromisoformat(row[field]) for row in rows
+             for field in ('scheduledTime', 'liveEstimateTime', 'actualTime') if row.get(field)]
+    return not times or max(times) + STALE_RUNNING > now
+
+
 def _validate_day(trains, day, now):
     """Wait for overnight services, but allow a genuinely missing terminal report."""
     seen = set()
@@ -179,7 +191,7 @@ def _validate_day(trains, day, now):
             raise ValueError('Incomplete passenger timetable')
         if terminal.get('cancelled'):
             continue
-        if train.get('runningCurrently'):
+        if train.get('runningCurrently') and _still_running(train['timeTableRows'], now):
             raise ValueError('Train still running')
         if terminal.get('actualTime'):
             if datetime.fromisoformat(terminal['actualTime']).tzinfo is None:

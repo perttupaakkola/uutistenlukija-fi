@@ -4,6 +4,7 @@ import json
 import os
 import re
 import subprocess
+import time
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit
@@ -304,11 +305,46 @@ class HermesModel:
     """Fresh news-mvp profile only. Live profile/OAuth qualification is phase 3."""
     name = "hermes"
 
-    def __init__(self, executable, timeout=300):
+    # 15 Dec 2026: the local Hermes gateway stalled ~51 s resolving tool availability (a
+    # computer-use probe hung) before the writer turn even started; the CLI gave up and exited
+    # non-zero, and story d53ed231 lost an attempt for a fault that says nothing about the story.
+    # A non-login failure that comes back this fast never reached a finished model answer, so it
+    # is retried exactly once inside the same call (bounded: never a second retry).
+    FAST_FAILURE_SECONDS = 120
+    RETRY_PAUSE_SECONDS = 15
+    MAX_DIAGNOSTIC_FILES = 50
+
+    def __init__(self, executable, timeout=300, diagnostics_dir=None):
         # 300s default: a real render measured 208s end to end on 2026-09-18, and the old
         # 180s cap killed the writer call on substantive articles ("TimeoutExpired").
         self.executable, self.timeout = executable, timeout
+        self.diagnostics_dir = Path(diagnostics_dir) if diagnostics_dir else None
         self.receipts = []
+
+    def _record_failure(self, role, result, elapsed, retried):
+        """Keep a private, redacted tail of the CLI's own words for a failed call.
+
+        The error column says "inspect the private runtime diagnostics"; before this nothing was
+        kept, so the 15 Dec failure could not be classified. Never stored in the jobs DB or logs."""
+        if self.diagnostics_dir is None:
+            return
+        from .diagnostics import _SECRET_PATTERNS
+        def tail(value):
+            lines = (value or "").strip().splitlines()[-15:]
+            out = "\n".join(lines)[-2000:]
+            for pattern in _SECRET_PATTERNS:
+                out = pattern.sub("[redacted]", out)
+            return out
+        try:
+            self.diagnostics_dir.mkdir(parents=True, exist_ok=True)
+            stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")
+            record = {"role": role, "exit_code": result.returncode, "elapsed_seconds": round(elapsed, 1),
+                      "retried": retried, "stderr_tail": tail(result.stderr), "stdout_tail": tail(result.stdout)}
+            (self.diagnostics_dir / f"{stamp}-{role}.json").write_text(json.dumps(record, indent=1))
+            for old in sorted(self.diagnostics_dir.glob("*.json"))[:-self.MAX_DIAGNOSTIC_FILES]:
+                old.unlink()
+        except OSError:
+            pass
 
     def call(self, role, packet, draft=None, *, context=None):
         if packet.get("fixture"):
@@ -341,9 +377,19 @@ class HermesModel:
         # Supported profile auth fallback reads the existing shared OAuth store.
         env = {k: os.environ[k] for k in ("HOME", "PATH", "LANG", "LC_ALL", "TZ", "TERM") if k in os.environ}
         env["PYTHONDONTWRITEBYTECODE"] = "1"
-        result = subprocess.run(command, input=prompt, text=True, capture_output=True,
-                                timeout=self.timeout, cwd=ROOT, env=env)
+        def run():
+            started = time.monotonic()
+            done = subprocess.run(command, input=prompt, text=True, capture_output=True,
+                                  timeout=self.timeout, cwd=ROOT, env=env)
+            return done, time.monotonic() - started
+        result, elapsed = run()
+        if (result.returncode and elapsed < self.FAST_FAILURE_SECONDS
+                and not model_login_unavailable(result.stdout + "\n" + result.stderr)):
+            self._record_failure(role, result, elapsed, retried=True)
+            time.sleep(self.RETRY_PAUSE_SECONDS)
+            result, elapsed = run()
         if result.returncode:
+            self._record_failure(role, result, elapsed, retried=False)
             # Runtime diagnostics can include sensitive data; do not persist them.
             if model_login_unavailable(result.stdout + "\n" + result.stderr):
                 raise ModelUnavailable("Editorial model login unavailable; story kept for retry")

@@ -237,6 +237,9 @@ class Junavahti(unittest.TestCase):
             mixed, running, wrong = fixture(), fixture(), fixture()
             mixed[-1]['departureDate'] = '2026-12-07'
             running[-2]['runningCurrently'] = True
+            # Recently observed, so the flag is still trusted (stale flags: see
+            # test_junavahti_stuck_running).
+            running[-2]['timeTableRows'][-1]['actualTime'] = '2026-12-09T15:00:00Z'
             for item in wrong:
                 item['departureDate'] = '2026-12-07'
             for hour, bad in enumerate((mixed, running, wrong, fixture()[:2], fixture()[:3],

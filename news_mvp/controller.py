@@ -98,6 +98,7 @@ def hermes_model(config):
     return HermesModel(
         config.get("hermes_executable", "/home/pertt/.hermes/hermes-agent/venv/bin/hermes"),
         timeout=config["editorial_timeout_seconds"],
+        diagnostics_dir=Path(config["state_dir"]) / "model-failures",
     )
 
 
