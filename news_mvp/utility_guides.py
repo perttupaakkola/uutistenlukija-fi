@@ -9,6 +9,7 @@ from functools import lru_cache
 from zoneinfo import ZoneInfo
 
 from . import kunnallisvero, new_year
+from .christmas_lidl import LIDL_CHECKED, LIDL_ROWS
 from .local_links import bookmark
 
 ORIGIN = 'https://uutistenlukija.fi'
@@ -142,7 +143,6 @@ def _christmas_hours():
         ('Mikkeli', 'Tokmanni (Setrikatu 1)', '8–16', 'suljettu', '10–18', 'https://www.tokmanni.fi/store/mikkeli', 'tarkistettu 11.12.2026'),
         ('Lahti', 'Tokmanni Karisma', '8–14', 'suljettu', '11–19', 'https://www.kauppakeskuskarisma.fi/liikkeet/groceries-and-department-stores/tokmanni/-/152', 'tarkistettu 12.12.2026'),
         ('Espoo', 'K-Citymarket Iso Omena', '7–18', '12–18', '10–21', 'https://www.k-ruoka.fi/artikkelit/aukioloajat', 'uudenvuodenaattona 7–21, uudenvuodenpäivänä 12–18, tarkistettu 12.12.2026'),
-        ('Tampere', 'Lidl Ratina', '9–16', 'suljettu', '10–21', 'https://www.ratina.fi/liikkeet/lidl/', 'uudenvuodenaattona 7–21, uudenvuodenpäivänä 10–21, tarkistettu 12.12.2026'),
         ('Mikkeli', 'Prisma Mikkeli', '7–18', '7–23', '7–23', 'https://suursavo.fi/artikkeli/enemman-aikaa-asiointiin-osuuskauppa-suur-savon-markettien-aukioloajat-laajenevat', 'Osuuskauppa Suur-Savon Prismoissa samat ajat ovat voimassa myös arkipyhinä, vain jouluaatto poikkeaa (tiedote 24.11.2026), tarkistettu 14.12.2026'),
         ('Savonlinna', 'Prisma Savonlinna', '7–18', '7–23', '7–23', 'https://suursavo.fi/artikkeli/enemman-aikaa-asiointiin-osuuskauppa-suur-savon-markettien-aukioloajat-laajenevat', 'Osuuskauppa Suur-Savon Prismoissa samat ajat ovat voimassa myös arkipyhinä, vain jouluaatto poikkeaa (tiedote 24.11.2026), tarkistettu 14.12.2026'),
         ('Pieksämäki', 'Prisma Pieksämäki', '7–18', '7–22', '7–22', 'https://suursavo.fi/artikkeli/enemman-aikaa-asiointiin-osuuskauppa-suur-savon-markettien-aukioloajat-laajenevat', 'Osuuskauppa Suur-Savon Prismoissa samat ajat ovat voimassa myös arkipyhinä, vain jouluaatto poikkeaa (tiedote 24.11.2026), tarkistettu 14.12.2026'),
@@ -241,11 +241,12 @@ def _christmas_hours():
         ('Vihti', 'K-Citymarket Vihti Nummela', '7–20', '9–22', '9–22', 'https://www.k-ruoka.fi/kauppa/k-citymarket-vihti-nummela/aukioloajat', 'uudenvuodenaattona 7–22, uudenvuodenpäivänä 9–22, tarkistettu kaupan omalta sivulta 11.12.2026'),
         ('Ylivieska', 'K-Citymarket Ylivieska', '7–16', '9–22', '9–22', 'https://www.k-ruoka.fi/kauppa/k-citymarket-ylivieska/aukioloajat', 'uudenvuodenaattona 7–22, uudenvuodenpäivänä 9–22, tarkistettu kaupan omalta sivulta 10.12.2026'),
     )
+    shops = shops + LIDL_ROWS
     towns = sorted({row[0] for row in centres + shops})
     parts = ['<p>Jouluaatto on torstai 24.12., joulupäivä perjantai 25.12. ja tapaninpäivä lauantai 26.12.2026. '
              'Liikkeen aukiolo voi poiketa kauppakeskuksen ajoista. Tarkista aika nimen linkistä. '
              'Merkintä ”ei tietoa” tarkoittaa, ettei oppaassa ole kyseisen päivän aikaa. '
-             'Prismojen joulun ajat on tarkistettu myymälöiden omilta S-kaupat-sivuilta 15.12.2026 ja K-Citymarketien ajat kauppojen omilta K-Ruoka-sivuilta 2.–15.12.2026; pääkaupunkiseudun Prismat ovat HOK-Elannon kohdassa.</p>',
+             'Prismojen joulun ajat on tarkistettu myymälöiden omilta S-kaupat-sivuilta 15.12.2026 K-Citymarketien ajat kauppojen omilta K-Ruoka-sivuilta 2.–15.12.2026 ja kaikkien ' + str(len(LIDL_ROWS)) + ' Lidlin ajat myymälöiden omilta Lidl-sivuilta ' + LIDL_CHECKED + ' (useimmat Lidlit ovat jouluaattona auki klo 7–16 tai 7–17, joulupäivänä kiinni ja tapaninpäivänä auki); pääkaupunkiseudun Prismat ovat HOK-Elannon kohdassa.</p>',
              '<p><a href="#myymalat">Alko, HOK-Elanto ja Posti</a></p>', _town_lookup(towns)]
     for town in towns:
         parts.append(f'<section id="{_anchor(town)}"><h3>{html.escape(town)}</h3>')
