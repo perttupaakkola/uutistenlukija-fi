@@ -50,7 +50,7 @@ GUIDE_UPDATED = (
     '2026-10-14', '2026-10-12', '2026-10-27', '2026-11-06', '2026-10-13',
     '2026-10-18', '2026-10-15', '2026-10-15', '2026-10-20', '2026-10-15',
     '2026-10-14', '2026-10-18', '2026-10-15', '2026-10-15', '2026-10-16',
-    '2026-10-16', '2026-12-14', '2026-11-19', '2026-12-11', '2026-11-01',
+    '2026-10-16', '2026-12-15', '2026-11-19', '2026-12-11', '2026-11-01',
     '2026-11-03', '2026-12-08', '2026-11-17', '2026-11-02', '2026-12-14', '2026-11-18',
     None, kunnallisvero.UPDATED,  # New Year carries its own reviewed revision.
 )
@@ -116,7 +116,7 @@ def _christmas_hours():
         ('Rovaniemi', 'Revontuli', 'suljettu', 'suljettu', '12–18', 'https://www.kauppakeskusrevontuli.fi/myymalat-ja-aukioloajat/', ''),
     )
     shops = (
-        ('Turku', 'K-Citymarket Skanssi', 'ei tietoa', '7–23', 'ei tietoa', 'https://skanssi.fi/aukioloajat', ''),
+        ('Turku', 'K-Citymarket Skanssi', '7–23', '7–23', '7–23', 'https://www.k-ruoka.fi/kauppa/k-citymarket-turku-skanssi/aukioloajat', 'tarkistettu kaupan omalta sivulta 14.12.2026'),
         ('Kuopio', 'K-Supermarket Matkus', 'suljettu', 'suljettu', '10–19', 'https://www.matkus.fi/fi/aukioloajat', 'uudenvuodenaattona 9–19, tarkistettu 12.12.2026'),
         ('Helsinki', 'Stockmann keskusta', '9–14', 'suljettu', '12–18', 'https://www.stockmann.com/kategoria/aukioloajat', '16.–23.12. ma–pe 10–21, la 10–20 ja su 11–20, uudenvuodenaattona 10–18'),
         ('Espoo', 'Stockmann Tapiola', '9–13', 'suljettu', '12–18', 'https://www.stockmann.com/kategoria/aukioloajat', 'uudenvuodenaattona 10–18'),
@@ -132,7 +132,7 @@ def _christmas_hours():
         ('Kerava', 'K-Citymarket', '8–16', '10–20', '10–20', 'https://www.k-ruoka.fi/kauppa/k-citymarket-kerava/aukioloajat', 'tarkistettu 8.12.2026'),
         ('Oulu', 'K-Citymarket Raksila', '8–16', '12–18', '10–21', 'https://www.k-ruoka.fi/kauppa/k-citymarket-oulu-raksila/aukioloajat', 'tarkistettu 8.12.2026'),
         ('Helsinki', 'K-Citymarket Itäkeskus', '24 h', '24 h', 'ei tietoa', 'https://www.k-ruoka.fi/kauppa/k-citymarket-helsinki-itakeskus/aukioloajat', 'tarkistettu 8.12.2026'),
-        ('Turku', 'K-Citymarket Kupittaa', '24 h', '24 h', 'ei tietoa', 'https://www.k-ruoka.fi/kauppa/k-citymarket-turku-kupittaa/aukioloajat', 'tarkistettu 8.12.2026'),
+        ('Turku', 'K-Citymarket Kupittaa', '24 h', '24 h', '24 h', 'https://www.k-ruoka.fi/kauppa/k-citymarket-turku-kupittaa/aukioloajat', 'uudenvuodenaattona ja uudenvuodenpäivänä 24 h, tarkistettu kaupan omalta sivulta 14.12.2026'),
         ('Kouvola', 'K-Citymarket Veturi', '8–14', '10–18', '10–20', 'https://www.kauppakeskusveturi.fi/liikkeet/grocery/k-citymarket/-/5f', 'tarkistettu 12.12.2026'),
         ('Tornio', 'K-Citymarket Rajalla', '8–15', '10–18', '10–18', 'https://rajallakauppakeskus.fi/liikkeet/paivittaistavarat-ja-tavaratalot/k-citymarket/-/15f', 'tarkistettu 12.12.2026'),
         ('Helsinki', 'K-Citymarket Columbus (Vuosaari)', '7–21', '11–20', '9–23', 'https://columbus.fi/liikkeet/k-citymarket-columbus/', 'uudenvuodenaattona 7–23, tarkistettu 12.12.2026'),
@@ -201,12 +201,51 @@ def _christmas_hours():
         ('Varkaus', 'Prisma Varkaus', '7–16', '10–18', '7–22', 'https://www.s-kaupat.fi/myymala/prisma-varkaus/726015093', ''),
         ('Ylivieska', 'Prisma Ylivieska', '7–16', 'suljettu', '7–22', 'https://www.s-kaupat.fi/myymala/prisma-ylivieska/685834236', ''),
         ('Ylöjärvi', 'Prisma Ylöjärvi', '7–16', '10–22', '9–22', 'https://www.s-kaupat.fi/myymala/prisma-ylojarvi/726308750', ''),
+        ('Helsinki', 'K-Citymarket Helsinki Malmi', '7–18', '10–18', '9–21', 'https://www.k-ruoka.fi/kauppa/k-citymarket-helsinki-malmi/aukioloajat', 'uudenvuodenaattona 7–21, uudenvuodenpäivänä 9–21, tarkistettu kaupan omalta sivulta 11.12.2026'),
+        ('Helsinki', 'K-Citymarket Helsinki Ruoholahti', '24 h', '24 h', '24 h', 'https://www.k-ruoka.fi/kauppa/k-citymarket-helsinki-ruoholahti/aukioloajat', 'uudenvuodenaattona 24 h, uudenvuodenpäivänä 24 h, tarkistettu kaupan omalta sivulta 13.12.2026'),
+        ('Hämeenlinna', 'K-Citymarket Hämeenlinna Tiiriö', '8–19', '9–20', '9–22', 'https://www.k-ruoka.fi/kauppa/k-citymarket-hameenlinna-tiirio/aukioloajat', 'uudenvuodenaattona 7–22, uudenvuodenpäivänä 9–22, tarkistettu kaupan omalta sivulta 14.12.2026'),
+        ('Joensuu', 'K-Citymarket Joensuu Keskusta', '7–16', '10–16', '9–23', 'https://www.k-ruoka.fi/kauppa/k-citymarket-joensuu-keskusta/aukioloajat', 'uudenvuodenaattona 7–23, uudenvuodenpäivänä 9–23, tarkistettu kaupan omalta sivulta 15.12.2026'),
+        ('Joensuu', 'K-Citymarket Joensuu Pilkko', '8–18', '8–22', '8–22', 'https://www.k-ruoka.fi/kauppa/k-citymarket-joensuu-pilkko/aukioloajat', 'uudenvuodenaattona 8–22, uudenvuodenpäivänä 8–22, tarkistettu kaupan omalta sivulta 14.12.2026'),
+        ('Jyväskylä', 'K-Citymarket Jyväskylä Keljo', '8–16', '10–21', '10–21', 'https://www.k-ruoka.fi/kauppa/k-citymarket-jyvaskyla-keljo/aukioloajat', 'uudenvuodenaattona 8–21, uudenvuodenpäivänä 10–20, tarkistettu kaupan omalta sivulta 15.12.2026'),
+        ('Jyväskylä', 'K-Citymarket Jyväskylä Seppälä', '8–16', '10–21', '10–21', 'https://www.k-ruoka.fi/kauppa/k-citymarket-jyvaskyla-seppala/aukioloajat', 'uudenvuodenaattona 8–21, tarkistettu kaupan omalta sivulta 15.12.2026'),
+        ('Kajaani', 'K-Citymarket Kajaani', '8–15', '10–19', '10–21', 'https://www.k-ruoka.fi/kauppa/k-citymarket-kajaani/aukioloajat', 'uudenvuodenaattona 7–19, uudenvuodenpäivänä 10–21, tarkistettu kaupan omalta sivulta 15.12.2026'),
+        ('Kemi', 'K-Citymarket Kemi', '9–15', '10–18', '12–18', 'https://www.k-ruoka.fi/kauppa/k-citymarket-kemi/aukioloajat', 'uudenvuodenaattona 8–19, uudenvuodenpäivänä 12–18, tarkistettu kaupan omalta sivulta 15.12.2026'),
+        ('Kirkkonummi', 'K-Citymarket Kirkkonummi', '7–18', '9–22', '9–22', 'https://www.k-ruoka.fi/kauppa/k-citymarket-kirkkonummi/aukioloajat', 'uudenvuodenaattona 7–22, uudenvuodenpäivänä 9–22, tarkistettu kaupan omalta sivulta 11.12.2026'),
+        ('Kokkola', 'K-Citymarket Kokkola', '7–14', '12–18', '9–21', 'https://www.k-ruoka.fi/kauppa/k-citymarket-kokkola/aukioloajat', 'uudenvuodenaattona 7–21, uudenvuodenpäivänä 9–21, tarkistettu kaupan omalta sivulta 11.12.2026'),
+        ('Kouvola', 'K-Citymarket Kouvola, Kuusankoski', '8–14', '10–18', '10–20', 'https://www.k-ruoka.fi/kauppa/k-citymarket-kouvola/aukioloajat', 'uudenvuodenpäivänä 8–21, tarkistettu kaupan omalta sivulta 6.12.2026'),
+        ('Kuopio', 'K-Citymarket Kuopio Haapaniemi', '6–18', '9–18', '6–21', 'https://www.k-ruoka.fi/kauppa/k-citymarket-kuopio-haapaniemi/aukioloajat', 'uudenvuodenaattona 6–23, uudenvuodenpäivänä 6–23, tarkistettu kaupan omalta sivulta 3.12.2026'),
+        ('Kuopio', 'K-Citymarket Kuopio Päiväranta', '7–18', '9–20', '7–22', 'https://www.k-ruoka.fi/kauppa/k-citymarket-kuopio-paivaranta/aukioloajat', 'uudenvuodenaattona 7–22, uudenvuodenpäivänä 7–22, tarkistettu kaupan omalta sivulta 10.12.2026'),
+        ('Kuusamo', 'K-Citymarket Kuusamo', '8–15', '12–18', '10–21', 'https://www.k-ruoka.fi/kauppa/k-citymarket-kuusamo/aukioloajat', 'uudenvuodenaattona 8–21, uudenvuodenpäivänä 8–21, tarkistettu kaupan omalta sivulta 11.12.2026'),
+        ('Lempäälä', 'K-Citymarket Lempäälä Ideapark', '8–15', '10–17', '10–22', 'https://www.k-ruoka.fi/kauppa/k-citymarket-lempaala-ideapark/aukioloajat', 'uudenvuodenaattona 8–19, uudenvuodenpäivänä 10–22, tarkistettu kaupan omalta sivulta 15.12.2026'),
+        ('Lohja', 'K-Citymarket Lohja', '8–15', '9–22', '9–22', 'https://www.k-ruoka.fi/kauppa/k-citymarket-lohja/aukioloajat', 'uudenvuodenaattona 8–22, uudenvuodenpäivänä 9–21, tarkistettu kaupan omalta sivulta 14.12.2026'),
+        ('Mikkeli', 'K-Citymarket Mikkeli', '7–18', '9–18', '9–22', 'https://www.k-ruoka.fi/kauppa/k-citymarket-mikkeli/aukioloajat', 'uudenvuodenaattona 7–22, uudenvuodenpäivänä 9–22, tarkistettu kaupan omalta sivulta 11.12.2026'),
+        ('Mäntsälä', 'K-Citymarket Mäntsälä', '7–18', '9–21', '9–21', 'https://www.k-ruoka.fi/kauppa/k-citymarket-mantsala/aukioloajat', 'uudenvuodenaattona 7–22, uudenvuodenpäivänä 10–22, tarkistettu kaupan omalta sivulta 11.12.2026'),
+        ('Nokia', 'K-Citymarket Nokia', '7–22', '9–22', '9–22', 'https://www.k-ruoka.fi/kauppa/k-citymarket-nokia/aukioloajat', 'uudenvuodenaattona 7–22, uudenvuodenpäivänä 9–22, tarkistettu kaupan omalta sivulta 10.12.2026'),
+        ('Nurmijärvi', 'K-Citymarket Klaukkala', '7–18', '9–20', '9–21', 'https://www.k-ruoka.fi/kauppa/k-citymarket-klaukkala/aukioloajat', 'uudenvuodenaattona 7–21, uudenvuodenpäivänä 9–21, tarkistettu kaupan omalta sivulta 11.12.2026'),
+        ('Oulu', 'K-Citymarket Oulu Kaakkuri', '7–16', '12–18', '10–21', 'https://www.k-ruoka.fi/kauppa/k-citymarket-oulu-kaakkuri/aukioloajat', 'uudenvuodenaattona 7–21, uudenvuodenpäivänä 10–21, tarkistettu kaupan omalta sivulta 2.12.2026'),
+        ('Riihimäki', 'K-Citymarket Riihimäki', '7–19', '9–23', '9–23', 'https://www.k-ruoka.fi/kauppa/k-citymarket-riihimaki/aukioloajat', 'uudenvuodenaattona 7–21, uudenvuodenpäivänä 9–21, tarkistettu kaupan omalta sivulta 14.12.2026'),
+        ('Rovaniemi', 'K-Citymarket Rovaniemi, Saarenkylä', '8–19', '9–22', '9–22', 'https://www.k-ruoka.fi/kauppa/k-citymarket-rovaniemi/aukioloajat', 'tarkistettu kaupan omalta sivulta 15.12.2026'),
+        ('Salo', 'K-Citymarket Salo', '7–23', '7–23', '7–23', 'https://www.k-ruoka.fi/kauppa/k-citymarket-salo/aukioloajat', 'uudenvuodenaattona 7–23, uudenvuodenpäivänä 7–23, tarkistettu kaupan omalta sivulta 15.12.2026'),
+        ('Seinäjoki', 'K-Citymarket Seinäjoki Päivölä', '8–17', '10–20', '10–20', 'https://www.k-ruoka.fi/kauppa/k-citymarket-seinajoki-paivola/aukioloajat', 'uudenvuodenaattona 7–20, uudenvuodenpäivänä 10–20, tarkistettu kaupan omalta sivulta 10.12.2026'),
+        ('Tampere', 'K-Citymarket Tampere Lielahti', '8–16', '10–18', '10–22', 'https://www.k-ruoka.fi/kauppa/k-citymarket-tampere-lielahti/aukioloajat', 'uudenvuodenaattona 8–21, uudenvuodenpäivänä 10–20, tarkistettu kaupan omalta sivulta 10.12.2026'),
+        ('Tampere', 'K-Citymarket Tampere Linnainmaa', '8–16', '10–20', '10–20', 'https://www.k-ruoka.fi/kauppa/k-citymarket-tampere-linnainmaa/aukioloajat', 'uudenvuodenaattona 7–21, uudenvuodenpäivänä 9–23, tarkistettu kaupan omalta sivulta 12.12.2026'),
+        ('Tampere', 'K-Citymarket Tampere Turtola', '24 h', '24 h', '24 h', 'https://www.k-ruoka.fi/kauppa/k-citymarket-tampere-turtola/aukioloajat', 'uudenvuodenaattona 24 h, uudenvuodenpäivänä 24 h, tarkistettu kaupan omalta sivulta 10.12.2026'),
+        ('Turku', 'K-Citymarket Turku Länsikeskus', '24 h', '24 h', '24 h', 'https://www.k-ruoka.fi/kauppa/k-citymarket-turku-lansikeskus/aukioloajat', 'uudenvuodenaattona 24 h, uudenvuodenpäivänä 24 h, tarkistettu kaupan omalta sivulta 15.12.2026'),
+        ('Vaasa', 'K-Citymarket Vaasa Kivihaka', '7–16', '7–19', '9–23', 'https://www.k-ruoka.fi/kauppa/k-citymarket-vaasa-kivihaka/aukioloajat', 'uudenvuodenaattona 7–21, uudenvuodenpäivänä 9–23, tarkistettu kaupan omalta sivulta 9.12.2026'),
+        ('Valkeakoski', 'K-Citymarket Valkeakoski', '7–18', '9–22', '9–22', 'https://www.k-ruoka.fi/kauppa/k-citymarket-valkeakoski/aukioloajat', 'uudenvuodenaattona 7–20, uudenvuodenpäivänä 9–22, tarkistettu kaupan omalta sivulta 12.12.2026'),
+        ('Vantaa', 'K-Citymarket Vantaa Jumbo', '6–18', '10–21', '6–24', 'https://www.k-ruoka.fi/kauppa/k-citymarket-vantaa-jumbo/aukioloajat', 'tarkistettu kaupan omalta sivulta 13.12.2026'),
+        ('Vantaa', 'K-Citymarket Vantaa Kivistö', '7–23', '7–23', '7–23', 'https://www.k-ruoka.fi/kauppa/k-citymarket-vantaa-kivisto/aukioloajat', 'uudenvuodenaattona 7–23, uudenvuodenpäivänä 7–23, tarkistettu kaupan omalta sivulta 14.12.2026'),
+        ('Vantaa', 'K-Citymarket Vantaa Koivukylä', '8–19', '10–20', '10–20', 'https://www.k-ruoka.fi/kauppa/k-citymarket-vantaa-koivukyla/aukioloajat', 'uudenvuodenaattona 7–21, uudenvuodenpäivänä 10–20, tarkistettu kaupan omalta sivulta 14.12.2026'),
+        ('Vantaa', 'K-Citymarket Vantaa Myyrmäki', '6–18', '9–21', '9–24', 'https://www.k-ruoka.fi/kauppa/k-citymarket-vantaa-myyrmaki/aukioloajat', 'uudenvuodenaattona 6–24, uudenvuodenpäivänä 9–24, tarkistettu kaupan omalta sivulta 15.12.2026'),
+        ('Vantaa', 'K-Citymarket Vantaa Tammisto', '24 h', '24 h', '24 h', 'https://www.k-ruoka.fi/kauppa/k-citymarket-vantaa-tammisto/aukioloajat', 'uudenvuodenaattona 24 h, uudenvuodenpäivänä 24 h, tarkistettu kaupan omalta sivulta 15.12.2026'),
+        ('Vihti', 'K-Citymarket Vihti Nummela', '7–20', '9–22', '9–22', 'https://www.k-ruoka.fi/kauppa/k-citymarket-vihti-nummela/aukioloajat', 'uudenvuodenaattona 7–22, uudenvuodenpäivänä 9–22, tarkistettu kaupan omalta sivulta 11.12.2026'),
+        ('Ylivieska', 'K-Citymarket Ylivieska', '7–16', '9–22', '9–22', 'https://www.k-ruoka.fi/kauppa/k-citymarket-ylivieska/aukioloajat', 'uudenvuodenaattona 7–22, uudenvuodenpäivänä 9–22, tarkistettu kaupan omalta sivulta 10.12.2026'),
     )
     towns = sorted({row[0] for row in centres + shops})
     parts = ['<p>Jouluaatto on torstai 24.12., joulupäivä perjantai 25.12. ja tapaninpäivä lauantai 26.12.2026. '
              'Liikkeen aukiolo voi poiketa kauppakeskuksen ajoista. Tarkista aika nimen linkistä. '
              'Merkintä ”ei tietoa” tarkoittaa, ettei oppaassa ole kyseisen päivän aikaa. '
-             'Prismojen joulun ajat on tarkistettu myymälöiden omilta S-kaupat-sivuilta 15.12.2026; pääkaupunkiseudun Prismat ovat HOK-Elannon kohdassa.</p>',
+             'Prismojen joulun ajat on tarkistettu myymälöiden omilta S-kaupat-sivuilta 15.12.2026 ja K-Citymarketien ajat kauppojen omilta K-Ruoka-sivuilta 2.–15.12.2026; pääkaupunkiseudun Prismat ovat HOK-Elannon kohdassa.</p>',
              '<p><a href="#myymalat">Alko, HOK-Elanto ja Posti</a></p>', _town_lookup(towns)]
     for town in towns:
         parts.append(f'<section id="{_anchor(town)}"><h3>{html.escape(town)}</h3>')

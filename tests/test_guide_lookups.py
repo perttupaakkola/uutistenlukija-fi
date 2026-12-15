@@ -31,7 +31,7 @@ class GuideLookups(unittest.TestCase):
                       for n, page in cls.pages.items()}
 
     def test_fragment_fallback_keeps_all_towns_links_and_sources(self):
-        for n, expected, towns in ((NEW_YEAR, 57, 52), (MARKETS, 605, 233), (LUCIA, 82, 42), (HOURS, 0, 25)):
+        for n, expected, towns in ((NEW_YEAR, 57, 52), (MARKETS, 605, 233), (LUCIA, 82, 42), (HOURS, 0, 57)):
             with self.subTest(path=self.edition[n]['path']):
                 body = self.bodies[n]
                 self.assertEqual(len(self.events[n]), expected)
@@ -83,8 +83,8 @@ class GuideLookups(unittest.TestCase):
         self.assertLess(body.index('href="#aukioloajat"'), body.index('class="lead"'))
         self.assertLess(body.index('id="aukioloajat"'), body.index('Koulujen joululoma 2026'))
         self.assertIn('maanantaista perjantaihin ja jouluaatto sekä pyhät ovat vapaita', body)
-        self.assertIn('<time datetime="2026-12-14">14.12.2026</time>', body)
-        self.assertIn('"dateModified": "2026-12-14"', self.pages[HOURS])
+        self.assertIn('<time datetime="2026-12-15">15.12.2026</time>', body)
+        self.assertIn('"dateModified": "2026-12-15"', self.pages[HOURS])
         tables = re.findall('<table>.*?</table>', body)
         for table in tables:
             self.assertEqual(re.findall('<th scope="col">(.*?)</th>', table)[1:], ['24.12.', '25.12.', '26.12.'])
@@ -92,12 +92,12 @@ class GuideLookups(unittest.TestCase):
             for row in re.findall('<tr><th scope="row">(.*?)</tr>', table):
                 self.assertEqual(row.count('<td>'), 3)
                 self.assertIn('href="https://', row)
-        self.assertEqual(len(rows(body)), 63)
+        self.assertEqual(len(rows(body)), 160)
         self.assertIn('Rewell 8–15 suljettu 10–21', rows(body))
         self.assertIn('Duo (Hervanta) 7–18 12–19 9–22', rows(body))
         self.assertIn('Veturi suljettu suljettu 10–18', rows(body))
         self.assertIn('K-Citymarket Veturi 8–14 10–18 10–20', rows(body))
-        self.assertIn('K-Citymarket Skanssi ei tietoa 7–23 ei tietoa', rows(body))
+        self.assertIn('K-Citymarket Skanssi 7–23 7–23 7–23', rows(body))
         self.assertIn('ravintolat voivat olla auki pidempään', body)
         self.assertIn('href="https://www.rewell.fi/aukioloajat/"', body)
 
