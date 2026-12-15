@@ -31,7 +31,7 @@ class GuideLookups(unittest.TestCase):
                       for n, page in cls.pages.items()}
 
     def test_fragment_fallback_keeps_all_towns_links_and_sources(self):
-        for n, expected, towns in ((NEW_YEAR, 57, 52), (MARKETS, 605, 233), (LUCIA, 82, 42), (HOURS, 0, 102)):
+        for n, expected, towns in ((NEW_YEAR, 57, 52), (MARKETS, 605, 233), (LUCIA, 82, 42), (HOURS, 0, 211)):
             with self.subTest(path=self.edition[n]['path']):
                 body = self.bodies[n]
                 self.assertEqual(len(self.events[n]), expected)
@@ -92,7 +92,8 @@ class GuideLookups(unittest.TestCase):
             for row in re.findall('<tr><th scope="row">(.*?)</tr>', table):
                 self.assertEqual(row.count('<td>'), 3)
                 self.assertIn('href="https://', row)
-        self.assertEqual(len(rows(body)), 368)
+        self.assertEqual(len(rows(body)), 762)
+        self.assertIn('S-market Kehätie 7–15 10–18 8–22', rows(body))
         self.assertIn('Lidl Ratina (Vuolteenkatu 1) 9–16 suljettu 10–21', rows(body))
         self.assertIn('Lidl Hallituskatu 14-16 7–17 suljettu 8–21', rows(body))
         self.assertIn('Rewell 8–15 suljettu 10–21', rows(body))

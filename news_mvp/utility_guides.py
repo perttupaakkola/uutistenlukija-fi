@@ -10,6 +10,7 @@ from zoneinfo import ZoneInfo
 
 from . import kunnallisvero, new_year
 from .christmas_lidl import LIDL_CHECKED, LIDL_ROWS
+from .christmas_smarket import SMARKET_CHECKED, SMARKET_ROWS
 from .local_links import bookmark
 
 ORIGIN = 'https://uutistenlukija.fi'
@@ -241,12 +242,12 @@ def _christmas_hours():
         ('Vihti', 'K-Citymarket Vihti Nummela', '7–20', '9–22', '9–22', 'https://www.k-ruoka.fi/kauppa/k-citymarket-vihti-nummela/aukioloajat', 'uudenvuodenaattona 7–22, uudenvuodenpäivänä 9–22, tarkistettu kaupan omalta sivulta 11.12.2026'),
         ('Ylivieska', 'K-Citymarket Ylivieska', '7–16', '9–22', '9–22', 'https://www.k-ruoka.fi/kauppa/k-citymarket-ylivieska/aukioloajat', 'uudenvuodenaattona 7–22, uudenvuodenpäivänä 9–22, tarkistettu kaupan omalta sivulta 10.12.2026'),
     )
-    shops = shops + LIDL_ROWS
+    shops = shops + LIDL_ROWS + SMARKET_ROWS
     towns = sorted({row[0] for row in centres + shops})
     parts = ['<p>Jouluaatto on torstai 24.12., joulupäivä perjantai 25.12. ja tapaninpäivä lauantai 26.12.2026. '
              'Liikkeen aukiolo voi poiketa kauppakeskuksen ajoista. Tarkista aika nimen linkistä. '
              'Merkintä ”ei tietoa” tarkoittaa, ettei oppaassa ole kyseisen päivän aikaa. '
-             'Prismojen joulun ajat on tarkistettu myymälöiden omilta S-kaupat-sivuilta 15.12.2026 K-Citymarketien ajat kauppojen omilta K-Ruoka-sivuilta 2.–15.12.2026 ja kaikkien ' + str(len(LIDL_ROWS)) + ' Lidlin ajat myymälöiden omilta Lidl-sivuilta ' + LIDL_CHECKED + ' (useimmat Lidlit ovat jouluaattona auki klo 7–16 tai 7–17, joulupäivänä kiinni ja tapaninpäivänä auki); pääkaupunkiseudun Prismat ovat HOK-Elannon kohdassa.</p>',
+             'Prismojen joulun ajat on tarkistettu myymälöiden omilta S-kaupat-sivuilta 15.12.2026 K-Citymarketien ajat kauppojen omilta K-Ruoka-sivuilta 2.–15.12.2026 ja kaikkien ' + str(len(LIDL_ROWS)) + ' Lidlin ajat myymälöiden omilta Lidl-sivuilta ' + LIDL_CHECKED + ' (useimmat Lidlit ovat jouluaattona auki klo 7–16 tai 7–17, joulupäivänä kiinni ja tapaninpäivänä auki); ' + str(len(SMARKET_ROWS)) + ' S-marketin ajat myymälöiden omilta S-kaupat-sivuilta ' + SMARKET_CHECKED + ' (mukana ne S-marketit, joiden osuuskauppa oli jo merkinnyt joulun poikkeusajat); pääkaupunkiseudun Prismat ovat HOK-Elannon kohdassa.</p>',
              '<p><a href="#myymalat">Alko, HOK-Elanto ja Posti</a></p>', _town_lookup(towns)]
     for town in towns:
         parts.append(f'<section id="{_anchor(town)}"><h3>{html.escape(town)}</h3>')
