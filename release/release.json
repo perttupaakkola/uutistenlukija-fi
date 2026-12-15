@@ -4,446 +4,55 @@
   "origin": "https://uutistenlukija.fi",
   "ga4_id": "G-35XERS8V6J",
   "source_commit": "ff8f1d7d49928e20fcd4a41081def2183611d7bb",
-  "job_id": "a8241d579205921e646ffb359b303cfc7a354ad7def7e8c2c2b2321576886987",
-  "packet_sha256": "8953c12ef77c4f4a74c55c5aa7bcba956d60b63ca4ceee7447056bb71b9fa26f",
-  "draft_sha256": "75afaa96885563d9a3373ad33368faf47ad0ec14142ffe61cbd6080577d31653",
-  "image_sha256": "e5a01b06c2f95c3d19e5a6c17e981278f8c460e0d16e6b63b2f12fdd55ea9ac4",
+  "job_id": "d4308e806f6e486ae7af88f0ee27d46c850325e1c4d1d146ab4adf3e0df4297e",
+  "packet_sha256": "545e7681632be62d733302610b186090e293f4a6643a4441db6fef1ad4cc166c",
+  "draft_sha256": "1769225f283f979a8f6e1959aa1eaefad51f052e59cf032b5b492c1d37d97055",
+  "image_sha256": "679ce17a2fca5c82b0aef7e1183dabab0c4c76d4206671ea7a582c409603340e",
   "text_only": {
     "policy": "official-text-v1",
     "policy_sha256": "d01ef84b79a4da8fa0dfa006a670e7fcb06acd84f4a5adaa43a0536b0f4742c8",
-    "provenance_sha256": "29eb72a5948990a92d5ecd301119805dc79eaa32519eb11500d658fe7d00c1f3"
+    "provenance_sha256": "f5422e459793eef81a8d0336caeddecc7a5ca5855b6914395c0e00d9d9c6ea35"
   },
-  "stock_image": {
-    "alt": "Kuvituskuva: Leveät kiviportaat ja tummat metallikaiteet johtavat koristeellisen keltaisen rakennuksen kaarioville.",
-    "caption": "Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.",
-    "classifier_output": {
-      "category": "Kotimaa",
-      "concepts": [
-        {
-          "depictable_scene": "Lisensoitu todellinen valokuva Oulun kaupungintalon julkisivusta ja pääsisäänkäynnistä kadulta päin kuvattuna, rakennus kokonaan näkyvissä kuvan pääaiheena.",
-          "must_avoid": [
-            "identifiable people in the foreground",
-            "unrelated buildings as the main subject"
-          ],
-          "must_show": [
-            "Oulu city hall building facade",
-            "main entrance of the historic building"
-          ],
-          "rank": 1,
-          "safe_to_generate": false,
-          "search_queries": [
-            "Oulun kaupungintalo",
-            "Oulu city hall",
-            "Oulun kaupungintalo julkisivu",
-            "Oulu city hall building exterior"
-          ],
-          "subject": "Oulun kaupungin hallintorakennus, kaupungintalo"
-        },
-        {
-          "depictable_scene": "Suuret painetut kaupunkikarttapaperit levitettyinä vaalealle puupöydälle, katuverkon viivat, korttelirajat ja vesistöjen siniset alueet näkyvissä, osa arkeista rullalle käärittyinä pöydän reunalla, tasainen luonnonvalo ikkunasta.",
-          "must_avoid": [
-            "people, faces, hands or any body parts",
-            "readable text, place names or logos",
-            "computer screens or server equipment"
-          ],
-          "must_show": [
-            "large paper map sheet with street grid lines",
-            "rolled paper map sheets"
-          ],
-          "rank": 2,
-          "safe_to_generate": true,
-          "search_queries": [
-            "paper city map sheets",
-            "kaupunkisuunnittelu kartta paperi",
-            "printed street map on table",
-            "rolled city plan maps",
-            "Oulu kaupunkikartta paperi"
-          ],
-          "subject": "kaupunkisuunnittelu ja kartta-aineistojen kauppa"
-        },
-        {
-          "depictable_scene": "Tyhjä tasainen rakennustontti, jonka kulmiin on lyöty maahan puiset merkkipaalut, paalujen välillä kiristetty merkintänaru, taustalla matalaa pensaikkoa ja harmaa pilvinen taivas.",
-          "must_avoid": [
-            "people, faces, hands or any body parts",
-            "construction machinery",
-            "readable signs or text"
-          ],
-          "must_show": [
-            "wooden survey marker stakes in the ground",
-            "empty flat building plot"
-          ],
-          "rank": 3,
-          "safe_to_generate": true,
-          "search_queries": [
-            "empty building plot stakes",
-            "tyhjä rakennustontti",
-            "wooden survey stakes plot",
-            "rakennustontti merkkipaalut",
-            "Oulu rakennustontti"
-          ],
-          "subject": "tonttipalvelua koskeva rakennustontti"
-        }
-      ],
-      "version": "article-first-v1"
-    },
-    "credit": "Photo by Estormiz on Wikimedia Commons",
-    "depicted": null,
-    "generated": false,
-    "hotlink": false,
-    "license": "CC0",
-    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "local_path": "media/e5a01b06c2f95c3d19e5a6c17e981278f8c460e0d16e6b63b2f12fdd55ea9ac4.jpg",
-    "pixel_review": {
-      "alt_fi": "Leveät kiviportaat ja tummat metallikaiteet johtavat koristeellisen keltaisen rakennuksen kaarioville.",
-      "approved": true,
-      "article_text_sha256": "d22ea3c37bcd0555163f0e870e9419dce0c9af975fbc5faeb5412a2246f096be",
-      "concept_sha256": "d15bdd63f7a4f2a1baee943543b3ef95a1677b7e7851a6c786f0222c13e7f73a",
-      "description": "Broad stone stairs with dark metal railings lead to three arched wooden doorways in an ornate ochre building facade. No people are visible.",
-      "face_audit": {
-        "children_faces_present": false,
-        "reason": "The image shows a building entrance and stairs with no visible people or faces.",
-        "recognizable_faces_present": false,
-        "visible_people_count": 0
-      },
-      "fit_score": 8,
-      "image_sha256": "e5a01b06c2f95c3d19e5a6c17e981278f8c460e0d16e6b63b2f12fdd55ea9ac4",
-      "model": "codex-oauth:gpt-6.1-sol",
-      "must_show_visible": [
-        true,
-        true
-      ],
-      "no_people": true,
-      "reason": "The visible historic facade and entrance are compatible with the supplied Oulu City Hall identity, providing a concrete municipal subject relevant to the city's service outage. The photograph shows only part of the building rather than the entire building requested in the concept, and does not document the suspected breach or outage.",
-      "reviewed_at": "2026-12-14T16:33:44.315762+00:00",
-      "source_context": {
-        "image_sha256": "e5a01b06c2f95c3d19e5a6c17e981278f8c460e0d16e6b63b2f12fdd55ea9ac4",
-        "license": "CC0",
-        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "photo_id": "wikimedia-84557847",
-        "photo_url": "https://commons.wikimedia.org/wiki/File:Oulu%20City%20Hall%20Stairs%2020180520.jpg",
-        "photographer": "Estormiz",
-        "provider": "wikimedia",
-        "title": "Oulu City Hall Stairs 20180520.jpg"
-      },
-      "source_context_sha256": "ab3b00b80674beca613510e8f4180866e461d0785032293b61c7d72adf124266"
-    },
-    "pixels": {
-      "height": 1173,
-      "mode": "RGB",
-      "variance": 6134.0,
-      "width": 1920
-    },
-    "relevance_check": {
-      "accepted": true,
-      "evidence": "Broad stone stairs with dark metal railings lead to three arched wooden doorways in an ornate ochre building facade. No people are visible.",
-      "matched": [
-        "building",
-        "facade"
-      ],
-      "method": "vision",
-      "reason": "Exact-pixel full-article score meets the 8/10 threshold"
-    },
-    "selection_evidence": {
-      "article_text_sha256": "d22ea3c37bcd0555163f0e870e9419dce0c9af975fbc5faeb5412a2246f096be",
-      "decision_sha256": "f575ed62e56a5e3bb0c47e3c8e53083a62720d3736c2fb0212f012f3195ec384",
-      "minimum_real_fit": 8,
-      "searches": [
-        {
-          "candidates": [],
-          "concept_rank": 1,
-          "outcome": "no_qualifying_candidate",
-          "provider": "archive-image",
-          "queries": [
-            "already deployed rights-pinned image"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 1,
-          "outcome": "no_qualifying_candidate",
-          "provider": "source-news",
-          "queries": [
-            "cited source image"
-          ]
-        },
-        {
-          "candidates": [
-            {
-              "approved": true,
-              "fit_score": 8,
-              "image_sha256": "e5a01b06c2f95c3d19e5a6c17e981278f8c460e0d16e6b63b2f12fdd55ea9ac4",
-              "license": "CC0",
-              "reason": "The visible historic facade and entrance are compatible with the supplied Oulu City Hall identity, providing a concrete municipal subject relevant to the city's service outage. The photograph shows only part of the building rather than the entire building requested in the concept, and does not document the suspected breach or outage.",
-              "source_url": "https://commons.wikimedia.org/wiki/File:Oulu%20City%20Hall%20Stairs%2020180520.jpg"
-            }
-          ],
-          "concept_rank": 1,
-          "outcome": "accepted",
-          "provider": "wikimedia",
-          "queries": [
-            "Oulun kaupungintalo",
-            "Oulu city hall",
-            "Oulun kaupungintalo julkisivu"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 2,
-          "outcome": "no_qualifying_candidate",
-          "provider": "archive-image",
-          "queries": [
-            "already deployed rights-pinned image"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 2,
-          "outcome": "no_qualifying_candidate",
-          "provider": "source-news",
-          "queries": [
-            "cited source image"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 2,
-          "outcome": "no_qualifying_candidate",
-          "provider": "wikimedia",
-          "queries": [
-            "paper city map sheets",
-            "kaupunkisuunnittelu kartta paperi",
-            "printed street map on table"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 2,
-          "outcome": "no_qualifying_candidate",
-          "provider": "pexels",
-          "queries": [
-            "paper city map sheets",
-            "kaupunkisuunnittelu kartta paperi",
-            "printed street map on table"
-          ]
-        },
-        {
-          "candidates": [
-            {
-              "approved": false,
-              "fit_score": 6,
-              "image_sha256": "906e205f86c926df89a85451a0e76e68455e9cacbdd8f5e267f6c156dee85413",
-              "license": "Unsplash License",
-              "reason": "The paper street map has a contextual connection to the affected mapping services, but it does not illustrate Oulu's online services or their outage. Rolled map sheets are absent, and the readable place names conflict with the selected concept. One or more required concept elements are not visible.",
-              "source_url": "https://unsplash.com/photos/a-close-up-of-a-map-of-a-city-w3D1rG0W7yI?utm_source=uutistenlukija&utm_medium=referral"
-            },
-            {
-              "approved": false,
-              "fit_score": 5,
-              "image_sha256": "02f0132ca0f6faa05a2b3e692484d0eb6555dbc9f98987b051d5735eeff04522",
-              "license": "Unsplash License",
-              "reason": "The paper map has a contextual connection to the affected mapping services, but it does not depict the online service outage or the selected city-map scene. No street grid or rolled map sheets are clearly visible, and readable place names conflict with the concept's restrictions. One or more required concept elements are not visible.",
-              "source_url": "https://unsplash.com/photos/a-close-up-of-a-map-with-red-lines-r9mw4_XkUwY?utm_source=uutistenlukija&utm_medium=referral"
-            },
-            {
-              "approved": false,
-              "fit_score": 6,
-              "image_sha256": "5bd40d6fe6d7971cf20848d616163c6f7b6a126768822763ff5c09a7e98e323e",
-              "license": "Unsplash License",
-              "reason": "The paper map has a contextual connection to the affected mapping services, but it does not depict the city's online services or suspected breach. Rolled map sheets are absent, and readable place names conflict with the selected concept's restrictions. One or more required concept elements are not visible.",
-              "source_url": "https://unsplash.com/photos/a-close-up-of-a-map-of-a-city-hyUnY1oXthA?utm_source=uutistenlukija&utm_medium=referral"
-            },
-            {
-              "approved": false,
-              "fit_score": 6,
-              "image_sha256": "92671c36ad559349785ecfbc9759e493a7911b8a1596a685f8a9f0e10533a793",
-              "license": "Unsplash License",
-              "reason": "The paper map relates to the mapping and urban planning services affected by the outage, but provides only contextual relevance to the suspected data breach. The selected concept requires rolled map sheets, which are absent; the cylindrical objects are marker pens. One or more required concept elements are not visible.",
-              "source_url": "https://unsplash.com/photos/markers-on-detailed-city-map-tmXQhvsdLAg?utm_source=uutistenlukija&utm_medium=referral"
-            }
-          ],
-          "concept_rank": 2,
-          "outcome": "no_qualifying_candidate",
-          "provider": "unsplash",
-          "queries": [
-            "paper city map sheets",
-            "kaupunkisuunnittelu kartta paperi",
-            "printed street map on table"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 2,
-          "outcome": "no_qualifying_candidate",
-          "provider": "google",
-          "queries": [
-            "paper city map sheets",
-            "kaupunkisuunnittelu kartta paperi",
-            "printed street map on table"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 3,
-          "outcome": "no_qualifying_candidate",
-          "provider": "archive-image",
-          "queries": [
-            "already deployed rights-pinned image"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 3,
-          "outcome": "no_qualifying_candidate",
-          "provider": "source-news",
-          "queries": [
-            "cited source image"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 3,
-          "outcome": "no_qualifying_candidate",
-          "provider": "wikimedia",
-          "queries": [
-            "empty building plot stakes",
-            "tyhjä rakennustontti",
-            "wooden survey stakes plot"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 3,
-          "outcome": "no_qualifying_candidate",
-          "provider": "pexels",
-          "queries": [
-            "empty building plot stakes",
-            "tyhjä rakennustontti",
-            "wooden survey stakes plot"
-          ]
-        },
-        {
-          "candidates": [
-            {
-              "approved": false,
-              "fit_score": 4,
-              "image_sha256": "2db91b6615aea98670b711370f15d774001613812f748fb083b9fd1fad9b46cf",
-              "license": "Unsplash License",
-              "reason": "The visible posts are not clearly survey markers, and the grassy field is not visibly an empty flat building plot. The rural scene does not concretely illustrate Oulu's municipal service outage or suspected data breach; its connection to plot services is only thematic. One or more required concept elements are not visible.",
-              "source_url": "https://unsplash.com/photos/grayscale-photo-of-wooden-post-on-grass-field-QLKgcQwlmjY?utm_source=uutistenlukija&utm_medium=referral"
-            },
-            {
-              "approved": false,
-              "fit_score": 3,
-              "image_sha256": "68973ac5cbdbab11c860cbd546debbd830607d029a1c9b76aa8f2da4e7c39567",
-              "license": "Unsplash License",
-              "reason": "The posts visibly form fencing rather than clearly identifiable survey markers, and the grassland is not visibly an empty building plot. The scene does not concretely illustrate the municipal online service outage or suspected data breach, and its connection to the affected plot service is only speculative. One or more required concept elements are",
-              "source_url": "https://unsplash.com/photos/wooden-fence-posts-in-a-dry-open-field-1kLlCMoTN3E?utm_source=uutistenlukija&utm_medium=referral"
-            },
-            {
-              "approved": false,
-              "fit_score": 2,
-              "image_sha256": "b8c38a38c21fa345aeb97d6a518fd06f906b89c4b49f9db420df359237bc53a7",
-              "license": "Unsplash License",
-              "reason": "The pixels show a wooden post, but do not establish it as a survey marker or show an empty flat building plot. There is no concrete visible connection to Oulu's municipal online services or their closure over a suspected data breach. One or more required concept elements are not visible.",
-              "source_url": "https://unsplash.com/photos/brown-wooden-post-with-green-grass-So8g_oU4P5k?utm_source=uutistenlukija&utm_medium=referral"
-            },
-            {
-              "approved": false,
-              "fit_score": 1,
-              "image_sha256": "a1efb127bcd54586916d4711c24aff58302e3444592da46882f8ec8366de8151",
-              "license": "Unsplash License",
-              "reason": "The image shows an existing timber building, not an empty flat building plot or wooden survey marker stakes. It has no concrete visible connection to the municipal online service outage or suspected data breach described in the article. Readable signage also conflicts with the selected concept. One or more required concept elements are not visible.",
-              "source_url": "https://unsplash.com/photos/an-old-wooden-building-stands-in-a-forest-wDlaed29go4?utm_source=uutistenlukija&utm_medium=referral"
-            }
-          ],
-          "concept_rank": 3,
-          "outcome": "no_qualifying_candidate",
-          "provider": "unsplash",
-          "queries": [
-            "empty building plot stakes",
-            "tyhjä rakennustontti",
-            "wooden survey stakes plot"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 3,
-          "outcome": "no_qualifying_candidate",
-          "provider": "google",
-          "queries": [
-            "empty building plot stakes",
-            "tyhjä rakennustontti",
-            "wooden survey stakes plot"
-          ]
-        }
-      ],
-      "selected": {
-        "concept_rank": 1,
-        "fit_score": 8,
-        "image_sha256": "e5a01b06c2f95c3d19e5a6c17e981278f8c460e0d16e6b63b2f12fdd55ea9ac4",
-        "kind": "real"
-      },
-      "version": "article-first-v1"
-    },
-    "sha256": "e5a01b06c2f95c3d19e5a6c17e981278f8c460e0d16e6b63b2f12fdd55ea9ac4",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Oulu%20City%20Hall%20Stairs%2020180520.jpg",
-    "stock_provenance": {
-      "attribution": {
-        "changes": "Tallennettu JPEG-muodossa; kuvan sisältöä ei muokattu.",
-        "title": "Oulu City Hall Stairs 20180520.jpg"
-      },
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Oulu_City_Hall_Stairs_20180520.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "license": "CC0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "photo_id": "wikimedia-84557847",
-      "photo_url": "https://commons.wikimedia.org/wiki/File:Oulu%20City%20Hall%20Stairs%2020180520.jpg",
-      "photographer": "Estormiz",
-      "photographer_url": "https://commons.wikimedia.org/wiki/File:Oulu%20City%20Hall%20Stairs%2020180520.jpg",
-      "provider": "wikimedia",
-      "query": "Oulun kaupungintalo",
-      "retrieved_at": "2026-12-14T16:33:28Z"
-    },
-    "stock_provenance_sha256": "7ba335ea1a7d6a25ebb18c582e2103afe1f5355af91efcb83f83e3c00b336019",
-    "url": "https://uutistenlukija.fi/media/e5a01b06c2f95c3d19e5a6c17e981278f8c460e0d16e6b63b2f12fdd55ea9ac4.jpg"
-  },
-  "new_article_files": [],
+  "new_article_files": [
+    "uutiset/keltainen-liikennesaavaroitus-torstaiksi-16-alueelle-d4308e806f6e/index.html"
+  ],
   "files": {
     "0bce47347326f83e8507a46c6b0c3bdb.txt": "f1a2b584ad8690f8447736e1c18c93360e63182fd2e6fe49ec7359a97c9b40c5",
     "404.html": "709be4c15c1a20aee7be67dc911cfafa77786bb8a1cd1723bc412b97dc5c75c0",
-    "_redirects": "06ac400cd2348db209dc0d7ebe5135c01c32150d862a9d7235c5d746ea004791",
+    "_redirects": "b6078bba93056dc33572399db57d754c3a88bf4c6cefc2d0b886f5ae1e427b8b",
     "ai-kuvat/index.html": "8d62b5afedf266b9ffd38920d44e306c7632881851869a8f23a3ef9b8c6b7ddb",
-    "assets/search-index.json": "6f4c628a1a09f308e2add918cdcd8f8453c5e2009f54a3f666d72b7751dddffd",
-    "categories/kotimaa/index.html": "6d0a1493ec949d3899bc072ae9ec9fe8f49a3fbdf6a62af4b4ac2006b8f8f7a9",
-    "categories/kotimaa/sivu/10/index.html": "73136947f3321ff9487e917a39812061d300f1662a719b4782b67da3db61c9bd",
-    "categories/kotimaa/sivu/11/index.html": "ff10f58eb16d9c2802228ef5098b9564085e07cea321992ef0b0a415f684074c",
-    "categories/kotimaa/sivu/12/index.html": "84f2e1c8f7164d1c8afb4bcc5825cb0eb0e2c855ce9ea533966161117f206a76",
-    "categories/kotimaa/sivu/13/index.html": "b28ce3ed88a79d2feb9b897faf01d1475b86d630c9862875b85d9beb7119a0c8",
-    "categories/kotimaa/sivu/14/index.html": "1d1054d8d98c4dc828b1463e5ec2aa912b1221067bbc742134609d1feebe1493",
-    "categories/kotimaa/sivu/15/index.html": "b0285352f9b63e28464a5d9e0e1eb67305963fb47c9f79438253adbf4756fa6d",
-    "categories/kotimaa/sivu/16/index.html": "8dca24bf44d9f2af146759673c53aae957271b7592ecdbdeddabeee19bcc1f14",
-    "categories/kotimaa/sivu/17/index.html": "1f1698c4388d08a704f5b32b8878439087adc58e068f8efc5d71e9b043c4d846",
-    "categories/kotimaa/sivu/18/index.html": "55d16d253cd0b518ec1222b009c9bf31a9db77db2f7b112948ca88e981d0534d",
-    "categories/kotimaa/sivu/19/index.html": "2cfb4cf192244c6ab6208ee1e1ed33e1b5550ce4eeb6dfb76d5f458b82138211",
-    "categories/kotimaa/sivu/2/index.html": "ea6bcc3e61eb84b1c1fad620dcdfed67504eb90e7bc6eff12105bb595b95c83f",
-    "categories/kotimaa/sivu/20/index.html": "181147e52515a5712d88e661c4c6827a95d8143617f5def29ea0f474d0da8110",
-    "categories/kotimaa/sivu/21/index.html": "dff63a2b2f887dd403fbfb377d7fda9dc61ccba3d4bdc88126fb35c01d403509",
-    "categories/kotimaa/sivu/22/index.html": "ad75d3509d8a7d0618256ffe6d6e146b45a2b47f593f4e36f21d5bc994c00cca",
-    "categories/kotimaa/sivu/23/index.html": "da8418621ebf7bb09f66dd1dafdefc76aa12380ee5172dcbd2b6e0def565aaed",
-    "categories/kotimaa/sivu/24/index.html": "9ccf5a4e87b2b9d52ad3d88fd0bd41f7c4d9007f22fac2fe81e504c33c07688a",
-    "categories/kotimaa/sivu/25/index.html": "4d76b7c8c24c79f10fae4102bd0b1ff6294e0d39dac115b43959228f399511ed",
-    "categories/kotimaa/sivu/26/index.html": "8ba2f986b2c9626f561f7d8e83490ceca54806a61fac39053e9053c0fd060964",
-    "categories/kotimaa/sivu/27/index.html": "0678bced84000df10ec12031dd6a6e9c63ccce0d6db98098388bf265185a40dc",
-    "categories/kotimaa/sivu/28/index.html": "2a33381a71cb72b21568bfa9d5e6a28e94357e9da1d0b969888bec760ab557d6",
-    "categories/kotimaa/sivu/29/index.html": "30160bce817caa5c59555d6bd2f48c72159735cb91c1808565c8da78d30bdcba",
-    "categories/kotimaa/sivu/3/index.html": "3e3241d5486409eed4a9fe77d511a7f419767d9543eeb53edd9537ee251fc7e8",
-    "categories/kotimaa/sivu/30/index.html": "6663758307243dc7e29b0740e70fb40f0707c11a72d4bfdd2b1e649cad8336a5",
-    "categories/kotimaa/sivu/31/index.html": "4cf0db596819304c242573905296eea5fb26cdeae4d911841afe8115b5068e03",
-    "categories/kotimaa/sivu/4/index.html": "df5c07710fb084b1312deb3430d323f005f60bd5bd9e16ca4af2dcd2774e2ae6",
-    "categories/kotimaa/sivu/5/index.html": "211ce19c13c7fa5a226ffd03c9bf0d2bd7dcd0593a0856623156123542fd4324",
-    "categories/kotimaa/sivu/6/index.html": "70bede3ec6210dc3051b1d1aae594d7c0a88136e2fe9b9664715482ab28f8eb8",
-    "categories/kotimaa/sivu/7/index.html": "b37e041c41106bffc1810651edc3964266438ea039b038ef4368a4b77a3f23e3",
-    "categories/kotimaa/sivu/8/index.html": "02bb0917e500612fc513013b3a71bb5f943c6469f8094b32af9ad1616abdb2a3",
-    "categories/kotimaa/sivu/9/index.html": "4257ed59f2d0f77667cac6aa653466eb465fd6137dc8092599b5546b84f5efe4",
+    "assets/search-index.json": "6f0dd2c9f6feb29bf2ba79761dc3ed4ba4c8313b2d01770fedd25949be847885",
+    "categories/kotimaa/index.html": "35f89ec2fc4fdf5862bf92d64536ea3e5bcc6dd81b7f52edb179cfd3637c486a",
+    "categories/kotimaa/sivu/10/index.html": "70b8f9c7ef5b8a1ce1edcbe39e3da46d6aedb188ac8644cd0037364af91c91a5",
+    "categories/kotimaa/sivu/11/index.html": "957c64ea595fd28fd087cb54b66fed60af806167c4c88a4c8e3654a5d0ed4bdd",
+    "categories/kotimaa/sivu/12/index.html": "1af9f3545f20234534d4226885e1874a92608af2ed30d1cddb483b289cd456f6",
+    "categories/kotimaa/sivu/13/index.html": "d61b01d9490e3e4fc3d7286c0e914a925a1af5b00b08fd63ac3762026453fa27",
+    "categories/kotimaa/sivu/14/index.html": "64fd14aa7a5894d93ad85589e924c109a12e4bcff16864f5b1db4ee7d2217bbe",
+    "categories/kotimaa/sivu/15/index.html": "e77262ee5ecdaedec4fd38e98856111cb495eec32c42b2da241810c5dfef8310",
+    "categories/kotimaa/sivu/16/index.html": "3997b0696d4142c82257a3e14f89a6e087ceebf3464cdd79423b349b51b78680",
+    "categories/kotimaa/sivu/17/index.html": "1fb4333852527899a7a85cdb0653cd95ce9f03e4630197e70a148af58fac688f",
+    "categories/kotimaa/sivu/18/index.html": "d08e7e511cba2c65a27577492711ad5f48167a65792489cd979e2780983aa3c7",
+    "categories/kotimaa/sivu/19/index.html": "9970c658c6ef609c8561f8a9e1851b3756bff35eb0a0742522c92ddc9182260b",
+    "categories/kotimaa/sivu/2/index.html": "2ee07971a17207d23df7d8c36e2d75bcf77a6365c9d068e4f3e9afee681aa213",
+    "categories/kotimaa/sivu/20/index.html": "851f0493d17d187deaea2332ac644af9bfbdb958521585f96c3e370a8e9dd08f",
+    "categories/kotimaa/sivu/21/index.html": "f57e8331b9c24a4276362a084e7f15580662ddd619b287704d2ff08129fa62cf",
+    "categories/kotimaa/sivu/22/index.html": "c907098d564c3db74f6985190f474d19813bbda1a23296dbb7aa93de347d79f5",
+    "categories/kotimaa/sivu/23/index.html": "692d02e11651588bc2eac1d3ffd7c69614073223f7fac50f08647102e53df988",
+    "categories/kotimaa/sivu/24/index.html": "4e84274cae66744be7e5107891092521ddd8cccb6884d69699238e98878a6ef2",
+    "categories/kotimaa/sivu/25/index.html": "819b295cae595bf0ec2cbfdf25adc9a7c6c6f31aeaaaa8c2181c1940977f3fad",
+    "categories/kotimaa/sivu/26/index.html": "5139821ef120b0a463b5a704632731b75da9a6eed1175591774fbb55e1fbf754",
+    "categories/kotimaa/sivu/27/index.html": "656f89b462d7c01fa4340c3829ec99ce46187cd79fafa9c6749ec07db74c1ba6",
+    "categories/kotimaa/sivu/28/index.html": "a58b8b8ece67423a8b2c04521930b19922405c3d7581f525b335c83ebc51c194",
+    "categories/kotimaa/sivu/29/index.html": "9c5e681281a9d9bd4d02bbe43cc0a2f12447c2fb6e7e70523bc16ad8b69a8779",
+    "categories/kotimaa/sivu/3/index.html": "889e0673f6baf260b6e5182a4548cec9dfa0dc0f1c95462f4ceda31846ba5f6e",
+    "categories/kotimaa/sivu/30/index.html": "51945ea9e6adcf00b3926765b1b66944f61a375c821ee1d56a3b5d648dd2ab51",
+    "categories/kotimaa/sivu/31/index.html": "d2288b5d58fe0dfcbede8a1c5da14a66f7003705d97241ee54376c92a43a643d",
+    "categories/kotimaa/sivu/4/index.html": "f910c534f8818a626e65eca6cbf6eb2ad00d445ab88899a95517666b8bee9ea1",
+    "categories/kotimaa/sivu/5/index.html": "d11835c9f60cd1bb3c618fe16a7e4883c146999546d2004f2b6103bed1c39981",
+    "categories/kotimaa/sivu/6/index.html": "6362915ced32ba561f5c74d245f85507a1f800a88539c69c90ed409d41e11127",
+    "categories/kotimaa/sivu/7/index.html": "af0e7b65de2c0bf98c01f6c90e72f8118288139e30cadeb38b41b7514f78f29d",
+    "categories/kotimaa/sivu/8/index.html": "313e76e9f3ce921b3c4db56cb49bf6224c6a86508179b134d7b2c0c27c2176c5",
+    "categories/kotimaa/sivu/9/index.html": "8467fc024c30bf760b115dd31630ef0a514e1991481c224a1757e53600d12d33",
     "categories/kulttuuri/index.html": "5cc7dd92373a9376a6e53f0fb8734423ec23e1a5f4ed4332fc320bf089b06e48",
     "categories/kulttuuri/sivu/2/index.html": "47d151b8e192a7abfeaea4cff7123d7ca27afa3e80c8956b6a7190b912c51ae3",
     "categories/kulttuuri/sivu/3/index.html": "4940d491fb1e9e78fd868c5bff4bf37da8af456d92ccabb6751b2f7707aac7c3",
@@ -465,7 +74,7 @@
     "data/junavahti-history.json": "26686dfd9ef5b678dac4140825b0963f37671e6c797b4e336121bba89b0adcb9",
     "favicon.ico": "a3e9191f39ad1a254e6e26137eb27fc6d897c45aab4d70c57aa3bfd30848be9f",
     "haku/index.html": "446184027721da706c88d12c7f4ffc40f4ce7981d46e9e660abad97a4b3314cd",
-    "index.html": "6c6e0ce1e4cf84d2ccdd56ad77378c3c9bf246bf43cea6e21d22090b025a3145",
+    "index.html": "a7d2fe54e10a2d5d5ea5017035133072b6130bfd8261a15798419b5fd01d63a2",
     "junavahti/index.html": "e9054108ae144589ada7185636abb7423b42db0829fdd2c019a0d77059ebf5c7",
     "junavahti/junavahti.csv": "7a259a22936a550b470bbf65b363f1e1ff4f95033a6f81aa7e7c37b3e0bfeb23",
     "kalenteri/suomen-pyhapaivat.ics": "9512da74cb6655009875d300442328333fe3d971d5bdeb1ac49a935603688562",
@@ -1046,6 +655,7 @@
     "mvp-assets/677cef9300bf75ad730f6dbb6ffec5382ccc2dbf9d497fdc9c53c3c61b6370fa.jpg": "677cef9300bf75ad730f6dbb6ffec5382ccc2dbf9d497fdc9c53c3c61b6370fa",
     "mvp-assets/6795ab33969c68a37dbe9516817c3dbbe6eb0d77598da92efc71f96d99d58a35.jpg": "6795ab33969c68a37dbe9516817c3dbbe6eb0d77598da92efc71f96d99d58a35",
     "mvp-assets/679630ae3dbacb393641fdc4e94c53fb6c9cdd057df61ef3f21e618d1a37b4bf.jpg": "679630ae3dbacb393641fdc4e94c53fb6c9cdd057df61ef3f21e618d1a37b4bf",
+    "mvp-assets/679ce17a2fca5c82b0aef7e1183dabab0c4c76d4206671ea7a582c409603340e.jpg": "679ce17a2fca5c82b0aef7e1183dabab0c4c76d4206671ea7a582c409603340e",
     "mvp-assets/67db437277715c9993884d9d06fe6b5cede4e154430cae0f20a8908afcbf12f5.jpg": "67db437277715c9993884d9d06fe6b5cede4e154430cae0f20a8908afcbf12f5",
     "mvp-assets/680481bb4c316241d5545f713dcdcd1ba8a74cda0d24d6a695aebcdace23b0d1.jpg": "680481bb4c316241d5545f713dcdcd1ba8a74cda0d24d6a695aebcdace23b0d1",
     "mvp-assets/68329f94cad902b41046d687cf8d573ceb931d839a428f038bac2f44fdf35bc1.jpg": "68329f94cad902b41046d687cf8d573ceb931d839a428f038bac2f44fdf35bc1",
@@ -2038,8 +1648,9 @@
     "mvp-assets/responsive/4b3d91d17deda660173c2102c8bb3c2cce4cc3721fe44eaacca90b0dd249d9d3-320-a04dc268b575bd384890e64235347c646a3890d614a29e852fa5d6eb6e9a0713.jpg": "a04dc268b575bd384890e64235347c646a3890d614a29e852fa5d6eb6e9a0713",
     "mvp-assets/responsive/4d93533d1a6a963393a86904bcd1e7f6e9b6bd3f6c580878d0ae4a4530b8253b-160-540be3f7c46db3a72a022b4382e298bf388b0c6ea53bae9b9343e348385dbfc4.jpg": "540be3f7c46db3a72a022b4382e298bf388b0c6ea53bae9b9343e348385dbfc4",
     "mvp-assets/responsive/4d93533d1a6a963393a86904bcd1e7f6e9b6bd3f6c580878d0ae4a4530b8253b-320-c457e9ba4614b183fb3f43259329ca0d83b4cd12ac65ae53c76959776d637a3b.jpg": "c457e9ba4614b183fb3f43259329ca0d83b4cd12ac65ae53c76959776d637a3b",
-    "mvp-assets/responsive/5f4071b4a79b7ea098f1ba4eb3c4cef3af5f615d46dc3946a810056830dd060a-160-37aaf65c9ebb182eedbeaaf1305758f3f65da6958f63882e7cb6a6952e0fce3c.jpg": "37aaf65c9ebb182eedbeaaf1305758f3f65da6958f63882e7cb6a6952e0fce3c",
-    "mvp-assets/responsive/5f4071b4a79b7ea098f1ba4eb3c4cef3af5f615d46dc3946a810056830dd060a-320-6fab87b94c0842bb6096e84d0346559dc002ebedaa96c370cf6aa0bf76f61aa5.jpg": "6fab87b94c0842bb6096e84d0346559dc002ebedaa96c370cf6aa0bf76f61aa5",
+    "mvp-assets/responsive/679ce17a2fca5c82b0aef7e1183dabab0c4c76d4206671ea7a582c409603340e-1280-5b3ac7a409bb4637607687070b48d7a35c4277699650e9813460026eede049d0.jpg": "5b3ac7a409bb4637607687070b48d7a35c4277699650e9813460026eede049d0",
+    "mvp-assets/responsive/679ce17a2fca5c82b0aef7e1183dabab0c4c76d4206671ea7a582c409603340e-640-a29a505e64a342713bdd5c3a79b9bfac7276bbc6c144f4ab11b6d26a0702d523.jpg": "a29a505e64a342713bdd5c3a79b9bfac7276bbc6c144f4ab11b6d26a0702d523",
+    "mvp-assets/responsive/679ce17a2fca5c82b0aef7e1183dabab0c4c76d4206671ea7a582c409603340e-800-9cbfc6b27fd2d8044dcbef7720fe47f0880e08bde418d143390583a40de7e7e7.jpg": "9cbfc6b27fd2d8044dcbef7720fe47f0880e08bde418d143390583a40de7e7e7",
     "mvp-assets/responsive/6e7ad173433ba2493f086055b337c0ea728132fda26deefcd5ac776a8d60926e-160-600d770b17d42720adee073e16cc7eceb5873978f5a274b19db3f432cd1f73be.jpg": "600d770b17d42720adee073e16cc7eceb5873978f5a274b19db3f432cd1f73be",
     "mvp-assets/responsive/6e7ad173433ba2493f086055b337c0ea728132fda26deefcd5ac776a8d60926e-320-dc72b5b2e2269e4a6776d8a8f03220ba72b3631ddd6956983b0b5d068d0b040a.jpg": "dc72b5b2e2269e4a6776d8a8f03220ba72b3631ddd6956983b0b5d068d0b040a",
     "mvp-assets/responsive/71c5b208eb74538de09bfd3465c264d4041b276f7159bd1c76b9e69cbdca09ef-160-2cdf058d13a14ec0b119e324126dc243554c1a65dbe29e559000707aae9d9331.jpg": "2cdf058d13a14ec0b119e324126dc243554c1a65dbe29e559000707aae9d9331",
@@ -2086,7 +1697,7 @@
     "oppaat/kunnallisvero-2027/kunnallisvero-2027.csv": "a989f10dc4acb870c8ac4e3984dbfcaa32015f13f7dad8b66be8734cb0a78485",
     "oppaat/laskettelukausi-2026-2027/index.html": "c3288f55be5669cadbfd74ddc83737cb94fcd69001d6e44fd461957564484404",
     "oppaat/liputuspaivat-2026/index.html": "14ec9167af43f8367f50791be02f8651a259463e1e7ec93a19a561028451b473",
-    "oppaat/lucian-paiva-2026/index.html": "44a293ed249cd25ab7cc7ce27666ba0f368bee791e12032ecb42751b926d05f6",
+    "oppaat/lucian-paiva-2026/index.html": "ebca0367cdf3a85752d8ca440c9c26c25c465dcb4f8fefb14330e8315c55360a",
     "oppaat/paasiainen-2027/index.html": "5abdc13b8a4c25b14fbf93ed27de7ca428c452255ba4afdc6734556a326d7525",
     "oppaat/palovaroittimen-tarkistus/index.html": "c56c79a75a1b0b1a4409de8a2468f0acb595bc7f891502b0474ad05ae7e7964d",
     "oppaat/pikkujoulut-2026/index.html": "db24dff648631c620731447d1258b5206ec2c18cd95b82fce1bd04224e5f4635",
@@ -2100,58 +1711,58 @@
     "oppaat/valityspalkkiot-2026/index.html": "09a11e89aa22722e32f1b7d28785d7514c98a314c41e2f5864398e128cd501a7",
     "oppaat/veronpalautus-2026/index.html": "50c7fac35f01eeb1a167bc97a058b25b1d821fc223fe75a61049fec1a0427fab",
     "robots.txt": "6dc23d5568c5bc8604aa1f40cc531e4ba269d6434cad28e660c4d327f2527a13",
-    "rss.xml": "75d77f1759723bae97b28cbd4ec125172c3b920306d8b7bceb78ef253fba10c8",
-    "sitemap.xml": "5a6dc94eca6969efd286e8f07f1c330f8692809cac314014e06194432ef8a8c0",
+    "rss.xml": "acaca432d786fd021448a7a7aa314043cd68a5c2a2031ab85c5bc9d4ecce44de",
+    "sitemap.xml": "9e19ae1acd43e6941a52572c68b5922a9cc5e6c320232fce4bee6603ab565017",
     "syysloma-2026/index.html": "a474fddb1949f5c85e7fbe20d946c91104eddf7286109e8f1ba9607eaa512fdb",
     "talous/menetelma/index.html": "d434965cfa095d6d34f32cbead1e5a12edfdeb52cf4e1fd93a48a746478c85df",
     "tietoja/index.html": "fe11f19962118895c98982eaa8f45ac9476e517bcd081fd7a03b74eb34cb1c74",
     "tietosuoja/index.html": "d90006a0c37528322153fdc8fa9c82d333fddd4caa95d8d25b116add965d6067",
-    "tuoreimmat/index.html": "cc71ac7035989a6f908b280f19fdc0f461471e009792fabcff0d4a796c247973",
-    "tuoreimmat/sivu/10/index.html": "40eb32e16ecbf993324f04c4f2c2dd5b3d877c73197cffd9c1ee589efa795cb4",
-    "tuoreimmat/sivu/11/index.html": "862b2c79d7d7f3cc6134e7bdade47f8076c01ed21890e5c2369a8441d2c446de",
-    "tuoreimmat/sivu/12/index.html": "61a2079e10f41d504c1cde2200c5e80ab39860a321ed2a61f2e6e102d791a2b4",
-    "tuoreimmat/sivu/13/index.html": "49979bb17bff9fc49a1b5c39fd71b5e0b2ec1743194ef2b1c4ab238bf46f472c",
-    "tuoreimmat/sivu/14/index.html": "1c70500bdb8c6c9e8db861d5fe8b1d88113a1f1cf455915cf6947511e8a231af",
-    "tuoreimmat/sivu/15/index.html": "bc623e90607c04ed8a80096d86d477900fc491fff893e671ecc7a3eba322c1ca",
-    "tuoreimmat/sivu/16/index.html": "cc8e59d74eb17d9cb13f7a83f08c6ba6fe5da1c8d161194897cfbeee8509d776",
-    "tuoreimmat/sivu/17/index.html": "fea71c542e0041230df3ffed57c4a6f676149afc3cfd002bb6146d2b3311a717",
-    "tuoreimmat/sivu/18/index.html": "10e152dcc8f0ca086ded8ba43f41347928c4a5093f94ddccdf124e6fe207d775",
-    "tuoreimmat/sivu/19/index.html": "c01449f64b68e97e323babb182cde6a408b747d8a4756cfc33cb32aa907725e9",
-    "tuoreimmat/sivu/2/index.html": "bd64706e3133da6c911607d61eed6478f02c1f16bcd8b04065c32cbc3259b847",
-    "tuoreimmat/sivu/20/index.html": "98f1e2516289a6b98f03404b837ffff661a081a7abdb29987b1ccec2c7c1f609",
-    "tuoreimmat/sivu/21/index.html": "379b7f95c60111b7e8254ffde1ea84c6a248acb74c0b6da6758d4ab17decfc56",
-    "tuoreimmat/sivu/22/index.html": "c7f955e9ebae57ed9c8f230d985f0e4178fd47bd9bb994aa49b61367c208771f",
-    "tuoreimmat/sivu/23/index.html": "8e11e779c6a01a55748daf2c1b507d91d23774bb0fa4437b8fe7274c782cfd44",
-    "tuoreimmat/sivu/24/index.html": "4b7f47688d051e75880d44fc807b7f64031fb485cda0cc159ea424edbd429698",
-    "tuoreimmat/sivu/25/index.html": "f24b27c2a305699c197dcf8492c4e51fb496c8a45787941c1e5f35a3a3667483",
-    "tuoreimmat/sivu/26/index.html": "45f570c2f4aedd276d730d7aad280b80219d510e5af78eaed97c776ae5307dea",
-    "tuoreimmat/sivu/27/index.html": "a9e6212d2d90d414463ffeeb9b6885526ae7c624edaff9c79749c59c3a8488cd",
-    "tuoreimmat/sivu/28/index.html": "883bdce38fb6a110c4b08a0e047ecb9b8e133ec55757c0aa1d5aad67d4fbbfb2",
-    "tuoreimmat/sivu/29/index.html": "643c115a79160e42172c306112de02bbb7a1f4ffb20d7a0a1be2602fc2d2a1c4",
-    "tuoreimmat/sivu/3/index.html": "ccdb62e4aa71ad95e065943a687ed213e86f1e6466e3578ead86a8764650cce4",
-    "tuoreimmat/sivu/30/index.html": "02e8a1653b48696f58a5f9c4fb46bc15c210949a714050be0ce0b167f4181fa2",
-    "tuoreimmat/sivu/31/index.html": "43d3c97f9bc7bc8f279b4c7458761b6c01c85c4d815b61c78b71ea45c25d776d",
-    "tuoreimmat/sivu/32/index.html": "4dfa76c992a6393551c61776d533a050500a923f98b097085de506e4c34833c7",
-    "tuoreimmat/sivu/33/index.html": "4c78a6e073a45b894bb27c3f9f2fd1f4701b20a963286023233d785877ff0e3d",
-    "tuoreimmat/sivu/34/index.html": "f962c69e40cc67439ae76696fe7d05786cee6dd5a080e73316908f143e229d6d",
-    "tuoreimmat/sivu/35/index.html": "bd7be4a6a91ad623c0a6874580b818678419407af1914a63f0d9bac04396463b",
-    "tuoreimmat/sivu/36/index.html": "d5e51956d2608833fd5b3746e458cad45d681a1f83bd825ecc55962c1912179f",
-    "tuoreimmat/sivu/37/index.html": "82aba9b8400a406a0cb08b5a51964cb742c4fe6c0867679ce7787e153554b4b5",
-    "tuoreimmat/sivu/38/index.html": "eb8078915d8533799dfe0b5204dbaa6eb111efae5f7ce547aedee0ad6aed7340",
-    "tuoreimmat/sivu/39/index.html": "0ed2b428085307ec867fc5307fd621ddccd4e52d1d69ff4bc6473bbba08c0246",
-    "tuoreimmat/sivu/4/index.html": "7d9af92b14335488f1de112dd7a6c2be7cce8861d36a6fc22e7468ddf0b2fff8",
-    "tuoreimmat/sivu/40/index.html": "aa815e308d905b40876bce432207e7cf059445219b04dfd870e9e177c987892a",
-    "tuoreimmat/sivu/41/index.html": "266aeb0129fe35c673ff33edb76acdc355d9405c13142dd1c0aa45d17199d31a",
-    "tuoreimmat/sivu/42/index.html": "45bb167fe67ecf39e4757c0b22c1c6f7619263815e468032ac9cef53f897fd73",
-    "tuoreimmat/sivu/43/index.html": "6e10cf6f91d82f2330f2cd97bb757790d59ac225caa8685ddc59d758f900bd65",
-    "tuoreimmat/sivu/44/index.html": "b3f5f6e7e62d5788462efc08324021fad41d369b649e6cd65406bf6354fb8e80",
-    "tuoreimmat/sivu/45/index.html": "4f26b87aad9b60e3fc3f0babf71753856e81ddb832c487c8dd855ec2b7af365a",
-    "tuoreimmat/sivu/46/index.html": "bc3ecb006caee33c9c6abf075bea2c96ea83feae8f34fc88b9dd18b79b87d666",
-    "tuoreimmat/sivu/5/index.html": "0f89c6b1baed80bb2a4f48dc658a2f5ebd2de616b56658e4a294ec244168965d",
-    "tuoreimmat/sivu/6/index.html": "37453be296cf327476ca460b96c3f346c15aa60be8ec99cb2052071d20a016d4",
-    "tuoreimmat/sivu/7/index.html": "60aa12f3022781e79776c2529a2ec7dafcb5f90c05edca2992550a849b4b22e3",
-    "tuoreimmat/sivu/8/index.html": "1ca059917e69d05021b690dc7cdfd0c5e449e81e1e1bf68a9e9df68f35fd7e7b",
-    "tuoreimmat/sivu/9/index.html": "b30be9ee6d99b35cfd1522bc79140f72617dfff1f3462bb9e6491c0f10a27e30",
+    "tuoreimmat/index.html": "c4b96feb8d64b8a28509895a2b38c51eecb812ea9387ed718627107b3915eec9",
+    "tuoreimmat/sivu/10/index.html": "96741076dd9e899eb406d1ef397bf30a78abb8134efcf3958da56baf73428379",
+    "tuoreimmat/sivu/11/index.html": "1923eb2ee59c5dfe208d41938129cb63d6cf6dc59683f95693585c503ecf7ca7",
+    "tuoreimmat/sivu/12/index.html": "aec5efffb8a555305a0ed4fc7ba0d2f76a20199579fba5ae003aa4d93aab5282",
+    "tuoreimmat/sivu/13/index.html": "084dd5d55fbf2e677154d47a48281030a8d29d914420db263066dd0eb6a786d7",
+    "tuoreimmat/sivu/14/index.html": "7a09dcee061908f5203121d7cce8fcdbed75797cb5c6df0eff515c4720f6426b",
+    "tuoreimmat/sivu/15/index.html": "7f2700d74d075e747109f17cf2054c058222707275a4a64ed55cd3bd0d1ea9d0",
+    "tuoreimmat/sivu/16/index.html": "ce13faed2cebf00748e90bc0911407348d19919a01c846f3a8153fd676d25cb1",
+    "tuoreimmat/sivu/17/index.html": "96dd8b03f181427e03d99affaeff8a6f1b5b818b5081dab9bfa6ebac0fc97c34",
+    "tuoreimmat/sivu/18/index.html": "3da7b1dbd16146dece1a016049c0430b868b3f7e7a95b3777337013af14c5417",
+    "tuoreimmat/sivu/19/index.html": "9c02f99a894655b83a51184b5df47c1de375c7bf02e079f034e80f92d6c1940c",
+    "tuoreimmat/sivu/2/index.html": "a8a6c3af0058c0146ee443439698f5e9de44a351591b7011f8d5d80fc970b279",
+    "tuoreimmat/sivu/20/index.html": "568bff5d412eb56763c964842d0990189fdb65b2dbf8db9d901a59563f49a479",
+    "tuoreimmat/sivu/21/index.html": "0380f0c9327a9efa158b6470a72be946755e2d833e6cd8cae23a0025ca36a328",
+    "tuoreimmat/sivu/22/index.html": "ba0f4de3b03c11b5e5f430981655db082af34c6a6f1f6021993ff616c3fd2b60",
+    "tuoreimmat/sivu/23/index.html": "808f18bf54656e23f88b3319eae2acceadb44499815f2dae4a425619c1d77f0f",
+    "tuoreimmat/sivu/24/index.html": "86859367e629579e83cf9428e15bcf286243b3174aea5b17b36bb76754c46623",
+    "tuoreimmat/sivu/25/index.html": "cccbb340d38cf0753bccd0dae91d30851dd937fda4a7a194438287604184fe1a",
+    "tuoreimmat/sivu/26/index.html": "af79a9a4e10b230d0a2f1d6ca51d2b37175190c98cca620deee43436c5dfe443",
+    "tuoreimmat/sivu/27/index.html": "f510d6ac8a464008bdd646b5d84b36e41e17ad694c339b4d5cbd84d3af4637b8",
+    "tuoreimmat/sivu/28/index.html": "8cd8f5ec88c92f48a10eaf644a54d8ea0905802b028ac53c10ebf3ec29201d21",
+    "tuoreimmat/sivu/29/index.html": "0743f30c036f15fe117316ffee86f59b074abe85b493c4a0da951da23b6962c9",
+    "tuoreimmat/sivu/3/index.html": "89ed02c642c61bf108eed1286579e52e423256a85f395b0da1c548fb1367e1fe",
+    "tuoreimmat/sivu/30/index.html": "d4011c629821da5b13c96ad76f75379f790e14f5526a1632467c6fa69a104e16",
+    "tuoreimmat/sivu/31/index.html": "2772cb83f2118b25becbd291d317b6c0cff5c5e5a89a68f9b47b8fe4c9a6410c",
+    "tuoreimmat/sivu/32/index.html": "bcc4dbec08b97ca8873fd166a51226320113857222995c9acfb744d56f573b19",
+    "tuoreimmat/sivu/33/index.html": "94c4b17dba2270acded0eb8d255916922d44498acb67b66a141f014d3e71251d",
+    "tuoreimmat/sivu/34/index.html": "fdeb5a9d28c2b49180ba1932ed80461f6dd639d402ae2e0982041fcb0188978a",
+    "tuoreimmat/sivu/35/index.html": "1183bf246f62e93ca08c975e8117a9e0a6f263e07d33df1f37fb0edffe7e8529",
+    "tuoreimmat/sivu/36/index.html": "d6651ebb2eaf4d739241b1297ec00c3ca80c022f6665550f3166a12d48db1416",
+    "tuoreimmat/sivu/37/index.html": "dd3316d6cf2c585c8ff42892829cb265e01f98f7f35df2de25aeb2451904ceeb",
+    "tuoreimmat/sivu/38/index.html": "bffedffab079bb23da744baa0fae30f904f22937c42f29afc7b2b483e13c7427",
+    "tuoreimmat/sivu/39/index.html": "c563f520962058323fff3742bb4a81f11386b606e51ded5ee17a987d0fe1e97d",
+    "tuoreimmat/sivu/4/index.html": "ae8f23d1cb30b3eb77dc9f5c0da588452edf68d37ca9fcf3e56fe39131b974bd",
+    "tuoreimmat/sivu/40/index.html": "81b9963e09ed2c039646cea3996e089a8c81ec981655f90b2667e46df05f4823",
+    "tuoreimmat/sivu/41/index.html": "65050847e4e64a0166702acef2dbd0f8fd7974e3e06fab3ebf52d6a590ef6d9e",
+    "tuoreimmat/sivu/42/index.html": "74ac07105e20428ddf6ecad31c24835a3262e3591173bf16d8c02b100df6e01c",
+    "tuoreimmat/sivu/43/index.html": "80ab30afa5ef12184bb1ce6e1cbc1547f564eb2d2c251bb9899cc51ace740c08",
+    "tuoreimmat/sivu/44/index.html": "4564dd8ad8959e180c07c649204aa3bb52dfeae103dffa70eb7959822b222199",
+    "tuoreimmat/sivu/45/index.html": "9d157595c92981f5270e7206a5ab55b9cd6570b2f1f809153930d093fae43afa",
+    "tuoreimmat/sivu/46/index.html": "3207f6c277fb20b286a105ee8638df0958feebccf52289ce604bae5897b52ea3",
+    "tuoreimmat/sivu/5/index.html": "79d723efeb6d52fa930a7375809368cda7cd372034093659514936da0b199168",
+    "tuoreimmat/sivu/6/index.html": "2c2690dde2b94e3c3884d50792cd710b6425b6e138e100e00910a61ce00f4b65",
+    "tuoreimmat/sivu/7/index.html": "bd409a2b6e64878bb59636b6e364ba1f6eb3272906d6d9ea9a7b5c786ca63677",
+    "tuoreimmat/sivu/8/index.html": "380eae7999080f6f3d3ead9f672dbcd347790b061ec23357f767f98d82aa5507",
+    "tuoreimmat/sivu/9/index.html": "c216ee015845834e1484d4ab11d7f25d99c3cc04baf7a2c89a27d114ae50a3c0",
     "uutiset/17f3a9e55a5d4d88935f20a8572a23b2522e0894cb422211d2e7f4022b290d36/index.html": "f8bba59d140818710fd0b40e5ea2acd3f6d2506cbd877d3547afff9fc7ca7049",
     "uutiset/23759dbb8476ae59710577bdfd0d4cba3960e107147aed62bf13cbb38659c5c1/index.html": "4e8b636f577e02f15669e12445b1ab4b6ea95f13bc60ac86179b39f96ce0dc64",
     "uutiset/38c33234e1a7981b6f66bfd1545876e5e55061ef2fe11e6664dfa123c3800986/index.html": "1b3db1560585175d085bebc71afb133498c294c57a408510c54ed527f8695b68",
@@ -2589,6 +2200,7 @@
     "uutiset/keltainen-liikennesaavaroitus-perjantaiksi-11-alueelle-2491acda1320/index.html": "15bcf98158bc401e0a6ab1e677b09555e474394c44c05b308da1dfe8cdac8b2e",
     "uutiset/keltainen-liikennesaavaroitus-perjantaiksi-neljalle-alueelle-9a9c7912f4d2/index.html": "1e18ca4ce9bb46b5d06ef45fbf457b1c32b2bdfed0fd124ffd0ca37b87b239e2",
     "uutiset/keltainen-liikennesaavaroitus-torstaiksi-11-alueelle-346d30fa2d38/index.html": "e75769f12dbf3373586945e838d6e2d61ec30ed78b29c5b50f614a5800eacd75",
+    "uutiset/keltainen-liikennesaavaroitus-torstaiksi-16-alueelle-d4308e806f6e/index.html": "c015802d1202238599191d042868970f71b2ccff7c0fde2af738ac7adc2a064f",
     "uutiset/keltainen-liikennesaavaroitus-torstaiksi-kolmeen-maakuntaan-5ed921612542/index.html": "ca67feddb181507e61f22fb91d6d692a294b04fd873aba5024d046c927adf050",
     "uutiset/keltainen-liikennesaavaroitus-torstaiksi-maan-lansiosaan-456f1a23b25d/index.html": "aa67e070f01c3fa0105e68ff88295091eb1c7c84445c81cc9d1129cbcf9f2ded",
     "uutiset/keltainen-tuulivaroitus-pohjois-suomeen-maanantaina-593c49130da5/index.html": "988846ba8cfbe3b80ae7905cd25e25bc3a03ad29e57c5048c22955c40453578f",
@@ -3545,224 +3157,150 @@
     "uutiset/zelenskyin-vierailu-katkaisee-liikennetta-helsingissa-6d2e6fa949b4/index.html": "e2df8d1f643a506159066b734ea00cc4ffa90c6960fdaa2543c916d5188a1d6a",
     "uutiset/zelenskyin-vierailu-paattyi-liikenne-palautuu-normaaliksi-6fab564c2db2/index.html": "a89bc2459dd00c89ff0d9d4705d9e283d1a7a5f8efebcc5c84d022a0218c6452"
   },
-  "schema_version": 4,
-  "release_kind": "site_refresh",
-  "anchor_job_id": "a8241d579205921e646ffb359b303cfc7a354ad7def7e8c2c2b2321576886987",
-  "anchor_article_file": "uutiset/oulun-palautepalvelu-yha-kiinni-epaillyn-tietomurron-vuoksi-a8241d579205/index.html",
-  "style_sha256": "fc1bc4ff6b7154aa1154c271b0d4fc45f320a2443633c972ad01f4ca4385ca43",
+  "schema_version": 2,
   "packet": {
     "fixture": false,
     "image": {
-      "alt": "Kuvituskuva: Leveät kiviportaat ja tummat metallikaiteet johtavat koristeellisen keltaisen rakennuksen kaarioville.",
-      "caption": "Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.",
+      "alt": "AI-generoitu kuva: Sohjoinen asfalttitie kaartuu lumisten havupuiden välissä, ja lumisade hämärtää näkyvyyttä kauempana.",
+      "attempts": 1,
+      "caption": "AI-generoitu kuva. Ei valokuva tapahtumasta.",
       "classifier_output": {
         "category": "Kotimaa",
         "concepts": [
           {
-            "depictable_scene": "Lisensoitu todellinen valokuva Oulun kaupungintalon julkisivusta ja pääsisäänkäynnistä kadulta päin kuvattuna, rakennus kokonaan näkyvissä kuvan pääaiheena.",
+            "depictable_scene": "Kaksikaistainen asfalttimaantie talvisen havumetsän halki harmaana päivänä. Märkää lunta ja räntää sataa vinosti, tien pinnalla on harmaata sohjoa ja ajourissa märkää, kiiltävää asfalttia. Tienvarsilla on lumivallit ja lumen peittämiä kuusia, ja tie katoaa sumuiseen sateeseen kaukana.",
             "must_avoid": [
-              "identifiable people in the foreground",
-              "unrelated buildings as the main subject"
+              "people",
+              "faces",
+              "hands or other body parts",
+              "vehicles",
+              "readable signs or text",
+              "accident or crash"
             ],
             "must_show": [
-              "Oulu city hall building facade",
-              "main entrance of the historic building"
+              "slush-covered two-lane asphalt road",
+              "falling wet snow or sleet"
             ],
             "rank": 1,
-            "safe_to_generate": false,
-            "search_queries": [
-              "Oulun kaupungintalo",
-              "Oulu city hall",
-              "Oulun kaupungintalo julkisivu",
-              "Oulu city hall building exterior"
-            ],
-            "subject": "Oulun kaupungin hallintorakennus, kaupungintalo"
-          },
-          {
-            "depictable_scene": "Suuret painetut kaupunkikarttapaperit levitettyinä vaalealle puupöydälle, katuverkon viivat, korttelirajat ja vesistöjen siniset alueet näkyvissä, osa arkeista rullalle käärittyinä pöydän reunalla, tasainen luonnonvalo ikkunasta.",
-            "must_avoid": [
-              "people, faces, hands or any body parts",
-              "readable text, place names or logos",
-              "computer screens or server equipment"
-            ],
-            "must_show": [
-              "large paper map sheet with street grid lines",
-              "rolled paper map sheets"
-            ],
-            "rank": 2,
             "safe_to_generate": true,
             "search_queries": [
-              "paper city map sheets",
-              "kaupunkisuunnittelu kartta paperi",
-              "printed street map on table",
-              "rolled city plan maps",
-              "Oulu kaupunkikartta paperi"
+              "slushy road sleet",
+              "räntäsade maantie",
+              "Kainuu maantie räntä",
+              "wet snow highway forest Finland",
+              "huono ajokeli sohjo"
             ],
-            "subject": "kaupunkisuunnittelu ja kartta-aineistojen kauppa"
+            "subject": "Huonon ajokelin maantie, jolla lumi- tai räntäsade"
           },
           {
-            "depictable_scene": "Tyhjä tasainen rakennustontti, jonka kulmiin on lyöty maahan puiset merkkipaalut, paalujen välillä kiristetty merkintänaru, taustalla matalaa pensaikkoa ja harmaa pilvinen taivas.",
+            "depictable_scene": "Henkilöautoja ajaa hitaasti peräkkäin ajovalot päällä lumisella ja sohjoisella maantiellä Pohjois-Suomessa lumisateen aikana. Kuljettajat voivat näkyä tuulilasien läpi, ja tienvarsilla on lumivallit.",
             "must_avoid": [
-              "people, faces, hands or any body parts",
-              "construction machinery",
+              "accident or crash",
+              "injured people",
+              "identifiable license plates"
+            ],
+            "must_show": [
+              "cars with headlights on snowy road",
+              "slush on road surface"
+            ],
+            "rank": 2,
+            "safe_to_generate": false,
+            "search_queries": [
+              "Rovaniemi talviliikenne",
+              "winter traffic slush road",
+              "huono ajokeli liikenne",
+              "cars headlights snowfall highway",
+              "Pohjois-Pohjanmaa liukas keli"
+            ],
+            "subject": "Liikenne hidastuu ja keskinopeus laskee lumisella tiellä"
+          },
+          {
+            "depictable_scene": "Lähikuva märän asfalttitien reunasta lauhassa talvisäässä. Pientareen lumivalli on harmaantunut ja osin sulanut, tien pinnalla on vesilätäköitä ja raskasta, vetistä sohjoa. Taustalla häämöttää lumen peittämä metsänreuna utuisessa valossa.",
+            "must_avoid": [
+              "people",
+              "faces",
+              "hands or other body parts",
+              "vehicles",
               "readable signs or text"
             ],
             "must_show": [
-              "wooden survey marker stakes in the ground",
-              "empty flat building plot"
+              "melting gray snowbank at road edge",
+              "puddles and wet slush on asphalt"
             ],
             "rank": 3,
             "safe_to_generate": true,
             "search_queries": [
-              "empty building plot stakes",
-              "tyhjä rakennustontti",
-              "wooden survey stakes plot",
-              "rakennustontti merkkipaalut",
-              "Oulu rakennustontti"
+              "melting snowbank road",
+              "sohjoinen tienpiennar",
+              "lauhtuva sää tie",
+              "wet slush asphalt puddles"
             ],
-            "subject": "tonttipalvelua koskeva rakennustontti"
+            "subject": "Sään lauhtuminen sulattaa lunta tien pientareella"
           }
         ],
         "version": "article-first-v1"
       },
-      "credit": "Photo by Estormiz on Wikimedia Commons",
-      "depicted": null,
-      "generated": false,
-      "hotlink": false,
-      "license": "CC0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "local_path": "media/e5a01b06c2f95c3d19e5a6c17e981278f8c460e0d16e6b63b2f12fdd55ea9ac4.jpg",
+      "credit": "AI-kuvitus",
+      "depicted": "A slush-covered asphalt road curves through snow-covered coniferous forest. Wet, dark wheel tracks cross the road surface, falling snow is visible, and the distance fades into grey haze. No people, vehicles or readable text are visible.",
+      "generated": true,
+      "license": "AI-generated image",
+      "license_url": "https://uutistenlukija.fi/ai-kuvat/",
+      "local_path": "media/679ce17a2fca5c82b0aef7e1183dabab0c4c76d4206671ea7a582c409603340e.jpg",
+      "model": "codex-oauth:gpt-image-2",
       "pixel_review": {
-        "alt_fi": "Leveät kiviportaat ja tummat metallikaiteet johtavat koristeellisen keltaisen rakennuksen kaarioville.",
+        "alt_fi": "Sohjoinen asfalttitie kaartuu lumisten havupuiden välissä, ja lumisade hämärtää näkyvyyttä kauempana.",
         "approved": true,
-        "article_text_sha256": "d22ea3c37bcd0555163f0e870e9419dce0c9af975fbc5faeb5412a2246f096be",
-        "concept_sha256": "d15bdd63f7a4f2a1baee943543b3ef95a1677b7e7851a6c786f0222c13e7f73a",
-        "description": "Broad stone stairs with dark metal railings lead to three arched wooden doorways in an ornate ochre building facade. No people are visible.",
-        "face_audit": {
-          "children_faces_present": false,
-          "reason": "The image shows a building entrance and stairs with no visible people or faces.",
-          "recognizable_faces_present": false,
-          "visible_people_count": 0
-        },
-        "fit_score": 8,
-        "image_sha256": "e5a01b06c2f95c3d19e5a6c17e981278f8c460e0d16e6b63b2f12fdd55ea9ac4",
+        "article_text_sha256": "31d8ba9dd7930d3703fcb77b0072de7fb669111b989415f5ca1b8eaa183eb1bc",
+        "concept_sha256": "0b597a1629f1100af57589ee0c3427d7d288913f66500d987dc5cb3f1469fe4a",
+        "description": "A slush-covered asphalt road curves through snow-covered coniferous forest. Wet, dark wheel tracks cross the road surface, falling snow is visible, and the distance fades into grey haze. No people, vehicles or readable text are visible.",
+        "fit_score": 9,
+        "image_sha256": "679ce17a2fca5c82b0aef7e1183dabab0c4c76d4206671ea7a582c409603340e",
         "model": "codex-oauth:gpt-6.1-sol",
         "must_show_visible": [
           true,
           true
         ],
         "no_people": true,
-        "reason": "The visible historic facade and entrance are compatible with the supplied Oulu City Hall identity, providing a concrete municipal subject relevant to the city's service outage. The photograph shows only part of the building rather than the entire building requested in the concept, and does not document the suspected breach or outage.",
-        "reviewed_at": "2026-12-14T16:33:44.315762+00:00",
-        "source_context": {
-          "image_sha256": "e5a01b06c2f95c3d19e5a6c17e981278f8c460e0d16e6b63b2f12fdd55ea9ac4",
-          "license": "CC0",
-          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
-          "photo_id": "wikimedia-84557847",
-          "photo_url": "https://commons.wikimedia.org/wiki/File:Oulu%20City%20Hall%20Stairs%2020180520.jpg",
-          "photographer": "Estormiz",
-          "provider": "wikimedia",
-          "title": "Oulu City Hall Stairs 20180520.jpg"
-        },
-        "source_context_sha256": "ab3b00b80674beca613510e8f4180866e461d0785032293b61c7d72adf124266"
+        "reason": "The scene directly illustrates the article's concrete subject of poor driving conditions caused by snow or sleet, with visible slush, wet asphalt and falling precipitation. It closely matches the selected scene without claiming to document the specific warning period or region.",
+        "reviewed_at": "2026-12-15T07:22:10.143649+00:00",
+        "text_audit": {
+          "examples": [],
+          "readable_text_present": false
+        }
       },
       "pixels": {
-        "height": 1173,
+        "height": 1024,
         "mode": "RGB",
-        "variance": 6134.0,
-        "width": 1920
+        "variance": 6005.6,
+        "width": 1536
       },
+      "prompt_sha256": "db253e41241e88fdd90a65378436dea4f4a37ef641231903822e1eda5b259cf8",
+      "prompt_version": "imagery-v4-article-first-exact-concept",
       "relevance_check": {
         "accepted": true,
-        "evidence": "Broad stone stairs with dark metal railings lead to three arched wooden doorways in an ornate ochre building facade. No people are visible.",
+        "evidence": "Kaksikaistainen asfalttimaantie talvisen havumetsän halki harmaana päivänä. Märkää lunta ja räntää sataa vinosti, tien pinnalla on harmaata sohjoa ja ajourissa märkää, kiiltävää asfalttia. Tienvarsilla on lumivallit ja lumen peittämiä kuusia, ja tie katoaa sumuiseen sateeseen kaukana.",
         "matched": [
-          "building",
-          "facade"
+          "slush-covered two-lane asphalt road",
+          "falling wet snow or sleet"
         ],
-        "method": "vision",
-        "reason": "Exact-pixel full-article score meets the 8/10 threshold"
+        "method": "generation",
+        "reason": "generated from the accepted scene"
       },
+      "review_note": "Tekoälyn tuottama kuva vastaa valittua konkreettista aihetta. Artikkeli kertoo selvästi, ettei kuva ole valokuva tapahtumasta. Kuva ei esitä tunnistettavaa todellista henkilöä.",
       "selection_evidence": {
-        "article_text_sha256": "d22ea3c37bcd0555163f0e870e9419dce0c9af975fbc5faeb5412a2246f096be",
-        "decision_sha256": "f575ed62e56a5e3bb0c47e3c8e53083a62720d3736c2fb0212f012f3195ec384",
+        "article_text_sha256": "31d8ba9dd7930d3703fcb77b0072de7fb669111b989415f5ca1b8eaa183eb1bc",
+        "decision_sha256": "97bfaaf6bcb25193108b8b6832147ba2dadf1f4cea37292420f768a5a418053f",
         "minimum_real_fit": 8,
         "searches": [
           {
             "candidates": [],
             "concept_rank": 1,
             "outcome": "no_qualifying_candidate",
-            "provider": "archive-image",
-            "queries": [
-              "already deployed rights-pinned image"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 1,
-            "outcome": "no_qualifying_candidate",
-            "provider": "source-news",
-            "queries": [
-              "cited source image"
-            ]
-          },
-          {
-            "candidates": [
-              {
-                "approved": true,
-                "fit_score": 8,
-                "image_sha256": "e5a01b06c2f95c3d19e5a6c17e981278f8c460e0d16e6b63b2f12fdd55ea9ac4",
-                "license": "CC0",
-                "reason": "The visible historic facade and entrance are compatible with the supplied Oulu City Hall identity, providing a concrete municipal subject relevant to the city's service outage. The photograph shows only part of the building rather than the entire building requested in the concept, and does not document the suspected breach or outage.",
-                "source_url": "https://commons.wikimedia.org/wiki/File:Oulu%20City%20Hall%20Stairs%2020180520.jpg"
-              }
-            ],
-            "concept_rank": 1,
-            "outcome": "accepted",
-            "provider": "wikimedia",
-            "queries": [
-              "Oulun kaupungintalo",
-              "Oulu city hall",
-              "Oulun kaupungintalo julkisivu"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
-            "provider": "archive-image",
-            "queries": [
-              "already deployed rights-pinned image"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
-            "provider": "source-news",
-            "queries": [
-              "cited source image"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
-            "provider": "wikimedia",
-            "queries": [
-              "paper city map sheets",
-              "kaupunkisuunnittelu kartta paperi",
-              "printed street map on table"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "paper city map sheets",
-              "kaupunkisuunnittelu kartta paperi",
-              "printed street map on table"
+              "slushy road sleet",
+              "räntäsade maantie",
+              "Kainuu maantie räntä"
             ]
           },
           {
@@ -3770,94 +3308,76 @@
               {
                 "approved": false,
                 "fit_score": 6,
-                "image_sha256": "906e205f86c926df89a85451a0e76e68455e9cacbdd8f5e267f6c156dee85413",
+                "image_sha256": "7e98f9902d2439f9c076be8b63dc64be1568a8a280999e8298252a7ce123109c",
                 "license": "Unsplash License",
-                "reason": "The paper street map has a contextual connection to the affected mapping services, but it does not illustrate Oulu's online services or their outage. Rolled map sheets are absent, and the readable place names conflict with the selected concept. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/a-close-up-of-a-map-of-a-city-w3D1rG0W7yI?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The winter road provides context for the traffic weather warning, but it does not depict the selected hazardous conditions: neither a slush-covered roadway nor falling wet snow or sleet is visible. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/gray-asphalt-road-between-snow-covered-trees-under-blue-sky-during-daytime-dI3R-r7_fY8?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
-                "fit_score": 5,
-                "image_sha256": "02f0132ca0f6faa05a2b3e692484d0eb6555dbc9f98987b051d5735eeff04522",
+                "fit_score": 7,
+                "image_sha256": "3b64295d9a12293e15c1edc29a8daac725a94ac59d4bd52c597348713314da98",
                 "license": "Unsplash License",
-                "reason": "The paper map has a contextual connection to the affected mapping services, but it does not depict the online service outage or the selected city-map scene. No street grid or rolled map sheets are clearly visible, and readable place names conflict with the concept's restrictions. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/a-close-up-of-a-map-with-red-lines-r9mw4_XkUwY?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The wintry road illustrates poor driving conditions discussed in the article, but wet slush over asphalt and falling wet snow or sleet are not clearly visible. The selected scene's required elements are therefore missing. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/a-snow-covered-road-surrounded-by-pine-trees-RXMmjqDnH0E?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
-                "fit_score": 6,
-                "image_sha256": "5bd40d6fe6d7971cf20848d616163c6f7b6a126768822763ff5c09a7e98e323e",
+                "fit_score": 7,
+                "image_sha256": "3412ab1d0afc187db8f31ebd2146e46fc7fad9904584f98254015a49eebaf80e",
                 "license": "Unsplash License",
-                "reason": "The paper map has a contextual connection to the affected mapping services, but it does not depict the city's online services or suspected breach. Rolled map sheets are absent, and readable place names conflict with the selected concept's restrictions. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/a-close-up-of-a-map-of-a-city-hyUnY1oXthA?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The wintry road illustrates potentially poor driving conditions discussed in the article, but the selected scene requires a slush-covered two-lane asphalt road and visible falling wet snow or sleet. Neither the asphalt and two-lane configuration nor falling precipitation is clearly established by the pixels. One or more required concept elements ar",
+                "source_url": "https://unsplash.com/photos/a-snow-covered-road-in-the-middle-of-a-forest-8LL8lcRM1Jw?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
-                "fit_score": 6,
-                "image_sha256": "92671c36ad559349785ecfbc9759e493a7911b8a1596a685f8a9f0e10533a793",
+                "fit_score": 7,
+                "image_sha256": "b052126673ceaf6809ca7da65f2198929858209b4bc8920cbcc672d6331ede14",
                 "license": "Unsplash License",
-                "reason": "The paper map relates to the mapping and urban planning services affected by the outage, but provides only contextual relevance to the suspected data breach. The selected concept requires rolled map sheets, which are absent; the cylindrical objects are marker pens. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/markers-on-detailed-city-map-tmXQhvsdLAg?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The snowy road concretely illustrates winter driving conditions discussed in the article. However, the surface appears covered with thin snow rather than clearly visible slush, and the falling precipitation cannot be identified as wet snow or sleet. The selected scene's required elements are therefore not clearly demonstrated. One or more required ",
+                "source_url": "https://unsplash.com/photos/snow-covered-road-between-trees-during-daytime-hcxOL-oIOCg?utm_source=uutistenlukija&utm_medium=referral"
               }
             ],
-            "concept_rank": 2,
+            "concept_rank": 1,
             "outcome": "no_qualifying_candidate",
             "provider": "unsplash",
             "queries": [
-              "paper city map sheets",
-              "kaupunkisuunnittelu kartta paperi",
-              "printed street map on table"
+              "slushy road sleet",
+              "räntäsade maantie",
+              "Kainuu maantie räntä"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 1,
+            "outcome": "no_qualifying_candidate",
+            "provider": "wikimedia",
+            "queries": [
+              "slushy road sleet",
+              "räntäsade maantie",
+              "Kainuu maantie räntä"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 1,
+            "outcome": "no_qualifying_candidate",
+            "provider": "google",
+            "queries": [
+              "slushy road sleet",
+              "räntäsade maantie",
+              "Kainuu maantie räntä"
             ]
           },
           {
             "candidates": [],
             "concept_rank": 2,
             "outcome": "no_qualifying_candidate",
-            "provider": "google",
-            "queries": [
-              "paper city map sheets",
-              "kaupunkisuunnittelu kartta paperi",
-              "printed street map on table"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 3,
-            "outcome": "no_qualifying_candidate",
-            "provider": "archive-image",
-            "queries": [
-              "already deployed rights-pinned image"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 3,
-            "outcome": "no_qualifying_candidate",
-            "provider": "source-news",
-            "queries": [
-              "cited source image"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 3,
-            "outcome": "no_qualifying_candidate",
-            "provider": "wikimedia",
-            "queries": [
-              "empty building plot stakes",
-              "tyhjä rakennustontti",
-              "wooden survey stakes plot"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 3,
-            "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "empty building plot stakes",
-              "tyhjä rakennustontti",
-              "wooden survey stakes plot"
+              "Rovaniemi talviliikenne",
+              "winter traffic slush road",
+              "huono ajokeli liikenne"
             ]
           },
           {
@@ -3865,43 +3385,132 @@
               {
                 "approved": false,
                 "fit_score": 4,
-                "image_sha256": "2db91b6615aea98670b711370f15d774001613812f748fb083b9fd1fad9b46cf",
+                "image_sha256": "3866d9d75172e98c23eab036508393bf833e362386fa90bad83b23c266592699",
                 "license": "Unsplash License",
-                "reason": "The visible posts are not clearly survey markers, and the grassy field is not visibly an empty flat building plot. The rural scene does not concretely illustrate Oulu's municipal service outage or suspected data breach; its connection to plot services is only thematic. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/grayscale-photo-of-wooden-post-on-grass-field-QLKgcQwlmjY?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The snow provides broad winter-weather context, but the scene does not depict traffic or deteriorating driving conditions. Neither cars with headlights on a snowy road nor slush on a road surface is visible. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/a-small-church-in-the-middle-of-a-snowy-field-mK3r6olsK08?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
-                "fit_score": 3,
-                "image_sha256": "68973ac5cbdbab11c860cbd546debbd830607d029a1c9b76aa8f2da4e7c39567",
+                "fit_score": 6,
+                "image_sha256": "1529bfa269301f38d42dae01cab176bbea9b334291fd60e2dbdb7f32b358beb1",
                 "license": "Unsplash License",
-                "reason": "The posts visibly form fencing rather than clearly identifiable survey markers, and the grassland is not visibly an empty building plot. The scene does not concretely illustrate the municipal online service outage or suspected data breach, and its connection to the affected plot service is only speculative. One or more required concept elements are",
-                "source_url": "https://unsplash.com/photos/wooden-fence-posts-in-a-dry-open-field-1kLlCMoTN3E?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The wintry road relates to the article's driving conditions, but the scene does not show the selected concept of cars travelling with headlights on through snow and slush. The visible cars appear parked, and license plates are visible. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/a-street-with-cars-parked-on-the-side-of-it-2dQc5gdv4Bc?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
-                "fit_score": 2,
-                "image_sha256": "b8c38a38c21fa345aeb97d6a518fd06f906b89c4b49f9db420df359237bc53a7",
+                "fit_score": 4,
+                "image_sha256": "883659ea70a2aaa7d4678d511f6bde08745c89c308805ace5bc0d884be683185",
                 "license": "Unsplash License",
-                "reason": "The pixels show a wooden post, but do not establish it as a survey marker or show an empty flat building plot. There is no concrete visible connection to Oulu's municipal online services or their closure over a suspected data breach. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/brown-wooden-post-with-green-grass-So8g_oU4P5k?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The snowy landscape relates broadly to winter weather, but it does not depict road traffic or deteriorating driving conditions. No cars, headlights or road slush are visible, so both required concept elements are absent. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/an-aerial-view-of-a-snow-covered-forest-2IbZAhW7aEc?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
-                "fit_score": 1,
-                "image_sha256": "a1efb127bcd54586916d4711c24aff58302e3444592da46882f8ec8366de8151",
+                "fit_score": 4,
+                "image_sha256": "549738cf28a7f3f86cf2978a9bf9e61891e70931fb6d0635b858e7a3180ecaaa",
                 "license": "Unsplash License",
-                "reason": "The image shows an existing timber building, not an empty flat building plot or wooden survey marker stakes. It has no concrete visible connection to the municipal online service outage or suspected data breach described in the article. Readable signage also conflicts with the selected concept. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/an-old-wooden-building-stands-in-a-forest-wDlaed29go4?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The snowy landscape relates broadly to winter weather, but it does not illustrate the article's poor driving conditions or selected traffic scene. No cars, illuminated headlights, or slushy road surface are visible. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/a-person-standing-in-the-middle-of-a-snow-covered-forest-qDvLISlIKrY?utm_source=uutistenlukija&utm_medium=referral"
+              }
+            ],
+            "concept_rank": 2,
+            "outcome": "no_qualifying_candidate",
+            "provider": "unsplash",
+            "queries": [
+              "Rovaniemi talviliikenne",
+              "winter traffic slush road",
+              "huono ajokeli liikenne"
+            ]
+          },
+          {
+            "candidates": [
+              {
+                "approved": false,
+                "fit_score": 7,
+                "image_sha256": "c273543bc1cecc140a6cec639cf7dd7d3e7e49bf8ec23542934ef0058ae6233a",
+                "license": "CC BY-SA 3.0",
+                "reason": "The winter road illustrates conditions relevant to the traffic weather warning, but the selected scene requires cars with headlights on, which are absent. Slush is visible along the road tracks. The car's license plate is also visible. One or more required concept elements are not visible.",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Latvia%20-%20Vanaga%20Ligzda%20tavern%20(Baltezers)%20WMID5282199.jpg"
+              },
+              {
+                "approved": false,
+                "fit_score": 4,
+                "image_sha256": "37f343608ced97bfde829759b723316840c438c80a14d4a0ffb74f29dd0807b1",
+                "license": "CC BY 2.0",
+                "reason": "The snow provides only a broad winter-weather connection. The main scene is a river landscape, with no visible cars with headlights on a snowy road and no visible slush on a road surface, so it does not illustrate the selected traffic scene or the article's hazardous driving conditions. One or more required concept elements are not visible.",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Autumn%20becomes%20Winter%20alongside%20the%20river%20Ness%20in%20Inverness%20Scotland%20(5215288845).jpg"
+              }
+            ],
+            "concept_rank": 2,
+            "outcome": "no_qualifying_candidate",
+            "provider": "wikimedia",
+            "queries": [
+              "Rovaniemi talviliikenne",
+              "winter traffic slush road",
+              "huono ajokeli liikenne"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 2,
+            "outcome": "no_qualifying_candidate",
+            "provider": "google",
+            "queries": [
+              "Rovaniemi talviliikenne",
+              "winter traffic slush road",
+              "huono ajokeli liikenne"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 3,
+            "outcome": "no_qualifying_candidate",
+            "provider": "pexels",
+            "queries": [
+              "melting snowbank road",
+              "sohjoinen tienpiennar",
+              "lauhtuva sää tie"
+            ]
+          },
+          {
+            "candidates": [
+              {
+                "approved": false,
+                "fit_score": 6,
+                "image_sha256": "12ea349e38fb5b83b92bfbcc9642f114071639942e669711f4841391fe8512bd",
+                "license": "Unsplash License",
+                "reason": "The winter road illustrates hazardous driving conditions discussed in the article, but it does not clearly show the selected thawing scene. Neither melting gray snowbanks nor puddles and wet slush on asphalt are clearly established by the visible pixels. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/snow-covered-road-between-trees-under-cloudy-sky-during-daytime-7lmnEKSpjhw?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 4,
+                "image_sha256": "cf8c3f4ffd23712237617ea058fa57979340e23a8228a75dfb91bfdc277ef55e",
+                "license": "Unsplash License",
+                "reason": "Wet pavement and traffic relate broadly to driving conditions, but the scene does not depict the article's snow, sleet or thawing winter conditions. Both required elements are absent, and vehicles conflict with the selected concept. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/orange-high-rise-building-near-road-during-cloudy-day-6clGi6mvR2s?utm_source=uutistenlukija&utm_medium=referral"
               }
             ],
             "concept_rank": 3,
             "outcome": "no_qualifying_candidate",
             "provider": "unsplash",
             "queries": [
-              "empty building plot stakes",
-              "tyhjä rakennustontti",
-              "wooden survey stakes plot"
+              "melting snowbank road",
+              "sohjoinen tienpiennar",
+              "lauhtuva sää tie"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 3,
+            "outcome": "no_qualifying_candidate",
+            "provider": "wikimedia",
+            "queries": [
+              "melting snowbank road",
+              "sohjoinen tienpiennar",
+              "lauhtuva sää tie"
             ]
           },
           {
@@ -3910,290 +3519,207 @@
             "outcome": "no_qualifying_candidate",
             "provider": "google",
             "queries": [
-              "empty building plot stakes",
-              "tyhjä rakennustontti",
-              "wooden survey stakes plot"
+              "melting snowbank road",
+              "sohjoinen tienpiennar",
+              "lauhtuva sää tie"
             ]
           }
         ],
         "selected": {
           "concept_rank": 1,
-          "fit_score": 8,
-          "image_sha256": "e5a01b06c2f95c3d19e5a6c17e981278f8c460e0d16e6b63b2f12fdd55ea9ac4",
-          "kind": "real"
+          "fit_score": 9,
+          "image_sha256": "679ce17a2fca5c82b0aef7e1183dabab0c4c76d4206671ea7a582c409603340e",
+          "kind": "generated"
         },
         "version": "article-first-v1"
       },
-      "sha256": "e5a01b06c2f95c3d19e5a6c17e981278f8c460e0d16e6b63b2f12fdd55ea9ac4",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Oulu%20City%20Hall%20Stairs%2020180520.jpg",
-      "stock_provenance": {
-        "attribution": {
-          "changes": "Tallennettu JPEG-muodossa; kuvan sisältöä ei muokattu.",
-          "title": "Oulu City Hall Stairs 20180520.jpg"
-        },
-        "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Oulu_City_Hall_Stairs_20180520.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license": "CC0",
-        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "photo_id": "wikimedia-84557847",
-        "photo_url": "https://commons.wikimedia.org/wiki/File:Oulu%20City%20Hall%20Stairs%2020180520.jpg",
-        "photographer": "Estormiz",
-        "photographer_url": "https://commons.wikimedia.org/wiki/File:Oulu%20City%20Hall%20Stairs%2020180520.jpg",
-        "provider": "wikimedia",
-        "query": "Oulun kaupungintalo",
-        "retrieved_at": "2026-12-14T16:33:28Z"
-      },
-      "stock_provenance_sha256": "7ba335ea1a7d6a25ebb18c582e2103afe1f5355af91efcb83f83e3c00b336019",
-      "url": "https://uutistenlukija.fi/media/e5a01b06c2f95c3d19e5a6c17e981278f8c460e0d16e6b63b2f12fdd55ea9ac4.jpg"
+      "sha256": "679ce17a2fca5c82b0aef7e1183dabab0c4c76d4206671ea7a582c409603340e",
+      "source_url": "https://uutistenlukija.fi/ai-kuvat/",
+      "subject": "Huonon ajokelin maantie, jolla lumi- tai räntäsade",
+      "url": "https://uutistenlukija.fi/media/679ce17a2fca5c82b0aef7e1183dabab0c4c76d4206671ea7a582c409603340e.jpg"
     },
     "publication_basis": {
       "policy": "official-text-v1",
       "policy_sha256": "d01ef84b79a4da8fa0dfa006a670e7fcb06acd84f4a5adaa43a0536b0f4742c8",
-      "provider": "oulu",
+      "provider": "fmi-warnings",
       "related_sources": 0,
-      "source_fields_sha256": "6419a7daa09cba3f7ad28521e7b1fb36388ddfe2f4595c91eac9793033941368",
-      "source_sha256": "651fc26f350e3318f05e1ed38c91f4935150e2e437c159d890490a0a3f49b0cc"
+      "source_endpoint": "https://alerts.fmi.fi/cap/feed/atom_fi-FI.xml",
+      "source_fields_sha256": "66928e556def08cd13685a98d85329fcb3b727c12376c19873992395c61aa546",
+      "source_sha256": "ff094bfca2825bcd82c5d8a09edea6f7ba2e1fc5943f0edc2d6425df18897fa7",
+      "story_key": "fmi-warning:2026-12-17:trafficWeather:Moderate"
     },
     "sources": [
       {
         "id": "A",
-        "published_at": "2026-12-14T00:00:00+02:00",
-        "publisher": "Oulun kaupunki",
+        "published_at": "2026-12-15T06:50:12+00:00",
+        "publisher": "Ilmatieteen laitos",
         "reuse": {
           "changes": "Itsenäinen suomenkielinen uutisteksti; lähteen tietoja on tiivistetty.",
-          "license": "Oulun kaupungin käyttöehdot (avoin data): Nimeä-lisenssi (CC BY 4.0) — kopiointi, levittäminen, esittäminen ja muokkaaminen sallittu, myös kaupallisesti, kun lähde mainitaan.",
+          "license": "Creative Commons Nimeä 4.0 Kansainvälinen (CC BY 4.0)",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
-          "url": "https://www.ouka.fi/avoin-data/kayttoehdot"
+          "notice": "Lähde: Ilmatieteen laitos, CC BY 4.0",
+          "url": "https://www.ilmatieteenlaitos.fi/avoin-data-lisenssi"
         },
-        "text": "14.12.2026\nTiedote julkaistu Ouka.fi 10.12.2026. Tiedotetta päivitetty viimeksi 14.12.2026 klo 15.00\nOulun kaupungin palautepalvelu ja rakennetun ympäristön lupapalvelut ovat poissa käytöstä toistaiseksi.\nPalvelujen avaamiseen ei päästy vielä maanantaina 14.12.2026. Palvelut pyritään palauttamaan käyttöön heti, kun tarvittavat varmistukset on tehty.\nKaupunki sulki palvelut varotoimena epäillyn tietomurron selvittämiseksi.\nKaupunki tiedottaa palvelujen palautumisesta tällä sivulla Ouka.fi:ssä.\nPahoittelemme käyttökatkosta aiheutunutta haittaa.\nMitä palveluja käyttökatko koskee?\nKäyttökatko koskee muun muassa seuraavia palveluja:\nkaupungin palautepalvelu\nrakentamisen ja maankäytön sähköinen asiointipalvelu\nKarttatie-opaskarttapalvelu\nvarauspalvelu\nkartta-aineistojen kauppapalvelu\ntonttipalvelu\nasiointi ja neuvonta\nasuminen ja rakentaminen\nkadut kartat ja liikenne\nkaupunkisuunnittelu\npäätöksenteko ja hallinto\nympäristö",
-        "title": "Palautepalvelu ja osa muista kaupungin sähköisistä palveluista ovat edelleen poissa käytöstä",
-        "url": "https://www.ouka.fi/uutiset/palautepalvelu-ja-osa-muista-kaupungin-sahkoisista-palveluista-ovat-edelleen-poissa"
+        "text": "Ilmatieteen laitoksen CAP-varoituspäivitys julkaistiin 15.12.2026 klo 08.50 (Suomen aika).\nVaroitustyyppi: Liikennesää. Vakavuus: Moderate. Väri: yellow. Alueet: Pohjois-Pohjanmaa, Keminmaa, Rovaniemi, Posio, Pello, Simo, Tornio, Pohjois-Karjala, Ylitornio, Kainuu, Kemijärvi, Tervola, Salla, Ranua, Pohjois-Savo ja Kemi.\nKeltainen liikennesää: Paikoin maan keski- ja pohjoisosa, to 0.00 - pe 0.00 Alueet: Pohjois-Pohjanmaa, Keminmaa, Rovaniemi, Posio, Pello, Simo, Tornio, Pohjois-Karjala, Ylitornio, Kainuu, Kemijärvi, Tervola, Salla, Ranua, Pohjois-Savo ja Kemi. Voimassa 17.12.2026 klo 00.00 (Suomen aika)–18.12.2026 klo 00.00 (Suomen aika). Kuvaus: Liikennesää: Huonon ajokelin todennäköisyys on 20 % keskiviikon ja torstain välisestä yöstä torstain ja perjantain väliseen yöhön lumi- tai räntäsateen ja sään lauhtumisen vuoksi. Varoituksessa ilmoitettu tyypillinen vaikutus: Liikenteen sujuvuus heikentyy ja keskinopeus laskee. Onnettomuusriski on kohonnut. Varmuus: Possible.",
+        "title": "Liikennesää torstaina: Pohjois-Pohjanmaa ja Keminmaa sekä 14 muuta aluetta",
+        "url": "https://www.ilmatieteenlaitos.fi/varoitukset"
       }
     ],
-    "story_key": "url:https://www.ouka.fi/uutiset/palautepalvelu-ja-osa-muista-kaupungin-sahkoisista-palveluista-ovat-edelleen-poissa",
+    "story_key": "fmi-warning:2026-12-17:trafficWeather:Moderate",
     "supporting_documents": [
       {
         "id": "RIGHTS",
-        "purpose": "text reuse permission; not news or image evidence",
-        "retrieved_at": "2026-12-14T16:08:34.418123+00:00",
-        "sha256": "9a77aeee0e5a2dc9d0f1f78f97f23b2ce809fbb5b6c0d3ec8b738c2040db23b3",
-        "text": "Oulun kaupungin julkaiseman avoimen datan käyttö edellyttää Nimeä-lisenssin noudattamista. Lisenssi on tyyliltään salliva, ja sillä halutaan edistää tiedon hyödyntämistä, läpinäkyvyyttä ja innovaatioita.\nLisenssi mahdollistaa avoimen datan kopioimisen, levittämisen, näyttämisen ja esittämisen julkisesti. Aineistosta saa luoda johdannaisteoksia, kunhan aineiston tuottajan tai oikeuden omistajan nimi mainitaan asianmukaisesti. Alkuperäisen aineiston omistusoikeus säilyy aineiston tuottajalla. Lisenssi perustuu Creative Commons-lisenssiin (CC 4.0 BY, ByAttribution).\nLisenssi sallii\njakaa, kopioida ja levittää aineistoa edelleen missä tahansa välineessä ja muodossa.\nmuunnella, yhdistellä ja muokata aineistoa sekä luoda sen pohjalta uusia aineistoja.\nkäyttää aineistoa missä tahansa tarkoituksessa, myös kaupallisesti.\nLisenssinantaja ei voi peruuttaa näitä oikeuksia niin kauan kuin noudatat lisenssin ehtoja.\nLisenssin ehdot\nNimeä. Sinun on mainittava lähde asianmukaisesti, tarjottava linkki lisenssiin sekä merkittävä, mikäli olet tehnyt muutoksia. Voit tehdä yllä olevan millä tahansa kohtuullisella tavalla, mutta et siten, että annat ymmärtää lisenssinantajan suosittelevan sinua tai teoksen käyttöäsi. Lisenssin myöntäjällä on oikeus pyytää aineiston julkaisijaa poistamaan maininnan aineiston tuottajasta.\nEi muita rajoituksia. Et voi asettaa sellaisia oikeudellisia ehtoja tai teknisiä estoja, jotka estävät oikeudellisesti muita tekemästä mitään sellaista, minkä lisenssi sallii.\n",
-        "url": "https://www.ouka.fi/avoin-data/kayttoehdot"
+        "purpose": "structured-data reuse permission; not news or image evidence",
+        "retrieved_at": "2026-12-15T07:15:27.209881+00:00",
+        "sha256": "c4b1f29903c4b820addfd263c34b860dc39d10c8a134710c57705c2918790b28",
+        "text": "Ilmatieteen laitoksen avoimen datan palvelussa sovelletaan Creative Commons Nimeä 4.0 Kansainvälinen -lisenssiä (CC BY 4.0).",
+        "url": "https://www.ilmatieteenlaitos.fi/avoin-data-lisenssi"
       }
     ]
   },
   "draft": {
     "category": "Kotimaa",
     "image": {
-      "alt": "Kuvituskuva: Leveät kiviportaat ja tummat metallikaiteet johtavat koristeellisen keltaisen rakennuksen kaarioville.",
-      "caption": "Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.",
+      "alt": "AI-generoitu kuva: Sohjoinen asfalttitie kaartuu lumisten havupuiden välissä, ja lumisade hämärtää näkyvyyttä kauempana.",
+      "attempts": 1,
+      "caption": "AI-generoitu kuva. Ei valokuva tapahtumasta.",
       "classifier_output": {
         "category": "Kotimaa",
         "concepts": [
           {
-            "depictable_scene": "Lisensoitu todellinen valokuva Oulun kaupungintalon julkisivusta ja pääsisäänkäynnistä kadulta päin kuvattuna, rakennus kokonaan näkyvissä kuvan pääaiheena.",
+            "depictable_scene": "Kaksikaistainen asfalttimaantie talvisen havumetsän halki harmaana päivänä. Märkää lunta ja räntää sataa vinosti, tien pinnalla on harmaata sohjoa ja ajourissa märkää, kiiltävää asfalttia. Tienvarsilla on lumivallit ja lumen peittämiä kuusia, ja tie katoaa sumuiseen sateeseen kaukana.",
             "must_avoid": [
-              "identifiable people in the foreground",
-              "unrelated buildings as the main subject"
+              "people",
+              "faces",
+              "hands or other body parts",
+              "vehicles",
+              "readable signs or text",
+              "accident or crash"
             ],
             "must_show": [
-              "Oulu city hall building facade",
-              "main entrance of the historic building"
+              "slush-covered two-lane asphalt road",
+              "falling wet snow or sleet"
             ],
             "rank": 1,
-            "safe_to_generate": false,
-            "search_queries": [
-              "Oulun kaupungintalo",
-              "Oulu city hall",
-              "Oulun kaupungintalo julkisivu",
-              "Oulu city hall building exterior"
-            ],
-            "subject": "Oulun kaupungin hallintorakennus, kaupungintalo"
-          },
-          {
-            "depictable_scene": "Suuret painetut kaupunkikarttapaperit levitettyinä vaalealle puupöydälle, katuverkon viivat, korttelirajat ja vesistöjen siniset alueet näkyvissä, osa arkeista rullalle käärittyinä pöydän reunalla, tasainen luonnonvalo ikkunasta.",
-            "must_avoid": [
-              "people, faces, hands or any body parts",
-              "readable text, place names or logos",
-              "computer screens or server equipment"
-            ],
-            "must_show": [
-              "large paper map sheet with street grid lines",
-              "rolled paper map sheets"
-            ],
-            "rank": 2,
             "safe_to_generate": true,
             "search_queries": [
-              "paper city map sheets",
-              "kaupunkisuunnittelu kartta paperi",
-              "printed street map on table",
-              "rolled city plan maps",
-              "Oulu kaupunkikartta paperi"
+              "slushy road sleet",
+              "räntäsade maantie",
+              "Kainuu maantie räntä",
+              "wet snow highway forest Finland",
+              "huono ajokeli sohjo"
             ],
-            "subject": "kaupunkisuunnittelu ja kartta-aineistojen kauppa"
+            "subject": "Huonon ajokelin maantie, jolla lumi- tai räntäsade"
           },
           {
-            "depictable_scene": "Tyhjä tasainen rakennustontti, jonka kulmiin on lyöty maahan puiset merkkipaalut, paalujen välillä kiristetty merkintänaru, taustalla matalaa pensaikkoa ja harmaa pilvinen taivas.",
+            "depictable_scene": "Henkilöautoja ajaa hitaasti peräkkäin ajovalot päällä lumisella ja sohjoisella maantiellä Pohjois-Suomessa lumisateen aikana. Kuljettajat voivat näkyä tuulilasien läpi, ja tienvarsilla on lumivallit.",
             "must_avoid": [
-              "people, faces, hands or any body parts",
-              "construction machinery",
+              "accident or crash",
+              "injured people",
+              "identifiable license plates"
+            ],
+            "must_show": [
+              "cars with headlights on snowy road",
+              "slush on road surface"
+            ],
+            "rank": 2,
+            "safe_to_generate": false,
+            "search_queries": [
+              "Rovaniemi talviliikenne",
+              "winter traffic slush road",
+              "huono ajokeli liikenne",
+              "cars headlights snowfall highway",
+              "Pohjois-Pohjanmaa liukas keli"
+            ],
+            "subject": "Liikenne hidastuu ja keskinopeus laskee lumisella tiellä"
+          },
+          {
+            "depictable_scene": "Lähikuva märän asfalttitien reunasta lauhassa talvisäässä. Pientareen lumivalli on harmaantunut ja osin sulanut, tien pinnalla on vesilätäköitä ja raskasta, vetistä sohjoa. Taustalla häämöttää lumen peittämä metsänreuna utuisessa valossa.",
+            "must_avoid": [
+              "people",
+              "faces",
+              "hands or other body parts",
+              "vehicles",
               "readable signs or text"
             ],
             "must_show": [
-              "wooden survey marker stakes in the ground",
-              "empty flat building plot"
+              "melting gray snowbank at road edge",
+              "puddles and wet slush on asphalt"
             ],
             "rank": 3,
             "safe_to_generate": true,
             "search_queries": [
-              "empty building plot stakes",
-              "tyhjä rakennustontti",
-              "wooden survey stakes plot",
-              "rakennustontti merkkipaalut",
-              "Oulu rakennustontti"
+              "melting snowbank road",
+              "sohjoinen tienpiennar",
+              "lauhtuva sää tie",
+              "wet slush asphalt puddles"
             ],
-            "subject": "tonttipalvelua koskeva rakennustontti"
+            "subject": "Sään lauhtuminen sulattaa lunta tien pientareella"
           }
         ],
         "version": "article-first-v1"
       },
-      "credit": "Photo by Estormiz on Wikimedia Commons",
-      "depicted": null,
-      "generated": false,
-      "hotlink": false,
-      "license": "CC0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "local_path": "media/e5a01b06c2f95c3d19e5a6c17e981278f8c460e0d16e6b63b2f12fdd55ea9ac4.jpg",
+      "credit": "AI-kuvitus",
+      "depicted": "A slush-covered asphalt road curves through snow-covered coniferous forest. Wet, dark wheel tracks cross the road surface, falling snow is visible, and the distance fades into grey haze. No people, vehicles or readable text are visible.",
+      "generated": true,
+      "license": "AI-generated image",
+      "license_url": "https://uutistenlukija.fi/ai-kuvat/",
+      "local_path": "media/679ce17a2fca5c82b0aef7e1183dabab0c4c76d4206671ea7a582c409603340e.jpg",
+      "model": "codex-oauth:gpt-image-2",
       "pixel_review": {
-        "alt_fi": "Leveät kiviportaat ja tummat metallikaiteet johtavat koristeellisen keltaisen rakennuksen kaarioville.",
+        "alt_fi": "Sohjoinen asfalttitie kaartuu lumisten havupuiden välissä, ja lumisade hämärtää näkyvyyttä kauempana.",
         "approved": true,
-        "article_text_sha256": "d22ea3c37bcd0555163f0e870e9419dce0c9af975fbc5faeb5412a2246f096be",
-        "concept_sha256": "d15bdd63f7a4f2a1baee943543b3ef95a1677b7e7851a6c786f0222c13e7f73a",
-        "description": "Broad stone stairs with dark metal railings lead to three arched wooden doorways in an ornate ochre building facade. No people are visible.",
-        "face_audit": {
-          "children_faces_present": false,
-          "reason": "The image shows a building entrance and stairs with no visible people or faces.",
-          "recognizable_faces_present": false,
-          "visible_people_count": 0
-        },
-        "fit_score": 8,
-        "image_sha256": "e5a01b06c2f95c3d19e5a6c17e981278f8c460e0d16e6b63b2f12fdd55ea9ac4",
+        "article_text_sha256": "31d8ba9dd7930d3703fcb77b0072de7fb669111b989415f5ca1b8eaa183eb1bc",
+        "concept_sha256": "0b597a1629f1100af57589ee0c3427d7d288913f66500d987dc5cb3f1469fe4a",
+        "description": "A slush-covered asphalt road curves through snow-covered coniferous forest. Wet, dark wheel tracks cross the road surface, falling snow is visible, and the distance fades into grey haze. No people, vehicles or readable text are visible.",
+        "fit_score": 9,
+        "image_sha256": "679ce17a2fca5c82b0aef7e1183dabab0c4c76d4206671ea7a582c409603340e",
         "model": "codex-oauth:gpt-6.1-sol",
         "must_show_visible": [
           true,
           true
         ],
         "no_people": true,
-        "reason": "The visible historic facade and entrance are compatible with the supplied Oulu City Hall identity, providing a concrete municipal subject relevant to the city's service outage. The photograph shows only part of the building rather than the entire building requested in the concept, and does not document the suspected breach or outage.",
-        "reviewed_at": "2026-12-14T16:33:44.315762+00:00",
-        "source_context": {
-          "image_sha256": "e5a01b06c2f95c3d19e5a6c17e981278f8c460e0d16e6b63b2f12fdd55ea9ac4",
-          "license": "CC0",
-          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
-          "photo_id": "wikimedia-84557847",
-          "photo_url": "https://commons.wikimedia.org/wiki/File:Oulu%20City%20Hall%20Stairs%2020180520.jpg",
-          "photographer": "Estormiz",
-          "provider": "wikimedia",
-          "title": "Oulu City Hall Stairs 20180520.jpg"
-        },
-        "source_context_sha256": "ab3b00b80674beca613510e8f4180866e461d0785032293b61c7d72adf124266"
+        "reason": "The scene directly illustrates the article's concrete subject of poor driving conditions caused by snow or sleet, with visible slush, wet asphalt and falling precipitation. It closely matches the selected scene without claiming to document the specific warning period or region.",
+        "reviewed_at": "2026-12-15T07:22:10.143649+00:00",
+        "text_audit": {
+          "examples": [],
+          "readable_text_present": false
+        }
       },
       "pixels": {
-        "height": 1173,
+        "height": 1024,
         "mode": "RGB",
-        "variance": 6134.0,
-        "width": 1920
+        "variance": 6005.6,
+        "width": 1536
       },
+      "prompt_sha256": "db253e41241e88fdd90a65378436dea4f4a37ef641231903822e1eda5b259cf8",
+      "prompt_version": "imagery-v4-article-first-exact-concept",
       "relevance_check": {
         "accepted": true,
-        "evidence": "Broad stone stairs with dark metal railings lead to three arched wooden doorways in an ornate ochre building facade. No people are visible.",
+        "evidence": "Kaksikaistainen asfalttimaantie talvisen havumetsän halki harmaana päivänä. Märkää lunta ja räntää sataa vinosti, tien pinnalla on harmaata sohjoa ja ajourissa märkää, kiiltävää asfalttia. Tienvarsilla on lumivallit ja lumen peittämiä kuusia, ja tie katoaa sumuiseen sateeseen kaukana.",
         "matched": [
-          "building",
-          "facade"
+          "slush-covered two-lane asphalt road",
+          "falling wet snow or sleet"
         ],
-        "method": "vision",
-        "reason": "Exact-pixel full-article score meets the 8/10 threshold"
+        "method": "generation",
+        "reason": "generated from the accepted scene"
       },
+      "review_note": "Tekoälyn tuottama kuva vastaa valittua konkreettista aihetta. Artikkeli kertoo selvästi, ettei kuva ole valokuva tapahtumasta. Kuva ei esitä tunnistettavaa todellista henkilöä.",
       "selection_evidence": {
-        "article_text_sha256": "d22ea3c37bcd0555163f0e870e9419dce0c9af975fbc5faeb5412a2246f096be",
-        "decision_sha256": "f575ed62e56a5e3bb0c47e3c8e53083a62720d3736c2fb0212f012f3195ec384",
+        "article_text_sha256": "31d8ba9dd7930d3703fcb77b0072de7fb669111b989415f5ca1b8eaa183eb1bc",
+        "decision_sha256": "97bfaaf6bcb25193108b8b6832147ba2dadf1f4cea37292420f768a5a418053f",
         "minimum_real_fit": 8,
         "searches": [
           {
             "candidates": [],
             "concept_rank": 1,
             "outcome": "no_qualifying_candidate",
-            "provider": "archive-image",
-            "queries": [
-              "already deployed rights-pinned image"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 1,
-            "outcome": "no_qualifying_candidate",
-            "provider": "source-news",
-            "queries": [
-              "cited source image"
-            ]
-          },
-          {
-            "candidates": [
-              {
-                "approved": true,
-                "fit_score": 8,
-                "image_sha256": "e5a01b06c2f95c3d19e5a6c17e981278f8c460e0d16e6b63b2f12fdd55ea9ac4",
-                "license": "CC0",
-                "reason": "The visible historic facade and entrance are compatible with the supplied Oulu City Hall identity, providing a concrete municipal subject relevant to the city's service outage. The photograph shows only part of the building rather than the entire building requested in the concept, and does not document the suspected breach or outage.",
-                "source_url": "https://commons.wikimedia.org/wiki/File:Oulu%20City%20Hall%20Stairs%2020180520.jpg"
-              }
-            ],
-            "concept_rank": 1,
-            "outcome": "accepted",
-            "provider": "wikimedia",
-            "queries": [
-              "Oulun kaupungintalo",
-              "Oulu city hall",
-              "Oulun kaupungintalo julkisivu"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
-            "provider": "archive-image",
-            "queries": [
-              "already deployed rights-pinned image"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
-            "provider": "source-news",
-            "queries": [
-              "cited source image"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
-            "provider": "wikimedia",
-            "queries": [
-              "paper city map sheets",
-              "kaupunkisuunnittelu kartta paperi",
-              "printed street map on table"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "paper city map sheets",
-              "kaupunkisuunnittelu kartta paperi",
-              "printed street map on table"
+              "slushy road sleet",
+              "räntäsade maantie",
+              "Kainuu maantie räntä"
             ]
           },
           {
@@ -4201,94 +3727,76 @@
               {
                 "approved": false,
                 "fit_score": 6,
-                "image_sha256": "906e205f86c926df89a85451a0e76e68455e9cacbdd8f5e267f6c156dee85413",
+                "image_sha256": "7e98f9902d2439f9c076be8b63dc64be1568a8a280999e8298252a7ce123109c",
                 "license": "Unsplash License",
-                "reason": "The paper street map has a contextual connection to the affected mapping services, but it does not illustrate Oulu's online services or their outage. Rolled map sheets are absent, and the readable place names conflict with the selected concept. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/a-close-up-of-a-map-of-a-city-w3D1rG0W7yI?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The winter road provides context for the traffic weather warning, but it does not depict the selected hazardous conditions: neither a slush-covered roadway nor falling wet snow or sleet is visible. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/gray-asphalt-road-between-snow-covered-trees-under-blue-sky-during-daytime-dI3R-r7_fY8?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
-                "fit_score": 5,
-                "image_sha256": "02f0132ca0f6faa05a2b3e692484d0eb6555dbc9f98987b051d5735eeff04522",
+                "fit_score": 7,
+                "image_sha256": "3b64295d9a12293e15c1edc29a8daac725a94ac59d4bd52c597348713314da98",
                 "license": "Unsplash License",
-                "reason": "The paper map has a contextual connection to the affected mapping services, but it does not depict the online service outage or the selected city-map scene. No street grid or rolled map sheets are clearly visible, and readable place names conflict with the concept's restrictions. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/a-close-up-of-a-map-with-red-lines-r9mw4_XkUwY?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The wintry road illustrates poor driving conditions discussed in the article, but wet slush over asphalt and falling wet snow or sleet are not clearly visible. The selected scene's required elements are therefore missing. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/a-snow-covered-road-surrounded-by-pine-trees-RXMmjqDnH0E?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
-                "fit_score": 6,
-                "image_sha256": "5bd40d6fe6d7971cf20848d616163c6f7b6a126768822763ff5c09a7e98e323e",
+                "fit_score": 7,
+                "image_sha256": "3412ab1d0afc187db8f31ebd2146e46fc7fad9904584f98254015a49eebaf80e",
                 "license": "Unsplash License",
-                "reason": "The paper map has a contextual connection to the affected mapping services, but it does not depict the city's online services or suspected breach. Rolled map sheets are absent, and readable place names conflict with the selected concept's restrictions. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/a-close-up-of-a-map-of-a-city-hyUnY1oXthA?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The wintry road illustrates potentially poor driving conditions discussed in the article, but the selected scene requires a slush-covered two-lane asphalt road and visible falling wet snow or sleet. Neither the asphalt and two-lane configuration nor falling precipitation is clearly established by the pixels. One or more required concept elements ar",
+                "source_url": "https://unsplash.com/photos/a-snow-covered-road-in-the-middle-of-a-forest-8LL8lcRM1Jw?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
-                "fit_score": 6,
-                "image_sha256": "92671c36ad559349785ecfbc9759e493a7911b8a1596a685f8a9f0e10533a793",
+                "fit_score": 7,
+                "image_sha256": "b052126673ceaf6809ca7da65f2198929858209b4bc8920cbcc672d6331ede14",
                 "license": "Unsplash License",
-                "reason": "The paper map relates to the mapping and urban planning services affected by the outage, but provides only contextual relevance to the suspected data breach. The selected concept requires rolled map sheets, which are absent; the cylindrical objects are marker pens. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/markers-on-detailed-city-map-tmXQhvsdLAg?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The snowy road concretely illustrates winter driving conditions discussed in the article. However, the surface appears covered with thin snow rather than clearly visible slush, and the falling precipitation cannot be identified as wet snow or sleet. The selected scene's required elements are therefore not clearly demonstrated. One or more required ",
+                "source_url": "https://unsplash.com/photos/snow-covered-road-between-trees-during-daytime-hcxOL-oIOCg?utm_source=uutistenlukija&utm_medium=referral"
               }
             ],
-            "concept_rank": 2,
+            "concept_rank": 1,
             "outcome": "no_qualifying_candidate",
             "provider": "unsplash",
             "queries": [
-              "paper city map sheets",
-              "kaupunkisuunnittelu kartta paperi",
-              "printed street map on table"
+              "slushy road sleet",
+              "räntäsade maantie",
+              "Kainuu maantie räntä"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 1,
+            "outcome": "no_qualifying_candidate",
+            "provider": "wikimedia",
+            "queries": [
+              "slushy road sleet",
+              "räntäsade maantie",
+              "Kainuu maantie räntä"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 1,
+            "outcome": "no_qualifying_candidate",
+            "provider": "google",
+            "queries": [
+              "slushy road sleet",
+              "räntäsade maantie",
+              "Kainuu maantie räntä"
             ]
           },
           {
             "candidates": [],
             "concept_rank": 2,
             "outcome": "no_qualifying_candidate",
-            "provider": "google",
-            "queries": [
-              "paper city map sheets",
-              "kaupunkisuunnittelu kartta paperi",
-              "printed street map on table"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 3,
-            "outcome": "no_qualifying_candidate",
-            "provider": "archive-image",
-            "queries": [
-              "already deployed rights-pinned image"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 3,
-            "outcome": "no_qualifying_candidate",
-            "provider": "source-news",
-            "queries": [
-              "cited source image"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 3,
-            "outcome": "no_qualifying_candidate",
-            "provider": "wikimedia",
-            "queries": [
-              "empty building plot stakes",
-              "tyhjä rakennustontti",
-              "wooden survey stakes plot"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 3,
-            "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "empty building plot stakes",
-              "tyhjä rakennustontti",
-              "wooden survey stakes plot"
+              "Rovaniemi talviliikenne",
+              "winter traffic slush road",
+              "huono ajokeli liikenne"
             ]
           },
           {
@@ -4296,43 +3804,132 @@
               {
                 "approved": false,
                 "fit_score": 4,
-                "image_sha256": "2db91b6615aea98670b711370f15d774001613812f748fb083b9fd1fad9b46cf",
+                "image_sha256": "3866d9d75172e98c23eab036508393bf833e362386fa90bad83b23c266592699",
                 "license": "Unsplash License",
-                "reason": "The visible posts are not clearly survey markers, and the grassy field is not visibly an empty flat building plot. The rural scene does not concretely illustrate Oulu's municipal service outage or suspected data breach; its connection to plot services is only thematic. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/grayscale-photo-of-wooden-post-on-grass-field-QLKgcQwlmjY?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The snow provides broad winter-weather context, but the scene does not depict traffic or deteriorating driving conditions. Neither cars with headlights on a snowy road nor slush on a road surface is visible. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/a-small-church-in-the-middle-of-a-snowy-field-mK3r6olsK08?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
-                "fit_score": 3,
-                "image_sha256": "68973ac5cbdbab11c860cbd546debbd830607d029a1c9b76aa8f2da4e7c39567",
+                "fit_score": 6,
+                "image_sha256": "1529bfa269301f38d42dae01cab176bbea9b334291fd60e2dbdb7f32b358beb1",
                 "license": "Unsplash License",
-                "reason": "The posts visibly form fencing rather than clearly identifiable survey markers, and the grassland is not visibly an empty building plot. The scene does not concretely illustrate the municipal online service outage or suspected data breach, and its connection to the affected plot service is only speculative. One or more required concept elements are",
-                "source_url": "https://unsplash.com/photos/wooden-fence-posts-in-a-dry-open-field-1kLlCMoTN3E?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The wintry road relates to the article's driving conditions, but the scene does not show the selected concept of cars travelling with headlights on through snow and slush. The visible cars appear parked, and license plates are visible. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/a-street-with-cars-parked-on-the-side-of-it-2dQc5gdv4Bc?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
-                "fit_score": 2,
-                "image_sha256": "b8c38a38c21fa345aeb97d6a518fd06f906b89c4b49f9db420df359237bc53a7",
+                "fit_score": 4,
+                "image_sha256": "883659ea70a2aaa7d4678d511f6bde08745c89c308805ace5bc0d884be683185",
                 "license": "Unsplash License",
-                "reason": "The pixels show a wooden post, but do not establish it as a survey marker or show an empty flat building plot. There is no concrete visible connection to Oulu's municipal online services or their closure over a suspected data breach. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/brown-wooden-post-with-green-grass-So8g_oU4P5k?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The snowy landscape relates broadly to winter weather, but it does not depict road traffic or deteriorating driving conditions. No cars, headlights or road slush are visible, so both required concept elements are absent. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/an-aerial-view-of-a-snow-covered-forest-2IbZAhW7aEc?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
-                "fit_score": 1,
-                "image_sha256": "a1efb127bcd54586916d4711c24aff58302e3444592da46882f8ec8366de8151",
+                "fit_score": 4,
+                "image_sha256": "549738cf28a7f3f86cf2978a9bf9e61891e70931fb6d0635b858e7a3180ecaaa",
                 "license": "Unsplash License",
-                "reason": "The image shows an existing timber building, not an empty flat building plot or wooden survey marker stakes. It has no concrete visible connection to the municipal online service outage or suspected data breach described in the article. Readable signage also conflicts with the selected concept. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/an-old-wooden-building-stands-in-a-forest-wDlaed29go4?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The snowy landscape relates broadly to winter weather, but it does not illustrate the article's poor driving conditions or selected traffic scene. No cars, illuminated headlights, or slushy road surface are visible. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/a-person-standing-in-the-middle-of-a-snow-covered-forest-qDvLISlIKrY?utm_source=uutistenlukija&utm_medium=referral"
+              }
+            ],
+            "concept_rank": 2,
+            "outcome": "no_qualifying_candidate",
+            "provider": "unsplash",
+            "queries": [
+              "Rovaniemi talviliikenne",
+              "winter traffic slush road",
+              "huono ajokeli liikenne"
+            ]
+          },
+          {
+            "candidates": [
+              {
+                "approved": false,
+                "fit_score": 7,
+                "image_sha256": "c273543bc1cecc140a6cec639cf7dd7d3e7e49bf8ec23542934ef0058ae6233a",
+                "license": "CC BY-SA 3.0",
+                "reason": "The winter road illustrates conditions relevant to the traffic weather warning, but the selected scene requires cars with headlights on, which are absent. Slush is visible along the road tracks. The car's license plate is also visible. One or more required concept elements are not visible.",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Latvia%20-%20Vanaga%20Ligzda%20tavern%20(Baltezers)%20WMID5282199.jpg"
+              },
+              {
+                "approved": false,
+                "fit_score": 4,
+                "image_sha256": "37f343608ced97bfde829759b723316840c438c80a14d4a0ffb74f29dd0807b1",
+                "license": "CC BY 2.0",
+                "reason": "The snow provides only a broad winter-weather connection. The main scene is a river landscape, with no visible cars with headlights on a snowy road and no visible slush on a road surface, so it does not illustrate the selected traffic scene or the article's hazardous driving conditions. One or more required concept elements are not visible.",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Autumn%20becomes%20Winter%20alongside%20the%20river%20Ness%20in%20Inverness%20Scotland%20(5215288845).jpg"
+              }
+            ],
+            "concept_rank": 2,
+            "outcome": "no_qualifying_candidate",
+            "provider": "wikimedia",
+            "queries": [
+              "Rovaniemi talviliikenne",
+              "winter traffic slush road",
+              "huono ajokeli liikenne"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 2,
+            "outcome": "no_qualifying_candidate",
+            "provider": "google",
+            "queries": [
+              "Rovaniemi talviliikenne",
+              "winter traffic slush road",
+              "huono ajokeli liikenne"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 3,
+            "outcome": "no_qualifying_candidate",
+            "provider": "pexels",
+            "queries": [
+              "melting snowbank road",
+              "sohjoinen tienpiennar",
+              "lauhtuva sää tie"
+            ]
+          },
+          {
+            "candidates": [
+              {
+                "approved": false,
+                "fit_score": 6,
+                "image_sha256": "12ea349e38fb5b83b92bfbcc9642f114071639942e669711f4841391fe8512bd",
+                "license": "Unsplash License",
+                "reason": "The winter road illustrates hazardous driving conditions discussed in the article, but it does not clearly show the selected thawing scene. Neither melting gray snowbanks nor puddles and wet slush on asphalt are clearly established by the visible pixels. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/snow-covered-road-between-trees-under-cloudy-sky-during-daytime-7lmnEKSpjhw?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 4,
+                "image_sha256": "cf8c3f4ffd23712237617ea058fa57979340e23a8228a75dfb91bfdc277ef55e",
+                "license": "Unsplash License",
+                "reason": "Wet pavement and traffic relate broadly to driving conditions, but the scene does not depict the article's snow, sleet or thawing winter conditions. Both required elements are absent, and vehicles conflict with the selected concept. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/orange-high-rise-building-near-road-during-cloudy-day-6clGi6mvR2s?utm_source=uutistenlukija&utm_medium=referral"
               }
             ],
             "concept_rank": 3,
             "outcome": "no_qualifying_candidate",
             "provider": "unsplash",
             "queries": [
-              "empty building plot stakes",
-              "tyhjä rakennustontti",
-              "wooden survey stakes plot"
+              "melting snowbank road",
+              "sohjoinen tienpiennar",
+              "lauhtuva sää tie"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 3,
+            "outcome": "no_qualifying_candidate",
+            "provider": "wikimedia",
+            "queries": [
+              "melting snowbank road",
+              "sohjoinen tienpiennar",
+              "lauhtuva sää tie"
             ]
           },
           {
@@ -4341,96 +3938,72 @@
             "outcome": "no_qualifying_candidate",
             "provider": "google",
             "queries": [
-              "empty building plot stakes",
-              "tyhjä rakennustontti",
-              "wooden survey stakes plot"
+              "melting snowbank road",
+              "sohjoinen tienpiennar",
+              "lauhtuva sää tie"
             ]
           }
         ],
         "selected": {
           "concept_rank": 1,
-          "fit_score": 8,
-          "image_sha256": "e5a01b06c2f95c3d19e5a6c17e981278f8c460e0d16e6b63b2f12fdd55ea9ac4",
-          "kind": "real"
+          "fit_score": 9,
+          "image_sha256": "679ce17a2fca5c82b0aef7e1183dabab0c4c76d4206671ea7a582c409603340e",
+          "kind": "generated"
         },
         "version": "article-first-v1"
       },
-      "sha256": "e5a01b06c2f95c3d19e5a6c17e981278f8c460e0d16e6b63b2f12fdd55ea9ac4",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Oulu%20City%20Hall%20Stairs%2020180520.jpg",
-      "stock_provenance": {
-        "attribution": {
-          "changes": "Tallennettu JPEG-muodossa; kuvan sisältöä ei muokattu.",
-          "title": "Oulu City Hall Stairs 20180520.jpg"
-        },
-        "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Oulu_City_Hall_Stairs_20180520.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license": "CC0",
-        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "photo_id": "wikimedia-84557847",
-        "photo_url": "https://commons.wikimedia.org/wiki/File:Oulu%20City%20Hall%20Stairs%2020180520.jpg",
-        "photographer": "Estormiz",
-        "photographer_url": "https://commons.wikimedia.org/wiki/File:Oulu%20City%20Hall%20Stairs%2020180520.jpg",
-        "provider": "wikimedia",
-        "query": "Oulun kaupungintalo",
-        "retrieved_at": "2026-12-14T16:33:28Z"
-      },
-      "stock_provenance_sha256": "7ba335ea1a7d6a25ebb18c582e2103afe1f5355af91efcb83f83e3c00b336019",
-      "url": "https://uutistenlukija.fi/media/e5a01b06c2f95c3d19e5a6c17e981278f8c460e0d16e6b63b2f12fdd55ea9ac4.jpg"
+      "sha256": "679ce17a2fca5c82b0aef7e1183dabab0c4c76d4206671ea7a582c409603340e",
+      "source_url": "https://uutistenlukija.fi/ai-kuvat/",
+      "subject": "Huonon ajokelin maantie, jolla lumi- tai räntäsade",
+      "url": "https://uutistenlukija.fi/media/679ce17a2fca5c82b0aef7e1183dabab0c4c76d4206671ea7a582c409603340e.jpg"
     },
     "paragraphs": [
       {
         "source_ids": [
           "A"
         ],
-        "text": "Oulun kaupungin palautepalvelu ja rakennetun ympäristön lupapalvelut eivät olleet vielä maanantaina 14. joulukuuta käytössä. Kaupungin mukaan palvelut ovat poissa käytöstä toistaiseksi."
+        "text": "Ilmatieteen laitos on antanut keltaisen liikennesäävaroituksen torstaiksi. Varoitus on voimassa torstaista 17.12.2026 kello 0.00 perjantaihin 18.12.2026 kello 0.00 Suomen aikaa."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Kaupunki sulki palvelut varotoimena. Se haluaa selvittää epäillyn tietomurron. Kaupungin tiedotteessa ei kerrota, onko tietomurto varmistunut."
+        "text": "Varoitus koskee neljää maakuntaa: Pohjois-Pohjanmaata, Kainuuta, Pohjois-Savoa ja Pohjois-Karjalaa. Lisäksi se koskee kahtatoista Lapin kuntaa: Kemiä, Keminmaata, Simoa, Tornioa, Tervolaa, Ylitorniota, Pelloa, Rovaniemeä, Ranuaa, Posiota, Kemijärveä ja Sallaa."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Kaupunki pyrkii palauttamaan palvelut käyttöön heti, kun tarvittavat varmistukset on tehty. Palvelujen palautumisesta kerrotaan kaupungin verkkosivulla Ouka.fi:ssä."
+        "text": "Laitoksen mukaan huonon ajokelin todennäköisyys on 20 prosenttia keskiviikon ja torstain välisestä yöstä torstain ja perjantain väliseen yöhön. Syynä on lumi- tai räntäsade ja sään lauhtuminen. Varoituksen varmuudeksi on merkitty mahdollinen."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Käyttökatko koskee kaupungin mukaan muun muassa palautepalvelua, rakentamisen ja maankäytön sähköistä asiointia, Karttatie-opaskarttaa, varauspalvelua, kartta-aineistojen kauppaa ja tonttipalvelua."
+        "text": "Varoituksessa ilmoitettu tyypillinen vaikutus on, että liikenne sujuu huonommin ja keskinopeus laskee. Onnettomuusriski on varoituksen mukaan kohonnut."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Samassa kaupungin luettelossa palveluista, joita katko koskee, mainitaan lisäksi asiointi ja neuvonta, asuminen ja rakentaminen, kadut, kartat ja liikenne, kaupunkisuunnittelu, päätöksenteko ja hallinto sekä ympäristö."
-      },
-      {
-        "source_ids": [
-          "A"
-        ],
-        "text": "Kaupunki julkaisi tiedotteen alun perin 10. joulukuuta ja päivitti sitä viimeksi maanantaina kello 15."
+        "text": "Ilmatieteen laitos julkaisi varoituspäivityksen tiistaina 15.12.2026 kello 8.50 Suomen aikaa. Lähde: Ilmatieteen laitos, CC BY 4.0."
       }
     ],
-    "summary": "Oulun kaupunki ei saanut maanantaina avattua palautepalveluaan ja rakennetun ympäristön lupapalveluja, jotka se sulki epäillyn tietomurron selvittämiseksi. Palvelujen avaamiselle ei ole kerrottu päivää.",
-    "title": "Oulun palautepalvelu yhä kiinni epäillyn tietomurron vuoksi"
+    "summary": "Lumi- tai räntäsade ja sään lauhtuminen voivat heikentää ajokeliä torstaina paikoin maan keski- ja pohjoisosassa. Ilmatieteen laitos arvioi huonon ajokelin todennäköisyydeksi 20 prosenttia.",
+    "title": "Keltainen liikennesäävaroitus torstaiksi 16 alueelle"
   },
   "review": {
     "approved": true,
-    "draft_sha256": "75afaa96885563d9a3373ad33368faf47ad0ec14142ffe61cbd6080577d31653",
+    "draft_sha256": "1769225f283f979a8f6e1959aa1eaefad51f052e59cf032b5b492c1d37d97055",
     "fixable": false,
     "reasons": [
-      "Paketissa on yksi lähde, A: Oulun kaupungin oma tiedote Ouka.fi:ssä. Related-lähteitä ei ole (related_sources 0), joten otsikko, ingressi, avaus ja jutun ydin perustuvat kokonaan A:han eivätkä nojaa toisen median uutisointiin.",
-      "Otsikko 'Oulun palautepalvelu yhä kiinni epäillyn tietomurron vuoksi' on 59 merkkiä, ja tärkein asia on alussa. Sen tukee A: 'Palvelujen avaamiseen ei päästy vielä maanantaina 14.12.2026' ja 'Kaupunki sulki palvelut varotoimena epäillyn tietomurron selvittämiseksi'. Otsikossa tietomurto on säilytetty epäiltynä.",
-      "Ingressi vastaa A:ta. Palveluja ei saatu avattua maanantaina, ja ne suljettiin epäillyn tietomurron selvittämiseksi. Väite, ettei avaamiselle ole kerrottu päivää, on linjassa A:n sanojen 'toistaiseksi' ja 'heti, kun tarvittavat varmistukset on tehty' kanssa. Avaamispäivää A ei mainitse.",
-      "Kappaleet 1–3 vastaavat A:ta. Mukana ovat maanantai 14.12., toistaiseksi kestävä katko, sulkeminen varotoimena, palautus varmistusten jälkeen ja tiedottaminen Ouka.fi:ssä. Lause 'tiedotteessa ei kerrota, onko tietomurto varmistunut' kuvaa A:ta oikein, koska A puhuu vain epäillystä murrosta. Epävarmuus on säilynyt.",
-      "Kappaleiden 4–5 palveluluettelo vastaa A:n luetteloa sisällöltään ja järjestykseltään. A:n rajaus 'muun muassa' on säilytetty. Lisättyjä palveluja tai vaikutuksia ei ole.",
-      "Kappaleen 6 aikatiedot vastaavat A:ta: tiedote julkaistiin 10.12.2026 ja päivitettiin viimeksi 14.12.2026 klo 15.00. Kaikki source_ids-merkinnät (A) ovat tuettuja.",
-      "Juttu on ajankohtainen, koska lähde on päivitetty tänään. Teksti on omin sanoin tiivistetty, neutraalia ja ymmärrettävää suomea. Juttu ei esitä syy-seurausväitteitä tai yleistyksiä lähteen ulkopuolelta, ja maantieteellinen rajaus pysyy Oulussa. Tekstin uudelleenkäytön perusteena on Oulun kaupungin CC BY 4.0 -käyttöehto (RIGHTS), joka on lupanäyttöä eikä uutisväitteen näyttöä.",
-      "Kuva on todellinen Wikimedia Commons -valokuva 'Oulu City Hall Stairs 20180520.jpg' (Estormiz), lisenssi CC0, ja kuvaus on merkitty kuvaan oikein. Kuvassa näkyvät Oulun kaupungintalon julkisivu ja sisäänkäynti ilman ihmisiä. Kuva liittyy jutun konkreettiseen toimijaan, Oulun kaupunkiin, eikä yhteys ole pelkkä yleinen paikka- tai kategoriayhteys. Kokonaiskuvan puuttuminen sommittelusta ei yksin hylkää kuvaa. Must_avoid-rajat täyttyvät.",
-      "Kuvateksti 'Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.' ei väitä kuvan dokumentoivan katkoa. Kuvaa varten on kolme ranking-konseptia, ja jokaiselle on tehty haut. Valitun kuvan exact-pixel-sopivuuspisteet ovat 8/10, mikä täyttää vähimmäisvaatimuksen. Draftin ja source_packetin kuvatietueet ovat sisällöltään yhtenevät.",
+      "Lähteet: paketissa on vain Ilmatieteen laitoksen oma CAP-varoituspäivitys A (related_sources 0). Juttu ei nojaa toiseen mediaan, eikä STT-aineistoa ole. Kaikki kappaleet on merkitty lähteelle A, ja A tukee merkinnät. Tekstiä on tiivistetty omin sanoin.",
+      "Aika: A:n mukaan voimassaolo on 17.12.2026 klo 00.00 – 18.12.2026 klo 00.00 Suomen aikaa, kuten kappaleessa 1. Konversation alkupäivä 15.12.2026 on tiistai, joten 17.12. on torstai, ja ilmaus 'torstaiksi' on oikein. Päivitys on julkaistu 2026-12-15T06:50:12Z eli klo 8.50 Suomen aikaa, kuten kappaleessa 5. Lähde on julkaisupäivältä ja koskee tulevaa torstaita, joten se on ajankohtainen.",
+      "Alueet: A luettelee 16 aluetta. Luonnoksen neljä maakuntaa (Pohjois-Pohjanmaa, Kainuu, Pohjois-Savo, Pohjois-Karjala) ja 12 kuntaa (Kemi, Keminmaa, Simo, Tornio, Tervola, Ylitornio, Pello, Rovaniemi, Ranua, Posio, Kemijärvi, Salla) vastaavat A:ta täsmälleen. Aluetta ei ole laajennettu. Kaikki 12 kuntaa ovat Lapin kuntia, joten luokitus 'Lapin kuntaa' pitää paikkansa eikä laajenna varoitusta. Ingressin 'paikoin maan keski- ja pohjoisosassa' on A:n oma kuvaus.",
+      "Väitteet: kappaleen 3 tiedot vastaavat A:ta sellaisinaan: todennäköisyys 20 %, ajanjakso keskiviikon ja torstain välisestä yöstä torstain ja perjantain väliseen yöhön, syy lumi- tai räntäsade ja sään lauhtuminen sekä varmuus Possible eli 'mahdollinen'. Kappaleen 4 vaikutukset on attribuoitu varoitukseen: liikenne sujuu huonommin, keskinopeus laskee ja onnettomuusriski on kohonnut. Juttuun ei ole lisätty vaikutuksia, vakavuutta tai syitä. Epävarmuus on säilytetty.",
+      "Uutisarvo ja käytännön apu: juttu kertoo lukijalle tulevan voimassa olevan liikennevaikutuksen sekä tarkat alueet ja kellonajat. Kyse ei ole päättyneestä häiriöstä. Lähde ei ilmoita seuraavaa tarkistus- tai päivityspäivää, eikä juttu lupaa seurantaa.",
+      "Otsikko 'Keltainen liikennesäävaroitus torstaiksi 16 alueelle' on 51 merkkiä, ja tärkein asia on alussa. Aluemäärä 16 vastaa A:ta. Kategoria Kotimaa sopii. Vaadittu attribuutio 'Lähde: Ilmatieteen laitos, CC BY 4.0' on kappaleessa 5. RIGHTS-asiakirja todistaa vain uudelleenkäyttöoikeuden, ei uutisväitteitä.",
+      "Kuva: kuva on generoitu, credit on 'AI-kuvitus' ja kuvateksti kertoo, ettei kyse ole valokuvasta tapahtumasta. Kuvassa on kolme järjestettyä konseptia, ja hakuja on tehty jokaiselle neljän palveluntarjoajan kautta. Todelliset ehdokkaat jäivät pistemäärään 7 tai alle, eli alle vaaditun 8:n. Valittu konsepti 1 on korkeimmalle sijoitettu turvallinen konsepti. Riippumaton pikselitarkastus on hyväksytty (fit 9/10, must_show näkyvissä, ei ihmisiä, ajoneuvoja tai luettavaa tekstiä), joten must_avoid-rajat täyttyvät. Kuvassa on sohjoinen asfalttitie ja lumisade, mikä liittyy suoraan jutun lumi- ja räntäsateen aiheuttamaan huonoon ajokeliin. Kuvatietue on draftissa ja source_packetissa samansisältöinen. Tiivisteiden sha256, image_sha256 ja selected-arvot täsmäävät keskenään. article_text_sha256-sidontaa ei voi itsenäisesti laskea ilman työkaluja, eikä paketissa ole erillistä validointinäyttöä, joten sitoutumista ei ole todennettu tässä tarkastuksessa.",
       "Päätös koskee vain tätä täsmällistä versiota. Se on arvio eikä itsenäinen todiste lähteen totuudesta tai julkaisulupa."
     ]
   }
