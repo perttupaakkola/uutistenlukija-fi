@@ -267,7 +267,16 @@ def refresh(state_dir, now=None, reader=None):
         atomic_write(directory / 'day.json', json.dumps(result, ensure_ascii=False) + '\n')
         return result
     except Exception as error:
-        LOG.warning('Junavahti refresh failed (%s); retaining last good data', type(error).__name__)
+        # Keep the reason, not just the class: overnight trains make 'not due
+        # yet' a normal morning state, and only the text tells it from a fault.
+        reason = f'{type(error).__name__}: {error}'[:200]
+        LOG.warning('Junavahti refresh failed (%s); retaining last good data', reason)
+        try:
+            attempts = _read(directory / 'attempts.json', {})
+            if attempts.get('date') == day:
+                atomic_write(directory / 'attempts.json', json.dumps({**attempts, 'error': reason}) + '\n')
+        except Exception:
+            pass
         return previous
 
 

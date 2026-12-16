@@ -1,0 +1,35 @@
+{
+ "trainNumber": 269,
+ "departureDate": "2026-12-15",
+ "trainType": "PYO",
+ "trainCategory": "Long-distance",
+ "runningCurrently": true,
+ "cancelled": false,
+ "timeTableRows": [
+  {
+   "type": "DEPARTURE",
+   "cancelled": false,
+   "scheduledTime": "2026-12-15T18:24:00.000Z",
+   "liveEstimateTime": "2026-12-15T18:34:00.000Z",
+   "actualTime": "2026-12-15T18:35:25.000Z",
+   "differenceInMinutes": 11,
+   "stationShortCode": "HKI"
+  },
+  {
+   "type": "DEPARTURE",
+   "cancelled": false,
+   "scheduledTime": "2026-12-16T08:37:00.000Z",
+   "liveEstimateTime": "2026-12-16T08:37:00.000Z",
+   "differenceInMinutes": 0,
+   "stationShortCode": "SPJ"
+  },
+  {
+   "type": "ARRIVAL",
+   "cancelled": false,
+   "scheduledTime": "2026-12-16T08:55:00.000Z",
+   "liveEstimateTime": "2026-12-16T08:55:00.000Z",
+   "differenceInMinutes": 0,
+   "stationShortCode": "KLI"
+  }
+ ]
+}
