@@ -1,8 +1,8 @@
 """K-Supermarket Christmas 2026 hours (24.-26.12.) from each store's own
 K-Ruoka opening-hours page (section "Tulevat pyhä- ja poikkeusaukiolot"), read
-11.-16.12.2026. Only stores that had already entered Christmas Eve hours are listed."""
+11.-17.12.2026. Only stores that had already entered Christmas Eve hours are listed."""
 
-KSUPERMARKET_CHECKED = '16.12.2026'
+KSUPERMARKET_CHECKED = '11.–17.12.2026'
 
 KSUPERMARKET_ROWS = (
     ('Nilsiä', 'K-Supermarket Artomarket', '7–16', 'suljettu', '9–22', 'https://www.k-ruoka.fi/kauppa/k-supermarket-artomarket/aukioloajat', 'uudenvuodenaattona 7–22, tarkistettu kaupan omalta sivulta 16.12.2026'),
@@ -40,4 +40,22 @@ KSUPERMARKET_ROWS = (
     ('Helsinki', 'K-Supermarket Torpparinmäki', '7–17', '10–20', '10–20', 'https://www.k-ruoka.fi/kauppa/k-supermarket-torpparinmaki/aukioloajat', 'uudenvuodenaattona 7–21, tarkistettu kaupan omalta sivulta 16.12.2026'),
     ('Vaasa', 'K-Supermarket Wasa', '7–18', '9–21', '9–21', 'https://www.k-ruoka.fi/kauppa/k-supermarket-wasa/aukioloajat', 'uudenvuodenaattona 7–22, tarkistettu kaupan omalta sivulta 16.12.2026'),
     ('Ylitornio', 'K-Supermarket Ylitornio', '8–16', '10–19', '10–19', 'https://www.k-ruoka.fi/kauppa/k-supermarket-ylitornio/aukioloajat', 'uudenvuodenaattona 8–21, tarkistettu kaupan omalta sivulta 16.12.2026'),
+    ('Akaa', 'K-Supermarket Akaa', '7–17', '9–22', '9–22', 'https://www.k-ruoka.fi/kauppa/k-supermarket-akaa/aukioloajat', 'uudenvuodenaattona 7–22, tarkistettu kaupan omalta sivulta 17.12.2026'),
+    ('Alavus', 'K-Supermarket Alavus', '9–16', '11–19', '9–22', 'https://www.k-ruoka.fi/kauppa/k-supermarket-alavus/aukioloajat', 'tarkistettu kaupan omalta sivulta 17.12.2026'),
+    ('Hämeenlinna', 'K-Supermarket Hätilä', '8–17', '11–20', '9–22', 'https://www.k-ruoka.fi/kauppa/k-supermarket-hatila/aukioloajat', 'uudenvuodenaattona 7–22, tarkistettu kaupan omalta sivulta 17.12.2026'),
+    ('Helsinki', 'K-Supermarket Hertta', '7–16', 'suljettu', '10–21', 'https://www.k-ruoka.fi/kauppa/k-supermarket-hertta/aukioloajat', 'uudenvuodenaattona 7–21, tarkistettu kaupan omalta sivulta 17.12.2026'),
+    ('Turku', 'K-Supermarket Hirvensalo', '7–18', '10–18', '9–22', 'https://www.k-ruoka.fi/kauppa/k-supermarket-hirvensalo/aukioloajat', 'uudenvuodenaattona 7–20, tarkistettu kaupan omalta sivulta 17.12.2026'),
+    ('Oulu', 'K-Supermarket Hiukkavaara', '8–18', '9–21', '9–21', 'https://www.k-ruoka.fi/kauppa/k-supermarket-hiukkavaara/aukioloajat', 'tarkistettu kaupan omalta sivulta 17.12.2026'),
+    ('Hamina', 'K-Supermarket Kanuuna', '7–14', '11–19', '11–19', 'https://www.k-ruoka.fi/kauppa/k-supermarket-kanuuna/aukioloajat', 'uudenvuodenaattona 7–18, tarkistettu kaupan omalta sivulta 17.12.2026'),
+    ('Kerava', 'K-Supermarket Karuselli', '9–14', 'suljettu', '10–20', 'https://www.k-ruoka.fi/kauppa/k-supermarket-karuselli/aukioloajat', 'uudenvuodenaattona 8–20, tarkistettu kaupan omalta sivulta 17.12.2026'),
+    ('Kauhava', 'K-Supermarket Kauhava', '7–19', '9–22', '8–22', 'https://www.k-ruoka.fi/kauppa/k-supermarket-kauhava/aukioloajat', 'uudenvuodenaattona 7–22, tarkistettu kaupan omalta sivulta 17.12.2026'),
+    ('Kitee', 'K-Supermarket Kupiainen', '7–16', '9–16', '9–22', 'https://www.k-ruoka.fi/kauppa/k-supermarket-kupiainen/aukioloajat', 'uudenvuodenaattona 7–22, tarkistettu kaupan omalta sivulta 17.12.2026'),
+    ('Mäntyharju', 'K-Supermarket Mäntyharju', '7–16', 'ei tietoa', 'ei tietoa', 'https://www.k-ruoka.fi/kauppa/k-supermarket-mantyharju/aukioloajat', 'tarkistettu kaupan omalta sivulta 17.12.2026'),
+    ('Helsinki', 'K-Supermarket Masi', '8–18', 'ei tietoa', 'ei tietoa', 'https://www.k-ruoka.fi/kauppa/k-supermarket-masi/aukioloajat', 'tarkistettu kaupan omalta sivulta 17.12.2026'),
+    ('Kuopio', 'K-Supermarket Matkus', 'suljettu', 'suljettu', '10–19', 'https://www.k-ruoka.fi/kauppa/k-supermarket-matkus/aukioloajat', 'uudenvuodenaattona 9–19, tarkistettu kaupan omalta sivulta 17.12.2026'),
+    ('Parkano', 'K-Supermarket Parkano', '8–16', '10–21', '10–21', 'https://www.k-ruoka.fi/kauppa/k-supermarket-parkano/aukioloajat', 'uudenvuodenaattona 8–21, tarkistettu kaupan omalta sivulta 17.12.2026'),
+    ('Oulu', 'K-Supermarket Pekuri', '8–16', '10–21', '10–23', 'https://www.k-ruoka.fi/kauppa/k-supermarket-pekuri/aukioloajat', 'uudenvuodenaattona 7–23, tarkistettu kaupan omalta sivulta 17.12.2026'),
+    ('Salo', 'K-Supermarket Perniö', '7–16', '9–21', '9–21', 'https://www.k-ruoka.fi/kauppa/k-supermarket-pernio/aukioloajat', 'uudenvuodenaattona 7–21, tarkistettu kaupan omalta sivulta 17.12.2026'),
+    ('Sipoo', 'K-Supermarket Söderkulla', '8–16', '9–16', '9–21', 'https://www.k-ruoka.fi/kauppa/k-supermarket-soderkulla/aukioloajat', 'uudenvuodenaattona 6.30–21, tarkistettu kaupan omalta sivulta 17.12.2026'),
+    ('Kurikka', 'K-Supermarket Kurikka', '7–15', '10–21', '9–22', 'https://www.k-ruoka.fi/kauppa/k-supermarket-kurikka/aukioloajat', 'uudenvuodenaattona 7–22, tarkistettu kaupan omalta sivulta 17.12.2026'),
 )
