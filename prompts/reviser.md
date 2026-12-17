@@ -22,7 +22,22 @@ ketä asia koskee, mitä pitää tarkistaa tai tehdä ja mihin mennessä. Älä 
 Jos lähteissä ei ole suoraa lukijavaikutusta, osion pitää olla tasan yksi virke:
 "Lähteissä ei kerrota suorasta vaikutuksesta tavallisen lukijan arkeen."
 
-Otsikon on oltava enintään 60 merkkiä ja tärkeimmän asian alussa. Säilytä lähdepaketin image
+Kun arvioija huomauttaa toimituksellisesta laadusta, korjaa se keksimättä uusia tietoja:
+- Poista syötteen versionumeroiden, päivityshistorian ja teknisen CAP-metadatan selostus.
+- Poista summary-ingressin ja ensimmäisen kappaleen toisto aloittamalla ensimmäinen kappale
+  konkreettisella uudella yksityiskohdalla lähteestä.
+- Poista monikohtaiset "tiedotteessa ei kerrota" -täyteluettelot, esite- ja mainoskieli sekä
+  verkkosivuston valikkolistat.
+- Poista erilliset "Lähde: ..." -loppurivit ja lisenssimerkinnät muista kuin Ilmatieteen
+  laitoksen ja Fintrafficin jutuista (säilytä niiden pakolliset attribuutiot) sekä raa'at
+  https://- ja http://-verkko-osoitteet leipätekstistä.
+- Korjaa suomen taivutusvirheet erityisesti erisnimissä ja paikannimissä (esim. "Torniota",
+  ei "Tornioa").
+
+Otsikon on oltava enintään 60 merkkiä, ja konkreettinen paikka, toimija tai lukijavaikutus
+tulee heti alkuun (ei varoitusvärillä tai järjestelmäjargonilla alkavaa otsikkoa kuten
+"Keltainen liikennesäävaroitus..."); suosi täsmällistä päivämäärää tai lukua epämääräisen
+ilmauksen sijasta, kun se on ilmoituksen ydin. Säilytä lähdepaketin image
 täsmälleen muuttumattomana. Jos luonnoksessa on publication_variant, säilytä se
 muuttumattomana ja pidä image arvossa null. Älä lisää kuvan puuttumisesta kertovaa tekstiä.
 Älä lisää withhold-kenttää tai selitystä JSONin ulkopuolelle.

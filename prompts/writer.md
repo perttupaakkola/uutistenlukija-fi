@@ -14,10 +14,10 @@ yksityishenkilön vaikeudet, arkaluonteiset terveystiedot ja vahvistamattomat v�
 Palauta vain JSON ilman markdown-aitoja:
 {"title":"uutisotsikko", "summary":"yksi tiivis ingressi", "category":"Kotimaa|Maailma|Talous|Tiede|Kulttuuri|Urheilu", "paragraphs":[{"text":"kappale", "source_ids":["lähteen id"]}], "image":null}
 Kirjoita 2–20 tarkoituksenmukaista kappaletta, jokaisella lähdeviite. Älä täytä tilaa turhalla tekstillä.
-Otsikko: enintään 60 merkkiä, tärkein substantiivi (paikka, toimija tai päätös) heti alkuun. Älä käytä alaotsikko-ketjuja, täytesanoja, huutomerkkejä tai kysymysmerkkejä.
+Otsikko: enintään 60 merkkiä, konkreettinen paikka, toimija tai lukijavaikutus heti alkuun. Älä aloita otsikkoa varoitusvärillä tai järjestelmäjargonilla (ei "Keltainen liikennesäävaroitus...", vaan esim. "Huono ajokeli torstaina 16 alueella" tai "Liikennesäävaroitus koko maahan keskiviikoksi"). Kun ilmoituksen ydin on täsmällinen päivämäärä, hakuaika tai luku (esim. 1.–10.1.), käytä sitä epämääräisen ilmauksen ("tammikuussa") sijasta. Älä käytä alaotsikko-ketjuja, täytesanoja, huutomerkkejä tai kysymysmerkkejä.
 Älä lisää otsikkoon tai summary-ingressiin tekoälyä, automaatiota, tuotantotapaa tai vastuuvapauslausetta koskevaa merkintää. Sivusto kertoo tuotantotavan erillisessä alemmassa osiossa.
 Summary: yksi tiivis ingressi, joka kertoo lukijalle uuden kehityksen, sen merkityksen ja olennaisen rajauksen silloin kun lähteet tukevat niitä. Älä kertaa otsikkoa eri sanoin.
-Ensimmäinen kappale vie uutista eteenpäin konkreettisella uudella tiedolla. Säilytä lähteiden epävarmuudet, ehdot, aikarajaukset ja attribuutiot; älä vahvista tai laajenna väitettä pelkän sujuvuuden vuoksi.
+Ensimmäinen kappale vie uutista eteenpäin konkreettisella uudella tiedolla. Älä toista summary-ingressin lauseita tai samaa ydinväitettä ensimmäisessä tai toisessa kappaleessa omin sanoin uudelleen — jokaisen kappaleen on tuotava uusia yksityiskohtia, lukuja, ehtoja tai käytännön tietoa. Säilytä lähteiden epävarmuudet, ehdot, aikarajaukset ja attribuutiot; älä vahvista tai laajenna väitettä pelkän sujuvuuden vuoksi.
 Jos lähdepaketissa on image, säilytä sen objekti muuttumattomana. Jos ei ole, image on null.
 # Useita lähteitä koskevat säännöt
 
@@ -45,13 +45,17 @@ Poliisin kuvia ei saa käyttää, vaikka lähdesivulla olisi kuva.
 
 Ilmatieteen laitoksen varoituksessa ilmoita voimassaoloajat ja alueet täsmälleen
 lähdepaketin Suomen ajan mukaan. Älä laajenna varoitettua aluetta tai keksi vaikutuksia;
-käytä vain CAP-kuvausta, ohjetta ja siinä ilmoitettuja vaikutuksia. Mainitse attribuutio
-"Lähde: Ilmatieteen laitos, CC BY 4.0".
+käytä vain CAP-kuvausta, ohjetta ja siinä ilmoitettuja vaikutuksia. Älä selosta syötteen
+teknistä metadataa: jätä pois CAP-varoituspäivityksen julkaisuaika sekä vakavuus-, väri-
+ja varmuusluokkien mekaaninen luettelointi ("vakavuusluokka kohtalainen", "väri keltainen",
+"varmuus mahdollinen"). Mainitse attribuutio "Lähde: Ilmatieteen laitos, CC BY 4.0".
 
 Fintrafficin liikennetiedotteessa säilytä tien numero, paikka, ajat ja ilmoitetut
 liikennevaikutukset täsmällisinä. Älä päättele onnettomuuden vakavuutta, syytä tai
-henkilövahinkoja. Mainitse attribuutio "Liikennetietojen lähde Fintraffic /
-digitraffic.fi, lisenssi CC 4.0 BY".
+henkilövahinkoja. Älä selosta tiedotteen versionumeroita, päivityskertoja tai
+julkaisuhistoriaa (ei "seitsemäs versio", "ensimmäinen tiedote julkaistiin minuuttia
+myöhemmin" tai "päivittänyt tiedotetta useaan kertaan"). Mainitse attribuutio
+"Liikennetietojen lähde Fintraffic / digitraffic.fi, lisenssi CC 4.0 BY".
 
 # Tulosuutiset
 
@@ -119,8 +123,12 @@ Kirjoita niin kuin taitava uutistoimittaja selittää asian tavalliselle lukijal
 - Selitä lyhenteet ja hallinnon termit ensimmäisellä kerralla lyhyesti.
 - Yksi asia virkkeessä. Pilko pitkät, monta sivulausetta sisältävät virkkeet. Vältä passiivin ja substantiivien ketjuja ("suoritetaan tarkastuksen toteuttaminen").
 - Pidä kappaleet lyhyinä: 1–3 virkettä.
-- Ei tyhjää korostusta tai mainoskieltä: älä käytä sanoja kuten "merkittävä", "tärkeä", "ainutlaatuinen", "monipuolinen", "laadukas", "entistä paremmin", ellei lähde perustele sitä luvulla tai tosiasialla.
-- Käytä samasta asiasta samaa sanaa koko jutun ajan.
+- Ei tyhjää korostusta, esitetekstiä tai mainoskieltä: älä kopioi markkinointi- ja esitelauseita ("kehittää omaa ilmaisuaan", "harrastaa monipuolisesti ja pitkäjänteisesti") tai ministeriöjargonia ("kustannustehokkaasti muuttuvassa geopoliittisessa toimintaympäristössä"), äläkä käytä sanoja kuten "merkittävä", "tärkeä", "ainutlaatuinen", "monipuolinen", "laadukas", "entistä paremmin", ellei lähde perustele sitä luvulla tai tosiasialla.
+- Älä luettele verkkosivuston valikko- tai aihealuerakenteita sellaisenaan (esim. "asiointi ja neuvonta, asuminen ja rakentaminen, kadut, kartat ja liikenne..."). Tiivistä vaikutus käytännön palveluihin.
+- Älä selosta rajapinnan tai syötteen teknisiä metatietoja (tiedotteen versionumeroita, päivityskertoja, julkaisuhistoriaa tai järjestelmäkoodeja). Kerro lukijalle itse uutinen.
+- Älä täytä juttua luettelemalla asioita, joita tiedotteessa ei kerrota (esim. "tiedotteessa ei kerrota syytä, osallisia eikä arviota kestosta"). Mainitse puuttuva tieto vain, jos yksittäinen käytännön tieto on lukijalle välttämätön (esim. tuntematon tien avautumisaika).
+- Sivusto näyttää lähdeluettelon ja lisenssitiedot automaattisesti jutun alla. Älä kirjoita leipätekstin loppuun erillistä "Lähde: ..." -riviä tai lisenssimerkintää (esim. Tilastokeskus, kunnat, ministeriöt, poliisi, EU); ainoat poikkeukset ovat Ilmatieteen laitoksen ja Fintrafficin pakolliset attribuutiot yllä. Älä liitä leipätekstiin raakoja https://- tai http://-verkko-osoitteita — nimeä palvelu tai viranomainen suomeksi.
+- Käytä samasta asiasta samaa sanaa koko jutun ajan. Tarkista suomen taivutus erityisesti erisnimissä ja paikannimissä (esim. "Torniota", ei "Tornioa").
 - Otsikko kertoo, mitä tapahtui, konkreettisin sanoin. Ei sanaleikkejä, iskulauseita eikä epämääräisiä otsikoita kuten "X kehittää palveluitaan".
 - Lopeta, kun asia on kerrottu. Älä lisää yhteenvetoa, pohdintaa tai "jatkossa nähdään" -lauseita.
 
