@@ -83,13 +83,26 @@ def choose(articles, now, width):
             importance = 5 if step.day > local_day + timedelta(days=1) else 7
         if ("inflation" in subject.issues and re.search(r"\d|kiiht|hidast|nous|lask", title, re.I)):
             importance = max(importance, 6)
-        elif re.search(r"ohjauskork|lapsilisä|asumistuki|kansaneläk|kunnallisvero|"
-                       r"kasvihuonekaasupäästö|sähkön hin", title, re.I):
+        elif re.search(r"ohjauskork|lapsilisä|asumistuki|kansaneläk|kunnallisvero|kuntavero|"
+                       r"kasvihuonekaasupäästö|sähkön hin|talousarvio|budjet", title, re.I):
             importance = max(importance, 5)
         elif re.search(r"\b(?:eduskunta|valtioneuvosto|hallitus|eu)\b.*(?:sopi|päätti|hyväksyi)", title, re.I):
             importance = max(importance, 4)
-        if (packet.get("publication_basis") or {}).get("provider") in ("fmi-warnings", "fintraffic-traffic"):
-            importance = 7
+        provider = (packet.get("publication_basis") or {}).get("provider")
+        if not provider:
+            url = str(primary.get("url") or "")
+            if "ilmatieteenlaitos.fi/varoitukset" in url:
+                provider = "fmi-warnings"
+            elif "tie.digitraffic.fi/" in url:
+                provider = "fintraffic-traffic"
+        if provider == "fmi-warnings":
+            importance = max(importance, 7 if consequence.is_severe_fmi(primary, packet) else 4)
+        elif provider == "fintraffic-traffic":
+            age = now - consequence.transport_timestamp(primary, created)
+            if consequence.is_major_traffic(primary) and age < timedelta(hours=3):
+                importance = max(importance, 5)
+            else:
+                importance = max(importance, 2)
         if status:
             importance = max(importance, 6 if status["kind"] == "corrected" else 4)
         effective = timestamp(status["at"]) if status else created

@@ -30,31 +30,94 @@ _ENDED = re.compile(r"\b(?:tilanne|häiriö|liikennehaitta|katko|vaara|keskeytys
                     r"(?:jo )?(?:ohi|päätty\w*|poistunut)|liikenne (?:on )?palautu\w* "
                     r"normaaliksi|liikenne sujuu (?:jälleen |taas )?normaalisti|"
                     r"\b(?:palvelu|tie) (?:on )?(?:jälleen|taas) (?:käytössä|avoinna)", re.I)
+_ONGOING_OUTAGE = re.compile(
+    r"\b(?:osa\b.{0,45}\b(?:yhä|edelleen|vielä)\s+(?:poissa|pois|suljet|katk|häiri)|"
+    r"(?:häiriö|katko|käyttökatko|tilanne|palauttami\w*|selvittely)\s+(?:on\s+)?(?:yhä\s+|edelleen\s+)?(?:jatkuu|kesken|käynnissä)|"
+    r"(?:yhä|edelleen|vielä)\s+(?:poissa|pois)\s+käytöstä|"
+    r"kaikki\w*\s+palvelu\w*\s+ei(?:vät)?\s+(?:ole|vielä)|"
+    r"palautet\w*\s+vaiheittain|osittain\s+palautet)",
+    re.I)
 _BUS = re.compile(r"\b(?:\w*bussi|linja-auto)\w*\b", re.I)
 _PIT = re.compile(r"(?:kaivant|kaivan[nm]|monttu|kuoppaan)", re.I)
-_CHANGE = re.compile(r"muuttu|muutta|nouse|nousi|laski|laske|vähen|kasvoi|kallist|"
+_CHANGE = re.compile(r"muuttu|muutta|muutos|nouse|nousi|laski|laske|vähen|kasvoi|kallist|"
                      r"halpen|kiiht|hidast|lämpen|lämmenn|kaksinkertai|uusi[ta]|"
                      r"voimaan|hyväksy|vahvisti|sopi|yhteisymmärry|päätti|suljet|avata|"
-                     r"avau|alkaa|päätty|peruu|katko|häiriö|poissa käytöstä|kysely|haettavana", re.I)
+                     r"avau|alkaa|päätty|peruu|katko|häiriö|poissa käytöstä|kysely|haettavana|"
+                     r"aukioloa|poikkeus|poikkeav|palautu|palautet|käynnist|laajent|supista|"
+                     r"uudista|korja|rakenn|rakent|investoi|päätös|talousarvio|budjet|ilmoittautu", re.I)
 _COST = re.compile(r"inflaatio|kuluttajahinta|elinkustannus|ohjauskork|asumistuki|"
-                   r"kansaneläk|lapsilisä|sähkön hin|lämmitysenergian hin|veroprosent", re.I)
+                   r"kansaneläk|lapsilisä|sähkön hin|lämmitysenergian hin|veroprosent|"
+                   r"kunnallisvero|kuntavero|asuntojen hin|ansiotaso|työttömyysaste", re.I)
 _SERVICE = re.compile(r"kirjasto|terveysasem|päiväkoti|sähköis\w* palvel|joukkoliiken|"
                       r"bussilinj|junaliiken|junavuoro|liikennehäiriö|kiertotie|tietyö|"
-                      r"käyttökatko|vedenjakelu|sähkökatko|palvelupiste|koulukuljetus", re.I)
-_ACTION = re.compile(r"vastaa kyselyyn|voivat kommentoida|hae (?:tukea|paikkaa)|ilmoittaudu|"
-                     r"voi (?:hakea|lainata|käyttää|vastata)|haetaan|kiertotie|korvaava|"
-                     r"vaihtoehtoi\w* (?:reitti|palvelu)|asioi |tarkista |varaa aika", re.I)
-_COMPARISON = re.compile(r"vuosi(?:muutos|tasolla)|kuukausimuutos|vuoden takai|verrattuna|"
-                         r"edellis\w* (?:vuoden|kuukauden)|ilman maankäyttö|vertailukaud", re.I)
+                      r"käyttökatko|vedenjakelu|sähkökatko|palvelupiste|koulukuljetus|"
+                      r"esiopetu|perusopetu|koulu|varhaiskasvatu|uimahall|liikuntapaik|"
+                      r"kierräty|jätehuol|katutyö|kaavoitu|rakentami|tontti|asumi|"
+                      r"asunto(?:rakent|alue|tuotant|kaav|ja|jen)|"
+                      r"terveyspalvel|hammashoi|neuvol|pelastuslaitos", re.I)
+_ACTION = re.compile(r"vastaa kyselyyn|voivat kommentoida|hae (?:tukea|paikkaa)|"
+                     r"ilmoittaudu|ilmoittautu|ilmoitetaan|ilmoittavat|"
+                     r"voi(?:vat|daan)? (?:hakea|lainata|käyttää|vastata|ilmoittautua|asioida|palauttaa)|"
+                     r"haetaan|hakemu\w* (?:jätet|lähet|toimit|tehd)|"
+                     r"sähköis\w* (?:asioin|lomak|palvelu)|wilma|omatoimikirjast|verkkokirjast|"
+                     r"kiertotie|korvaava|vaihtoehtoi\w* (?:reitti|palvelu)|"
+                     r"asioi\w*|tarkista\w*|varaa aika|käytettävissä|ovat (?:jälleen )?käytössä", re.I)
+_COMPARISON = re.compile(r"vuosi(?:muutos|tasolla)|kuukausimuutos|vuoden\s?takai|vuotta aiem|"
+                         r"verrattuna|edellis\w*\s*(?:vuode|vuote|kuukau|neljänne)|"
+                         r"ilman maankäyttö|vertailukaud", re.I)
 _DECISION = re.compile(r"\b(?:eduskunta|valtioneuvosto|hallitus|presidentti)\b.{0,65}"
                        r"\b(?:hyväksyi|vahvisti|päätti|sääti)\b", re.I)
+_LOCAL_DECISION = re.compile(
+    r"\b(?:kaupunginvaltuusto|kaupunginhallitus|kunnanvaltuusto|kunnanhallitus|"
+    r"aluevaltuusto|aluehallitus|valtuusto)\b.{0,80}\b(?:hyväksyi|vahvisti|päätti)\b|"
+    r"\b(?:talousarvio|budjet\w*|kunnallisvero\w*|kuntavero\w*)\b.{0,65}\b(?:hyväksy\w*|päätt\w*|päätös|voimaan|muuttu\w*|nouse\w*|laske\w*)\b|"
+    r"\b(?:hyväksyi|päätti|vahvisti)\b.{0,65}\b(?:talousarvio\w*|budjet\w*|investoin\w*|kaav\w*)\b",
+    re.I)
+_DEADLINE_EXTRA = re.compile(
+    r"\b(?:kysely|vastausaika|vastata|kommentoi|haettavana|hakuaika|haku\b|"
+    r"haetaan|ilmoittau\w*|ilmoitetaan|ilmoittavat|lausuntoja|hakemuk\w*|"
+    r"määräpäivä|määräaika)", re.I)
+_SHORT_DATE = re.compile(r"(?<![\d.])(\d{1,2})\.\s*(\d{1,2})\.(?!\s*20\d\d)(?!\d)")
+_QUANTIFIED_PUBLIC = re.compile(
+    r"\d[\d\s,.]*\s*(?:%|prosentt|euro\w*|milj\w*|mrd\b|asunto\w*|asukas\w*|koti\w*|"
+    r"oppilas\w*|paikka\w*|rakennu\w*|km\b|metri\w*|hehtaar\w*)",
+    re.I)
+_SEVERE_FMI_META = re.compile(
+    r"Vakavuus:\s*(?:Severe|Extreme)\b|Väri:\s*(?:orange|red|darkred|purple)\b", re.I)
+_YELLOW_FMI_META = re.compile(r"Väri:\s*(?:yellow|green)\b", re.I)
+_SEVERE_FMI_TEXT = re.compile(
+    r"\b(?:oranssi\w*|punai(?:nen|s\w*)|erittäin vaaralli\w*|vaaralli\w*|severe|extreme)\b", re.I)
+_MAJOR_TRAFFIC = re.compile(
+    r"\btie(?:osuus)?\b(?:(?!ajokaista)[^\n]){0,25}\bsuljettu\b|"
+    r"\b(?:koko\s+tie|molemmat\s+ajokaistat|kaikki\s+ajokaistat|molemmat\s+ajoradat)\b[^\n]{0,20}\bsuljettu\b|"
+    r"liikenne\s+(?:on\s+)?(?:pysähtynyt|poikki)|"
+    r"ketjukolari|usean\s+ajoneuvon|monen\s+ajoneuvon|useita\s+ajoneuvoja|"
+    r"(?:merkittävä|vakava|suuri)\s+(?:liikenne)?(?:haitta|häiriö)",
+    re.I)
+_TRAFFIC_NOTICE = re.compile(
+    r"Tiedotetyyppi:\s*(?:ACCIDENT_REPORT|PRELIMINARY_ACCIDENT_REPORT|GENERAL|"
+    r"ROAD_WORK|WEIGHT_RESTRICTION|EXEMPTED_TRANSPORT)\b|"
+    r"Tieliikennekeskus|Tilanne alkaa",
+    re.I)
+_MULTIDAY_CLOSURE = re.compile(
+    r"Tiedotetyyppi:\s*(?:ROAD_WORK|WEIGHT_RESTRICTION)\b|"
+    r"\b(?:useita|usean|monen)\s+(?:päivä|vuorokau|viiko)|"
+    r"\b(?:[2-9]|\d{2,})\s*(?:päivä\w*|vrk\b|vuorokau\w*|viikko\w*|viikon|kuukau\w*)|"
+    r"\b(?:monipäiväi|viikkojen|kuukausien|kelirikko|painorajoitu)|"
+    r"\b\d{1,2}\.(?:\d{1,2}\.(?:20\d\d)?)?\s*[–-]\s*\d{1,2}\.\d{1,2}\.(?:20\d\d)?",
+    re.I)
+_TRANSPORT_START_OR_VERSION = re.compile(
+    r"(?:viimeisin versio |Tilanne alkaa )(\d+\.\d+\.20\d\d klo \d\d\.\d\d) \(Suomen aika\)")
+_OPEN_TRAFFIC_TTL = timedelta(hours=4)
 
 
 def hold(text):
     """Headlines are negative signals only, never evidence for publication."""
     if _RISK.search(text):
         return "sensitive-or-unverified"
-    if _ENDED.search(text):
+    if _ENDED.search(text) and not (
+            _ONGOING_OUTAGE.search(text)
+            and not re.search(r"\btilanne (?:on )?(?:jo )?ohi\b", text, re.I)):
         return "ended-disruption"
     if _BUS.search(text) and _PIT.search(text) and not re.search(
             r"kiertotie|poikkeusreitti|suljettu|häiriö jatkuu", text, re.I):
@@ -187,16 +250,136 @@ def event_key(packet):
     return (next(iter(places)).casefold(), issue.strip().casefold(), day.isoformat())
 
 
+def is_severe_fmi(source, packet=None):
+    """Distinguish orange/red (Severe/Extreme) FMI warnings from routine yellow advisories."""
+    story_key = str((packet or {}).get("story_key") or
+                    ((packet or {}).get("publication_basis") or {}).get("story_key") or "")
+    if story_key.endswith((":Severe", ":Extreme")):
+        return True
+    title = source.get("title", "")
+    text = source.get("text", "")
+    if _SEVERE_FMI_META.search(text):
+        return True
+    if _YELLOW_FMI_META.search(text):
+        return False
+    combined = title + "\n" + text
+    if re.search(r"\bkeltai(?:nen|s\w*)\b", combined, re.I) and not re.search(
+            r"\b(?:oranssi\w*|punai(?:nen|s\w*)|severe|extreme)\b", combined, re.I):
+        return False
+    return bool(_SEVERE_FMI_TEXT.search(combined))
+
+
+def is_major_traffic(source):
+    """Whole-road closure, halted traffic or multi-vehicle/major disruption."""
+    combined = source.get("title", "") + "\n" + source.get("text", "")
+    return bool(_MAJOR_TRAFFIC.search(combined))
+
+
+def transport_timestamp(source, fallback=None):
+    """Return latest known timestamp from explicit Finnish text times or published_at."""
+    times = []
+    for raw in _TRANSPORT_START_OR_VERSION.findall(source.get("text", "")):
+        try:
+            times.append(datetime.strptime(raw, "%d.%m.%Y klo %H.%M").replace(
+                tzinfo=HELSINKI, fold=0).astimezone(timezone.utc))
+        except ValueError:
+            continue
+    if source.get("published_at"):
+        try:
+            times.append(timestamp(source["published_at"]).astimezone(timezone.utc))
+        except (TypeError, ValueError):
+            pass
+    return max(times) if times else fallback
+
+
+def _future_deadlines(source, now):
+    """Upcoming registration, application or survey dates for assess(); allows multi-date windows."""
+    local_day = now.astimezone(HELSINKI).date()
+    try:
+        published = timestamp(source.get("published_at")).astimezone(HELSINKI).date()
+    except (TypeError, ValueError):
+        published = local_day
+    text = source.get("title", "") + "\n" + source.get("text", "")
+    candidates = list(_dates(text, published))
+    for match in _SHORT_DATE.finditer(text):
+        if re.search(r"\bklo\s*$", text[max(0, match.start() - 10):match.start()], re.I):
+            continue
+        day_num, month_num = int(match.group(1)), int(match.group(2))
+        year = published.year
+        if month_num < published.month and (month_num + 12 - published.month) <= 4:
+            year += 1
+        try:
+            candidates.append((date(year, month_num, day_num), match))
+        except ValueError:
+            continue
+    for match in _DATE.finditer(text):
+        day_str, month_str, year_str, name, long_year = match.groups()
+        if year_str or long_year or not name:
+            continue
+        month_num = 1 + _MONTHS.index(name.casefold())
+        if month_num < published.month and (month_num + 12 - published.month) <= 4:
+            try:
+                candidates.append((date(published.year + 1, month_num, int(day_str)), match))
+            except ValueError:
+                continue
+    found = set()
+    for day, match in candidates:
+        if day < local_day:
+            continue
+        before = text[max(0, match.start() - 160):match.start()]
+        after = text[match.end():match.end() + 60]
+        prefix = re.split(r"[\n!?]|\.(?=\s+[A-ZÅÄÖ])", before)[-1]
+        suffix = re.split(r"[\n.!?]", after)[0]
+        window = prefix + " " + suffix
+        if _DEADLINE_EXTRA.search(window) and (
+            _LIMIT.search(window)
+            or re.search(r"\d{1,2}\.(?:\d{1,2}\.(?:20\d\d)?)?\s*[–-]\s*$", prefix)
+            or re.search(r"^\s*[–-]\s*\d{1,2}\.", suffix)
+            or re.search(r"\b(?:avoinna|auki|alkaa|käynnissä|aikana|välisenä aikana)\b", window, re.I)
+        ):
+            found.add(day)
+    return sorted(found)
+
+
+def _has_concrete_schedule(text):
+    has_date = bool(
+        _DATE.search(text)
+        or re.search(r"(?<!klo\s)(?<![\d.])\d{1,2}\.(?:\s*[–-]\s*\d{1,2}\.)?\d{1,2}\.(?!\d)", text, re.I))
+    has_hours = bool(re.search(r"\bklo\s+\d{1,2}|aukioloa|avoinna|suljett|poikkeus|poikkeav|palvelee", text, re.I))
+    return has_date and has_hours
+
+
+def _has_concrete_plan(body):
+    if len(body.strip()) < 60:
+        return False
+    has_timing = bool(
+        _DATE.search(body)
+        or re.search(r"\b(?:alkuvuodesta|keväällä|kesällä|syksyllä|loppuvuodesta|"
+                     r"tammi|helmi|maalis|huhti|touko|kesä|heinä|elo|syys|loka|marras|joulu)kuu\w*\s+20\d\d\b|"
+                     r"\b(?:keväällä|kesällä|syksyllä|talvella|alkuvuonna|loppuvuonna)\s+20\d\d\b",
+                     body, re.I))
+    if _QUANTIFIED_PUBLIC.search(body) and (has_timing or re.search(r"\b20\d\d\b", body)):
+        return True
+    return bool(_DATE.search(body) and re.search(
+        r"\b(?:voimaan|alkaa|valmistu\w*|avataan|otetaan käyttöön|käynnist\w*)\b", body, re.I))
+
+
 def preview(recipe):
     """Order the bounded feed pool before collection. Ties keep provider rotation."""
     title = recipe.get("_headline") or recipe.get("title") or unquote(
         urlsplit(recipe["url"]).path).replace("-", " ")
     provider = recipe.get("provider")
-    if provider in ("fmi-warnings", "fintraffic-traffic"):
+    story_key = str(recipe.get("story_key") or "")
+    if (_COST.search(title) or _DEADLINE.search(title) or _DECISION.search(title)
+            or _LOCAL_DECISION.search(title)):
         return 4
-    if _COST.search(title) or _DEADLINE.search(title) or _DECISION.search(title):
+    if provider == "fmi-warnings":
+        if story_key.endswith((":Severe", ":Extreme")) or re.search(r"\b(?:oranssi|punai)", title, re.I):
+            return 4
         return 3
     if provider in ("stat", "weekly-economy", "earnings") or _SERVICE.search(title):
+        return 3
+    if provider == "fintraffic-traffic":
         return 2
     return 0 if recipe.get("family") == "nasa-modis" else 1
 
@@ -245,7 +428,8 @@ def assess(packet, now, events=()):
     primary = (packet.get("sources") or [{}])[0]
     basis = packet.get("publication_basis") or {}
     title = primary.get("title", "")
-    text = title + "\n" + primary.get("text", "")
+    body = primary.get("text", "")
+    text = title + "\n" + body
     key = event_key(packet)
     step = milestone(primary)
     local_day = now.astimezone(HELSINKI).date()
@@ -267,20 +451,40 @@ def assess(packet, now, events=()):
     action = (0, "No evidenced reader action")
     consequence = ""
     if not danger:
-        structured = basis.get("provider") in ("fmi-warnings", "fintraffic-traffic")
+        provider = basis.get("provider")
+        structured = provider in ("fmi-warnings", "fintraffic-traffic")
         money = _COST.search(title)
-        comparison = _COMPARISON.search(text) and len(re.findall(r"\d+[,.]?\d*\s*(?:%|euro|milj)", text)) >= 2
+        comparison = bool(_COMPARISON.search(text)) and len(re.findall(
+            r"\d+[,.]?\d*\s*(?:%|prosentt|euro|milj|mrd\b)", text, re.I)) >= 2
+        deadlines = [] if deadline else _future_deadlines(primary, now)
+        deadline_delay = delay if deadline else ((deadlines[0] - local_day).days if deadlines else None)
         if structured:
-            audience = (2, "Travellers in the affected areas")
-            pressure = (2, "Active or approaching disruption")
-            addition = (2, "Pair affected area with the effective interval")
-            action = (1, "Check the affected route or time")
+            if provider == "fmi-warnings" and is_severe_fmi(primary, packet):
+                audience = (2, "Travellers and residents in the warned areas")
+                pressure = (2, "Active or approaching severe weather warning")
+                addition = (2, "Pair affected area with the effective interval")
+                action = (1, "Check the affected area and warning time")
+            elif provider == "fintraffic-traffic" and is_major_traffic(primary):
+                audience = (2, "Travellers in the affected areas")
+                pressure = (2, "Active major traffic disruption")
+                addition = (2, "Pair affected road with the active disruption")
+                action = (1, "Check the affected route or detour")
+            elif provider == "fmi-warnings":
+                audience = (2, "Travellers in the affected areas")
+                pressure = (1, "Advisory-level weather warning")
+                addition = (1, "Pair affected area with the effective interval")
+                action = (1, "Check the affected route or time")
+            else:
+                audience = (1, "Motorists on the affected road section")
+                pressure = (1, "Localized lane disruption")
+                addition = (2, "Pair affected road section with the active disruption")
+                action = (1, "Check the affected route or lane")
             consequence = "Travel conditions or access change"
             if expired_transport(primary, now):
                 danger = "expired-disruption"
-        elif deadline and _ACTION.search(text):
+        elif deadline_delay is not None and _ACTION.search(body):
             audience = (1, "Eligible applicants or local participants")
-            pressure = (2 if delay <= 3 else 1, "Dated closing window")
+            pressure = (2 if deadline_delay <= 3 else 1, "Dated closing window")
             addition = (2, "Put the verified action route beside the closing date")
             action = (2, "Respond or apply using the primary source")
             consequence = "A participation or application window closes"
@@ -291,19 +495,35 @@ def assess(packet, now, events=()):
             action = (1, "Compare periods and assumptions")
             consequence = "A new period changes the measured comparison"
         elif (comparison or basis.get("primary_data")) and (_CHANGE.search(text) or money):
-            audience = (2, "Households or national series") if money or basis.get("provider") == "stat" else (1, "Local comparison")
+            audience = (2, "Households or national series") if money or provider == "stat" else (1, "Local comparison")
             pressure = (1, "New measured change")
             addition = (2, "Compare like units and separate periods or coverage boundaries")
             if money:
                 action = (1, "Compare the affected costs")
             consequence = "A measured cost or public indicator changes"
         elif _SERVICE.search(title) and _CHANGE.search(title):
+            interrupted = bool(re.search(r"katko|häiriö|poissa käytöstä|suljettu", title, re.I))
             audience = (1, "Users of the named service")
-            pressure = (2, "Service interrupted") if re.search(r"katko|häiriö|poissa käytöstä|suljettu", title, re.I) else (1, "Service access changes")
-            if _ACTION.search(text):
+            pressure = (2, "Service interrupted") if interrupted else (1, "Service access changes")
+            if _ACTION.search(body):
                 addition = (1, "Explain what users can do at the changed service")
                 action = (2, "Use the specified service or alternative")
+            elif _has_concrete_schedule(text):
+                addition = (2, "Detail the affected service dates and opening hours")
+                action = (1, "Plan visits or service use around the changed schedule")
+            elif _has_concrete_plan(body):
+                audience = (2, "Residents affected by the named municipal service or project")
+                addition = (2, "Tie the named service or project to verified dates and scope")
             consequence = "A local service changes access"
+        elif _LOCAL_DECISION.search(text) and _DATE.search(text) and (
+                _QUANTIFIED_PUBLIC.search(body)
+                or re.search(r"voimaan|kunnallisvero|kuntavero|talousarvio|budjet", text, re.I)):
+            audience = (2, "Residents affected by the adopted municipal decision or budget")
+            pressure = (1, "Adopted municipal measure")
+            addition = (2, "Pair the adopted decision with its effective date and public scope")
+            if money:
+                action = (1, "Check the affected municipal rates or services")
+            consequence = "Adopted municipal budget or public decision takes effect"
         elif _DECISION.search(text) and re.search(r"voimaan", text, re.I) and _DATE.search(text):
             audience = (2, "National decision with a legal consequence")
             pressure = (1, "Adopted measure")
@@ -315,11 +535,27 @@ def assess(packet, now, events=()):
 
 
 def expired_transport(source, now):
-    """Use only the collector's explicit Finnish times, never the fetch clock."""
+    """Use collector's explicit Finnish times; expire open-ended traffic notices after 4h."""
+    text = source.get("text", "")
     ends = re.findall(r"(?:Ilmoitettu päättymisaika: |–)(\d+\.\d+\.20\d\d klo \d\d\.\d\d) \(Suomen aika\)",
-                      source.get("text", ""))
-    try:
-        return bool(ends) and all(datetime.strptime(end, "%d.%m.%Y klo %H.%M").replace(
-            tzinfo=HELSINKI, fold=0).astimezone(timezone.utc) <= now for end in ends)
-    except ValueError:
+                      text)
+    if ends:
+        try:
+            return all(datetime.strptime(end, "%d.%m.%Y klo %H.%M").replace(
+                tzinfo=HELSINKI, fold=0).astimezone(timezone.utc) <= now for end in ends)
+        except ValueError:
+            return True
+    is_traffic = (
+        bool(_TRAFFIC_NOTICE.search(text))
+        or "tie.digitraffic.fi/" in str(source.get("url") or "")
+        or "fintraffic" in str(source.get("publisher") or "").casefold()
+        or (bool(re.search(r"\bfintraffic\b", text, re.I)) and bool(
+            re.search(r"liikennetiedote|liikennevaikutu|ajokaista|ajorata|tie\s+\d+",
+                      source.get("title", "") + "\n" + text, re.I)))
+    )
+    if not is_traffic or _MULTIDAY_CLOSURE.search(text):
+        return False
+    latest = transport_timestamp(source)
+    if latest is None:
         return True
+    return now - latest > _OPEN_TRAFFIC_TTL

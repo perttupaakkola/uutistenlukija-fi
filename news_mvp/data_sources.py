@@ -324,9 +324,15 @@ def _significant_traffic(row):
         return False
     main_road = row['road'] is not None and row['road'] < 100
     closed = bool(re.search(r'(tie|ajorata|ajokaista).{0,25}suljettu', body, re.I))
+    road_closed = bool(re.search(
+        r'\btie(?:osuus)?\b(?:(?!ajokaista)[^\n]){0,25}\bsuljettu\b|liikenne\s+(?:on\s+)?pysähtynyt',
+        body, re.I))
     major = bool(re.search(r'(merkittävä|vakava).{0,20}(haitta|häiriö)|liikenne on pysähtynyt', body, re.I))
     multi = bool(re.search(r'(ketjukolari|usean ajoneuvon|monen ajoneuvon|useita ajoneuvoja)', body, re.I))
     accident = row['kind'] in {'ACCIDENT_REPORT', 'PRELIMINARY_ACCIDENT_REPORT'}
+    brief = row['end'] is not None and (row['end']-row['start']).total_seconds() <= 3600
+    if brief and not (highest or multi or road_closed):
+        return False
     over_hour = row['end'] is not None and (row['end']-row['start']).total_seconds() > 3600
     lane_closed = bool(re.search(r'(ajorata|ajokaista).{0,25}suljettu', body, re.I))
     return highest or (main_road and (closed or major)) or multi or (accident and lane_closed and over_hour)
