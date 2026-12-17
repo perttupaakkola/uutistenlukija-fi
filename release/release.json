@@ -4,22 +4,321 @@
   "origin": "https://uutistenlukija.fi",
   "ga4_id": "G-35XERS8V6J",
   "source_commit": "a0606727a77e6ce1003a1f6e529e852b76135cdc",
-  "job_id": "f27eacc2ad45a76258bee2b1b799c425aa13703e4dd10756b821e22f42518c78",
-  "packet_sha256": "6793690a8ff07551e1f65feee1b027e77090b8e9029a8fde8787d33a09550fc5",
-  "draft_sha256": "b89df18821e2feeb32656aae771780eddf12683ae109f5e6253e17bdfc11fb3e",
-  "image_sha256": "00c7fdad5796f1b026f223b3d287cd98c40029d89de041dfcbb5302e8aadf76b",
+  "job_id": "f29d9a89ab40a5de128fc68e1847bd61fd10b8191911bf0afe9d3bc776356ead",
+  "packet_sha256": "1579f6a612547effebcd76eba7484124c688690a4e99da976cd03963cbf61bc2",
+  "draft_sha256": "6c5aacfdc77a49702308c895515f851c9b4c69c00108ebcf8668ef83c5214305",
+  "image_sha256": null,
   "text_only": {
     "policy": "official-text-v1",
     "policy_sha256": "d01ef84b79a4da8fa0dfa006a670e7fcb06acd84f4a5adaa43a0536b0f4742c8",
-    "provenance_sha256": "b232726926229c9e14e459c6906de1b22daf9671f7912cba7a9412bf36d113fa"
+    "provenance_sha256": "b9de2f98f9ef0173376b7a1d48ce6a75145e22cfa16e55044c44b1b44a7735b9"
   },
-  "new_article_files": [],
+  "stock_image": {
+    "alt": "Kuvituskuva: Keltainen torninosturi kohoaa keskeneräisen betonirakennuksen ja sitä ympäröivien rakennustelineiden yläpuolella.",
+    "caption": "Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.",
+    "classifier_output": {
+      "category": "Talous",
+      "concepts": [
+        {
+          "depictable_scene": "Exterior of the Statistics Finland (Tilastokeskus) office building in Helsinki in daylight, showing the main facade and entrance area as a real licensed photograph.",
+          "must_avoid": [
+            "unrelated buildings presented as Tilastokeskus",
+            "identifiable people as main subject"
+          ],
+          "must_show": [
+            "office building facade"
+          ],
+          "rank": 1,
+          "safe_to_generate": false,
+          "search_queries": [
+            "Tilastokeskus toimitalo",
+            "Tilastokeskus rakennus Helsinki",
+            "Statistics Finland building",
+            "Statistics Finland headquarters Helsinki"
+          ],
+          "subject": "Tilastokeskus"
+        },
+        {
+          "depictable_scene": "A multi-storey apartment building under construction in a Finnish city in overcast winter daylight. The grey concrete frame rises several floors, wrapped partly in metal scaffolding, with a tall yellow tower crane above it. Stacks of construction materials and a few site containers stand on snowy ground in front. Realistic documentary photo style.",
+          "must_avoid": [
+            "people",
+            "faces",
+            "hands or other body parts",
+            "readable text or logos",
+            "cartoon or glossy 3D style"
+          ],
+          "must_show": [
+            "tower crane",
+            "concrete building frame with scaffolding"
+          ],
+          "rank": 2,
+          "safe_to_generate": true,
+          "search_queries": [
+            "rakennustyömaa nosturi",
+            "kerrostalo työmaa talvi",
+            "tower crane construction site",
+            "concrete frame scaffolding building"
+          ],
+          "subject": "Rakennustyömaa: rakentamisessa kasvuyritysten työllistämien määrä ei vähentynyt"
+        },
+        {
+          "depictable_scene": "A nurse in work clothes at work in a private health clinic in Finland, for example preparing equipment in a treatment room or talking with a patient at a reception desk, as a real licensed photograph.",
+          "must_avoid": [
+            "identifiable patients in sensitive situations",
+            "readable patient information"
+          ],
+          "must_show": [
+            "nurse in clinic treatment room"
+          ],
+          "rank": 3,
+          "safe_to_generate": false,
+          "search_queries": [
+            "hoitaja yksityinen lääkäriasema",
+            "terveyspalvelut työntekijä Suomi",
+            "nurse private clinic Finland",
+            "sosiaalipalvelut hoitotyö"
+          ],
+          "subject": "Kasvuyritysten työntekijät terveys- ja sosiaalipalveluissa"
+        }
+      ],
+      "version": "article-first-v1"
+    },
+    "credit": "Photo by Heye Jensen on Unsplash",
+    "depicted": null,
+    "generated": false,
+    "hotlink": true,
+    "license": "Unsplash License",
+    "license_url": "https://unsplash.com/license",
+    "pixel_review": {
+      "alt_fi": "Keltainen torninosturi kohoaa keskeneräisen betonirakennuksen ja sitä ympäröivien rakennustelineiden yläpuolella.",
+      "approved": true,
+      "article_text_sha256": "e17d29c8a74e0eb52b4719606ca7d60c3fa4f96c8abcd4c466e94aeca436bb32",
+      "concept_sha256": "7a8d6fc0957c3a39ac82ee66700b5fad7c7ed964e6c389e73a43db68cfd7e70b",
+      "description": "A yellow tower crane rises above an unfinished concrete building surrounded by metal scaffolding under a clear blue sky. No people are visible.",
+      "fit_score": 8,
+      "image_sha256": "d541f96d4e2afd4797f4cb76d7b18a8c358d8ad68baac2447e4a5aafc2dfea21",
+      "model": "codex-oauth:gpt-6.1-sol",
+      "must_show_visible": [
+        true,
+        true
+      ],
+      "no_people": true,
+      "reason": "The crane and scaffolded concrete building clearly depict construction, the sector explicitly identified in the article as an exception to declining growth-company employment. Both required elements are visible. The scene lacks the concept's snow and overcast winter conditions, and it does not establish that the site belongs to a growth company.",
+      "reviewed_at": "2026-12-17T09:19:10.589467+00:00",
+      "text_audit": {
+        "examples": [],
+        "readable_text_present": false
+      }
+    },
+    "pixels": {
+      "height": 1024,
+      "mode": "RGB",
+      "variance": 4833.0,
+      "width": 1536
+    },
+    "relevance_check": {
+      "accepted": true,
+      "evidence": "A yellow tower crane rises above an unfinished concrete building surrounded by metal scaffolding under a clear blue sky. No people are visible.",
+      "matched": [
+        "above",
+        "building",
+        "concrete",
+        "crane",
+        "metal",
+        "rises",
+        "scaffolding",
+        "tower",
+        "under",
+        "yellow"
+      ],
+      "method": "vision",
+      "reason": "Exact-pixel full-article score meets the 8/10 threshold"
+    },
+    "selection_evidence": {
+      "article_text_sha256": "e17d29c8a74e0eb52b4719606ca7d60c3fa4f96c8abcd4c466e94aeca436bb32",
+      "decision_sha256": "220fab300298622fc5af185589be223a12b15d78e0f38f5014bcf9823c2264a3",
+      "minimum_real_fit": 8,
+      "searches": [
+        {
+          "candidates": [],
+          "concept_rank": 1,
+          "outcome": "no_qualifying_candidate",
+          "provider": "pexels",
+          "queries": [
+            "Tilastokeskus toimitalo",
+            "Tilastokeskus rakennus Helsinki",
+            "Statistics Finland building"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 1,
+          "outcome": "no_qualifying_candidate",
+          "provider": "unsplash",
+          "queries": [
+            "Tilastokeskus toimitalo",
+            "Tilastokeskus rakennus Helsinki",
+            "Statistics Finland building"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 1,
+          "outcome": "no_qualifying_candidate",
+          "provider": "wikimedia",
+          "queries": [
+            "Tilastokeskus toimitalo",
+            "Tilastokeskus rakennus Helsinki",
+            "Statistics Finland building"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 1,
+          "outcome": "no_qualifying_candidate",
+          "provider": "google",
+          "queries": [
+            "Tilastokeskus toimitalo",
+            "Tilastokeskus rakennus Helsinki",
+            "Statistics Finland building"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 2,
+          "outcome": "no_qualifying_candidate",
+          "provider": "pexels",
+          "queries": [
+            "rakennustyömaa nosturi",
+            "kerrostalo työmaa talvi",
+            "tower crane construction site"
+          ]
+        },
+        {
+          "candidates": [
+            {
+              "approved": false,
+              "fit_score": 6,
+              "image_sha256": "9bf41a21a18da87f26f75c6e80b011cd88c340fd8c56fed881bc80c00d11f990",
+              "license": "Unsplash License",
+              "reason": "The construction site relates to the article's statement that employment in construction growth companies did not decline. Tower cranes are clear, but the dark building does not clearly show a concrete frame with scaffolding, so the selected concept is only partially depicted. One or more required concept elements are not visible.",
+              "source_url": "https://unsplash.com/photos/several-cranes-above-the-buildings-D46mXLsQRJw?utm_source=uutistenlukija&utm_medium=referral"
+            },
+            {
+              "approved": false,
+              "fit_score": 7,
+              "image_sha256": "2a91b65684e9c2924103924aff27e19d3055f433d0309073d01b543f406e04fe",
+              "license": "Unsplash License",
+              "reason": "The visible construction site matches the selected concept and illustrates the article's concrete finding that employment in construction growth companies did not decline. The pixels do not establish that these buildings belong to growth companies or are in Finland. Snow and foreground site containers are absent, but both required visible elements ",
+              "source_url": "https://unsplash.com/photos/yellow-crane-near-building-during-daytime-VoI2jd75M6Q?utm_source=uutistenlukija&utm_medium=referral"
+            },
+            {
+              "approved": true,
+              "fit_score": 8,
+              "image_sha256": "d541f96d4e2afd4797f4cb76d7b18a8c358d8ad68baac2447e4a5aafc2dfea21",
+              "license": "Unsplash License",
+              "reason": "The crane and scaffolded concrete building clearly depict construction, the sector explicitly identified in the article as an exception to declining growth-company employment. Both required elements are visible. The scene lacks the concept's snow and overcast winter conditions, and it does not establish that the site belongs to a growth company.",
+              "source_url": "https://unsplash.com/photos/yellow-building-crane-ER4u3Kr_npI?utm_source=uutistenlukija&utm_medium=referral"
+            }
+          ],
+          "concept_rank": 2,
+          "outcome": "accepted",
+          "provider": "unsplash",
+          "queries": [
+            "rakennustyömaa nosturi",
+            "kerrostalo työmaa talvi",
+            "tower crane construction site"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 3,
+          "outcome": "no_qualifying_candidate",
+          "provider": "pexels",
+          "queries": [
+            "hoitaja yksityinen lääkäriasema",
+            "terveyspalvelut työntekijä Suomi",
+            "nurse private clinic Finland"
+          ]
+        },
+        {
+          "candidates": [
+            {
+              "approved": false,
+              "fit_score": 5,
+              "image_sha256": "75de5c4c0ed12a69c9e7d879d68bf1ba3288b6e109777f2ed602751921fed63f",
+              "license": "Unsplash License",
+              "reason": "The medical equipment relates broadly to health services mentioned in the article, but the scene does not show a nurse or employees at work. It does not visibly establish a growth company or a private clinic, so the selected concept is absent. One or more required concept elements are not visible.",
+              "source_url": "https://unsplash.com/photos/a-hospital-room-with-a-bed-and-medical-equipment-RfanFy_lHp8?utm_source=uutistenlukija&utm_medium=referral"
+            }
+          ],
+          "concept_rank": 3,
+          "outcome": "no_qualifying_candidate",
+          "provider": "unsplash",
+          "queries": [
+            "hoitaja yksityinen lääkäriasema",
+            "terveyspalvelut työntekijä Suomi",
+            "nurse private clinic Finland"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 3,
+          "outcome": "no_qualifying_candidate",
+          "provider": "wikimedia",
+          "queries": [
+            "hoitaja yksityinen lääkäriasema",
+            "terveyspalvelut työntekijä Suomi",
+            "nurse private clinic Finland"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 3,
+          "outcome": "no_qualifying_candidate",
+          "provider": "google",
+          "queries": [
+            "hoitaja yksityinen lääkäriasema",
+            "terveyspalvelut työntekijä Suomi",
+            "nurse private clinic Finland"
+          ]
+        }
+      ],
+      "selected": {
+        "concept_rank": 2,
+        "fit_score": 8,
+        "image_sha256": "d541f96d4e2afd4797f4cb76d7b18a8c358d8ad68baac2447e4a5aafc2dfea21",
+        "kind": "real"
+      },
+      "version": "article-first-v1"
+    },
+    "source_url": "https://unsplash.com/photos/yellow-building-crane-ER4u3Kr_npI?utm_source=uutistenlukija&utm_medium=referral",
+    "stock_provenance": {
+      "download_tracking": {
+        "successful": true,
+        "url": "https://api.unsplash.com/photos/ER4u3Kr_npI/download?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw0fHx0b3dlciUyMGNyYW5lJTIwY29uc3RydWN0aW9uJTIwc2l0ZXxlbnwwfDB8fHwxNzk3NDk5MTE0fDA"
+      },
+      "image_url": "https://images.unsplash.com/photo-1569169513673-2cecbfc943a9?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw0fHx0b3dlciUyMGNyYW5lJTIwY29uc3RydWN0aW9uJTIwc2l0ZXxlbnwwfDB8fHwxNzk3NDk5MTE0fDA&w=1536&q=80&fm=jpg&fit=crop",
+      "photo_id": "ER4u3Kr_npI",
+      "photo_url": "https://unsplash.com/photos/yellow-building-crane-ER4u3Kr_npI?utm_source=uutistenlukija&utm_medium=referral",
+      "photographer": "Heye Jensen",
+      "photographer_url": "https://unsplash.com/@heyeje?utm_source=uutistenlukija&utm_medium=referral",
+      "provider": "unsplash",
+      "query": "tower crane construction site",
+      "retrieved_at": "2026-12-17T09:18:58Z"
+    },
+    "stock_provenance_sha256": "e3dfbf1afae3b1c6b37eaec9b852f1f770d83847012bd57af12ff32af98a8e08",
+    "url": "https://images.unsplash.com/photo-1569169513673-2cecbfc943a9?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw0fHx0b3dlciUyMGNyYW5lJTIwY29uc3RydWN0aW9uJTIwc2l0ZXxlbnwwfDB8fHwxNzk3NDk5MTE0fDA&w=1536&q=80&fm=jpg&fit=crop"
+  },
+  "new_article_files": [
+    "uutiset/kasvuyritysten-maara-vaheni-19-prosentilla-vuonna-2025-f29d9a89ab40/index.html"
+  ],
   "files": {
     "0bce47347326f83e8507a46c6b0c3bdb.txt": "f1a2b584ad8690f8447736e1c18c93360e63182fd2e6fe49ec7359a97c9b40c5",
     "404.html": "a25dfc18c016c28b4839a8016d04070f9d872ea0efcfb59becc47c44833e1e58",
-    "_redirects": "0bf82e6dae28d0f3c857f6fed83242e6ff6d6b5533546e2c8caedb297f8f8775",
+    "_redirects": "8eccdf9f93c45572366a8c9016990f2ea5d3388226218bbb7e14ef20e9836aad",
     "ai-kuvat/index.html": "2844cc55119ccef09d07efaa967ed8cd28baceda63509e7a636ef5055dd170a8",
-    "assets/search-index.json": "2f4579281616665250923d8093bbc2139fb65a0d8e4339dc4b3518929a4a8636",
+    "assets/search-index.json": "4a457a91e2b52a3f434b35d3cab81eb390cb023bbbcfb841be3297743bc64320",
     "categories/kotimaa/index.html": "c0192ad8be3b86279012ee546d2cfcb0fb5c0698d24ca92a9558bf713ab709fe",
     "categories/kotimaa/rss.xml": "bb40e9ddc9c62dbaf438045a4e319ecab7e3677f1e6035730e561b60321771d9",
     "categories/kotimaa/sivu/10/index.html": "e2a0bf59b1ba359657d98d996221ff3255877c1883ae8227c852c1518ee85ca2",
@@ -57,14 +356,14 @@
     "categories/kulttuuri/sivu/2/index.html": "ac27fd9b1b2e6e51fff3e1ed8cf6f78d2c32f6b19a07c04a79dfb689308335e3",
     "categories/kulttuuri/sivu/3/index.html": "95f946df4b73a7a79d81f06c03b51fb7cf9275d7bd21ae746f6dddf5caa59ed8",
     "categories/kulttuuri/sivu/4/index.html": "fe0678274734e1c8c4935856cbb35465b09399d29998dda980d647458364d7e6",
-    "categories/talous/index.html": "cfeca7a65de99016718a9517ed0614c8e745a7086ef47b82f73cd623b888fe69",
-    "categories/talous/rss.xml": "cf9d39a87b9ddd3b8c2ea46562f3b073356b4bf6affb21834d73fc45bb69bb3d",
-    "categories/talous/sivu/2/index.html": "2f81df442db4e48a9832a9cec578f8a76ed2842d93762b38c4d0d1cce92f9f77",
-    "categories/talous/sivu/3/index.html": "2638b762d6964a2d2f6530740286f7dc0a5c62584325b37ccb9bce556d7fa5a0",
-    "categories/talous/sivu/4/index.html": "ccea34798d229c626af0ad3d31a9d5af63fccdc2ba90293bc136ed3ba1c75328",
-    "categories/talous/sivu/5/index.html": "5f0030da50d0e3f49c6b5da8efd3b0b1e15b50e06cfe8614b4ffbeab0fb228f5",
-    "categories/talous/sivu/6/index.html": "c8181853183fde6bdad4b7335ab8d41644d3291390869ffd82621c62ac52c400",
-    "categories/talous/sivu/7/index.html": "a707a3dded228b7d08856ea6b7410be130773aca792e041779c3e303ae5a1483",
+    "categories/talous/index.html": "6bfc691030ad3a3113918c510a5c95adc7d85b26d1483d7b758a9c02802f1e2f",
+    "categories/talous/rss.xml": "9a319afd259c8198f4bf16347e23d73db28d5c432a1c3999937cb01b10e3d4b3",
+    "categories/talous/sivu/2/index.html": "4c83ef1a6c18765236a37b2877eb5c01b793ec23f8c95176af67b49a467b632e",
+    "categories/talous/sivu/3/index.html": "5091ff467c74a567dd8f54caa31c1ab684bf9ec8ace93d4a8cf52b08d1e6a1f2",
+    "categories/talous/sivu/4/index.html": "ef11447f6628b98c65c262fa720bfe2f6055db9226ae555013614d94af5db16c",
+    "categories/talous/sivu/5/index.html": "e4db2d04664daf29db9d58d249c1e933efaf2bafbaa75d0fce4a012774347213",
+    "categories/talous/sivu/6/index.html": "32c828711c4dc9db28a72ab663471822850016a498a240f23eb928dd8e31e6f4",
+    "categories/talous/sivu/7/index.html": "24c8bbaee52adf497a85413d76371710427fa2eedf45efa7e67be2c36d5b49bb",
     "categories/teknologia/index.html": "dbe3391f19a309b84ebdc9826282873776ae3d2baa6b595caa358ce7f025ab21",
     "categories/tiede/index.html": "88197a152d03809b026f959755018d9645b12737537e8d04c9116eb2dbb239db",
     "categories/tiede/rss.xml": "cc465d4da70314ef8640d307d02c47a6977d709aa3339bda1dbd7cde866928b3",
@@ -78,7 +377,7 @@
     "data/junavahti-history.json": "9055e00ac0ca3b19c9a771f176fd4997cacb2f9f0cde165662702bb6816eaec1",
     "favicon.ico": "a3e9191f39ad1a254e6e26137eb27fc6d897c45aab4d70c57aa3bfd30848be9f",
     "haku/index.html": "bfe16e6de50e644883d7f9a7c6f4e48e286275f0fab1736534bfaad76bdedb39",
-    "index.html": "ed4257e0ce6c0aff3cbe079fed9a13aa39d4fa82f49512f79cbf76a973fce489",
+    "index.html": "14f5166c0d785e65a97ce025795d852cf74598f238fa7a348d28fecff15f81a8",
     "junavahti/index.html": "592f77182728c6a3a4d0906f556601c31013f69b871ba8c97ee2631fd1176fc8",
     "junavahti/junavahti.csv": "187810d480e16d0f347251bf28ffc7e6958ef934b8a9b702bdaee569fa3a2a46",
     "kalenteri/kelan-maksupaivat-2027.ics": "ea4e6acb4040285ce04493c2833ed43a9588db665cc284ecdae2989eb8eeee02",
@@ -1621,7 +1920,7 @@
     "mvp-assets/ffd38ad3ccfa538d38b43baba1f42c1d9d00c6a1f9c4b027ab925a61d5f80974.jpg": "ffd38ad3ccfa538d38b43baba1f42c1d9d00c6a1f9c4b027ab925a61d5f80974",
     "mvp-assets/ffe1ad8b8cdf278f466f2f1d643cd6aea5028a774b62856acac2220d502d66da.jpg": "ffe1ad8b8cdf278f466f2f1d643cd6aea5028a774b62856acac2220d502d66da",
     "mvp-assets/fff5bba226ac75008c92d270c58cb9a1aa786cb9706b34fcea217b81add872c3.jpg": "fff5bba226ac75008c92d270c58cb9a1aa786cb9706b34fcea217b81add872c3",
-    "mvp-assets/header-data.json": "7727905e991d8cf9eae9106cfe2a99ca9d8abd38c170313f5a0da1829d2fc764",
+    "mvp-assets/header-data.json": "133c57ce0c35bba8dc5411259ba6b5b59d44a050f71e4c7d891ea46dc75e5cb8",
     "mvp-assets/header.js": "cc868695f8df082f46d450661e1703788e12c3d77f992dd2011100b097d7f360",
     "mvp-assets/images/apple-touch-icon.png": "5fadb5f25ffc7825df52d47d65a79cba7e0d04f057a29c7e4d03262900aac2f7",
     "mvp-assets/images/categories/kotimaa.jpg": "b6c59392b7191645fe4686781c8ba119a308afba16fbae0980d9c49e5d02c623",
@@ -1653,9 +1952,8 @@
     "mvp-assets/responsive/0c6ce8797cc3db3106263ec48bfb2bdcf6ed5583da0973c47ea05e533ad426ae-320-8ba5626ef218f955edfd61dc811694a773f218016b57aee1af0557c703918037.jpg": "8ba5626ef218f955edfd61dc811694a773f218016b57aee1af0557c703918037",
     "mvp-assets/responsive/0cf0db2a614e545fda918b6f3c047cd3fc44c9bcbe89a10be850aca58361abcc-160-0a4a517d5cfc47213fdb45f92565ed249f82b791d0d4463fb2a6468eddeb0420.jpg": "0a4a517d5cfc47213fdb45f92565ed249f82b791d0d4463fb2a6468eddeb0420",
     "mvp-assets/responsive/0cf0db2a614e545fda918b6f3c047cd3fc44c9bcbe89a10be850aca58361abcc-320-bf18f06f939218a1b157c5bb879ea894938fb1671a753c80eff0e9f39f29428e.jpg": "bf18f06f939218a1b157c5bb879ea894938fb1671a753c80eff0e9f39f29428e",
-    "mvp-assets/responsive/1fe9b59bf954c2e4ea8b4d77ac33096f21fa8940245981bf7dfdc1e2413d7bfd-1280-bb9991a241375993871194a40dd1e1806ee8b25bed81e5017f8002516b2e6a9b.jpg": "bb9991a241375993871194a40dd1e1806ee8b25bed81e5017f8002516b2e6a9b",
-    "mvp-assets/responsive/1fe9b59bf954c2e4ea8b4d77ac33096f21fa8940245981bf7dfdc1e2413d7bfd-640-82d2e5cc5492b1794c7911808ca8b72dfdcb1fa167e9c7ae2b8a3e81e21f00d8.jpg": "82d2e5cc5492b1794c7911808ca8b72dfdcb1fa167e9c7ae2b8a3e81e21f00d8",
-    "mvp-assets/responsive/1fe9b59bf954c2e4ea8b4d77ac33096f21fa8940245981bf7dfdc1e2413d7bfd-800-0333cb8ad83250a2306916322716edb83cf9540884a25404e1cc696d89349c37.jpg": "0333cb8ad83250a2306916322716edb83cf9540884a25404e1cc696d89349c37",
+    "mvp-assets/responsive/1fe9b59bf954c2e4ea8b4d77ac33096f21fa8940245981bf7dfdc1e2413d7bfd-160-c036a9b048667b8def3d6e413286cfa4a902cc9888999b463f43578721bbf48c.jpg": "c036a9b048667b8def3d6e413286cfa4a902cc9888999b463f43578721bbf48c",
+    "mvp-assets/responsive/1fe9b59bf954c2e4ea8b4d77ac33096f21fa8940245981bf7dfdc1e2413d7bfd-320-cddb1f5f420266c109b630ea4afc3857a1d7ba7690c1c22af224d3cd48588b4e.jpg": "cddb1f5f420266c109b630ea4afc3857a1d7ba7690c1c22af224d3cd48588b4e",
     "mvp-assets/responsive/4b3d91d17deda660173c2102c8bb3c2cce4cc3721fe44eaacca90b0dd249d9d3-160-a9890f4c4977651625d502beef280a909d3bfdb869254d3884063e0840011622.jpg": "a9890f4c4977651625d502beef280a909d3bfdb869254d3884063e0840011622",
     "mvp-assets/responsive/4b3d91d17deda660173c2102c8bb3c2cce4cc3721fe44eaacca90b0dd249d9d3-320-a04dc268b575bd384890e64235347c646a3890d614a29e852fa5d6eb6e9a0713.jpg": "a04dc268b575bd384890e64235347c646a3890d614a29e852fa5d6eb6e9a0713",
     "mvp-assets/responsive/4d93533d1a6a963393a86904bcd1e7f6e9b6bd3f6c580878d0ae4a4530b8253b-160-540be3f7c46db3a72a022b4382e298bf388b0c6ea53bae9b9343e348385dbfc4.jpg": "540be3f7c46db3a72a022b4382e298bf388b0c6ea53bae9b9343e348385dbfc4",
@@ -1680,8 +1978,6 @@
     "mvp-assets/responsive/c0db81565c4f819439c77d65581fc1466d45eb33b8ddbf41d64787ac9322dbca-320-4c513c088062badfa13760a1e05de578a92a5b8f653ff25f19e17d5a4e62f704.jpg": "4c513c088062badfa13760a1e05de578a92a5b8f653ff25f19e17d5a4e62f704",
     "mvp-assets/responsive/cdca3ca9c2d3a03df3a931383001253e75878bc87e73b15be05cbdc818948a73-160-c562a43950f3dfd3b15794acac5f9a1fe88b0d69676445ca2f6e018e86d5d243.jpg": "c562a43950f3dfd3b15794acac5f9a1fe88b0d69676445ca2f6e018e86d5d243",
     "mvp-assets/responsive/cdca3ca9c2d3a03df3a931383001253e75878bc87e73b15be05cbdc818948a73-320-555d70303b3288f372c54cac2f1034c2c755a8759831de9271b53199c7fe2f3d.jpg": "555d70303b3288f372c54cac2f1034c2c755a8759831de9271b53199c7fe2f3d",
-    "mvp-assets/responsive/deb8d2eb5390911d728f92a72b5cf38f9971f39206241d7574f405bfbfc672d7-160-f2e935de1e272d616cf40eff28a8ccc980963d59ba89b31b40c6748329e89f99.jpg": "f2e935de1e272d616cf40eff28a8ccc980963d59ba89b31b40c6748329e89f99",
-    "mvp-assets/responsive/deb8d2eb5390911d728f92a72b5cf38f9971f39206241d7574f405bfbfc672d7-320-8d91f254d9e44ced6eff4fbb16a77c2b7908b0ebdf8813fc2beccce0660ea996.jpg": "8d91f254d9e44ced6eff4fbb16a77c2b7908b0ebdf8813fc2beccce0660ea996",
     "mvp-assets/responsive/e66c075aee66ea7248c6dbf8ba9c2b93ab5461b83e158233278473c9763cc5e0-160-35986ee892dec1885915b6270d4778e91147b383d209c1bd6254150c9aa61116.jpg": "35986ee892dec1885915b6270d4778e91147b383d209c1bd6254150c9aa61116",
     "mvp-assets/responsive/e66c075aee66ea7248c6dbf8ba9c2b93ab5461b83e158233278473c9763cc5e0-320-4b68895251decd45b21498554babc851dfb89befe73fa8269560c4062f3b5f80.jpg": "4b68895251decd45b21498554babc851dfb89befe73fa8269560c4062f3b5f80",
     "mvp-assets/responsive/f2a26a87fa061708fc60d424d26b3e8b58386158d89ce126394e24e7984102e4-160-30080caa272926950b87b0f7d31e5930a85bc7fb7fd24dc17426bce744371330.jpg": "30080caa272926950b87b0f7d31e5930a85bc7fb7fd24dc17426bce744371330",
@@ -1715,7 +2011,7 @@
     "oppaat/kunnallisvero-2027/kunnallisvero-2027.csv": "a989f10dc4acb870c8ac4e3984dbfcaa32015f13f7dad8b66be8734cb0a78485",
     "oppaat/laskettelukausi-2026-2027/index.html": "420e36b4ede00dcb9099027aaeea6308fac6a2ad926bcfb9a6298bca3beec548",
     "oppaat/liputuspaivat-2026/index.html": "245de47f0703c6129c89ee4e3d2f106d6fd407db68f509d23d19fc6d6efb9b09",
-    "oppaat/lucian-paiva-2026/index.html": "69c2731ca2d5c2187ca1d0a3bdc4ef2ac9f00b0590e869fca001042054e8e9b1",
+    "oppaat/lucian-paiva-2026/index.html": "87a131651e09970467f50460a4fdf3daa174ad56a6281f1f4e5b35013fdbb769",
     "oppaat/paasiainen-2027/index.html": "04bdbc93017cbb54f2bb884f628663d6ca59c30666f17266076dd2ea27a5e60d",
     "oppaat/palovaroittimen-tarkistus/index.html": "b58c6a9066d3b3f05b9e5322a1a4c376782c484d56d59396544f83f8ac4e0b54",
     "oppaat/pikkujoulut-2026/index.html": "8d3fa44a5935e4734bf8b8fec01b120c4162d2a50a8dcebd9d3103a530876d50",
@@ -1729,59 +2025,59 @@
     "oppaat/valityspalkkiot-2026/index.html": "a4bd0a9fd8c646ad309f00b96eb267a9b43e6def2e535831c408c02d4417dbc9",
     "oppaat/veronpalautus-2026/index.html": "2db49edbf85dc74adad7523f7f0c496a108fd0b7011bf6b60b62098508fe05d8",
     "robots.txt": "6dc23d5568c5bc8604aa1f40cc531e4ba269d6434cad28e660c4d327f2527a13",
-    "rss.xml": "4cb1d091554539ce53a55dcfecea23d257451254a9e562201ed5c0753b3220bc",
-    "sitemap.xml": "c5e3a691802e33cb4072d25f5854f444f6d562851eebb87a913a26e326c49d5c",
+    "rss.xml": "12f1d48235f4956ef4aa47ee21933eb74e506e8f7c7c998554de005a8bc5b9eb",
+    "sitemap.xml": "3e01b5577fa6c382aae0891aac968e74aafedf0340df87034f7dcd71ed37bfac",
     "syysloma-2026/index.html": "79841cd6e60d3563cf4b190f3d3bf59cf4f33bd7213ad568c36da298dc5b3c15",
     "talous/menetelma/index.html": "b55d3af271ca7df188457ae75f7b9ae74ea20dc6e93411521a598dc217319821",
-    "tanaan/index.html": "7a5d3c3f80c13ab62c37920395e8cd250f93092d9c88977c116aaace947274a4",
+    "tanaan/index.html": "477750bdae804aa8b57f1701a188f4e7446eef37811dc8cb3270c122720fc914",
     "tietoja/index.html": "2093c4928a86493d3ac15741e7ceff8809781b4b71b2fb5bbd6284cbcf20a8aa",
     "tietosuoja/index.html": "f80f51f814ac9c5feaf6c8954e6fb40940f401bb716e9a4de8613768208f284f",
-    "tuoreimmat/index.html": "ec1274823771d3b41ac2110dfe2f34813e9c1a22be6cb9e7a0e6f06d7366e300",
-    "tuoreimmat/sivu/10/index.html": "d10fc882c9f988b1c26498c0a74e2dd5f19851e92ee6642a1870492cec74f1ce",
-    "tuoreimmat/sivu/11/index.html": "57255bd94bb93b00dbe02c8603135e239b6d9dec0a4f1eb295cfeb0172168f8a",
-    "tuoreimmat/sivu/12/index.html": "dc5ffac79b8cae18065dd1fe35093e8b9ea7d97b7fe976087fe057f56003375a",
-    "tuoreimmat/sivu/13/index.html": "6a3b19b114ec80fa2f641a5557fd2704047079f64f564f9946d92155966bffdf",
-    "tuoreimmat/sivu/14/index.html": "707226fe7d1623d7026984d610978344cc8ebf046a2194e07be003754bd2b891",
-    "tuoreimmat/sivu/15/index.html": "a8e4ec23b22491c86f29352469411d66a814e739371e14ab0d59d67e07532535",
-    "tuoreimmat/sivu/16/index.html": "3bf0e95e9bc4aa8a387905fb60bb30cf61eea0434c2d23f2b8b72e23e9825d9c",
-    "tuoreimmat/sivu/17/index.html": "ec307bc710a696825648151eedf8e322fb8afc089fafd056cab4efbb6de19ae6",
-    "tuoreimmat/sivu/18/index.html": "990d1d188013f486b6668e7ee4243c8c1a217c5adf156c4164f769b2459d7d29",
-    "tuoreimmat/sivu/19/index.html": "b7f66e158ab841558c57e1d9d36c1e5016ca540dfbc958f24fc876ba6476a73a",
-    "tuoreimmat/sivu/2/index.html": "1b51f3bd040adf6213e53ff37328f22699cb60f9eb34c16accde9a45a6b0f01e",
-    "tuoreimmat/sivu/20/index.html": "e902a6b6ca61b4029ad09ac641263cdc81288b352d3e242efac6bf0a2ddbd58e",
-    "tuoreimmat/sivu/21/index.html": "3d13c78ab1962b9aa7ac29752f99cca96188053ae1d08d93410a54c42f422f5c",
-    "tuoreimmat/sivu/22/index.html": "5c6285344eceeaac684b9ba226d3efcea332fac2ad2aadbb8e146c82991c424d",
-    "tuoreimmat/sivu/23/index.html": "1bf4c6456daa924e9f97b77e03cd123e925630f36ef6b4c6966d6b42a09db520",
-    "tuoreimmat/sivu/24/index.html": "e9f02a741fba8645ae9c1ca722f1e64f3f064e6029fdb9871911648cb16012fc",
-    "tuoreimmat/sivu/25/index.html": "d2ba5d1e5e31ff58d632c9051da0083e7474f20ed3a3d9f4ab2208dee8fe20ba",
-    "tuoreimmat/sivu/26/index.html": "89dec5b54cf5d3a272ddd85605a58591fcf0de7c3b3290771156bb13612d4dcd",
-    "tuoreimmat/sivu/27/index.html": "5b8d435632e019c057014336ffc53fba5f8fb9d2d7012a12d55f2e6e758b7ee5",
-    "tuoreimmat/sivu/28/index.html": "3f5a78babe6aa3b7ef78a515476b59dece1ff094598734bef75351123fd88813",
-    "tuoreimmat/sivu/29/index.html": "3c4750576e601cbd646b2556c2355066ab2e432a4c63c656397c6ca9eb0d017b",
-    "tuoreimmat/sivu/3/index.html": "8b794d0d3db071e7fb04c79dc35c5817815ebcb607f71b82084c454e51b8de9a",
-    "tuoreimmat/sivu/30/index.html": "cb528191971c8de83cafc4d4ceafcc506c07c0b1e24b5fec96d850af175f1de2",
-    "tuoreimmat/sivu/31/index.html": "ce51f1e49b526d05538f8e00a7d464ccdc019af565092ed28f27dc59af6d23ab",
-    "tuoreimmat/sivu/32/index.html": "ad6616c89cc09296b7eb6c2e4a7d3e890bcc8896749234e5136128da03f4aa07",
-    "tuoreimmat/sivu/33/index.html": "38c89262873d6da835b70e91ca09f112be15e77ef967eb436fa10458750e53f8",
-    "tuoreimmat/sivu/34/index.html": "fecd57537645ef5a7135e8e3d7c5a5ce24ea5e5ce37d271ff5dd1bbbf9e7648b",
-    "tuoreimmat/sivu/35/index.html": "278e5441c96f87fc3ed2fc498ef7788457704cb2a109e75340b23e9f78028a86",
-    "tuoreimmat/sivu/36/index.html": "2169b5c431cb8314c1ae3be346293699d8a263e6c4ed5392835fb986cf91e217",
-    "tuoreimmat/sivu/37/index.html": "2fee0488b5e30b95b3bbded5a5f6ad557d7a8c7dfe746d6c40605674afd08990",
-    "tuoreimmat/sivu/38/index.html": "3d13d1c7c25c8a59cc6f160920fa2d82afd4c5d2d4954e20f5b976c220b12e54",
-    "tuoreimmat/sivu/39/index.html": "d074c4275dca738549fc690ea68765639a4662d9aad6122b35df743a58cd565c",
-    "tuoreimmat/sivu/4/index.html": "05fcbf1f5053a5e8d65686f19ef13a77bf1e4278354c4c0d53d91c5630d2e9e1",
-    "tuoreimmat/sivu/40/index.html": "302a50bb0e7a5fe6f708e9db275298b57edc5b776e9804457938e9796adf4a1a",
-    "tuoreimmat/sivu/41/index.html": "74003d170c93ff2158ea56ac52e969ab2f62c7e2625aaf4b564352adf965c849",
-    "tuoreimmat/sivu/42/index.html": "b12011086925793ca765e6dbf7becc4f142e51af5d2cc5879fd3220124e20b4d",
-    "tuoreimmat/sivu/43/index.html": "6cd3df54f620624e907a4eb5f23ee16a1f4482a0ea18b1da2feed856c2c594de",
-    "tuoreimmat/sivu/44/index.html": "c4f22a5d319a68f77228741aa228c4ff34564750589334aaa5d4dd9d4ac1c3d3",
-    "tuoreimmat/sivu/45/index.html": "093b08f8b9c09e391cff7ff583bf75147b9abca4085958030218c1ad96730b4f",
-    "tuoreimmat/sivu/46/index.html": "ae81afc65a6bbeac57d9b13d13e630152776455aa15f133deea3e63c0705e7f1",
-    "tuoreimmat/sivu/5/index.html": "42b68e974a561be274f52d6f44de17af8538883ddb3eaab5aec70e019f1d7240",
-    "tuoreimmat/sivu/6/index.html": "5d58feeca003f3a9b0b9cf20202ffa4febd3ec9c7174e705990904759718adb1",
-    "tuoreimmat/sivu/7/index.html": "6deb6626048937408ce0359e8abb2e12b8b7c35514800b27e59bfe3362aade26",
-    "tuoreimmat/sivu/8/index.html": "ae4d91d2bad6e5acce99c34f093d9fd9a87822fd6d1a5840be6a5bdb305e25a7",
-    "tuoreimmat/sivu/9/index.html": "a43563ea693f1c1a591f91263c358ce1619387d82d4d17796fd5d0c62d2d7f2c",
+    "tuoreimmat/index.html": "1a360def831609d1e5109e4cebf4986cc5e83e9d213a7a4e1579e2127dbb86ee",
+    "tuoreimmat/sivu/10/index.html": "e6a60097df614757bc0ee7cccc0e4f46a30682831ce1e75afaf0e14bd457109d",
+    "tuoreimmat/sivu/11/index.html": "97e2bf80d5e385c1f179c5aa2fffc5e9c22aab8a44974c1e8d7307889fd7cd17",
+    "tuoreimmat/sivu/12/index.html": "07988a90e5e6729ba25da75c09fc9c7a1077d6a49c7aab33dff894f4894faf0c",
+    "tuoreimmat/sivu/13/index.html": "356889dc99ab087300e4a0972f25c24122f483a7632e5c8de717fb37283f6a00",
+    "tuoreimmat/sivu/14/index.html": "6860fec7108960d6ecab8b3f4b990f9a1722400e39d4407f96bf735eb4399361",
+    "tuoreimmat/sivu/15/index.html": "982385533f3707c6c0271e8b7b098884317d10ad5841338293ce447a8b85e15a",
+    "tuoreimmat/sivu/16/index.html": "ebb136c49ec7b88e3b87a56b8f66c9a76eff4e4aaffc92601b1dd023e64fe5d3",
+    "tuoreimmat/sivu/17/index.html": "6d248d98b03a33004b1ac07bf34cd0b750b8b280b7220f4e517116b89dd66395",
+    "tuoreimmat/sivu/18/index.html": "5264ef43689c84b897501a501c3de58d41762558f738ad65cf1ee01cbed58cb2",
+    "tuoreimmat/sivu/19/index.html": "a83d5ed13154fe8c680ed58b449b64602b577e0c1bca15ca440381527b363740",
+    "tuoreimmat/sivu/2/index.html": "176dd32c5cae249fae986f56f214dcd34f72f1f31ac1b60ad8e59c0b215c4ad2",
+    "tuoreimmat/sivu/20/index.html": "4eb689ba8668c814d025aa39ecdf88f355a0ffacd8db8f54a698041400ebffe6",
+    "tuoreimmat/sivu/21/index.html": "84c5ba39f1a4c6d4bf3c8351954c6e3c4118aee405c475392541d75076b45cb7",
+    "tuoreimmat/sivu/22/index.html": "44bd9395c56dd37916c0e9d41f485939d6e347af1c2cdbe052c50cceb5fa2885",
+    "tuoreimmat/sivu/23/index.html": "816f5ddb24c46192f475ebfc4c45fbfe2cf92aca8e7d4ee7c8838978cbe059b8",
+    "tuoreimmat/sivu/24/index.html": "4598e7c9a0c425dfcb82bd0f97adc2fdd3887cd4ef2a5e3736c74d6ff513f413",
+    "tuoreimmat/sivu/25/index.html": "11f701b6d10ee36290694b8db2b22b16a224e5ac42439306e6e7c51d4c0337f2",
+    "tuoreimmat/sivu/26/index.html": "d61e510f0dffe14a791906d802afb19adcf3ebd974d37e28bf4624990e8ee786",
+    "tuoreimmat/sivu/27/index.html": "d5590acac616425d02b1bdb0db38433de94e19fbe6817ae58b3276e768e5b9e5",
+    "tuoreimmat/sivu/28/index.html": "7949f7f037323a989f1ef13f4b0db2d3b5be77f3915dc5e2077a8d550387ea55",
+    "tuoreimmat/sivu/29/index.html": "81635b76bff35f85c034392638b2c7667f42ca5b1b5fe0529e710e9091cb372c",
+    "tuoreimmat/sivu/3/index.html": "04358c0630ce124640f7bbc21540a4ec53f09d741130e2a9b26ce68a4fd8bc39",
+    "tuoreimmat/sivu/30/index.html": "6c7eba78e898afd54fba1df8ad2f752fd8b289d333c89dcded5d9ae22227f044",
+    "tuoreimmat/sivu/31/index.html": "0096bfd391fc134abb40d08e1a982ccbf9767e7cecf5e08c35f302ff727d886b",
+    "tuoreimmat/sivu/32/index.html": "2c66e1c1282e91b30fb5df3bf0917885390fecd451ed439cc999a8d2f6443e9c",
+    "tuoreimmat/sivu/33/index.html": "1ac5da3ec04d139571c8be5a77be0aa9c5fce0d3449068453b134f9335aa1839",
+    "tuoreimmat/sivu/34/index.html": "11544b630a28ac7d1d3fdafd39f6bffc8db444a24c6b4c2eae402d38bb2aff9c",
+    "tuoreimmat/sivu/35/index.html": "f61a8869b9f07a043bfbc78ddc81ade1368b7391c42676b9195494b14f65d077",
+    "tuoreimmat/sivu/36/index.html": "801d23c0cc2c6d11830b5e301e43304298cb0476765e997e98ca2ca95e1978ec",
+    "tuoreimmat/sivu/37/index.html": "521dbf8b5a055b3bc26076a73cebb51a24a2f243aa94202f862c8ae517fab6da",
+    "tuoreimmat/sivu/38/index.html": "1440da23a343c40ff4272029195ca3fa5c3aade55165e2a7280f8c9e4f6c4896",
+    "tuoreimmat/sivu/39/index.html": "6f41e425df5901183c94a0bf42ad5b225abc0f837f4ce1cbc9603b38674c2a10",
+    "tuoreimmat/sivu/4/index.html": "ce66d7cca503f5f049ff4fe5e29979e7939d3e7ce9089c337acca607cb803b79",
+    "tuoreimmat/sivu/40/index.html": "76e466b6655502ae5c21475dc37dd84cd9e535f4c1d448d94006d99586bbcb61",
+    "tuoreimmat/sivu/41/index.html": "fdfcd04422b959d8def3e350c2543d94a9d2c17ef916d7d4c18bf7a8bb10c3d5",
+    "tuoreimmat/sivu/42/index.html": "307d36205f34fbfca3679ce89d28999c7821d4d2c157030b9afd4c12c6ae1657",
+    "tuoreimmat/sivu/43/index.html": "2e10361848cdbac940296c6537f9ab314a46396e3e5ff1ef47796eec2ac989e9",
+    "tuoreimmat/sivu/44/index.html": "a50f3d27616182114f51b71f9a06869e346edd93a4b68b0f6a49cbe9b8db4ce3",
+    "tuoreimmat/sivu/45/index.html": "c5c809f1dffe4b8486e5f5e1aaf035e0c814020c510e59c398e024b73df8cb97",
+    "tuoreimmat/sivu/46/index.html": "285055b116df3434df4e164847bd0900eebbc16cfc5c94d6d3afaddfde514688",
+    "tuoreimmat/sivu/5/index.html": "dc69f7a0947c39deafc98c8193a56e293e2a4222527ca86e7c985223801acf6a",
+    "tuoreimmat/sivu/6/index.html": "eb8c2f04822e388e58e714f068584ef14dcc1bebd6b198acd696c06f38f30ea9",
+    "tuoreimmat/sivu/7/index.html": "1c4e16e57c5e22a82cffdd25c730c93b80b46723122b42b19d0428165fe32df8",
+    "tuoreimmat/sivu/8/index.html": "284274aab85c1a33020337bb8fe0faa808f01d0220b601373ccc94ff92ef375c",
+    "tuoreimmat/sivu/9/index.html": "539d1cdf7175d1b7b1d18b66db3182d5a68f0d54d3b2b7971a33c952416e5bc1",
     "uutiset/17f3a9e55a5d4d88935f20a8572a23b2522e0894cb422211d2e7f4022b290d36/index.html": "f8bba59d140818710fd0b40e5ea2acd3f6d2506cbd877d3547afff9fc7ca7049",
     "uutiset/23759dbb8476ae59710577bdfd0d4cba3960e107147aed62bf13cbb38659c5c1/index.html": "4e8b636f577e02f15669e12445b1ab4b6ea95f13bc60ac86179b39f96ce0dc64",
     "uutiset/38c33234e1a7981b6f66bfd1545876e5e55061ef2fe11e6664dfa123c3800986/index.html": "1b3db1560585175d085bebc71afb133498c294c57a408510c54ed527f8695b68",
@@ -2201,6 +2497,7 @@
     "uutiset/karajaoikeus-vangitsi-sarjanapistelijan-helsingissa-a471a48437d5/index.html": "569d6edd4e1a60a5e49a4c9dce55134b46ec0ab8d5a1895d041f197a98c19acb",
     "uutiset/karamzininrannan-uudistus-toolonlahdella-etenee-kivityot-55e6e217d134/index.html": "f8a498b3d3d2a553d7ca88c0dfa765115b5f704604b96770ffa216324cb4bad2",
     "uutiset/karjalan-lennoston-harjoitus-voi-sulkea-teita-lokakuussa-9f5082949d65/index.html": "ab1e0b522c4f1a8b9c811c16f625f343c4b0ec768a1acbf9a7707c06158d6922",
+    "uutiset/kasvuyritysten-maara-vaheni-19-prosentilla-vuonna-2025-f29d9a89ab40/index.html": "c8bc7718ba3999269c7b81474e49777187688dd19ea3beb3986f03b22bdc4f71",
     "uutiset/kaupan-liikevaihto-kasvoi-7-9-prosenttia-lokakuussa-effbb3c8c4e4/index.html": "f1faf2abef205cb84d2517913fd2e9e898102319b32a3d80897610dc8cbabb98",
     "uutiset/kaupan-liikevaihto-kasvoi-elokuussa-7-9-prosenttia-0172ab418392/index.html": "85e144f3e645ff59327d390fff037a9c4f6e158129894a98212112f6831b1a75",
     "uutiset/kaupan-liikevaihto-nousi-syyskuussa-8-9-prosenttia-b55157b138e7/index.html": "60e02e5d0813dc4c7031d9fdb7c551e463a467742d47265ab89e5f960001f11b",
@@ -3184,110 +3481,101 @@
     "uutiset/zelenskyin-vierailu-katkaisee-liikennetta-helsingissa-6d2e6fa949b4/index.html": "d578b1e792a9578228c7aa6ad0b5de99f33992a3c96685d2f3ecc4d94155c277",
     "uutiset/zelenskyin-vierailu-paattyi-liikenne-palautuu-normaaliksi-6fab564c2db2/index.html": "a5bd10c6f24048fbece9d758644e5f389de7faab0555e973508a75ffda41c127"
   },
-  "schema_version": 4,
-  "release_kind": "site_refresh",
-  "anchor_job_id": "f27eacc2ad45a76258bee2b1b799c425aa13703e4dd10756b821e22f42518c78",
-  "anchor_article_file": "uutiset/tie-3-lla-onnettomuus-hameenkyrossa-ajokaista-suljettu-f27eacc2ad45/index.html",
-  "style_sha256": "22ee1c645ce270353aac507ce7f130b3d26377049cb58fb230204a74131637c5",
+  "schema_version": 2,
   "packet": {
     "fixture": false,
     "image": {
-      "alt": "AI-generoitu kuva: Oranssit liikennekartiot ja keltaiset varoitusvalot reunustavat ajokaistaa märällä tiellä hämärässä talvimaisemassa.",
-      "attempts": 1,
-      "caption": "AI-generoitu kuva. Ei valokuva tapahtumasta.",
+      "alt": "Kuvituskuva: Keltainen torninosturi kohoaa keskeneräisen betonirakennuksen ja sitä ympäröivien rakennustelineiden yläpuolella.",
+      "caption": "Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.",
       "classifier_output": {
-        "category": "Kotimaa",
+        "category": "Talous",
         "concepts": [
           {
-            "depictable_scene": "Todellinen valokuva valtatiestä 3 Hämeenkyrön kohdalla talvi-iltana: kaksikaistainen päätie, jonka toinen ajokaista on suljettu liikenteeltä esimerkiksi varoituslaittein tai liikennekartioin, ja muu liikenne ohittaa kohdan avoinna olevaa kaistaa pitkin.",
+            "depictable_scene": "Exterior of the Statistics Finland (Tilastokeskus) office building in Helsinki in daylight, showing the main facade and entrance area as a real licensed photograph.",
             "must_avoid": [
-              "injured people",
-              "close-up of damaged vehicles",
-              "identifiable license plates"
+              "unrelated buildings presented as Tilastokeskus",
+              "identifiable people as main subject"
             ],
             "must_show": [
-              "two-lane highway with one lane blocked",
-              "winter evening road scene"
+              "office building facade"
             ],
             "rank": 1,
             "safe_to_generate": false,
             "search_queries": [
-              "valtatie 3 Hämeenkyrö",
-              "Hämeenkyrö tie 3 onnettomuus",
-              "highway 3 Finland lane closed",
-              "Finnish highway traffic cones",
-              "valtatie 3 talvi ilta"
+              "Tilastokeskus toimitalo",
+              "Tilastokeskus rakennus Helsinki",
+              "Statistics Finland building",
+              "Statistics Finland headquarters Helsinki"
             ],
-            "subject": "Suljettu ajokaista tiellä 3 Hämeenkyrössä"
+            "subject": "Tilastokeskus"
           },
           {
-            "depictable_scene": "Hämärä talvi-illan kaksikaistainen valtatie realistisena valokuvana: toinen ajokaista on suljettu riviin asetetuilla oransseilla liikennekartioilla ja keltaisilla vilkkuvilla varoitusvaloilla, toinen kaista jatkuu avoimena pimeään. Tievalaistus ja varoitusvalojen heijastukset näkyvät asfaltilla.",
+            "depictable_scene": "A multi-storey apartment building under construction in a Finnish city in overcast winter daylight. The grey concrete frame rises several floors, wrapped partly in metal scaffolding, with a tall yellow tower crane above it. Stacks of construction materials and a few site containers stand on snowy ground in front. Realistic documentary photo style.",
             "must_avoid": [
-              "people, faces or hands",
-              "crashed or damaged vehicles",
-              "readable text or road signs",
-              "license plates or logos"
+              "people",
+              "faces",
+              "hands or other body parts",
+              "readable text or logos",
+              "cartoon or glossy 3D style"
             ],
             "must_show": [
-              "orange traffic cones blocking one lane",
-              "dark two-lane highway"
+              "tower crane",
+              "concrete building frame with scaffolding"
             ],
             "rank": 2,
             "safe_to_generate": true,
             "search_queries": [
-              "orange traffic cones highway night",
-              "lane closed traffic cones",
-              "suljettu ajokaista liikennekartiot",
-              "highway lane closure winter evening"
+              "rakennustyömaa nosturi",
+              "kerrostalo työmaa talvi",
+              "tower crane construction site",
+              "concrete frame scaffolding building"
             ],
-            "subject": "Suljettu ajokaista talvi-illan valtatiellä"
+            "subject": "Rakennustyömaa: rakentamisessa kasvuyritysten työllistämien määrä ei vähentynyt"
           },
           {
-            "depictable_scene": "Todellinen valokuva Fintrafficin Tieliikennekeskuksen valvomosta: liikennettä seuraavat päivystäjät työpisteissään ja seinällä laaja näyttöseinä, jolla näkyy tieverkon tilannekuvaa ja kamerakuvia.",
+            "depictable_scene": "A nurse in work clothes at work in a private health clinic in Finland, for example preparing equipment in a treatment room or talking with a patient at a reception desk, as a real licensed photograph.",
             "must_avoid": [
-              "fabricated screen content",
-              "invented accident footage"
+              "identifiable patients in sensitive situations",
+              "readable patient information"
             ],
             "must_show": [
-              "wall of traffic monitoring screens",
-              "operators at control desks"
+              "nurse in clinic treatment room"
             ],
             "rank": 3,
             "safe_to_generate": false,
             "search_queries": [
-              "Fintraffic Tieliikennekeskus",
-              "Fintraffic liikennekeskus valvomo",
-              "traffic control room screens",
-              "road traffic management centre Finland"
+              "hoitaja yksityinen lääkäriasema",
+              "terveyspalvelut työntekijä Suomi",
+              "nurse private clinic Finland",
+              "sosiaalipalvelut hoitotyö"
             ],
-            "subject": "Fintrafficin Tieliikennekeskuksen valvomo"
+            "subject": "Kasvuyritysten työntekijät terveys- ja sosiaalipalveluissa"
           }
         ],
         "version": "article-first-v1"
       },
-      "credit": "AI-kuvitus",
-      "depicted": "Orange traffic cones topped with amber warning lights line one lane of a dark two-lane road. Streetlights and warning lights reflect on wet asphalt, with snow and trees along the roadside. No people, vehicles or readable text are visible.",
-      "generated": true,
-      "license": "AI-generated image",
-      "license_url": "https://uutistenlukija.fi/ai-kuvat/",
-      "local_path": "media/00c7fdad5796f1b026f223b3d287cd98c40029d89de041dfcbb5302e8aadf76b.jpg",
-      "model": "codex-oauth:gpt-image-2",
+      "credit": "Photo by Heye Jensen on Unsplash",
+      "depicted": null,
+      "generated": false,
+      "hotlink": true,
+      "license": "Unsplash License",
+      "license_url": "https://unsplash.com/license",
       "pixel_review": {
-        "alt_fi": "Oranssit liikennekartiot ja keltaiset varoitusvalot reunustavat ajokaistaa märällä tiellä hämärässä talvimaisemassa.",
+        "alt_fi": "Keltainen torninosturi kohoaa keskeneräisen betonirakennuksen ja sitä ympäröivien rakennustelineiden yläpuolella.",
         "approved": true,
-        "article_text_sha256": "0902fc778dbcb7e8527a7bde51a3241b31a3f49f4dec053f17d55749d4c4eb14",
-        "concept_sha256": "661ce9fc11eb80cb60d7f1d791bc0834bfd1a6484341919f89c0f13133a7c25c",
-        "description": "Orange traffic cones topped with amber warning lights line one lane of a dark two-lane road. Streetlights and warning lights reflect on wet asphalt, with snow and trees along the roadside. No people, vehicles or readable text are visible.",
-        "fit_score": 9,
-        "image_sha256": "00c7fdad5796f1b026f223b3d287cd98c40029d89de041dfcbb5302e8aadf76b",
+        "article_text_sha256": "e17d29c8a74e0eb52b4719606ca7d60c3fa4f96c8abcd4c466e94aeca436bb32",
+        "concept_sha256": "7a8d6fc0957c3a39ac82ee66700b5fad7c7ed964e6c389e73a43db68cfd7e70b",
+        "description": "A yellow tower crane rises above an unfinished concrete building surrounded by metal scaffolding under a clear blue sky. No people are visible.",
+        "fit_score": 8,
+        "image_sha256": "d541f96d4e2afd4797f4cb76d7b18a8c358d8ad68baac2447e4a5aafc2dfea21",
         "model": "codex-oauth:gpt-6.1-sol",
         "must_show_visible": [
           true,
           true
         ],
         "no_people": true,
-        "reason": "The scene clearly depicts the selected concept of a lane obstructed by illuminated traffic cones on a dark winter road, concretely illustrating the reported lane closure. It does not establish the actual accident location or circumstances, and shows no collision details or identifying features.",
-        "reviewed_at": "2026-12-16T16:18:20.105412+00:00",
+        "reason": "The crane and scaffolded concrete building clearly depict construction, the sector explicitly identified in the article as an exception to declining growth-company employment. Both required elements are visible. The scene lacks the concept's snow and overcast winter conditions, and it does not establish that the site belongs to a growth company.",
+        "reviewed_at": "2026-12-17T09:19:10.589467+00:00",
         "text_audit": {
           "examples": [],
           "readable_text_present": false
@@ -3296,25 +3584,30 @@
       "pixels": {
         "height": 1024,
         "mode": "RGB",
-        "variance": 3655.7,
+        "variance": 4833.0,
         "width": 1536
       },
-      "prompt_sha256": "7b4ee6b36aa36114e8a017d9cfa7b1003e505662754f5265e7e11da173ee7bb0",
-      "prompt_version": "imagery-v4-article-first-exact-concept",
       "relevance_check": {
         "accepted": true,
-        "evidence": "Hämärä talvi-illan kaksikaistainen valtatie realistisena valokuvana: toinen ajokaista on suljettu riviin asetetuilla oransseilla liikennekartioilla ja keltaisilla vilkkuvilla varoitusvaloilla, toinen kaista jatkuu avoimena pimeään. Tievalaistus ja varoitusvalojen heijastukset näkyvät asfaltilla.",
+        "evidence": "A yellow tower crane rises above an unfinished concrete building surrounded by metal scaffolding under a clear blue sky. No people are visible.",
         "matched": [
-          "orange traffic cones blocking one lane",
-          "dark two-lane highway"
+          "above",
+          "building",
+          "concrete",
+          "crane",
+          "metal",
+          "rises",
+          "scaffolding",
+          "tower",
+          "under",
+          "yellow"
         ],
-        "method": "generation",
-        "reason": "generated from the accepted scene"
+        "method": "vision",
+        "reason": "Exact-pixel full-article score meets the 8/10 threshold"
       },
-      "review_note": "Tekoälyn tuottama kuva vastaa valittua konkreettista aihetta. Artikkeli kertoo selvästi, ettei kuva ole valokuva tapahtumasta. Kuva ei esitä tunnistettavaa todellista henkilöä.",
       "selection_evidence": {
-        "article_text_sha256": "0902fc778dbcb7e8527a7bde51a3241b31a3f49f4dec053f17d55749d4c4eb14",
-        "decision_sha256": "75e46fb87f3947ee2588bf6b20ff21ec5bf6d8b3373984da0343c1bf6aab2b97",
+        "article_text_sha256": "e17d29c8a74e0eb52b4719606ca7d60c3fa4f96c8abcd4c466e94aeca436bb32",
+        "decision_sha256": "220fab300298622fc5af185589be223a12b15d78e0f38f5014bcf9823c2264a3",
         "minimum_real_fit": 8,
         "searches": [
           {
@@ -3323,53 +3616,20 @@
             "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "valtatie 3 Hämeenkyrö",
-              "Hämeenkyrö tie 3 onnettomuus",
-              "highway 3 Finland lane closed"
+              "Tilastokeskus toimitalo",
+              "Tilastokeskus rakennus Helsinki",
+              "Statistics Finland building"
             ]
           },
           {
-            "candidates": [
-              {
-                "approved": false,
-                "fit_score": 4,
-                "image_sha256": "9dd152a5b093694876514d461bbdab65379497d8f8289b8a947fa1fd41a9e43a",
-                "license": "Unsplash License",
-                "reason": "The road provides only a broad traffic theme. The pixels do not establish the article's specific road or accident location and show neither a closed lane nor a winter evening scene. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/an-aerial-view-of-a-highway-near-a-body-of-water-fQAmrdyDO9s?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 5,
-                "image_sha256": "400bd411c7cb42fd585c361237ed217b353a73c0c284fbb3fbf710c6c1024090",
-                "license": "Unsplash License",
-                "reason": "The winter evening road scene provides broad traffic context, but it does not show the article's accident or a blocked lane. The visible road cannot be verified as the specified location. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/car-on-snowy-road-at-golden-hour-YSkaxkz0Akw?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 5,
-                "image_sha256": "bc9430f07156ab58c386775148cf706bd9c4cc0052c54c540f529df1604ca2ab",
-                "license": "Unsplash License",
-                "reason": "The winter dusk road scene matches the setting broadly, but it does not show the article's central subject of a lane closed after an accident. The visible road cannot be verified as the specified location. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/driving-on-a-snowy-road-at-dusk-CeKueeLtw0Y?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 4,
-                "image_sha256": "29019dbeac02109abcf6e6ccf81c6c59c22fc8562fb9975296e72c9bf543584e",
-                "license": "Unsplash License",
-                "reason": "The visible gravel road provides only a broad road-related theme. It does not show a two-lane highway with one lane blocked or a winter evening scene, and nothing visibly connects it to the reported accident. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/a-truck-driving-down-a-road-in-the-middle-of-a-forest-h293TbzzPHw?utm_source=uutistenlukija&utm_medium=referral"
-              }
-            ],
+            "candidates": [],
             "concept_rank": 1,
             "outcome": "no_qualifying_candidate",
             "provider": "unsplash",
             "queries": [
-              "valtatie 3 Hämeenkyrö",
-              "Hämeenkyrö tie 3 onnettomuus",
-              "highway 3 Finland lane closed"
+              "Tilastokeskus toimitalo",
+              "Tilastokeskus rakennus Helsinki",
+              "Statistics Finland building"
             ]
           },
           {
@@ -3378,9 +3638,9 @@
             "outcome": "no_qualifying_candidate",
             "provider": "wikimedia",
             "queries": [
-              "valtatie 3 Hämeenkyrö",
-              "Hämeenkyrö tie 3 onnettomuus",
-              "highway 3 Finland lane closed"
+              "Tilastokeskus toimitalo",
+              "Tilastokeskus rakennus Helsinki",
+              "Statistics Finland building"
             ]
           },
           {
@@ -3389,9 +3649,9 @@
             "outcome": "no_qualifying_candidate",
             "provider": "google",
             "queries": [
-              "valtatie 3 Hämeenkyrö",
-              "Hämeenkyrö tie 3 onnettomuus",
-              "highway 3 Finland lane closed"
+              "Tilastokeskus toimitalo",
+              "Tilastokeskus rakennus Helsinki",
+              "Statistics Finland building"
             ]
           },
           {
@@ -3400,75 +3660,45 @@
             "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "orange traffic cones highway night",
-              "lane closed traffic cones",
-              "suljettu ajokaista liikennekartiot"
+              "rakennustyömaa nosturi",
+              "kerrostalo työmaa talvi",
+              "tower crane construction site"
             ]
           },
           {
             "candidates": [
               {
                 "approved": false,
-                "fit_score": 4,
-                "image_sha256": "b1953a06b41df55fb436cd30b0c6ec646261129ee343c2bb1a1274f3f4c3b8a3",
-                "license": "Unsplash License",
-                "reason": "The image provides only a broad nighttime road connection to the article. It does not show orange cones blocking a lane or an evident lane closure, and the visible highway signage does not support the reported Finnish location. Readable signs also conflict with the selected concept. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/highway-driving-at-night-near-detroit-CRRS23BXqPU?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 4,
-                "image_sha256": "a1fb3a5fb6afd0190b802c38c97d2183e0abe9942ba0503e5531c760e22e9f65",
-                "license": "Unsplash License",
-                "reason": "The image shows nighttime traffic but no visible accident, lane closure or orange traffic cones. The urban multilane road does not clearly depict the selected dark two-lane highway scene. Visible license plates, logos and road signs also conflict with the concept's exclusions. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/a-city-street-filled-with-lots-of-traffic-at-night-HRtdiEL2G0Q?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
                 "fit_score": 6,
-                "image_sha256": "f6911529862272e4b855ada4a9a677625a544e0c0f2448070acf5911941882b6",
+                "image_sha256": "9bf41a21a18da87f26f75c6e80b011cd88c340fd8c56fed881bc80c00d11f990",
                 "license": "Unsplash License",
-                "reason": "The nighttime traffic and warning lights relate broadly to a road disruption, but the image does not clearly show a closed lane or the required orange traffic cones. It cannot establish the specific accident or location described in the article. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/cars-driving-on-a-highway-at-night-with-city-lights--CBH3wFiq5w?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The construction site relates to the article's statement that employment in construction growth companies did not decline. Tower cranes are clear, but the dark building does not clearly show a concrete frame with scaffolding, so the selected concept is only partially depicted. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/several-cranes-above-the-buildings-D46mXLsQRJw?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
-                "fit_score": 5,
-                "image_sha256": "bf7fc9d8757b1a7dfcc86d7273203f0dd50ef8aa856cb982a6faf4610669f328",
+                "fit_score": 7,
+                "image_sha256": "2a91b65684e9c2924103924aff27e19d3055f433d0309073d01b543f406e04fe",
                 "license": "Unsplash License",
-                "reason": "Traffic cones relate broadly to traffic restrictions, but these two cones do not visibly block a lane. The daylight close-up does not depict the selected dark two-lane highway scene or establish the article's accident or lane closure. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/two-red-traffic-cones-RBwfEmXqS3A?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The visible construction site matches the selected concept and illustrates the article's concrete finding that employment in construction growth companies did not decline. The pixels do not establish that these buildings belong to growth companies or are in Finland. Snow and foreground site containers are absent, but both required visible elements ",
+                "source_url": "https://unsplash.com/photos/yellow-crane-near-building-during-daytime-VoI2jd75M6Q?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": true,
+                "fit_score": 8,
+                "image_sha256": "d541f96d4e2afd4797f4cb76d7b18a8c358d8ad68baac2447e4a5aafc2dfea21",
+                "license": "Unsplash License",
+                "reason": "The crane and scaffolded concrete building clearly depict construction, the sector explicitly identified in the article as an exception to declining growth-company employment. Both required elements are visible. The scene lacks the concept's snow and overcast winter conditions, and it does not establish that the site belongs to a growth company.",
+                "source_url": "https://unsplash.com/photos/yellow-building-crane-ER4u3Kr_npI?utm_source=uutistenlukija&utm_medium=referral"
               }
             ],
             "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
+            "outcome": "accepted",
             "provider": "unsplash",
             "queries": [
-              "orange traffic cones highway night",
-              "lane closed traffic cones",
-              "suljettu ajokaista liikennekartiot"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
-            "provider": "wikimedia",
-            "queries": [
-              "orange traffic cones highway night",
-              "lane closed traffic cones",
-              "suljettu ajokaista liikennekartiot"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
-            "provider": "google",
-            "queries": [
-              "orange traffic cones highway night",
-              "lane closed traffic cones",
-              "suljettu ajokaista liikennekartiot"
+              "rakennustyömaa nosturi",
+              "kerrostalo työmaa talvi",
+              "tower crane construction site"
             ]
           },
           {
@@ -3477,45 +3707,29 @@
             "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "Fintraffic Tieliikennekeskus",
-              "Fintraffic liikennekeskus valvomo",
-              "traffic control room screens"
+              "hoitaja yksityinen lääkäriasema",
+              "terveyspalvelut työntekijä Suomi",
+              "nurse private clinic Finland"
             ]
           },
           {
             "candidates": [
               {
                 "approved": false,
-                "fit_score": 6,
-                "image_sha256": "8b9ac420e8e7dc282ea2af23662ea8551a788a303aeb5cbe48610f89c527aecb",
-                "license": "Unsplash License",
-                "reason": "The road restrictions relate contextually to the article's closed lane, but the image does not show the selected traffic control room, monitoring screens or operators. No visible evidence establishes the reported accident or its location. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/traffic-light-signals-construction-zone-on-a-highway-ERn7UYu1afA?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
                 "fit_score": 5,
-                "image_sha256": "c22e1bcb1c0dce93653de1a14893b81c95e5f861a1dbe41e8bfbeee119a806e8",
+                "image_sha256": "75de5c4c0ed12a69c9e7d879d68bf1ba3288b6e109777f2ed602751921fed63f",
                 "license": "Unsplash License",
-                "reason": "The road and warning sign provide traffic context for the article, but no accident or closed lane is clearly documented. The selected traffic control room, monitoring screen wall and operators are absent. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/road-sign-indicating-two-way-traffic-ahead-on-a-highway-HSsXe3XJ3Dc?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 4,
-                "image_sha256": "44590d522f4cac5b54e5baaa3f0a4670597bc95585cf185bd23f5058ac11ca1c",
-                "license": "Unsplash License",
-                "reason": "The image shows ordinary urban traffic, with no visible accident or lane closure. It does not depict the selected traffic control room: neither monitoring screens nor operators at control desks are present. Its relationship to the article is limited to the broad theme of road traffic. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/a-city-street-filled-with-traffic-next-to-tall-buildings-b1Oq-ZHn2SU?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The medical equipment relates broadly to health services mentioned in the article, but the scene does not show a nurse or employees at work. It does not visibly establish a growth company or a private clinic, so the selected concept is absent. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/a-hospital-room-with-a-bed-and-medical-equipment-RfanFy_lHp8?utm_source=uutistenlukija&utm_medium=referral"
               }
             ],
             "concept_rank": 3,
             "outcome": "no_qualifying_candidate",
             "provider": "unsplash",
             "queries": [
-              "Fintraffic Tieliikennekeskus",
-              "Fintraffic liikennekeskus valvomo",
-              "traffic control room screens"
+              "hoitaja yksityinen lääkäriasema",
+              "terveyspalvelut työntekijä Suomi",
+              "nurse private clinic Finland"
             ]
           },
           {
@@ -3524,9 +3738,9 @@
             "outcome": "no_qualifying_candidate",
             "provider": "wikimedia",
             "queries": [
-              "Fintraffic Tieliikennekeskus",
-              "Fintraffic liikennekeskus valvomo",
-              "traffic control room screens"
+              "hoitaja yksityinen lääkäriasema",
+              "terveyspalvelut työntekijä Suomi",
+              "nurse private clinic Finland"
             ]
           },
           {
@@ -3535,163 +3749,168 @@
             "outcome": "no_qualifying_candidate",
             "provider": "google",
             "queries": [
-              "Fintraffic Tieliikennekeskus",
-              "Fintraffic liikennekeskus valvomo",
-              "traffic control room screens"
+              "hoitaja yksityinen lääkäriasema",
+              "terveyspalvelut työntekijä Suomi",
+              "nurse private clinic Finland"
             ]
           }
         ],
         "selected": {
           "concept_rank": 2,
-          "fit_score": 9,
-          "image_sha256": "00c7fdad5796f1b026f223b3d287cd98c40029d89de041dfcbb5302e8aadf76b",
-          "kind": "generated"
+          "fit_score": 8,
+          "image_sha256": "d541f96d4e2afd4797f4cb76d7b18a8c358d8ad68baac2447e4a5aafc2dfea21",
+          "kind": "real"
         },
         "version": "article-first-v1"
       },
-      "sha256": "00c7fdad5796f1b026f223b3d287cd98c40029d89de041dfcbb5302e8aadf76b",
-      "source_url": "https://uutistenlukija.fi/ai-kuvat/",
-      "subject": "Suljettu ajokaista talvi-illan valtatiellä",
-      "url": "https://uutistenlukija.fi/media/00c7fdad5796f1b026f223b3d287cd98c40029d89de041dfcbb5302e8aadf76b.jpg"
+      "source_url": "https://unsplash.com/photos/yellow-building-crane-ER4u3Kr_npI?utm_source=uutistenlukija&utm_medium=referral",
+      "stock_provenance": {
+        "download_tracking": {
+          "successful": true,
+          "url": "https://api.unsplash.com/photos/ER4u3Kr_npI/download?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw0fHx0b3dlciUyMGNyYW5lJTIwY29uc3RydWN0aW9uJTIwc2l0ZXxlbnwwfDB8fHwxNzk3NDk5MTE0fDA"
+        },
+        "image_url": "https://images.unsplash.com/photo-1569169513673-2cecbfc943a9?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw0fHx0b3dlciUyMGNyYW5lJTIwY29uc3RydWN0aW9uJTIwc2l0ZXxlbnwwfDB8fHwxNzk3NDk5MTE0fDA&w=1536&q=80&fm=jpg&fit=crop",
+        "photo_id": "ER4u3Kr_npI",
+        "photo_url": "https://unsplash.com/photos/yellow-building-crane-ER4u3Kr_npI?utm_source=uutistenlukija&utm_medium=referral",
+        "photographer": "Heye Jensen",
+        "photographer_url": "https://unsplash.com/@heyeje?utm_source=uutistenlukija&utm_medium=referral",
+        "provider": "unsplash",
+        "query": "tower crane construction site",
+        "retrieved_at": "2026-12-17T09:18:58Z"
+      },
+      "stock_provenance_sha256": "e3dfbf1afae3b1c6b37eaec9b852f1f770d83847012bd57af12ff32af98a8e08",
+      "url": "https://images.unsplash.com/photo-1569169513673-2cecbfc943a9?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw0fHx0b3dlciUyMGNyYW5lJTIwY29uc3RydWN0aW9uJTIwc2l0ZXxlbnwwfDB8fHwxNzk3NDk5MTE0fDA&w=1536&q=80&fm=jpg&fit=crop"
     },
     "publication_basis": {
       "policy": "official-text-v1",
       "policy_sha256": "d01ef84b79a4da8fa0dfa006a670e7fcb06acd84f4a5adaa43a0536b0f4742c8",
-      "provider": "fintraffic-traffic",
+      "provider": "stat",
       "related_sources": 0,
-      "source_endpoint": "https://tie.digitraffic.fi/api/traffic-message/v1/messages?situationType=TRAFFIC_ANNOUNCEMENT&inactiveHours=0",
-      "source_fields_sha256": "5d1db0a799a67cf8ba257217a992b5dc5ad62fe21bebf50058a6f8bbef4cde4f",
-      "source_sha256": "bb01cb88660f6094d9f35af6993ac249993e584681e0c8fa560852fc7fff4a9a",
-      "story_key": "fintraffic-traffic:GUID50474952"
+      "source_fields_sha256": "d60b6e8d6cede52286d3ea8856505087926518f9910e0984502a151c2477f200",
+      "source_sha256": "1125195152e7963fe1e1faac3a03f0d9f14a7d5be3a28880532ab929407f8aaa"
     },
     "sources": [
       {
         "id": "A",
-        "published_at": "2026-12-16T15:35:52.608000+00:00",
-        "publisher": "Fintraffic / Digitraffic",
+        "published_at": "2026-12-17T06:00:00.000Z",
+        "publisher": "Tilastokeskus",
         "reuse": {
           "changes": "Itsenäinen suomenkielinen uutisteksti; lähteen tietoja on tiivistetty.",
-          "license": "Creative Commons 4.0 Nimeä (CC BY 4.0)",
+          "license": "Creative Commons Nimeä 4.0 Kansainvälinen (CC BY 4.0): kopiointi, muokkaus ja edelleenjako sallittu, myös kaupallisiin tarkoituksiin; koskee tekstejä, taulukoita ja tilastokuvioita; lähde merkittävä (Lähde: Tilastokeskus)",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
-          "notice": "Liikennetietojen lähde Fintraffic / digitraffic.fi, lisenssi CC 4.0 BY",
-          "url": "https://www.digitraffic.fi/kayttoehdot/"
+          "url": "https://stat.fi/fi/tietoa-meista/tutustu-tilastokeskukseen/lainsaadanto/kayttoehdot"
         },
-        "text": "Tie 3, Hämeenkyrö. Liikennetiedote onnettomuudesta.\nSijainti: Tie 3 välillä Tampere - Vaasa, Hämeenkyrö.\nTarkempi paikka: Välillä Sarkkila - Ahrola.\nTiedotteen versio: 8. Tiedotetyyppi: ACCIDENT_REPORT. Lähettäjä: Fintraffic Tieliikennekeskus.\nJulkaistu 16.12.2026 klo 17.25 (Suomen aika); viimeisin versio 16.12.2026 klo 17.35 (Suomen aika).\nTilanne alkaa 16.12.2026 klo 17.24 (Suomen aika).\nLiikennevaikutukset: Onnettomuus; Ajokaista suljettu liikenteeltä.\nLisätieto: Liikenne- ja kelitiedot verkossa: https://liikennetilanne.fintraffic.fi/",
-        "title": "Tie 3, Hämeenkyrö. Liikennetiedote onnettomuudesta.",
-        "url": "https://tie.digitraffic.fi/api/traffic-message/v1/messages/GUID50474952"
+        "text": "Tilastokeskuksen mukaan kasvuyrityksiä oli vuonna 2025 kaikilla toimialoilla yhteensä 2 503 yritystä. Työntekijöiden määrä kasvuyrityksissä oli 203 600 henkilöä.\nSisältöä ladataan\nKeskeisiä poimintoja\nKasvuyrityksiä oli vuonna 2025 eniten kaupan alalla, 320 kasvuyritystä.\nKasvuyritykset työllistivät 33 500 henkilöä terveys- ja sosiaalipalveluissa, mikä on toimialoista eniten.\nKasvuyritysten määrä laskussa lähes kaikilla toimialoilla\nVuonna 2025 kasvuyritysten määrä laski 19 % verrattuna vuoteen 2024. Määrä laski kaikilla toimialoilla, paitsi rahoitus- ja vakuutustoiminnassa. Kasvuyritysten työllistämien henkilöiden määrä laski kaikilla toimialoilla paitsi rakennustoiminnassa. Kasvuyritysten määrä laski eniten taiteet, viihde ja virkistys toimialla, joskin kasvuyritysten määrä oli toimialalla silti huomattavasti korkeampi kuin vuonna 2023.",
+        "title": "Kasvuyritysten määrä väheni 19 % vuonna 2025",
+        "url": "https://stat.fi/fi/julkaisu/cmg6473g0xjpn07w7be8rimbs"
       }
     ],
-    "story_key": "fintraffic-traffic:GUID50474952",
+    "story_key": "url:https://stat.fi/fi/julkaisu/cmg6473g0xjpn07w7be8rimbs",
     "supporting_documents": [
       {
         "id": "RIGHTS",
-        "purpose": "structured-data reuse permission; not news or image evidence",
-        "retrieved_at": "2026-12-16T16:14:13.481336+00:00",
-        "sha256": "034615aef783ef9fc1c45a56a585d440b6512d08c86a8d866d86890e76a5934b",
-        "text": "Fintrafficin avoimen datan aineistoja koskee Creative Commons 4.0 Nimeä -käyttölupa.",
-        "url": "https://www.digitraffic.fi/kayttoehdot/"
+        "purpose": "text reuse permission; not news or image evidence",
+        "retrieved_at": "2026-12-17T07:30:21.606703+00:00",
+        "sha256": "017ec5ce68d87a096547df12b9eddd17dd2fab3a4ddca37f74f95a6e850826e2",
+        "text": "Käyttöehdot\nMiten voit käyttää Tilastokeskuksen tietoja?\nPääperiaate: Voit käyttää Tilastokeskuksen tilastotietoja ja tekstejä, kunhan mainitset lähteeksi Tilastokeskuksen.\nTilastokeskuksen avoimen datan aineistoja ja verkkopalvelun julkisia sisältöjä koskee Creative Commons Nimeä 4.0 Kansainvälinen -käyttölupa. Luvan mukaisesti saat kopioida, muokata ja jakaa näitä aineistojamme edelleen joko alkuperäisessä tai muokatussa muodossa. Saat myös yhdistää aineistoja muihin aineistoihin ja käyttää aineistoja myös kaupallisiin tarkoituksiin. Tämä lupa koskee esimerkiksi tekstejä, taulukoita ja tilastokuvioita.\nKun käytät näitä aineistoja tai jaat niitä eteenpäin, merkitse lähteeksi vähintään Tilastokeskus (Lähde: Tilastokeskus).\nLisätietoa CC BY Nimeä 4.0 Kansainvälinen -käyttöluvasta (creativecommons.org)\nMitä lupa ei koske?\nLupa ei koske\nTilastokeskuksen sivuilla julkaistavia muiden organisaatioiden tuottamia tietoja. Ne ovat kunkin tiedontuottajan omien käyttöehtojen alaisia.\nvalokuvien ja kuvituskuvien käyttöä. Niiden tekijänoikeudet ovat joko kuvien tekijöillä tai Tilastokeskuksella. Tällaisen materiaalin käytöstä on aina sovittava erikseen.\ntoimeksiantoina ja maksullisina palveluina tuotettavia tietoja. Niiden käyttöehdot ovat sopimuskohtaisia.\nAineistojen oikeudet\nTilastokeskus on aineistojen tuottaja ja tekijänoikeuden haltija, ellei tuotteen, tiedon tai palvelun yhteydessä erikseen toisin ilmoiteta.\nMiten voit viitata aineistoon?\nLähdeviittauksen laajuus riippuu käyttöyhteydestä. Mainitse kuitenkin aina vähintään Tilastokeskus.\nKunkin tilaston sivulla on yksityiskohtainen kopioitava viittausohje kyseiseen tilastoon.\nKatso viittausohje-esimerkki väestörakennetilaston sivulta.\nEsimerkkejä viittaustavoista\nLähde: Tilastokeskus\nLähde: Tilastokeskus, väestörakenne\nSuomen virallinen tilasto (SVT): Kotimaan vesiliikenne [verkkojulkaisu]. Viiteajankohta: 2022, syyskuu. ISSN=2670-1952. Helsinki: Tilastokeskus [Viitattu: 21.5.2025]. Saantitapa: https://www.stat.fi/julkaisu/cktyfj0i028h80b50qy1up5dz\nSuomen virallinen tilasto (SVT): Väestörakenne [verkkojulkaisu]. ISSN = 1797-5379. Taulukko: 11rc -- Väestö iän (5-v.) ja sukupuolen mukaan, 1865-2024. Helsinki: Tilastokeskus [Viitattu 21.5.2025]. Saantitapa: https://pxdata.stat.fi/PxWeb/pxweb/fi/StatFin/StatFin__vaerak/statfin_vaerak_pxt_11rc.px/\nPostinumeroaluerajat, Tilastokeskus. Aineisto on ladattu Tilastokeskuksen rajapintapalvelusta 13.10.2024 lisenssillä CC BY 4.0.\nhttps://creativecommons.org/licenses/by/4.0/deed.fi",
+        "url": "https://stat.fi/fi/tietoa-meista/tutustu-tilastokeskukseen/lainsaadanto/kayttoehdot"
       }
     ]
   },
   "draft": {
-    "category": "Kotimaa",
+    "category": "Talous",
     "image": {
-      "alt": "AI-generoitu kuva: Oranssit liikennekartiot ja keltaiset varoitusvalot reunustavat ajokaistaa märällä tiellä hämärässä talvimaisemassa.",
-      "attempts": 1,
-      "caption": "AI-generoitu kuva. Ei valokuva tapahtumasta.",
+      "alt": "Kuvituskuva: Keltainen torninosturi kohoaa keskeneräisen betonirakennuksen ja sitä ympäröivien rakennustelineiden yläpuolella.",
+      "caption": "Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.",
       "classifier_output": {
-        "category": "Kotimaa",
+        "category": "Talous",
         "concepts": [
           {
-            "depictable_scene": "Todellinen valokuva valtatiestä 3 Hämeenkyrön kohdalla talvi-iltana: kaksikaistainen päätie, jonka toinen ajokaista on suljettu liikenteeltä esimerkiksi varoituslaittein tai liikennekartioin, ja muu liikenne ohittaa kohdan avoinna olevaa kaistaa pitkin.",
+            "depictable_scene": "Exterior of the Statistics Finland (Tilastokeskus) office building in Helsinki in daylight, showing the main facade and entrance area as a real licensed photograph.",
             "must_avoid": [
-              "injured people",
-              "close-up of damaged vehicles",
-              "identifiable license plates"
+              "unrelated buildings presented as Tilastokeskus",
+              "identifiable people as main subject"
             ],
             "must_show": [
-              "two-lane highway with one lane blocked",
-              "winter evening road scene"
+              "office building facade"
             ],
             "rank": 1,
             "safe_to_generate": false,
             "search_queries": [
-              "valtatie 3 Hämeenkyrö",
-              "Hämeenkyrö tie 3 onnettomuus",
-              "highway 3 Finland lane closed",
-              "Finnish highway traffic cones",
-              "valtatie 3 talvi ilta"
+              "Tilastokeskus toimitalo",
+              "Tilastokeskus rakennus Helsinki",
+              "Statistics Finland building",
+              "Statistics Finland headquarters Helsinki"
             ],
-            "subject": "Suljettu ajokaista tiellä 3 Hämeenkyrössä"
+            "subject": "Tilastokeskus"
           },
           {
-            "depictable_scene": "Hämärä talvi-illan kaksikaistainen valtatie realistisena valokuvana: toinen ajokaista on suljettu riviin asetetuilla oransseilla liikennekartioilla ja keltaisilla vilkkuvilla varoitusvaloilla, toinen kaista jatkuu avoimena pimeään. Tievalaistus ja varoitusvalojen heijastukset näkyvät asfaltilla.",
+            "depictable_scene": "A multi-storey apartment building under construction in a Finnish city in overcast winter daylight. The grey concrete frame rises several floors, wrapped partly in metal scaffolding, with a tall yellow tower crane above it. Stacks of construction materials and a few site containers stand on snowy ground in front. Realistic documentary photo style.",
             "must_avoid": [
-              "people, faces or hands",
-              "crashed or damaged vehicles",
-              "readable text or road signs",
-              "license plates or logos"
+              "people",
+              "faces",
+              "hands or other body parts",
+              "readable text or logos",
+              "cartoon or glossy 3D style"
             ],
             "must_show": [
-              "orange traffic cones blocking one lane",
-              "dark two-lane highway"
+              "tower crane",
+              "concrete building frame with scaffolding"
             ],
             "rank": 2,
             "safe_to_generate": true,
             "search_queries": [
-              "orange traffic cones highway night",
-              "lane closed traffic cones",
-              "suljettu ajokaista liikennekartiot",
-              "highway lane closure winter evening"
+              "rakennustyömaa nosturi",
+              "kerrostalo työmaa talvi",
+              "tower crane construction site",
+              "concrete frame scaffolding building"
             ],
-            "subject": "Suljettu ajokaista talvi-illan valtatiellä"
+            "subject": "Rakennustyömaa: rakentamisessa kasvuyritysten työllistämien määrä ei vähentynyt"
           },
           {
-            "depictable_scene": "Todellinen valokuva Fintrafficin Tieliikennekeskuksen valvomosta: liikennettä seuraavat päivystäjät työpisteissään ja seinällä laaja näyttöseinä, jolla näkyy tieverkon tilannekuvaa ja kamerakuvia.",
+            "depictable_scene": "A nurse in work clothes at work in a private health clinic in Finland, for example preparing equipment in a treatment room or talking with a patient at a reception desk, as a real licensed photograph.",
             "must_avoid": [
-              "fabricated screen content",
-              "invented accident footage"
+              "identifiable patients in sensitive situations",
+              "readable patient information"
             ],
             "must_show": [
-              "wall of traffic monitoring screens",
-              "operators at control desks"
+              "nurse in clinic treatment room"
             ],
             "rank": 3,
             "safe_to_generate": false,
             "search_queries": [
-              "Fintraffic Tieliikennekeskus",
-              "Fintraffic liikennekeskus valvomo",
-              "traffic control room screens",
-              "road traffic management centre Finland"
+              "hoitaja yksityinen lääkäriasema",
+              "terveyspalvelut työntekijä Suomi",
+              "nurse private clinic Finland",
+              "sosiaalipalvelut hoitotyö"
             ],
-            "subject": "Fintrafficin Tieliikennekeskuksen valvomo"
+            "subject": "Kasvuyritysten työntekijät terveys- ja sosiaalipalveluissa"
           }
         ],
         "version": "article-first-v1"
       },
-      "credit": "AI-kuvitus",
-      "depicted": "Orange traffic cones topped with amber warning lights line one lane of a dark two-lane road. Streetlights and warning lights reflect on wet asphalt, with snow and trees along the roadside. No people, vehicles or readable text are visible.",
-      "generated": true,
-      "license": "AI-generated image",
-      "license_url": "https://uutistenlukija.fi/ai-kuvat/",
-      "local_path": "media/00c7fdad5796f1b026f223b3d287cd98c40029d89de041dfcbb5302e8aadf76b.jpg",
-      "model": "codex-oauth:gpt-image-2",
+      "credit": "Photo by Heye Jensen on Unsplash",
+      "depicted": null,
+      "generated": false,
+      "hotlink": true,
+      "license": "Unsplash License",
+      "license_url": "https://unsplash.com/license",
       "pixel_review": {
-        "alt_fi": "Oranssit liikennekartiot ja keltaiset varoitusvalot reunustavat ajokaistaa märällä tiellä hämärässä talvimaisemassa.",
+        "alt_fi": "Keltainen torninosturi kohoaa keskeneräisen betonirakennuksen ja sitä ympäröivien rakennustelineiden yläpuolella.",
         "approved": true,
-        "article_text_sha256": "0902fc778dbcb7e8527a7bde51a3241b31a3f49f4dec053f17d55749d4c4eb14",
-        "concept_sha256": "661ce9fc11eb80cb60d7f1d791bc0834bfd1a6484341919f89c0f13133a7c25c",
-        "description": "Orange traffic cones topped with amber warning lights line one lane of a dark two-lane road. Streetlights and warning lights reflect on wet asphalt, with snow and trees along the roadside. No people, vehicles or readable text are visible.",
-        "fit_score": 9,
-        "image_sha256": "00c7fdad5796f1b026f223b3d287cd98c40029d89de041dfcbb5302e8aadf76b",
+        "article_text_sha256": "e17d29c8a74e0eb52b4719606ca7d60c3fa4f96c8abcd4c466e94aeca436bb32",
+        "concept_sha256": "7a8d6fc0957c3a39ac82ee66700b5fad7c7ed964e6c389e73a43db68cfd7e70b",
+        "description": "A yellow tower crane rises above an unfinished concrete building surrounded by metal scaffolding under a clear blue sky. No people are visible.",
+        "fit_score": 8,
+        "image_sha256": "d541f96d4e2afd4797f4cb76d7b18a8c358d8ad68baac2447e4a5aafc2dfea21",
         "model": "codex-oauth:gpt-6.1-sol",
         "must_show_visible": [
           true,
           true
         ],
         "no_people": true,
-        "reason": "The scene clearly depicts the selected concept of a lane obstructed by illuminated traffic cones on a dark winter road, concretely illustrating the reported lane closure. It does not establish the actual accident location or circumstances, and shows no collision details or identifying features.",
-        "reviewed_at": "2026-12-16T16:18:20.105412+00:00",
+        "reason": "The crane and scaffolded concrete building clearly depict construction, the sector explicitly identified in the article as an exception to declining growth-company employment. Both required elements are visible. The scene lacks the concept's snow and overcast winter conditions, and it does not establish that the site belongs to a growth company.",
+        "reviewed_at": "2026-12-17T09:19:10.589467+00:00",
         "text_audit": {
           "examples": [],
           "readable_text_present": false
@@ -3700,25 +3919,30 @@
       "pixels": {
         "height": 1024,
         "mode": "RGB",
-        "variance": 3655.7,
+        "variance": 4833.0,
         "width": 1536
       },
-      "prompt_sha256": "7b4ee6b36aa36114e8a017d9cfa7b1003e505662754f5265e7e11da173ee7bb0",
-      "prompt_version": "imagery-v4-article-first-exact-concept",
       "relevance_check": {
         "accepted": true,
-        "evidence": "Hämärä talvi-illan kaksikaistainen valtatie realistisena valokuvana: toinen ajokaista on suljettu riviin asetetuilla oransseilla liikennekartioilla ja keltaisilla vilkkuvilla varoitusvaloilla, toinen kaista jatkuu avoimena pimeään. Tievalaistus ja varoitusvalojen heijastukset näkyvät asfaltilla.",
+        "evidence": "A yellow tower crane rises above an unfinished concrete building surrounded by metal scaffolding under a clear blue sky. No people are visible.",
         "matched": [
-          "orange traffic cones blocking one lane",
-          "dark two-lane highway"
+          "above",
+          "building",
+          "concrete",
+          "crane",
+          "metal",
+          "rises",
+          "scaffolding",
+          "tower",
+          "under",
+          "yellow"
         ],
-        "method": "generation",
-        "reason": "generated from the accepted scene"
+        "method": "vision",
+        "reason": "Exact-pixel full-article score meets the 8/10 threshold"
       },
-      "review_note": "Tekoälyn tuottama kuva vastaa valittua konkreettista aihetta. Artikkeli kertoo selvästi, ettei kuva ole valokuva tapahtumasta. Kuva ei esitä tunnistettavaa todellista henkilöä.",
       "selection_evidence": {
-        "article_text_sha256": "0902fc778dbcb7e8527a7bde51a3241b31a3f49f4dec053f17d55749d4c4eb14",
-        "decision_sha256": "75e46fb87f3947ee2588bf6b20ff21ec5bf6d8b3373984da0343c1bf6aab2b97",
+        "article_text_sha256": "e17d29c8a74e0eb52b4719606ca7d60c3fa4f96c8abcd4c466e94aeca436bb32",
+        "decision_sha256": "220fab300298622fc5af185589be223a12b15d78e0f38f5014bcf9823c2264a3",
         "minimum_real_fit": 8,
         "searches": [
           {
@@ -3727,53 +3951,20 @@
             "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "valtatie 3 Hämeenkyrö",
-              "Hämeenkyrö tie 3 onnettomuus",
-              "highway 3 Finland lane closed"
+              "Tilastokeskus toimitalo",
+              "Tilastokeskus rakennus Helsinki",
+              "Statistics Finland building"
             ]
           },
           {
-            "candidates": [
-              {
-                "approved": false,
-                "fit_score": 4,
-                "image_sha256": "9dd152a5b093694876514d461bbdab65379497d8f8289b8a947fa1fd41a9e43a",
-                "license": "Unsplash License",
-                "reason": "The road provides only a broad traffic theme. The pixels do not establish the article's specific road or accident location and show neither a closed lane nor a winter evening scene. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/an-aerial-view-of-a-highway-near-a-body-of-water-fQAmrdyDO9s?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 5,
-                "image_sha256": "400bd411c7cb42fd585c361237ed217b353a73c0c284fbb3fbf710c6c1024090",
-                "license": "Unsplash License",
-                "reason": "The winter evening road scene provides broad traffic context, but it does not show the article's accident or a blocked lane. The visible road cannot be verified as the specified location. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/car-on-snowy-road-at-golden-hour-YSkaxkz0Akw?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 5,
-                "image_sha256": "bc9430f07156ab58c386775148cf706bd9c4cc0052c54c540f529df1604ca2ab",
-                "license": "Unsplash License",
-                "reason": "The winter dusk road scene matches the setting broadly, but it does not show the article's central subject of a lane closed after an accident. The visible road cannot be verified as the specified location. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/driving-on-a-snowy-road-at-dusk-CeKueeLtw0Y?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 4,
-                "image_sha256": "29019dbeac02109abcf6e6ccf81c6c59c22fc8562fb9975296e72c9bf543584e",
-                "license": "Unsplash License",
-                "reason": "The visible gravel road provides only a broad road-related theme. It does not show a two-lane highway with one lane blocked or a winter evening scene, and nothing visibly connects it to the reported accident. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/a-truck-driving-down-a-road-in-the-middle-of-a-forest-h293TbzzPHw?utm_source=uutistenlukija&utm_medium=referral"
-              }
-            ],
+            "candidates": [],
             "concept_rank": 1,
             "outcome": "no_qualifying_candidate",
             "provider": "unsplash",
             "queries": [
-              "valtatie 3 Hämeenkyrö",
-              "Hämeenkyrö tie 3 onnettomuus",
-              "highway 3 Finland lane closed"
+              "Tilastokeskus toimitalo",
+              "Tilastokeskus rakennus Helsinki",
+              "Statistics Finland building"
             ]
           },
           {
@@ -3782,9 +3973,9 @@
             "outcome": "no_qualifying_candidate",
             "provider": "wikimedia",
             "queries": [
-              "valtatie 3 Hämeenkyrö",
-              "Hämeenkyrö tie 3 onnettomuus",
-              "highway 3 Finland lane closed"
+              "Tilastokeskus toimitalo",
+              "Tilastokeskus rakennus Helsinki",
+              "Statistics Finland building"
             ]
           },
           {
@@ -3793,9 +3984,9 @@
             "outcome": "no_qualifying_candidate",
             "provider": "google",
             "queries": [
-              "valtatie 3 Hämeenkyrö",
-              "Hämeenkyrö tie 3 onnettomuus",
-              "highway 3 Finland lane closed"
+              "Tilastokeskus toimitalo",
+              "Tilastokeskus rakennus Helsinki",
+              "Statistics Finland building"
             ]
           },
           {
@@ -3804,75 +3995,45 @@
             "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "orange traffic cones highway night",
-              "lane closed traffic cones",
-              "suljettu ajokaista liikennekartiot"
+              "rakennustyömaa nosturi",
+              "kerrostalo työmaa talvi",
+              "tower crane construction site"
             ]
           },
           {
             "candidates": [
               {
                 "approved": false,
-                "fit_score": 4,
-                "image_sha256": "b1953a06b41df55fb436cd30b0c6ec646261129ee343c2bb1a1274f3f4c3b8a3",
-                "license": "Unsplash License",
-                "reason": "The image provides only a broad nighttime road connection to the article. It does not show orange cones blocking a lane or an evident lane closure, and the visible highway signage does not support the reported Finnish location. Readable signs also conflict with the selected concept. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/highway-driving-at-night-near-detroit-CRRS23BXqPU?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 4,
-                "image_sha256": "a1fb3a5fb6afd0190b802c38c97d2183e0abe9942ba0503e5531c760e22e9f65",
-                "license": "Unsplash License",
-                "reason": "The image shows nighttime traffic but no visible accident, lane closure or orange traffic cones. The urban multilane road does not clearly depict the selected dark two-lane highway scene. Visible license plates, logos and road signs also conflict with the concept's exclusions. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/a-city-street-filled-with-lots-of-traffic-at-night-HRtdiEL2G0Q?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
                 "fit_score": 6,
-                "image_sha256": "f6911529862272e4b855ada4a9a677625a544e0c0f2448070acf5911941882b6",
+                "image_sha256": "9bf41a21a18da87f26f75c6e80b011cd88c340fd8c56fed881bc80c00d11f990",
                 "license": "Unsplash License",
-                "reason": "The nighttime traffic and warning lights relate broadly to a road disruption, but the image does not clearly show a closed lane or the required orange traffic cones. It cannot establish the specific accident or location described in the article. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/cars-driving-on-a-highway-at-night-with-city-lights--CBH3wFiq5w?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The construction site relates to the article's statement that employment in construction growth companies did not decline. Tower cranes are clear, but the dark building does not clearly show a concrete frame with scaffolding, so the selected concept is only partially depicted. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/several-cranes-above-the-buildings-D46mXLsQRJw?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
-                "fit_score": 5,
-                "image_sha256": "bf7fc9d8757b1a7dfcc86d7273203f0dd50ef8aa856cb982a6faf4610669f328",
+                "fit_score": 7,
+                "image_sha256": "2a91b65684e9c2924103924aff27e19d3055f433d0309073d01b543f406e04fe",
                 "license": "Unsplash License",
-                "reason": "Traffic cones relate broadly to traffic restrictions, but these two cones do not visibly block a lane. The daylight close-up does not depict the selected dark two-lane highway scene or establish the article's accident or lane closure. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/two-red-traffic-cones-RBwfEmXqS3A?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The visible construction site matches the selected concept and illustrates the article's concrete finding that employment in construction growth companies did not decline. The pixels do not establish that these buildings belong to growth companies or are in Finland. Snow and foreground site containers are absent, but both required visible elements ",
+                "source_url": "https://unsplash.com/photos/yellow-crane-near-building-during-daytime-VoI2jd75M6Q?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": true,
+                "fit_score": 8,
+                "image_sha256": "d541f96d4e2afd4797f4cb76d7b18a8c358d8ad68baac2447e4a5aafc2dfea21",
+                "license": "Unsplash License",
+                "reason": "The crane and scaffolded concrete building clearly depict construction, the sector explicitly identified in the article as an exception to declining growth-company employment. Both required elements are visible. The scene lacks the concept's snow and overcast winter conditions, and it does not establish that the site belongs to a growth company.",
+                "source_url": "https://unsplash.com/photos/yellow-building-crane-ER4u3Kr_npI?utm_source=uutistenlukija&utm_medium=referral"
               }
             ],
             "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
+            "outcome": "accepted",
             "provider": "unsplash",
             "queries": [
-              "orange traffic cones highway night",
-              "lane closed traffic cones",
-              "suljettu ajokaista liikennekartiot"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
-            "provider": "wikimedia",
-            "queries": [
-              "orange traffic cones highway night",
-              "lane closed traffic cones",
-              "suljettu ajokaista liikennekartiot"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
-            "provider": "google",
-            "queries": [
-              "orange traffic cones highway night",
-              "lane closed traffic cones",
-              "suljettu ajokaista liikennekartiot"
+              "rakennustyömaa nosturi",
+              "kerrostalo työmaa talvi",
+              "tower crane construction site"
             ]
           },
           {
@@ -3881,45 +4042,29 @@
             "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "Fintraffic Tieliikennekeskus",
-              "Fintraffic liikennekeskus valvomo",
-              "traffic control room screens"
+              "hoitaja yksityinen lääkäriasema",
+              "terveyspalvelut työntekijä Suomi",
+              "nurse private clinic Finland"
             ]
           },
           {
             "candidates": [
               {
                 "approved": false,
-                "fit_score": 6,
-                "image_sha256": "8b9ac420e8e7dc282ea2af23662ea8551a788a303aeb5cbe48610f89c527aecb",
-                "license": "Unsplash License",
-                "reason": "The road restrictions relate contextually to the article's closed lane, but the image does not show the selected traffic control room, monitoring screens or operators. No visible evidence establishes the reported accident or its location. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/traffic-light-signals-construction-zone-on-a-highway-ERn7UYu1afA?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
                 "fit_score": 5,
-                "image_sha256": "c22e1bcb1c0dce93653de1a14893b81c95e5f861a1dbe41e8bfbeee119a806e8",
+                "image_sha256": "75de5c4c0ed12a69c9e7d879d68bf1ba3288b6e109777f2ed602751921fed63f",
                 "license": "Unsplash License",
-                "reason": "The road and warning sign provide traffic context for the article, but no accident or closed lane is clearly documented. The selected traffic control room, monitoring screen wall and operators are absent. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/road-sign-indicating-two-way-traffic-ahead-on-a-highway-HSsXe3XJ3Dc?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 4,
-                "image_sha256": "44590d522f4cac5b54e5baaa3f0a4670597bc95585cf185bd23f5058ac11ca1c",
-                "license": "Unsplash License",
-                "reason": "The image shows ordinary urban traffic, with no visible accident or lane closure. It does not depict the selected traffic control room: neither monitoring screens nor operators at control desks are present. Its relationship to the article is limited to the broad theme of road traffic. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/a-city-street-filled-with-traffic-next-to-tall-buildings-b1Oq-ZHn2SU?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The medical equipment relates broadly to health services mentioned in the article, but the scene does not show a nurse or employees at work. It does not visibly establish a growth company or a private clinic, so the selected concept is absent. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/a-hospital-room-with-a-bed-and-medical-equipment-RfanFy_lHp8?utm_source=uutistenlukija&utm_medium=referral"
               }
             ],
             "concept_rank": 3,
             "outcome": "no_qualifying_candidate",
             "provider": "unsplash",
             "queries": [
-              "Fintraffic Tieliikennekeskus",
-              "Fintraffic liikennekeskus valvomo",
-              "traffic control room screens"
+              "hoitaja yksityinen lääkäriasema",
+              "terveyspalvelut työntekijä Suomi",
+              "nurse private clinic Finland"
             ]
           },
           {
@@ -3928,9 +4073,9 @@
             "outcome": "no_qualifying_candidate",
             "provider": "wikimedia",
             "queries": [
-              "Fintraffic Tieliikennekeskus",
-              "Fintraffic liikennekeskus valvomo",
-              "traffic control room screens"
+              "hoitaja yksityinen lääkäriasema",
+              "terveyspalvelut työntekijä Suomi",
+              "nurse private clinic Finland"
             ]
           },
           {
@@ -3939,72 +4084,88 @@
             "outcome": "no_qualifying_candidate",
             "provider": "google",
             "queries": [
-              "Fintraffic Tieliikennekeskus",
-              "Fintraffic liikennekeskus valvomo",
-              "traffic control room screens"
+              "hoitaja yksityinen lääkäriasema",
+              "terveyspalvelut työntekijä Suomi",
+              "nurse private clinic Finland"
             ]
           }
         ],
         "selected": {
           "concept_rank": 2,
-          "fit_score": 9,
-          "image_sha256": "00c7fdad5796f1b026f223b3d287cd98c40029d89de041dfcbb5302e8aadf76b",
-          "kind": "generated"
+          "fit_score": 8,
+          "image_sha256": "d541f96d4e2afd4797f4cb76d7b18a8c358d8ad68baac2447e4a5aafc2dfea21",
+          "kind": "real"
         },
         "version": "article-first-v1"
       },
-      "sha256": "00c7fdad5796f1b026f223b3d287cd98c40029d89de041dfcbb5302e8aadf76b",
-      "source_url": "https://uutistenlukija.fi/ai-kuvat/",
-      "subject": "Suljettu ajokaista talvi-illan valtatiellä",
-      "url": "https://uutistenlukija.fi/media/00c7fdad5796f1b026f223b3d287cd98c40029d89de041dfcbb5302e8aadf76b.jpg"
+      "source_url": "https://unsplash.com/photos/yellow-building-crane-ER4u3Kr_npI?utm_source=uutistenlukija&utm_medium=referral",
+      "stock_provenance": {
+        "download_tracking": {
+          "successful": true,
+          "url": "https://api.unsplash.com/photos/ER4u3Kr_npI/download?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw0fHx0b3dlciUyMGNyYW5lJTIwY29uc3RydWN0aW9uJTIwc2l0ZXxlbnwwfDB8fHwxNzk3NDk5MTE0fDA"
+        },
+        "image_url": "https://images.unsplash.com/photo-1569169513673-2cecbfc943a9?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw0fHx0b3dlciUyMGNyYW5lJTIwY29uc3RydWN0aW9uJTIwc2l0ZXxlbnwwfDB8fHwxNzk3NDk5MTE0fDA&w=1536&q=80&fm=jpg&fit=crop",
+        "photo_id": "ER4u3Kr_npI",
+        "photo_url": "https://unsplash.com/photos/yellow-building-crane-ER4u3Kr_npI?utm_source=uutistenlukija&utm_medium=referral",
+        "photographer": "Heye Jensen",
+        "photographer_url": "https://unsplash.com/@heyeje?utm_source=uutistenlukija&utm_medium=referral",
+        "provider": "unsplash",
+        "query": "tower crane construction site",
+        "retrieved_at": "2026-12-17T09:18:58Z"
+      },
+      "stock_provenance_sha256": "e3dfbf1afae3b1c6b37eaec9b852f1f770d83847012bd57af12ff32af98a8e08",
+      "url": "https://images.unsplash.com/photo-1569169513673-2cecbfc943a9?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw0fHx0b3dlciUyMGNyYW5lJTIwY29uc3RydWN0aW9uJTIwc2l0ZXxlbnwwfDB8fHwxNzk3NDk5MTE0fDA&w=1536&q=80&fm=jpg&fit=crop"
     },
     "paragraphs": [
       {
         "source_ids": [
           "A"
         ],
-        "text": "Hämeenkyrössä tiellä 3 on sattunut onnettomuus, ja yksi ajokaista on suljettu liikenteeltä. Kyseessä on Tampereen ja Vaasan välinen tie. Onnettomuuspaikka on Sarkkilan ja Ahrolan välillä."
+        "text": "Suomessa oli vuonna 2025 yhteensä 2 503 kasvuyritystä, kertoo Tilastokeskus 17. joulukuuta 2026 julkaistussa tilastossaan. Määrä on 19 prosenttia pienempi kuin vuonna 2024. Luku on vuosimuutos, ja se kattaa kaikki toimialat."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Fintrafficin Tieliikennekeskuksen mukaan tilanne alkoi keskiviikkona 16.12.2026 kello 17.24 Suomen aikaa. Ensimmäinen tiedote julkaistiin minuuttia myöhemmin kello 17.25. Viimeisin, kahdeksas versio on julkaistu kello 17.35."
+        "text": "Kasvuyritysten määrä väheni kaikilla toimialoilla paitsi rahoitus- ja vakuutustoiminnassa. Eniten se väheni taiteiden, viihteen ja virkistyksen toimialalla. Tilastokeskuksen mukaan tällä toimialalla oli kuitenkin yhä huomattavasti enemmän kasvuyrityksiä kuin vuonna 2023."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Tiedotteessa ei kerrota onnettomuuden syytä, osallisia ajoneuvoja eikä arviota siitä, milloin ajokaista avataan. Ajantasaiset liikenne- ja kelitiedot löytyvät Fintrafficin liikennetilannepalvelusta osoitteesta liikennetilanne.fintraffic.fi."
+        "text": "Kasvuyrityksissä oli vuonna 2025 töissä 203 600 ihmistä. Niiden työllistämien ihmisten määrä väheni kaikilla toimialoilla paitsi rakentamisessa."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Liikennetietojen lähde Fintraffic / digitraffic.fi, lisenssi CC 4.0 BY."
+        "text": "Kasvuyrityksiä oli eniten kaupan alalla, jossa niitä oli 320. Eniten työntekijöitä kasvuyrityksillä oli terveys- ja sosiaalipalveluissa, yhteensä 33 500."
+      },
+      {
+        "source_ids": [
+          "A"
+        ],
+        "text": "Terveys- ja sosiaalipalvelujen kasvuyritysten työntekijät olivat noin 16 prosenttia kaikkien kasvuyritysten työntekijöistä. Osuus on Uutistenlukijan laskelma Tilastokeskuksen luvuista."
       }
     ],
-    "summary": "Onnettomuus sulki ajokaistan Tampereen ja Vaasan välisellä valtatiellä Sarkkilan ja Ahrolan välillä keskiviikkona 16.12.2026 kello 17.24 alkaen. Tiedotteessa ei kerrota, milloin kaista avataan.",
-    "title": "Tie 3:lla onnettomuus Hämeenkyrössä, ajokaista suljettu"
+    "summary": "Kasvuyrityksiä oli viime vuonna 2 503, ja ne työllistivät 203 600 ihmistä. Yritysten määrä väheni edellisvuodesta kaikilla toimialoilla rahoitus- ja vakuutustoimintaa lukuun ottamatta.",
+    "title": "Kasvuyritysten määrä väheni 19 prosentilla vuonna 2025"
   },
   "review": {
     "approved": true,
-    "draft_sha256": "b89df18821e2feeb32656aae771780eddf12683ae109f5e6253e17bdfc11fb3e",
+    "draft_sha256": "6c5aacfdc77a49702308c895515f851c9b4c69c00108ebcf8668ef83c5214305",
     "fixable": false,
     "reasons": [
-      "Paketissa on vain yksi uutislähde, A (Fintraffic Tieliikennekeskuksen liikennetiedote GUID50474952, related_sources 0). Otsikko, ingressi, avaus ja ydin perustuvat kokonaan siihen. RIGHTS-dokumentti todistaa vain uudelleenkäyttöluvan, ei uutisväitteitä.",
-      "Tie, paikka ja vaikutus vastaavat lähdettä A: tie 3 välillä Tampere–Vaasa, Hämeenkyrö, tarkemmin Sarkkila–Ahrola. Liikennevaikutukset ovat lähteessä muodossa 'Onnettomuus; Ajokaista suljettu liikenteeltä'. Ingressin sana 'valtatiellä' ei ole lähteen sanamuoto, mutta se vastaa tien 3 virallista tieluokkaa eikä muuta sisältöä.",
-      "Ajat on tarkistettu lähteestä A. Tilanne alkaa 16.12.2026 klo 17.24, julkaisu klo 17.25 ja viimeisin, 8. versio klo 17.35 Suomen aikaa. Lähteen published_at 15:35:52 UTC vastaa klo 17.35 Suomen aikaa. 16.12.2026 on keskiviikko. Luonnos ei laajenna aluetta eikä keksi ajankohtia.",
-      "Luonnos ei päättele vakavuutta, syytä tai henkilövahinkoja. Se toteaa oikein, ettei tiedotteessa kerrota syytä, osallisia ajoneuvoja eikä avausarviota. Ingressin muotoilu 'Onnettomuus sulki ajokaistan' perustuu lähteen A onnettomuustiedotteen liikennevaikutuksiin.",
-      "Uusi vaikutus on päätien ajokaistan sulkeminen Hämeenkyröllä. Käytännön apuna juttu ohjaa lähteen A mainitsemaan palveluun liikennetilanne.fintraffic.fi. Lähde ei ilmoita seuraavaa tarkistus- tai avauspäivää, eikä luonnos keksi sellaista tai lupaa seurantaa.",
-      "Tilanne on lähteen mukaan aktiivinen (rajapintakysely inactiveHours=0, viimeisin versio 17.35). Kyse ei siis ole pelkästä päättyneestä häiriöstä. Teksti on omin sanoin tiivistetty eikä tiedotteen suora toisto. Juttu ei sisällä henkilötietoja eikä yksityistä ahdinkoa.",
-      "Vaadittu attribuutio 'Liikennetietojen lähde Fintraffic / digitraffic.fi, lisenssi CC 4.0 BY.' on mukana täsmällisenä. Lähteen A reuse-tiedot ja RIGHTS-dokumentti kertovat CC BY 4.0 -luvasta.",
-      "Otsikko 'Tie 3:lla onnettomuus Hämeenkyrössä, ajokaista suljettu' on 55 merkkiä, ja tärkein asia on alussa. Kategoria Kotimaa sopii aiheeseen. Kieli on neutraalia ja ymmärrettävää.",
-      "Kuva on tekoälyllä tuotettu. Siinä on kolme järjestettyä konseptia, ja jokaiselle konseptille on haettu kuvia Pexelsistä, Unsplashista, Wikimediasta ja Googlesta. Yksikään todellinen kuva ei saavuttanut sovitusarvoa 8 (paras 6).",
-      "Valittu kuva vastaa korkeimmalle sijoitettua turvallista konseptia (rank 2), koska rank 1 on merkitty safe_to_generate:false. Erillinen pikselitarkastus antoi sovitusarvon 9, molemmat must_show-elementit näkyvät, eikä kuvassa ole ihmisiä, ajoneuvoja tai luettavaa tekstiä. Must_avoid-rajat täyttyvät.",
-      "Kuvan konkreettiset kohteet, eli kartioin ja varoitusvaloin suljettu ajokaista talvi-illan kaksikaistaisella tiellä, liittyvät suoraan jutun ytimeen, suljettuun ajokaistaan.",
-      "Kuvamerkinnät ovat kunnossa: krediitti 'AI-kuvitus' ja kuvateksti 'AI-generoitu kuva. Ei valokuva tapahtumasta.' Kuvatietueet ovat source_packetissa ja draftissa samanlaiset, ja image_sha256-arvot ovat yhtenevät. Article_text_sha256-sidontaa en pysty laskemaan ilman työkaluja, eikä aineistossa ole näyttöä ristiriidasta.",
-      "Päätös koskee vain tätä tarkastettua versiota. Se ei ole itsenäinen todiste lähteen totuudesta eikä julkaisulupa."
+      "Paketissa on yksi lähde, Tilastokeskuksen tilastojulkaisu A, julkaistu 17.12.2026 klo 06.00 UTC eli 08.00 Suomen aikaa. Related-lähteitä ei ole (related_sources 0), joten kaikki väitteet nojaavat A:han ja jokaisen kappaleen source_ids ['A'] on oikein.",
+      "Luvut on tarkistettu A:sta. Vuonna 2025 kasvuyrityksiä oli 2 503 kaikilla toimialoilla, ja määrä laski 19 prosenttia vuodesta 2024. Kasvuyritysten työntekijöitä oli 203 600, kaupan alalla oli 320 kasvuyritystä ja terveys- ja sosiaalipalveluissa 33 500 työntekijää, mikä on toimialoista eniten. Kaikki luvut vastaavat lähdettä täsmälleen.",
+      "Toimialapoikkeukset ja epävarmuus säilyvät A:n mukaisina. Yritysten määrä laski kaikilla toimialoilla paitsi rahoitus- ja vakuutustoiminnassa. Työllistettyjen määrä laski kaikilla paitsi rakennustoiminnassa; luonnoksen 'rakentamisessa' ei väitä kasvua, mikä on oikein. Taiteiden, viihteen ja virkistyksen toimialalla lasku oli suurin, mutta taso oli yhä selvästi vuotta 2023 korkeampi, ja tämä on attribuoitu Tilastokeskukselle. Lisättyjä syy-seurausväitteitä, yleistyksiä tai mittareiden sekoittamista ei ole: yritysmäärä ja työntekijämäärä pidetään erillään.",
+      "Jutun oma vertailu: terveys- ja sosiaalipalvelujen osuus kasvuyritysten työntekijöistä on noin 16 prosenttia. Tämä vastaa lukuja 33 500 / 203 600 ≈ 16,5 %, ja se on merkitty Uutistenlukijan omaksi laskelmaksi Tilastokeskuksen luvuista. Suoraa lukijavaikutusta tai käytännön apua lähde ei kerro, eikä juttu keksi sellaista.",
+      "Seuraavaa tarkistuspäivää lähde A ei ilmoita, joten päivä ei ole tiedossa. Luonnos ei myöskään esitä keksittyä seurantalupausta.",
+      "Otsikko 'Kasvuyritysten määrä väheni 19 prosentilla vuonna 2025' on 54 merkkiä eli alle 60 merkin tavoitteen. Toimija ja täsmällinen luku ovat heti alussa, eikä otsikossa ole varoitusväriä tai järjestelmäjargonia. Sanamuoto on lähellä A:n otsikkoa, mutta kyse on lyhyestä faktaväitteestä, ja A:n CC BY 4.0 -lupa sallii muokatun käytön.",
+      "Ingressi ei toista ensimmäistä kappaletta lähes samasanaisesti, ja 'viime vuonna' viittaa oikein vuoteen 2025. Leipätekstissä ei ole raakaa verkko-osoitetta, erillistä Lähde-riviä, teknistä metadataa eikä täyteluetteloa puuttuvista tiedoista. Tilastokeskus nimetään lähteeksi leipätekstissä, mikä täyttää RIGHTS-asiakirjan vähimmäisviittausvaatimuksen. Kieli on neutraalia ja ymmärrettävää. Kategoria Talous sopii aiheeseen.",
+      "Kuva: oikea Unsplash-valokuva, kuvaaja Heye Jensen. Kuvassa on keltainen torninosturi ja rakennustelineiden ympäröimä betonirunko, eikä siinä ole ihmisiä tai luettavaa tekstiä. Kuva liittyy artikkelin konkreettiseen havaintoon, että rakentaminen oli ainoa toimiala, jolla kasvuyritysten työllistämien määrä ei laskenut. Yhteys on siis jutun oma sisältö eikä pelkkä yleinen talouskategoria. Puuttuva lumi ja talviolosuhteet ovat sommittelurekvisiittaa, eivätkä ne yksin hylkää kuvaa. Must_avoid-rajat täyttyvät.",
+      "Kuvan valintanäyttö on kunnossa. Konseptin 1 (Tilastokeskuksen toimitalo) haut neljästä palvelusta eivät tuottaneet kelpaavaa ehdokasta, joten konseptin 2 valinta on perusteltu. Valitun kuvan exact-pixel-sovitus koko artikkeliin on 8/10, mikä täyttää vähimmäisvaatimuksen. Kaikki kolme konseptia on haettu, Unsplash-lisenssi ja latausseuranta ovat kunnossa, kuvateksti merkitsee kuvan kuvituskuvaksi ja alt-teksti vastaa kuvausta. Draftin ja source_packetin kuvatietueet ovat sisällöltään yhtenevät, eikä annetuissa täydellisissä tiivistearvoissa näy ristiriitaa.",
+      "Tämä päätös on arvio tästä täsmällisestä versiosta. Se ei ole itsenäinen todiste lähteen totuudesta eikä julkaisulupa."
     ]
   }
 }
