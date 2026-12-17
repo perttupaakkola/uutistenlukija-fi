@@ -45,6 +45,9 @@ WINDOWS = {
     "/oppaat/kunnallisvero-2027/": Window(
         "municipal-tax", "Kunnallisvero 2027", "Kuntien tuloveroprosentit, muutokset ja ladattava taulukko.",
         "2026-12-09", "2028-01-01", 50),
+    "/oppaat/verokortti-2027/": Window(
+        "tax-card", "Verokortti 2027", "Veroprosentti, tuloraja, asteikko ja palkansaajan maksut.",
+        "2026-12-17", "2027-04-01", 62),
     "/oppaat/joulupaketit-2026/": Window(
         "parcels", "Joulupaketit 2026", "Viimeiset lähetyspäivät kuljetusyhtiöittäin.",
         "2026-12-01", "2026-12-23", 70),

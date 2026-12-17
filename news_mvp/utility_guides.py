@@ -8,7 +8,7 @@ from datetime import date, datetime, timedelta
 from functools import lru_cache
 from zoneinfo import ZoneInfo
 
-from . import kunnallisvero, new_year
+from . import kunnallisvero, new_year, verokortti
 from .christmas_lidl import LIDL_CHECKED, LIDL_ROWS
 from .christmas_smarket import SMARKET_CHECKED, SMARKET_ROWS
 from .christmas_sale_alepa import SALE_ALEPA_CHECKED, SALE_ALEPA_ROWS
@@ -45,7 +45,7 @@ XMAS_POST_SOURCE = 'https://www.matkahuolto.fi/joulu/paketit'
 LUCIA_SOURCE = 'https://www.folkhalsan.fi/fi/uutisia/2026/november/suomen-lucia-2026'
 CAROLS_SOURCE = 'https://www.helsinginseurakunnat.fi/artikkelit/kauneimmatjoululaulutkutsuukirkkoihin-katsotaaltatapahtumienajatjapaikat'
 TAX_SOURCE = 'https://www.vero.fi/henkiloasiakkaat/maksaminen/veronpalautukset/veronpalautuksen-maara-ja-maksupaivat/'
-GUIDE_PATHS = ('/oppaat/kellojen-siirto-2026/', '/oppaat/talvirenkaat-2026/', '/oppaat/palovaroittimen-tarkistus/', '/oppaat/liputuspaivat-2026/', '/oppaat/influenssarokotus-2026/', '/oppaat/koronarokotus-2026/', '/oppaat/sahkokatko/', '/oppaat/pyhainpaiva-halloween-2026/', '/oppaat/isanpaiva-2026/', '/oppaat/pikkujoulut-2026/', '/oppaat/koulujen-loma-ajat-2026-2027/', '/oppaat/veronpalautus-2026/', '/oppaat/eduskuntavaalit-2027/', '/oppaat/pyhapaivat-2027/', '/oppaat/adventti-2026/', '/oppaat/black-friday-2026/', '/oppaat/elakkeet-2027/', '/oppaat/kaamos-2026/', '/oppaat/taysikuu-2026-2027/', '/oppaat/kelan-maksupaivat-2026-2027/', '/oppaat/paasiainen-2027/', '/oppaat/joulu-2026/', '/oppaat/itsenaisyyspaiva-2026/', '/oppaat/joulumarkkinat-2026/', '/oppaat/halloween-tapahtumat-2026/', '/oppaat/laskettelukausi-2026-2027/', '/oppaat/joulupaketit-2026/', '/oppaat/kauneimmat-joululaulut-2026/', '/oppaat/isanpaiva-tervehdykset-2026/', '/oppaat/lucian-paiva-2026/', '/oppaat/valityspalkkiot-2026/', '/oppaat/uudenvuoden-ilotulitukset-2026/', '/oppaat/kunnallisvero-2027/')
+GUIDE_PATHS = ('/oppaat/kellojen-siirto-2026/', '/oppaat/talvirenkaat-2026/', '/oppaat/palovaroittimen-tarkistus/', '/oppaat/liputuspaivat-2026/', '/oppaat/influenssarokotus-2026/', '/oppaat/koronarokotus-2026/', '/oppaat/sahkokatko/', '/oppaat/pyhainpaiva-halloween-2026/', '/oppaat/isanpaiva-2026/', '/oppaat/pikkujoulut-2026/', '/oppaat/koulujen-loma-ajat-2026-2027/', '/oppaat/veronpalautus-2026/', '/oppaat/eduskuntavaalit-2027/', '/oppaat/pyhapaivat-2027/', '/oppaat/adventti-2026/', '/oppaat/black-friday-2026/', '/oppaat/elakkeet-2027/', '/oppaat/kaamos-2026/', '/oppaat/taysikuu-2026-2027/', '/oppaat/kelan-maksupaivat-2026-2027/', '/oppaat/paasiainen-2027/', '/oppaat/joulu-2026/', '/oppaat/itsenaisyyspaiva-2026/', '/oppaat/joulumarkkinat-2026/', '/oppaat/halloween-tapahtumat-2026/', '/oppaat/laskettelukausi-2026-2027/', '/oppaat/joulupaketit-2026/', '/oppaat/kauneimmat-joululaulut-2026/', '/oppaat/isanpaiva-tervehdykset-2026/', '/oppaat/lucian-paiva-2026/', '/oppaat/valityspalkkiot-2026/', '/oppaat/uudenvuoden-ilotulitukset-2026/', '/oppaat/kunnallisvero-2027/', '/oppaat/verokortti-2027/')
 
 # These dates are the latest authored changes in each guide's data block, taken
 # from repository history.  They are deliberately data, not datetime.now(): a
@@ -57,7 +57,7 @@ GUIDE_UPDATED = (
     '2026-10-14', '2026-10-18', '2026-10-15', '2026-10-15', '2026-10-16',
     '2026-10-16', '2026-12-17', '2026-11-19', '2026-12-11', '2026-11-01',
     '2026-11-03', '2026-12-08', '2026-11-17', '2026-11-02', '2026-12-14', '2026-11-18',
-    None, kunnallisvero.UPDATED,  # New Year carries its own reviewed revision.
+    None, kunnallisvero.UPDATED, verokortti.UPDATED,  # New Year carries its own reviewed revision.
 )
 
 # Event guides are intentionally first in llms.txt. Legacy guides reference
@@ -502,7 +502,7 @@ def guides(now) -> tuple[dict, ...]:
                  ('Saako veronpalautukselle korkoa?', '<p>Kyllä. Verohallinto maksaa veronpalautukselle hyvityskorkoa 1.2.2026 alkaen maksupäivään asti. Vuonna 2026 korko on 0,5 prosenttia. Korkoa ei näy verotuspäätöksen summassa, vaan se lisätään palautukseen maksupäivänä. Siksi tilille tuleva summa on yleensä hieman päätöksessä näkyvää suurempi.</p>'),
                  ('Jäännösvero eli mätkyt loppuvuonna', '<ul><li>Verotus päättyy syyskuussa: jäännösveron 1. erä <strong>ma 2.11.2026</strong>, 2. erä ma 4.1.2027</li><li>Verotus päättyy lokakuussa: 1. erä <strong>ti 1.12.2026</strong>, 2. erä ma 1.2.2027</li><li>Verotus päättyi elokuussa: 2. erä ti 1.12.2026</li></ul><p>Eräpäivät näkyvät myös verotuspäätöksessä ja OmaVerossa.</p>'),
                  ('Mitä tästä ei voi päätellä?', '<p>Sivu kertoo Verohallinnon yleiset maksupäivät henkilöasiakkaille. Oman palautuksesi määrä ja päivä ratkeavat vain omasta verotuspäätöksestäsi. Yritysten ja yhteisöjen veronpalautuksilla on omat maksupäivänsä. Tämä ei ole veroneuvontaa yksittäiseen tilanteeseen.</p>')),
-             related=(('/oppaat/kunnallisvero-2027/', 'Kunnallisvero 2027: kaikkien kuntien veroprosentit'), ('/oppaat/pikkujoulut-2026/', 'Pikkujoulut 2026: päivät ja ideat'), ('/oppaat/isanpaiva-2026/', 'Isänpäivä 2026: liputus ja lahjaideat'), ('/oppaat/koulujen-loma-ajat-2026-2027/', 'Hiihtoloma 2027 ja koulujen lomat'), ('/oppaat/kellojen-siirto-2026/', 'Kellojen siirto 2026: su 25.10.'), ('/categories/kotimaa/', 'Kotimaan uutiset'))),
+             related=(('/oppaat/verokortti-2027/', 'Verokortti 2027: veroprosentti, tuloraja ja maksut'), ('/oppaat/kunnallisvero-2027/', 'Kunnallisvero 2027: kaikkien kuntien veroprosentit'), ('/oppaat/pikkujoulut-2026/', 'Pikkujoulut 2026: päivät ja ideat'), ('/oppaat/isanpaiva-2026/', 'Isänpäivä 2026: liputus ja lahjaideat'), ('/oppaat/koulujen-loma-ajat-2026-2027/', 'Hiihtoloma 2027 ja koulujen lomat'), ('/oppaat/kellojen-siirto-2026/', 'Kellojen siirto 2026: su 25.10.'), ('/categories/kotimaa/', 'Kotimaan uutiset'))),
         dict(path=GUIDE_PATHS[12], title='Eduskuntavaalit 2027: vaalipäivä su 18.4.2027, ennakkoäänestys 7.–13.4.',
              description='Seuraavat eduskuntavaalit pidetään sunnuntaina 18.4.2027. Ennakkoäänestys kotimaassa 7.–13.4. ja ulkomailla 7.–10.4.2027. Kuka saa äänestää, mitä mukaan ja milloin ovat seuraavat vaalit.',
              answer='Seuraavat eduskuntavaalit pidetään sunnuntaina 18.4.2027. Vaalipäivänä äänestyspaikat ovat auki kello 9–20. Ennakkoon voi äänestää kotimaassa keskiviikosta 7.4. tiistaihin 13.4.2027 ja ulkomailla 7.–10.4.2027. Äänestää saa jokainen Suomen kansalainen, joka täyttää 18 vuotta viimeistään vaalipäivänä, asuinpaikasta riippumatta. Vuonna 2026 ei ole lainkaan säännönmukaisia vaaleja.',
@@ -568,7 +568,7 @@ def guides(now) -> tuple[dict, ...]:
                  ('Jäätkö eläkkeelle vuodenvaihteessa?', '<p>Uuden eläkkeen määrään vaikuttaa palkkakerroin, joka nostaa työuran ansiot eläkkeen alkamisvuoden tasolle. ETK arvioi palkkakertoimen nousevan vuonna 2027 noin 3,5 prosenttia, eli enemmän kuin työeläkeindeksin. Siksi vuoden 2027 puolella eläkkeelle jäävä saa todennäköisesti hieman suuremman tarkistuksen kuin joulukuussa 2026 eläkkeelle jäävä. Ero on yleensä pieni; työssä jatkamisen, verotuksen ja Kelan etuuksien vaikutus kannattaa katsoa kokonaisuutena. Eläkehakemus kannattaa jättää noin kuukausi ennen eläkkeen alkua.</p>'),
                  ('Pitääkö korotusta hakea?', '<p>Ei. Kela ja työeläkelaitokset tekevät indeksikorotukset automaattisesti tammikuun maksuun. Kela lähettää muutoksesta päätöksen tai ilmoituksen, ja työeläkkeen saajat saavat vuosi-ilmoituksen eläkelaitokseltaan. Muista tarkistaa myös uusi verokortti, sillä eläkkeen kasvu voi muuttaa ennakonpidätystä.</p>'),
                  ('Mitä tästä ei voi päätellä?', '<p>Sivu kertoo täydet euromäärät ja yleiset korotusprosentit. Oma kansaneläke, asumistuki tai toimeentulotuki riippuu muista tuloista ja asumisesta, joten tarkka summa selviää Kelan päätöksestä. Työeläkkeen 2,6 prosenttia on arvio, kunnes ministeriö vahvistaa sen.</p>')),
-             related=(('/oppaat/kunnallisvero-2027/', 'Kunnallisvero 2027: kaikkien kuntien veroprosentit'), ('/oppaat/veronpalautus-2026/', 'Veronpalautus 2026: maksupäivät'), ('/oppaat/influenssarokotus-2026/', 'Influenssarokotus 2026'), ('/oppaat/sahkokatko/', 'Sähkökatko: mitä tehdä'), ('/oppaat/pyhapaivat-2027/', 'Pyhäpäivät 2027'), ('/categories/talous/', 'Talousuutiset'))),
+             related=(('/oppaat/verokortti-2027/', 'Verokortti 2027: veroprosentti, tuloraja ja maksut'), ('/oppaat/kunnallisvero-2027/', 'Kunnallisvero 2027: kaikkien kuntien veroprosentit'), ('/oppaat/veronpalautus-2026/', 'Veronpalautus 2026: maksupäivät'), ('/oppaat/influenssarokotus-2026/', 'Influenssarokotus 2026'), ('/oppaat/sahkokatko/', 'Sähkökatko: mitä tehdä'), ('/oppaat/pyhapaivat-2027/', 'Pyhäpäivät 2027'), ('/categories/talous/', 'Talousuutiset'))),
         dict(path=GUIDE_PATHS[17], title='Kaamos 2026: milloin kaamos alkaa? Päivän pituus kaupungeittain Helsingistä Utsjoelle',
              description='Milloin kaamos alkaa 2026? Utsjoella aurinko ei nouse 26.11.2026–16.1.2027, Ivalossa 4.12.–8.1. ja Kittilässä 14.–29.12. Päivän pituus Helsingissä, Tampereella, Oulussa ja Rovaniemellä 1.11., 1.12. ja talvipäivänseisauksena 21.12.',
              answer='Kaamos alkaa vuonna 2026 ensimmäisenä Suomen pohjoisimmissa kylissä: Nuorgamissa aurinko ei laskelmamme mukaan nouse 25.11.2026–16.1.2027 ja Utsjoella 26.11.2026–16.1.2027. Ivalossa kaamos on noin 4.12.2026–8.1.2027, Kittilässä 14.–29.12. ja Sodankylässä vain talvipäivänseisauksen ympärillä 19.–23.12. Rovaniemellä aurinko nousee lyhyesti joka päivä, ja Helsingissä lyhin päivä 21.12.2026 on noin 5 tuntia 49 minuuttia.',
@@ -766,6 +766,7 @@ def guides(now) -> tuple[dict, ...]:
              related=(('/categories/talous/', 'Talousuutiset'), ('/oppaat/veronpalautus-2026/', 'Veronpalautus 2026: maksupäivät'), ('/oppaat/elakkeet-2027/', 'Eläkkeet 2027'))),
         new_year.guide(GUIDE_PATHS[31], ORIGIN, _anchor, now),
         kunnallisvero.guide(GUIDE_PATHS[32], ORIGIN),
+        verokortti.guide(GUIDE_PATHS[-1], ORIGIN),
     )
     if len(result) != len(GUIDE_UPDATED):
         raise ValueError('Every utility guide needs a real editorial update date')

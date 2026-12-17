@@ -21,6 +21,7 @@ _SERVICES = {
     "new-year": r"\b(?:uuden\s?vuoden|uusivuosi).*\b(?:ilotulitu|juhl|valotaide|ohjelm)|"
                 r"\bilotulitu.*\b(?:uutena\s?vuotena|uuden\s?vuoden)",
     "municipal-tax": r"\b(?:kunnallisvero|kuntavero|(?:kunnan|kuntien) tuloveroprosent)",
+    "tax-card": r"\b(?:(?:muutos)?verokort\w*|tuloveroasteik\w*|työttömyysvakuutusmaksu\w*)",
     "parcels": r"\bjoulu(?:paket|post|lähety)",
     "carols": r"\bkauneim\w* joululaulu",
     "payments": r"\bkelan?\b.*\b(?:maksupäiv|maksuaika)",

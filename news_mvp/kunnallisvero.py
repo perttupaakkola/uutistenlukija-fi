@@ -211,6 +211,7 @@ def guide(path, origin):
                 source=VERO_SOURCE, source_label='Verohallinto: vahvistetut tuloveroprosentit 2027',
                 sections=sections, downloads={CSV_NAME: csv_data(rows)},
                 structured_data=(article, dataset),
-                related=(('/oppaat/veronpalautus-2026/', 'Veronpalautus 2026: maksupäivät'),
+                related=(('/oppaat/verokortti-2027/', 'Verokortti 2027: veroprosentti, tuloraja ja maksut'),
+                         ('/oppaat/veronpalautus-2026/', 'Veronpalautus 2026: maksupäivät'),
                          ('/oppaat/elakkeet-2027/', 'Eläkkeet 2027'),
                          ('/categories/talous/', 'Talousuutiset')))
