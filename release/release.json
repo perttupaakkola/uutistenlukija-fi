@@ -4,351 +4,56 @@
   "origin": "https://uutistenlukija.fi",
   "ga4_id": "G-35XERS8V6J",
   "source_commit": "a0606727a77e6ce1003a1f6e529e852b76135cdc",
-  "job_id": "f29d9a89ab40a5de128fc68e1847bd61fd10b8191911bf0afe9d3bc776356ead",
-  "packet_sha256": "1579f6a612547effebcd76eba7484124c688690a4e99da976cd03963cbf61bc2",
-  "draft_sha256": "6c5aacfdc77a49702308c895515f851c9b4c69c00108ebcf8668ef83c5214305",
-  "image_sha256": null,
+  "job_id": "db4c2a142c2e4b456738ec73b342b5ed1ecf0f5d17def6634dc7cf9d88137fb2",
+  "packet_sha256": "61628489fc8ab5a4d5403b6e7b22d455f22fe8bbc9abc2e3137ef0d432543d55",
+  "draft_sha256": "d37ba2a23fa99293825a8add42ccf0b71dc44411e3b067983890c8e0a08c4a9a",
+  "image_sha256": "f176d9034e75ef4795955338c598e02123dee0cd20fc7c8287535c95ff4187a2",
   "text_only": {
     "policy": "official-text-v1",
     "policy_sha256": "d01ef84b79a4da8fa0dfa006a670e7fcb06acd84f4a5adaa43a0536b0f4742c8",
-    "provenance_sha256": "b9de2f98f9ef0173376b7a1d48ce6a75145e22cfa16e55044c44b1b44a7735b9"
+    "provenance_sha256": "f8242f991083ef2b926863fbbf3421048e43a8938c3608ac5818cc0234e99e3b"
   },
-  "stock_image": {
-    "alt": "Kuvituskuva: Keltainen torninosturi kohoaa keskeneräisen betonirakennuksen ja sitä ympäröivien rakennustelineiden yläpuolella.",
-    "caption": "Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.",
-    "classifier_output": {
-      "category": "Talous",
-      "concepts": [
-        {
-          "depictable_scene": "Exterior of the Statistics Finland (Tilastokeskus) office building in Helsinki in daylight, showing the main facade and entrance area as a real licensed photograph.",
-          "must_avoid": [
-            "unrelated buildings presented as Tilastokeskus",
-            "identifiable people as main subject"
-          ],
-          "must_show": [
-            "office building facade"
-          ],
-          "rank": 1,
-          "safe_to_generate": false,
-          "search_queries": [
-            "Tilastokeskus toimitalo",
-            "Tilastokeskus rakennus Helsinki",
-            "Statistics Finland building",
-            "Statistics Finland headquarters Helsinki"
-          ],
-          "subject": "Tilastokeskus"
-        },
-        {
-          "depictable_scene": "A multi-storey apartment building under construction in a Finnish city in overcast winter daylight. The grey concrete frame rises several floors, wrapped partly in metal scaffolding, with a tall yellow tower crane above it. Stacks of construction materials and a few site containers stand on snowy ground in front. Realistic documentary photo style.",
-          "must_avoid": [
-            "people",
-            "faces",
-            "hands or other body parts",
-            "readable text or logos",
-            "cartoon or glossy 3D style"
-          ],
-          "must_show": [
-            "tower crane",
-            "concrete building frame with scaffolding"
-          ],
-          "rank": 2,
-          "safe_to_generate": true,
-          "search_queries": [
-            "rakennustyömaa nosturi",
-            "kerrostalo työmaa talvi",
-            "tower crane construction site",
-            "concrete frame scaffolding building"
-          ],
-          "subject": "Rakennustyömaa: rakentamisessa kasvuyritysten työllistämien määrä ei vähentynyt"
-        },
-        {
-          "depictable_scene": "A nurse in work clothes at work in a private health clinic in Finland, for example preparing equipment in a treatment room or talking with a patient at a reception desk, as a real licensed photograph.",
-          "must_avoid": [
-            "identifiable patients in sensitive situations",
-            "readable patient information"
-          ],
-          "must_show": [
-            "nurse in clinic treatment room"
-          ],
-          "rank": 3,
-          "safe_to_generate": false,
-          "search_queries": [
-            "hoitaja yksityinen lääkäriasema",
-            "terveyspalvelut työntekijä Suomi",
-            "nurse private clinic Finland",
-            "sosiaalipalvelut hoitotyö"
-          ],
-          "subject": "Kasvuyritysten työntekijät terveys- ja sosiaalipalveluissa"
-        }
-      ],
-      "version": "article-first-v1"
-    },
-    "credit": "Photo by Heye Jensen on Unsplash",
-    "depicted": null,
-    "generated": false,
-    "hotlink": true,
-    "license": "Unsplash License",
-    "license_url": "https://unsplash.com/license",
-    "pixel_review": {
-      "alt_fi": "Keltainen torninosturi kohoaa keskeneräisen betonirakennuksen ja sitä ympäröivien rakennustelineiden yläpuolella.",
-      "approved": true,
-      "article_text_sha256": "e17d29c8a74e0eb52b4719606ca7d60c3fa4f96c8abcd4c466e94aeca436bb32",
-      "concept_sha256": "7a8d6fc0957c3a39ac82ee66700b5fad7c7ed964e6c389e73a43db68cfd7e70b",
-      "description": "A yellow tower crane rises above an unfinished concrete building surrounded by metal scaffolding under a clear blue sky. No people are visible.",
-      "fit_score": 8,
-      "image_sha256": "d541f96d4e2afd4797f4cb76d7b18a8c358d8ad68baac2447e4a5aafc2dfea21",
-      "model": "codex-oauth:gpt-6.1-sol",
-      "must_show_visible": [
-        true,
-        true
-      ],
-      "no_people": true,
-      "reason": "The crane and scaffolded concrete building clearly depict construction, the sector explicitly identified in the article as an exception to declining growth-company employment. Both required elements are visible. The scene lacks the concept's snow and overcast winter conditions, and it does not establish that the site belongs to a growth company.",
-      "reviewed_at": "2026-12-17T09:19:10.589467+00:00",
-      "text_audit": {
-        "examples": [],
-        "readable_text_present": false
-      }
-    },
-    "pixels": {
-      "height": 1024,
-      "mode": "RGB",
-      "variance": 4833.0,
-      "width": 1536
-    },
-    "relevance_check": {
-      "accepted": true,
-      "evidence": "A yellow tower crane rises above an unfinished concrete building surrounded by metal scaffolding under a clear blue sky. No people are visible.",
-      "matched": [
-        "above",
-        "building",
-        "concrete",
-        "crane",
-        "metal",
-        "rises",
-        "scaffolding",
-        "tower",
-        "under",
-        "yellow"
-      ],
-      "method": "vision",
-      "reason": "Exact-pixel full-article score meets the 8/10 threshold"
-    },
-    "selection_evidence": {
-      "article_text_sha256": "e17d29c8a74e0eb52b4719606ca7d60c3fa4f96c8abcd4c466e94aeca436bb32",
-      "decision_sha256": "220fab300298622fc5af185589be223a12b15d78e0f38f5014bcf9823c2264a3",
-      "minimum_real_fit": 8,
-      "searches": [
-        {
-          "candidates": [],
-          "concept_rank": 1,
-          "outcome": "no_qualifying_candidate",
-          "provider": "pexels",
-          "queries": [
-            "Tilastokeskus toimitalo",
-            "Tilastokeskus rakennus Helsinki",
-            "Statistics Finland building"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 1,
-          "outcome": "no_qualifying_candidate",
-          "provider": "unsplash",
-          "queries": [
-            "Tilastokeskus toimitalo",
-            "Tilastokeskus rakennus Helsinki",
-            "Statistics Finland building"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 1,
-          "outcome": "no_qualifying_candidate",
-          "provider": "wikimedia",
-          "queries": [
-            "Tilastokeskus toimitalo",
-            "Tilastokeskus rakennus Helsinki",
-            "Statistics Finland building"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 1,
-          "outcome": "no_qualifying_candidate",
-          "provider": "google",
-          "queries": [
-            "Tilastokeskus toimitalo",
-            "Tilastokeskus rakennus Helsinki",
-            "Statistics Finland building"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 2,
-          "outcome": "no_qualifying_candidate",
-          "provider": "pexels",
-          "queries": [
-            "rakennustyömaa nosturi",
-            "kerrostalo työmaa talvi",
-            "tower crane construction site"
-          ]
-        },
-        {
-          "candidates": [
-            {
-              "approved": false,
-              "fit_score": 6,
-              "image_sha256": "9bf41a21a18da87f26f75c6e80b011cd88c340fd8c56fed881bc80c00d11f990",
-              "license": "Unsplash License",
-              "reason": "The construction site relates to the article's statement that employment in construction growth companies did not decline. Tower cranes are clear, but the dark building does not clearly show a concrete frame with scaffolding, so the selected concept is only partially depicted. One or more required concept elements are not visible.",
-              "source_url": "https://unsplash.com/photos/several-cranes-above-the-buildings-D46mXLsQRJw?utm_source=uutistenlukija&utm_medium=referral"
-            },
-            {
-              "approved": false,
-              "fit_score": 7,
-              "image_sha256": "2a91b65684e9c2924103924aff27e19d3055f433d0309073d01b543f406e04fe",
-              "license": "Unsplash License",
-              "reason": "The visible construction site matches the selected concept and illustrates the article's concrete finding that employment in construction growth companies did not decline. The pixels do not establish that these buildings belong to growth companies or are in Finland. Snow and foreground site containers are absent, but both required visible elements ",
-              "source_url": "https://unsplash.com/photos/yellow-crane-near-building-during-daytime-VoI2jd75M6Q?utm_source=uutistenlukija&utm_medium=referral"
-            },
-            {
-              "approved": true,
-              "fit_score": 8,
-              "image_sha256": "d541f96d4e2afd4797f4cb76d7b18a8c358d8ad68baac2447e4a5aafc2dfea21",
-              "license": "Unsplash License",
-              "reason": "The crane and scaffolded concrete building clearly depict construction, the sector explicitly identified in the article as an exception to declining growth-company employment. Both required elements are visible. The scene lacks the concept's snow and overcast winter conditions, and it does not establish that the site belongs to a growth company.",
-              "source_url": "https://unsplash.com/photos/yellow-building-crane-ER4u3Kr_npI?utm_source=uutistenlukija&utm_medium=referral"
-            }
-          ],
-          "concept_rank": 2,
-          "outcome": "accepted",
-          "provider": "unsplash",
-          "queries": [
-            "rakennustyömaa nosturi",
-            "kerrostalo työmaa talvi",
-            "tower crane construction site"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 3,
-          "outcome": "no_qualifying_candidate",
-          "provider": "pexels",
-          "queries": [
-            "hoitaja yksityinen lääkäriasema",
-            "terveyspalvelut työntekijä Suomi",
-            "nurse private clinic Finland"
-          ]
-        },
-        {
-          "candidates": [
-            {
-              "approved": false,
-              "fit_score": 5,
-              "image_sha256": "75de5c4c0ed12a69c9e7d879d68bf1ba3288b6e109777f2ed602751921fed63f",
-              "license": "Unsplash License",
-              "reason": "The medical equipment relates broadly to health services mentioned in the article, but the scene does not show a nurse or employees at work. It does not visibly establish a growth company or a private clinic, so the selected concept is absent. One or more required concept elements are not visible.",
-              "source_url": "https://unsplash.com/photos/a-hospital-room-with-a-bed-and-medical-equipment-RfanFy_lHp8?utm_source=uutistenlukija&utm_medium=referral"
-            }
-          ],
-          "concept_rank": 3,
-          "outcome": "no_qualifying_candidate",
-          "provider": "unsplash",
-          "queries": [
-            "hoitaja yksityinen lääkäriasema",
-            "terveyspalvelut työntekijä Suomi",
-            "nurse private clinic Finland"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 3,
-          "outcome": "no_qualifying_candidate",
-          "provider": "wikimedia",
-          "queries": [
-            "hoitaja yksityinen lääkäriasema",
-            "terveyspalvelut työntekijä Suomi",
-            "nurse private clinic Finland"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 3,
-          "outcome": "no_qualifying_candidate",
-          "provider": "google",
-          "queries": [
-            "hoitaja yksityinen lääkäriasema",
-            "terveyspalvelut työntekijä Suomi",
-            "nurse private clinic Finland"
-          ]
-        }
-      ],
-      "selected": {
-        "concept_rank": 2,
-        "fit_score": 8,
-        "image_sha256": "d541f96d4e2afd4797f4cb76d7b18a8c358d8ad68baac2447e4a5aafc2dfea21",
-        "kind": "real"
-      },
-      "version": "article-first-v1"
-    },
-    "source_url": "https://unsplash.com/photos/yellow-building-crane-ER4u3Kr_npI?utm_source=uutistenlukija&utm_medium=referral",
-    "stock_provenance": {
-      "download_tracking": {
-        "successful": true,
-        "url": "https://api.unsplash.com/photos/ER4u3Kr_npI/download?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw0fHx0b3dlciUyMGNyYW5lJTIwY29uc3RydWN0aW9uJTIwc2l0ZXxlbnwwfDB8fHwxNzk3NDk5MTE0fDA"
-      },
-      "image_url": "https://images.unsplash.com/photo-1569169513673-2cecbfc943a9?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw0fHx0b3dlciUyMGNyYW5lJTIwY29uc3RydWN0aW9uJTIwc2l0ZXxlbnwwfDB8fHwxNzk3NDk5MTE0fDA&w=1536&q=80&fm=jpg&fit=crop",
-      "photo_id": "ER4u3Kr_npI",
-      "photo_url": "https://unsplash.com/photos/yellow-building-crane-ER4u3Kr_npI?utm_source=uutistenlukija&utm_medium=referral",
-      "photographer": "Heye Jensen",
-      "photographer_url": "https://unsplash.com/@heyeje?utm_source=uutistenlukija&utm_medium=referral",
-      "provider": "unsplash",
-      "query": "tower crane construction site",
-      "retrieved_at": "2026-12-17T09:18:58Z"
-    },
-    "stock_provenance_sha256": "e3dfbf1afae3b1c6b37eaec9b852f1f770d83847012bd57af12ff32af98a8e08",
-    "url": "https://images.unsplash.com/photo-1569169513673-2cecbfc943a9?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw0fHx0b3dlciUyMGNyYW5lJTIwY29uc3RydWN0aW9uJTIwc2l0ZXxlbnwwfDB8fHwxNzk3NDk5MTE0fDA&w=1536&q=80&fm=jpg&fit=crop"
-  },
-  "new_article_files": [],
+  "new_article_files": [
+    "uutiset/helsingin-erityiskoulu-siirtyy-laakson-sairaala-alueelle-db4c2a142c2e/index.html"
+  ],
   "files": {
     "0bce47347326f83e8507a46c6b0c3bdb.txt": "f1a2b584ad8690f8447736e1c18c93360e63182fd2e6fe49ec7359a97c9b40c5",
     "404.html": "a25dfc18c016c28b4839a8016d04070f9d872ea0efcfb59becc47c44833e1e58",
-    "_redirects": "8eccdf9f93c45572366a8c9016990f2ea5d3388226218bbb7e14ef20e9836aad",
+    "_redirects": "65390e5257f5b821fb41324a12bc03c87d93cafb2c62d736d29a6fe323288402",
     "ai-kuvat/index.html": "2844cc55119ccef09d07efaa967ed8cd28baceda63509e7a636ef5055dd170a8",
-    "assets/search-index.json": "2d1010c50969162d105c3005eaf2301e2e375c2835b9fe5aab3aa760918dcb87",
-    "categories/kotimaa/index.html": "c0192ad8be3b86279012ee546d2cfcb0fb5c0698d24ca92a9558bf713ab709fe",
-    "categories/kotimaa/rss.xml": "bb40e9ddc9c62dbaf438045a4e319ecab7e3677f1e6035730e561b60321771d9",
-    "categories/kotimaa/sivu/10/index.html": "e2a0bf59b1ba359657d98d996221ff3255877c1883ae8227c852c1518ee85ca2",
-    "categories/kotimaa/sivu/11/index.html": "3863b803a59ab46f114f254fbeb5dc98878429a7d56213800a88668b9c9ea295",
-    "categories/kotimaa/sivu/12/index.html": "df0822f0bbdb09b0eb54ebdf821ebb0230cca96b03da0c9e49222b9445580f5a",
-    "categories/kotimaa/sivu/13/index.html": "1c238ef4c05a73e8256ded26b0032421211444ade68eed14d10db65545b64a10",
-    "categories/kotimaa/sivu/14/index.html": "9fd84f68913f3882b76ef98c1e3a384e7591fb568ddd8f7d6f700b5cf4e7909e",
-    "categories/kotimaa/sivu/15/index.html": "2a3ebeb42e9b9792a00a11420130f17e553d222b5c6cde4206ec08c1590ed211",
-    "categories/kotimaa/sivu/16/index.html": "925a9f3df8d5b1d81601b9f466c5c4fd5198376ebd2249c1b34aa1a94e8be8a9",
-    "categories/kotimaa/sivu/17/index.html": "cb83099544c7a4684d032cc1e92460ec26311f8b4e0a8a5a2200239bfbc95486",
-    "categories/kotimaa/sivu/18/index.html": "682b6926162537c1e41203c75d37e185852d42f9dc22797953536e4b064bb211",
-    "categories/kotimaa/sivu/19/index.html": "b09e128f1051bca1218672fe4114d5b02a23d99cc59233415a75c2af450f5967",
-    "categories/kotimaa/sivu/2/index.html": "a6c9a72da71282c3c1df9be4b8ea1030394673986e628636f3305f139586ea90",
-    "categories/kotimaa/sivu/20/index.html": "0cffaa156d40eed731557eafe9e5df6733e3ba4c47af00880f7031d555a82a48",
-    "categories/kotimaa/sivu/21/index.html": "5f11dcf1b10ce384e33d767b45b40abd099977cde3d5b348ed7a2b6ad190f9fc",
-    "categories/kotimaa/sivu/22/index.html": "fedd29d4b6c0235c8a9bcca21f7eaa496152f063efbb1683746b23034e327aea",
-    "categories/kotimaa/sivu/23/index.html": "f2bb6cd8994d403aa945df6d8dde0ca64642e83a77ab5b90b7edf5e68e199ba1",
-    "categories/kotimaa/sivu/24/index.html": "b1439f272410af1a60832d9707cb8d689bf858564d65d6ea962f1989ccdd8f18",
-    "categories/kotimaa/sivu/25/index.html": "5dd7e43f50683965b22341f0dd68ae1e55a8e11b37316cb9eb6f5dfe23cb9a41",
-    "categories/kotimaa/sivu/26/index.html": "171578cd0493e8e1aff80d87ae4ebab0fbfb0144173bd3c75fbce467456e2aae",
-    "categories/kotimaa/sivu/27/index.html": "e7717e0d458d8ae916140dd120f09341ff1938e852dd088a37eaaf8b49b8c161",
-    "categories/kotimaa/sivu/28/index.html": "a2d1c3f7bf0efca671b7b1854a2e206912af7b9c57d6b1ba2b6ab10a2a3d55a6",
-    "categories/kotimaa/sivu/29/index.html": "6ac3175e03d2a568957c918f2cce0198353d69a7c530be5881cf3921e0a4dd05",
-    "categories/kotimaa/sivu/3/index.html": "7e16b93045560184a66127db16c2ef45394fdccc9225d2c847a187bcfe018d10",
-    "categories/kotimaa/sivu/30/index.html": "99bb45d2beaae0cfebf5a0504b3851a0f616be0a6af3ec2b7196056f10221695",
-    "categories/kotimaa/sivu/31/index.html": "be8b77b84c8fdcc364a53eafaf423dcfa418c3f0681846c59b1bc2a491f5b07c",
-    "categories/kotimaa/sivu/4/index.html": "1bb9a0ec07345478d5a36b0baae0f9578af4ee01aca3d28ce87ebb34fc730783",
-    "categories/kotimaa/sivu/5/index.html": "305603f8040bd4477da192e8b014a7d6305058b92317bbd7ba5285050de636c3",
-    "categories/kotimaa/sivu/6/index.html": "f22351d75c340cea5d1541ee6790b1faf052df3031ab5fc16ae2c7c6aa9cbcf3",
-    "categories/kotimaa/sivu/7/index.html": "6fe3f1204c5f5ed906f565da951654b21b5d5094473820125dc7a0363987791b",
-    "categories/kotimaa/sivu/8/index.html": "168e1c15ebdb325ce0aa24dcaeb36169a44f955067869900afd2d7713524e760",
-    "categories/kotimaa/sivu/9/index.html": "2d11e6fbc2cbe80afa4370cb4a24d2952d478b1d052fef816999c5acd0c5766b",
+    "assets/search-index.json": "0e417c756da2b13758fb3772bf13d906249a2939f666c0edd1e42866701bfae3",
+    "categories/kotimaa/index.html": "abe43d226b659b9ba002586ca9c2bcdefecd6384301eb9c19aa621420ae1e4ad",
+    "categories/kotimaa/rss.xml": "c24c49c34c51039e7ca617fbb568784b92bb544c5ed2a0ee917680a791f59ebb",
+    "categories/kotimaa/sivu/10/index.html": "53b1ba2ebd1b6588d740237cae68a22973d3b8035fee5cd3959ee1d7ece92913",
+    "categories/kotimaa/sivu/11/index.html": "e13f946a440c968f69906baeca70e35e9b0bd43b6a67825cd8311fd9a47ac417",
+    "categories/kotimaa/sivu/12/index.html": "4796b5ce266584158ce6598f65a4515e3b3f14279a052a321f42b4b4f5257401",
+    "categories/kotimaa/sivu/13/index.html": "7e311d1d33fcb4b6604a27e57228080062003e357012be8cd4baefd2b9849a63",
+    "categories/kotimaa/sivu/14/index.html": "0fc1214763f192a3524ed091d8c3e65857f81cea7602067005be038fbd414e73",
+    "categories/kotimaa/sivu/15/index.html": "2030f4fbc94463d768d38130cac9f66e50a5571b7fe2140e068c83258c4dbaa2",
+    "categories/kotimaa/sivu/16/index.html": "a0cd3c8f1b1e7ffecfcfa40de88d583ed387598bd9f0d38d3f2adfc8578554c2",
+    "categories/kotimaa/sivu/17/index.html": "66457d3ccd11b95b8c8484e643020801c0e8868e3a309da9450376d655a49d7a",
+    "categories/kotimaa/sivu/18/index.html": "415025700ec4de5fdbe8df05df817da645a1ce8a3e62731146db6cc6e9addd8e",
+    "categories/kotimaa/sivu/19/index.html": "b1e716fff13e418315239402fe5869eaf9a8371abfedd1f88f6edfd562d7d024",
+    "categories/kotimaa/sivu/2/index.html": "f78d0d80a3a7ea712e63ff19c3a930a32ca6aa8973457481ffc67535257d5171",
+    "categories/kotimaa/sivu/20/index.html": "c2dc04710a32535237ff69ab113abe222712a4ab4e65bad0e0d9e5f52c4bc64f",
+    "categories/kotimaa/sivu/21/index.html": "d612a0781b54b85bdfede41c2292382ded0a82b2196224077130de099ac602f6",
+    "categories/kotimaa/sivu/22/index.html": "f6e18da50adcbbaa0064b2ea189f66d670e0ae431b2ea843a9868f652caa68ca",
+    "categories/kotimaa/sivu/23/index.html": "b3ebb300ed5313767f75725e542fa456ea55bc182ede099b0aa1fb0acf533c33",
+    "categories/kotimaa/sivu/24/index.html": "ab5ec5392780645f9b85ade0c4cacd248909dd439453b27d0c49586949a71e9a",
+    "categories/kotimaa/sivu/25/index.html": "180578ea027adf5a4f2853d0377251ebfce6390ddb5f2e7501ab3031c2522eca",
+    "categories/kotimaa/sivu/26/index.html": "bca09428a60428dcbec91fa30fe4e08d4438e5bfa208f1d7c81701f02a376fc9",
+    "categories/kotimaa/sivu/27/index.html": "b67e99d51d97d3a810045e2675d4a3fe71d0919da5185961af96a6c6c6165c78",
+    "categories/kotimaa/sivu/28/index.html": "de5c1d1434960b75a632f5770f3e1c01e21613845e9e1f506cee800d62db710c",
+    "categories/kotimaa/sivu/29/index.html": "6a3cfbb76576345f34c4f6195fdf2228c078f4abb24faaf615e4dbf847819ab4",
+    "categories/kotimaa/sivu/3/index.html": "6d011208186df5856fdeb74315cbecf2739e0c51ccaaf59b045df0c2d6c4cd0d",
+    "categories/kotimaa/sivu/30/index.html": "91a7305313f3d60a3ea012a9fb8f4ee5a85d3b83c177dc45ff5affc99e1de5d9",
+    "categories/kotimaa/sivu/31/index.html": "359d073433bcae865d77d6483c6da94824b1f9d24fd10b1b9e6c6f47c7d3921c",
+    "categories/kotimaa/sivu/4/index.html": "854d72a386fdb620ac1b35f88bd5d2f720b47d1b597bcc15812302bbae3d7387",
+    "categories/kotimaa/sivu/5/index.html": "8da109d11e24edea96c17e3b5e5b61d623af8f7ddf253b5f994b5a6b8764df47",
+    "categories/kotimaa/sivu/6/index.html": "f66f5c65911ce2f7cb5db11673b4454b89fe7a169807baa5ff33d2ef938cdd9a",
+    "categories/kotimaa/sivu/7/index.html": "d7e1fba6d871d82225a399a6e9c731fd16fd5437aca7e5a12fb61bb657ae8c9d",
+    "categories/kotimaa/sivu/8/index.html": "658617e81e27dc08cb2ca93cc360f8ac7a62c6f7f7bb120529fc449bd0da1315",
+    "categories/kotimaa/sivu/9/index.html": "dc745d62f9e630597fb581987d2c38f30fbc48809faab7b561dd9b6bf59ac93a",
     "categories/kulttuuri/index.html": "1999f574b9b57c065662c6a7a019f93062957c495f36c936bf36e0516c1106f3",
     "categories/kulttuuri/rss.xml": "a73e2f8a23477fc8bcdaffd37934a7760a525fbdcac2da259e818551d9e283ea",
     "categories/kulttuuri/sivu/2/index.html": "ac27fd9b1b2e6e51fff3e1ed8cf6f78d2c32f6b19a07c04a79dfb689308335e3",
@@ -375,7 +80,7 @@
     "data/junavahti-history.json": "4bf13bce8d399f0d99ab8cd386e2ca76f52285e6ae18a0bf5c3bfd5e12057015",
     "favicon.ico": "a3e9191f39ad1a254e6e26137eb27fc6d897c45aab4d70c57aa3bfd30848be9f",
     "haku/index.html": "d2b31dbcad17d33895472034cc6f063299c81b27f2ebe30fb2329b880f46bf7d",
-    "index.html": "cc968e7b99828293ba0640a56c3256d022caa32516336460ce3d9849542627ad",
+    "index.html": "11c3f2c1fe3489bbf5b28047e06ab92d84fc7255817722b59df14b0d0eb656d6",
     "junavahti/index.html": "8830000dac8ce97892d73c7ef9718e00ec01d36445c60ea9675f65086e0b6255",
     "junavahti/junavahti.csv": "2958f7c235092575d35ae5c9d9164630b9e9ef00eac0d90b9c134593b6f38c94",
     "kalenteri/kelan-maksupaivat-2027.ics": "ea4e6acb4040285ce04493c2833ed43a9588db665cc284ecdae2989eb8eeee02",
@@ -1818,6 +1523,7 @@
     "mvp-assets/f0f926062a81b5e370548fc30172a44878583ffd110d7523e3f1cd928da8f51c.jpg": "f0f926062a81b5e370548fc30172a44878583ffd110d7523e3f1cd928da8f51c",
     "mvp-assets/f13aa5b57e532940cd864bbe9263cb566ad098c2773c81d3d6f208bc0e72e109.jpg": "f13aa5b57e532940cd864bbe9263cb566ad098c2773c81d3d6f208bc0e72e109",
     "mvp-assets/f13d1fee94c35bb7a2dc5022bd6feec3b66c77a8ad05c295173b76f2f3a336fb.jpg": "f13d1fee94c35bb7a2dc5022bd6feec3b66c77a8ad05c295173b76f2f3a336fb",
+    "mvp-assets/f176d9034e75ef4795955338c598e02123dee0cd20fc7c8287535c95ff4187a2.jpg": "f176d9034e75ef4795955338c598e02123dee0cd20fc7c8287535c95ff4187a2",
     "mvp-assets/f18d7b7f8d8ceda868c096812dd8d2446a4818bcb160470b1ba7581973e5756f.jpg": "f18d7b7f8d8ceda868c096812dd8d2446a4818bcb160470b1ba7581973e5756f",
     "mvp-assets/f1aabf80b9e257dd3c6e2b4f9133752c202605525cf83dd74443110a0296be54.jpg": "f1aabf80b9e257dd3c6e2b4f9133752c202605525cf83dd74443110a0296be54",
     "mvp-assets/f1c2bf496acf516e14c8fec94247407fa0166fe13a6e4f82cb71a09bdda9ecae.jpg": "f1c2bf496acf516e14c8fec94247407fa0166fe13a6e4f82cb71a09bdda9ecae",
@@ -1918,7 +1624,7 @@
     "mvp-assets/ffd38ad3ccfa538d38b43baba1f42c1d9d00c6a1f9c4b027ab925a61d5f80974.jpg": "ffd38ad3ccfa538d38b43baba1f42c1d9d00c6a1f9c4b027ab925a61d5f80974",
     "mvp-assets/ffe1ad8b8cdf278f466f2f1d643cd6aea5028a774b62856acac2220d502d66da.jpg": "ffe1ad8b8cdf278f466f2f1d643cd6aea5028a774b62856acac2220d502d66da",
     "mvp-assets/fff5bba226ac75008c92d270c58cb9a1aa786cb9706b34fcea217b81add872c3.jpg": "fff5bba226ac75008c92d270c58cb9a1aa786cb9706b34fcea217b81add872c3",
-    "mvp-assets/header-data.json": "133c57ce0c35bba8dc5411259ba6b5b59d44a050f71e4c7d891ea46dc75e5cb8",
+    "mvp-assets/header-data.json": "a2c28c192eab23417c9bdb88aa784e843a088b9ea403bf9fcfdf5e756cf1da87",
     "mvp-assets/header.js": "cc868695f8df082f46d450661e1703788e12c3d77f992dd2011100b097d7f360",
     "mvp-assets/images/apple-touch-icon.png": "5fadb5f25ffc7825df52d47d65a79cba7e0d04f057a29c7e4d03262900aac2f7",
     "mvp-assets/images/categories/kotimaa.jpg": "b6c59392b7191645fe4686781c8ba119a308afba16fbae0980d9c49e5d02c623",
@@ -1942,7 +1648,7 @@
     "mvp-assets/images/og-urheilu.svg": "797bb8b906724b791e08a0439c2cb6279a7689c69587ed249f87d5e6e9dfdb6f",
     "mvp-assets/images/publisher-logo.png": "d36ad588267df4482c916c646ea1ece5d2e29af5617660e246994dc0bdc46993",
     "mvp-assets/oma-kunta.js": "32ea1ac974e58e9428c320ad94fd6198883ea0eb8e5dc753fb3dc2f209f49cdd",
-    "mvp-assets/oma-kunta.json": "5cd70ac14ea3ec5bc5726efe8bc5b1cd59aa723f7f781e5dc42a52080f61a973",
+    "mvp-assets/oma-kunta.json": "fbf2c5431ef700eb6f767e3232a7623c24124ee2a684e15e32d33e18b61c6897",
     "mvp-assets/portal.js": "f1bf8af10cba602365381f066d77ed1689918fc6ae87b927da5ba26da38afe49",
     "mvp-assets/responsive/00c7fdad5796f1b026f223b3d287cd98c40029d89de041dfcbb5302e8aadf76b-160-01f23f05a9ba069dfd28b6da7076e231e86f1172f3424559170c059dffda9a33.jpg": "01f23f05a9ba069dfd28b6da7076e231e86f1172f3424559170c059dffda9a33",
     "mvp-assets/responsive/00c7fdad5796f1b026f223b3d287cd98c40029d89de041dfcbb5302e8aadf76b-320-00022078f8df99c1c52dc3a43887d015dc268b058c81188ad5644e58e0e3f6f3.jpg": "00022078f8df99c1c52dc3a43887d015dc268b058c81188ad5644e58e0e3f6f3",
@@ -1978,6 +1684,9 @@
     "mvp-assets/responsive/cdca3ca9c2d3a03df3a931383001253e75878bc87e73b15be05cbdc818948a73-320-555d70303b3288f372c54cac2f1034c2c755a8759831de9271b53199c7fe2f3d.jpg": "555d70303b3288f372c54cac2f1034c2c755a8759831de9271b53199c7fe2f3d",
     "mvp-assets/responsive/e66c075aee66ea7248c6dbf8ba9c2b93ab5461b83e158233278473c9763cc5e0-160-35986ee892dec1885915b6270d4778e91147b383d209c1bd6254150c9aa61116.jpg": "35986ee892dec1885915b6270d4778e91147b383d209c1bd6254150c9aa61116",
     "mvp-assets/responsive/e66c075aee66ea7248c6dbf8ba9c2b93ab5461b83e158233278473c9763cc5e0-320-4b68895251decd45b21498554babc851dfb89befe73fa8269560c4062f3b5f80.jpg": "4b68895251decd45b21498554babc851dfb89befe73fa8269560c4062f3b5f80",
+    "mvp-assets/responsive/f176d9034e75ef4795955338c598e02123dee0cd20fc7c8287535c95ff4187a2-1280-ad0d505ac74b0d5f6e242b1ed3aa030776dfbad2d5fefb06af65e534349e0d05.jpg": "ad0d505ac74b0d5f6e242b1ed3aa030776dfbad2d5fefb06af65e534349e0d05",
+    "mvp-assets/responsive/f176d9034e75ef4795955338c598e02123dee0cd20fc7c8287535c95ff4187a2-640-3c4f63c24bdb52d9db3a60d58f5c4475d47301e9ddacd678411c580f04358231.jpg": "3c4f63c24bdb52d9db3a60d58f5c4475d47301e9ddacd678411c580f04358231",
+    "mvp-assets/responsive/f176d9034e75ef4795955338c598e02123dee0cd20fc7c8287535c95ff4187a2-800-9922ea9f8d8a2ee6a6f854644dec5f37f0cbdbe3b07b78d0084a6d055c62bc80.jpg": "9922ea9f8d8a2ee6a6f854644dec5f37f0cbdbe3b07b78d0084a6d055c62bc80",
     "mvp-assets/responsive/f2a26a87fa061708fc60d424d26b3e8b58386158d89ce126394e24e7984102e4-160-30080caa272926950b87b0f7d31e5930a85bc7fb7fd24dc17426bce744371330.jpg": "30080caa272926950b87b0f7d31e5930a85bc7fb7fd24dc17426bce744371330",
     "mvp-assets/responsive/f2a26a87fa061708fc60d424d26b3e8b58386158d89ce126394e24e7984102e4-320-c18107b93fd01108a287c8bd7170f2530683ac23d7d69236587dfca49e94c8c6.jpg": "c18107b93fd01108a287c8bd7170f2530683ac23d7d69236587dfca49e94c8c6",
     "mvp-assets/responsive/fe68a140211fc3e4300f6e22c7311960ea3b5e90b1bc4412649b763f2e2594b0-160-a17a5d9d6a9c4ef251ddefa9476294e0815d0372712975cc06cfadc79ed69b78.jpg": "a17a5d9d6a9c4ef251ddefa9476294e0815d0372712975cc06cfadc79ed69b78",
@@ -1985,7 +1694,7 @@
     "mvp-assets/search.js": "7c5472d1a4c4b2719991bf200d575dac21d4eadd2b8f59a5ed45ffd065db5e14",
     "mvp-assets/style-readability.css": "a491ba9dc9db4e113193d154d87f4604b5ed7a0c7cdb6ad2257aee29c62b7101",
     "mvp-assets/style.css": "22ee1c645ce270353aac507ce7f130b3d26377049cb58fb230204a74131637c5",
-    "oma-kunta/index.html": "174bc9a67d23c777e82a487d0d0d2b728b05780b9f68b3247d762a2ff3d024c2",
+    "oma-kunta/index.html": "ccaadfd77c5689c83cec6aa45345910d8ce5d5428e007e7e1998372ef9a08986",
     "oppaat/adventti-2026/index.html": "0bcc1f414fabee40ac3e6de7aef8ec5fd212c657267e36e63dd97843aed036da",
     "oppaat/black-friday-2026/index.html": "864e63cdf6bbd963a1d597f1eaaf39552626589c303312b8c60753dbaafa9ca0",
     "oppaat/eduskuntavaalit-2027/index.html": "5960e63b3a351a41ba93e94bb5b35218c6e2a71eb132575729fa60b4429faaa1",
@@ -2023,59 +1732,59 @@
     "oppaat/valityspalkkiot-2026/index.html": "a4bd0a9fd8c646ad309f00b96eb267a9b43e6def2e535831c408c02d4417dbc9",
     "oppaat/veronpalautus-2026/index.html": "2db49edbf85dc74adad7523f7f0c496a108fd0b7011bf6b60b62098508fe05d8",
     "robots.txt": "6dc23d5568c5bc8604aa1f40cc531e4ba269d6434cad28e660c4d327f2527a13",
-    "rss.xml": "12f1d48235f4956ef4aa47ee21933eb74e506e8f7c7c998554de005a8bc5b9eb",
-    "sitemap.xml": "3e01b5577fa6c382aae0891aac968e74aafedf0340df87034f7dcd71ed37bfac",
+    "rss.xml": "0a06c890152036fe8a894d8446612f16ab5471aeca2e58e7f49428509495deb4",
+    "sitemap.xml": "e1bfba4f668ad1e9fd23b9f353b14c04bf8bfd56ef10d9881f97f4d027caf81f",
     "syysloma-2026/index.html": "79841cd6e60d3563cf4b190f3d3bf59cf4f33bd7213ad568c36da298dc5b3c15",
     "talous/menetelma/index.html": "b55d3af271ca7df188457ae75f7b9ae74ea20dc6e93411521a598dc217319821",
-    "tanaan/index.html": "2f8d0bc10e4aa32b9429c1f0ec0b4470255c1d14e26dc2d5f3b1870d7358365e",
+    "tanaan/index.html": "c2ddd720de3600ef8f6291aa378140c5fc78a92de9667b358afafbd6a18beed6",
     "tietoja/index.html": "2093c4928a86493d3ac15741e7ceff8809781b4b71b2fb5bbd6284cbcf20a8aa",
     "tietosuoja/index.html": "f80f51f814ac9c5feaf6c8954e6fb40940f401bb716e9a4de8613768208f284f",
-    "tuoreimmat/index.html": "1a360def831609d1e5109e4cebf4986cc5e83e9d213a7a4e1579e2127dbb86ee",
-    "tuoreimmat/sivu/10/index.html": "e6a60097df614757bc0ee7cccc0e4f46a30682831ce1e75afaf0e14bd457109d",
-    "tuoreimmat/sivu/11/index.html": "97e2bf80d5e385c1f179c5aa2fffc5e9c22aab8a44974c1e8d7307889fd7cd17",
-    "tuoreimmat/sivu/12/index.html": "07988a90e5e6729ba25da75c09fc9c7a1077d6a49c7aab33dff894f4894faf0c",
-    "tuoreimmat/sivu/13/index.html": "356889dc99ab087300e4a0972f25c24122f483a7632e5c8de717fb37283f6a00",
-    "tuoreimmat/sivu/14/index.html": "6860fec7108960d6ecab8b3f4b990f9a1722400e39d4407f96bf735eb4399361",
-    "tuoreimmat/sivu/15/index.html": "982385533f3707c6c0271e8b7b098884317d10ad5841338293ce447a8b85e15a",
-    "tuoreimmat/sivu/16/index.html": "ebb136c49ec7b88e3b87a56b8f66c9a76eff4e4aaffc92601b1dd023e64fe5d3",
-    "tuoreimmat/sivu/17/index.html": "6d248d98b03a33004b1ac07bf34cd0b750b8b280b7220f4e517116b89dd66395",
-    "tuoreimmat/sivu/18/index.html": "5264ef43689c84b897501a501c3de58d41762558f738ad65cf1ee01cbed58cb2",
-    "tuoreimmat/sivu/19/index.html": "a83d5ed13154fe8c680ed58b449b64602b577e0c1bca15ca440381527b363740",
-    "tuoreimmat/sivu/2/index.html": "176dd32c5cae249fae986f56f214dcd34f72f1f31ac1b60ad8e59c0b215c4ad2",
-    "tuoreimmat/sivu/20/index.html": "4eb689ba8668c814d025aa39ecdf88f355a0ffacd8db8f54a698041400ebffe6",
-    "tuoreimmat/sivu/21/index.html": "84c5ba39f1a4c6d4bf3c8351954c6e3c4118aee405c475392541d75076b45cb7",
-    "tuoreimmat/sivu/22/index.html": "44bd9395c56dd37916c0e9d41f485939d6e347af1c2cdbe052c50cceb5fa2885",
-    "tuoreimmat/sivu/23/index.html": "816f5ddb24c46192f475ebfc4c45fbfe2cf92aca8e7d4ee7c8838978cbe059b8",
-    "tuoreimmat/sivu/24/index.html": "4598e7c9a0c425dfcb82bd0f97adc2fdd3887cd4ef2a5e3736c74d6ff513f413",
-    "tuoreimmat/sivu/25/index.html": "11f701b6d10ee36290694b8db2b22b16a224e5ac42439306e6e7c51d4c0337f2",
-    "tuoreimmat/sivu/26/index.html": "d61e510f0dffe14a791906d802afb19adcf3ebd974d37e28bf4624990e8ee786",
-    "tuoreimmat/sivu/27/index.html": "d5590acac616425d02b1bdb0db38433de94e19fbe6817ae58b3276e768e5b9e5",
-    "tuoreimmat/sivu/28/index.html": "7949f7f037323a989f1ef13f4b0db2d3b5be77f3915dc5e2077a8d550387ea55",
-    "tuoreimmat/sivu/29/index.html": "81635b76bff35f85c034392638b2c7667f42ca5b1b5fe0529e710e9091cb372c",
-    "tuoreimmat/sivu/3/index.html": "04358c0630ce124640f7bbc21540a4ec53f09d741130e2a9b26ce68a4fd8bc39",
-    "tuoreimmat/sivu/30/index.html": "6c7eba78e898afd54fba1df8ad2f752fd8b289d333c89dcded5d9ae22227f044",
-    "tuoreimmat/sivu/31/index.html": "0096bfd391fc134abb40d08e1a982ccbf9767e7cecf5e08c35f302ff727d886b",
-    "tuoreimmat/sivu/32/index.html": "2c66e1c1282e91b30fb5df3bf0917885390fecd451ed439cc999a8d2f6443e9c",
-    "tuoreimmat/sivu/33/index.html": "1ac5da3ec04d139571c8be5a77be0aa9c5fce0d3449068453b134f9335aa1839",
-    "tuoreimmat/sivu/34/index.html": "11544b630a28ac7d1d3fdafd39f6bffc8db444a24c6b4c2eae402d38bb2aff9c",
-    "tuoreimmat/sivu/35/index.html": "f61a8869b9f07a043bfbc78ddc81ade1368b7391c42676b9195494b14f65d077",
-    "tuoreimmat/sivu/36/index.html": "801d23c0cc2c6d11830b5e301e43304298cb0476765e997e98ca2ca95e1978ec",
-    "tuoreimmat/sivu/37/index.html": "521dbf8b5a055b3bc26076a73cebb51a24a2f243aa94202f862c8ae517fab6da",
-    "tuoreimmat/sivu/38/index.html": "1440da23a343c40ff4272029195ca3fa5c3aade55165e2a7280f8c9e4f6c4896",
-    "tuoreimmat/sivu/39/index.html": "6f41e425df5901183c94a0bf42ad5b225abc0f837f4ce1cbc9603b38674c2a10",
-    "tuoreimmat/sivu/4/index.html": "ce66d7cca503f5f049ff4fe5e29979e7939d3e7ce9089c337acca607cb803b79",
-    "tuoreimmat/sivu/40/index.html": "76e466b6655502ae5c21475dc37dd84cd9e535f4c1d448d94006d99586bbcb61",
-    "tuoreimmat/sivu/41/index.html": "fdfcd04422b959d8def3e350c2543d94a9d2c17ef916d7d4c18bf7a8bb10c3d5",
-    "tuoreimmat/sivu/42/index.html": "307d36205f34fbfca3679ce89d28999c7821d4d2c157030b9afd4c12c6ae1657",
-    "tuoreimmat/sivu/43/index.html": "2e10361848cdbac940296c6537f9ab314a46396e3e5ff1ef47796eec2ac989e9",
-    "tuoreimmat/sivu/44/index.html": "a50f3d27616182114f51b71f9a06869e346edd93a4b68b0f6a49cbe9b8db4ce3",
-    "tuoreimmat/sivu/45/index.html": "c5c809f1dffe4b8486e5f5e1aaf035e0c814020c510e59c398e024b73df8cb97",
-    "tuoreimmat/sivu/46/index.html": "285055b116df3434df4e164847bd0900eebbc16cfc5c94d6d3afaddfde514688",
-    "tuoreimmat/sivu/5/index.html": "dc69f7a0947c39deafc98c8193a56e293e2a4222527ca86e7c985223801acf6a",
-    "tuoreimmat/sivu/6/index.html": "eb8c2f04822e388e58e714f068584ef14dcc1bebd6b198acd696c06f38f30ea9",
-    "tuoreimmat/sivu/7/index.html": "1c4e16e57c5e22a82cffdd25c730c93b80b46723122b42b19d0428165fe32df8",
-    "tuoreimmat/sivu/8/index.html": "284274aab85c1a33020337bb8fe0faa808f01d0220b601373ccc94ff92ef375c",
-    "tuoreimmat/sivu/9/index.html": "539d1cdf7175d1b7b1d18b66db3182d5a68f0d54d3b2b7971a33c952416e5bc1",
+    "tuoreimmat/index.html": "0191e38d6013e694a41794ff8d521972daff7166fbaf39f0cb0b685f575cb1ed",
+    "tuoreimmat/sivu/10/index.html": "51ec122d36d5242a52a8d1a817e32541b3ec5164369cd7adc934dd585bd7c88d",
+    "tuoreimmat/sivu/11/index.html": "330da04ab85bcd960e2a303a38d6e5c0c85e2364fd3f1c78fe5c035e39755492",
+    "tuoreimmat/sivu/12/index.html": "8dcf5baa390dacaa517d2efcec1b93dfa19069831daa20b68577f545dfebf8b0",
+    "tuoreimmat/sivu/13/index.html": "23ef8166411527da01946695e4dff827a5d59a7714d4e593ea6fd0535ec522fd",
+    "tuoreimmat/sivu/14/index.html": "6533cb14ebd9a81938829027f2e287f74fcf3bfe9befc8bf3f114293b67ba203",
+    "tuoreimmat/sivu/15/index.html": "5e07e56e01b40a277e8d7e6dad01e99d4a9dacf19a05c5539e17592e8a8151d1",
+    "tuoreimmat/sivu/16/index.html": "45946b297cccba7e669874d162d14bf59272fdf216c51d12025cbbbeb1422015",
+    "tuoreimmat/sivu/17/index.html": "fa9f156bed499271fe5d51f4d8f933ee441a01b3f5b80761b32b3197e4bceb4b",
+    "tuoreimmat/sivu/18/index.html": "902069f51221d6416b8f347e53ace5a23387fbfcbf5d1a37a9a2cc7935d641b9",
+    "tuoreimmat/sivu/19/index.html": "08e6e0f49f52780a11e925f4ad40575d17bf4261e7cb889849f4b20155b41046",
+    "tuoreimmat/sivu/2/index.html": "41ae560d4ec4dc277518de938d2067addd67f8dc06b8b03671aecb74494780d1",
+    "tuoreimmat/sivu/20/index.html": "ed7975bafb6397f08ac186b816fc34b0ff95a47008e7c3647cfe1968e21705ff",
+    "tuoreimmat/sivu/21/index.html": "e406ff4ad15c51f3ce7d62fa8b11311be7f4180ab35456a7f35eb5525ce00db6",
+    "tuoreimmat/sivu/22/index.html": "4ba2c7248b95b635182e6394cf4d04b525ad25a872c7c99141054883f4a67640",
+    "tuoreimmat/sivu/23/index.html": "5317912282478f45785209add8b1e16b37ae66afa28e365560c5800154104f45",
+    "tuoreimmat/sivu/24/index.html": "46f22f792252298489b498bac52ca15807b0eec3ec01c142bb1d54e5d3da866a",
+    "tuoreimmat/sivu/25/index.html": "80e0bbc1642c783ba1b601cf9ab29c6bf00b17164eb781ead13e000d4bce319c",
+    "tuoreimmat/sivu/26/index.html": "eece08ef38cd0f1b9c4b806044d0400338416d8ce607db2d448d3015b017f0da",
+    "tuoreimmat/sivu/27/index.html": "bba11fc5aded15580733373f6ed0b8c5adace11ffab2e7d5e0773c7d5e4d14b1",
+    "tuoreimmat/sivu/28/index.html": "8dbb9eb26f79f9aaf22880ebd2f725eca10d4f102025204cb1d5d7be7d1d6505",
+    "tuoreimmat/sivu/29/index.html": "f5cc7fc83ebdfd660761b47c8f58981a58b922168c1608f5add989e0e500e8f1",
+    "tuoreimmat/sivu/3/index.html": "e86725fa1158a263d1be48719116d855221156e22c27e9da4a58a9272408d54e",
+    "tuoreimmat/sivu/30/index.html": "6ab4e6c051df6edf94fcb59ea837984486722b6c5fc74de2044370272b6cf3a0",
+    "tuoreimmat/sivu/31/index.html": "c627e756ba4040972635b1aca5b4ad8b145a87a71b9998cdd6b766090e4faf85",
+    "tuoreimmat/sivu/32/index.html": "2b1875929b07977f3b0ba653b7e038d264f46950106e0c6fce3a5d24c4e3054d",
+    "tuoreimmat/sivu/33/index.html": "be16bbfa7b919f021f964dc4f6dfc12f188032b4c5577013c9ae9bc52b4a4a3b",
+    "tuoreimmat/sivu/34/index.html": "4de32b8f5e5f5525413e8b8adf61b2f1a0fb26992982f0f6b0df7fc76db81364",
+    "tuoreimmat/sivu/35/index.html": "311503dddf471e4d30caf34d0da34e3627b348b248c6757418e2b80e5164b920",
+    "tuoreimmat/sivu/36/index.html": "0f5d47a0c781cd393b19925bbdb5f9737987aeade8cdd139e238e6652b143c84",
+    "tuoreimmat/sivu/37/index.html": "3104e1620d6375e794aea6022f18d33a723a097b8d047feac7a6eeaa59f1d19e",
+    "tuoreimmat/sivu/38/index.html": "9faebe88c7bde4f16c89757b29a768529353c827328d107b322ba3f17c0f09f2",
+    "tuoreimmat/sivu/39/index.html": "73ca921a37c1a668dae9d0f32c8942fe32fb3cb7fd778931a2dd41d4b374ee44",
+    "tuoreimmat/sivu/4/index.html": "f8055d67fec66c394506715350d985fe0e40285222d5a0d768dcd9445a4dec44",
+    "tuoreimmat/sivu/40/index.html": "6d76d80a95a26419b65e8c09f91946a57006d749234d563070cc25d753af07af",
+    "tuoreimmat/sivu/41/index.html": "b580da89461701ef84773235b16635e4f3b3c293727e003af28142f236473e90",
+    "tuoreimmat/sivu/42/index.html": "8122ff6d46b91235aba758783afc87a5751c9e127766efe696a61814284ffbe3",
+    "tuoreimmat/sivu/43/index.html": "18d42f1de19e7847329696167dc2def83af9ec046d1dfbb865f50951d87ee7b7",
+    "tuoreimmat/sivu/44/index.html": "a8039677121185a638665609626a6b474acbefaab4e0160c8dcaccd2bc8852ff",
+    "tuoreimmat/sivu/45/index.html": "015489eae1712c25f6e98e44e746051c437e3bc5dd8d14b1779525e2a0e5a8c9",
+    "tuoreimmat/sivu/46/index.html": "24b1e378523a0dffd3e74b8d680fc039e9e2e2162da633037cb821873fba2cf2",
+    "tuoreimmat/sivu/5/index.html": "2c80d404056daa7652b5f2f124fd88e832500bc727354d8968733ef143b29932",
+    "tuoreimmat/sivu/6/index.html": "e2c1053473480d98b8896b9778813c5e2fe9bbfbcbcec422bde4e0ece73a48a8",
+    "tuoreimmat/sivu/7/index.html": "491f0d87dce77cda5879fc83d2f6e8a47a1bf0b2d00ebd59cbb0f91ba900d1df",
+    "tuoreimmat/sivu/8/index.html": "6ee466e11f3af5f2b51ccfe748e4f4e298713e8a0078472743437c0b967c76ca",
+    "tuoreimmat/sivu/9/index.html": "c555e0d3af4455e9472d33f2c99fa9aabf5b3b664a5d79320dcba4dbe7944d01",
     "uutiset/17f3a9e55a5d4d88935f20a8572a23b2522e0894cb422211d2e7f4022b290d36/index.html": "f8bba59d140818710fd0b40e5ea2acd3f6d2506cbd877d3547afff9fc7ca7049",
     "uutiset/23759dbb8476ae59710577bdfd0d4cba3960e107147aed62bf13cbb38659c5c1/index.html": "4e8b636f577e02f15669e12445b1ab4b6ea95f13bc60ac86179b39f96ce0dc64",
     "uutiset/38c33234e1a7981b6f66bfd1545876e5e55061ef2fe11e6664dfa123c3800986/index.html": "1b3db1560585175d085bebc71afb133498c294c57a408510c54ed527f8695b68",
@@ -2324,6 +2033,7 @@
     "uutiset/helsingin-ammattiopiskelijoiden-tuen-tarpeet-vaihtelevat-3f8d7edb9391/index.html": "598cee8280029e9d9a94d23dce8df0b220c37284f63c87817b1f4d0d4c865191",
     "uutiset/helsingin-budjettiesitys-lisaa-laakareita-koulukirjastoja-7638b825d66c/index.html": "58d8a989771aa1a0f8d7ed80486bf966962e3d3f4b24cda8ab6d7561d7518d5a",
     "uutiset/helsingin-elinkeinojaosto-kuuli-tonttitarjonnan-katsauksen-8f7bf8135bb7/index.html": "c988840d53cacdbe7259e22a84513cfa205fb437accdbe5a237ea1513c94cb25",
+    "uutiset/helsingin-erityiskoulu-siirtyy-laakson-sairaala-alueelle-db4c2a142c2e/index.html": "d1bdb346de28e3ec02535e34a74ae98360a1dd581940ded45932733a15185588",
     "uutiset/helsingin-joulukadun-avaukseen-arvioitiin-50-000-ihmista-1c9ce6e17010/index.html": "27a0370ad677936f7fac8e9745860a7b3a22b12d68f42489dd76b7663d9f0f6c",
     "uutiset/helsingin-jouluparaati-vaikuttaa-keskustan-liikenteeseen-81d19bbf75cc/index.html": "ce80d120f0b7c0b8e26a31969f1f2fb7500cc55abf9600451eea5380089f6b26",
     "uutiset/helsingin-kaupunginhallitus-esita-veronkorotuksia-7f285c7aad59/index.html": "b7ef2cbb846f050d5c890c0642103b63e41e54b16e732ab72bf92d7ef5e7ec57",
@@ -3479,105 +3189,107 @@
     "uutiset/zelenskyin-vierailu-katkaisee-liikennetta-helsingissa-6d2e6fa949b4/index.html": "d578b1e792a9578228c7aa6ad0b5de99f33992a3c96685d2f3ecc4d94155c277",
     "uutiset/zelenskyin-vierailu-paattyi-liikenne-palautuu-normaaliksi-6fab564c2db2/index.html": "a5bd10c6f24048fbece9d758644e5f389de7faab0555e973508a75ffda41c127"
   },
-  "schema_version": 4,
-  "release_kind": "site_refresh",
-  "anchor_job_id": "f29d9a89ab40a5de128fc68e1847bd61fd10b8191911bf0afe9d3bc776356ead",
-  "anchor_article_file": "uutiset/kasvuyritysten-maara-vaheni-19-prosentilla-vuonna-2025-f29d9a89ab40/index.html",
-  "style_sha256": "22ee1c645ce270353aac507ce7f130b3d26377049cb58fb230204a74131637c5",
+  "schema_version": 2,
   "packet": {
     "fixture": false,
     "image": {
-      "alt": "Kuvituskuva: Keltainen torninosturi kohoaa keskeneräisen betonirakennuksen ja sitä ympäröivien rakennustelineiden yläpuolella.",
-      "caption": "Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.",
+      "alt": "AI-generoitu kuva: Tyhjässä luokkahuoneessa on puisia pulpetteja ja tuoleja riveissä, korkeat ikkunat sekä vihreä liitutaulu.",
+      "attempts": 1,
+      "caption": "AI-generoitu kuva. Ei valokuva tapahtumasta.",
       "classifier_output": {
-        "category": "Talous",
+        "category": "Kotimaa",
         "concepts": [
           {
-            "depictable_scene": "Exterior of the Statistics Finland (Tilastokeskus) office building in Helsinki in daylight, showing the main facade and entrance area as a real licensed photograph.",
+            "depictable_scene": "Ulkokuva Laakson sairaala-alueella Helsingissä sijaitsevasta suojellusta entisestä tuberkuloositoimiston rakennuksesta, josta tulee Sophie Mannerheimin pääkoulun uudet tilat. Rakennuksen julkisivu ja ympäröivä sairaala-alue näkyvät kokonaisuutena.",
             "must_avoid": [
-              "unrelated buildings presented as Tilastokeskus",
-              "identifiable people as main subject"
+              "patients",
+              "recognizable faces",
+              "unrelated modern hospital tower"
             ],
             "must_show": [
-              "office building facade"
+              "historic building facade",
+              "hospital campus surroundings"
             ],
             "rank": 1,
             "safe_to_generate": false,
             "search_queries": [
-              "Tilastokeskus toimitalo",
-              "Tilastokeskus rakennus Helsinki",
-              "Statistics Finland building",
-              "Statistics Finland headquarters Helsinki"
+              "Laakson sairaala-alue",
+              "Laakson sairaala tuberkuloositoimisto",
+              "Laakson sairaala Helsinki rakennus",
+              "historic hospital building facade Helsinki"
             ],
-            "subject": "Tilastokeskus"
+            "subject": "Laakson sairaala-alueella sijaitseva suojeltu entinen tuberkuloositoimiston rakennus"
           },
           {
-            "depictable_scene": "A multi-storey apartment building under construction in a Finnish city in overcast winter daylight. The grey concrete frame rises several floors, wrapped partly in metal scaffolding, with a tall yellow tower crane above it. Stacks of construction materials and a few site containers stand on snowy ground in front. Realistic documentary photo style.",
+            "depictable_scene": "Valoisa tyhjä luokkahuone vanhassa perusparannetussa rakennuksessa: puiset koulupulpetit ja tuolit riveissä, korkeat ikkunat, joista päivänvalo lankeaa vaalealle lattialle. Seinällä tyhjä vihreä liitutaulu. Realistinen dokumentaarinen valokuvatyyli.",
             "must_avoid": [
               "people",
+              "children",
               "faces",
               "hands or other body parts",
-              "readable text or logos",
-              "cartoon or glossy 3D style"
+              "readable text",
+              "logos"
             ],
             "must_show": [
-              "tower crane",
-              "concrete building frame with scaffolding"
+              "rows of empty school desks and chairs",
+              "tall windows with daylight"
             ],
             "rank": 2,
             "safe_to_generate": true,
             "search_queries": [
-              "rakennustyömaa nosturi",
-              "kerrostalo työmaa talvi",
-              "tower crane construction site",
-              "concrete frame scaffolding building"
+              "empty classroom desks",
+              "tyhjä luokkahuone",
+              "classroom wooden desks chairs window",
+              "renovated school classroom interior"
             ],
-            "subject": "Rakennustyömaa: rakentamisessa kasvuyritysten työllistämien määrä ei vähentynyt"
+            "subject": "koulun uudet tilat"
           },
           {
-            "depictable_scene": "A nurse in work clothes at work in a private health clinic in Finland, for example preparing equipment in a treatment room or talking with a patient at a reception desk, as a real licensed photograph.",
+            "depictable_scene": "Ulkokuva Siltamäen ala-asteen nykyisestä koulurakennuksesta ja sen pihasta Siltakyläntiellä Helsingissä. Kaavamuutos sallii tontille suuremmat koulu- ja päiväkotitilat.",
             "must_avoid": [
-              "identifiable patients in sensitive situations",
-              "readable patient information"
+              "identifiable children",
+              "recognizable faces"
             ],
             "must_show": [
-              "nurse in clinic treatment room"
+              "school building exterior",
+              "schoolyard"
             ],
             "rank": 3,
             "safe_to_generate": false,
             "search_queries": [
-              "hoitaja yksityinen lääkäriasema",
-              "terveyspalvelut työntekijä Suomi",
-              "nurse private clinic Finland",
-              "sosiaalipalvelut hoitotyö"
+              "Siltamäen ala-aste",
+              "Siltamäen ala-aste koulurakennus",
+              "Siltakyläntie Helsinki",
+              "school building exterior schoolyard"
             ],
-            "subject": "Kasvuyritysten työntekijät terveys- ja sosiaalipalveluissa"
+            "subject": "Siltamäen ala-asteen tontti"
           }
         ],
         "version": "article-first-v1"
       },
-      "credit": "Photo by Heye Jensen on Unsplash",
-      "depicted": null,
-      "generated": false,
-      "hotlink": true,
-      "license": "Unsplash License",
-      "license_url": "https://unsplash.com/license",
+      "credit": "AI-kuvitus",
+      "depicted": "An empty classroom contains rows of wooden desks and chairs, tall windows admitting daylight, pale flooring and a blank green chalkboard.",
+      "generated": true,
+      "license": "AI-generated image",
+      "license_url": "https://uutistenlukija.fi/ai-kuvat/",
+      "local_path": "media/f176d9034e75ef4795955338c598e02123dee0cd20fc7c8287535c95ff4187a2.jpg",
+      "model": "codex-oauth:gpt-image-2",
       "pixel_review": {
-        "alt_fi": "Keltainen torninosturi kohoaa keskeneräisen betonirakennuksen ja sitä ympäröivien rakennustelineiden yläpuolella.",
+        "alt_fi": "Tyhjässä luokkahuoneessa on puisia pulpetteja ja tuoleja riveissä, korkeat ikkunat sekä vihreä liitutaulu.",
         "approved": true,
-        "article_text_sha256": "e17d29c8a74e0eb52b4719606ca7d60c3fa4f96c8abcd4c466e94aeca436bb32",
-        "concept_sha256": "7a8d6fc0957c3a39ac82ee66700b5fad7c7ed964e6c389e73a43db68cfd7e70b",
-        "description": "A yellow tower crane rises above an unfinished concrete building surrounded by metal scaffolding under a clear blue sky. No people are visible.",
+        "article_text_sha256": "9479bac2740220a96f1758c53a067879730649da17fcacbc4032cb7007fc74aa",
+        "concept_sha256": "f790c6d62f19ce653fee602004c0d069303cf82374c8294f5253d89ce9ceed02",
+        "description": "An empty classroom contains rows of wooden desks and chairs, tall windows admitting daylight, pale flooring and a blank green chalkboard.",
         "fit_score": 8,
-        "image_sha256": "d541f96d4e2afd4797f4cb76d7b18a8c358d8ad68baac2447e4a5aafc2dfea21",
+        "image_sha256": "f176d9034e75ef4795955338c598e02123dee0cd20fc7c8287535c95ff4187a2",
         "model": "codex-oauth:gpt-6.1-sol",
         "must_show_visible": [
           true,
           true
         ],
         "no_people": true,
-        "reason": "The crane and scaffolded concrete building clearly depict construction, the sector explicitly identified in the article as an exception to declining growth-company employment. Both required elements are visible. The scene lacks the concept's snow and overcast winter conditions, and it does not establish that the site belongs to a growth company.",
-        "reviewed_at": "2026-12-17T09:19:10.589467+00:00",
+        "reason": "The visible classroom matches the selected concept and illustrates the school premises discussed in the article. It does not establish the appearance of the actual planned premises. No people, readable text or logos are visible.",
+        "reviewed_at": "2026-12-17T10:38:36.224922+00:00",
         "text_audit": {
           "examples": [],
           "readable_text_present": false
@@ -3586,52 +3298,43 @@
       "pixels": {
         "height": 1024,
         "mode": "RGB",
-        "variance": 4833.0,
+        "variance": 6288.9,
         "width": 1536
       },
+      "prompt_sha256": "790782a536d859ca0cf2feaf1b45a8ba6b95dbb791653da2e277fd3fc6218c75",
+      "prompt_version": "imagery-v4-article-first-exact-concept",
       "relevance_check": {
         "accepted": true,
-        "evidence": "A yellow tower crane rises above an unfinished concrete building surrounded by metal scaffolding under a clear blue sky. No people are visible.",
+        "evidence": "Valoisa tyhjä luokkahuone vanhassa perusparannetussa rakennuksessa: puiset koulupulpetit ja tuolit riveissä, korkeat ikkunat, joista päivänvalo lankeaa vaalealle lattialle. Seinällä tyhjä vihreä liitutaulu. Realistinen dokumentaarinen valokuvatyyli.",
         "matched": [
-          "above",
-          "building",
-          "concrete",
-          "crane",
-          "metal",
-          "rises",
-          "scaffolding",
-          "tower",
-          "under",
-          "yellow"
+          "rows of empty school desks and chairs",
+          "tall windows with daylight"
         ],
-        "method": "vision",
-        "reason": "Exact-pixel full-article score meets the 8/10 threshold"
+        "method": "generation",
+        "reason": "generated from the accepted scene"
       },
+      "review_note": "Tekoälyn tuottama kuva vastaa valittua konkreettista aihetta. Artikkeli kertoo selvästi, ettei kuva ole valokuva tapahtumasta. Kuva ei esitä tunnistettavaa todellista henkilöä.",
       "selection_evidence": {
-        "article_text_sha256": "e17d29c8a74e0eb52b4719606ca7d60c3fa4f96c8abcd4c466e94aeca436bb32",
-        "decision_sha256": "220fab300298622fc5af185589be223a12b15d78e0f38f5014bcf9823c2264a3",
+        "article_text_sha256": "9479bac2740220a96f1758c53a067879730649da17fcacbc4032cb7007fc74aa",
+        "decision_sha256": "74a00cd3d83eeb783d0c3653595518e1c420cdd981b729dcb570a6751c5fad40",
         "minimum_real_fit": 8,
         "searches": [
           {
-            "candidates": [],
+            "candidates": [
+              {
+                "approved": false,
+                "fit_score": 6,
+                "image_sha256": "c44658714d81804dba8a9665a62e33d13c3bb5f940d2e2e5e31545969f78d170",
+                "license": "Helsingin kaupungin uutiskuvan käyttöoikeus",
+                "reason": "The historic facade is visible, but hospital campus surroundings are absent. The city hall context relates to the council decisions in the article, yet the scene does not depict the selected former tuberculosis office or its hospital setting. One or more required concept elements are not visible.",
+                "source_url": "https://www.hel.fi/fi/uutiset/sophie-mannerheimin-koululle-tilat-laakson-sairaala-alueelta-kaupunginvaltuusto-hyvaksyi"
+              }
+            ],
             "concept_rank": 1,
             "outcome": "no_qualifying_candidate",
-            "provider": "pexels",
+            "provider": "source-news",
             "queries": [
-              "Tilastokeskus toimitalo",
-              "Tilastokeskus rakennus Helsinki",
-              "Statistics Finland building"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 1,
-            "outcome": "no_qualifying_candidate",
-            "provider": "unsplash",
-            "queries": [
-              "Tilastokeskus toimitalo",
-              "Tilastokeskus rakennus Helsinki",
-              "Statistics Finland building"
+              "cited source image"
             ]
           },
           {
@@ -3640,31 +3343,20 @@
             "outcome": "no_qualifying_candidate",
             "provider": "wikimedia",
             "queries": [
-              "Tilastokeskus toimitalo",
-              "Tilastokeskus rakennus Helsinki",
-              "Statistics Finland building"
+              "Laakson sairaala-alue",
+              "Laakson sairaala tuberkuloositoimisto",
+              "Laakson sairaala Helsinki rakennus"
             ]
           },
           {
             "candidates": [],
             "concept_rank": 1,
             "outcome": "no_qualifying_candidate",
-            "provider": "google",
-            "queries": [
-              "Tilastokeskus toimitalo",
-              "Tilastokeskus rakennus Helsinki",
-              "Statistics Finland building"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "rakennustyömaa nosturi",
-              "kerrostalo työmaa talvi",
-              "tower crane construction site"
+              "Laakson sairaala-alue",
+              "Laakson sairaala tuberkuloositoimisto",
+              "Laakson sairaala Helsinki rakennus"
             ]
           },
           {
@@ -3672,66 +3364,149 @@
               {
                 "approved": false,
                 "fit_score": 6,
-                "image_sha256": "9bf41a21a18da87f26f75c6e80b011cd88c340fd8c56fed881bc80c00d11f990",
+                "image_sha256": "d5126a0659eb6cc62af171c6e4e0afb687632bc9712c0e51e47e9d3b27d87328",
                 "license": "Unsplash License",
-                "reason": "The construction site relates to the article's statement that employment in construction growth companies did not decline. Tower cranes are clear, but the dark building does not clearly show a concrete frame with scaffolding, so the selected concept is only partially depicted. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/several-cranes-above-the-buildings-D46mXLsQRJw?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The historic facade is clearly visible, but the courtyard has no visible features establishing hospital campus surroundings or identifying the specific former tuberculosis office central to the article. The image therefore provides only contextual architectural relevance. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/buildings-and-a-tree-line-a-quiet-street-BxFH4JMc3R0?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
-                "fit_score": 7,
-                "image_sha256": "2a91b65684e9c2924103924aff27e19d3055f433d0309073d01b543f406e04fe",
+                "fit_score": 4,
+                "image_sha256": "c1dad36775ed322e114a811bd3b73bce9b019d15dd391e2edb972b8c001c6ec8",
                 "license": "Unsplash License",
-                "reason": "The visible construction site matches the selected concept and illustrates the article's concrete finding that employment in construction growth companies did not decline. The pixels do not establish that these buildings belong to growth companies or are in Finland. Snow and foreground site containers are absent, but both required visible elements ",
-                "source_url": "https://unsplash.com/photos/yellow-crane-near-building-during-daytime-VoI2jd75M6Q?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The visible red wooden building cannot be verified as the former tuberculosis office at Laakso. The courtyard does not clearly establish hospital campus surroundings, so the image does not substantiate the specific venue central to the article and selected concept. People are also present. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/woman-in-white-shirt-sitting-on-gray-concrete-bench-near-brown-concrete-building-during-daytime-nu96-SLn4Mk?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
-                "approved": true,
-                "fit_score": 8,
-                "image_sha256": "d541f96d4e2afd4797f4cb76d7b18a8c358d8ad68baac2447e4a5aafc2dfea21",
+                "approved": false,
+                "fit_score": 2,
+                "image_sha256": "bb63c3aa4b2da185ac6ace4926e55a1ddf1096a16e35df2d0772ad8d0cb2e54e",
                 "license": "Unsplash License",
-                "reason": "The crane and scaffolded concrete building clearly depict construction, the sector explicitly identified in the article as an exception to declining growth-company employment. Both required elements are visible. The scene lacks the concept's snow and overcast winter conditions, and it does not establish that the site belongs to a growth company.",
-                "source_url": "https://unsplash.com/photos/yellow-building-crane-ER4u3Kr_npI?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The main subject is a roadside shelter in a residential-looking setting. The pixels do not establish the former tuberculosis office or hospital campus central to the selected concept and article. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/a-small-wooden-building-sitting-on-the-side-of-a-road-ZqqgJ_7WjQ4?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 2,
+                "image_sha256": "1edf9481d047c97682a322254f2356b4f291a7824a1701e17de3781e8f98ef28",
+                "license": "Unsplash License",
+                "reason": "The main subject is a coastal church and its surroundings. The image does not show the selected former tuberculosis office or identifiable hospital campus surroundings, and does not concretely illustrate the school relocation or planning sites discussed in the article. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/white-concrete-building-eTqxF-2UAsg?utm_source=uutistenlukija&utm_medium=referral"
               }
             ],
-            "concept_rank": 2,
-            "outcome": "accepted",
+            "concept_rank": 1,
+            "outcome": "no_qualifying_candidate",
             "provider": "unsplash",
             "queries": [
-              "rakennustyömaa nosturi",
-              "kerrostalo työmaa talvi",
-              "tower crane construction site"
+              "Laakson sairaala-alue",
+              "Laakson sairaala tuberkuloositoimisto",
+              "Laakson sairaala Helsinki rakennus"
             ]
           },
           {
             "candidates": [],
-            "concept_rank": 3,
+            "concept_rank": 1,
+            "outcome": "no_qualifying_candidate",
+            "provider": "google",
+            "queries": [
+              "Laakson sairaala-alue",
+              "Laakson sairaala tuberkuloositoimisto",
+              "Laakson sairaala Helsinki rakennus"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 2,
+            "outcome": "no_qualifying_candidate",
+            "provider": "source-news",
+            "queries": [
+              "cited source image"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 2,
+            "outcome": "no_qualifying_candidate",
+            "provider": "wikimedia",
+            "queries": [
+              "empty classroom desks",
+              "tyhjä luokkahuone",
+              "classroom wooden desks chairs window"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 2,
             "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "hoitaja yksityinen lääkäriasema",
-              "terveyspalvelut työntekijä Suomi",
-              "nurse private clinic Finland"
+              "empty classroom desks",
+              "tyhjä luokkahuone",
+              "classroom wooden desks chairs window"
             ]
           },
           {
             "candidates": [
               {
                 "approved": false,
-                "fit_score": 5,
-                "image_sha256": "75de5c4c0ed12a69c9e7d879d68bf1ba3288b6e109777f2ed602751921fed63f",
+                "fit_score": 7,
+                "image_sha256": "32f8bea7ec46c88315a73e37a73a096b8323596569da67f95a831ad043d40fc1",
                 "license": "Unsplash License",
-                "reason": "The medical equipment relates broadly to health services mentioned in the article, but the scene does not show a nurse or employees at work. It does not visibly establish a growth company or a private clinic, so the selected concept is absent. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/a-hospital-room-with-a-bed-and-medical-equipment-RfanFy_lHp8?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "Both required visual elements are present, but the generic classroom has no visible connection to the named school or its planned premises. It provides only contextual relevance to the relocation article and cannot substantiate the selected subject of the school's new facilities.",
+                "source_url": "https://unsplash.com/photos/empty-classroom-with-desks-and-chairs-by-windows-rkH8YVmjQ4w?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 6,
+                "image_sha256": "07f6780d9aa1dc8127688196248e6b69159dbf7b4a4f8efec6fbe55dcb88651d",
+                "license": "Unsplash License",
+                "reason": "The empty seating and tall daylight windows match the required visible elements, but the generic classroom provides only contextual relevance to the school relocation. Nothing visible establishes the specific school or its proposed new premises, and the scene lacks the selected concept's wooden desks, bright interior and green chalkboard.",
+                "source_url": "https://unsplash.com/photos/empty-classroom-chairs-with-desks-9alfSW-szT4?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 6,
+                "image_sha256": "9c112597f51e25dc6c85ee9a18f767c69a9c13cebdfb697e64ac541c142ee711",
+                "license": "Unsplash License",
+                "reason": "The desks and chairs illustrate a classroom, but the image does not establish a connection to the school or premises discussed in the article. The required tall windows with daylight are absent, so the selected concept is only partially depicted. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/empty-classroom-with-desks-and-chairs-in-rows-G_-B7DGgvgg?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 6,
+                "image_sha256": "e51bf63cee52dd64c6cfb9a0909d2639a63d5637376d71b412645212f63ad5c4",
+                "license": "Unsplash License",
+                "reason": "The classroom matches the selected scene broadly, and both required elements are visible. However, nothing establishes that it depicts the school or premises discussed in the article, so it provides only contextual relevance to the relocation project. Visible writing also conflicts with the concept's requirement to avoid readable text.",
+                "source_url": "https://unsplash.com/photos/a-classroom-filled-with-lots-of-desks-and-chairs-Qw6wa96IvvQ?utm_source=uutistenlukija&utm_medium=referral"
               }
             ],
-            "concept_rank": 3,
+            "concept_rank": 2,
             "outcome": "no_qualifying_candidate",
             "provider": "unsplash",
             "queries": [
-              "hoitaja yksityinen lääkäriasema",
-              "terveyspalvelut työntekijä Suomi",
-              "nurse private clinic Finland"
+              "empty classroom desks",
+              "tyhjä luokkahuone",
+              "classroom wooden desks chairs window"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 2,
+            "outcome": "no_qualifying_candidate",
+            "provider": "google",
+            "queries": [
+              "empty classroom desks",
+              "tyhjä luokkahuone",
+              "classroom wooden desks chairs window"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 3,
+            "outcome": "no_qualifying_candidate",
+            "provider": "source-news",
+            "queries": [
+              "cited source image"
             ]
           },
           {
@@ -3740,9 +3515,56 @@
             "outcome": "no_qualifying_candidate",
             "provider": "wikimedia",
             "queries": [
-              "hoitaja yksityinen lääkäriasema",
-              "terveyspalvelut työntekijä Suomi",
-              "nurse private clinic Finland"
+              "Siltamäen ala-aste",
+              "Siltamäen ala-aste koulurakennus",
+              "Siltakyläntie Helsinki"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 3,
+            "outcome": "no_qualifying_candidate",
+            "provider": "pexels",
+            "queries": [
+              "Siltamäen ala-aste",
+              "Siltamäen ala-aste koulurakennus",
+              "Siltakyläntie Helsinki"
+            ]
+          },
+          {
+            "candidates": [
+              {
+                "approved": false,
+                "fit_score": 1,
+                "image_sha256": "9c5971aa799c764c0bde87482e57e2870237ba6bb2e57f8d81ccfa3a1d9fd160",
+                "license": "Unsplash License",
+                "reason": "The visible wooden facades do not establish any school or location discussed in the article. Neither the selected school exterior nor a schoolyard is clearly shown. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/yellow-wooden-building-in-bergen-a6dTcgU29GI?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 1,
+                "image_sha256": "03ef6ff3d3971afb57429ae315f0995c6a9630532748eaa5d0276a33ad895be9",
+                "license": "Unsplash License",
+                "reason": "The visible street signs and brick wall do not establish any school or planning site discussed in the article. Neither a recognizable school building exterior nor a schoolyard is shown, so the selected concept is absent. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/a-sign-on-a-brick-building-ld8JGXIM4fM?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 2,
+                "image_sha256": "78e19c6bbb8dc3d1d9e059ae0b61d46fecf814a2b739b915bafd90a71095729e",
+                "license": "Unsplash License",
+                "reason": "The visible scene does not establish a school building or schoolyard, nor any specific site discussed in the article. It does not illustrate the selected Siltamäki school concept. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/person-cycling-between-wooden-buildings-towards-a-lake-m-D2em_Gj_s?utm_source=uutistenlukija&utm_medium=referral"
+              }
+            ],
+            "concept_rank": 3,
+            "outcome": "no_qualifying_candidate",
+            "provider": "unsplash",
+            "queries": [
+              "Siltamäen ala-aste",
+              "Siltamäen ala-aste koulurakennus",
+              "Siltakyläntie Helsinki"
             ]
           },
           {
@@ -3751,168 +3573,161 @@
             "outcome": "no_qualifying_candidate",
             "provider": "google",
             "queries": [
-              "hoitaja yksityinen lääkäriasema",
-              "terveyspalvelut työntekijä Suomi",
-              "nurse private clinic Finland"
+              "Siltamäen ala-aste",
+              "Siltamäen ala-aste koulurakennus",
+              "Siltakyläntie Helsinki"
             ]
           }
         ],
         "selected": {
           "concept_rank": 2,
           "fit_score": 8,
-          "image_sha256": "d541f96d4e2afd4797f4cb76d7b18a8c358d8ad68baac2447e4a5aafc2dfea21",
-          "kind": "real"
+          "image_sha256": "f176d9034e75ef4795955338c598e02123dee0cd20fc7c8287535c95ff4187a2",
+          "kind": "generated"
         },
         "version": "article-first-v1"
       },
-      "source_url": "https://unsplash.com/photos/yellow-building-crane-ER4u3Kr_npI?utm_source=uutistenlukija&utm_medium=referral",
-      "stock_provenance": {
-        "download_tracking": {
-          "successful": true,
-          "url": "https://api.unsplash.com/photos/ER4u3Kr_npI/download?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw0fHx0b3dlciUyMGNyYW5lJTIwY29uc3RydWN0aW9uJTIwc2l0ZXxlbnwwfDB8fHwxNzk3NDk5MTE0fDA"
-        },
-        "image_url": "https://images.unsplash.com/photo-1569169513673-2cecbfc943a9?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw0fHx0b3dlciUyMGNyYW5lJTIwY29uc3RydWN0aW9uJTIwc2l0ZXxlbnwwfDB8fHwxNzk3NDk5MTE0fDA&w=1536&q=80&fm=jpg&fit=crop",
-        "photo_id": "ER4u3Kr_npI",
-        "photo_url": "https://unsplash.com/photos/yellow-building-crane-ER4u3Kr_npI?utm_source=uutistenlukija&utm_medium=referral",
-        "photographer": "Heye Jensen",
-        "photographer_url": "https://unsplash.com/@heyeje?utm_source=uutistenlukija&utm_medium=referral",
-        "provider": "unsplash",
-        "query": "tower crane construction site",
-        "retrieved_at": "2026-12-17T09:18:58Z"
-      },
-      "stock_provenance_sha256": "e3dfbf1afae3b1c6b37eaec9b852f1f770d83847012bd57af12ff32af98a8e08",
-      "url": "https://images.unsplash.com/photo-1569169513673-2cecbfc943a9?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw0fHx0b3dlciUyMGNyYW5lJTIwY29uc3RydWN0aW9uJTIwc2l0ZXxlbnwwfDB8fHwxNzk3NDk5MTE0fDA&w=1536&q=80&fm=jpg&fit=crop"
+      "sha256": "f176d9034e75ef4795955338c598e02123dee0cd20fc7c8287535c95ff4187a2",
+      "source_url": "https://uutistenlukija.fi/ai-kuvat/",
+      "subject": "koulun uudet tilat",
+      "url": "https://uutistenlukija.fi/media/f176d9034e75ef4795955338c598e02123dee0cd20fc7c8287535c95ff4187a2.jpg"
     },
     "publication_basis": {
       "policy": "official-text-v1",
       "policy_sha256": "d01ef84b79a4da8fa0dfa006a670e7fcb06acd84f4a5adaa43a0536b0f4742c8",
-      "provider": "stat",
+      "provider": "helsinki",
       "related_sources": 0,
-      "source_fields_sha256": "d60b6e8d6cede52286d3ea8856505087926518f9910e0984502a151c2477f200",
-      "source_sha256": "1125195152e7963fe1e1faac3a03f0d9f14a7d5be3a28880532ab929407f8aaa"
+      "source_fields_sha256": "aa15c209c77699a5e84ca42157d3efbb51b2ee4a203f00fc998885b9afff8746",
+      "source_sha256": "23c31b40e8c77f162080952a1b510ab347e7aff3d10b895666e36eee53e07958"
     },
     "sources": [
       {
         "id": "A",
-        "published_at": "2026-12-17T06:00:00.000Z",
-        "publisher": "Tilastokeskus",
+        "published_at": "2026-12-16T17:27:05+0200",
+        "publisher": "Helsingin kaupunki",
         "reuse": {
           "changes": "Itsenäinen suomenkielinen uutisteksti; lähteen tietoja on tiivistetty.",
-          "license": "Creative Commons Nimeä 4.0 Kansainvälinen (CC BY 4.0): kopiointi, muokkaus ja edelleenjako sallittu, myös kaupallisiin tarkoituksiin; koskee tekstejä, taulukoita ja tilastokuvioita; lähde merkittävä (Lähde: Tilastokeskus)",
+          "license": "Helsinki Region Infoshare -käyttöehdot (Espoo, Helsinki, Vantaa, Kauniainen): laaja käyttöoikeus Creative Commons Nimeä 4.0 mukaisesti; sekä ei-kaupallisiin että kaupallisiin tarkoituksiin",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
-          "url": "https://stat.fi/fi/tietoa-meista/tutustu-tilastokeskukseen/lainsaadanto/kayttoehdot"
+          "url": "https://hri.fi/data/fi/dataset/helsingin-hel-fi-sivuston-avoin-rajapinta-uutisille"
         },
-        "text": "Tilastokeskuksen mukaan kasvuyrityksiä oli vuonna 2025 kaikilla toimialoilla yhteensä 2 503 yritystä. Työntekijöiden määrä kasvuyrityksissä oli 203 600 henkilöä.\nSisältöä ladataan\nKeskeisiä poimintoja\nKasvuyrityksiä oli vuonna 2025 eniten kaupan alalla, 320 kasvuyritystä.\nKasvuyritykset työllistivät 33 500 henkilöä terveys- ja sosiaalipalveluissa, mikä on toimialoista eniten.\nKasvuyritysten määrä laskussa lähes kaikilla toimialoilla\nVuonna 2025 kasvuyritysten määrä laski 19 % verrattuna vuoteen 2024. Määrä laski kaikilla toimialoilla, paitsi rahoitus- ja vakuutustoiminnassa. Kasvuyritysten työllistämien henkilöiden määrä laski kaikilla toimialoilla paitsi rakennustoiminnassa. Kasvuyritysten määrä laski eniten taiteet, viihde ja virkistys toimialla, joskin kasvuyritysten määrä oli toimialalla silti huomattavasti korkeampi kuin vuonna 2023.",
-        "title": "Kasvuyritysten määrä väheni 19 % vuonna 2025",
-        "url": "https://stat.fi/fi/julkaisu/cmg6473g0xjpn07w7be8rimbs"
+        "text": "Kaupunginvaltuusto hyväksyi vuoden viimeisessä kokouksessaan 16. joulukuuta Sophie Mannerheimin pääkoulun perusparannuksen ja laajennuksen hankesuunnitelman. Lisäksi valtuusto päätti asemakaavoista Siltamäkeen, Malmille ja Myllypuroon.\nKivelän sairaala-alueella väliaikaisissa tiloissa toimiva Sophie Mannerheimin pääkoulu on erityiskoulu, joka tarjoaa vaativan erityistuen ohjausta ja opetusta sekä sairaalaopetusta. Psykiatrian sairaalatoimintojen sekä lasten- ja nuorisopsykiatrian sairaalaosastojen siirtyessä Kivelän sairaala-alueelta Laakson yhteissairaalaan, on myös Sophie Mannerheimin pääkoulun toimintojen tarkoituksenmukaista siirtyä.\nSophie Mannerheimin pääkoulun perusparannus- ja laajennushankkeessa on tarkoitus muuttaa Laakson sairaala-alueella sijaitseva suojeltu entinen tuberkuloositoimistorakennus koulun käyttöön sopivaksi. Rakennustöiden on tarkoitus alkaa helmikuussa 2028. Tavoitteena on, että toiminta uusissa tiloissa käynnistyy vuoden 2030 alussa.\nAsemakaavan muutokset Siltamäkeen, Malmille ja Myllypuroon\nSiltamäen Siltakyläntie 9:n ja 11:n asemakaavan muutos mahdollistaa nykyistä suuremmat koulu- ja päiväkotitilat Siltamäen ala-asteen tontille. Kaavaratkaisu mahdollistaa joko nykyisen koulurakennuksen laajentamisen, tai nykyisen rakennuksen purkamisen ja uuden, suuremman rakentamisen. Lisäksi kaavaratkaisu tuo uutta asuinrakentamista osoitteeseen Siltakyläntie 11. Asukasmäärän lisäys on noin 40 asukasta.\nYlä-Malmille osoitteeseen Kirkonkyläntie 10 ja 12 suunnitellaan seitsenkerroksista asuinkerrostaloa, johon sijoittuu myös liiketilaa. Nykyiset liike- ja toimistorakennukset puretaan. Lisäksi parannetaan jalankulun, pyöräilyn ja joukkoliikenteen yhteyksiä.\nMyllypuron kaavamuutos mahdollistaa uuden asuinkerrostalon rakentamisen osoitteeseen Neulapadontie 7. Asukasmäärän lisäys on noin 50 asukasta.\nLisäksi kaupunginvaltuusto käsitteli Ruotsalaisen kansanpuolueen valtuustoryhmän ryhmäaloitetta kauppahallien ja torien kehittämisestä sekä päätti Hakaniemenrannan tonttien myymisestä hintakilpailun voittajalle.\nKaikki kaupunginvaltuuston päätökset ja mahdolliset äänestykset löytyvät päätöstiedotteesta. Päätöstiedote julkaistaan kaupunginvaltuuston asiakirjat -sivulla.\nKaupunginvaltuusto kokoontuu seuraavan kerran 27. tammikuuta 2027. Vuoden 2027 kokousajat löytyvät kaupunginvaltuuston sivuilta.",
+        "title": "Sophie Mannerheimin koululle tilat Laakson sairaala-alueelta – kaupunginvaltuusto hyväksyi hankesuunnitelman",
+        "url": "https://www.hel.fi/fi/uutiset/sophie-mannerheimin-koululle-tilat-laakson-sairaala-alueelta-kaupunginvaltuusto-hyvaksyi"
       }
     ],
-    "story_key": "url:https://stat.fi/fi/julkaisu/cmg6473g0xjpn07w7be8rimbs",
+    "story_key": "url:https://www.hel.fi/fi/uutiset/sophie-mannerheimin-koululle-tilat-laakson-sairaala-alueelta-kaupunginvaltuusto-hyvaksyi",
     "supporting_documents": [
       {
         "id": "RIGHTS",
         "purpose": "text reuse permission; not news or image evidence",
-        "retrieved_at": "2026-12-17T07:30:21.606703+00:00",
-        "sha256": "017ec5ce68d87a096547df12b9eddd17dd2fab3a4ddca37f74f95a6e850826e2",
-        "text": "Käyttöehdot\nMiten voit käyttää Tilastokeskuksen tietoja?\nPääperiaate: Voit käyttää Tilastokeskuksen tilastotietoja ja tekstejä, kunhan mainitset lähteeksi Tilastokeskuksen.\nTilastokeskuksen avoimen datan aineistoja ja verkkopalvelun julkisia sisältöjä koskee Creative Commons Nimeä 4.0 Kansainvälinen -käyttölupa. Luvan mukaisesti saat kopioida, muokata ja jakaa näitä aineistojamme edelleen joko alkuperäisessä tai muokatussa muodossa. Saat myös yhdistää aineistoja muihin aineistoihin ja käyttää aineistoja myös kaupallisiin tarkoituksiin. Tämä lupa koskee esimerkiksi tekstejä, taulukoita ja tilastokuvioita.\nKun käytät näitä aineistoja tai jaat niitä eteenpäin, merkitse lähteeksi vähintään Tilastokeskus (Lähde: Tilastokeskus).\nLisätietoa CC BY Nimeä 4.0 Kansainvälinen -käyttöluvasta (creativecommons.org)\nMitä lupa ei koske?\nLupa ei koske\nTilastokeskuksen sivuilla julkaistavia muiden organisaatioiden tuottamia tietoja. Ne ovat kunkin tiedontuottajan omien käyttöehtojen alaisia.\nvalokuvien ja kuvituskuvien käyttöä. Niiden tekijänoikeudet ovat joko kuvien tekijöillä tai Tilastokeskuksella. Tällaisen materiaalin käytöstä on aina sovittava erikseen.\ntoimeksiantoina ja maksullisina palveluina tuotettavia tietoja. Niiden käyttöehdot ovat sopimuskohtaisia.\nAineistojen oikeudet\nTilastokeskus on aineistojen tuottaja ja tekijänoikeuden haltija, ellei tuotteen, tiedon tai palvelun yhteydessä erikseen toisin ilmoiteta.\nMiten voit viitata aineistoon?\nLähdeviittauksen laajuus riippuu käyttöyhteydestä. Mainitse kuitenkin aina vähintään Tilastokeskus.\nKunkin tilaston sivulla on yksityiskohtainen kopioitava viittausohje kyseiseen tilastoon.\nKatso viittausohje-esimerkki väestörakennetilaston sivulta.\nEsimerkkejä viittaustavoista\nLähde: Tilastokeskus\nLähde: Tilastokeskus, väestörakenne\nSuomen virallinen tilasto (SVT): Kotimaan vesiliikenne [verkkojulkaisu]. Viiteajankohta: 2022, syyskuu. ISSN=2670-1952. Helsinki: Tilastokeskus [Viitattu: 21.5.2025]. Saantitapa: https://www.stat.fi/julkaisu/cktyfj0i028h80b50qy1up5dz\nSuomen virallinen tilasto (SVT): Väestörakenne [verkkojulkaisu]. ISSN = 1797-5379. Taulukko: 11rc -- Väestö iän (5-v.) ja sukupuolen mukaan, 1865-2024. Helsinki: Tilastokeskus [Viitattu 21.5.2025]. Saantitapa: https://pxdata.stat.fi/PxWeb/pxweb/fi/StatFin/StatFin__vaerak/statfin_vaerak_pxt_11rc.px/\nPostinumeroaluerajat, Tilastokeskus. Aineisto on ladattu Tilastokeskuksen rajapintapalvelusta 13.10.2024 lisenssillä CC BY 4.0.\nhttps://creativecommons.org/licenses/by/4.0/deed.fi",
-        "url": "https://stat.fi/fi/tietoa-meista/tutustu-tilastokeskukseen/lainsaadanto/kayttoehdot"
+        "retrieved_at": "2026-12-17T10:28:23.152617+00:00",
+        "sha256": "3b5b436677e0edd5e27d0bd98140f9245bfe890bac545c2447609e546317cf59",
+        "text": "Helsingin kaupungin hel.fi-sivuston kaikki uutiset ovat saatavissa avoimena datana RSS-syötteenä. Sivuston sisällöstä vastaa Helsingin kaupunginkanslian viestintä.\nSyötteen sisältöä voi muokata uutissivulla olevilla suodattimilla. Räätälöity RSS-syöte muodostetaan automaattisesti valittujen suodattimien pohjalta ja sen voi tilata uutissivulta.\nHuomioitavaa: Helsingin kaupungilla on uutisissa käytettyihin kuviin kaikki oikeudet. Kuvaa / kuvia saa käyttää ainoastaan siihen liittyvän uutisen yhteydessä. Kuvien käyttäminen tähän tarkoitukseen on käyttäjälle ilmaista. Kuvan käyttö tai siirto muihin tarkoituksiin on kielletty. Kuvia käytettäessä on ehdottomasti mainittava kuvien lähde ja kuvaaja.\nhttps://creativecommons.org/licenses/by/4.0/",
+        "url": "https://hri.fi/data/fi/dataset/helsingin-hel-fi-sivuston-avoin-rajapinta-uutisille"
       }
     ]
   },
   "draft": {
-    "category": "Talous",
+    "category": "Kotimaa",
     "image": {
-      "alt": "Kuvituskuva: Keltainen torninosturi kohoaa keskeneräisen betonirakennuksen ja sitä ympäröivien rakennustelineiden yläpuolella.",
-      "caption": "Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.",
+      "alt": "AI-generoitu kuva: Tyhjässä luokkahuoneessa on puisia pulpetteja ja tuoleja riveissä, korkeat ikkunat sekä vihreä liitutaulu.",
+      "attempts": 1,
+      "caption": "AI-generoitu kuva. Ei valokuva tapahtumasta.",
       "classifier_output": {
-        "category": "Talous",
+        "category": "Kotimaa",
         "concepts": [
           {
-            "depictable_scene": "Exterior of the Statistics Finland (Tilastokeskus) office building in Helsinki in daylight, showing the main facade and entrance area as a real licensed photograph.",
+            "depictable_scene": "Ulkokuva Laakson sairaala-alueella Helsingissä sijaitsevasta suojellusta entisestä tuberkuloositoimiston rakennuksesta, josta tulee Sophie Mannerheimin pääkoulun uudet tilat. Rakennuksen julkisivu ja ympäröivä sairaala-alue näkyvät kokonaisuutena.",
             "must_avoid": [
-              "unrelated buildings presented as Tilastokeskus",
-              "identifiable people as main subject"
+              "patients",
+              "recognizable faces",
+              "unrelated modern hospital tower"
             ],
             "must_show": [
-              "office building facade"
+              "historic building facade",
+              "hospital campus surroundings"
             ],
             "rank": 1,
             "safe_to_generate": false,
             "search_queries": [
-              "Tilastokeskus toimitalo",
-              "Tilastokeskus rakennus Helsinki",
-              "Statistics Finland building",
-              "Statistics Finland headquarters Helsinki"
+              "Laakson sairaala-alue",
+              "Laakson sairaala tuberkuloositoimisto",
+              "Laakson sairaala Helsinki rakennus",
+              "historic hospital building facade Helsinki"
             ],
-            "subject": "Tilastokeskus"
+            "subject": "Laakson sairaala-alueella sijaitseva suojeltu entinen tuberkuloositoimiston rakennus"
           },
           {
-            "depictable_scene": "A multi-storey apartment building under construction in a Finnish city in overcast winter daylight. The grey concrete frame rises several floors, wrapped partly in metal scaffolding, with a tall yellow tower crane above it. Stacks of construction materials and a few site containers stand on snowy ground in front. Realistic documentary photo style.",
+            "depictable_scene": "Valoisa tyhjä luokkahuone vanhassa perusparannetussa rakennuksessa: puiset koulupulpetit ja tuolit riveissä, korkeat ikkunat, joista päivänvalo lankeaa vaalealle lattialle. Seinällä tyhjä vihreä liitutaulu. Realistinen dokumentaarinen valokuvatyyli.",
             "must_avoid": [
               "people",
+              "children",
               "faces",
               "hands or other body parts",
-              "readable text or logos",
-              "cartoon or glossy 3D style"
+              "readable text",
+              "logos"
             ],
             "must_show": [
-              "tower crane",
-              "concrete building frame with scaffolding"
+              "rows of empty school desks and chairs",
+              "tall windows with daylight"
             ],
             "rank": 2,
             "safe_to_generate": true,
             "search_queries": [
-              "rakennustyömaa nosturi",
-              "kerrostalo työmaa talvi",
-              "tower crane construction site",
-              "concrete frame scaffolding building"
+              "empty classroom desks",
+              "tyhjä luokkahuone",
+              "classroom wooden desks chairs window",
+              "renovated school classroom interior"
             ],
-            "subject": "Rakennustyömaa: rakentamisessa kasvuyritysten työllistämien määrä ei vähentynyt"
+            "subject": "koulun uudet tilat"
           },
           {
-            "depictable_scene": "A nurse in work clothes at work in a private health clinic in Finland, for example preparing equipment in a treatment room or talking with a patient at a reception desk, as a real licensed photograph.",
+            "depictable_scene": "Ulkokuva Siltamäen ala-asteen nykyisestä koulurakennuksesta ja sen pihasta Siltakyläntiellä Helsingissä. Kaavamuutos sallii tontille suuremmat koulu- ja päiväkotitilat.",
             "must_avoid": [
-              "identifiable patients in sensitive situations",
-              "readable patient information"
+              "identifiable children",
+              "recognizable faces"
             ],
             "must_show": [
-              "nurse in clinic treatment room"
+              "school building exterior",
+              "schoolyard"
             ],
             "rank": 3,
             "safe_to_generate": false,
             "search_queries": [
-              "hoitaja yksityinen lääkäriasema",
-              "terveyspalvelut työntekijä Suomi",
-              "nurse private clinic Finland",
-              "sosiaalipalvelut hoitotyö"
+              "Siltamäen ala-aste",
+              "Siltamäen ala-aste koulurakennus",
+              "Siltakyläntie Helsinki",
+              "school building exterior schoolyard"
             ],
-            "subject": "Kasvuyritysten työntekijät terveys- ja sosiaalipalveluissa"
+            "subject": "Siltamäen ala-asteen tontti"
           }
         ],
         "version": "article-first-v1"
       },
-      "credit": "Photo by Heye Jensen on Unsplash",
-      "depicted": null,
-      "generated": false,
-      "hotlink": true,
-      "license": "Unsplash License",
-      "license_url": "https://unsplash.com/license",
+      "credit": "AI-kuvitus",
+      "depicted": "An empty classroom contains rows of wooden desks and chairs, tall windows admitting daylight, pale flooring and a blank green chalkboard.",
+      "generated": true,
+      "license": "AI-generated image",
+      "license_url": "https://uutistenlukija.fi/ai-kuvat/",
+      "local_path": "media/f176d9034e75ef4795955338c598e02123dee0cd20fc7c8287535c95ff4187a2.jpg",
+      "model": "codex-oauth:gpt-image-2",
       "pixel_review": {
-        "alt_fi": "Keltainen torninosturi kohoaa keskeneräisen betonirakennuksen ja sitä ympäröivien rakennustelineiden yläpuolella.",
+        "alt_fi": "Tyhjässä luokkahuoneessa on puisia pulpetteja ja tuoleja riveissä, korkeat ikkunat sekä vihreä liitutaulu.",
         "approved": true,
-        "article_text_sha256": "e17d29c8a74e0eb52b4719606ca7d60c3fa4f96c8abcd4c466e94aeca436bb32",
-        "concept_sha256": "7a8d6fc0957c3a39ac82ee66700b5fad7c7ed964e6c389e73a43db68cfd7e70b",
-        "description": "A yellow tower crane rises above an unfinished concrete building surrounded by metal scaffolding under a clear blue sky. No people are visible.",
+        "article_text_sha256": "9479bac2740220a96f1758c53a067879730649da17fcacbc4032cb7007fc74aa",
+        "concept_sha256": "f790c6d62f19ce653fee602004c0d069303cf82374c8294f5253d89ce9ceed02",
+        "description": "An empty classroom contains rows of wooden desks and chairs, tall windows admitting daylight, pale flooring and a blank green chalkboard.",
         "fit_score": 8,
-        "image_sha256": "d541f96d4e2afd4797f4cb76d7b18a8c358d8ad68baac2447e4a5aafc2dfea21",
+        "image_sha256": "f176d9034e75ef4795955338c598e02123dee0cd20fc7c8287535c95ff4187a2",
         "model": "codex-oauth:gpt-6.1-sol",
         "must_show_visible": [
           true,
           true
         ],
         "no_people": true,
-        "reason": "The crane and scaffolded concrete building clearly depict construction, the sector explicitly identified in the article as an exception to declining growth-company employment. Both required elements are visible. The scene lacks the concept's snow and overcast winter conditions, and it does not establish that the site belongs to a growth company.",
-        "reviewed_at": "2026-12-17T09:19:10.589467+00:00",
+        "reason": "The visible classroom matches the selected concept and illustrates the school premises discussed in the article. It does not establish the appearance of the actual planned premises. No people, readable text or logos are visible.",
+        "reviewed_at": "2026-12-17T10:38:36.224922+00:00",
         "text_audit": {
           "examples": [],
           "readable_text_present": false
@@ -3921,52 +3736,43 @@
       "pixels": {
         "height": 1024,
         "mode": "RGB",
-        "variance": 4833.0,
+        "variance": 6288.9,
         "width": 1536
       },
+      "prompt_sha256": "790782a536d859ca0cf2feaf1b45a8ba6b95dbb791653da2e277fd3fc6218c75",
+      "prompt_version": "imagery-v4-article-first-exact-concept",
       "relevance_check": {
         "accepted": true,
-        "evidence": "A yellow tower crane rises above an unfinished concrete building surrounded by metal scaffolding under a clear blue sky. No people are visible.",
+        "evidence": "Valoisa tyhjä luokkahuone vanhassa perusparannetussa rakennuksessa: puiset koulupulpetit ja tuolit riveissä, korkeat ikkunat, joista päivänvalo lankeaa vaalealle lattialle. Seinällä tyhjä vihreä liitutaulu. Realistinen dokumentaarinen valokuvatyyli.",
         "matched": [
-          "above",
-          "building",
-          "concrete",
-          "crane",
-          "metal",
-          "rises",
-          "scaffolding",
-          "tower",
-          "under",
-          "yellow"
+          "rows of empty school desks and chairs",
+          "tall windows with daylight"
         ],
-        "method": "vision",
-        "reason": "Exact-pixel full-article score meets the 8/10 threshold"
+        "method": "generation",
+        "reason": "generated from the accepted scene"
       },
+      "review_note": "Tekoälyn tuottama kuva vastaa valittua konkreettista aihetta. Artikkeli kertoo selvästi, ettei kuva ole valokuva tapahtumasta. Kuva ei esitä tunnistettavaa todellista henkilöä.",
       "selection_evidence": {
-        "article_text_sha256": "e17d29c8a74e0eb52b4719606ca7d60c3fa4f96c8abcd4c466e94aeca436bb32",
-        "decision_sha256": "220fab300298622fc5af185589be223a12b15d78e0f38f5014bcf9823c2264a3",
+        "article_text_sha256": "9479bac2740220a96f1758c53a067879730649da17fcacbc4032cb7007fc74aa",
+        "decision_sha256": "74a00cd3d83eeb783d0c3653595518e1c420cdd981b729dcb570a6751c5fad40",
         "minimum_real_fit": 8,
         "searches": [
           {
-            "candidates": [],
+            "candidates": [
+              {
+                "approved": false,
+                "fit_score": 6,
+                "image_sha256": "c44658714d81804dba8a9665a62e33d13c3bb5f940d2e2e5e31545969f78d170",
+                "license": "Helsingin kaupungin uutiskuvan käyttöoikeus",
+                "reason": "The historic facade is visible, but hospital campus surroundings are absent. The city hall context relates to the council decisions in the article, yet the scene does not depict the selected former tuberculosis office or its hospital setting. One or more required concept elements are not visible.",
+                "source_url": "https://www.hel.fi/fi/uutiset/sophie-mannerheimin-koululle-tilat-laakson-sairaala-alueelta-kaupunginvaltuusto-hyvaksyi"
+              }
+            ],
             "concept_rank": 1,
             "outcome": "no_qualifying_candidate",
-            "provider": "pexels",
+            "provider": "source-news",
             "queries": [
-              "Tilastokeskus toimitalo",
-              "Tilastokeskus rakennus Helsinki",
-              "Statistics Finland building"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 1,
-            "outcome": "no_qualifying_candidate",
-            "provider": "unsplash",
-            "queries": [
-              "Tilastokeskus toimitalo",
-              "Tilastokeskus rakennus Helsinki",
-              "Statistics Finland building"
+              "cited source image"
             ]
           },
           {
@@ -3975,31 +3781,20 @@
             "outcome": "no_qualifying_candidate",
             "provider": "wikimedia",
             "queries": [
-              "Tilastokeskus toimitalo",
-              "Tilastokeskus rakennus Helsinki",
-              "Statistics Finland building"
+              "Laakson sairaala-alue",
+              "Laakson sairaala tuberkuloositoimisto",
+              "Laakson sairaala Helsinki rakennus"
             ]
           },
           {
             "candidates": [],
             "concept_rank": 1,
             "outcome": "no_qualifying_candidate",
-            "provider": "google",
-            "queries": [
-              "Tilastokeskus toimitalo",
-              "Tilastokeskus rakennus Helsinki",
-              "Statistics Finland building"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "rakennustyömaa nosturi",
-              "kerrostalo työmaa talvi",
-              "tower crane construction site"
+              "Laakson sairaala-alue",
+              "Laakson sairaala tuberkuloositoimisto",
+              "Laakson sairaala Helsinki rakennus"
             ]
           },
           {
@@ -4007,66 +3802,149 @@
               {
                 "approved": false,
                 "fit_score": 6,
-                "image_sha256": "9bf41a21a18da87f26f75c6e80b011cd88c340fd8c56fed881bc80c00d11f990",
+                "image_sha256": "d5126a0659eb6cc62af171c6e4e0afb687632bc9712c0e51e47e9d3b27d87328",
                 "license": "Unsplash License",
-                "reason": "The construction site relates to the article's statement that employment in construction growth companies did not decline. Tower cranes are clear, but the dark building does not clearly show a concrete frame with scaffolding, so the selected concept is only partially depicted. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/several-cranes-above-the-buildings-D46mXLsQRJw?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The historic facade is clearly visible, but the courtyard has no visible features establishing hospital campus surroundings or identifying the specific former tuberculosis office central to the article. The image therefore provides only contextual architectural relevance. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/buildings-and-a-tree-line-a-quiet-street-BxFH4JMc3R0?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
-                "fit_score": 7,
-                "image_sha256": "2a91b65684e9c2924103924aff27e19d3055f433d0309073d01b543f406e04fe",
+                "fit_score": 4,
+                "image_sha256": "c1dad36775ed322e114a811bd3b73bce9b019d15dd391e2edb972b8c001c6ec8",
                 "license": "Unsplash License",
-                "reason": "The visible construction site matches the selected concept and illustrates the article's concrete finding that employment in construction growth companies did not decline. The pixels do not establish that these buildings belong to growth companies or are in Finland. Snow and foreground site containers are absent, but both required visible elements ",
-                "source_url": "https://unsplash.com/photos/yellow-crane-near-building-during-daytime-VoI2jd75M6Q?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The visible red wooden building cannot be verified as the former tuberculosis office at Laakso. The courtyard does not clearly establish hospital campus surroundings, so the image does not substantiate the specific venue central to the article and selected concept. People are also present. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/woman-in-white-shirt-sitting-on-gray-concrete-bench-near-brown-concrete-building-during-daytime-nu96-SLn4Mk?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
-                "approved": true,
-                "fit_score": 8,
-                "image_sha256": "d541f96d4e2afd4797f4cb76d7b18a8c358d8ad68baac2447e4a5aafc2dfea21",
+                "approved": false,
+                "fit_score": 2,
+                "image_sha256": "bb63c3aa4b2da185ac6ace4926e55a1ddf1096a16e35df2d0772ad8d0cb2e54e",
                 "license": "Unsplash License",
-                "reason": "The crane and scaffolded concrete building clearly depict construction, the sector explicitly identified in the article as an exception to declining growth-company employment. Both required elements are visible. The scene lacks the concept's snow and overcast winter conditions, and it does not establish that the site belongs to a growth company.",
-                "source_url": "https://unsplash.com/photos/yellow-building-crane-ER4u3Kr_npI?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The main subject is a roadside shelter in a residential-looking setting. The pixels do not establish the former tuberculosis office or hospital campus central to the selected concept and article. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/a-small-wooden-building-sitting-on-the-side-of-a-road-ZqqgJ_7WjQ4?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 2,
+                "image_sha256": "1edf9481d047c97682a322254f2356b4f291a7824a1701e17de3781e8f98ef28",
+                "license": "Unsplash License",
+                "reason": "The main subject is a coastal church and its surroundings. The image does not show the selected former tuberculosis office or identifiable hospital campus surroundings, and does not concretely illustrate the school relocation or planning sites discussed in the article. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/white-concrete-building-eTqxF-2UAsg?utm_source=uutistenlukija&utm_medium=referral"
               }
             ],
-            "concept_rank": 2,
-            "outcome": "accepted",
+            "concept_rank": 1,
+            "outcome": "no_qualifying_candidate",
             "provider": "unsplash",
             "queries": [
-              "rakennustyömaa nosturi",
-              "kerrostalo työmaa talvi",
-              "tower crane construction site"
+              "Laakson sairaala-alue",
+              "Laakson sairaala tuberkuloositoimisto",
+              "Laakson sairaala Helsinki rakennus"
             ]
           },
           {
             "candidates": [],
-            "concept_rank": 3,
+            "concept_rank": 1,
+            "outcome": "no_qualifying_candidate",
+            "provider": "google",
+            "queries": [
+              "Laakson sairaala-alue",
+              "Laakson sairaala tuberkuloositoimisto",
+              "Laakson sairaala Helsinki rakennus"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 2,
+            "outcome": "no_qualifying_candidate",
+            "provider": "source-news",
+            "queries": [
+              "cited source image"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 2,
+            "outcome": "no_qualifying_candidate",
+            "provider": "wikimedia",
+            "queries": [
+              "empty classroom desks",
+              "tyhjä luokkahuone",
+              "classroom wooden desks chairs window"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 2,
             "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "hoitaja yksityinen lääkäriasema",
-              "terveyspalvelut työntekijä Suomi",
-              "nurse private clinic Finland"
+              "empty classroom desks",
+              "tyhjä luokkahuone",
+              "classroom wooden desks chairs window"
             ]
           },
           {
             "candidates": [
               {
                 "approved": false,
-                "fit_score": 5,
-                "image_sha256": "75de5c4c0ed12a69c9e7d879d68bf1ba3288b6e109777f2ed602751921fed63f",
+                "fit_score": 7,
+                "image_sha256": "32f8bea7ec46c88315a73e37a73a096b8323596569da67f95a831ad043d40fc1",
                 "license": "Unsplash License",
-                "reason": "The medical equipment relates broadly to health services mentioned in the article, but the scene does not show a nurse or employees at work. It does not visibly establish a growth company or a private clinic, so the selected concept is absent. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/a-hospital-room-with-a-bed-and-medical-equipment-RfanFy_lHp8?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "Both required visual elements are present, but the generic classroom has no visible connection to the named school or its planned premises. It provides only contextual relevance to the relocation article and cannot substantiate the selected subject of the school's new facilities.",
+                "source_url": "https://unsplash.com/photos/empty-classroom-with-desks-and-chairs-by-windows-rkH8YVmjQ4w?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 6,
+                "image_sha256": "07f6780d9aa1dc8127688196248e6b69159dbf7b4a4f8efec6fbe55dcb88651d",
+                "license": "Unsplash License",
+                "reason": "The empty seating and tall daylight windows match the required visible elements, but the generic classroom provides only contextual relevance to the school relocation. Nothing visible establishes the specific school or its proposed new premises, and the scene lacks the selected concept's wooden desks, bright interior and green chalkboard.",
+                "source_url": "https://unsplash.com/photos/empty-classroom-chairs-with-desks-9alfSW-szT4?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 6,
+                "image_sha256": "9c112597f51e25dc6c85ee9a18f767c69a9c13cebdfb697e64ac541c142ee711",
+                "license": "Unsplash License",
+                "reason": "The desks and chairs illustrate a classroom, but the image does not establish a connection to the school or premises discussed in the article. The required tall windows with daylight are absent, so the selected concept is only partially depicted. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/empty-classroom-with-desks-and-chairs-in-rows-G_-B7DGgvgg?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 6,
+                "image_sha256": "e51bf63cee52dd64c6cfb9a0909d2639a63d5637376d71b412645212f63ad5c4",
+                "license": "Unsplash License",
+                "reason": "The classroom matches the selected scene broadly, and both required elements are visible. However, nothing establishes that it depicts the school or premises discussed in the article, so it provides only contextual relevance to the relocation project. Visible writing also conflicts with the concept's requirement to avoid readable text.",
+                "source_url": "https://unsplash.com/photos/a-classroom-filled-with-lots-of-desks-and-chairs-Qw6wa96IvvQ?utm_source=uutistenlukija&utm_medium=referral"
               }
             ],
-            "concept_rank": 3,
+            "concept_rank": 2,
             "outcome": "no_qualifying_candidate",
             "provider": "unsplash",
             "queries": [
-              "hoitaja yksityinen lääkäriasema",
-              "terveyspalvelut työntekijä Suomi",
-              "nurse private clinic Finland"
+              "empty classroom desks",
+              "tyhjä luokkahuone",
+              "classroom wooden desks chairs window"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 2,
+            "outcome": "no_qualifying_candidate",
+            "provider": "google",
+            "queries": [
+              "empty classroom desks",
+              "tyhjä luokkahuone",
+              "classroom wooden desks chairs window"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 3,
+            "outcome": "no_qualifying_candidate",
+            "provider": "source-news",
+            "queries": [
+              "cited source image"
             ]
           },
           {
@@ -4075,9 +3953,56 @@
             "outcome": "no_qualifying_candidate",
             "provider": "wikimedia",
             "queries": [
-              "hoitaja yksityinen lääkäriasema",
-              "terveyspalvelut työntekijä Suomi",
-              "nurse private clinic Finland"
+              "Siltamäen ala-aste",
+              "Siltamäen ala-aste koulurakennus",
+              "Siltakyläntie Helsinki"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 3,
+            "outcome": "no_qualifying_candidate",
+            "provider": "pexels",
+            "queries": [
+              "Siltamäen ala-aste",
+              "Siltamäen ala-aste koulurakennus",
+              "Siltakyläntie Helsinki"
+            ]
+          },
+          {
+            "candidates": [
+              {
+                "approved": false,
+                "fit_score": 1,
+                "image_sha256": "9c5971aa799c764c0bde87482e57e2870237ba6bb2e57f8d81ccfa3a1d9fd160",
+                "license": "Unsplash License",
+                "reason": "The visible wooden facades do not establish any school or location discussed in the article. Neither the selected school exterior nor a schoolyard is clearly shown. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/yellow-wooden-building-in-bergen-a6dTcgU29GI?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 1,
+                "image_sha256": "03ef6ff3d3971afb57429ae315f0995c6a9630532748eaa5d0276a33ad895be9",
+                "license": "Unsplash License",
+                "reason": "The visible street signs and brick wall do not establish any school or planning site discussed in the article. Neither a recognizable school building exterior nor a schoolyard is shown, so the selected concept is absent. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/a-sign-on-a-brick-building-ld8JGXIM4fM?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 2,
+                "image_sha256": "78e19c6bbb8dc3d1d9e059ae0b61d46fecf814a2b739b915bafd90a71095729e",
+                "license": "Unsplash License",
+                "reason": "The visible scene does not establish a school building or schoolyard, nor any specific site discussed in the article. It does not illustrate the selected Siltamäki school concept. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/person-cycling-between-wooden-buildings-towards-a-lake-m-D2em_Gj_s?utm_source=uutistenlukija&utm_medium=referral"
+              }
+            ],
+            "concept_rank": 3,
+            "outcome": "no_qualifying_candidate",
+            "provider": "unsplash",
+            "queries": [
+              "Siltamäen ala-aste",
+              "Siltamäen ala-aste koulurakennus",
+              "Siltakyläntie Helsinki"
             ]
           },
           {
@@ -4086,88 +4011,108 @@
             "outcome": "no_qualifying_candidate",
             "provider": "google",
             "queries": [
-              "hoitaja yksityinen lääkäriasema",
-              "terveyspalvelut työntekijä Suomi",
-              "nurse private clinic Finland"
+              "Siltamäen ala-aste",
+              "Siltamäen ala-aste koulurakennus",
+              "Siltakyläntie Helsinki"
             ]
           }
         ],
         "selected": {
           "concept_rank": 2,
           "fit_score": 8,
-          "image_sha256": "d541f96d4e2afd4797f4cb76d7b18a8c358d8ad68baac2447e4a5aafc2dfea21",
-          "kind": "real"
+          "image_sha256": "f176d9034e75ef4795955338c598e02123dee0cd20fc7c8287535c95ff4187a2",
+          "kind": "generated"
         },
         "version": "article-first-v1"
       },
-      "source_url": "https://unsplash.com/photos/yellow-building-crane-ER4u3Kr_npI?utm_source=uutistenlukija&utm_medium=referral",
-      "stock_provenance": {
-        "download_tracking": {
-          "successful": true,
-          "url": "https://api.unsplash.com/photos/ER4u3Kr_npI/download?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw0fHx0b3dlciUyMGNyYW5lJTIwY29uc3RydWN0aW9uJTIwc2l0ZXxlbnwwfDB8fHwxNzk3NDk5MTE0fDA"
-        },
-        "image_url": "https://images.unsplash.com/photo-1569169513673-2cecbfc943a9?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw0fHx0b3dlciUyMGNyYW5lJTIwY29uc3RydWN0aW9uJTIwc2l0ZXxlbnwwfDB8fHwxNzk3NDk5MTE0fDA&w=1536&q=80&fm=jpg&fit=crop",
-        "photo_id": "ER4u3Kr_npI",
-        "photo_url": "https://unsplash.com/photos/yellow-building-crane-ER4u3Kr_npI?utm_source=uutistenlukija&utm_medium=referral",
-        "photographer": "Heye Jensen",
-        "photographer_url": "https://unsplash.com/@heyeje?utm_source=uutistenlukija&utm_medium=referral",
-        "provider": "unsplash",
-        "query": "tower crane construction site",
-        "retrieved_at": "2026-12-17T09:18:58Z"
-      },
-      "stock_provenance_sha256": "e3dfbf1afae3b1c6b37eaec9b852f1f770d83847012bd57af12ff32af98a8e08",
-      "url": "https://images.unsplash.com/photo-1569169513673-2cecbfc943a9?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw0fHx0b3dlciUyMGNyYW5lJTIwY29uc3RydWN0aW9uJTIwc2l0ZXxlbnwwfDB8fHwxNzk3NDk5MTE0fDA&w=1536&q=80&fm=jpg&fit=crop"
+      "sha256": "f176d9034e75ef4795955338c598e02123dee0cd20fc7c8287535c95ff4187a2",
+      "source_url": "https://uutistenlukija.fi/ai-kuvat/",
+      "subject": "koulun uudet tilat",
+      "url": "https://uutistenlukija.fi/media/f176d9034e75ef4795955338c598e02123dee0cd20fc7c8287535c95ff4187a2.jpg"
     },
     "paragraphs": [
       {
         "source_ids": [
           "A"
         ],
-        "text": "Suomessa oli vuonna 2025 yhteensä 2 503 kasvuyritystä, kertoo Tilastokeskus 17. joulukuuta 2026 julkaistussa tilastossaan. Määrä on 19 prosenttia pienempi kuin vuonna 2024. Luku on vuosimuutos, ja se kattaa kaikki toimialat."
+        "text": "Sophie Mannerheimin pääkoulu on erityiskoulu. Se opettaa ja ohjaa oppilaita, jotka tarvitsevat vaativaa erityistukea, ja järjestää sairaalaopetusta. Koulu toimii nyt väliaikaisissa tiloissa Kivelän sairaala-alueella."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Kasvuyritysten määrä väheni kaikilla toimialoilla paitsi rahoitus- ja vakuutustoiminnassa. Eniten se väheni taiteiden, viihteen ja virkistyksen toimialalla. Tilastokeskuksen mukaan tällä toimialalla oli kuitenkin yhä huomattavasti enemmän kasvuyrityksiä kuin vuonna 2023."
+        "text": "Kaupungin mukaan koulun on tarkoituksenmukaista muuttaa, koska psykiatrian sairaalatoiminnot sekä lasten- ja nuorisopsykiatrian osastot siirtyvät Kivelästä Laakson yhteissairaalaan."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Kasvuyrityksissä oli vuonna 2025 töissä 203 600 ihmistä. Niiden työllistämien ihmisten määrä väheni kaikilla toimialoilla paitsi rakentamisessa."
+        "text": "Koulu saa käyttöönsä Laakson sairaala-alueella sijaitsevan entisen tuberkuloositoimiston. Suojeltu rakennus on tarkoitus muuttaa kouluksi sopivaksi."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Kasvuyrityksiä oli eniten kaupan alalla, jossa niitä oli 320. Eniten työntekijöitä kasvuyrityksillä oli terveys- ja sosiaalipalveluissa, yhteensä 33 500."
+        "text": "Rakennustöiden on määrä alkaa helmikuussa 2028. Tavoitteena on, että koulun toiminta käynnistyy uusissa tiloissa vuoden 2030 alussa."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Terveys- ja sosiaalipalvelujen kasvuyritysten työntekijät olivat noin 16 prosenttia kaikkien kasvuyritysten työntekijöistä. Osuus on Uutistenlukijan laskelma Tilastokeskuksen luvuista."
+        "text": "Siltamäessä kaavamuutos koskee osoitteita Siltakyläntie 9 ja 11. Se sallii Siltamäen ala-asteen tontille nykyistä suuremmat koulu- ja päiväkotitilat. Nykyistä koulua voidaan joko laajentaa tai se voidaan purkaa ja korvata uudella, suuremmalla rakennuksella."
+      },
+      {
+        "source_ids": [
+          "A"
+        ],
+        "text": "Osoitteeseen Siltakyläntie 11 tulee lisäksi uutta asuinrakentamista. Kaupunki arvioi asukasmäärän kasvavan noin 40:llä."
+      },
+      {
+        "source_ids": [
+          "A"
+        ],
+        "text": "Ylä-Malmille osoitteeseen Kirkonkyläntie 10 ja 12 suunnitellaan seitsenkerroksista asuinkerrostaloa, jossa on myös liiketilaa. Tontin nykyiset liike- ja toimistorakennukset puretaan. Samalla alueen kävely-, pyöräily- ja joukkoliikenneyhteyksiä parannetaan."
+      },
+      {
+        "source_ids": [
+          "A"
+        ],
+        "text": "Myllypurossa kaavamuutos sallii uuden asuinkerrostalon osoitteeseen Neulapadontie 7. Kaupungin arvion mukaan asukkaita tulee noin 50 lisää."
+      },
+      {
+        "source_ids": [
+          "A"
+        ],
+        "text": "Valtuusto päätti myös myydä Hakaniemenrannan tontit hintakilpailun voittajalle. Lisäksi se käsitteli Ruotsalaisen kansanpuolueen valtuustoryhmän aloitetta kauppahallien ja torien kehittämisestä."
+      },
+      {
+        "source_ids": [
+          "A"
+        ],
+        "text": "Kaikki kokouksen päätökset ja mahdolliset äänestykset kootaan päätöstiedotteeseen kaupunginvaltuuston asiakirjasivulle. Valtuusto kokoontuu seuraavan kerran 27. tammikuuta 2027."
       }
     ],
-    "summary": "Kasvuyrityksiä oli viime vuonna 2 503, ja ne työllistivät 203 600 ihmistä. Yritysten määrä väheni edellisvuodesta kaikilla toimialoilla rahoitus- ja vakuutustoimintaa lukuun ottamatta.",
-    "title": "Kasvuyritysten määrä väheni 19 prosentilla vuonna 2025"
+    "summary": "Helsingin kaupunginvaltuusto hyväksyi 16. joulukuuta Sophie Mannerheimin pääkoulun perusparannuksen ja laajennuksen hankesuunnitelman. Samassa kokouksessa valtuusto hyväksyi kaavamuutokset, jotka mahdollistavat uusia asuntoja Siltamäkeen, Malmille ja Myllypuroon.",
+    "title": "Helsingin erityiskoulu siirtyy Laakson sairaala-alueelle"
   },
   "review": {
     "approved": true,
-    "draft_sha256": "6c5aacfdc77a49702308c895515f851c9b4c69c00108ebcf8668ef83c5214305",
+    "draft_sha256": "d37ba2a23fa99293825a8add42ccf0b71dc44411e3b067983890c8e0a08c4a9a",
     "fixable": false,
     "reasons": [
-      "Paketissa on yksi lähde, Tilastokeskuksen tilastojulkaisu A, julkaistu 17.12.2026 klo 06.00 UTC eli 08.00 Suomen aikaa. Related-lähteitä ei ole (related_sources 0), joten kaikki väitteet nojaavat A:han ja jokaisen kappaleen source_ids ['A'] on oikein.",
-      "Luvut on tarkistettu A:sta. Vuonna 2025 kasvuyrityksiä oli 2 503 kaikilla toimialoilla, ja määrä laski 19 prosenttia vuodesta 2024. Kasvuyritysten työntekijöitä oli 203 600, kaupan alalla oli 320 kasvuyritystä ja terveys- ja sosiaalipalveluissa 33 500 työntekijää, mikä on toimialoista eniten. Kaikki luvut vastaavat lähdettä täsmälleen.",
-      "Toimialapoikkeukset ja epävarmuus säilyvät A:n mukaisina. Yritysten määrä laski kaikilla toimialoilla paitsi rahoitus- ja vakuutustoiminnassa. Työllistettyjen määrä laski kaikilla paitsi rakennustoiminnassa; luonnoksen 'rakentamisessa' ei väitä kasvua, mikä on oikein. Taiteiden, viihteen ja virkistyksen toimialalla lasku oli suurin, mutta taso oli yhä selvästi vuotta 2023 korkeampi, ja tämä on attribuoitu Tilastokeskukselle. Lisättyjä syy-seurausväitteitä, yleistyksiä tai mittareiden sekoittamista ei ole: yritysmäärä ja työntekijämäärä pidetään erillään.",
-      "Jutun oma vertailu: terveys- ja sosiaalipalvelujen osuus kasvuyritysten työntekijöistä on noin 16 prosenttia. Tämä vastaa lukuja 33 500 / 203 600 ≈ 16,5 %, ja se on merkitty Uutistenlukijan omaksi laskelmaksi Tilastokeskuksen luvuista. Suoraa lukijavaikutusta tai käytännön apua lähde ei kerro, eikä juttu keksi sellaista.",
-      "Seuraavaa tarkistuspäivää lähde A ei ilmoita, joten päivä ei ole tiedossa. Luonnos ei myöskään esitä keksittyä seurantalupausta.",
-      "Otsikko 'Kasvuyritysten määrä väheni 19 prosentilla vuonna 2025' on 54 merkkiä eli alle 60 merkin tavoitteen. Toimija ja täsmällinen luku ovat heti alussa, eikä otsikossa ole varoitusväriä tai järjestelmäjargonia. Sanamuoto on lähellä A:n otsikkoa, mutta kyse on lyhyestä faktaväitteestä, ja A:n CC BY 4.0 -lupa sallii muokatun käytön.",
-      "Ingressi ei toista ensimmäistä kappaletta lähes samasanaisesti, ja 'viime vuonna' viittaa oikein vuoteen 2025. Leipätekstissä ei ole raakaa verkko-osoitetta, erillistä Lähde-riviä, teknistä metadataa eikä täyteluetteloa puuttuvista tiedoista. Tilastokeskus nimetään lähteeksi leipätekstissä, mikä täyttää RIGHTS-asiakirjan vähimmäisviittausvaatimuksen. Kieli on neutraalia ja ymmärrettävää. Kategoria Talous sopii aiheeseen.",
-      "Kuva: oikea Unsplash-valokuva, kuvaaja Heye Jensen. Kuvassa on keltainen torninosturi ja rakennustelineiden ympäröimä betonirunko, eikä siinä ole ihmisiä tai luettavaa tekstiä. Kuva liittyy artikkelin konkreettiseen havaintoon, että rakentaminen oli ainoa toimiala, jolla kasvuyritysten työllistämien määrä ei laskenut. Yhteys on siis jutun oma sisältö eikä pelkkä yleinen talouskategoria. Puuttuva lumi ja talviolosuhteet ovat sommittelurekvisiittaa, eivätkä ne yksin hylkää kuvaa. Must_avoid-rajat täyttyvät.",
-      "Kuvan valintanäyttö on kunnossa. Konseptin 1 (Tilastokeskuksen toimitalo) haut neljästä palvelusta eivät tuottaneet kelpaavaa ehdokasta, joten konseptin 2 valinta on perusteltu. Valitun kuvan exact-pixel-sovitus koko artikkeliin on 8/10, mikä täyttää vähimmäisvaatimuksen. Kaikki kolme konseptia on haettu, Unsplash-lisenssi ja latausseuranta ovat kunnossa, kuvateksti merkitsee kuvan kuvituskuvaksi ja alt-teksti vastaa kuvausta. Draftin ja source_packetin kuvatietueet ovat sisällöltään yhtenevät, eikä annetuissa täydellisissä tiivistearvoissa näy ristiriitaa.",
-      "Tämä päätös on arvio tästä täsmällisestä versiosta. Se ei ole itsenäinen todiste lähteen totuudesta eikä julkaisulupa."
+      "Paketissa on vain yksi uutislähde: A, Helsingin kaupungin tiedote 16.12.2026. related_sources on 0, joten jutun ydin, otsikko, ingressi ja avaus nojaavat yksin A:han. RIGHTS-dokumentti on vain tekstin uudelleenkäyttölupa (CC BY 4.0), ei uutisnäyttöä.",
+      "Otsikko 'Helsingin erityiskoulu siirtyy Laakson sairaala-alueelle' on 56 merkkiä ja alkaa paikalla ja toimijalla. Se vastaa A:n otsikkoa ja tekstiä ('tilat Laakson sairaala-alueelta', 'tarkoituksenmukaista siirtyä'). Otsikossa ei ole varoitusväriä eikä jargonia.",
+      "Ingressin päivämäärä 16. joulukuuta ja hankesuunnitelman sisältö (perusparannus ja laajennus) täsmäävät A:han. Kaavamuutosten 'hyväksyminen' on tavanomainen tulkinta A:n sanoista 'päätti asemakaavoista', ja alueet Siltamäki, Malmi ja Myllypuro täsmäävät. Ingressi ei toista ensimmäistä kappaletta.",
+      "Kappaleet 1–3 vastaavat A:ta: erityiskoulu, vaativa erityistuki ja sairaalaopetus, väliaikaiset tilat Kivelässä, psykiatrian sekä lasten- ja nuorisopsykiatrian osastojen siirto Laakson yhteissairaalaan ja suojeltu entinen tuberkuloositoimisto. Syy-seuraus on attribuoitu kaupungille ('Kaupungin mukaan'), kuten A:ssa.",
+      "Luvut ja ajat täsmäävät A:han: rakennustöiden alku helmikuussa 2028 ja tavoite käynnistyä vuoden 2030 alussa, epävarmuus säilytettynä ('on määrä', 'tavoitteena'). Osoitteet Siltakyläntie 9 ja 11, Kirkonkyläntie 10 ja 12 sekä Neulapadontie 7 ovat oikein, samoin noin 40 ja noin 50 uutta asukasta sekä seitsenkerroksinen talo Ylä-Malmilla ('suunnitellaan' säilytetty).",
+      "Hakaniemenrannan tonttimyynti, RKP:n ryhmäaloite, päätöstiedotteen julkaisu asiakirjasivulla ja seuraava kokous 27.1.2027 ovat A:sta.",
+      "Teksti on omin sanoin tiivistetty, eikä siinä ole raakoja URL-osoitteita, lähderiviä, teknistä metadataa tai puuttuvien tietojen luetteloa. Paikannimien taivutus on oikein (Siltamäessä, Ylä-Malmille, Myllypurossa). Henkilötietoja ei ole.",
+      "Uusi vaikutus on valtuuston 16.12. tekemä päätös: erityiskoulun tilaratkaisu ja aikataulu sekä kolmen alueen kaavamuutokset ja asukasmäärien kasvu. Juttu ei esitä omaa vertailua eikä varsinaista käytännön apua. Lähteen ilmoittamat seuraavat ajankohdat ovat valtuuston seuraava kokous 27.1.2027 ja rakennustöiden alku helmikuussa 2028. Koulua koskevaa erillistä tarkistuspäivää ennen tätä ei ole tiedossa.",
+      "Kuva on tekoälyllä tuotettu, ja draftin ja source_packetin kuvatietueet ovat identtiset. Credit on 'AI-kuvitus', ja kuvateksti kertoo, ettei kuva ole valokuva tapahtumasta.",
+      "Konsepteja on kolme, ja jokaiselle on tehty haut. Valittu konsepti 2 on korkein turvallisesti generoitava, koska konseptin 1 safe_to_generate on false. Todellisia kuvia ei hyväksytty, koska fit-pisteet jäivät enintään 7:ään.",
+      "Itsenäinen pikselitarkistus hyväksyi kuvan pisteillä 8/10, eikä kuvassa ole ihmisiä tai luettavaa tekstiä. article_text_sha256 on sama selection_evidence- ja pixel_review-kentissä.",
+      "Tyhjä luokkahuone liittyy jutun ydinaiheeseen, koulun uusiin tiloihin, eikä se väitä esittävänsä todellista rakennusta.",
+      "Hyväksyntä koskee vain tätä täsmällistä versiota. Se on arvio, ei itsenäinen todiste lähteen totuudesta eikä julkaisulupa."
     ]
   }
 }
