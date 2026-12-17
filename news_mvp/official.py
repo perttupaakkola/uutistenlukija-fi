@@ -160,19 +160,32 @@ def rights_text(raw, provider):
 # "429 cf-mitigated: challenge" at random (measured 429 429 200 429... at 6 s spacing
 # on a quiet IP), so a single retry 20 s later also failed on 6 of ~40 due ticks.
 # Retry a bounded number of times with growing pauses; the last 429 still propagates.
-HOST_SPACING_SECONDS = {'poliisi.fi': 2.5}
+HOST_SPACING_SECONDS = {'poliisi.fi': 2.5, 'ec.europa.eu': 1.5}
 RATE_LIMIT_RETRY_SECONDS = 20
 RATE_LIMIT_PAUSES = (15, 30)  # pauses before attempt 2 and 3; then give up for this tick
+TRANSIENT_RETRY_HOSTS = frozenset({'stat.fi'})
+TRANSIENT_HTTP_CODES = frozenset({502, 503, 504})
+TRANSIENT_RETRY_PAUSES = (3, 6)  # pauses before attempt 2 and 3; then give up for this tick
 _last_host_fetch = {}
+
+
+def _is_timeout_error(error):
+    import socket
+    from urllib.error import URLError
+    if isinstance(error, (TimeoutError, socket.timeout)):
+        return True
+    return isinstance(error, URLError) and isinstance(error.reason, (TimeoutError, socket.timeout))
 
 
 def _spaced_fetch(url, hosts):
     import time
-    from urllib.error import HTTPError
+    from urllib.error import HTTPError, URLError
     from urllib.parse import urlsplit
     host = urlsplit(url).hostname or ''
     gap = HOST_SPACING_SECONDS.get(host)
-    attempts = len(RATE_LIMIT_PAUSES) + 1
+    rate_attempts = len(RATE_LIMIT_PAUSES) + 1 if gap else 1
+    transient_attempts = len(TRANSIENT_RETRY_PAUSES) + 1 if host in TRANSIENT_RETRY_HOSTS else 1
+    attempts = max(rate_attempts, transient_attempts)
     for attempt in range(1, attempts + 1):
         if gap:
             wait = _last_host_fetch.get(host, 0) + gap - time.monotonic()
@@ -182,13 +195,24 @@ def _spaced_fetch(url, hosts):
         try:
             return fetch(url, hosts)
         except HTTPError as error:
-            if error.code != 429 or not gap or attempt == attempts:
-                raise
-            try:
-                pause = int(error.headers.get('Retry-After') or RATE_LIMIT_PAUSES[attempt - 1])
-            except (TypeError, ValueError, AttributeError):
-                pause = RATE_LIMIT_RETRY_SECONDS
-            time.sleep(min(max(pause, 1), 60))
+            if error.code == 429 and gap and attempt < rate_attempts:
+                try:
+                    pause = int(error.headers.get('Retry-After') or RATE_LIMIT_PAUSES[attempt - 1])
+                except (TypeError, ValueError, AttributeError):
+                    pause = RATE_LIMIT_RETRY_SECONDS
+                time.sleep(min(max(pause, 1), 60))
+                continue
+            if (host in TRANSIENT_RETRY_HOSTS and error.code in TRANSIENT_HTTP_CODES
+                    and attempt < transient_attempts):
+                time.sleep(min(max(TRANSIENT_RETRY_PAUSES[attempt - 1], 0), 60))
+                continue
+            raise
+        except (TimeoutError, URLError) as error:
+            if (host in TRANSIENT_RETRY_HOSTS and _is_timeout_error(error)
+                    and attempt < transient_attempts):
+                time.sleep(min(max(TRANSIENT_RETRY_PAUSES[attempt - 1], 0), 60))
+                continue
+            raise
 
 
 def response(url, hosts, allow_pdf=False, allow_json=False):
@@ -371,6 +395,42 @@ def discover(config, now=None, excluded=(), errors=None, provider_only=None):
     return result
 
 
+_STAT_CUBE_BOUNDARY = re.compile(
+    r'<section\b[^>]*\bid=["\'](?:cubes|calendar)["\']|CubeAttribute|id=["\']publishDateTitle-'
+)
+
+
+def _stat_published_time(raw, page):
+    # Publication page's native machine timestamp, never the index fetch time.
+    times = {value for value in page.times if 'T' in value}
+    if len(times) == 1:
+        published = next(iter(times))
+    elif len(times) > 1:
+        # StatFin release pages also render linked database table update dates
+        # ("Päivitetty:") inside CubeAttribute cards. Restrict extraction to the
+        # release header before those cards and fail closed unless exactly one
+        # unambiguous ISO timestamp remains.
+        html = raw.decode('utf-8')
+        boundary = _STAT_CUBE_BOUNDARY.search(html)
+        if boundary is None:
+            raise ValueError('Missing or ambiguous publication timestamp')
+        header = parse(html[:boundary.start()].encode('utf-8'), lambda tag, a: False)
+        header_times = {value for value in header.times if 'T' in value}
+        if len(header_times) != 1:
+            raise ValueError('Missing or ambiguous publication timestamp')
+        published = next(iter(header_times))
+    else:
+        raise ValueError('Missing or ambiguous publication timestamp')
+    try:
+        meta_day = datetime.strptime(page.meta.get('tk.published', '').strip(), '%d.%m.%Y').date()
+    except ValueError as error:
+        raise ValueError('Publication date disagreement') from error
+    parsed = timestamp(published)
+    if meta_day not in (parsed.date(), parsed.astimezone(ZoneInfo('Europe/Helsinki')).date()):
+        raise ValueError('Publication date disagreement')
+    return published
+
+
 def source_fields(raw, provider, url=None, now=None):
     if provider in ADDITIONAL_PROVIDERS:
         from .official_additional import source_fields as additional_fields
@@ -380,13 +440,7 @@ def source_fields(raw, provider, url=None, now=None):
         published = page.meta.get('article:published_time')
     else:
         page = parse(raw, lambda tag, a: any(c.startswith(('julkaisu_ingressText__', 'julkaisu_publicationContent__')) for c in a.get('class', '').split()))
-        # Publication page's native machine timestamp, never the index fetch time.
-        times = {value for value in page.times if 'T' in value}
-        if len(times) != 1:
-            raise ValueError('Missing or ambiguous publication timestamp')
-        published = next(iter(times))
-        if datetime.strptime(page.meta.get('tk.published', ''), '%d.%m.%Y').date() != timestamp(published).date():
-            raise ValueError('Publication date disagreement')
+        published = _stat_published_time(raw, page)
     title = page.meta.get('og:title', '').split(' | ')[0].strip()
     if not title or not published or len(page.text()) < 200:
         raise ValueError('Missing substantive source text, title or date')

@@ -189,6 +189,36 @@ def press_wire_non_news(title):
  return None
 
 
+_REGIONAL_COUNCIL_SWEDISH={
+ 'etelä-karjalan liitto':'södra karelens förbund',
+ 'etelä-pohjanmaan liitto':'södra österbottens förbund',
+ 'etelä-savon maakuntaliitto':'södra savolax landskapsförbund',
+ 'kainuun liitto':'kajanalands förbund',
+ 'kanta-hämeen liitto':'egentliga tavastlands förbund',
+ 'keski-pohjanmaan liitto':'mellersta österbottens förbund',
+ 'keski-suomen liitto':'mellersta finlands förbund',
+ 'kymenlaakson liitto':'kymmenedalens förbund',
+ 'lapin liitto':'lapplands förbund',
+ 'pirkanmaan liitto':'birkalands förbund',
+ 'pohjanmaan liitto':'österbottens förbund',
+ 'pohjois-karjalan maakuntaliitto':'norra karelens landskapsförbund',
+ 'pohjois-pohjanmaan liitto':'norra österbottens förbund',
+ 'pohjois-savon liitto':'norra savolax förbund',
+ 'päijät-hämeen liitto':'päijänne-tavastlands förbund',
+ 'satakuntaliitto':'satakuntaförbundet',
+ 'uudenmaan liitto':'nylands förbund',
+ 'varsinais-suomen liitto':'egentliga finlands förbund',
+}
+
+
+def _bilingual_regional_council(folded,councils):
+ parts=[part.strip() for part in re.split(r'\s+[–—-]\s+|\s*/\s*',folded) if part.strip()]
+ if len(parts)!=2:return False
+ first,second=parts
+ return ((first in councils and _REGIONAL_COUNCIL_SWEDISH.get(first)==second) or
+         (second in councils and _REGIONAL_COUNCIL_SWEDISH.get(second)==first))
+
+
 def press_wire_publisher_allowed(name,spec=None):
  """Return the deterministic public-body decision before any permissive rule."""
  folded=' '.join(name.casefold().split())
@@ -200,7 +230,8 @@ def press_wire_publisher_allowed(name,spec=None):
  explicit={value.casefold() for value in shared.get('allowed_publishers',[])}
  explicit.update(value.casefold() for value in (spec or {}).get('allowed_publishers',[]))
  councils={value.casefold() for value in shared.get('regional_councils',[])}
- if folded in councils:return True,'regional council'
+ if folded in councils or _bilingual_regional_council(folded,councils):
+  return True,'regional council'
  if folded == 'oma häme':return True,'wellbeing services county'
  if 'kuntayhtymä' in folded:return True,'joint municipal authority'
  if re.search(r'\b(?:ry|rf)\b|yhdistys|järjestö|liitto|säätiö',folded):
