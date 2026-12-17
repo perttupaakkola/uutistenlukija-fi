@@ -266,6 +266,13 @@ def _christmas_hours():
         ('Lahti', 'K-Citymarket Lahti Karisma', '7–16', '10–18', '7–22', 'https://www.k-ruoka.fi/kauppa/k-citymarket-lahti-karisma/aukioloajat', 'uudenvuodenaattona 7–22, uudenvuodenpäivänä 7–22, tarkistettu kaupan omalta sivulta 17.12.2026'),
         ('Varkaus', 'K-Citymarket Varkaus', '7–16', '9–21', '7–21', 'https://www.k-ruoka.fi/kauppa/k-citymarket-varkaus/aukioloajat', 'uudenvuodenaattona 7–21, uudenvuodenpäivänä 9–21, tarkistettu kaupan omalta sivulta 17.12.2026'),
         ('Ylöjärvi', 'K-Citymarket Ylöjärvi', '8–18', '10–20', '10–22', 'https://www.k-ruoka.fi/kauppa/k-citymarket-ylojarvi/aukioloajat', 'uudenvuodenaattona 8–20, uudenvuodenpäivänä 10–22, tarkistettu kaupan omalta sivulta 17.12.2026'),
+        ('Pirkkala', 'K-Citymarket Pirkkala', '24 h', '24 h', '24 h', 'https://www.k-ruoka.fi/kauppa/k-citymarket-pirkkala/aukioloajat', 'uudenvuodenaattona 24 h, uudenvuodenpäivänä 24 h, tarkistettu kaupan omalta sivulta 17.12.2026'),
+        ('Pori', 'K-Citymarket Pori Puuvilla', '7–22', '7–22', '7–22', 'https://www.k-ruoka.fi/kauppa/k-citymarket-pori-puuvilla/aukioloajat', 'uudenvuodenaattona 7–22, uudenvuodenpäivänä 7–22, tarkistettu kaupan omalta sivulta 17.12.2026'),
+        ('Porvoo', 'K-Citymarket Porvoo', '6.30–17', '10–18', '10–20', 'https://www.k-ruoka.fi/kauppa/k-citymarket-porvoo/aukioloajat', 'uudenvuodenaattona 7–22, uudenvuodenpäivänä 10–22, tarkistettu kaupan omalta sivulta 17.12.2026'),
+        ('Rauma', 'K-Citymarket Rauma', '7–18', '9–23', '9–23', 'https://www.k-ruoka.fi/kauppa/k-citymarket-rauma/aukioloajat', 'uudenvuodenaattona 7–23, uudenvuodenpäivänä 7–23, tarkistettu kaupan omalta sivulta 17.12.2026'),
+        ('Savonlinna', 'K-Citymarket Savonlinna', '7–18', '9–22', '9–22', 'https://www.k-ruoka.fi/kauppa/k-citymarket-savonlinna/aukioloajat', 'uudenvuodenaattona 7–22, uudenvuodenpäivänä 7–22, tarkistettu kaupan omalta sivulta 17.12.2026'),
+        ('Seinäjoki', 'K-Citymarket Seinäjoki Ideapark', '8–16', '10–18', '10–21', 'https://www.k-ruoka.fi/kauppa/k-citymarket-seinajoki-ideapark/aukioloajat', 'uudenvuodenaattona 7–19, uudenvuodenpäivänä 10–21, tarkistettu kaupan omalta sivulta 17.12.2026'),
+        ('Vaasa', 'K-Citymarket Vaasa Keskusta', '7–16', '9–19', '9–23', 'https://www.k-ruoka.fi/kauppa/k-citymarket-vaasa-keskusta/aukioloajat', 'uudenvuodenaattona 7–23, uudenvuodenpäivänä 7–23, tarkistettu kaupan omalta sivulta 17.12.2026'),
     )
     shops = shops + LIDL_ROWS + SMARKET_ROWS + SALE_ALEPA_ROWS + KSUPERMARKET_ROWS + TOKMANNI_ROWS
     towns = sorted({row[0] for row in centres + shops})
