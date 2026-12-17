@@ -83,8 +83,10 @@ class GuideLookups(unittest.TestCase):
         self.assertLess(body.index('href="#aukioloajat"'), body.index('class="lead"'))
         self.assertLess(body.index('id="aukioloajat"'), body.index('Koulujen joululoma 2026'))
         self.assertIn('maanantaista perjantaihin ja jouluaatto sekä pyhät ovat vapaita', body)
-        self.assertIn('<time datetime="2026-12-15">15.12.2026</time>', body)
-        self.assertIn('"dateModified": "2026-12-15"', self.pages[HOURS])
+        # The guide is updated as stores publish hours; the shown date must match dateModified and not predate 15.12.
+        shown = re.search(r'Päivitetty <time datetime="(2026-12-\d\d)">', body).group(1)
+        self.assertGreaterEqual(shown, '2026-12-15')
+        self.assertIn(f'"dateModified": "{shown}"', self.pages[HOURS])
         tables = re.findall('<table>.*?</table>', body)
         for table in tables:
             self.assertEqual(re.findall('<th scope="col">(.*?)</th>', table)[1:], ['24.12.', '25.12.', '26.12.'])
