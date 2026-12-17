@@ -13,7 +13,7 @@ from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo
 
 from . import consequence, continuations, editions, frontpage, index_policy, indexing, seo, services, slugs
-from . import holiday_reference, junavahti, utility_guides
+from . import holiday_reference, junavahti, oma_kunta, tanaan, utility_guides
 from . import responsive, text_only
 from .editorial import ROOT, digest, timestamp, validate_draft, validate_review
 
@@ -606,6 +606,10 @@ CATEGORY_ALIASES = {"maailma": "ulkomaat"}
 LATEST_PATH = "/tuoreimmat/"
 OPPAAT_PATH = "/oppaat/"
 SOURCES_PATH = "/lahteet/"
+OMA_KUNTA_PATH = oma_kunta.PATH
+TANAAN_PATH = tanaan.PATH
+RSS_MAIN_LIMIT = 100
+RSS_CATEGORY_LIMIT = 50
 GUIDES_DESCRIPTION = (
     "Syysloman 2026 menovinkit ja linkit kaupunkien ohjelmiin sekä "
     "viranomaisohjeita syksyn arkeen."
@@ -904,17 +908,19 @@ def listing_feed_html(items, empty_text, recovery_html=""):
 
 
 def category_page_body(title, note, items, empty_text, page_number=1, page_count=1,
-                       base_path=None, total_count=None, recovery_html=""):
+                       base_path=None, total_count=None, recovery_html="", rss_href=None):
     """Native portal-list page: header plus a feed of text rows, never a card grid."""
     slug = category_page_slug(title)
     modifier = f' portal-list-header--{esc(slug)}' if slug else ''
     total = len(items) if total_count is None else total_count
     count_label = "1 juttu" if total == 1 else f"{total} juttua"
     page_label = f" · sivu {page_number}/{page_count}" if page_count > 1 else ""
+    rss_link = (f' · <a class="category-rss-link" href="{esc(rss_href)}">RSS: {esc(title)}</a>'
+                if rss_href else "")
     pager = pagination_nav(page_number, page_count, base_path) if base_path else ""
     return (f'<div class="portal-list-page">'
             f'<header class="portal-list-header{modifier}"><h1>{esc(title)}</h1><p>{esc(note)}</p>'
-            f'<p class="archive-count">{esc(count_label + page_label)}</p></header>'
+            f'<p class="archive-count">{esc(count_label + page_label)}{rss_link}</p></header>'
             f'{listing_feed_html(items, empty_text, recovery_html)}{pager}</div>')
 
 
@@ -1295,7 +1301,13 @@ def listing_page_html(page_items, page_number, page_count, archive_items=None, s
             '<p id="rss-copy-feedback" class="portal-rss-feedback" role="status" aria-live="polite"></p>'
             '</section>'
             + guide_rail_html(current)
-            + frontpage.markets(snapshot) + '</aside>')
+            + frontpage.markets(snapshot)
+            + '<section class="portal-reader-tools" aria-labelledby="front-tools-title">'
+            '<h2 id="front-tools-title">Oma kunta ja tänään</h2>'
+            '<div class="portal-reader-tools__links">'
+            f'<a id="rail-oma-kunta" href="{OMA_KUNTA_PATH}">Oma kunta</a>'
+            f'<a href="{TANAAN_PATH}">Tänään</a>'
+            '</div></section></aside>')
     grid_label = ' aria-labelledby="front-lead-title"' if lead_html else ""
     grid_class = "portal-front-grid"
     if is_homepage and page_items[0][5] is None:
@@ -1374,7 +1386,8 @@ def asset_url(assets, name):
 
 
 def page(title, body, canonical_path=None, head_meta="", readability_present=True, canonical=True,
-         snapshot=None, active_section=None, article_page=False, technology_populated=False):
+         snapshot=None, active_section=None, article_page=False, technology_populated=False,
+         extra_scripts=""):
     """Full public page shell. `canonical_path` alone selects the public build.
 
     `canonical=False` keeps the public shell (public assets and the consent/privacy
@@ -1440,6 +1453,8 @@ def page(title, body, canonical_path=None, head_meta="", readability_present=Tru
                           '<li><a href="/categories/ulkomaat/">Ulkomaat</a></li>'
                           '<li><a href="/categories/talous/">Talous</a></li></ul></div>'
                           '<div class="site-footer-col"><h3>Palvelu</h3><ul class="site-footer-links">'
+                          f'<li><a href="{TANAAN_PATH}">Tänään</a></li>'
+                          f'<li><a href="{OMA_KUNTA_PATH}">Oma kunta</a></li>'
                           f'<li><a href="{ABOUT_PATH}">Tietoa Uutistenlukijasta</a></li>'
                           f'<li><a href="{CORRECTIONS_PATH}">Korjausperiaatteet</a></li>'
                           f'<li><a href="{CORRECTIONS_PATH}#ilmoita">Ilmoita virheestä</a></li>'
@@ -1492,6 +1507,8 @@ def page(title, body, canonical_path=None, head_meta="", readability_present=Tru
                  + "".join(section_links) + f'<li><a href="{OPPAAT_PATH}">Oppaat</a></li></ul></div>'
                  '<div class="menu-directory__group"><p class="menu-directory__title">Palvelu</p><ul>'
                  f'<li><a href="{LATEST_PATH}">Tuoreimmat</a></li>'
+                 f'<li><a href="{TANAAN_PATH}">Tänään</a></li>'
+                 f'<li><a href="{OMA_KUNTA_PATH}">Oma kunta</a></li>'
                  f'<li><a href="{ABOUT_PATH}">Tietoa Uutistenlukijasta</a></li>'
                  f'<li><a href="{CORRECTIONS_PATH}">Korjausperiaatteet</a></li>'
                  f'<li><a href="{SOURCES_PATH}">Lähteet ja tuotantotapa</a></li></ul></div>'
@@ -1552,7 +1569,7 @@ def page(title, body, canonical_path=None, head_meta="", readability_present=Tru
 {consent}
 <script src="{asset_url(assets, 'header.js')}" defer></script>
 <script src="{asset_url(assets, 'portal.js')}" defer></script>
-{search_script}
+{search_script}{extra_scripts}
 </body></html>'''
 
 
@@ -1673,7 +1690,7 @@ def missing_page(archive_path="/", *, technology_populated=False):
 
 def render_paginated_archive(output_dir, base_path, items, heading, page_title, note,
                              empty_text, public, snapshot=None, active_section=None,
-                             recovery_html="", *, shell=page):
+                             recovery_html="", *, shell=page, rss_href=None, rss_title=None):
     """Write one finite category/latest archive and remove only retired page children."""
     # Call the shared path validator before deriving a filesystem location. These
     # values are renderer-owned constants, but keeping the boundary explicit makes
@@ -1687,6 +1704,8 @@ def render_paginated_archive(output_dir, base_path, items, heading, page_title, 
              for offset in range(0, len(items), PAGE_SIZE)] or [[]]
     page_count = len(pages)
     prune_stale_paginated_children(archive_root / "sivu", page_count)
+    rss_alt = (f'<link rel="alternate" type="application/rss+xml" title="{esc(rss_title)}" '
+               f'href="{esc(rss_href)}">' if public and rss_href and rss_title else "")
     for page_number, page_items in enumerate(pages, 1):
         path = paginated_listing_path(base_path, page_number)
         title = page_title if page_number == 1 else f"{page_title} – sivu {page_number}"
@@ -1694,11 +1713,12 @@ def render_paginated_archive(output_dir, base_path, items, heading, page_title, 
             heading, note, page_items, empty_text,
             page_number=page_number, page_count=page_count, base_path=base_path,
             total_count=len(items), recovery_html=recovery_html,
+            rss_href=rss_href if public else None,
         )
         head_meta = (homepage_head_meta(
             page_items, path=path, page_title=title,
             start_position=(page_number - 1) * PAGE_SIZE + 1,
-        ) if public else "")
+        ) + rss_alt if public else "")
         relative = (archive_root / "index.html" if page_number == 1
                     else archive_root / "sivu" / str(page_number) / "index.html")
         atomic_write(relative, shell(
@@ -1706,6 +1726,27 @@ def render_paginated_archive(output_dir, base_path, items, heading, page_title, 
             snapshot=snapshot, active_section=active_section,
         ))
     return page_count
+
+
+def _rss_xml(title, link, description, self_url, items):
+    feed_items = []
+    for job, draft, _link, _date, _fixture, _image, _image_url in items:
+        item_link = "https://uutistenlukija.fi/" + article_path(job)
+        cat = category_display(draft.get("category"))
+        cat_xml = f"<category>{esc(cat)}</category>" if cat else ""
+        feed_items.append(
+            '<item><title>' + esc(draft["title"]) + '</title><link>' + esc(item_link) +
+            '</link><guid isPermaLink="true">' + esc(item_link) + '</guid><pubDate>' +
+            format_datetime(timestamp(job["created_at"])) + '</pubDate>' + cat_xml +
+            '<description>' + esc(draft["summary"]) + '</description></item>')
+    last_build = (f'<lastBuildDate>{format_datetime(timestamp(items[0][0]["created_at"]))}</lastBuildDate>'
+                  if items else "")
+    return ('<?xml version="1.0" encoding="UTF-8"?><rss version="2.0">'
+            '<channel xmlns:atom="http://www.w3.org/2005/Atom">'
+            f'<title>{esc(title)}</title><link>{esc(link)}</link>'
+            f'<description>{esc(description)}</description><language>fi</language>'
+            f'<atom:link href="{esc(self_url)}" rel="self" type="application/rss+xml"/>'
+            + last_build + "".join(feed_items) + '</channel></rss>')
 
 
 def build_train_page(output_dir, state_dir, public, snapshot, links, *, shell=page):
@@ -2018,12 +2059,26 @@ def render_site(store, output_dir, state_dir=None, public=False, include_ids=Non
                  if category_page_slug(item[1].get("category")) == slug]
         path = f"/categories/{slug}/"
         title = f"{display} – uutiset"
+        cat_rss_path = f"/categories/{slug}/rss.xml"
+        cat_rss_file = output_dir / f"categories/{slug}/rss.xml"
+        if items:
+            atomic_write(cat_rss_file, _rss_xml(
+                f"{SITE_NAME} – {display}",
+                SITE_URL.rstrip("/") + path,
+                f"Uusimmat {display.lower()}-uutiset.",
+                SITE_URL.rstrip("/") + cat_rss_path,
+                items[:RSS_CATEGORY_LIMIT],
+            ))
+        elif cat_rss_file.is_file() and not cat_rss_file.is_symlink():
+            cat_rss_file.unlink()
         render_paginated_archive(
             output_dir, path, items, display, title,
             f"Uusimmat {display.lower()}-aiheet.",
             "Ei vielä tarkastettuja uutisia tässä kategoriassa.",
             public, snapshot=snapshot, active_section=path,
             recovery_html=recovery_links_html(), shell=shell,
+            rss_href=cat_rss_path if items else None,
+            rss_title=f"{SITE_NAME} – {display}" if items else None,
         )
     latest_path = LATEST_PATH
     latest_title = "Tuoreimmat uutiset"
@@ -2138,13 +2193,34 @@ def render_site(store, output_dir, state_dir=None, public=False, include_ids=Non
                      utility_guides.render_guide(guide, shell, public, snapshot, events=events[guide["path"]]))
         for filename, contents in guide.get('downloads', {}).items():
             atomic_write(output_dir / guide['path'].strip('/') / filename, contents)
-    guides_body = directory + guides_contents_html(guides_body) + guides_body
+    guides_body = directory + guides_contents_html(guides_body) + guides_body + (
+        '<nav class="empty-recovery" aria-label="Muut palvelut"><h2>Muut palvelut</h2><ul>'
+        f'<li><a href="{OMA_KUNTA_PATH}">Oma kunta</a></li>'
+        f'<li><a href="{TANAAN_PATH}">Tänään</a></li>'
+        '</ul></nav>'
+    )
     guides_meta = (homepage_head_meta(
         guides_items, path=OPPAAT_PATH, page_title=guides_title,
         description=guides_note,
     ) if public else "")
     atomic_write(output_dir / "oppaat/index.html",
                  shell(guides_title, guides_body, OPPAAT_PATH if public else None, head_meta=guides_meta, snapshot=snapshot))
+    train_result, _train_history = junavahti.load(state_dir)
+    kunta_dataset = oma_kunta.build_dataset(
+        eligible, subjects, current, train_result, article_path, category_display, semantic_datetime,
+    )
+    atomic_write(output_dir / assets / oma_kunta.JSON_FILE, oma_kunta.json_bytes(kunta_dataset))
+    atomic_write(output_dir / assets / oma_kunta.JS_FILE, (ROOT / "static" / oma_kunta.JS_FILE).read_bytes())
+    atomic_write(
+        output_dir / "oma-kunta/index.html",
+        oma_kunta.render(kunta_dataset, assets, asset_url(assets, oma_kunta.JS_FILE),
+                         shell, public=public, snapshot=snapshot),
+    )
+    atomic_write(
+        output_dir / "tanaan/index.html",
+        tanaan.render(guide_now, eligible, edition, snapshot, train_result, current,
+                      shell, article_path, category_display, time_html, public=public),
+    )
     sources_title = "Lähteet ja toimitus"
     atomic_write(output_dir / "lahteet/index.html",
                  shell(sources_title, sources_page_body(), SOURCES_PATH if public else None, snapshot=snapshot))
@@ -2201,19 +2277,14 @@ def render_site(store, output_dir, state_dir=None, public=False, include_ids=Non
         # IndexNow key file: proves site ownership to participating search engines.
         atomic_write(output_dir / indexing.key_name(), indexing.INDEXNOW_KEY)
     # RSS feed: a standard discovery surface for readers and aggregators, built from the
-    # same reviewed records as the pages. Newest first (articles order).
-    feed_items = []
-    for job, draft, _link, _date, _fixture, _image, _image_url in listing_items:
-        item_link = "https://uutistenlukija.fi/" + article_path(job)
-        feed_items.append(
-            '<item><title>' + esc(draft["title"]) + '</title><link>' + esc(item_link) +
-            '</link><guid isPermaLink="true">' + esc(item_link) + '</guid><pubDate>' +
-            format_datetime(timestamp(job["created_at"])) + '</pubDate><description>' +
-            esc(draft["summary"]) + '</description></item>')
-    feed = ('<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel>'
-            '<title>Uutistenlukija</title><link>https://uutistenlukija.fi/</link>'
-            '<description>Selkeä suomenkielinen uutispalvelu.</description><language>fi</language>'
-            + "".join(feed_items) + '</channel></rss>')
+    # same reviewed records as the pages. Newest first (articles order), capped at 100 items.
+    feed = _rss_xml(
+        SITE_NAME,
+        SITE_URL,
+        "Selkeä suomenkielinen uutispalvelu.",
+        SITE_URL.rstrip("/") + "/rss.xml",
+        listing_items[:RSS_MAIN_LIMIT],
+    )
     atomic_write(output_dir / "rss.xml", feed)
     if correction_version is None:
         store.mark_rendered([j["id"] for j, _, _, _ in articles if j["id"] not in corrections])

@@ -224,3 +224,29 @@
   });
   picker.hidden = false;
 })();
+
+/* Personalize the quiet homepage Oma kunta shortcut from the reader's own localStorage choice. */
+(function () {
+  "use strict";
+  var link = document.getElementById("rail-oma-kunta");
+  if (!link || !window.localStorage) return;
+  try {
+    var raw = window.localStorage.getItem("uutistenlukija_oma_kunta");
+    if (!raw) return;
+    var slug = "";
+    var name = "";
+    if (raw.charAt(0) === "{") {
+      var parsed = JSON.parse(raw);
+      if (parsed && typeof parsed.slug === "string") slug = parsed.slug;
+      if (parsed && typeof parsed.name === "string") name = parsed.name.trim();
+    } else {
+      slug = String(raw).trim().toLowerCase();
+      name = slug ? slug.charAt(0).toUpperCase() + slug.slice(1) : "";
+    }
+    if (!/^[a-z0-9-]+$/.test(slug) || !name || name.length > 60) return;
+    link.setAttribute("href", "/oma-kunta/#" + slug);
+    link.textContent = "Oma kunta: " + name;
+  } catch (error) {
+    /* Storage unavailable: keep the static link unchanged. */
+  }
+})();

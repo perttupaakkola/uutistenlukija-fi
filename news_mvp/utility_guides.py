@@ -1253,6 +1253,14 @@ def render_guide(g, page, public, snapshot=None, *, events=None):
         if index not in g.get('event_sections', ()))
     updated_year, updated_month, updated_day = g['updated'].split('-')
     updated_display = f'{int(updated_day)}.{int(updated_month)}.{updated_year}'
+    kela_calendar = (
+        '<p class="calendar-subscribe"><strong>Kelan maksupäivät 2027 omaan kalenteriin:</strong> '
+        '<a href="https://calendar.google.com/calendar/r?cid=webcal://uutistenlukija.fi/kalenteri/kelan-maksupaivat-2027.ics" rel="noopener">Google-kalenteri</a> · '
+        '<a href="webcal://uutistenlukija.fi/kalenteri/kelan-maksupaivat-2027.ics">iPhone / Outlook</a> · '
+        '<a href="/kalenteri/kelan-maksupaivat-2027.ics">.ics-tiedosto</a>. '
+        'Lapsilisä, yleinen asumistuki, opintoraha, työeläke, eläkkeensaajan asumistuki, kansaneläke, elatustuki ja takuueläke 2027.</p>'
+        if g['path'] == GUIDE_PATHS[19] else ''
+    )
     body = ('<article class="story single-article"><header><p>Arjen opas</p>'
             f'<h1>{e(g["title"])}</h1><div class="guide-updated">Päivitetty '
             f'<time datetime="{e(g["updated"])}">{e(updated_display)}</time></div>'
@@ -1261,7 +1269,8 @@ def render_guide(g, page, public, snapshot=None, *, events=None):
             event_html + editorial_sections +
             '<nav aria-label="Aiheeseen liittyvät ohjeet"><h2>Jatka lukemista</h2><ul>' +
             ''.join(f'<li><a href="{e(path)}">{e(label)}</a></li>' for path, label in g['related']) +
-            '</ul><p><a href="/oppaat/">Kaikki oppaat</a></p>'
+            '</ul><p><a href="/oppaat/">Kaikki oppaat</a></p>' +
+            kela_calendar +
             '<p class="calendar-subscribe"><strong>Pyhäpäivät omaan kalenteriin:</strong> '
             '<a href="https://calendar.google.com/calendar/r?cid=webcal://uutistenlukija.fi/kalenteri/suomen-pyhapaivat.ics" rel="noopener">Google-kalenteri</a> · '
             '<a href="webcal://uutistenlukija.fi/kalenteri/suomen-pyhapaivat.ics">iPhone / Outlook</a> · '

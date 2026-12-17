@@ -4,9 +4,9 @@ PRODID:-//Uutistenlukija//Suomen pyhapaivat//FI
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Suomen pyhäpäivät ja tärkeät päivät
-X-WR-CALDESC:Arkipyhät\, liputuspäivät\, veronpalautukset ja muut päiv
- ät 2026–2027. Jokaisessa merkinnässä linkki Uutistenlukijan oppaaseen
- .
+X-WR-CALDESC:Arkipyhät\, liputuspäivät\, hiihtolomat\, eduskuntavaalit j
+ a veronpalautukset 2026–2027. Jokaisessa merkinnässä linkki Uutistenlu
+ kijan oppaaseen.
 X-WR-TIMEZONE:Europe/Helsinki
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
@@ -157,6 +157,91 @@ URL:https://uutistenlukija.fi/oppaat/pyhapaivat-2027/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:20270205-oppaat-pyhapaivat-2027@uutistenlukija.fi
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:J. L. Runebergin päivä (liputuspäivä)
+DESCRIPTION:Lue lisää: https://uutistenlukija.fi/oppaat/pyhapaivat-2027/
+URL:https://uutistenlukija.fi/oppaat/pyhapaivat-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270207-oppaat-paasiainen-2027@uutistenlukija.fi
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Laskiaissunnuntai
+DESCRIPTION:Lue lisää: https://uutistenlukija.fi/oppaat/paasiainen-2027/
+URL:https://uutistenlukija.fi/oppaat/paasiainen-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270222-oppaat-koulujen-loma-ajat-2026-2027@uutistenlukija.fi
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Hiihtolomaviikko 8 alkaa (Helsinki\, Espoo\, Vantaa\, Turku\, Pori)
+DESCRIPTION:Lue lisää: https://uutistenlukija.fi/oppaat/koulujen-loma-aja
+ t-2026-2027/
+URL:https://uutistenlukija.fi/oppaat/koulujen-loma-ajat-2026-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270228-oppaat-pyhapaivat-2027@uutistenlukija.fi
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Kalevalan päivä\, suomalaisen kulttuurin päivä (liputuspäivä)
+DESCRIPTION:Lue lisää: https://uutistenlukija.fi/oppaat/pyhapaivat-2027/
+URL:https://uutistenlukija.fi/oppaat/pyhapaivat-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270301-oppaat-koulujen-loma-ajat-2026-2027@uutistenlukija.fi
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Hiihtolomaviikko 9 alkaa (Tampere\, Jyväskylä\, Lahti\, Mikkeli\,
+  Vaasa ym.)
+DESCRIPTION:Lue lisää: https://uutistenlukija.fi/oppaat/koulujen-loma-aja
+ t-2026-2027/
+URL:https://uutistenlukija.fi/oppaat/koulujen-loma-ajat-2026-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270308-oppaat-koulujen-loma-ajat-2026-2027@uutistenlukija.fi
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Hiihtolomaviikko 10 alkaa (Oulu\, Kuopio\, Joensuu\, Kajaani\, Rova
+ niemi)
+DESCRIPTION:Lue lisää: https://uutistenlukija.fi/oppaat/koulujen-loma-aja
+ t-2026-2027/
+URL:https://uutistenlukija.fi/oppaat/koulujen-loma-ajat-2026-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270319-oppaat-pyhapaivat-2027@uutistenlukija.fi
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Minna Canthin päivä\, tasa-arvon päivä (liputuspäivä)
+DESCRIPTION:Lue lisää: https://uutistenlukija.fi/oppaat/pyhapaivat-2027/
+URL:https://uutistenlukija.fi/oppaat/pyhapaivat-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270321-oppaat-paasiainen-2027@uutistenlukija.fi
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Palmusunnuntai
+DESCRIPTION:Lue lisää: https://uutistenlukija.fi/oppaat/paasiainen-2027/
+URL:https://uutistenlukija.fi/oppaat/paasiainen-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:20270326-oppaat-paasiainen-2027@uutistenlukija.fi
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20270326
@@ -187,14 +272,45 @@ URL:https://uutistenlukija.fi/oppaat/paasiainen-2027/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:20270407-oppaat-eduskuntavaalit-2027@uutistenlukija.fi
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:Eduskuntavaalit: ennakkoäänestys alkaa (7.–13.4.)
+DESCRIPTION:Lue lisää: https://uutistenlukija.fi/oppaat/eduskuntavaalit-2
+ 027/
+URL:https://uutistenlukija.fi/oppaat/eduskuntavaalit-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270409-oppaat-pyhapaivat-2027@uutistenlukija.fi
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:Mikael Agricolan päivä\, suomen kielen päivä (liputuspäivä)
+DESCRIPTION:Lue lisää: https://uutistenlukija.fi/oppaat/pyhapaivat-2027/
+URL:https://uutistenlukija.fi/oppaat/pyhapaivat-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:20270418-oppaat-eduskuntavaalit-2027@uutistenlukija.fi
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
-SUMMARY:Eduskuntavaalit (vaalipäivä)
+SUMMARY:Eduskuntavaalit (vaalipäivä\, liputuspäivä)
 DESCRIPTION:Lue lisää: https://uutistenlukija.fi/oppaat/eduskuntavaalit-2
  027/
 URL:https://uutistenlukija.fi/oppaat/eduskuntavaalit-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270427-oppaat-pyhapaivat-2027@uutistenlukija.fi
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:Kansallinen veteraanipäivä (liputuspäivä)
+DESCRIPTION:Lue lisää: https://uutistenlukija.fi/oppaat/pyhapaivat-2027/
+URL:https://uutistenlukija.fi/oppaat/pyhapaivat-2027/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -202,7 +318,7 @@ UID:20270501-oppaat-pyhapaivat-2027@uutistenlukija.fi
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
-SUMMARY:Vappu
+SUMMARY:Vappu\, suomalaisen työn päivä (liputuspäivä)
 DESCRIPTION:Lue lisää: https://uutistenlukija.fi/oppaat/pyhapaivat-2027/
 URL:https://uutistenlukija.fi/oppaat/pyhapaivat-2027/
 TRANSP:TRANSPARENT
@@ -218,11 +334,51 @@ URL:https://uutistenlukija.fi/oppaat/pyhapaivat-2027/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:20270509-oppaat-pyhapaivat-2027@uutistenlukija.fi
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Eurooppa-päivä ja äitienpäivä (liputuspäivä)
+DESCRIPTION:Lue lisää: https://uutistenlukija.fi/oppaat/pyhapaivat-2027/
+URL:https://uutistenlukija.fi/oppaat/pyhapaivat-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270512-oppaat-pyhapaivat-2027@uutistenlukija.fi
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:J. V. Snellmanin päivä\, suomalaisuuden päivä (liputuspäivä)
+DESCRIPTION:Lue lisää: https://uutistenlukija.fi/oppaat/pyhapaivat-2027/
+URL:https://uutistenlukija.fi/oppaat/pyhapaivat-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:20270516-oppaat-pyhapaivat-2027@uutistenlukija.fi
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:Helluntai
+DESCRIPTION:Lue lisää: https://uutistenlukija.fi/oppaat/pyhapaivat-2027/
+URL:https://uutistenlukija.fi/oppaat/pyhapaivat-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270516-oppaat-pyhapaivat-2027-2@uutistenlukija.fi
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Kaatuneitten muistopäivä (liputuspäivä)
+DESCRIPTION:Lue lisää: https://uutistenlukija.fi/oppaat/pyhapaivat-2027/
+URL:https://uutistenlukija.fi/oppaat/pyhapaivat-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270604-oppaat-pyhapaivat-2027@uutistenlukija.fi
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:Puolustusvoimain lippujuhlan päivä (liputuspäivä)
 DESCRIPTION:Lue lisää: https://uutistenlukija.fi/oppaat/pyhapaivat-2027/
 URL:https://uutistenlukija.fi/oppaat/pyhapaivat-2027/
 TRANSP:TRANSPARENT
@@ -242,7 +398,109 @@ UID:20270626-oppaat-pyhapaivat-2027@uutistenlukija.fi
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20270626
 DTEND;VALUE=DATE:20270627
-SUMMARY:Juhannuspäivä
+SUMMARY:Juhannuspäivä\, Suomen lipun päivä (liputuspäivä)
+DESCRIPTION:Lue lisää: https://uutistenlukija.fi/oppaat/pyhapaivat-2027/
+URL:https://uutistenlukija.fi/oppaat/pyhapaivat-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270706-oppaat-pyhapaivat-2027@uutistenlukija.fi
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270707
+SUMMARY:Eino Leinon päivä\, runon ja suven päivä (liputuspäivä)
+DESCRIPTION:Lue lisää: https://uutistenlukija.fi/oppaat/pyhapaivat-2027/
+URL:https://uutistenlukija.fi/oppaat/pyhapaivat-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270828-oppaat-pyhapaivat-2027@uutistenlukija.fi
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:Suomen luonnon päivä (liputuspäivä)
+DESCRIPTION:Lue lisää: https://uutistenlukija.fi/oppaat/pyhapaivat-2027/
+URL:https://uutistenlukija.fi/oppaat/pyhapaivat-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271001-oppaat-pyhapaivat-2027@uutistenlukija.fi
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Miina Sillanpään ja kansalaisvaikuttamisen päivä (liputuspäiv
+ ä)
+DESCRIPTION:Lue lisää: https://uutistenlukija.fi/oppaat/pyhapaivat-2027/
+URL:https://uutistenlukija.fi/oppaat/pyhapaivat-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271010-oppaat-pyhapaivat-2027@uutistenlukija.fi
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:Aleksis Kiven päivä\, suomalaisen kirjallisuuden päivä (liputus
+ päivä)
+DESCRIPTION:Lue lisää: https://uutistenlukija.fi/oppaat/pyhapaivat-2027/
+URL:https://uutistenlukija.fi/oppaat/pyhapaivat-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271024-oppaat-pyhapaivat-2027@uutistenlukija.fi
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271025
+SUMMARY:YK:n päivä (liputuspäivä)
+DESCRIPTION:Lue lisää: https://uutistenlukija.fi/oppaat/pyhapaivat-2027/
+URL:https://uutistenlukija.fi/oppaat/pyhapaivat-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271031-oppaat-pyhapaivat-2027@uutistenlukija.fi
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:Talviaika alkaa (kellot tunti taaksepäin)
+DESCRIPTION:Lue lisää: https://uutistenlukija.fi/oppaat/pyhapaivat-2027/
+URL:https://uutistenlukija.fi/oppaat/pyhapaivat-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271106-oppaat-pyhapaivat-2027@uutistenlukija.fi
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271107
+SUMMARY:Pyhäinpäivä
+DESCRIPTION:Lue lisää: https://uutistenlukija.fi/oppaat/pyhapaivat-2027/
+URL:https://uutistenlukija.fi/oppaat/pyhapaivat-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271106-oppaat-pyhapaivat-2027-2@uutistenlukija.fi
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271107
+SUMMARY:Ruotsalaisuuden päivä\, Kustaa Aadolfin päivä (liputuspäivä)
+DESCRIPTION:Lue lisää: https://uutistenlukija.fi/oppaat/pyhapaivat-2027/
+URL:https://uutistenlukija.fi/oppaat/pyhapaivat-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271114-oppaat-pyhapaivat-2027@uutistenlukija.fi
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:Isänpäivä (liputuspäivä)
+DESCRIPTION:Lue lisää: https://uutistenlukija.fi/oppaat/pyhapaivat-2027/
+URL:https://uutistenlukija.fi/oppaat/pyhapaivat-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271120-oppaat-pyhapaivat-2027@uutistenlukija.fi
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271121
+SUMMARY:Lapsen oikeuksien päivä (liputuspäivä)
 DESCRIPTION:Lue lisää: https://uutistenlukija.fi/oppaat/pyhapaivat-2027/
 URL:https://uutistenlukija.fi/oppaat/pyhapaivat-2027/
 TRANSP:TRANSPARENT
@@ -252,7 +510,18 @@ UID:20271206-oppaat-pyhapaivat-2027@uutistenlukija.fi
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20271206
 DTEND;VALUE=DATE:20271207
-SUMMARY:Itsenäisyyspäivä
+SUMMARY:Itsenäisyyspäivä (liputuspäivä)
+DESCRIPTION:Lue lisää: https://uutistenlukija.fi/oppaat/pyhapaivat-2027/
+URL:https://uutistenlukija.fi/oppaat/pyhapaivat-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20271208-oppaat-pyhapaivat-2027@uutistenlukija.fi
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
+SUMMARY:Jean Sibeliuksen päivä\, suomalaisen musiikin päivä (liputuspä
+ ivä)
 DESCRIPTION:Lue lisää: https://uutistenlukija.fi/oppaat/pyhapaivat-2027/
 URL:https://uutistenlukija.fi/oppaat/pyhapaivat-2027/
 TRANSP:TRANSPARENT

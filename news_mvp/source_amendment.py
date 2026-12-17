@@ -271,6 +271,9 @@ def check_surfaces(root, record, files):
     matched = [item for item in items if canonical in (item.findtext('link'), item.findtext('guid'))]
     expected = {'title': draft['title'], 'link': canonical, 'guid': canonical,
                 'pubDate': format_datetime(timestamp(published)), 'description': draft['summary']}
+    cat = site.category_display(draft.get('category'))
+    if cat:
+        expected['category'] = cat
     if (len(matched) != 1 or len(matched[0]) != len(expected) or
             {node.tag: node.text for node in matched[0]} != expected or
             matched[0].find('guid').get('isPermaLink') != 'true'):

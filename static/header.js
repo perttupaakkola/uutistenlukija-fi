@@ -44,6 +44,14 @@
     value.textContent = show ? Math.round(nearest.temperature) + ' °C' : '';
     slot.classList.toggle('portal-weather', Boolean(show));
     slot.hidden = !show;
+    var tanaanBox = document.getElementById('tanaan-weather');
+    var tanaanVal = document.getElementById('tanaan-weather-value');
+    var tanaanEmpty = document.getElementById('tanaan-weather-empty');
+    if (tanaanBox && tanaanVal) {
+      tanaanVal.textContent = show ? Math.round(nearest.temperature) + ' °C' : '';
+      tanaanBox.hidden = !show;
+      if (tanaanEmpty) tanaanEmpty.hidden = Boolean(show);
+    }
   }
 
   if (market) update();

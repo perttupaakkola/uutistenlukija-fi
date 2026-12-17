@@ -347,7 +347,146 @@ dialog button{font:inherit;min-height:44px;margin:0;padding:.7rem 1rem;border:1p
 .guide-lookup :focus-visible,.guide-lookup:focus-visible{outline:2px solid currentColor;outline-offset:2px}
 .guide-lookup label{display:block}
 .guide-lookup select{max-width:calc(100% - 5.5em)}
-#header-forecast[hidden],.portal-market [hidden],#guide-picker[hidden]{display:none!important}
+#header-forecast[hidden],.portal-market [hidden],#guide-picker[hidden],#oma-kunta-card[hidden],#tanaan-weather[hidden],#tanaan-weather-empty[hidden],.tanaan-card [hidden]{display:none!important}
 @media(max-width:520px){
   .single-article .content .guide-lookup :is(th,td){font-size:.94rem;padding:.4rem .18rem}
+}
+
+/* Homepage right-rail reader shortcuts (Oma kunta & Tänään) and category RSS link. */
+.portal-reader-tools{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 18px;padding:14px 18px;border:1px solid var(--portal-line,#d8dee8);border-radius:8px;background:var(--portal-bg,#fff);color:var(--portal-ink,#071329)}
+.portal-reader-tools h2{margin:0;color:var(--portal-ink,#071329);font-size:15px;font-weight:900;letter-spacing:.04em;text-transform:uppercase}
+.portal-reader-tools__links{display:flex;flex-wrap:wrap;gap:8px 12px}
+.portal-reader-tools__links a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid var(--portal-line,#d8dee8);border-radius:6px;background:var(--portal-bg,#fff);color:var(--portal-blue,#082867);font-size:14px;font-weight:700;text-decoration:none}
+.portal-reader-tools__links a:hover{border-color:var(--portal-blue,#082867);text-decoration:underline;text-underline-offset:3px}
+.portal-reader-tools__links a:focus-visible,.category-rss-link:focus-visible{outline:3px solid var(--accent,#c0392b);outline-offset:2px}
+.category-rss-link{display:inline-flex;align-items:center;min-height:44px;color:var(--portal-blue,#082867);text-decoration:underline;text-underline-offset:2px}
+
+/* Oma kunta: municipal hub (all light-mode surfaces strictly white). */
+.oma-kunta-page,.tanaan-page{max-width:920px}
+.oma-kunta-picker,.oma-kunta-card,.oma-kunta-panel,.oma-kunta-region{border:1px solid var(--portal-line,#d8dee8);border-radius:8px;background:var(--portal-bg,#fff);color:var(--portal-ink,#071329)}
+.oma-kunta-picker{margin:1.25rem 0;padding:18px}
+.oma-kunta-picker h2{margin:0 0 12px;font-size:1.15rem;line-height:1.25}
+.oma-kunta-controls{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto;gap:12px;align-items:end}
+.oma-kunta-field{display:grid;gap:4px;min-width:0}
+.oma-kunta-field label{font:650 .85rem/1.3 var(--font-sans,system-ui,sans-serif);color:var(--portal-ink,#071329)}
+.oma-kunta-field input,.oma-kunta-field select{box-sizing:border-box;width:100%;max-width:100%;min-height:44px;padding:.5rem .7rem;border:1px solid var(--portal-line-dark,#aeb8c7);border-radius:6px;background:var(--portal-bg,#fff);color:var(--portal-ink,#071329);font:inherit}
+.oma-kunta-btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:.55rem 1rem;border:1px solid var(--portal-line-dark,#aeb8c7);border-radius:6px;background:var(--portal-bg,#fff);color:var(--portal-ink,#071329);font:700 .9rem/1.2 var(--font-sans,system-ui,sans-serif);cursor:pointer;white-space:nowrap}
+.oma-kunta-btn--primary{background:var(--portal-blue,#082867);border-color:var(--portal-blue,#082867);color:#fff}
+.oma-kunta-btn:focus-visible,.oma-kunta-field input:focus-visible,.oma-kunta-field select:focus-visible,.oma-kunta-region summary:focus-visible{outline:3px solid var(--accent,#c0392b);outline-offset:2px}
+.oma-kunta-status{margin:.65rem 0 0;min-height:1.2em;color:var(--portal-muted,#647084);font:600 .88rem/1.35 var(--font-sans,system-ui,sans-serif)}
+.oma-kunta-status:empty{display:none}
+.oma-kunta-card{margin:1.25rem 0 1.75rem;padding:18px}
+.oma-kunta-card__head{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:12px 16px;padding-bottom:14px;border-bottom:1px solid var(--portal-line,#d8dee8)}
+.oma-kunta-card__title{margin:0;font-size:1.5rem;line-height:1.2}
+.oma-kunta-card__subtitle{margin:4px 0 0;color:var(--portal-muted,#647084);font:600 .9rem/1.35 var(--font-sans,system-ui,sans-serif)}
+.oma-kunta-card__actions{display:flex;flex-wrap:wrap;gap:8px}
+.oma-kunta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.oma-kunta-panel{padding:16px;min-width:0}
+.oma-kunta-panel h3{margin:0 0 10px;font-size:1.05rem;line-height:1.25}
+.oma-kunta-facts{display:grid;gap:8px;margin:0;font-size:.94rem}
+.oma-kunta-facts__row{display:flex;justify-content:space-between;gap:12px;padding-bottom:6px;border-bottom:1px solid var(--portal-line,#d8dee8)}
+.oma-kunta-facts__row:last-child{border-bottom:0;padding-bottom:0}
+.oma-kunta-facts dt{color:var(--portal-muted,#647084)}
+.oma-kunta-facts dd{margin:0;font-weight:700;text-align:right}
+.oma-kunta-list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.oma-kunta-list li{padding-bottom:8px;border-bottom:1px solid var(--portal-line,#d8dee8);overflow-wrap:anywhere}
+.oma-kunta-list li:last-child{border-bottom:0;padding-bottom:0}
+.oma-kunta-list a{display:inline-flex;align-items:center;min-height:44px;color:var(--portal-blue,#082867);font-weight:700;text-decoration:underline;text-underline-offset:2px}
+.oma-kunta-list__meta{display:block;color:var(--portal-muted,#647084);font-size:.82rem;line-height:1.35}
+.oma-kunta-panel__note,.oma-kunta-panel__empty{margin:10px 0 0;color:var(--portal-muted,#647084);font-size:.86rem;line-height:1.45}
+.oma-kunta-panel__note a{color:var(--portal-blue,#082867);text-decoration:underline;text-underline-offset:2px}
+.oma-kunta-section{margin-top:2rem;padding-top:1.25rem;border-top:1px solid var(--portal-line,#d8dee8)}
+.oma-kunta-section h2{margin:0 0 .7rem;font-size:1.3rem;line-height:1.25}
+.oma-kunta-table{overflow-x:auto;border:1px solid var(--portal-line,#d8dee8);border-radius:8px;background:var(--portal-bg,#fff)}
+.oma-kunta-table table{width:100%;border-collapse:collapse;background:var(--portal-bg,#fff)}
+.oma-kunta-table caption{padding:10px 12px;text-align:left;font-weight:700;background:var(--portal-bg,#fff)}
+.oma-kunta-table :is(th,td){padding:.55rem .65rem;border-bottom:1px solid var(--portal-line,#d8dee8);text-align:left;background:var(--portal-bg,#fff);font-size:.9rem}
+.oma-kunta-table a{display:inline-flex;align-items:center;min-height:44px;color:var(--portal-blue,#082867);font-weight:700}
+.oma-kunta-regions{display:grid;gap:10px}
+.oma-kunta-region{padding:0 14px}
+.oma-kunta-region summary{display:flex;align-items:center;min-height:44px;font-weight:700;cursor:pointer;background:var(--portal-bg,#fff)}
+.oma-kunta-region__list{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:4px 14px;list-style:none;margin:0 0 14px;padding:10px 0 0;border-top:1px solid var(--portal-line,#d8dee8)}
+.oma-kunta-region__list li{display:flex;align-items:baseline;justify-content:space-between;gap:8px;min-width:0}
+.oma-kunta-region__list a{display:inline-flex;align-items:center;min-height:44px;color:var(--portal-blue,#082867);font-weight:650;text-decoration:none}
+.oma-kunta-region__list a:hover{text-decoration:underline;text-underline-offset:2px}
+.oma-kunta-rate{color:var(--portal-muted,#647084);font-size:.82rem;white-space:nowrap}
+
+/* Tänään: daily briefing page (all light-mode surfaces strictly white). */
+.tanaan-section{margin-top:1.8rem;padding-top:1.25rem;border-top:1px solid var(--portal-line,#d8dee8)}
+.tanaan-section h2{margin:0 0 .85rem;font-size:1.3rem;line-height:1.25}
+.tanaan-section h3{margin:1rem 0 .5rem;font-size:1.05rem;line-height:1.25}
+.tanaan-cal-list,.tanaan-story-list,.tanaan-guide-list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.tanaan-cal-list li,.tanaan-story-list li,.tanaan-guide-list li{padding:10px 14px;border:1px solid var(--portal-line,#d8dee8);border-radius:8px;background:var(--portal-bg,#fff)}
+.tanaan-cal-list a,.tanaan-guide-list a{color:var(--portal-blue,#082867);font-weight:700;text-decoration:underline;text-underline-offset:2px}
+.tanaan-highlight,.tanaan-lead{margin-bottom:12px;padding:14px 16px;border:1px solid var(--portal-line,#d8dee8);border-left:4px solid var(--portal-blue,#082867);border-radius:8px;background:var(--portal-bg,#fff)}
+.tanaan-highlight__label,.tanaan-story__meta{display:block;margin:0 0 4px;color:var(--portal-muted,#647084);font:650 .82rem/1.35 var(--font-sans,system-ui,sans-serif)}
+.tanaan-highlight h3,.tanaan-lead h3{margin:0 0 6px;font-size:1.12rem;line-height:1.25}
+.tanaan-highlight h3 a,.tanaan-lead h3 a,.tanaan-story__title{display:inline-flex;align-items:center;min-height:44px;color:var(--portal-ink,#071329);font-weight:750;text-decoration:none}
+.tanaan-highlight h3 a:hover,.tanaan-lead h3 a:hover,.tanaan-story__title:hover{text-decoration:underline;text-underline-offset:3px}
+.tanaan-highlight p:last-child,.tanaan-lead p:last-child{margin:0}
+.tanaan-more{margin:12px 0 0}
+.tanaan-more a{display:inline-flex;align-items:center;min-height:44px;color:var(--portal-blue,#082867);font-weight:700}
+.tanaan-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.tanaan-card,.tanaan-tools{padding:16px;border:1px solid var(--portal-line,#d8dee8);border-radius:8px;background:var(--portal-bg,#fff);color:var(--portal-ink,#071329)}
+.tanaan-card h3{margin:0 0 10px;font-size:1.02rem}
+.tanaan-facts{display:grid;gap:8px;margin:0;font-size:.92rem}
+.tanaan-facts div{display:flex;justify-content:space-between;gap:10px;padding-bottom:6px;border-bottom:1px solid var(--portal-line,#d8dee8)}
+.tanaan-facts div:last-child{border-bottom:0;padding-bottom:0}
+.tanaan-facts dt{color:var(--portal-muted,#647084)}
+.tanaan-facts dd{margin:0;font-weight:700;text-align:right}
+.tanaan-card__note{margin:10px 0 0;color:var(--portal-muted,#647084);font-size:.82rem;line-height:1.4}
+.tanaan-card__note a{color:var(--portal-blue,#082867);text-decoration:underline}
+.tanaan-guide__summary{display:block;margin-top:2px;color:var(--portal-muted,#647084);font-size:.86rem;line-height:1.35}
+.tanaan-tools{margin-top:16px}
+.tanaan-tools ul{padding-left:1.25rem;margin:.5rem 0 1rem}
+.tanaan-tools li{margin:.4rem 0}
+.tanaan-tools a{color:var(--portal-blue,#082867)}
+
+:root[data-theme="dark"] .portal-reader-tools,
+:root[data-theme="dark"] .portal-reader-tools__links a,
+:root[data-theme="dark"] .oma-kunta-picker,
+:root[data-theme="dark"] .oma-kunta-card,
+:root[data-theme="dark"] .oma-kunta-panel,
+:root[data-theme="dark"] .oma-kunta-region,
+:root[data-theme="dark"] .oma-kunta-region summary,
+:root[data-theme="dark"] .oma-kunta-table,
+:root[data-theme="dark"] .oma-kunta-table table,
+:root[data-theme="dark"] .oma-kunta-table caption,
+:root[data-theme="dark"] .oma-kunta-table :is(th,td),
+:root[data-theme="dark"] .oma-kunta-field input,
+:root[data-theme="dark"] .oma-kunta-field select,
+:root[data-theme="dark"] .oma-kunta-btn:not(.oma-kunta-btn--primary),
+:root[data-theme="dark"] .tanaan-card,
+:root[data-theme="dark"] .tanaan-tools,
+:root[data-theme="dark"] .tanaan-highlight,
+:root[data-theme="dark"] .tanaan-lead,
+:root[data-theme="dark"] .tanaan-cal-list li,
+:root[data-theme="dark"] .tanaan-story-list li,
+:root[data-theme="dark"] .tanaan-guide-list li{background:var(--portal-card,#181b1f);color:var(--portal-ink,#f3f5f7)}
+:root[data-theme="dark"] .portal-reader-tools h2,
+:root[data-theme="dark"] .oma-kunta-field label,
+:root[data-theme="dark"] .tanaan-highlight h3 a,
+:root[data-theme="dark"] .tanaan-lead h3 a,
+:root[data-theme="dark"] .tanaan-story__title{color:var(--portal-ink,#f3f5f7)}
+:root[data-theme="dark"] .portal-reader-tools__links a,
+:root[data-theme="dark"] .category-rss-link,
+:root[data-theme="dark"] .oma-kunta-list a,
+:root[data-theme="dark"] .oma-kunta-panel__note a,
+:root[data-theme="dark"] .oma-kunta-table a,
+:root[data-theme="dark"] .oma-kunta-region__list a,
+:root[data-theme="dark"] .tanaan-cal-list a,
+:root[data-theme="dark"] .tanaan-guide-list a,
+:root[data-theme="dark"] .tanaan-more a,
+:root[data-theme="dark"] .tanaan-card__note a,
+:root[data-theme="dark"] .tanaan-tools a{color:#8ab4ff}
+
+@media(max-width:760px){
+  .oma-kunta-controls{grid-template-columns:1fr}
+  .oma-kunta-grid,.tanaan-grid{grid-template-columns:1fr}
+}
+@media(max-width:600px){
+  .portal-reader-tools{padding:14px}
+  .oma-kunta-picker,.oma-kunta-card,.oma-kunta-panel,.tanaan-card,.tanaan-tools{padding:14px}
+  .oma-kunta-card__actions{width:100%}
+  .oma-kunta-btn{flex:1 1 auto}
 }

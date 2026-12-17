@@ -20,7 +20,7 @@ from .editorial import ROOT, digest, timestamp, validate_review, validate_packet
 from datetime import datetime, timedelta, timezone
 from .release_contract import media, verify_intake, check_article, load_legacy_redirects, legacy_redirect_lines
 from .site import (ABOUT_PATH, CORRECTIONS_PATH, CATEGORY_PAGES, EARNINGS_METHOD_PATH, LATEST_PATH,
-                   OPPAAT_PATH, SOURCES_PATH,
+                   OMA_KUNTA_PATH, OPPAAT_PATH, SOURCES_PATH, TANAAN_PATH,
                    atomic_write, article_path, esc, missing_page, page, render_site)
 from .store import database
 from . import slugs
@@ -887,7 +887,8 @@ def public_bundle(store,job,state,*,site_refresh=False,correction_version=None,p
     if not technology_populated:
         listing_paths.remove('categories/teknologia/')
     category_roots = list(listing_paths)
-    listing_paths += [LATEST_PATH.lstrip('/'), OPPAAT_PATH.lstrip('/')]
+    listing_paths += [LATEST_PATH.lstrip('/'), OPPAAT_PATH.lstrip('/'),
+                      OMA_KUNTA_PATH.lstrip('/'), TANAAN_PATH.lstrip('/')]
     from .utility_guides import GUIDE_PATHS
     from .holiday_reference import PATH as HOLIDAY_REFERENCE_PATH
     from .junavahti import PATH as JUNAVAHTI_PATH
@@ -923,8 +924,10 @@ def public_bundle(store,job,state,*,site_refresh=False,correction_version=None,p
     atomic_write(site/'404.html',missing_page(archive_exit, technology_populated=technology_populated))
     atomic_write(site/'robots.txt','User-agent: *\nAllow: /\nSitemap: https://uutistenlukija.fi/sitemap.xml\n')
     atomic_write(site/'llms.txt',_llms_txt(news_now, technology_populated=technology_populated))
-    from .calendar_feed import PATH as CALENDAR_PATH, ics as calendar_ics
+    from .calendar_feed import (KELA_PATH as KELA_CALENDAR_PATH, PATH as CALENDAR_PATH,
+                                ics as calendar_ics, kela_ics)
     atomic_write(site/CALENDAR_PATH.lstrip('/'),calendar_ics(news_now))
+    atomic_write(site/KELA_CALENDAR_PATH.lstrip('/'),kela_ics(news_now))
     # --- Redirects: reviewed legacy mappings plus same-article hash aliases -----
     # Reviewed legacy demand is data-driven and fail-closed: a malformed inventory, or a
     # mapping that is not a reviewed equivalence onto a page this bundle serves, fails the
@@ -2144,7 +2147,11 @@ def _llms_txt(now, *, technology_populated=False):
         updated = f'{int(day)}.{int(month)}.{year}'
         lines.append(f'- [{title}](https://uutistenlukija.fi{g["path"]}) '
                      f'(päivitetty {updated}): {desc}')
-    lines += ['', '## Osastot', '',
+    lines += ['', '## Palvelut', '',
+              '- [Tänään](https://uutistenlukija.fi' + TANAAN_PATH + '): Päivän uutiskooste, tulevat pyhäpäivät ja Kelan maksupäivät, sää, markkinat ja junat.',
+              '- [Oma kunta](https://uutistenlukija.fi' + OMA_KUNTA_PATH + '): Kaikkien 308 Suomen kunnan kunnallisvero 2027, paikalliset uutiset, ajankohtaiset oppaat ja junaliikenteen täsmällisyys.',
+              '- [Junavahti](https://uutistenlukija.fi/junavahti/): Matkustajajunien täsmällisyys lähtöpäivittäin.',
+              '', '## Osastot', '',
               '- [Kaikki oppaat](https://uutistenlukija.fi' + OPPAAT_PATH + ')',
               '- [Tuoreimmat uutiset](https://uutistenlukija.fi' + LATEST_PATH + ')']
     for slug, display in CATEGORY_PAGES:
@@ -2154,5 +2161,6 @@ def _llms_txt(now, *, technology_populated=False):
     lines += ['- [Tietoa sivustosta](https://uutistenlukija.fi' + ABOUT_PATH + ')',
               '- [Lähteet](https://uutistenlukija.fi' + SOURCES_PATH + ')',
               '- [RSS](https://uutistenlukija.fi/rss.xml)',
-              '- [Suomen pyhäpäivät kalenteriin (iCalendar)](https://uutistenlukija.fi/kalenteri/suomen-pyhapaivat.ics)', '']
+              '- [Suomen pyhäpäivät kalenteriin (iCalendar)](https://uutistenlukija.fi/kalenteri/suomen-pyhapaivat.ics)',
+              '- [Kelan maksupäivät 2027 kalenteriin (iCalendar)](https://uutistenlukija.fi/kalenteri/kelan-maksupaivat-2027.ics)', '']
     return '\n'.join(lines)

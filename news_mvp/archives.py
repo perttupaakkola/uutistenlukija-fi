@@ -5,7 +5,8 @@ from xml.etree import ElementTree
 
 from .index_policy import ARTICLE, ORIGIN, PageSignals, page_file
 from .release_contract import REDIRECT_MAX_LINES, REDIRECT_MAX_LINE_CHARS
-from .site import LATEST_PATH, PAGE_SIZE, atomic_write, listing_page_path, paginated_listing_path
+from .site import (LATEST_PATH, PAGE_SIZE, RSS_MAIN_LIMIT,
+                   atomic_write, listing_page_path, paginated_listing_path)
 
 
 class Listing(PageSignals):
@@ -154,24 +155,35 @@ def consolidate(root, redirects, distinct):
 
 
 def verify_access(root, distinct, articles):
-    """Follow the Tuoreimmat pager and account for every RSS story, including noindex."""
+    """Follow the Tuoreimmat pager and verify the RSS feed is its exact newest prefix."""
     feed = ElementTree.parse(root / "rss.xml")
     expected = [(node.text or "").removeprefix(ORIGIN)
                 for node in feed.findall("./channel/item/link")]
     seen = []
-    count = max(1, (len(expected) + PAGE_SIZE - 1) // PAGE_SIZE)
-    for number in range(1, count + 1):
+    number = 1
+    while True:
         path = paginated_listing_path(LATEST_PATH, number)
         current = listing(root, path)
-        pager = {}
-        if number > 1:
-            pager["prev"] = [paginated_listing_path(LATEST_PATH, number - 1)]
-        if number < count:
-            pager["next"] = [paginated_listing_path(LATEST_PATH, number + 1)]
-        if current.pager != pager or (expected and not current.inventory(number)):
+        expected_prev = [paginated_listing_path(LATEST_PATH, number - 1)] if number > 1 else None
+        if current.pager.get("prev") != expected_prev:
+            raise ValueError("Broken latest archive or pager: " + path)
+        next_links = current.pager.get("next")
+        if next_links is not None:
+            if (next_links != [paginated_listing_path(LATEST_PATH, number + 1)]
+                    or not current.inventory(number)
+                    or len(current.stories) != PAGE_SIZE):
+                raise ValueError("Broken latest archive or pager: " + path)
+            seen.extend(current.stories)
+            number += 1
+            continue
+        if (expected or seen) and not current.inventory(number):
             raise ValueError("Broken latest archive or pager: " + path)
         seen.extend(current.stories)
-    if seen != expected or len(set(seen)) != len(seen) or not articles.issuperset(seen):
+        break
+    if (seen[:len(expected)] != expected
+            or (len(expected) < RSS_MAIN_LIMIT and seen != expected)
+            or len(set(seen)) != len(seen)
+            or not articles.issuperset(seen)):
         raise ValueError("Latest archive differs from the published story feed")
     for source, target in distinct.items():
         if f'href="{source}"' not in page_file(root, target).read_text(encoding="utf-8"):
