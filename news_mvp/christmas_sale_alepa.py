@@ -33,7 +33,7 @@ SALE_ALEPA_ROWS = (
     ('Hamina', 'Sale Neuvoton', '8–15', 'suljettu', '9–21', 'https://www.s-kaupat.fi/myymala/sale-neuvoton/502322688', 'uudenvuodenaattona 7–18, uudenvuodenpäivänä 10–18 (S-kaupat 17.12.2026)'),
     ('Hamina', 'Sale Poitsila', '8–16', '9–16', '9–22', 'https://www.s-kaupat.fi/myymala/sale-poitsila/518545900', 'uudenvuodenaattona 7–20, uudenvuodenpäivänä 10–20 (S-kaupat 17.12.2026)'),
     ('Hamina', 'Sale Pyhältö', '10–15', 'suljettu', '10–17', 'https://www.s-kaupat.fi/myymala/sale-pyhalto/502299175', 'uudenvuodenaattona 10–17, uudenvuodenpäivänä 10–15 (S-kaupat 17.12.2026)'),
-    ('Hausjärvi', 'Sale Ryttylä', '7–14', 'suljettu', '10–21', 'https://www.s-kaupat.fi/myymala/sale-ryttyla/603211228', 'uudenvuodenaattona 7–21, uudenvuodenpäivänä 10–20 (S-kaupat 17.12.2026)'),
+    ('Hausjärvi', 'Sale Ryttylä', '8–15', 'suljettu', '10–21', 'https://www.s-kaupat.fi/myymala/sale-ryttyla/603211228', 'uudenvuodenaattona 7–21, uudenvuodenpäivänä 10–20 (S-kaupat 17.12.2026)'),
     ('Heinola', 'Sale Heinola KK', '9–16', 'suljettu', '9–21', 'https://www.s-kaupat.fi/myymala/sale-heinola-kk/708275227', 'uudenvuodenaattona 6.30–21, uudenvuodenpäivänä 9–21 (S-kaupat 17.12.2026)'),
     ('Heinola', 'Sale Jyränkö', '9–16', 'suljettu', '10–21', 'https://www.s-kaupat.fi/myymala/sale-jyranko/708268602', 'uudenvuodenaattona 8–21, uudenvuodenpäivänä 9–21 (S-kaupat 17.12.2026)'),
     ('Heinola', 'Sale Vierumäki', '9–17', '10–17', '9–21', 'https://www.s-kaupat.fi/myymala/sale-vierumaki/542854799', 'uudenvuodenaattona 7–21, uudenvuodenpäivänä 9–21 (S-kaupat 17.12.2026)'),
