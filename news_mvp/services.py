@@ -66,6 +66,10 @@ WINDOWS = {
         places=("Helsinki", "Espoo", "Vantaa", "Turku", "Pori", "Tampere", "Jyväskylä", "Lahti",
                 "Hämeenlinna", "Lappeenranta", "Kouvola", "Kotka", "Mikkeli", "Vaasa", "Seinäjoki",
                 "Kokkola", "Oulu", "Kuopio", "Joensuu", "Kajaani", "Rovaniemi")),
+    "/oppaat/laskettelukausi-2026-2027/": Window(
+        "ski-season", "Laskettelukausi ja lumitilanne 2026–2027",
+        "Rinteet, lumitilanne, ajokeli ja hiihtolomaviikot.",
+        "2026-12-20", "2027-03-16", 115),
     "/oppaat/talvirenkaat-2026/": Window(
         "tyres", "Talvirenkaat 2026–2027", "Renkaanvaihto ja urasyvyys.",
         "2026-10-15", "2027-04-01", 120),
