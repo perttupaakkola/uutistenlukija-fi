@@ -1579,6 +1579,8 @@ def site_refresh(config, config_path):
                 return {'status':status,'site_refresh_id':row['id'],
                         'anchor_job_id':row['anchor_job_id'],
                         'remote_commit':row['remote_commit'],'run_id':row['run_id']}
+            from .frontpage import refresh_if_enabled as refresh_frontpage
+            refresh_frontpage(config)
             site, receipt = _refresh_bundle(store, job, publication, state, source_commit, refresh_id)
             with release_state.record(store.db, {'id': refresh_id}):
                 store.db.execute(
@@ -1614,6 +1616,8 @@ def site_refresh(config, config_path):
                 if source_commit != row['source_commit']:
                     raise ValueError('Site refresh source changed during preparation')
                 if receipt is None:
+                    from .frontpage import refresh_if_enabled as refresh_frontpage
+                    refresh_frontpage(config)
                     site, receipt = _refresh_bundle(store, job, publication, state, source_commit, refresh_id)
                 if receipt['style_sha256'] != row['style_sha256']:
                     raise ValueError('Site refresh stylesheet changed during preparation')

@@ -88,10 +88,12 @@ def main():
                         raise ValueError("Another tick is running; retry shortly")
                     result = requeue_failed(config, getattr(args, "job", None))
             elif args.command == "site-refresh":
+                from .frontpage import refresh_if_enabled as refresh_frontpage
                 from .publish import site_refresh
                 with single_tick(config["state_dir"]) as locked:
                     if not locked:
                         raise ValueError("Another tick is running; retry shortly")
+                    refresh_frontpage(config)
                     from .junavahti import refresh as refresh_junavahti
                     refresh_junavahti(config["state_dir"])
                     result = site_refresh(config, args.config)
@@ -99,11 +101,17 @@ def main():
                 with single_tick(config["state_dir"]) as locked:
                     if not locked:
                         raise ValueError("Another tick is running")
+                    snapshot = None
                     if config['backend'] != 'fixture':
+                        from .frontpage import load as load_frontpage, refresh_if_enabled as refresh_frontpage
+                        refresh_frontpage(config)
+                        if config.get("frontpage_snapshots") is True:
+                            snapshot = load_frontpage(config["state_dir"])
                         from .junavahti import refresh as refresh_junavahti
                         refresh_junavahti(config["state_dir"])
                     with database(config["state_dir"]) as store:
-                        result = {"articles": render_site(store, config["output_dir"], config["state_dir"])}
+                        result = {"articles": render_site(store, config["output_dir"], config["state_dir"],
+                                                          snapshot=snapshot)}
             else:
                 with database(config["state_dir"]) as store:
                     result = {"jobs": store.status()}

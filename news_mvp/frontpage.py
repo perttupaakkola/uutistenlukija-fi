@@ -236,6 +236,21 @@ def refresh(state_dir, now=None, reader=fetch, *, include_regions=None):
     return result
 
 
+def refresh_if_enabled(config):
+    """Best-effort snapshot refresh for live frontpage_snapshots paths."""
+    if not isinstance(config, dict):
+        return None
+    if config.get('frontpage_snapshots') is not True or config.get('backend') == 'fixture':
+        return None
+    state_dir = config.get('state_dir')
+    if not state_dir:
+        return None
+    try:
+        return refresh(state_dir)
+    except Exception:
+        return None
+
+
 def load(state_dir):
     try:
         value = json.loads((Path(state_dir) / 'frontpage-data.json').read_text())
