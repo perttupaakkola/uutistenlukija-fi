@@ -8,6 +8,7 @@ import re
 import unicodedata
 from datetime import date, datetime, timedelta
 from functools import lru_cache
+from html.parser import HTMLParser
 from zoneinfo import ZoneInfo
 
 from . import calendar_feed, kunnallisvero, new_year, verokortti
@@ -1500,6 +1501,96 @@ def _item_list(g, events):
             'name': g['title'], 'numberOfItems': len(elements), 'itemListElement': elements}
 
 
+_FAQ_EXCLUDED_HEADINGS = frozenset({'Mitä tästä ei voi päätellä?'})
+_FAQ_ANSWER_LIMIT = 1200
+
+
+class _FaqTextExtractor(HTMLParser):
+    """Extract exact visible plain text from a guide section HTML fragment."""
+
+    _BLOCK_TAGS = frozenset({
+        'p', 'div', 'section', 'li', 'ul', 'ol', 'dl', 'dt', 'dd',
+        'h2', 'h3', 'h4', 'tr', 'th', 'td', 'caption', 'br', 'summary',
+    })
+    _SKIP_TAGS = frozenset({'script', 'style', 'select', 'option', 'button', 'nav'})
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self._parts = []
+        self._skip = 0
+
+    def handle_starttag(self, tag, attrs):
+        tag = tag.lower()
+        if tag in self._SKIP_TAGS or self._skip:
+            self._skip += 1
+            return
+        if tag in self._BLOCK_TAGS:
+            self._parts.append(' ')
+
+    def handle_endtag(self, tag):
+        if self._skip:
+            self._skip -= 1
+            return
+        if tag.lower() in self._BLOCK_TAGS:
+            self._parts.append(' ')
+
+    def handle_data(self, data):
+        if not self._skip:
+            self._parts.append(data)
+
+    def text(self):
+        return ' '.join(''.join(self._parts).split())
+
+
+def _faq_plain_text(fragment, limit=_FAQ_ANSWER_LIMIT):
+    parser = _FaqTextExtractor()
+    parser.feed(str(fragment or ''))
+    parser.close()
+    text = parser.text()
+    if len(text) <= limit:
+        return text
+    chunk = text[:limit]
+    if text[limit] == ' ' and chunk.endswith(('.', '!', '?')):
+        return chunk.strip()
+    best = -1
+    for match in re.finditer(r'[.!?]\s+(?=[A-ZÅÄÖ])', chunk):
+        best = match.start()
+    if best >= limit // 3:
+        return chunk[:best + 1].strip()
+    if text[limit] == ' ':
+        return chunk.strip()
+    if ' ' in chunk:
+        return chunk.rsplit(' ', 1)[0].strip()
+    return chunk
+
+
+def _faq_schema(g):
+    """Build honest, visible-only FAQPage JSON-LD when >=2 genuine Q&A sections exist."""
+    excluded = set(g.get('event_sections', ()))
+    items = []
+    for index, (title, fragment) in enumerate(g.get('sections', ())):
+        if index in excluded:
+            continue
+        question = ' '.join(str(title).split())
+        if not question.endswith('?') or question in _FAQ_EXCLUDED_HEADINGS:
+            continue
+        answer = _faq_plain_text(fragment)
+        if not answer:
+            continue
+        items.append({
+            '@type': 'Question',
+            'name': question,
+            'acceptedAnswer': {'@type': 'Answer', 'text': answer},
+        })
+    if len(items) < 2:
+        return None
+    return {
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        'mainEntity': items,
+    }
+
+
 def render_guide(g, page, public, snapshot=None, *, events=None):
     e = html.escape
     if events is None:
@@ -1549,10 +1640,15 @@ def render_guide(g, page, public, snapshot=None, *, events=None):
     schemas = [structured, *g.get('structured_data', ())]
     if events:
         schemas.append(_item_list(g, events))
+    faq = _faq_schema(g)
+    if faq:
+        schemas.append(faq)
     meta = f'<meta name="description" content="{e(g["description"])}">' + ''.join(
         '<script type="application/ld+json">' +
         json.dumps(schema, ensure_ascii=False).replace('<', '\\u003c') + '</script>'
         for schema in schemas)
+    if public and g['path'] in GUIDE_PATHS:
+        meta += f'<link rel="alternate" type="text/markdown" href="{e(ORIGIN + g["path"] + "index.md")}">'
     if public and g.get('change_feed'):
         meta += ('<link rel="alternate" type="application/rss+xml" title="Uudenvuoden ohjelman muutokset" '
                  f'href="{e(g["path"] + g["change_feed"])}">')

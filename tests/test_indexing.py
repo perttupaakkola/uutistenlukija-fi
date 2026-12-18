@@ -128,13 +128,19 @@ class IndexNow(unittest.TestCase):
             response = MagicMock()
             response.__enter__.return_value.status = 200
             with patch('urllib.request.urlopen', return_value=response) as opened:
-                exec(code, {'__package__': 'news_mvp', 'url': url, 'receipt_dir': directory,
-                            'atomic_write': writer, 'json': json})
+                exec(code, {'__package__': 'news_mvp', 'url': url, 'draft': {'category': 'Kotimaa'},
+                            'receipt_dir': directory, 'atomic_write': writer, 'json': json})
             opened.assert_called_once()
             writer.assert_called_once()
             target, content = writer.call_args.args
             self.assertEqual(target, directory / 'indexnow-notification.json')
-            self.assertEqual(json.loads(content)['canonical_urls'], [url, 'https://uutistenlukija.fi/'])
+            self.assertEqual(json.loads(content)['canonical_urls'], [
+                url,
+                'https://uutistenlukija.fi/',
+                'https://uutistenlukija.fi/tanaan/',
+                'https://uutistenlukija.fi/tuoreimmat/',
+                'https://uutistenlukija.fi/categories/kotimaa/',
+            ])
             self.assertEqual(json.loads(content)['result_class'], 'received200')
             self.assertNotIn(indexing.INDEXNOW_KEY, content)
 

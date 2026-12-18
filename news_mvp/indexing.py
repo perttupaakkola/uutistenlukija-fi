@@ -19,6 +19,22 @@ def key_name():
     return INDEXNOW_KEY + '.txt'
 
 
+def article_urls(url, draft=None):
+    """Deduplicated canonical URLs refreshed when one article deploys."""
+    urls = [
+        url,
+        f'https://{HOST}/',
+        f'https://{HOST}/tanaan/',
+        f'https://{HOST}/tuoreimmat/',
+    ]
+    if isinstance(draft, dict):
+        from .site import category_page_slug
+        slug = category_page_slug(draft.get('category'))
+        if slug:
+            urls.append(f'https://{HOST}/categories/{slug}/')
+    return list(dict.fromkeys(u for u in urls if isinstance(u, str) and u))
+
+
 def ping(urls, timeout=15, result_callback=None):
     """Best-effort submission; optional redacted receipt never affects the bool result."""
     from datetime import datetime, timezone

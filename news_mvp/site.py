@@ -13,7 +13,7 @@ from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo
 
 from . import consequence, continuations, editions, frontpage, index_policy, indexing, seo, services, slugs
-from . import holiday_reference, junavahti, oma_kunta, seuraa, tanaan, utility_guides
+from . import holiday_reference, junavahti, llms_exports, oma_kunta, seuraa, tanaan, utility_guides
 from . import responsive, text_only
 from .editorial import ROOT, digest, timestamp, validate_draft, validate_review
 
@@ -1920,6 +1920,8 @@ def render_site(store, output_dir, state_dir=None, public=False, include_ids=Non
     guide_now = ClockDateTime.now(timezone.utc)
     guides = utility_guides.guides(guide_now)
     events = {guide["path"]: utility_guides.guide_events(guide) for guide in guides}
+    for guide in guides:
+        llms_exports.remember_legacy_events(guide, events[guide["path"]])
     reports = continuations.recent_reports(eligible, subjects, guide_now, article_path)
     train_day = build_train_page(output_dir, state_dir, public, snapshot, continuations.report_links(reports, "rail"),
                                  shell=shell)
@@ -2209,8 +2211,14 @@ def render_site(store, output_dir, state_dir=None, public=False, include_ids=Non
         guide = {**guide, "related": services.guide_links(guide, catalogue, reports)}
         atomic_write(output_dir / guide['path'].strip('/') / 'index.html',
                      utility_guides.render_guide(guide, shell, public, snapshot, events=events[guide["path"]]))
+        if public:
+            atomic_write(output_dir / guide['path'].strip('/') / 'index.md',
+                         llms_exports.guide_markdown(guide))
         for filename, contents in guide.get('downloads', {}).items():
             atomic_write(output_dir / guide['path'].strip('/') / filename, contents)
+    if public:
+        atomic_write(output_dir / "llms-full.txt",
+                     llms_exports.llms_full_txt(guide_now, guides_list=guides, services_catalogue=catalogue))
     guides_body = directory + guides_contents_html(guides_body) + guides_body + (
         '<nav class="empty-recovery" aria-label="Muut palvelut"><h2>Muut palvelut</h2><ul>'
         f'<li><a href="{OMA_KUNTA_PATH}">Oma kunta</a></li>'

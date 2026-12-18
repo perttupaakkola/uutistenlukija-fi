@@ -383,11 +383,21 @@ def site_refresh_guide_hashes(store, refresh_id):
         (refresh_id,))}
 
 
+INDEXNOW_HUB_PATHS = (
+    '/tanaan/',
+    '/oma-kunta/',
+    '/junavahti/',
+    '/oppaat/',
+    '/syysloma-2026/',
+    '/seuraa/',
+)
+
+
 def guide_content_hashes(site):
-    """Hashes for exactly the guide HTML shipped in this rendered bundle."""
+    """Hashes for exactly the guide and public hub HTML shipped in this rendered bundle."""
     from .utility_guides import GUIDE_PATHS
     result = {}
-    for path in GUIDE_PATHS:
+    for path in (*GUIDE_PATHS, *INDEXNOW_HUB_PATHS):
         page_path = Path(site) / path.strip('/') / 'index.html'
         if page_path.is_file():
             result['https://uutistenlukija.fi' + path] = hashlib.sha256(page_path.read_bytes()).hexdigest()
@@ -923,7 +933,14 @@ def public_bundle(store,job,state,*,site_refresh=False,correction_version=None,p
                  technology_populated=technology_populated))
     atomic_write(site/'404.html',missing_page(archive_exit, technology_populated=technology_populated))
     atomic_write(site/'robots.txt','User-agent: *\nAllow: /\nSitemap: https://uutistenlukija.fi/sitemap.xml\n')
-    atomic_write(site/'llms.txt',_llms_txt(news_now, technology_populated=technology_populated))
+    from . import llms_exports
+    _guides_list, _services_cat = llms_exports._build_guides_and_catalogue(news_now)
+    atomic_write(site/'llms.txt', _llms_txt(
+        news_now, technology_populated=technology_populated,
+        services_catalogue=_services_cat, guides_list=_guides_list,
+        include_seuraa=(site/'seuraa/index.html').is_file()))
+    atomic_write(site/'llms-full.txt', llms_exports.llms_full_txt(
+        news_now, guides_list=_guides_list, services_catalogue=_services_cat))
     from .calendar_feed import (KELA_PATH as KELA_CALENDAR_PATH, PATH as CALENDAR_PATH,
                                 ics as calendar_ics, kela_ics)
     atomic_write(site/CALENDAR_PATH.lstrip('/'),calendar_ics(news_now))
@@ -2033,8 +2050,8 @@ def publish(store,job,state,config_path):
             junavahti_release.confirm(state, live)
         # Best-effort search-engine ping; must never affect the publication outcome.
         try:
-            from .indexing import ping
-            ping([url,'https://uutistenlukija.fi/'], result_callback=lambda result:
+            from .indexing import article_urls as _article_indexnow_urls, ping
+            ping(_article_indexnow_urls(url, locals().get('draft')), result_callback=lambda result:
                  atomic_write(receipt_dir/'indexnow-notification.json',
                               json.dumps(result,indent=2)+'\n'))
         except Exception:
@@ -2130,42 +2147,14 @@ def requeue_failed(config, job_id=None):
     return {'reset':reset,'skipped':skipped,'remaining_failed':remaining}
 
 
-def _llms_txt(now, *, technology_populated=False):
+def _llms_txt(now, *, technology_populated=False, services_catalogue=None,
+              guides_list=None, include_seuraa=True):
     """Plain index for AI assistants (llms.txt convention): what the site is and its guides."""
-    from .utility_guides import EVENT_GUIDE_PATHS, guides
-    lines = ['# Uutistenlukija', '',
-             '> Suomenkielinen maksuton uutissivusto: kotimaan uutiset, paikalliset viranomaistiedotteet, '
-             'selittäjät ja päivättyjä käytännön oppaita (päivämäärät, aikataulut, säännöt). '
-             'Jokainen sivu nimeää lähteensä.', '',
-             '## Oppaat', '']
-    guide_rows = guides(now)
-    event_order = {path: position for position, path in enumerate(EVENT_GUIDE_PATHS)}
-    all_order = {g['path']: position for position, g in enumerate(guide_rows)}
-    guide_rows = sorted(guide_rows, key=lambda g: (
-        0 if g['path'] in event_order else 1,
-        event_order.get(g['path'], all_order[g['path']])))
-    for g in guide_rows:
-        title = ' '.join(str(g['title']).split())
-        desc = ' '.join(str(g.get('description', '')).split())
-        year, month, day = g['updated'].split('-')
-        updated = f'{int(day)}.{int(month)}.{year}'
-        lines.append(f'- [{title}](https://uutistenlukija.fi{g["path"]}) '
-                     f'(päivitetty {updated}): {desc}')
-    lines += ['', '## Palvelut', '',
-              '- [Tänään](https://uutistenlukija.fi' + TANAAN_PATH + '): Päivän uutiskooste, tulevat pyhäpäivät ja Kelan maksupäivät, sää, markkinat ja junat.',
-              '- [Oma kunta](https://uutistenlukija.fi' + OMA_KUNTA_PATH + '): Kaikkien 308 Suomen kunnan kunnallisvero 2027, alueellinen sää ja varoitukset, paikalliset uutiset, ajankohtaiset oppaat ja junaliikenteen täsmällisyys.',
-              '- [Seuraa](https://uutistenlukija.fi' + SEURAA_PATH + '): Kaikki tavat seurata Uutistenlukijaa ilman tiliä tai ponnahdusikkunoita: Tänään-kooste, Oma kunta, RSS-syötteet, iCalendar-kalenterit ja Bluesky.',
-              '- [Junavahti](https://uutistenlukija.fi/junavahti/): Matkustajajunien täsmällisyys lähtöpäivittäin.',
-              '', '## Osastot', '',
-              '- [Kaikki oppaat](https://uutistenlukija.fi' + OPPAAT_PATH + ')',
-              '- [Tuoreimmat uutiset](https://uutistenlukija.fi' + LATEST_PATH + ')']
-    for slug, display in CATEGORY_PAGES:
-        if slug == 'teknologia' and not technology_populated:
-            continue
-        lines.append(f'- [{display}](https://uutistenlukija.fi/categories/{slug}/)')
-    lines += ['- [Tietoa sivustosta](https://uutistenlukija.fi' + ABOUT_PATH + ')',
-              '- [Lähteet](https://uutistenlukija.fi' + SOURCES_PATH + ')',
-              '- [RSS](https://uutistenlukija.fi/rss.xml)',
-              '- [Suomen pyhäpäivät kalenteriin (iCalendar)](https://uutistenlukija.fi/kalenteri/suomen-pyhapaivat.ics)',
-              '- [Kelan maksupäivät 2027 kalenteriin (iCalendar)](https://uutistenlukija.fi/kalenteri/kelan-maksupaivat-2027.ics)', '']
-    return '\n'.join(lines)
+    from . import llms_exports
+    return llms_exports.llms_txt(
+        now,
+        technology_populated=technology_populated,
+        services_catalogue=services_catalogue,
+        guides_list=guides_list,
+        include_seuraa=include_seuraa,
+    )
