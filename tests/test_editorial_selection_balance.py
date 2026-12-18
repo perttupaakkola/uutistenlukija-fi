@@ -492,13 +492,17 @@ class EditionLeadPromotionTests(unittest.TestCase):
             "2026-12-16T12:00:00Z",
         )
 
-        # Fresh single-lane traffic (importance 2) loses to yellow FMI (4) and municipal budget (5).
-        self.assertEqual(editions.choose([fresh_lane, yellow_fmi], NOW, 30).lead, yellow_fmi[0]["id"])
+        # Fresh single-lane traffic (importance 2) and routine yellow FMI (2) tie on weight
+        # (newer wins), and both lose to municipal budget (5).
+        self.assertEqual(editions.choose([fresh_lane, yellow_fmi], NOW, 30).lead, fresh_lane[0]["id"])
         self.assertEqual(editions.choose([fresh_lane, budget], NOW, 30).lead, budget[0]["id"])
-        # Fresh (<3h) whole-road closure gets importance 5: beats yellow FMI (4) but not inflation (6).
+        self.assertEqual(editions.choose([yellow_fmi, budget], NOW, 30).lead, budget[0]["id"])
+        # Fresh (<3h) whole-road closure gets importance 5: beats yellow FMI (2) but not inflation (6).
         self.assertEqual(editions.choose([fresh_closed, yellow_fmi], NOW, 30).lead, fresh_closed[0]["id"])
         self.assertEqual(editions.choose([fresh_closed, inflation], NOW, 30).lead, inflation[0]["id"])
-        # Whole-road closure older than 3h (3.5h old, not yet expired) drops to importance 2 (< yellow FMI 4).
+        # Whole-road closure older than 3h (3.5h old, not yet expired) drops to importance 2:
+        # loses to older budget (5) and to newer yellow FMI (2).
+        self.assertEqual(editions.choose([aging_closed, budget], NOW, 30).lead, budget[0]["id"])
         self.assertEqual(editions.choose([aging_closed, yellow_fmi], NOW, 30).lead, yellow_fmi[0]["id"])
 
 

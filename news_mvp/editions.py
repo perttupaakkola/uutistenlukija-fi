@@ -84,7 +84,10 @@ def choose(articles, now, width):
         if ("inflation" in subject.issues and re.search(r"\d|kiiht|hidast|nous|lask", title, re.I)):
             importance = max(importance, 6)
         elif re.search(r"ohjauskork|lapsilisä|asumistuki|kansaneläk|kunnallisvero|kuntavero|"
-                       r"kasvihuonekaasupäästö|sähkön hin|talousarvio|budjet", title, re.I):
+                       r"kasvihuonekaasupäästö|sähkön hin|talousarvio|budjet|"
+                       r"julkinen velka|julkisen velan|valtionvelka|valtionvelan|velkaantumis|"
+                       r"alijäämä|työttömyy|bkt|bruttokansantuot|asuntojen hin|"
+                       r"palkkakehity|ansiotaso|kauppatase|kuluttajien luottamus", title, re.I):
             importance = max(importance, 5)
         elif re.search(r"\b(?:eduskunta|valtioneuvosto|hallitus|eu)\b.*(?:sopi|päätti|hyväksyi)", title, re.I):
             importance = max(importance, 4)
@@ -96,7 +99,7 @@ def choose(articles, now, width):
             elif "tie.digitraffic.fi/" in url:
                 provider = "fintraffic-traffic"
         if provider == "fmi-warnings":
-            importance = max(importance, 7 if consequence.is_severe_fmi(primary, packet) else 4)
+            importance = max(importance, 7 if consequence.is_severe_fmi(primary, packet) else 2)
         elif provider == "fintraffic-traffic":
             age = now - consequence.transport_timestamp(primary, created)
             if consequence.is_major_traffic(primary) and age < timedelta(hours=3):

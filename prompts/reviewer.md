@@ -133,7 +133,16 @@ toimitussopimuksen rikkomuksista:
 - syötteen tai rajapinnan versionumeroiden, päivityshistorian tai teknisen metadatan
   selostaminen ("seitsemäs versio", "ensimmäinen tiedote julkaistiin minuuttia myöhemmin",
   CAP-päivitysaika tai mekaaninen vakavuus-, väri- ja varmuusluokkien luettelointi),
-- summary-ingressin ja ensimmäisen kappaleen sanasta sanaan tai lähes samasanainen toisto,
+- summary-ingressin ja ensimmäisen kappaleen sanasta sanaan tai lähes samasanainen toisto, tai
+  summary-ingressin samojen faktojen tai lauseiden kierrättäminen myöhemmin kappaleissa 2–4
+  ilman uutta tietoa,
+- oman laskelman attribuution toistelu (esim. "Uutistenlukijan laskelman mukaan" useita kertoja
+  eri kappaleissa; maininta enintään kerran jutussa riittää),
+- otsikkoon liittymättömien sivupäätösten, kaava-asioiden tai muiden esityslistan erillisten
+  kohtien kaataminen saman kapeaotsikkoisen jutun loppuun (esim. kunnan kokoustiedotteesta),
+  tai tilastojulkaisun kaikkien otsikon ulkopuolisten alasektorien luettelointi jutun
+  paisuttamiseksi; tavallinen uutinen pysyy tiiviinä otsikon aiheessa (tyypillisesti 4–7
+  lyhyttä kappaletta),
 - monikohtainen puuttuvien tietojen täyteluettelo ("tiedotteessa ei kerrota X, Y eikä Z");
   yksittäinen lukijalle olennainen käytännön puute (esim. tuntematon tien avautumisaika) on
   sallittu,

@@ -25,7 +25,23 @@ Jos lähteissä ei ole suoraa lukijavaikutusta, osion pitää olla tasan yksi vi
 Kun arvioija huomauttaa toimituksellisesta laadusta, korjaa se keksimättä uusia tietoja:
 - Poista syötteen versionumeroiden, päivityshistorian ja teknisen CAP-metadatan selostus.
 - Poista summary-ingressin ja ensimmäisen kappaleen toisto aloittamalla ensimmäinen kappale
-  konkreettisella uudella yksityiskohdalla lähteestä.
+  konkreettisella uudella yksityiskohdalla lähteestä, äläkä kierrätä summary-ingressin samoja
+  faktoja tai lauseita myöhemminkään kappaleissa 2–4 ilman uutta tietoa. Mainitse oman laskelman
+  attribuutio ("Uutistenlukijan laskelman mukaan" tai vastaava) enintään kerran jutussa, älä
+  toista sitä jokaisessa kappaleessa.
+- Pidä uutinen tiiviinä ja otsikon aiheessa (tavallinen uutinen on tyypillisesti 4–7 lyhyttä
+  kappaletta): poista kuntien kokoustiedotteista otsikkoon liittymättömät sivupäätökset ja
+  kaava-asiat sekä tilastojulkaisun otsikon ulkopuolisten alasektorien luettelot.
+- Kun juttu raportoi isoja valtakunnallisia lukuja (miljardeja euroja, valtakunnallisia
+  prosentteja tai kymmeniätuhansia ihmisiä), ankkuroi pääluku heti lähteen tarjoamaan
+  mittakaavaan tai vertailuun (esim. osuus BKT:sta, muutos vuodentakaisesta, osuus
+  kokonaisuudesta tai selkeä yhden virkkeen selitys siitä, mitä mittari kuvaa ja kehen se
+  vaikuttaa) keksimättä uusia lukuja.
+- Kun lähde sisältää konkreettisen vaikutuksen lukijan arkeen (milloin palvelu aukeaa, miten
+  haetaan, mihin päivään mennessä, ketä muutos koskee tai miten talousluku kytkeytyy
+  veronmaksajan tai kotitalouden arkeen lähteen tietojen puitteissa), nosta se selkeästi
+  jutun alkuun tai omaan lyhyeen kappaleeseensa hallinnollisen prosessikuvauksen sijaan;
+  älä kuitenkaan keksi vaikutusta, jota lähteessä ei ole.
 - Poista monikohtaiset "tiedotteessa ei kerrota" -täyteluettelot, esite- ja mainoskieli sekä
   verkkosivuston valikkolistat.
 - Poista erilliset "Lähde: ..." -loppurivit ja lisenssimerkinnät muista kuin Ilmatieteen
