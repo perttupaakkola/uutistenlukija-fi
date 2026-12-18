@@ -1242,6 +1242,42 @@
       "expires_at": "2027-01-01T00:00+02:00"
     },
     {
+      "id": "uv26-raahe-harkatori-ohjelma",
+      "supersedes": "uv26-raahe-harkatori",
+      "town": "Raahe",
+      "locative": "Raahessa",
+      "venue": "Härkätori",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Uudenvuoden juhla",
+          "start": "2026-12-31T18:00+02:00",
+          "end": "2026-12-31T20:00+02:00"
+        },
+        {
+          "label": "Ilotulitus",
+          "start": "2026-12-31T20:15+02:00"
+        }
+      ],
+      "programme": "Juhla klo ${s1}–${e1}, ilotulitus klo ${s2}",
+      "detail": "– kaikille avoin uudenvuoden juhla Härkätorilla klo ${s1}–${e1}, järjestäjänä JL Boomer Raahen kaupungin tuella. Juhlan jälkeen klo ${s2_full} yksityisen tahon järjestämä ilotulitusnäytös Museonrannan piknik-puistosta (ei kaupungin eikä JL Boomerin järjestämä).",
+      "issuer": "Raahen kaupunki",
+      "sources": [
+        {
+          "url": "https://raahe.fi/uudenvuodenvastaanotto",
+          "credit": "Raahen kaupunki"
+        }
+      ],
+      "checked_at": "2026-12-18T20:49+02:00",
+      "revised_at": "2026-12-18T20:49+02:00",
+      "expires_at": "2027-01-01T00:00+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 18.12.2026 against the city page raahe.fi/uudenvuodenvastaanotto (event 31.12.2026 klo 18-20 Härkätori; private fireworks 20.15 Museonranta).",
+        "review_sha256": "9bdec4bd5275b822554cfb4ff1b41cc8b85448cfdbb52af53e676a2580d76015"
+      }
+    },
+    {
       "id": "uv26-jamsa-himos",
       "town": "Jämsä",
       "locative": "Jämsässä",

@@ -186,6 +186,33 @@ class NewYear(unittest.TestCase):
         self.assertIn('uv26-koekyla-tori', {e['id'] for e in later['events']})
         self.assertEqual(entry(later).updated, '2026-12-18')
 
+    def test_reviewed_row_supersedes_released_row_only_from_its_revision(self):
+        # Real case 18.12.2026: Raahe's released 'time still open' row got its programme
+        # (Härkätori 18-20); editing the released row raised 'Future factual revision'
+        # for every earlier-clock render, so the new facts go in a superseding row.
+        old = self.rows['uv26-raahe-harkatori']
+        row = deepcopy(old)
+        row.update(id='uv26-raahe-harkatori-koe', supersedes=old['id'], status='announced',
+                   sessions=[{'label': 'Juhla', 'start': '2026-12-31T18:00+02:00',
+                              'end': '2026-12-31T20:00+02:00'}],
+                   programme='Juhla klo ${s1}–${e1}', detail='– juhla klo ${s1}–${e1}.')
+        approve(row)
+        row['revised_at'] = '2026-12-18T20:40+02:00'
+        row['permission_evidence']['review_sha256'] = new_year.review_digest(row)
+        self.data['events'].append(row)
+        self.assertEqual(self.build(), self.guide)
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / 'programme.json'
+            path.write_text(json.dumps(self.data), encoding='utf-8')
+            with patch.object(new_year, 'DATA_PATH', path):
+                later = guides.guides(datetime.fromisoformat('2026-12-18T21:00+02:00'))[31]
+        ids = {e['id'] for e in later['events']}
+        self.assertIn('uv26-raahe-harkatori-koe', ids)
+        self.assertNotIn('uv26-raahe-harkatori', ids)
+        row['permission_evidence'] = {'basis': 'released-attribution'}
+        with self.assertRaisesRegex(ValueError, 'Only a reviewed row may supersede'):
+            self.build()
+
     def test_live_programme_builds_now(self):
         live = guides.guides(datetime.now().astimezone())[31]
         self.assertGreaterEqual(len(live['events']), 57)

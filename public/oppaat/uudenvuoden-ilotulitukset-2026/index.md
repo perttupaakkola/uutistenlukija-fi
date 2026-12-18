@@ -57,7 +57,7 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 | Pelkosenniemi | Klo 18.30 tulitaidetta, 23.55 soihtulasku ja sen jälkeen tulishow. Ei ilotulitusta. | Pyhätunturi |
 | Pomarkku | Klo 18 ilotulitus | keskusta |
 | Pori | Klo 18–21 Valon Pori -valoinstallaatio Promenadisalissa. Kaupungin ilotulitusta ei ole vielä ilmoitettu. | Promenadisali (Yrjönkatu 17) |
-| Raahe | Uudenvuoden vastaanotto. Aika ja ohjelma vielä avoinna. | Härkätori |
+| Raahe | Juhla klo 18–20, ilotulitus klo 20.15 | Härkätori |
 | Raisio | Klo 19.30 tulishow Kuumotus. Ilotulitusta ei ole ilmoitettu. | Playa del Raisio (Hahdenniemi) |
 | Rovaniemi | Klo 23.59 ilotulitus (hankintapäätös) | Paikkaa ei vielä ilmoitettu |
 | Savonlinna | Klo 21.30–21.45 tulishow. Kaupungin ilotulitusta ei ole ilmoitettu. | Punkaharju, Kruunupuisto |
@@ -214,7 +214,7 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 
 ### Uudenvuoden ilotulitus Raahessa 2026
 
-- **Raahe, Härkätori**: to 31.12.2026 – kaupungin kaikille avoin ja maksuton uudenvuoden vastaanotto Härkätorilla, järjestäjänä JL Boomer; kellonaika ja ohjelma täsmentyvät myöhemmin. ([Raahen kaupunki 20.11.2026](https://raahe.fi/ajankohtaista))
+- **Raahe, Härkätori**: to 31.12.2026 – kaikille avoin uudenvuoden juhla Härkätorilla klo 18–20, järjestäjänä JL Boomer Raahen kaupungin tuella. Juhlan jälkeen klo 20.15 yksityisen tahon järjestämä ilotulitusnäytös Museonrannan piknik-puistosta (ei kaupungin eikä JL Boomerin järjestämä). ([Raahen kaupunki](https://raahe.fi/uudenvuodenvastaanotto))
 
 ### Uudenvuoden ilotulitus Jämsässä 2026
 

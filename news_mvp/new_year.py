@@ -180,11 +180,26 @@ def guide(path, origin, anchor, now):
     day = date.fromisoformat(data['edition'])
     updated = date.fromisoformat(original['updated'])
     clocks, towns, ids, events = {}, {}, set(), []
+    # A released row is never edited in place (earlier renders must stay reproducible).
+    # A reviewed row may instead name it in `supersedes`; from the new row's revision
+    # time onward the old row is left out, before that the old row still renders.
+    superseded = set()
+    for row in data['events']:
+        old = row.get('supersedes')
+        if old is None:
+            continue
+        if (old not in release or not row.get('revised_at')
+                or (row.get('permission_evidence') or {}).get('basis') != 'reviewed-attribution'):
+            raise ValueError('Only a reviewed row may supersede a released row')
+        if timestamp(row['revised_at']) <= now:
+            superseded.add(old)
     for row in data['events']:
         ident = row['id']
         if not re.fullmatch(r'uv26-[a-z0-9]+(?:-[a-z0-9]+)*', ident) or ident in ids:
             raise ValueError('Duplicate or malformed event ID')
         ids.add(ident)
+        if ident in superseded:
+            continue
         if ident not in release and (row.get('status') == 'held' or not row.get('permission_evidence')):
             continue
         # A new row reviewed after `now` did not exist yet at that moment: renders for an
