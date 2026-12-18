@@ -187,6 +187,10 @@ def guide(path, origin, anchor, now):
         ids.add(ident)
         if ident not in release and (row.get('status') == 'held' or not row.get('permission_evidence')):
             continue
+        # A new row reviewed after `now` did not exist yet at that moment: renders for an
+        # earlier clock (archives, fixed-clock tests) leave it out instead of failing.
+        if ident not in release and row.get('revised_at') and timestamp(row['revised_at']) > now:
+            continue
         event = _event(row, day, release, clocks, anchor)
         key = event['anchor']
         place = (event['town'], event['locative'])

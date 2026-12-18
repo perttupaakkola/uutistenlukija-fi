@@ -148,8 +148,9 @@ class NewYear(unittest.TestCase):
             self.assertEqual(archive.updated, '2026-12-07')
 
     def test_recheck_is_not_an_edit_or_an_rss_item(self):
+        released = json.loads(new_year.RELEASE_PATH.read_text())['facts_sha256']
         self.assertTrue(all(row['checked_at'] is None and row['revised_at'] is None
-                            for row in self.rows.values()))
+                            for key, row in self.rows.items() if key in released))
         self.assertFalse(feed(self.guide))
         self.rows['uv26-vaasa-kaupungintalo']['checked_at'] = '2026-12-16T08:30:00+02:00'
         self.assertEqual(self.build(), self.guide)
@@ -165,6 +166,29 @@ class NewYear(unittest.TestCase):
         row['permission_evidence']['review_sha256'] = new_year.review_digest(row)
         with self.assertRaisesRegex(ValueError, 'Future factual revision'):
             self.build()
+
+    def test_new_row_reviewed_later_is_absent_from_earlier_renders(self):
+        # Real case 18.12.2026: three rows added after the frozen 14.12 test clock made
+        # every fixed-clock render raise 'Future factual revision'.
+        row = deepcopy(self.rows['uv26-tampere-ratina'])
+        row.update(id='uv26-koekyla-tori', town='Koekylä', locative='Koekylässä', venue='Tori',
+                   issuer='Koekylä', sources=[{'url': 'https://example.invalid/fixture', 'credit': 'Koe'}])
+        approve(row)
+        row['revised_at'] = '2026-12-18T08:55+02:00'
+        row['permission_evidence']['review_sha256'] = new_year.review_digest(row)
+        self.data['events'].append(row)
+        self.assertEqual(self.build(), self.guide)
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / 'programme.json'
+            path.write_text(json.dumps(self.data), encoding='utf-8')
+            with patch.object(new_year, 'DATA_PATH', path):
+                later = guides.guides(datetime.fromisoformat('2026-12-18T09:00+02:00'))[31]
+        self.assertIn('uv26-koekyla-tori', {e['id'] for e in later['events']})
+        self.assertEqual(entry(later).updated, '2026-12-18')
+
+    def test_live_programme_builds_now(self):
+        live = guides.guides(datetime.now().astimezone())[31]
+        self.assertGreaterEqual(len(live['events']), 57)
 
     def test_primary_link_must_be_an_independent_source(self):
         self.data['source'] = 'https://yle.fi/a/1234'
@@ -288,8 +312,8 @@ class NewYear(unittest.TestCase):
         for kind in ('removed', 'duplicate', 'borrowed', 'collision', 'unchecked', 'undated'):
             self.data = deepcopy(self.original)
             row = self.data['events'][0]
-            if kind == 'removed':
-                self.data['events'].pop()
+            if kind == 'removed':  # a released row; later reviewed additions may follow it
+                self.data['events'].pop(0)
             elif kind == 'duplicate':
                 self.data['events'].append(row)
             elif kind == 'borrowed':
