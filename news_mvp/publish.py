@@ -20,7 +20,7 @@ from .editorial import ROOT, digest, timestamp, validate_review, validate_packet
 from datetime import datetime, timedelta, timezone
 from .release_contract import media, verify_intake, check_article, load_legacy_redirects, legacy_redirect_lines
 from .site import (ABOUT_PATH, CORRECTIONS_PATH, CATEGORY_PAGES, EARNINGS_METHOD_PATH, LATEST_PATH,
-                   OMA_KUNTA_PATH, OPPAAT_PATH, SOURCES_PATH, TANAAN_PATH,
+                   OMA_KUNTA_PATH, OPPAAT_PATH, SEURAA_PATH, SOURCES_PATH, TANAAN_PATH,
                    atomic_write, article_path, esc, missing_page, page, render_site)
 from .store import database
 from . import slugs
@@ -888,7 +888,7 @@ def public_bundle(store,job,state,*,site_refresh=False,correction_version=None,p
         listing_paths.remove('categories/teknologia/')
     category_roots = list(listing_paths)
     listing_paths += [LATEST_PATH.lstrip('/'), OPPAAT_PATH.lstrip('/'),
-                      OMA_KUNTA_PATH.lstrip('/'), TANAAN_PATH.lstrip('/')]
+                      OMA_KUNTA_PATH.lstrip('/'), SEURAA_PATH.lstrip('/'), TANAAN_PATH.lstrip('/')]
     from .utility_guides import GUIDE_PATHS
     from .holiday_reference import PATH as HOLIDAY_REFERENCE_PATH
     from .junavahti import PATH as JUNAVAHTI_PATH
@@ -2149,7 +2149,8 @@ def _llms_txt(now, *, technology_populated=False):
                      f'(päivitetty {updated}): {desc}')
     lines += ['', '## Palvelut', '',
               '- [Tänään](https://uutistenlukija.fi' + TANAAN_PATH + '): Päivän uutiskooste, tulevat pyhäpäivät ja Kelan maksupäivät, sää, markkinat ja junat.',
-              '- [Oma kunta](https://uutistenlukija.fi' + OMA_KUNTA_PATH + '): Kaikkien 308 Suomen kunnan kunnallisvero 2027, paikalliset uutiset, ajankohtaiset oppaat ja junaliikenteen täsmällisyys.',
+              '- [Oma kunta](https://uutistenlukija.fi' + OMA_KUNTA_PATH + '): Kaikkien 308 Suomen kunnan kunnallisvero 2027, alueellinen sää ja varoitukset, paikalliset uutiset, ajankohtaiset oppaat ja junaliikenteen täsmällisyys.',
+              '- [Seuraa](https://uutistenlukija.fi' + SEURAA_PATH + '): Kaikki tavat seurata Uutistenlukijaa ilman tiliä tai ponnahdusikkunoita: Tänään-kooste, Oma kunta, RSS-syötteet, iCalendar-kalenterit ja Bluesky.',
               '- [Junavahti](https://uutistenlukija.fi/junavahti/): Matkustajajunien täsmällisyys lähtöpäivittäin.',
               '', '## Osastot', '',
               '- [Kaikki oppaat](https://uutistenlukija.fi' + OPPAAT_PATH + ')',

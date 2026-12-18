@@ -359,7 +359,7 @@ class OmaKuntaAndTanaanTests(unittest.TestCase):
 
             # Allowlist check: no private fields or raw excerpts
             allowed_keys = {
-                "slug", "name", "code", "region", "region_anchor", "population",
+                "slug", "name", "code", "region", "region_code", "region_anchor", "population",
                 "tax_2026", "tax_2027", "tax_change", "tax_change_num",
                 "euro_change_40k", "tax_link", "news", "guides", "rail",
             }

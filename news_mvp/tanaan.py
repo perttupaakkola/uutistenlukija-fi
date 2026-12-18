@@ -8,6 +8,7 @@ from . import calendar_feed, frontpage, junavahti
 from .editorial import timestamp
 
 PATH = '/tanaan/'
+JS_FILE = 'tanaan.js'
 ORIGIN = 'https://uutistenlukija.fi'
 TITLE = 'Tänään: päivän kooste'
 DESCRIPTION = (
@@ -130,7 +131,8 @@ def _trains_card(train_result):
 
 
 def render(now, eligible, edition, snapshot, train_result, current_services, page,
-           article_path_fn, category_display_fn, time_html_fn, public=True):
+           article_path_fn, category_display_fn, time_html_fn, public=True,
+           *, kunta_data_url=None, weather_url=None, js_url=None):
     if now.tzinfo is None or now.utcoffset() is None:
         raise ValueError('Aware current time required')
     e = html.escape
@@ -262,7 +264,8 @@ def render(now, eligible, edition, snapshot, train_result, current_services, pag
         '<div class="tanaan-tools">'
         '<h3>Palvelut, RSS ja kalenterit</h3>'
         '<ul>'
-        '<li><a href="/oma-kunta/">Oma kunta</a> – kunnallisvero 2027, paikallisuutiset, oppaat ja junat omalle kunnallesi</li>'
+        '<li><a href="/oma-kunta/">Oma kunta</a> – kunnallisvero 2027, sää, varoitukset, paikallisuutiset, oppaat ja junat omalle kunnallesi</li>'
+        '<li><a href="/seuraa/">Seuraa Uutistenlukijaa</a> – kaikki RSS-syötteet, kalenterit ja Bluesky yhdellä sivulla</li>'
         '<li><a href="/oppaat/">Kaikki oppaat</a> – tapahtumat, pyhäpäivät ja arjen ohjeet</li>'
         '<li><a href="/rss.xml">Tilaa uutiset RSS-syötteenä</a></li>'
         '</ul>'
@@ -277,6 +280,20 @@ def render(now, eligible, edition, snapshot, train_result, current_services, pag
         '</div>'
     )
 
+    data_attrs = ''
+    if kunta_data_url:
+        data_attrs += f' data-url="{e(kunta_data_url)}"'
+    if weather_url:
+        data_attrs += f' data-weather-url="{e(weather_url)}"'
+    oma_kunta_card = (
+        f'<section id="tanaan-oma-kunta" class="tanaan-oma-kunta" aria-labelledby="tanaan-oma-kunta-title"{data_attrs}>'
+        '<h2 id="tanaan-oma-kunta-title" class="visually-hidden">Oma kunta tänään</h2>'
+        '<p class="tanaan-oma-kunta__prompt">Tallenna oma kuntasi nähdäksesi paikallisen sään, '
+        'varoitukset, junat ja uutiset joka aamu <span aria-hidden="true">→</span> '
+        '<a href="/oma-kunta/">Valitse oma kunta</a>.</p>'
+        '</section>'
+    )
+
     body = (
         '<article class="story single-article tanaan-page">'
         '<header><p class="article-kicker">Päivän kooste</p>'
@@ -285,6 +302,7 @@ def render(now, eligible, edition, snapshot, train_result, current_services, pag
         '<p class="lead">Päivän pääkohdat, tulevat pyhäpäivät ja Kelan maksupäivät, '
         'sää, markkinat, junaliikenteen täsmällisyys sekä ajankohtaiset oppaat yhdellä sivulla.</p>'
         '</header>'
+        f'{oma_kunta_card}'
         '<section class="tanaan-section" aria-labelledby="tanaan-yhteenveto-title">'
         '<h2 id="tanaan-yhteenveto-title">Päivän yhteenveto ja kalenteri</h2>'
         f'{"".join(cal_parts)}</section>'
@@ -327,7 +345,9 @@ def render(now, eligible, edition, snapshot, train_result, current_services, pag
         + json.dumps(schema, ensure_ascii=False).replace('<', '\\u003c')
         + '</script>'
     )
+    extra_scripts = f'<script src="{e(js_url)}" defer></script>' if js_url else ''
     return page(
         TITLE, body, PATH if public else None, head_meta=meta,
         snapshot=snapshot, active_section=PATH, article_page=True,
+        extra_scripts=extra_scripts,
     )

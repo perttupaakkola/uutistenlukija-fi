@@ -347,7 +347,7 @@ dialog button{font:inherit;min-height:44px;margin:0;padding:.7rem 1rem;border:1p
 .guide-lookup :focus-visible,.guide-lookup:focus-visible{outline:2px solid currentColor;outline-offset:2px}
 .guide-lookup label{display:block}
 .guide-lookup select{max-width:calc(100% - 5.5em)}
-#header-forecast[hidden],.portal-market [hidden],#guide-picker[hidden],#oma-kunta-card[hidden],#tanaan-weather[hidden],#tanaan-weather-empty[hidden],.tanaan-card [hidden]{display:none!important}
+#header-forecast[hidden],.portal-market [hidden],#guide-picker[hidden],#oma-kunta-card[hidden],#tanaan-weather[hidden],#tanaan-weather-empty[hidden],.tanaan-card [hidden],.seuraa-copy-btn[hidden]{display:none!important}
 @media(max-width:520px){
   .single-article .content .guide-lookup :is(th,td){font-size:.94rem;padding:.4rem .18rem}
 }
@@ -362,7 +362,7 @@ dialog button{font:inherit;min-height:44px;margin:0;padding:.7rem 1rem;border:1p
 .category-rss-link{display:inline-flex;align-items:center;min-height:44px;color:var(--portal-blue,#082867);text-decoration:underline;text-underline-offset:2px}
 
 /* Oma kunta: municipal hub (all light-mode surfaces strictly white). */
-.oma-kunta-page,.tanaan-page{max-width:920px}
+.oma-kunta-page,.tanaan-page,.seuraa-page{max-width:920px}
 .oma-kunta-picker,.oma-kunta-card,.oma-kunta-panel,.oma-kunta-region{border:1px solid var(--portal-line,#d8dee8);border-radius:8px;background:var(--portal-bg,#fff);color:var(--portal-ink,#071329)}
 .oma-kunta-picker{margin:1.25rem 0;padding:18px}
 .oma-kunta-picker h2{margin:0 0 12px;font-size:1.15rem;line-height:1.25}
@@ -382,6 +382,8 @@ dialog button{font:inherit;min-height:44px;margin:0;padding:.7rem 1rem;border:1p
 .oma-kunta-card__actions{display:flex;flex-wrap:wrap;gap:8px}
 .oma-kunta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
 .oma-kunta-panel{padding:16px;min-width:0}
+.oma-kunta-panel--wide{grid-column:1/-1}
+.oma-kunta-warnings{margin-top:10px}
 .oma-kunta-panel h3{margin:0 0 10px;font-size:1.05rem;line-height:1.25}
 .oma-kunta-facts{display:grid;gap:8px;margin:0;font-size:.94rem}
 .oma-kunta-facts__row{display:flex;justify-content:space-between;gap:12px;padding-bottom:6px;border-bottom:1px solid var(--portal-line,#d8dee8)}
@@ -441,6 +443,40 @@ dialog button{font:inherit;min-height:44px;margin:0;padding:.7rem 1rem;border:1p
 .tanaan-tools ul{padding-left:1.25rem;margin:.5rem 0 1rem}
 .tanaan-tools li{margin:.4rem 0}
 .tanaan-tools a{color:var(--portal-blue,#082867)}
+.tanaan-oma-kunta{margin:1.25rem 0 0;padding:16px 18px;border:1px solid var(--portal-line,#d8dee8);border-radius:8px;background:var(--portal-bg,#fff);color:var(--portal-ink,#071329)}
+.tanaan-oma-kunta__prompt{margin:0;line-height:1.5}
+.tanaan-oma-kunta__prompt a{display:inline-flex;align-items:center;min-height:44px;color:var(--portal-blue,#082867);font-weight:700;text-decoration:underline;text-underline-offset:2px}
+.tanaan-oma-kunta__head{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:12px 16px;padding-bottom:12px;border-bottom:1px solid var(--portal-line,#d8dee8)}
+.tanaan-oma-kunta__head h2{margin:0;font-size:1.3rem;line-height:1.25}
+.tanaan-oma-kunta__subtitle{margin:2px 0 0;color:var(--portal-muted,#647084);font:600 .88rem/1.35 var(--font-sans,system-ui,sans-serif)}
+.tanaan-oma-kunta__actions{display:flex;flex-wrap:wrap;gap:8px}
+.tanaan-oma-kunta__actions a{text-decoration:none}
+.tanaan-oma-kunta__grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:14px}
+.tanaan-oma-kunta__list{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:8px}
+.tanaan-oma-kunta__list li{padding-bottom:8px;border-bottom:1px solid var(--portal-line,#d8dee8);overflow-wrap:anywhere}
+.tanaan-oma-kunta__list li:last-child{border-bottom:0;padding-bottom:0}
+.tanaan-oma-kunta__list a{display:inline-flex;align-items:center;min-height:44px;color:var(--portal-blue,#082867);font-weight:700;text-decoration:underline;text-underline-offset:2px}
+.tanaan-oma-kunta__empty{margin:8px 0 0;color:var(--portal-muted,#647084);font-size:.88rem;line-height:1.45}
+
+/* Seuraa: popup-free follow hub (all light-mode surfaces strictly white). */
+.seuraa-section{margin-top:1.8rem;padding-top:1.25rem;border-top:1px solid var(--portal-line,#d8dee8)}
+.seuraa-section h2{margin:0 0 .75rem;font-size:1.3rem;line-height:1.25}
+.seuraa-section h3{margin:1.1rem 0 .6rem;font-size:1.05rem;line-height:1.25}
+.seuraa-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.seuraa-card{padding:16px;border:1px solid var(--portal-line,#d8dee8);border-radius:8px;background:var(--portal-bg,#fff);color:var(--portal-ink,#071329)}
+.seuraa-card h3{margin:0 0 8px;font-size:1.08rem}
+.seuraa-card__action{margin:12px 0 0}
+.seuraa-card__action a{text-decoration:none}
+.seuraa-rss-list{list-style:none;margin:.75rem 0 0;padding:0;display:grid;gap:10px}
+.seuraa-rss-item{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;padding:12px 14px;border:1px solid var(--portal-line,#d8dee8);border-radius:8px;background:var(--portal-bg,#fff);color:var(--portal-ink,#071329)}
+.seuraa-rss-item__info{display:grid;gap:4px;min-width:0;flex:1 1 260px}
+.seuraa-rss-item__link{display:inline-flex;align-items:center;min-height:44px;color:var(--portal-blue,#082867);font-weight:750;text-decoration:underline;text-underline-offset:2px}
+.seuraa-rss-item__meta{color:var(--portal-muted,#647084);font-size:.82rem}
+.seuraa-rss-item__url{display:inline-block;padding:2px 6px;border:1px solid var(--portal-line,#d8dee8);border-radius:4px;background:var(--portal-bg,#fff);color:var(--portal-ink,#071329);font-size:.82rem;overflow-wrap:anywhere}
+.seuraa-rss-item__actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.seuraa-copy-feedback{color:var(--portal-muted,#647084);font:600 .82rem/1.35 var(--font-sans,system-ui,sans-serif)}
+.seuraa-copy-feedback:empty{display:none}
+.seuraa-card .calendar-subscribe a{display:inline-flex;align-items:center;min-height:44px;color:var(--portal-blue,#082867);font-weight:650}
 
 :root[data-theme="dark"] .portal-reader-tools,
 :root[data-theme="dark"] .portal-reader-tools__links a,
@@ -458,11 +494,15 @@ dialog button{font:inherit;min-height:44px;margin:0;padding:.7rem 1rem;border:1p
 :root[data-theme="dark"] .oma-kunta-btn:not(.oma-kunta-btn--primary),
 :root[data-theme="dark"] .tanaan-card,
 :root[data-theme="dark"] .tanaan-tools,
+:root[data-theme="dark"] .tanaan-oma-kunta,
 :root[data-theme="dark"] .tanaan-highlight,
 :root[data-theme="dark"] .tanaan-lead,
 :root[data-theme="dark"] .tanaan-cal-list li,
 :root[data-theme="dark"] .tanaan-story-list li,
-:root[data-theme="dark"] .tanaan-guide-list li{background:var(--portal-card,#181b1f);color:var(--portal-ink,#f3f5f7)}
+:root[data-theme="dark"] .tanaan-guide-list li,
+:root[data-theme="dark"] .seuraa-card,
+:root[data-theme="dark"] .seuraa-rss-item,
+:root[data-theme="dark"] .seuraa-rss-item__url{background:var(--portal-card,#181b1f);color:var(--portal-ink,#f3f5f7)}
 :root[data-theme="dark"] .portal-reader-tools h2,
 :root[data-theme="dark"] .oma-kunta-field label,
 :root[data-theme="dark"] .tanaan-highlight h3 a,
@@ -478,15 +518,19 @@ dialog button{font:inherit;min-height:44px;margin:0;padding:.7rem 1rem;border:1p
 :root[data-theme="dark"] .tanaan-guide-list a,
 :root[data-theme="dark"] .tanaan-more a,
 :root[data-theme="dark"] .tanaan-card__note a,
-:root[data-theme="dark"] .tanaan-tools a{color:#8ab4ff}
+:root[data-theme="dark"] .tanaan-tools a,
+:root[data-theme="dark"] .tanaan-oma-kunta__prompt a,
+:root[data-theme="dark"] .tanaan-oma-kunta__list a,
+:root[data-theme="dark"] .seuraa-rss-item__link,
+:root[data-theme="dark"] .seuraa-card .calendar-subscribe a{color:#8ab4ff}
 
 @media(max-width:760px){
   .oma-kunta-controls{grid-template-columns:1fr}
-  .oma-kunta-grid,.tanaan-grid{grid-template-columns:1fr}
+  .oma-kunta-grid,.tanaan-grid,.tanaan-oma-kunta__grid,.seuraa-grid{grid-template-columns:1fr}
 }
 @media(max-width:600px){
   .portal-reader-tools{padding:14px}
-  .oma-kunta-picker,.oma-kunta-card,.oma-kunta-panel,.tanaan-card,.tanaan-tools{padding:14px}
-  .oma-kunta-card__actions{width:100%}
+  .oma-kunta-picker,.oma-kunta-card,.oma-kunta-panel,.tanaan-card,.tanaan-tools,.tanaan-oma-kunta,.seuraa-card{padding:14px}
+  .oma-kunta-card__actions,.tanaan-oma-kunta__actions{width:100%}
   .oma-kunta-btn{flex:1 1 auto}
 }

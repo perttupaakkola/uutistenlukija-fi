@@ -12,6 +12,29 @@ from zoneinfo import ZoneInfo
 
 HEADER_FILE = 'header-data.json'
 HELSINKI_URL = 'https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=60.1699&lon=24.9384'
+# Representative regional capitals for Statistics Finland's 19 region codes
+# (matching kunnallisvero.REGIONS). Code 1 reuses the Helsinki forecast directly.
+REGION_CITIES = {
+    1: ('Helsinki', 60.1699, 24.9384),
+    2: ('Turku', 60.4518, 22.2666),
+    4: ('Pori', 61.4851, 21.7974),
+    5: ('Hämeenlinna', 60.9929, 24.4643),
+    6: ('Tampere', 61.4978, 23.7610),
+    7: ('Lahti', 60.9827, 25.6612),
+    8: ('Kouvola', 60.8679, 26.7042),
+    9: ('Lappeenranta', 61.0587, 28.1887),
+    10: ('Mikkeli', 61.6886, 27.2723),
+    11: ('Kuopio', 62.8924, 27.6770),
+    12: ('Joensuu', 62.6010, 29.7636),
+    13: ('Jyväskylä', 62.2426, 25.7473),
+    14: ('Seinäjoki', 62.7903, 22.8403),
+    15: ('Vaasa', 63.0951, 21.6165),
+    16: ('Kokkola', 63.8385, 23.1307),
+    17: ('Oulu', 65.0121, 25.4651),
+    18: ('Kajaani', 64.2222, 27.7278),
+    19: ('Rovaniemi', 66.5039, 25.7294),
+    21: ('Maarianhamina', 60.0973, 19.9348),
+}
 ECB_URL = 'https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml'
 ECB_SOURCE = 'https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html'
 STATFI_URL = 'https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/khi/122p.px'
@@ -110,7 +133,62 @@ def parse_inflation(raw):
             'updated_at': date(item['updated']).isoformat()}
 
 
-def refresh(state_dir, now=None, reader=fetch):
+def region_weather_url(lat, lon):
+    return f'https://api.met.no/weatherapi/locationforecast/2.0/compact?lat={lat:.4f}&lon={lon:.4f}'
+
+
+def build_regional_weather(fetcher=fetch, *, helsinki=None, previous=None, now=None, ttl=3600):
+    """Fetch bounded regional MET Norway forecasts, reusing Helsinki for region 1."""
+    now = now or datetime.now(timezone.utc)
+    previous = previous if isinstance(previous, dict) else {}
+    reused = {}
+    if isinstance(helsinki, dict) and helsinki.get('updated_at') and helsinki.get('hours'):
+        entry = {'city': REGION_CITIES[1][0], 'updated_at': helsinki['updated_at'],
+                 'hours': helsinki['hours']}
+        if helsinki.get('fetched_at'):
+            entry['fetched_at'] = helsinki['fetched_at']
+        reused['1'] = entry
+
+    pending = [(code, city, lat, lon) for code, (city, lat, lon) in REGION_CITIES.items()
+               if str(code) not in reused]
+
+    def update_region(spec):
+        code, city, lat, lon = spec
+        key = str(code)
+        prev = previous.get(key)
+        prev = prev if isinstance(prev, dict) else {}
+        try:
+            age = (now - date(prev['fetched_at'])).total_seconds()
+            if 0 <= age < ttl and prev.get('updated_at') and prev.get('hours'):
+                return key, {**prev, 'city': city}
+        except (KeyError, TypeError, ValueError):
+            pass
+        try:
+            raw = fetcher(region_weather_url(lat, lon))
+            parsed = parse_weather(raw)
+            return key, {'city': city, **parsed, 'fetched_at': now.isoformat()}
+        except Exception:
+            if prev.get('updated_at') and prev.get('hours'):
+                return key, {**prev, 'city': city}
+            return key, None
+
+    fetched = {}
+    if pending:
+        with ThreadPoolExecutor(max_workers=6) as executor:
+            for key, value in executor.map(update_region, pending):
+                if value is not None:
+                    fetched[key] = value
+    result = {}
+    for code in REGION_CITIES:
+        key = str(code)
+        if key in reused:
+            result[key] = reused[key]
+        elif key in fetched:
+            result[key] = fetched[key]
+    return result
+
+
+def refresh(state_dir, now=None, reader=fetch, *, include_regions=None):
     """Called under the existing publisher lock. Failures retain bounded old data."""
     now = now or datetime.now(timezone.utc)
     path = Path(state_dir) / 'frontpage-data.json'
@@ -142,6 +220,17 @@ def refresh(state_dir, now=None, reader=fetch):
 
     with ThreadPoolExecutor(max_workers=6) as executor:
         result = dict(executor.map(update, targets))
+    want_regions = (reader is fetch) if include_regions is None else bool(include_regions)
+    if want_regions:
+        regions = build_regional_weather(
+            fetcher=reader,
+            helsinki=result.get('helsinki'),
+            previous=cache.get('regions'),
+            now=now,
+            ttl=3600,
+        )
+        if regions:
+            result['regions'] = regions
     from .site import atomic_write
     atomic_write(path, json.dumps(result, ensure_ascii=False) + '\n')
     return result
@@ -235,20 +324,41 @@ def markets(snapshot=None, now=None):
             f'<div id="market-values">{values}</div><p class="portal-market__note"><a id="market-time" href="{ECB_SOURCE}">{html.escape(label)}</a></p>{inflation_note}</section>')
 
 
+def _allowlist_forecast(item):
+    hours = item['hours']
+    if not isinstance(hours, list) or not 1 <= len(hours) <= 60:
+        raise ValueError('Invalid forecast length')
+    readings = []
+    for hour in hours:
+        if type(hour['temperature']) not in (int, float):
+            raise ValueError('Invalid temperature')
+        readings.append({'time': date(hour['time']).isoformat(),
+                         'temperature': number(hour['temperature'], -70, 60)})
+    return {'updated_at': date(item['updated_at']).isoformat(), 'hours': readings}
+
+
 def header_data(snapshot=None):
     """Public allowlist. Keep cache metadata and unrelated feeds out of the asset."""
+    data = {}
+    if not isinstance(snapshot, dict):
+        return json.dumps(data, separators=(',', ':'), allow_nan=False) + '\n'
     try:
-        item = snapshot['helsinki']
-        hours = item['hours']
-        if not isinstance(hours, list) or not 1 <= len(hours) <= 60:
-            raise ValueError('Invalid forecast length')
-        readings = []
-        for hour in hours:
-            if type(hour['temperature']) not in (int, float):
-                raise ValueError('Invalid temperature')
-            readings.append({'time': date(hour['time']).isoformat(),
-                             'temperature': number(hour['temperature'], -70, 60)})
-        data = {'helsinki': {'updated_at': date(item['updated_at']).isoformat(), 'hours': readings}}
+        data['helsinki'] = _allowlist_forecast(snapshot['helsinki'])
     except (TypeError, KeyError, ValueError, OverflowError):
-        data = {}
+        pass
+    raw_regions = snapshot.get('regions')
+    if isinstance(raw_regions, dict):
+        regions = {}
+        for code, (city, _lat, _lon) in REGION_CITIES.items():
+            key = str(code)
+            if key not in raw_regions:
+                continue
+            try:
+                regions[key] = {'city': city, **_allowlist_forecast(raw_regions[key])}
+            except (TypeError, KeyError, ValueError, OverflowError):
+                continue
+        if regions and '1' not in regions and 'helsinki' in data:
+            regions['1'] = {'city': REGION_CITIES[1][0], **data['helsinki']}
+        if regions:
+            data['regions'] = regions
     return json.dumps(data, separators=(',', ':'), allow_nan=False) + '\n'

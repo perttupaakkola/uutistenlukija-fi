@@ -37,7 +37,7 @@ DIRECTORY_HREFS = ["/categories/kotimaa/", "/categories/ulkomaat/",
                    "/categories/talous/",
                    "/categories/urheilu/", "/categories/kulttuuri/",
                    "/categories/tiede/", "/oppaat/", "/tuoreimmat/",
-                   "/tanaan/", "/oma-kunta/",
+                   "/tanaan/", "/oma-kunta/", "/seuraa/",
                    "/tietoja/", "/korjaukset/", "/lahteet/"]
 # Theme-native footer structure: the reference's own class names, nothing invented.
 FOOTER_CLASSES = {"site-footer", "container", "site-footer-grid", "site-footer-col",

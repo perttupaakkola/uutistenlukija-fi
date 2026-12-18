@@ -13,7 +13,7 @@ from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo
 
 from . import consequence, continuations, editions, frontpage, index_policy, indexing, seo, services, slugs
-from . import holiday_reference, junavahti, oma_kunta, tanaan, utility_guides
+from . import holiday_reference, junavahti, oma_kunta, seuraa, tanaan, utility_guides
 from . import responsive, text_only
 from .editorial import ROOT, digest, timestamp, validate_draft, validate_review
 
@@ -607,6 +607,7 @@ LATEST_PATH = "/tuoreimmat/"
 OPPAAT_PATH = "/oppaat/"
 SOURCES_PATH = "/lahteet/"
 OMA_KUNTA_PATH = oma_kunta.PATH
+SEURAA_PATH = seuraa.PATH
 TANAAN_PATH = tanaan.PATH
 RSS_MAIN_LIMIT = 100
 RSS_CATEGORY_LIMIT = 50
@@ -705,7 +706,7 @@ def related_story_html(job, draft, state_dir, output_dir, assets):
             f'{thumbnail}<span class="related-story__title">{esc(draft["title"])}</span></a></li>')
 
 
-def article_context_html(job, draft, articles, *, service=None, now=None, primary=None):
+def article_context_html(job, draft, articles, *, service=None, now=None, primary=None, municipalities=()):
     """Stable archive routes and at most one matching service, even on a lone story."""
     blocks = []
     if job.get("id") in GUIDES_JOB_IDS:
@@ -744,6 +745,16 @@ def article_context_html(job, draft, articles, *, service=None, now=None, primar
             f'<ul><li><a href="{esc(primary["url"])}" rel="noopener noreferrer">'
             f'<span class="article-context__title">{calendar_day_html(step.day.isoformat())}</span>'
             f'<span class="article-context__meta">{esc(label)}</span></a></li></ul></section>')
+    if municipalities:
+        muni_rows = "".join(
+            f'<li><a href="{OMA_KUNTA_PATH}#{esc(slug)}">'
+            f'{esc(name)}: kunnallisvero 2027, paikalliset uutiset, oppaat ja junat</a></li>'
+            for name, slug in list(municipalities)[:3]
+        )
+        blocks.append(
+            '<section class="article-context__block article-context__block--municipality">'
+            '<div class="article-context__head"><h2>Oma kunta</h2></div>'
+            f'<ul>{muni_rows}</ul></section>')
     if articles:
         category = draft.get("category")
         desk = category_route(category)
@@ -1455,6 +1466,7 @@ def page(title, body, canonical_path=None, head_meta="", readability_present=Tru
                           '<div class="site-footer-col"><h3>Palvelu</h3><ul class="site-footer-links">'
                           f'<li><a href="{TANAAN_PATH}">Tänään</a></li>'
                           f'<li><a href="{OMA_KUNTA_PATH}">Oma kunta</a></li>'
+                          f'<li><a href="{SEURAA_PATH}">Seuraa</a></li>'
                           f'<li><a href="{ABOUT_PATH}">Tietoa Uutistenlukijasta</a></li>'
                           f'<li><a href="{CORRECTIONS_PATH}">Korjausperiaatteet</a></li>'
                           f'<li><a href="{CORRECTIONS_PATH}#ilmoita">Ilmoita virheestä</a></li>'
@@ -1509,6 +1521,7 @@ def page(title, body, canonical_path=None, head_meta="", readability_present=Tru
                  f'<li><a href="{LATEST_PATH}">Tuoreimmat</a></li>'
                  f'<li><a href="{TANAAN_PATH}">Tänään</a></li>'
                  f'<li><a href="{OMA_KUNTA_PATH}">Oma kunta</a></li>'
+                 f'<li><a href="{SEURAA_PATH}">Seuraa</a></li>'
                  f'<li><a href="{ABOUT_PATH}">Tietoa Uutistenlukijasta</a></li>'
                  f'<li><a href="{CORRECTIONS_PATH}">Korjausperiaatteet</a></li>'
                  f'<li><a href="{SOURCES_PATH}">Lähteet ja tuotantotapa</a></li></ul></div>'
@@ -1961,8 +1974,11 @@ def render_site(store, output_dir, state_dir=None, public=False, include_ids=Non
         source_label = "1 uutislähde" if source_count == 1 else f"{source_count} uutislähdettä"
         actions = article_actions_html(link, draft["category"], public, draft["title"])
         service = continuations.match_service(subjects[job["id"]], current)
+        municipalities = oma_kunta.match_municipalities(
+            subjects[job["id"]].places, limit=3, title=draft.get("title", ""),
+        )
         context = article_context_html(job, draft, articles, service=service, now=guide_now,
-                                       primary=_primary_source(packet))
+                                       primary=_primary_source(packet), municipalities=municipalities)
         reading = (f'{figure}{image_note}<div class="content">{paragraphs}</div>'
                    f'{earnings_baseline_html(packet)}')
         afterword = (f'<div class="article-afterword"><div class="article-evidence">'
@@ -2054,6 +2070,7 @@ def render_site(store, output_dir, state_dir=None, public=False, include_ids=Non
         ))
     # Category, latest and guides pages share the reviewed listing items: no story is
     # re-fetched, and an empty category says so honestly instead of hiding itself.
+    populated_categories = []
     for slug, display in CATEGORY_PAGES:
         items = [item for item in listing_items
                  if category_page_slug(item[1].get("category")) == slug]
@@ -2062,6 +2079,7 @@ def render_site(store, output_dir, state_dir=None, public=False, include_ids=Non
         cat_rss_path = f"/categories/{slug}/rss.xml"
         cat_rss_file = output_dir / f"categories/{slug}/rss.xml"
         if items:
+            populated_categories.append((slug, display, len(items)))
             atomic_write(cat_rss_file, _rss_xml(
                 f"{SITE_NAME} – {display}",
                 SITE_URL.rstrip("/") + path,
@@ -2197,6 +2215,7 @@ def render_site(store, output_dir, state_dir=None, public=False, include_ids=Non
         '<nav class="empty-recovery" aria-label="Muut palvelut"><h2>Muut palvelut</h2><ul>'
         f'<li><a href="{OMA_KUNTA_PATH}">Oma kunta</a></li>'
         f'<li><a href="{TANAAN_PATH}">Tänään</a></li>'
+        f'<li><a href="{SEURAA_PATH}">Seuraa</a></li>'
         '</ul></nav>'
     )
     guides_meta = (homepage_head_meta(
@@ -2208,9 +2227,14 @@ def render_site(store, output_dir, state_dir=None, public=False, include_ids=Non
     train_result, _train_history = junavahti.load(state_dir)
     kunta_dataset = oma_kunta.build_dataset(
         eligible, subjects, current, train_result, article_path, category_display, semantic_datetime,
+        now=guide_now,
     )
-    atomic_write(output_dir / assets / oma_kunta.JSON_FILE, oma_kunta.json_bytes(kunta_dataset))
+    kunta_bytes = oma_kunta.json_bytes(kunta_dataset)
+    kunta_data_url = f'/{assets}/{oma_kunta.JSON_FILE}?v={hashlib.sha256(kunta_bytes).hexdigest()[:12]}'
+    weather_data_url = f'/{assets}/{frontpage.HEADER_FILE}'
+    atomic_write(output_dir / assets / oma_kunta.JSON_FILE, kunta_bytes)
     atomic_write(output_dir / assets / oma_kunta.JS_FILE, (ROOT / "static" / oma_kunta.JS_FILE).read_bytes())
+    atomic_write(output_dir / assets / tanaan.JS_FILE, (ROOT / "static" / tanaan.JS_FILE).read_bytes())
     atomic_write(
         output_dir / "oma-kunta/index.html",
         oma_kunta.render(kunta_dataset, assets, asset_url(assets, oma_kunta.JS_FILE),
@@ -2218,8 +2242,16 @@ def render_site(store, output_dir, state_dir=None, public=False, include_ids=Non
     )
     atomic_write(
         output_dir / "tanaan/index.html",
-        tanaan.render(guide_now, eligible, edition, snapshot, train_result, current,
-                      shell, article_path, category_display, time_html, public=public),
+        tanaan.render(
+            guide_now, eligible, edition, snapshot, train_result, current,
+            shell, article_path, category_display, time_html, public=public,
+            kunta_data_url=kunta_data_url, weather_url=weather_data_url,
+            js_url=asset_url(assets, tanaan.JS_FILE),
+        ),
+    )
+    atomic_write(
+        output_dir / "seuraa/index.html",
+        seuraa.render(populated_categories, shell, public=public, snapshot=snapshot),
     )
     sources_title = "Lähteet ja toimitus"
     atomic_write(output_dir / "lahteet/index.html",

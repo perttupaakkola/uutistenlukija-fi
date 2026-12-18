@@ -7,8 +7,12 @@
   var VERO_URL = "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47465/kuntien-ja-seurakuntien-tuloveroprosentit-vuonna-2027";
   var FINLEX_URL = "https://www.finlex.fi/fi/lainsaadanto/2026/1040";
   var KUNTALIITTO_URL = "https://www.kuntaliitto.fi/talous-ja-elinvoima/verotus/kuntien-veroprosentit";
+  var MET_URL = "https://api.met.no/weatherapi/locationforecast/2.0/documentation";
+  var CC_BY_40_URL = "https://creativecommons.org/licenses/by/4.0/";
+  var FMI_WARNINGS_URL = "https://www.ilmatieteenlaitos.fi/varoitukset";
   var SAFE_RELATIVE = /^\/(?!\/)[a-zA-Z0-9/_#-]*$/;
   var SAFE_SLUG = /^[a-z0-9-]+$/;
+  var ISO_STAMP = /^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d(?:\.\d+)?(?:Z|[+-]\d\d:\d\d)$/;
 
   var app = document.getElementById("oma-kunta-app");
   var searchInput = document.getElementById("oma-kunta-search");
@@ -56,6 +60,92 @@
     return Number(value).toFixed(1).replace(".", ",") + " %";
   }
 
+  function parseIsoMs(text) {
+    if (typeof text !== "string" || !ISO_STAMP.test(text)) return NaN;
+    return Date.parse(text);
+  }
+
+  function formatFiTimestamp(iso) {
+    var ms = parseIsoMs(iso);
+    if (!Number.isFinite(ms)) return "";
+    try {
+      if (typeof Intl === "object" && Intl && typeof Intl.DateTimeFormat === "function") {
+        var fmt = new Intl.DateTimeFormat("fi-FI", {
+          timeZone: "Europe/Helsinki",
+          year: "numeric",
+          month: "numeric",
+          day: "numeric",
+          hour: "2-digit",
+          minute: "2-digit",
+          hour12: false,
+        });
+        if (typeof fmt.formatToParts === "function") {
+          var parts = {};
+          fmt.formatToParts(new Date(ms)).forEach(function (part) { parts[part.type] = part.value; });
+          if (parts.day && parts.month && parts.year && parts.hour && parts.minute) {
+            return Number(parts.day) + "." + Number(parts.month) + "." + parts.year +
+              " klo " + parts.hour + "." + parts.minute;
+          }
+        }
+      }
+    } catch (error) { /* fallback below */ }
+    var d = new Date(ms);
+    return d.getUTCDate() + "." + (d.getUTCMonth() + 1) + "." + d.getUTCFullYear();
+  }
+
+  function resolveRegionalWeather(weatherData, regionCode) {
+    if (!weatherData || typeof weatherData !== "object") return null;
+    var key = String(regionCode || "");
+    var entry = weatherData.regions && typeof weatherData.regions === "object" ? weatherData.regions[key] : null;
+    if (!entry && key === "1" && weatherData.helsinki && typeof weatherData.helsinki === "object") {
+      entry = {
+        city: "Helsinki",
+        updated_at: weatherData.helsinki.updated_at,
+        hours: weatherData.helsinki.hours,
+      };
+    }
+    if (!entry || !Array.isArray(entry.hours) || !entry.hours.length || entry.hours.length > 60) return null;
+    var now = Date.now();
+    var age = now - parseIsoMs(entry.updated_at);
+    if (!Number.isFinite(age) || age < 0 || age > 18 * 3600000) return null;
+    var nearest = null;
+    var distance = Infinity;
+    for (var i = 0; i < entry.hours.length; i += 1) {
+      var hour = entry.hours[i];
+      if (!hour || typeof hour.temperature !== "number" || !Number.isFinite(hour.temperature) ||
+          hour.temperature < -70 || hour.temperature > 60) {
+        return null;
+      }
+      var delta = Math.abs(parseIsoMs(hour.time) - now);
+      if (!Number.isFinite(delta)) return null;
+      if (delta < distance) {
+        distance = delta;
+        nearest = hour;
+      }
+    }
+    if (!nearest || distance > 5400000) return null;
+    return {
+      city: typeof entry.city === "string" && entry.city.trim() ? entry.city.trim() : "",
+      temperature: Math.round(nearest.temperature),
+    };
+  }
+
+  function activeWarningsFor(dataset, regionCode) {
+    var map = dataset && dataset.regional_warnings;
+    if (!map || typeof map !== "object") return [];
+    var items = map[String(regionCode || "")];
+    if (!Array.isArray(items)) return [];
+    var now = Date.now();
+    return items.filter(function (item) {
+      if (!item || typeof item.title !== "string" || typeof item.path !== "string") return false;
+      if (item.valid_until) {
+        var untilMs = parseIsoMs(item.valid_until);
+        if (!Number.isFinite(untilMs) || untilMs <= now) return false;
+      }
+      return true;
+    });
+  }
+
   function readSaved() {
     try {
       var raw = window.localStorage.getItem(STORAGE_KEY);
@@ -67,7 +157,7 @@
         }
         return null;
       }
-      var slug = normalize(raw);
+      var slug = String(raw).trim().toLowerCase();
       return SAFE_SLUG.test(slug) ? slug : null;
     } catch (error) {
       return null;
@@ -122,7 +212,7 @@
     if (statusEl) statusEl.textContent = message || "";
   }
 
-  function init(dataset) {
+  function init(dataset, weatherData) {
     if (!dataset || !Array.isArray(dataset.municipalities)) return;
     var bySlug = {};
     var byName = {};
@@ -211,6 +301,51 @@
 
       var grid = el("div", "oma-kunta-grid");
 
+      // 0. Regional weather & active FMI warnings
+      var weatherBox = el("section", "oma-kunta-panel oma-kunta-panel--wide");
+      weatherBox.appendChild(el("h3", null, "S\u00e4\u00e4 ja varoitukset"));
+      var reading = resolveRegionalWeather(weatherData, muni.region_code);
+      if (reading) {
+        var wdl = el("dl", "oma-kunta-facts");
+        var wRow = el("div", "oma-kunta-facts__row");
+        var label = reading.city ? "L\u00e4mp\u00f6tila (" + reading.city + "): " : "L\u00e4mp\u00f6tila: ";
+        wRow.appendChild(el("dt", null, label));
+        wRow.appendChild(el("dd", null, reading.temperature + " \u00b0C"));
+        wdl.appendChild(wRow);
+        weatherBox.appendChild(wdl);
+      } else {
+        weatherBox.appendChild(el("p", "oma-kunta-panel__empty",
+          "Alueen s\u00e4\u00e4tieto ei ole juuri nyt saatavilla."));
+      }
+      var warnings = activeWarningsFor(dataset, muni.region_code);
+      if (warnings.length) {
+        var warnList = el("ul", "oma-kunta-list oma-kunta-warnings");
+        warnings.forEach(function (warn) {
+          var li = el("li");
+          li.appendChild(linkEl(warn.path, warn.title, false));
+          if (warn.valid_until) {
+            var untilText = formatFiTimestamp(warn.valid_until);
+            if (untilText) {
+              li.appendChild(el("span", "oma-kunta-list__meta", "Voimassa " + untilText + " saakka"));
+            }
+          }
+          warnList.appendChild(li);
+        });
+        weatherBox.appendChild(warnList);
+      } else {
+        weatherBox.appendChild(el("p", "oma-kunta-panel__empty",
+          "Ei voimassa olevia s\u00e4\u00e4varoituksia alueella (" + muni.region + ")."));
+      }
+      var weatherNote = el("p", "oma-kunta-panel__note");
+      weatherNote.appendChild(document.createTextNode("S\u00e4\u00e4ennuste: "));
+      weatherNote.appendChild(linkEl(MET_URL, "MET Norway", true));
+      weatherNote.appendChild(document.createTextNode(", "));
+      weatherNote.appendChild(linkEl(CC_BY_40_URL, "CC BY 4.0", true));
+      weatherNote.appendChild(document.createTextNode(" \u00b7 "));
+      weatherNote.appendChild(linkEl(FMI_WARNINGS_URL, "Ilmatieteen laitoksen varoitukset", true));
+      weatherBox.appendChild(weatherNote);
+      grid.appendChild(weatherBox);
+
       // 1. Municipal tax 2026 -> 2027
       var taxBox = el("section", "oma-kunta-panel");
       taxBox.appendChild(el("h3", null, "Kunnallisvero 2027"));
@@ -259,7 +394,7 @@
         newsBox.appendChild(newsList);
       } else {
         newsBox.appendChild(el("p", "oma-kunta-panel__empty",
-          "T\u00e4st\u00e4 kunnasta ei ole tuoreita paikallisuutisia arkistossa."));
+          "Ei viimeaikaisia paikallisuutisia t\u00e4st\u00e4 kunnasta."));
       }
       var newsAll = el("p", "oma-kunta-panel__note");
       newsAll.appendChild(linkEl("/tuoreimmat/", "Kaikki tuoreimmat uutiset", false));
@@ -414,10 +549,34 @@
   }
 
   if (typeof window.fetch !== "function") return;
-  window.fetch(dataUrl, { credentials: "same-origin" }).then(function (response) {
+  var weatherUrl = app.getAttribute("data-weather-url");
+  var validWeatherUrl = weatherUrl && /^\/(?:mvp-assets|assets)\/header-data\.json$/.test(weatherUrl);
+  var dataPromise = window.fetch(dataUrl, { credentials: "same-origin" }).then(function (response) {
     if (!response.ok) throw new Error("oma-kunta data unavailable");
     return response.json();
-  }).then(init).catch(function () {
-    setStatus("Kuntatietojen lataaminen ei onnistunut.");
   });
+  if (validWeatherUrl) {
+    var weatherPromise = window.fetch(weatherUrl, {
+      mode: "same-origin",
+      credentials: "omit",
+      cache: "no-cache",
+      redirect: "error",
+      referrerPolicy: "no-referrer",
+    }).then(function (response) {
+      return response.ok ? response.json() : null;
+    }).catch(function () {
+      return null;
+    });
+    Promise.all([dataPromise, weatherPromise]).then(function (results) {
+      init(results[0], results[1]);
+    }).catch(function () {
+      setStatus("Kuntatietojen lataaminen ei onnistunut.");
+    });
+  } else {
+    dataPromise.then(function (dataset) {
+      init(dataset, null);
+    }).catch(function () {
+      setStatus("Kuntatietojen lataaminen ei onnistunut.");
+    });
+  }
 })();
