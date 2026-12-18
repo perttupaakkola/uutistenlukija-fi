@@ -1267,7 +1267,8 @@ def has_legible_text(description):
 def build_image(draft, state_dir, category='', model=DEFAULT_MODEL, attempts=3, decision=None,
                 allow_open_sources=True, require_pixel_review=True, packet=None):
     from .image_providers import image_attempt
-    with image_attempt(draft, state_dir) as receipt:
+    with image_attempt(draft, state_dir,
+                       story_key=(packet or {}).get('story_key') if isinstance(packet, dict) else None) as receipt:
         if isinstance(decision, dict) and decision.get('version') == ARTICLE_IMAGE_VERSION:
             image = _build_image_article_first(draft, state_dir, category, model, attempts,
                                                decision, allow_open_sources,

@@ -57,7 +57,7 @@ def candidate_event(stock, image_sha256, outcome):
 
 
 @contextmanager
-def image_attempt(draft, state_dir):
+def image_attempt(draft, state_dir, story_key=None):
     """Record actual HTTP outcomes without queries, URLs, credentials or bodies."""
     from .site import atomic_write
     events = []; token = REQUEST_EVENTS.set(events)
@@ -65,6 +65,10 @@ def image_attempt(draft, state_dir):
     article_hash = hashlib.sha256(json.dumps(draft, ensure_ascii=False, sort_keys=True).encode()).hexdigest()
     receipt = {'started_at': datetime.now(timezone.utc).isoformat(), 'input_draft_sha256': article_hash,
                'requests': events, 'candidates':candidates, 'outcome': 'image_pending'}
+    # 18 Dec 2026: the draft hash changes between picture attempts for one story, so the
+    # monitor counted one hard story as several. Record a stable (hashed, URL-free) story id.
+    if isinstance(story_key, str) and story_key:
+        receipt['story_sha256'] = hashlib.sha256(story_key.encode()).hexdigest()
     try:
         yield receipt
     finally:

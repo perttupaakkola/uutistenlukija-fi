@@ -22,6 +22,22 @@ class PrivateImageProviders(unittest.TestCase):
             self.assertIsNone(providers.REQUEST_EVENTS.get())
             self.assertNotIn('private response',json.dumps(receipt))
 
+    def test_receipts_for_one_story_share_story_id_although_drafts_differ(self):
+        # Real case 18 Dec 2026: one Statistics Finland story produced three receipts under
+        # three draft hashes; the monitor read them as separate stories.
+        key='url:https://stat.fi/fi/julkaisu/cmfp9avp4ab4r08urc78dv0sy'
+        with tempfile.TemporaryDirectory() as state:
+            for draft in ({'title':'Julkisen talouden alijäämä 5,4 miljardia'},
+                          {'title':'Julkisen talouden alijäämä 5,4 miljardia','image':{'alt':'x'}}):
+                with providers.image_attempt(draft,state,story_key=key):
+                    pass
+            with providers.image_attempt({'title':'Muu juttu'},state,story_key='url:https://example.fi/b'):
+                pass
+            receipts=[json.loads(f.read_text()) for f in Path(state).rglob('*.json')]
+            self.assertEqual(len({r['input_draft_sha256'] for r in receipts}),3)
+            self.assertEqual(len({r['story_sha256'] for r in receipts}),2)
+            self.assertNotIn('stat.fi',json.dumps(receipts))
+
     def test_google_generation_cache_survives_review_outage_and_rejection_refreshes(self):
         response={'candidates':[{'content':{'parts':[{'inlineData':{'mimeType':'image/png',
                   'data':base64.b64encode(_structured_png()).decode()}}]}}]}
