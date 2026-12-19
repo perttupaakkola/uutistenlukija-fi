@@ -4389,6 +4389,7 @@ Turun julistus klo 12 on valtakunnallinen, mutta moni kaupunki julistaa jouluaat
 - **Tampere, Tahmela**: klo 12 Tahmelan huvilalla (Uramonkatu 9), joulurauhan julistus ja joululauluja; järjestäjä Harjun seurakunta. ([Tampereen seurakunnat](https://tampereenseurakunnat.fi/tapahtumahaku/joulurauhan-julistus-ja-joululauluja-tahmelan-huvilalla/))
 - **Hämeenlinna**: jo klo 8.30 kauppakeskus Goodmanissa; järjestäjä Hämeenlinna-Vanajan seurakunta. ([Hämeenlinna-Vanajan seurakunta](https://hameenlinna-vanajanseurakunta.fi/tapahtumahaku/joulurauhan-julistus-goodmannissa-klo-8-30/))
 - **Raasepori, Tammisaari**: klo 14 Ruiskuhuoneen aukiolla (Spruthusskvären) Raatihuoneentorilla Tammisaaressa; julistuksen lukevat kaupunginvaltuuston varapuheenjohtajat Anita Westerholm ja Isak Vilander sekä valtuutettu Petri Kajander, Dragsvikin perinnesoittokunta soittaa ([Raaseporin kaupungin tapahtumakalenteri](https://tapahtumat.raasepori.fi/sv-FI/page/6b1aaaf8200dfc4d42152b8f))
+- **Porvoo**: klo 16–16.20 Vanhalla Raatihuoneentorilla Vanhassa Porvoossa ([Porvoon tapahtumakalenteri](https://porvoo.cruncho.co/fi-FI/place/qj8gEp))
 - **Pelkosenniemi, Pyhätunturi**: klo 12–12.30 Tajukankaalla (Kultakeronkatu 21), noin 400 metrin kävelymatka hotelli Pyhätunturilta eturinteiden läpi. ([Pyhä](https://www.pyha.fi/fi/joulurauhan-julistus))
 
 ### Ennen aattoa
@@ -4397,7 +4398,7 @@ Turun julistus klo 12 on valtakunnallinen, mutta moni kaupunki julistaa jouluaat
 - **Lappeenranta, Kauskila**: ma 21.12. klo 18 joulurauhan julistus ja Kauneimmat joululaulut. ([Lappeenrannan seurakuntien joulusivu](https://lappeenrannanseurakunnat.fi/joulu))
 - **Mikkeli, Suomenniemi**: ke 23.12. klo 18 Houtun kylätalolla (Houtunsaarentie 180); järjestäjä Suomenniemen alueseurakunta. ([Mikkelin tuomiokirkkoseurakunta](https://mikkelintuomiokirkkoseurakunta.fi/tapahtumahaku/joulurauhan-julistus-houtun-kylatalo/))
 
-Porvoon ja Tornion perinteisistä aattojulistuksista ei löytynyt vielä kaupungin omaa vuoden 2026 ilmoitusta 19.12.2026.
+Tornion perinteisestä aattojulistuksesta ei löytynyt vielä kaupungin omaa vuoden 2026 ilmoitusta 20.12.2026.
 
 ## Joulu 2027 ja tulevat vuodet
 

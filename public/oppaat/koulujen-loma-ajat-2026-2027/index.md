@@ -240,6 +240,7 @@ Taulukot koskevat peruskouluja 70 tarkistetussa kunnassa (77,9 % Suomen väestö
 ## Jatka lukemista
 
 - [Arkipyhät 2027](https://uutistenlukija.fi/oppaat/pyhapaivat-2027/)
+- [Laskettelukausi ja lumitilanne 2026–2027](https://uutistenlukija.fi/oppaat/laskettelukausi-2026-2027/)
 - [Talvirenkaat 2026–2027](https://uutistenlukija.fi/oppaat/talvirenkaat-2026/)
 - [Kunnallisvero 2027](https://uutistenlukija.fi/oppaat/kunnallisvero-2027/)
 - [Kotimaan uutiset](https://uutistenlukija.fi/categories/kotimaa/)
