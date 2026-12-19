@@ -1612,9 +1612,14 @@ def render_guide(g, page, public, snapshot=None, *, events=None):
         events = guide_events(g)
     event_html = _event_guide_html(g, events)
     hours = g['path'] == GUIDE_PATHS[21]
-    jump = '<p><a href="#aukioloajat">Kauppojen aukioloajat 24.–26.12.</a></p>' if hours else ''
+    peace = 'Joulurauhan julistukset 2026 kaupungeittain'
+    jump = ('<p><a href="#aukioloajat">Kauppojen aukioloajat 24.–26.12.</a>'
+            + (' · <a href="#joulurauha">Joulurauhan julistukset kaupungeittain 24.12.</a>'
+               if any(t == peace for t, _ in g['sections']) else '')
+            + '</p>') if hours else ''
     editorial_sections = ''.join(
-        ('<section id="aukioloajat">' if hours and index == 0 else '<section>') +
+        ('<section id="aukioloajat">' if hours and index == 0 else
+         '<section id="joulurauha">' if hours and title == peace else '<section>') +
         f'<h2>{e(title)}</h2>{text}</section>'
         for index, (title, text) in enumerate(g['sections'])
         if index not in g.get('event_sections', ()))
