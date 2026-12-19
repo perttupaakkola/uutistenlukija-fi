@@ -1,7 +1,7 @@
 # Uudenvuoden ilotulitukset 2026 kaupungeittain: ajat ja paikat to 31.12.
 
 - Kanoninen sivu: https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/
-- Päivitetty: 2026-12-18
+- Päivitetty: 2026-12-19
 - Ensisijainen lähde: [Kaupunkien ja järjestäjien ilmoitukset; lähde jokaisen kohdan lopussa](https://tapahtumat.hel.fi/fi/tapahtumat/helsinki:agqnqjjfku)
 
 Tampereen ilotulitus on Ratinan suvannossa klo 22. Raisiossa nähdään tulishow ja Joensuussa valotaidetta. Taulukosta näet myös, missä ohjelma tai paikka on vielä avoinna. Tarkista mahdolliset muutokset järjestäjän sivulta.
@@ -68,6 +68,7 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 | Tampere | Klo 22 ilotulitus | Ratinan suvanto |
 | Tornio | 1.1. klo 00.00 ja 01.00 ilotulitukset Suomen aikaa | Victoriantori |
 | Turku | Klo 18 lasten ilotulitus, ohjelmaa klo 15–17.30 | Kupittaa |
+| Turku | 1.1. klo 00.00 kaupungin ilotulitus | Samppalinnanmäki |
 | Vaasa | Klo 18–21.30 valo- ja musiikkiesityksiä puolen tunnin välein. Ei ilotulitusta. | kaupungintalo |
 | Varkaus | Klo 21 ilotulitus | Huruslahti |
 | Vihti | Klo 19 ilotulitus | Nummela |
@@ -293,6 +294,7 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 ### Uudenvuoden ilotulitus Turussa 2026
 
 - **Turku, Kupittaa**: to 31.12.2026 – kaupungin maksuton Lasten uusivuosi Kupittaalla: Lasten liikunnan ihmemaa Kupittaan urheiluhallissa klo 15–17.30 (1–9-vuotiaat aikuisen kanssa, sisään klo 17 asti), kirjastoautojen pop up -kirjasto Kupittaanpuistossa klo 15–18.30 ja lapsille suunniteltu ilotulitus klo 18 Kupittaan maauimalan tontilta. Kovimmat paukut on jätetty pois, mutta kuulosuojaimia suositellaan. Kupittaan paviljongin parkkipaikka on suljettu, joten paikalle kannattaa tulla kävellen tai joukkoliikenteellä. ([Turun kaupungin tapahtumakalenteri](https://kalenteri.turku.fi/fi-FI/page/6af4063487d68b5342e758e7))
+- **Turku, Samppalinnanmäki**: to 31.12.2026 – Turun kaupungin yhteinen ilotulitus ammutaan perinteiseen tapaan keskiyöllä Samppalinnanmäeltä. Parhaat katselupaikat ovat Aurajoen rannassa ja sen läheisyydessä. Omien ilotulitteiden ampuminen on kielletty ydinkeskustassa, Kupittaa-Itäharjulla, osassa Iso-Heikkilää ja Pansiota sekä sataman alueella. ([Turun kaupunki, sivu päivitetty 17.12.2026](https://www.turku.fi/uudenvuoden-ilotulitukset))
 
 ### Uudenvuoden ilotulitus Kokkolassa 2026
 
