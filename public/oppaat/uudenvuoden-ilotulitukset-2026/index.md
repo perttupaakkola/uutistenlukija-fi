@@ -38,7 +38,7 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 | Kolari | 1.1. noin klo 00.00 ilotulitus | Ylläs |
 | Kouvola | Klo 18.15 musiikki-ilotulitus | Kauppakeskus Veturi |
 | Kuopio | Klo 21 ilotulitus (kaupungin päätös) | Rahusenkangas |
-| Kuopio | Klo 21 ilotulitus | Tahko |
+| Kuopio | Klo 21 ilotulitus Tahkon sillalla | Tahko |
 | Kurikka | Klo 20 alkaen ilotulitus | Kiuaskallio |
 | Kuusamo | Klo 17–18 lasten juhla ja ilotulitus, toinen ilotulitus 1.1. klo 00.00 | Ruka |
 | Laitila | Alueen käyttölupa ilotulitukselle klo 19.30–20.00 | vanhan jätevedenpuhdistamon alue |
@@ -179,7 +179,7 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 ### Uudenvuoden ilotulitus Kuopiossa 2026
 
 - **Kuopio, Rahusenkangas**: to 31.12.2026 – Rahusenkankaan asukasyhdistyksen ammattilaisilta tilaama ilotulitus klo 21, kesto noin 15 minuuttia; ammutaan Pitkälammen uimaranta- ja vesialueelta, ja jos jää ei ole turvallinen, Saarijärven rannalta. ([Kuopion kaupunki, päätös 16.11.2026](https://kuopio.oncloudos.com/vhp/2026262123.PDF))
-- **Kuopio (Nilsiä), Tahko**: to 31.12.2026 – Tahkon uudenvuoden ilotulitus klo 21.00 Event Parkissa; ennen sitä SuperParkin Uuden vuoden Sparkle-ilta perheille klo 19–21. Rinteet auki päivällä, ravintoloissa uudenvuoden illallisia. ([Tahko Spa, uuden vuoden ohjelma 2026](https://tahkospa.fi/uusi-vuosi-tahkolla/))
+- **Kuopio (Nilsiä), Tahko**: to 31.12.2026 – maksuton Tahkon uudenvuoden ilotulitus klo 21.00 Tahkon sillalla; korkeimmat tähtipommit nousevat noin 80 metriin, joten näytöstä voi katsoa kauempaakin. Sillan läpikulkuliikennettä rajoitetaan hetki ennen ilotulitusta ja noin 5 minuuttia sen jälkeen. Keskusaukion pysäköinti on rajallinen: lisätilaa on Tahkolaakson pohjukassa (Tahkolaaksontie 1), josta näytöstä voi katsoa Tahkolahden rannalta. Omien ilotulitteiden ampuminen Tahkon keskustassa on kielletty. Ennen ilotulitusta SuperParkin Sparkle-ilta perheille klo 19–21. ([Tahko.com, Tahkon ilotulitus 31.12.2026](https://www.tahko.com/tapahtuma/ilotulitus/), [Tahko Spa, uuden vuoden ohjelma 2026](https://tahkospa.fi/uusi-vuosi-tahkolla/))
 
 ### Uudenvuoden ilotulitus Varkaudessa 2026
 

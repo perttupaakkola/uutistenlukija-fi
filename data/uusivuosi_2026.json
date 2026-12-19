@@ -981,6 +981,47 @@
       "expires_at": "2027-01-01T00:00+02:00"
     },
     {
+      "id": "uv26-kuopio-tahko-silta",
+      "supersedes": "uv26-kuopio-tahko",
+      "town": "Kuopio",
+      "locative": "Kuopiossa",
+      "venue": "Tahko",
+      "heading": "Kuopio (Nilsiä), Tahko",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Sparkle-ilta",
+          "start": "2026-12-31T19:00+02:00",
+          "end": "2026-12-31T21:00+02:00"
+        },
+        {
+          "label": "Ilotulitus",
+          "start": "2026-12-31T21:00+02:00"
+        }
+      ],
+      "programme": "Klo ${s2} ilotulitus Tahkon sillalla",
+      "detail": "– maksuton Tahkon uudenvuoden ilotulitus klo ${s2_full} Tahkon sillalla; korkeimmat tähtipommit nousevat noin 80 metriin, joten näytöstä voi katsoa kauempaakin. Sillan läpikulkuliikennettä rajoitetaan hetki ennen ilotulitusta ja noin 5 minuuttia sen jälkeen. Keskusaukion pysäköinti on rajallinen: lisätilaa on Tahkolaakson pohjukassa (Tahkolaaksontie 1), josta näytöstä voi katsoa Tahkolahden rannalta. Omien ilotulitteiden ampuminen Tahkon keskustassa on kielletty. Ennen ilotulitusta SuperParkin Sparkle-ilta perheille klo ${s1}–${e1}.",
+      "issuer": "Tahko.com",
+      "sources": [
+        {
+          "url": "https://www.tahko.com/tapahtuma/ilotulitus/",
+          "credit": "Tahko.com, Tahkon ilotulitus 31.12.2026"
+        },
+        {
+          "url": "https://tahkospa.fi/uusi-vuosi-tahkolla/",
+          "credit": "Tahko Spa, uuden vuoden ohjelma 2026"
+        }
+      ],
+      "checked_at": "2026-12-19T16:48+02:00",
+      "revised_at": "2026-12-19T16:48+02:00",
+      "expires_at": "2027-01-01T00:00+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 19.12.2026 against tahko.com/tapahtuma/ilotulitus (Event startDate 2026-12-31T21:00+02:00, Tahkon silta, traffic and parking notes) and tahkospa.fi Sparkle-ilta 19-21.",
+        "review_sha256": "7b5c5f978a18573c7a5211fbf9ff91c024efa730fbff5bca24b119d34d5e1a11"
+      }
+    },
+    {
       "id": "uv26-varkaus-huruslahti",
       "town": "Varkaus",
       "locative": "Varkaudessa",
