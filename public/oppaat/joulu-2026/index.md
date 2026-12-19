@@ -4388,6 +4388,7 @@ Turun julistus klo 12 on valtakunnallinen, mutta moni kaupunki julistaa jouluaat
 - **Kristiinankaupunki**: klo 12–12.30 Ulrika Eleonoran kirkossa (Ulrika Eleonoran tie 2 A); järjestäjä pyytää ottamaan mukaan led-kynttilän ja pukeutumaan lämpimästi. ([Vaasan kaupungin tapahtumakalenteri](https://www.vaasa.fi/tapahtumat/joulurauhan-julistus-24-12-2026-klo-1200-ulrika-eleonora-kirkossa/))
 - **Tampere, Tahmela**: klo 12 Tahmelan huvilalla (Uramonkatu 9), joulurauhan julistus ja joululauluja; järjestäjä Harjun seurakunta. ([Tampereen seurakunnat](https://tampereenseurakunnat.fi/tapahtumahaku/joulurauhan-julistus-ja-joululauluja-tahmelan-huvilalla/))
 - **Hämeenlinna**: jo klo 8.30 kauppakeskus Goodmanissa; järjestäjä Hämeenlinna-Vanajan seurakunta. ([Hämeenlinna-Vanajan seurakunta](https://hameenlinna-vanajanseurakunta.fi/tapahtumahaku/joulurauhan-julistus-goodmannissa-klo-8-30/))
+- **Raasepori, Tammisaari**: klo 14 Ruiskuhuoneen aukiolla (Spruthusskvären) Raatihuoneentorilla Tammisaaressa; julistuksen lukevat kaupunginvaltuuston varapuheenjohtajat Anita Westerholm ja Isak Vilander sekä valtuutettu Petri Kajander, Dragsvikin perinnesoittokunta soittaa ([Raaseporin kaupungin tapahtumakalenteri](https://tapahtumat.raasepori.fi/sv-FI/page/6b1aaaf8200dfc4d42152b8f))
 - **Pelkosenniemi, Pyhätunturi**: klo 12–12.30 Tajukankaalla (Kultakeronkatu 21), noin 400 metrin kävelymatka hotelli Pyhätunturilta eturinteiden läpi. ([Pyhä](https://www.pyha.fi/fi/joulurauhan-julistus))
 
 ### Ennen aattoa
@@ -4396,7 +4397,7 @@ Turun julistus klo 12 on valtakunnallinen, mutta moni kaupunki julistaa jouluaat
 - **Lappeenranta, Kauskila**: ma 21.12. klo 18 joulurauhan julistus ja Kauneimmat joululaulut. ([Lappeenrannan seurakuntien joulusivu](https://lappeenrannanseurakunnat.fi/joulu))
 - **Mikkeli, Suomenniemi**: ke 23.12. klo 18 Houtun kylätalolla (Houtunsaarentie 180); järjestäjä Suomenniemen alueseurakunta. ([Mikkelin tuomiokirkkoseurakunta](https://mikkelintuomiokirkkoseurakunta.fi/tapahtumahaku/joulurauhan-julistus-houtun-kylatalo/))
 
-Porvoon, Tornion ja Raaseporin perinteisistä aattojulistuksista ei löytynyt vielä kaupungin omaa vuoden 2026 ilmoitusta 19.12.2026.
+Porvoon ja Tornion perinteisistä aattojulistuksista ei löytynyt vielä kaupungin omaa vuoden 2026 ilmoitusta 19.12.2026.
 
 ## Joulu 2027 ja tulevat vuodet
 
