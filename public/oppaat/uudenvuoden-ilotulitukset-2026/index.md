@@ -48,6 +48,7 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 | Lohja | Klo 16–1.1. klo 00.00 torijuhla, 18–20 lasten ohjelmaa. Ilotulitusta ei ole ilmoitettu. | tori |
 | Loppi | Klo 23.55–1.1. klo 00.00 ilotulitus | Läyliäinen |
 | Loviisa | Klo 17.45–20.15 valo- ja tanssiesitys. Ilotulitusta ei ole ilmoitettu. | Bastioni Ungern |
+| Luumäki | Tapahtuma klo 18–20, ilotulitus klo 19.45 | Taavetin linnoitus |
 | Maarianhamina | 1.1. klo 00.00 musiikki-ilotulitus | Miramarpuisto |
 | Mikkeli | 1.1. klo 00.00 ilotulitus (kaupungin päätös) | Kaihun silta |
 | Naantali | 1.1. klo 00.00 ilotulitus | Kylpylän edusta |
@@ -311,6 +312,10 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 ### Uudenvuoden ilotulitus Loviisassa 2026
 
 - **Loviisa, Bastioni Ungern**: to 31.12.2026 – kaupungin maksuton Loistava Loviisa -valotapahtuma klo 17.45–20.15 Bastioni Ungernin linnoituksella (Ungernintie 1): valosuunnittelija Aleksi Hakalan ja tanssitaiteilija Johanna Mannisen valo- ja tanssiesitys tasa- ja puolitunnein, heijastinreitti ja ohjelmaa lapsille. Ilotulitusta ei ole ilmoitettu. ([Loviisan tapahtumakalenteri](https://tapahtumat.loviisa.fi/fi-FI/page/6afd7016ea3e50133182b01f), [Loviisan kaupunki 16.11.2026](https://www.loviisa.fi/ajankohtaista/koe-loviisan-lumoava-joulukausi))
+
+### Uudenvuoden ilotulitus Luumäellä 2026
+
+- **Luumäki, Taavetin linnoitus**: to 31.12.2026 – kunnan maksuton koko perheen uudenvuoden tapahtuma Taavetin linnoituksella (Linnalantie 33) klo 18–20: makkaraa, glögiä ja mehua myynnissä, uudenvuoden tervehdys klo 19.30 ja ilotulitus klo 19.45. Järjestäjä suosittelee lapsille ja ääniherkille kuulosuojaimia ja kaikille suojalaseja. ([Luumäen kunta, Etelä-Karjalan tapahtumakalenteri](https://tapahtumat.ekarjala.fi/fi-FI/page/6b25356a1869940007c9d59b/Koko%20perheen%20Uuden%20Vuoden%20Tapahtuma))
 
 ## Milloin ilotulitteita saa ampua?
 

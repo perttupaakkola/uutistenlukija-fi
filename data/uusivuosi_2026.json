@@ -2227,6 +2227,41 @@
         "reference": "Checked 19.12.2026 against the city fireworks page (og:updated_time 17.12.2026): city fireworks at midnight from Samppalinnanmäki.",
         "review_sha256": "4005bb6be4d5974864aeda7e3a18a8cc5775f6d62d9a299b74c2d91946c8fc49"
       }
+    },
+    {
+      "id": "uv26-luumaki-taavetti",
+      "town": "Luumäki",
+      "locative": "Luumäellä",
+      "venue": "Taavetin linnoitus",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Uudenvuoden tapahtuma",
+          "start": "2026-12-31T18:00+02:00",
+          "end": "2026-12-31T20:00+02:00"
+        },
+        {
+          "label": "Ilotulitus",
+          "start": "2026-12-31T19:45+02:00"
+        }
+      ],
+      "programme": "Tapahtuma klo ${s1}–${e1}, ilotulitus klo ${s2}",
+      "detail": "– kunnan maksuton koko perheen uudenvuoden tapahtuma Taavetin linnoituksella (Linnalantie 33) klo ${s1}–${e1}: makkaraa, glögiä ja mehua myynnissä, uudenvuoden tervehdys klo 19.30 ja ilotulitus klo ${s2_full}. Järjestäjä suosittelee lapsille ja ääniherkille kuulosuojaimia ja kaikille suojalaseja.",
+      "issuer": "Luumäen kunta",
+      "sources": [
+        {
+          "url": "https://tapahtumat.ekarjala.fi/fi-FI/page/6b25356a1869940007c9d59b/Koko%20perheen%20Uuden%20Vuoden%20Tapahtuma",
+          "credit": "Luumäen kunta, Etelä-Karjalan tapahtumakalenteri"
+        }
+      ],
+      "checked_at": "2026-12-19T16:54+02:00",
+      "revised_at": "2026-12-19T16:54+02:00",
+      "expires_at": "2027-01-01T00:00+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 19.12.2026 against the Luumäen kunta event in tapahtumat.ekarjala.fi (Taavetin linnoitus 31.12.2026 klo 18-20, ilotulitus 19.45).",
+        "review_sha256": "e389197340d745d4d0e0175fdb9e00b6c32aebbaa0d5df952625df9551171cc3"
+      }
     }
   ]
 }
