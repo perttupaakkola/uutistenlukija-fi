@@ -13,6 +13,7 @@ _EXCLUDED_SUMMARY_SECTIONS = frozenset({
     'Mitä tästä ei voi päätellä?',
     'Siirry maakuntaan',
     'Sisällys ja ladattava aineisto',
+    'Hae oma kunta',
 })
 
 _GUIDE_CALENDARS = {

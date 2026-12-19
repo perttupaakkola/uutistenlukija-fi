@@ -3,7 +3,7 @@ from dataclasses import dataclass
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
-from . import continuations, holiday_reference, junavahti, kunnallisvero, utility_guides
+from . import continuations, hiihtoloma, holiday_reference, junavahti, kunnallisvero, utility_guides
 
 HELSINKI = ZoneInfo("Europe/Helsinki")
 
@@ -61,11 +61,8 @@ WINDOWS = {
         "holidays", "Arkipyhät 2027", "Pyhäpäivät ja pitkät viikonloput.",
         "2026-12-01", "2028-01-01", 100),
     "/oppaat/koulujen-loma-ajat-2026-2027/": Window(
-        "school-break", "Hiihtoloma 2027", "Koulujen lomaviikot kaupungeittain.",
-        "2027-01-01", "2027-03-13", 110,
-        places=("Helsinki", "Espoo", "Vantaa", "Turku", "Pori", "Tampere", "Jyväskylä", "Lahti",
-                "Hämeenlinna", "Lappeenranta", "Kouvola", "Kotka", "Mikkeli", "Vaasa", "Seinäjoki",
-                "Kokkola", "Oulu", "Kuopio", "Joensuu", "Kajaani", "Rovaniemi")),
+        "school-break", "Hiihtoloma 2027", "Koulujen lomaviikot 70 kunnassa ja ladattava taulukko.",
+        "2027-01-01", "2027-03-13", 110),
     "/oppaat/laskettelukausi-2026-2027/": Window(
         "ski-season", "Laskettelukausi ja lumitilanne 2026–2027",
         "Rinteet, lumitilanne, ajokeli ja hiihtolomaviikot.",
@@ -136,6 +133,8 @@ def _guide_entry(guide, local, events):
         current = bool(places)
     if window and window.topic == "municipal-tax":
         places = {row["kunta"] for row in kunnallisvero.load_data()}
+    if window and window.topic == "school-break":
+        places = set(hiihtoloma.places())
     if window:
         places.update(window.places)
     return Service(path, window.name if window else guide["title"],

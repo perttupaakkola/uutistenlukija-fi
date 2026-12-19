@@ -97,6 +97,7 @@ class AICitationExportsTests(unittest.TestCase):
         # CSV download links appear on CSV-bearing guides
         self.assertIn('[CSV](https://uutistenlukija.fi/oppaat/kunnallisvero-2027/kunnallisvero-2027.csv)', active_block)
         self.assertIn('[CSV](https://uutistenlukija.fi/oppaat/verokortti-2027/verokortti-2027.csv)', active_block)
+        self.assertIn('[CSV](https://uutistenlukija.fi/oppaat/koulujen-loma-ajat-2026-2027/hiihtoloma-2027.csv)', text)
 
         # Expired autumn guides live under Muut oppaat, behind current Dec guides
         for expired_path in (
@@ -228,6 +229,10 @@ class AICitationExportsTests(unittest.TestCase):
         kela_md = (self.rendered_dir / 'oppaat/kelan-maksupaivat-2026-2027/index.md').read_text(encoding='utf-8')
         self.assertIn('https://uutistenlukija.fi/kalenteri/kelan-maksupaivat-2027.ics', kela_md)
 
+        hiihto_md = (self.rendered_dir / 'oppaat/koulujen-loma-ajat-2026-2027/index.md').read_text(encoding='utf-8')
+        self.assertIn('| Lomaviikko | Ajankohta | Kunnat | Asukkaat ja osuus |', hiihto_md)
+        self.assertIn('https://uutistenlukija.fi/oppaat/koulujen-loma-ajat-2026-2027/hiihtoloma-2027.csv', hiihto_md)
+
         # /syysloma-2026/ is outside GUIDE_PATHS and must not emit a broken markdown alternate link
         holiday_html = (self.rendered_dir / 'syysloma-2026/index.html').read_text(encoding='utf-8')
         self.assertNotIn('type="text/markdown"', holiday_html)
@@ -248,6 +253,7 @@ class AICitationExportsTests(unittest.TestCase):
         expected_with_faq = (
             '/oppaat/verokortti-2027/',
             '/oppaat/elakkeet-2027/',
+            '/oppaat/koulujen-loma-ajat-2026-2027/',
             '/oppaat/kelan-maksupaivat-2026-2027/',
             '/oppaat/pyhapaivat-2027/',
             '/oppaat/talvirenkaat-2026/',
