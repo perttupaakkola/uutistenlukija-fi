@@ -1,7 +1,7 @@
 # Joulu 2026: jouluaatto to 24.12. – välipäivät, arkipyhät ja uusivuosi pe 1.1.2027
 
 - Kanoninen sivu: https://uutistenlukija.fi/oppaat/joulu-2026/
-- Päivitetty: 2026-12-18
+- Päivitetty: 2026-12-19
 - Ensisijainen lähde: [Helsingin yliopiston almanakkatoimisto: almanakka, pyhä- ja liputuspäivät](https://almanakka.helsinki.fi/)
 
 Joulu 2026 osuu torstaista lauantaihin: jouluaatto on torstaina 24.12., joulupäivä perjantaina 25.12. ja tapaninpäivä lauantaina 26.12.2026 (viikko 52). Välipäivät ovat ma 28.–to 31.12., uudenvuodenpäivä on perjantaina 1.1.2027 ja loppiainen keskiviikkona 6.1.2027. Jos työskentelet maanantaista perjantaihin ja jouluaatto sekä pyhät ovat vapaita, neljä vapaata välipäivää riittää yhtenäiseen lomaan jouluaatosta sunnuntaihin 3.1.2027.
@@ -4370,6 +4370,33 @@ Kaikki päivät ja vuoden 2027 maksut ovat [Kelan maksupäivät -oppaassa](https
 ## Jouluaaton perinteet ja täysikuu
 
 Joulurauha julistetaan Turussa jouluaattona kello 12, ja julistusta voi seurata televisiosta ja radiosta. Jouluaattona 2026 taivaalla on myös täysikuu: tarkka hetki on torstaina 24.12. kello 3.28, joten selkeällä säällä jouluaaton ja joulupäivän illat ovat tavallista valoisampia. Joulun aikaan päivä on lyhimmillään; Pohjois-Lapissa aurinko ei nouse lainkaan kaamoksen aikana.
+
+## Joulurauhan julistukset 2026 kaupungeittain
+
+Turun julistus klo 12 on valtakunnallinen, mutta moni kaupunki julistaa jouluaattona torstaina 24.12.2026 myös oman joulurauhansa. Ajat on tarkistettu kaupunkien, seurakuntien ja järjestäjien omilta sivuilta 19.12.2026; tarkista tilaisuus järjestäjän sivulta ennen lähtöä.
+
+### Jouluaattona to 24.12.2026
+
+- **Turku**: klo 12 Vanhalla Suurtorilla Brinkkalan talon parvekkeelta suomeksi ja ruotsiksi; julistuksen lukee kaupungin protokollapäällikkö Mika Akkanen. Yle TV1 lähettää julistuksen suorana klo 11.55 alkaen. Brinkkalan parvekkeelta on luettu julistus 140 vuotta. ([Turun tapahtumakalenteri](https://kalenteri.turku.fi/fi-FI/page/6ad9e5b4c25b1f0487f2139a))
+- **Rauma**: klo 11.50 raatihuoneen edustalla Kauppatorilla; Rauman 1600-luvun lopulta peräisin olevaa julistusta on tiettävästi Suomen vanhin. ([Rauman kaupunki / Visit Rauma, joulun ohjelma 2026](https://www.visitrauma.fi/wp-content/uploads/sites/2/2026/11/pitsikaupungin-joulu-2026.pdf))
+- **Pori**: Raatihuoneen edustalla (Hallituskatu); PTS Puhallinorkesteri soittaa joululauluja klo 11.45 alkaen, kellon lyötyä 12 kaupunginjohtaja Lauri Inna lukee julistuksen, lopuksi Maamme-laulu ja Porilaisten marssi. Tilaisuus vaikuttaa hetkellisesti liikenteeseen. ([Porin kaupunki 18.12.2026](https://www.pori.fi/uutinen/joulurauha-julistetaan-porissa-jouluaattona-raatihuoneella-4/18/12/2026/))
+- **Naantali**: klo 12–12.30 Naantalin museon Humpin portailla (Mannerheiminkatu 21); julistuksen lukee hallintojohtaja Riitta Luotio. ([Visit Naantali](https://visitnaantali.com/tapahtumakalenteri/naantalin-joulu-2026/))
+- **Uusikaupunki**: klo 12–12.20 Uuden kirkon pihamaalla (Rauhankatu 3); musiikista vastaavat VPK:n soittokunta ja mieskuoro Laulu-Veikot, julistuksen lukee kaupunginjohtaja Atso Vainio. ([Visit Uusikaupunki](https://visituusikaupunki.fi/fi/ajankohtaista/joulukuun-tapahtumavinkkeja-15122026-612027))
+- **Hanko**: klo 12–12.15 kaupungintalon parvekkeelta (Raatihuoneentori 5); kaupunginjohtaja Simon Store julistaa joulurauhan. ([Hangon kaupunki](https://hanko.fi/tapahtumat/joulurauhan-julistus/))
+- **Kajaani**: Raatihuoneentorilla: Kajaanin Mieslaulajat klo 11.40, klo 12 Raatihuoneentorin kellojen soitto, jonka jälkeen Kainuun käräjäoikeuden laamanni Jyrki Rinnetmäki julistaa joulurauhan Kajaaniin ja Kainuuseen; yhteinen virsi Jumala ompi linnamme. ([Kajaanin kaupunki 10.12.2026](https://kajaani.fi/tiedotteet/kajaanin-joulurauhan-julistus-ja-uudenvuoden-vastaanotto))
+- **Mikkeli**: **poikkeuksellisesti klo 14** pääkirjaston edessä (Raatihuoneenkatu 6), koska kaupungintaloa remontoidaan; julistaa hallintojohtaja Ari Liikanen, esiintyjinä Rakuunasoittokunta ja Mikkelin Mieslaulajat. Raatihuoneenkatu on suljettu autoilta Maaherrankadun ja Porrassalmenkadun välillä tilaisuuden ajan. ([Mikkelin kaupunki 2.12.2026](https://mikkeli.fi/2026/12/02/joulurauha-julistetaan-jouluaattona-paakirjaston-edessa/))
+- **Kristiinankaupunki**: klo 12–12.30 Ulrika Eleonoran kirkossa (Ulrika Eleonoran tie 2 A); järjestäjä pyytää ottamaan mukaan led-kynttilän ja pukeutumaan lämpimästi. ([Vaasan kaupungin tapahtumakalenteri](https://www.vaasa.fi/tapahtumat/joulurauhan-julistus-24-12-2026-klo-1200-ulrika-eleonora-kirkossa/))
+- **Tampere, Tahmela**: klo 12 Tahmelan huvilalla (Uramonkatu 9), joulurauhan julistus ja joululauluja; järjestäjä Harjun seurakunta. ([Tampereen seurakunnat](https://tampereenseurakunnat.fi/tapahtumahaku/joulurauhan-julistus-ja-joululauluja-tahmelan-huvilalla/))
+- **Hämeenlinna**: jo klo 8.30 kauppakeskus Goodmanissa; järjestäjä Hämeenlinna-Vanajan seurakunta. ([Hämeenlinna-Vanajan seurakunta](https://hameenlinna-vanajanseurakunta.fi/tapahtumahaku/joulurauhan-julistus-goodmannissa-klo-8-30/))
+- **Pelkosenniemi, Pyhätunturi**: klo 12–12.30 Tajukankaalla (Kultakeronkatu 21), noin 400 metrin kävelymatka hotelli Pyhätunturilta eturinteiden läpi. ([Pyhä](https://www.pyha.fi/fi/joulurauhan-julistus))
+
+### Ennen aattoa
+
+- **Forssa**: su 20.12. klo 16–16.45 Ronttismäen tehtaalaismuseon pihapiirissä (II linja 5–7); kirkkoherra Sanna Kuisma ja kanttori Outi Aro-Heinilä, joululauluja, glögiä ja pipareita, oma lyhty mukaan. Maksuton. ([Visit Häme / Kalliomäen omakotiyhdistys ja Forssan seurakunta](https://visithame.fi/event/6b0585ab230f4c00071fd41c/))
+- **Lappeenranta, Kauskila**: ma 21.12. klo 18 joulurauhan julistus ja Kauneimmat joululaulut. ([Lappeenrannan seurakuntien joulusivu](https://lappeenrannanseurakunnat.fi/joulu))
+- **Mikkeli, Suomenniemi**: ke 23.12. klo 18 Houtun kylätalolla (Houtunsaarentie 180); järjestäjä Suomenniemen alueseurakunta. ([Mikkelin tuomiokirkkoseurakunta](https://mikkelintuomiokirkkoseurakunta.fi/tapahtumahaku/joulurauhan-julistus-houtun-kylatalo/))
+
+Porvoon, Tornion ja Raaseporin perinteisistä aattojulistuksista ei löytynyt vielä kaupungin omaa vuoden 2026 ilmoitusta 19.12.2026.
 
 ## Joulu 2027 ja tulevat vuodet
 
