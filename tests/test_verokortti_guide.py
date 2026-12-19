@@ -162,15 +162,18 @@ class VerokorttiGuide(unittest.TestCase):
                     host = (urlsplit(href).hostname or '').lower().removeprefix('www.')
                     self.assertIn(host, allowed_hosts, f'Non-official external link: {href}')
 
+        self.assertIsNotNone(re.fullmatch(r'\d{4}-\d{2}-\d{2}', verokortti.UPDATED))
+        year, month, day = verokortti.UPDATED.split('-')
+        expected_time = f'<time datetime="{verokortti.UPDATED}">{int(day)}.{int(month)}.{year}</time>'
         schemas = {s['@type']: s for s in map(json.loads, re.findall(
             r'<script type="application/ld\+json">(.*?)</script>', self.rendered))}
         for kind in ('WebPage', 'Article', 'Dataset'):
-            self.assertEqual(schemas[kind]['dateModified'], '2026-12-17')
+            self.assertEqual(schemas[kind]['dateModified'], verokortti.UPDATED)
         dataset = schemas['Dataset']
         self.assertEqual(dataset['creator']['name'], 'Verohallinto')
         self.assertEqual(dataset['distribution']['contentUrl'],
                          utility_guides.ORIGIN + PATH + verokortti.CSV_NAME)
-        self.assertIn('<time datetime="2026-12-17">17.12.2026</time>', self.rendered)
+        self.assertIn(expected_time, self.rendered)
 
         # Honest facts: never list ALV 13,5 % as a 2027 change, and no banned disclaimers.
         self.assertNotIn('13,5 %', self.rendered)

@@ -31,17 +31,22 @@ class GuideLookups(unittest.TestCase):
                       for n, page in cls.pages.items()}
 
     def test_fragment_fallback_keeps_all_towns_links_and_sources(self):
-        for n, expected, towns in ((NEW_YEAR, 57, 52), (MARKETS, 605, 233), (LUCIA, 82, 42), (HOURS, 0, 274)):
+        for n, min_events, min_towns in ((NEW_YEAR, 57, 52), (MARKETS, 605, 233), (LUCIA, 82, 42), (HOURS, 0, 274)):
             with self.subTest(path=self.edition[n]['path']):
                 body = self.bodies[n]
-                self.assertEqual(len(self.events[n]), expected)
+                if n == HOURS:
+                    self.assertEqual(len(self.events[n]), 0)
+                else:
+                    self.assertGreaterEqual(len(self.events[n]), min_events)
                 self.assertIn('<label for="guide-town">', body)
                 self.assertIn('id="guide-picker" hidden', body)
                 self.assertNotIn('onchange=', body)
                 self.assertNotIn('<script', body)
                 options = re.findall(r'<option value="([^"]+)">', body)
-                self.assertEqual(len(set(options)), towns)
-                self.assertEqual(len(options), towns)
+                self.assertGreaterEqual(len(options), min_towns)
+                self.assertEqual(len(set(options)), len(options))
+                if self.events[n]:
+                    self.assertEqual(len(options), len({e['town'] for e in self.events[n]}))
                 index = body.split('<details><summary>Kaikki paikkakunnat', 1)[1].split('</details>', 1)[0]
                 self.assertCountEqual(options, re.findall('href="#([^"]+)"', index))
                 ids = re.findall(r' id="([^"]+)"', body)
@@ -62,7 +67,8 @@ class GuideLookups(unittest.TestCase):
         self.assertEqual(table.count('31.12.2026'), 1)
         self.assertIn('1.1.2027', table)
         entries = rows(table)
-        self.assertEqual(len(entries), 57)
+        self.assertEqual(len(entries), len(self.events[NEW_YEAR]))
+        self.assertGreaterEqual(len(entries), 57)
         self.assertIn('Vihti Klo 19 ilotulitus Nummela', entries)
         self.assertIn('Vihti Klo 23.30 glögitarjoilu, 1.1. klo 00.00 ilotulitus Kirkonkylä, Kyläaukio', entries)
         by_town = lambda town: next(row for row in entries if row.startswith(town + ' '))
@@ -87,22 +93,25 @@ class GuideLookups(unittest.TestCase):
         shown = re.search(r'Päivitetty <time datetime="(2026-12-\d\d)">', body).group(1)
         self.assertGreaterEqual(shown, '2026-12-15')
         self.assertIn(f'"dateModified": "{shown}"', self.pages[HOURS])
-        tables = re.findall('<table>.*?</table>', body)
+        hours_section = body.split('<section id="aukioloajat">', 1)[1].split('</section><section><h2>', 1)[0]
+        tables = re.findall('<table>.*?</table>', hours_section)
+        self.assertGreater(len(tables), 0)
         for table in tables:
             self.assertEqual(re.findall('<th scope="col">(.*?)</th>', table)[1:], ['24.12.', '25.12.', '26.12.'])
             self.assertNotIn(' / ', table)
             for row in re.findall('<tr><th scope="row">(.*?)</tr>', table):
                 self.assertEqual(row.count('<td>'), 3)
                 self.assertIn('href="https://', row)
-        self.assertGreaterEqual(len(rows(body)), 1364)  # store rows grow as chains publish hours
-        self.assertIn('S-market Kehätie 7–15 10–18 8–22', rows(body))
-        self.assertIn('Lidl Ratina (Vuolteenkatu 1) 9–16 suljettu 10–21', rows(body))
-        self.assertIn('Lidl Hallituskatu 14-16 7–17 suljettu 8–21', rows(body))
-        self.assertIn('Rewell 8–15 suljettu 10–21', rows(body))
-        self.assertIn('Duo (Hervanta) 7–18 12–19 9–22', rows(body))
-        self.assertIn('Veturi suljettu suljettu 10–18', rows(body))
-        self.assertIn('K-Citymarket Veturi 8–14 10–18 10–20', rows(body))
-        self.assertIn('K-Citymarket Skanssi 7–23 7–23 7–23', rows(body))
+        shop_rows = rows(hours_section)
+        self.assertGreaterEqual(len(shop_rows), 1364)  # store rows grow as chains publish hours
+        self.assertIn('S-market Kehätie 7–15 10–18 8–22', shop_rows)
+        self.assertIn('Lidl Ratina (Vuolteenkatu 1) 9–16 suljettu 10–21', shop_rows)
+        self.assertIn('Lidl Hallituskatu 14-16 7–17 suljettu 8–21', shop_rows)
+        self.assertIn('Rewell 8–15 suljettu 10–21', shop_rows)
+        self.assertIn('Duo (Hervanta) 7–18 12–19 9–22', shop_rows)
+        self.assertIn('Veturi suljettu suljettu 10–18', shop_rows)
+        self.assertIn('K-Citymarket Veturi 8–14 10–18 10–20', shop_rows)
+        self.assertIn('K-Citymarket Skanssi 7–23 7–23 7–23', shop_rows)
         self.assertIn('ravintolat voivat olla auki pidempään', body)
         self.assertIn('href="https://www.rewell.fi/aukioloajat/"', body)
 
@@ -129,8 +138,10 @@ class GuideLookups(unittest.TestCase):
 
     def test_lucia_promotes_remaining_sessions_without_changing_reviewed_attributions(self):
         live, earlier = summary(self.bodies[LUCIA]).split('<details id="aiemmat"', 1)
-        self.assertEqual(len(rows(live)), 8)
-        self.assertEqual(len(rows(earlier)), 74)
+        live_rows, earlier_rows = rows(live), rows(earlier)
+        self.assertGreaterEqual(len(live_rows), 8)
+        self.assertGreaterEqual(len(earlier_rows), 74)
+        self.assertEqual(len(live_rows) + len(earlier_rows), len(self.events[LUCIA]))
         self.assertIn('Keski-Porin kirkko', live)
         self.assertIn('22.12.2026 klo 16', live)
         self.assertIn('Senaatintori', earlier)

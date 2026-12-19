@@ -127,9 +127,35 @@ def _ec_press_fields(raw,url):
   raise ValueError('Missing text or third-party/restricted rights')
  return {'id':'A','title':title,'published_at':published,'text':body}
 
+_TITLE_TRANSLATION=str.maketrans({
+ '\u00ad':'',
+ '\u200b':'',
+ '\ufeff':'',
+ '\u2010':'-',
+ '\u2011':'-',
+ '\u2012':'-',
+ '\u2013':'-',
+ '\u2014':'-',
+ '\u2212':'-',
+ '\u2018':"'",
+ '\u2019':"'",
+ '\u201a':"'",
+ '\u2032':"'",
+ '\u201c':'"',
+ '\u201d':'"',
+ '\u201e':'"',
+})
+
+
+def _normalize_title(value):
+ """Normalize benign typographic/whitespace title variants for comparison only."""
+ if not isinstance(value,str):return ''
+ return ' '.join(value.translate(_TITLE_TRANSLATION).split())
+
+
 def _espoo_fields(raw,url):
  page=Meta();page.feed(raw.decode())
- title=page.one('og:title').removesuffix(' | Espoon kaupunki').strip()
+ title=re.sub(r'\s*\|\s*Espoon kaupunki\s*$','',page.one('og:title')).strip()
  heading=parse(raw,lambda t,a:t=='h1').text()
  match=re.search(rb'<script[^>]+id="__NEXT_DATA__"[^>]*>(.*?)</script>',raw,re.S)
  if not match:raise ValueError('Missing Espoo article data')
@@ -147,7 +173,12 @@ def _espoo_fields(raw,url):
  visit(data)
  if len(found)!=1:raise ValueError('Missing or ambiguous Espoo article identity')
  news=found[0]
- if news.get('title')!=title or heading!=title:raise ValueError('Article title mismatch/ambiguity')
+ norm_title=_normalize_title(title)
+ norm_news=_normalize_title(news.get('title'))
+ norm_heading=_normalize_title(heading)
+ if (not norm_title or norm_news!=norm_title or
+     (norm_heading!=norm_title and not norm_heading.endswith(norm_title))):
+  raise ValueError('Article title mismatch/ambiguity')
  parts=[news.get('lead','')]
  for component in news.get('content',[]):
   if not isinstance(component,dict) or component.get('type')!='TextParagraph':continue
@@ -211,12 +242,131 @@ _REGIONAL_COUNCIL_SWEDISH={
 }
 
 
+_OFFICIAL_AGENCY_ACRONYMS=frozenset({
+ 'rise','thl','kela','fpa','traficom','tukes','gtk','luke','syke',
+ 'kkv','oph','migri','mml','dvv','ttl','fiva','fimea','stuk','lvv',
+ 'stm','tem','vm','om','okm','mmm','ym','um','sm','plm','vnk','lvm',
+})
+
+_BILINGUAL_STATE_AGENCIES={
+ 'rikosseuraamuslaitos':'brottspåföljdsmyndigheten',
+ 'poliisihallitus':'polisstyrelsen',
+ 'verohallinto':'skatteförvaltningen',
+ 'kansaneläkelaitos':'folkpensionsanstalten',
+ 'kela':'fpa',
+ 'tilastokeskus':'statistikcentralen',
+ 'ilmatieteen laitos':'meteorologiska institutet',
+ 'ruokavirasto':'livsmedelsverket',
+ 'liikenne- ja viestintävirasto':'transport- och kommunikationsverket',
+ 'tulli':'tullen',
+ 'valtiokonttori':'statskontoret',
+ 'luonnonvarakeskus':'naturresursinstitutet',
+ 'suomen ympäristökeskus':'finlands miljöcentral',
+ 'ympäristökeskus':'finlands miljöcentral',
+ 'turvallisuus- ja kemikaalivirasto':'säkerhets- och kemikalieverket',
+ 'tukes':'säkerhets- och kemikalieverket',
+ 'kilpailu- ja kuluttajavirasto':'konkurrens- och konsumentverket',
+ 'opetushallitus':'utbildningsstyrelsen',
+ 'maahanmuuttovirasto':'migrationsverket',
+ 'maanmittauslaitos':'lantmäteriverket',
+ 'digi- ja väestötietovirasto':'myndigheten för digitalisering och befolkningsdata',
+ 'terveyden ja hyvinvoinnin laitos':'institutet för hälsa och välfärd',
+ 'lupa- ja valvontavirasto':'tillstånds- och tillsynsverket',
+ 'väylävirasto':'trafikledsverket',
+ 'finanssivalvonta':'finansinspektionen',
+ 'geologian tutkimuskeskus':'geologiska forskningscentralen',
+ 'työterveyslaitos':'arbetshälsoinstitutet',
+ 'säteilyturvakeskus':'strålsäkerhetscentralen',
+ 'energiavirasto':'energimyndigheten',
+ 'hätäkeskuslaitos':'nödcentralsverket',
+ 'rajavartiolaitos':'gränsbevakningsväsendet',
+ 'puolustusvoimat':'försvarsmakten',
+ 'ulosottolaitos':'utsökningsverket',
+ 'syyttäjälaitos':'åklagarmyndigheten',
+ 'tuomioistuinvirasto':'domstolsverket',
+ 'eduskunta':'riksdagen',
+ 'valtioneuvoston kanslia':'statsrådets kansli',
+ 'ulkoministeriö':'utrikesministeriet',
+ 'oikeusministeriö':'justitieministeriet',
+ 'sisäministeriö':'inrikesministeriet',
+ 'puolustusministeriö':'försvarsministeriet',
+ 'valtiovarainministeriö':'finansministeriet',
+ 'opetus- ja kulttuuriministeriö':'undervisnings- och kulturministeriet',
+ 'maa- ja metsätalousministeriö':'jord- och skogsbruksministeriet',
+ 'liikenne- ja viestintäministeriö':'kommunikationsministeriet',
+ 'työ- ja elinkeinoministeriö':'arbets- och näringsministeriet',
+ 'sosiaali- ja terveysministeriö':'social- och hälsovårdsministeriet',
+ 'ympäristöministeriö':'miljöministeriet',
+}
+
+_ELINVOIMAKESKUS_SWEDISH={
+ 'elinvoimakeskukset':'livskraftscentralerna',
+ 'etelä-suomen elinvoimakeskus':'södra finlands livskraftscentral',
+ 'lounais-suomen elinvoimakeskus':'sydvästra finlands livskraftscentral',
+ 'sisä-suomen elinvoimakeskus':'inre finlands livskraftscentral',
+ 'kaakkois-suomen elinvoimakeskus':'sydöstra finlands livskraftscentral',
+ 'itä-suomen elinvoimakeskus':'östra finlands livskraftscentral',
+ 'länsi-suomen elinvoimakeskus':'västra finlands livskraftscentral',
+ 'pohjois-suomen elinvoimakeskus':'norra finlands livskraftscentral',
+ 'lapin elinvoimakeskus':'lapplands livskraftscentral',
+ 'keski-suomen elinvoimakeskus':'mellersta finlands livskraftscentral',
+ 'pirkanmaan elinvoimakeskus':'birkalands livskraftscentral',
+ 'uudenmaan elinvoimakeskus':'nylands livskraftscentral',
+ 'varsinais-suomen elinvoimakeskus':'egentliga finlands livskraftscentral',
+ 'pohjois-pohjanmaan elinvoimakeskus':'norra österbottens livskraftscentral',
+ 'pohjois-savon elinvoimakeskus':'norra savolax livskraftscentral',
+ 'etelä-savon elinvoimakeskus':'södra savolax livskraftscentral',
+ 'pohjois-karjalan elinvoimakeskus':'norra karelens livskraftscentral',
+ 'etelä-pohjanmaan elinvoimakeskus':'södra österbottens livskraftscentral',
+ 'pohjanmaan elinvoimakeskus':'österbottens livskraftscentral',
+ 'kainuun elinvoimakeskus':'kajanalands livskraftscentral',
+ 'satakunnan elinvoimakeskus':'satakunta livskraftscentral',
+ 'hämeen elinvoimakeskus':'tavastlands livskraftscentral',
+ 'kanta-hämeen elinvoimakeskus':'egentliga tavastlands livskraftscentral',
+ 'päijät-hämeen elinvoimakeskus':'päijänne-tavastlands livskraftscentral',
+ 'etelä-karjalan elinvoimakeskus':'södra karelens livskraftscentral',
+ 'kymenlaakson elinvoimakeskus':'kymmenedalens livskraftscentral',
+ 'keski-pohjanmaan elinvoimakeskus':'mellersta österbottens livskraftscentral',
+}
+_ELINVOIMAKESKUS_SWEDISH_VALUES=frozenset(_ELINVOIMAKESKUS_SWEDISH.values())
+
+
 def _bilingual_regional_council(folded,councils):
  parts=[part.strip() for part in re.split(r'\s+[–—-]\s+|\s*/\s*',folded) if part.strip()]
  if len(parts)!=2:return False
  first,second=parts
  return ((first in councils and _REGIONAL_COUNCIL_SWEDISH.get(first)==second) or
          (second in councils and _REGIONAL_COUNCIL_SWEDISH.get(second)==first))
+
+
+def _strip_official_acronym(part):
+ match=re.fullmatch(r'(.+?)\s*\(([^()]+)\)',part)
+ if match and match.group(2).strip() in _OFFICIAL_AGENCY_ACRONYMS:
+  return match.group(1).strip()
+ head,sep,tail=part.rpartition(' ')
+ if sep and tail in _OFFICIAL_AGENCY_ACRONYMS:
+  return head.strip()
+ return part
+
+
+def _verified_state_agency(folded):
+ if _strip_official_acronym(folded) in _BILINGUAL_STATE_AGENCIES:
+  return True
+ parts=[part.strip() for part in re.split(r'\s+[–—-]\s+|\s*/\s*',folded) if part.strip()]
+ if len(parts)!=2:return False
+ first,second=_strip_official_acronym(parts[0]),_strip_official_acronym(parts[1])
+ return (_BILINGUAL_STATE_AGENCIES.get(first)==second or
+         _BILINGUAL_STATE_AGENCIES.get(second)==first)
+
+
+def _is_elinvoimakeskus(folded):
+ if folded in _ELINVOIMAKESKUS_SWEDISH or folded in _ELINVOIMAKESKUS_SWEDISH_VALUES:
+  return True
+ parts=[part.strip() for part in re.split(r'\s+[–—-]\s+|\s*/\s*',folded) if part.strip()]
+ if len(parts)!=2:return False
+ first,second=parts
+ return (_ELINVOIMAKESKUS_SWEDISH.get(first)==second or
+         _ELINVOIMAKESKUS_SWEDISH.get(second)==first)
 
 
 def press_wire_publisher_allowed(name,spec=None):
@@ -237,6 +387,8 @@ def press_wire_publisher_allowed(name,spec=None):
  if re.search(r'\b(?:ry|rf)\b|yhdistys|järjestö|liitto|säätiö',folded):
   return False,'association or foundation'
  if folded in explicit:return True,'explicit public-body allowlist'
+ if _is_elinvoimakeskus(folded):return True,'regional state agency'
+ if _verified_state_agency(folded):return True,'state authority or agency name'
  # A trailing translated abbreviation does not change the Finnish institutional name.
  base=re.sub(r'\s*\([^)]{2,12}\)\s*$','',folded)
  if re.search(r'(?:virasto|laitos|keskus|valvonta)$',base):

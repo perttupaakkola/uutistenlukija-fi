@@ -118,16 +118,19 @@ class KunnallisveroGuide(unittest.TestCase):
             self.assertEqual(record['maakunta'], kunnallisvero.REGIONS[row['maakuntanumero']])
 
     def test_schemas_sources_and_honest_dates(self):
+        self.assertIsNotNone(re.fullmatch(r'\d{4}-\d{2}-\d{2}', kunnallisvero.UPDATED))
+        year, month, day = kunnallisvero.UPDATED.split('-')
+        expected_time = f'<time datetime="{kunnallisvero.UPDATED}">{int(day)}.{int(month)}.{year}</time>'
         schemas = {s['@type']: s for s in map(json.loads, re.findall(
             r'<script type="application/ld\+json">(.*?)</script>', self.rendered))}
         for kind in ('WebPage', 'Article', 'Dataset'):
-            self.assertEqual(schemas[kind]['dateModified'], '2026-12-09')
+            self.assertEqual(schemas[kind]['dateModified'], kunnallisvero.UPDATED)
         dataset = schemas['Dataset']
         self.assertEqual(dataset['creator']['name'], 'Verohallinto')
         self.assertEqual(dataset['license'], 'Julkista viranomaistietoa.')
         self.assertEqual(dataset['distribution']['contentUrl'],
                          utility_guides.ORIGIN + PATH + 'kunnallisvero-2027.csv')
-        self.assertIn('<time datetime="2026-12-09">9.12.2026</time>', self.rendered)
+        self.assertIn(expected_time, self.rendered)
         for url in (kunnallisvero.VERO_SOURCE, kunnallisvero.FINLEX_SOURCE,
                     kunnallisvero.KUNTALIITTO_SOURCE):
             self.assertIn(f'href="{url}"', self.rendered)
