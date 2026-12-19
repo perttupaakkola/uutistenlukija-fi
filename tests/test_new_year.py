@@ -354,3 +354,12 @@ class NewYear(unittest.TestCase):
                 row['checked_at' if kind == 'unchecked' else 'revised_at'] = None
             with self.subTest(kind=kind), self.assertRaises(ValueError):
                 self.build()
+
+    def test_later_note_is_hidden_before_its_revision(self):
+        self.data['notes'].insert(0, {'heading': 'Myöhempi huomio', 'text': 'Uusi tieto.',
+                                      'revised_at': '2099-01-01T00:00:00+02:00'})
+        headings = [h for h, _ in self.build()['sections']]
+        self.assertNotIn('Myöhempi huomio', headings)
+        self.data['notes'][0]['revised_at'] = '2026-12-01T00:00:00+02:00'
+        headings = [h for h, _ in self.build()['sections']]
+        self.assertIn('Myöhempi huomio', headings)

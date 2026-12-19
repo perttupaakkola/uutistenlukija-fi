@@ -312,6 +312,26 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 
 - **Loviisa, Bastioni Ungern**: to 31.12.2026 – kaupungin maksuton Loistava Loviisa -valotapahtuma klo 17.45–20.15 Bastioni Ungernin linnoituksella (Ungernintie 1): valosuunnittelija Aleksi Hakalan ja tanssitaiteilija Johanna Mannisen valo- ja tanssiesitys tasa- ja puolitunnein, heijastinreitti ja ohjelmaa lapsille. Ilotulitusta ei ole ilmoitettu. ([Loviisan tapahtumakalenteri](https://tapahtumat.loviisa.fi/fi-FI/page/6afd7016ea3e50133182b01f), [Loviisan kaupunki 16.11.2026](https://www.loviisa.fi/ajankohtaista/koe-loviisan-lumoava-joulukausi))
 
+## Milloin ilotulitteita saa ampua?
+
+Kuluttajille myytäviä ilotulitteita saa käyttää ilman ilmoitusta torstaina 31.12.2026 klo 18.00 – perjantaina 1.1.2027 klo 02.00. Muuna aikana käyttöön tarvitaan pelastuslaitoksen lupa. Ilotulitus on kielletty kovalla tuulella ja maastopalovaroituksen aikana, ja ilotulitteet on kielletty alle 18-vuotiailta ja päihtyneiltä, myös tähtisädetikut. [Pelastustoimi: Ilotulitus](https://pelastustoimi.fi/koti-ja-arki/tulen-kasittely/ilotulitus).
+
+## Kieltoalue Helsingissä
+
+Helsingin ydinkeskustassa ilotulitteiden käyttö on kielletty uudenvuodenyönä klo 18–02. Alue kattaa muun muassa Rautatientorin, Asema-aukion, Kansalaistorin, Musiikkitalon ja eduskuntatalon edustan, Narinkkatorin, Esplanadin puiston, Kauppatorin ja Senaatintorin. Pelastuslaitoksen päätös on voimassa toistaiseksi. [Helsingin pelastuslaitos: päätös ilotulitteiden käytön kiellosta](https://paatokset.hel.fi/fi/asia/hel-2025-019382).
+
+## Kieltoalue Lappeenrannassa
+
+Etelä-Karjalan pelastuslaitos kielsi 20.11.2026 kaikkien ilotulitteiden käytön päätöksen liitekartassa rajatulla Lappeenrannan alueella 31.12.2026 klo 18.00 – 1.1.2027 klo 02.00. Alueen sisällä saa käyttää vain tähtisädetikkuja, eikä ilotulitteita saa suunnata aluetta kohti. [Etelä-Karjalan pelastuslaitos: päätös ja kartta](https://lappeenranta.fi/MFiles/MFFiles/Open?fileId=173824&objectId=126269&objectTypeId=0).
+
+## Kieltoalueet Kuopiossa ja Varkaudessa
+
+Pohjois-Savon pelastuslaitos on kieltänyt ilotulitteiden yksityisen käytön Kuopion ydinkeskustassa (Puistokadun, Asemakadun, Satamakadun ja Kirkkokadun rajaama alue), Petosen keskustassa, Nilsiän Tahkolla sekä Varkauden Päiviönsaaressa. Päätös on tehty 4.11.2026. [Pohjois-Savon pelastuslaitos: Ilotulitteet](https://pelastustoimi.fi/pohjois-savo/lomakkeet-ja-ohjeet/ilotulitus).
+
+## Muut kaupungit
+
+Muiden pelastuslaitosten vuoden 2026 kieltoalueita (esimerkiksi Tampereen, Turun, Jyväskylän ja Joensuun keskustat, joissa käyttö oli kielletty viime vuonna) ei ollut vielä julkaistu 19.12.2026. Tarkista oman alueesi rajoitukset pelastuslaitokselta ennen aattoa.
+
 ## Paikalliset rajoitukset
 
 Tarkista oman alueesi ajantasaiset rajoitukset pelastuslaitokselta. [Poliisi: Juhli uutta vuotta turvallisesti](https://poliisi.fi/-/juhli-uutta-vuotta-turvallisesti-ilotulitteita-vain-taysi-ikaisen-kayttoon).

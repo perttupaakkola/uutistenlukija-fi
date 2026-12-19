@@ -223,6 +223,10 @@ def guide(path, origin, anchor, now):
 
     sections = []
     for note in data['notes']:
+        # A note added later (with revised_at) is left out of renders for an earlier clock,
+        # so archived/fixed-clock renders stay reproducible.
+        if note.get('revised_at') and timestamp(note['revised_at']) > now:
+            continue
         body = html.escape(_copy(note['text']))
         if 'source' in note:
             body += ' ' + _link(note['source'], primary=True) + '.'
