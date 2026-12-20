@@ -1,7 +1,7 @@
 # Uudenvuoden ilotulitukset 2026 kaupungeittain: ajat ja paikat to 31.12.
 
 - Kanoninen sivu: https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/
-- Päivitetty: 2026-12-19
+- Päivitetty: 2026-12-20
 - Ensisijainen lähde: [Kaupunkien ja järjestäjien ilmoitukset; lähde jokaisen kohdan lopussa](https://tapahtumat.hel.fi/fi/tapahtumat/helsinki:agqnqjjfku)
 
 Tampereen ilotulitus on Ratinan suvannossa klo 22. Raisiossa nähdään tulishow ja Joensuussa valotaidetta. Taulukosta näet myös, missä ohjelma tai paikka on vielä avoinna. Tarkista mahdolliset muutokset järjestäjän sivulta.
@@ -52,6 +52,7 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 | Maarianhamina | 1.1. klo 00.00 musiikki-ilotulitus | Miramarpuisto |
 | Mikkeli | 1.1. klo 00.00 ilotulitus (kaupungin päätös) | Kaihun silta |
 | Naantali | 1.1. klo 00.00 ilotulitus | Kylpylän edusta |
+| Nurmes | Ilotulitus klo 19 | Nurmeksen kauppatori |
 | Nurmijärvi | Noin klo 21 ilotulitus | Krannila |
 | Oripää | Klo 18.00–18.15 ilotulitus | Mahdollisuuksien aukio |
 | Oulu | Klo 19–20 lasten juhla, 19.50 tuli- ja pyroshow | Rotuaari |
@@ -316,6 +317,10 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 ### Uudenvuoden ilotulitus Luumäellä 2026
 
 - **Luumäki, Taavetin linnoitus**: to 31.12.2026 – kunnan maksuton koko perheen uudenvuoden tapahtuma Taavetin linnoituksella (Linnalantie 33) klo 18–20: makkaraa, glögiä ja mehua myynnissä, uudenvuoden tervehdys klo 19.30 ja ilotulitus klo 19.45. Järjestäjä suosittelee lapsille ja ääniherkille kuulosuojaimia ja kaikille suojalaseja. ([Luumäen kunta, Etelä-Karjalan tapahtumakalenteri](https://tapahtumat.ekarjala.fi/fi-FI/page/6b25356a1869940007c9d59b/Koko%20perheen%20Uuden%20Vuoden%20Tapahtuma))
+
+### Uudenvuoden ilotulitus Nurmeksessa 2026
+
+- **Nurmes, Nurmeksen kauppatori**: to 31.12.2026 – kaupungin järjestämä maksuton ilotulitus uudenvuodenaattona klo 19.00; parhaiten sen näkee kauppatorilta (Torikatu). Alkuillan aika sopii myös lapsiperheille. ([Nurmeksen kaupunki, Pohjois-Karjalan tapahtumakalenteri](https://tapahtumat.pohjois-karjala.fi/fi-FI/page/6b2245f649296f00074cae97/Ilotulitus))
 
 ## Milloin ilotulitteita saa ampua?
 

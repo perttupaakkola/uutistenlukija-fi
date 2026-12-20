@@ -2262,6 +2262,36 @@
         "reference": "Checked 19.12.2026 against the Luumäen kunta event in tapahtumat.ekarjala.fi (Taavetin linnoitus 31.12.2026 klo 18-20, ilotulitus 19.45).",
         "review_sha256": "e389197340d745d4d0e0175fdb9e00b6c32aebbaa0d5df952625df9551171cc3"
       }
+    },
+    {
+      "id": "uv26-nurmes-tori",
+      "town": "Nurmes",
+      "locative": "Nurmeksessa",
+      "venue": "Nurmeksen kauppatori",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Ilotulitus",
+          "start": "2026-12-31T19:00+02:00"
+        }
+      ],
+      "programme": "Ilotulitus klo ${s1}",
+      "detail": "– kaupungin järjestämä maksuton ilotulitus uudenvuodenaattona klo ${s1_full}; parhaiten sen näkee kauppatorilta (Torikatu). Alkuillan aika sopii myös lapsiperheille.",
+      "issuer": "Nurmeksen kaupunki",
+      "sources": [
+        {
+          "url": "https://tapahtumat.pohjois-karjala.fi/fi-FI/page/6b2245f649296f00074cae97/Ilotulitus",
+          "credit": "Nurmeksen kaupunki, Pohjois-Karjalan tapahtumakalenteri"
+        }
+      ],
+      "checked_at": "2026-12-20T08:47+02:00",
+      "revised_at": "2026-12-20T08:47+02:00",
+      "expires_at": "2027-01-01T00:00+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 20.12.2026 against the Nurmeksen kaupunki event in tapahtumat.pohjois-karjala.fi (ilotulitus 31.12.2026 klo 19, Nurmeksen kauppatori).",
+        "review_sha256": "16bdb444e02742552070312c8b8fdade52b589b384bc43de49c77abab4f9fe39"
+      }
     }
   ]
 }
