@@ -4396,6 +4396,7 @@ Turun julistus klo 12 on valtakunnallinen, mutta moni kaupunki julistaa jouluaat
 - **Joensuu, Uimaharju**: klo 13 Uimaharjun torilla (Harjunraitti); järjestäjä Joensuun seurakunnat, maksuton. Aattohartaus samana päivänä klo 14 Enon kirkossa (Enontie 28). ([Joensuun tapahtumakalenteri](https://tapahtumat.joensuu.fi/fi-FI/page/6b1a5f40704f80000776fbb4))
 - **Lappeenranta**: klo 12 Kansalaistorilla; julistuksen lukee apulaiskaupunginjohtaja Jari Iskanius. Musiikista vastaavat Rakuunasoittokunta ja Kimpisen koulun musiikkiluokkien kuoro, lopuksi yhteinen jouluvirsi Enkeli taivaan. ([Lappeenrannan kaupunki](https://www.lappeenranta.fi/fi/ajankohtaista/lappeenrannan-joulurauha-julistetaan-kansalaistorilla-jouluaattona-24-12-2026-klo-12))
 - **Pelkosenniemi, Pyhätunturi**: klo 12–12.30 Tajukankaalla (Kultakeronkatu 21), noin 400 metrin kävelymatka hotelli Pyhätunturilta eturinteiden läpi. ([Pyhä](https://www.pyha.fi/fi/joulurauhan-julistus))
+- **Tornio**: klo 15 Raatihuoneen edessä Hallituskadulla; joulurauha julistetaan Torniossa 405. kerran, julistajana kaupunginhallituksen puheenjohtaja. Joulurauhan kynttilä palaa, Tornion Mieskuoro laulaa ja lopuksi kuoro, puhallinorkesteri ja yleisö laulavat virren Jumala ompi linnamme. ([Tornion kaupunginhallitus 19.10.2026](https://tornio.oncloudos.com/cgi/DREQUEST.PHP?id=04DA0F3AXA5BCX413DXA37FXF583EC85317D-19&page=meetingitem))
 
 ### Ennen aattoa
 
@@ -4403,8 +4404,6 @@ Turun julistus klo 12 on valtakunnallinen, mutta moni kaupunki julistaa jouluaat
 - **Lappeenranta, Kauskila**: ma 21.12. klo 18 joulurauhan julistus ja Kauneimmat joululaulut. ([Lappeenrannan seurakuntien joulusivu](https://lappeenrannanseurakunnat.fi/joulu))
 - **Imatra, Niskalampi**: ke 23.12. klo 15 eläinten joulurauhan julistus, Kauneimmat Joululaulut ja joulupukin vierailu (Melulantie 12); Niskalammen asukasyhdistyksen joulukalenteriluukku. ([Imatran seurakunta](https://imatranseurakunta.fi/tule-mukaan/joulunajan-ohjelma))
 - **Mikkeli, Suomenniemi**: ke 23.12. klo 18 Houtun kylätalolla (Houtunsaarentie 180); järjestäjä Suomenniemen alueseurakunta. ([Mikkelin tuomiokirkkoseurakunta](https://mikkelintuomiokirkkoseurakunta.fi/tapahtumahaku/joulurauhan-julistus-houtun-kylatalo/))
-
-Tornion perinteisestä aattojulistuksesta ei löytynyt vielä kaupungin omaa vuoden 2026 ilmoitusta 20.12.2026.
 
 ## Joulu 2027 ja tulevat vuodet
 
