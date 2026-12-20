@@ -4373,7 +4373,7 @@ Joulurauha julistetaan Turussa jouluaattona kello 12, ja julistusta voi seurata 
 
 ## Joulurauhan julistukset 2026 kaupungeittain
 
-Turun julistus klo 12 on valtakunnallinen, mutta moni kaupunki julistaa jouluaattona torstaina 24.12.2026 myös oman joulurauhansa. Ajat on tarkistettu kaupunkien, seurakuntien ja järjestäjien omilta sivuilta 19.12.2026; tarkista tilaisuus järjestäjän sivulta ennen lähtöä.
+Turun julistus klo 12 on valtakunnallinen, mutta moni kaupunki julistaa jouluaattona torstaina 24.12.2026 myös oman joulurauhansa. Ajat on tarkistettu kaupunkien, seurakuntien ja järjestäjien omilta sivuilta 19.–20.12.2026; tarkista tilaisuus järjestäjän sivulta ennen lähtöä.
 
 ### Jouluaattona to 24.12.2026
 
@@ -4390,6 +4390,9 @@ Turun julistus klo 12 on valtakunnallinen, mutta moni kaupunki julistaa jouluaat
 - **Hämeenlinna**: jo klo 8.30 kauppakeskus Goodmanissa; järjestäjä Hämeenlinna-Vanajan seurakunta. ([Hämeenlinna-Vanajan seurakunta](https://hameenlinna-vanajanseurakunta.fi/tapahtumahaku/joulurauhan-julistus-goodmannissa-klo-8-30/))
 - **Raasepori, Tammisaari**: klo 14 Ruiskuhuoneen aukiolla (Spruthusskvären) Raatihuoneentorilla Tammisaaressa; julistuksen lukevat kaupunginvaltuuston varapuheenjohtajat Anita Westerholm ja Isak Vilander sekä valtuutettu Petri Kajander, Dragsvikin perinnesoittokunta soittaa ([Raaseporin kaupungin tapahtumakalenteri](https://tapahtumat.raasepori.fi/sv-FI/page/6b1aaaf8200dfc4d42152b8f))
 - **Porvoo**: klo 16–16.20 Vanhalla Raatihuoneentorilla Vanhassa Porvoossa ([Porvoon tapahtumakalenteri](https://porvoo.cruncho.co/fi-FI/place/qj8gEp))
+- **Vantaa**: klo 11 kaupungintalon edustalla Tikkurilassa (Asematie 7); julistaa kaupunginhallituksen puheenjohtaja Ulla Kaukola, joululauluja Kansallisoopperan solisteilta, posetiivari klo 10.30 alkaen ja joulupuuroa klo 10.45 alkaen 300 ensimmäiselle. Viittomakielinen tulkkaus. ([Vantaan tapahtumakalenteri](https://tapahtumat.vantaa.fi/fi-FI/page/6aabf95268269661cfc632ad))
+- **Kuopio**: klo 13–13.30 Puijon laella (Puijontie 135), jouluaaton hartaus ja joulurauhan julistus suomeksi ja englanniksi. Puijon tuolihissi kulkee maksutta klo 12–16; klo 12.30–14 lakialueen pihaan ei pääse autolla. ([Hello Kuopio](https://www.hellokuopio.fi/tapahtuma/joulurauhan-julistus-puijolla/), [Kuopion seurakunnat](https://kuopionseurakunnat.fi/tapahtumahaku/jouluaaton-hartaus-ja-joulurauhan-julistus-suomi-englanti-puijon-laella/))
+- **Kotka**: klo 13 Langinkosken keisarillisella kalastusmajalla (Keisarinmajantie 118); järjestäjä Kotka-Kymin seurakunta. ([Kotka-Kymin seurakunta](https://kotka-kyminseurakunta.fi/tapahtumahaku/joulurauhan-julistus/))
 - **Pelkosenniemi, Pyhätunturi**: klo 12–12.30 Tajukankaalla (Kultakeronkatu 21), noin 400 metrin kävelymatka hotelli Pyhätunturilta eturinteiden läpi. ([Pyhä](https://www.pyha.fi/fi/joulurauhan-julistus))
 
 ### Ennen aattoa
