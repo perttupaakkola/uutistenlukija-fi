@@ -421,10 +421,38 @@ def press_wire_restriction(text,now,published):
  return None
 
 
-def press_wire_duplicate(title,page,excluded):
+# 20 Dec 2026: Keski-Suomen pelastuslaitos titles every daily incident summary
+# 'Keski-Suomen pelastuslaitos onnettomuustiedote'; after one was published (1 Nov) the
+# title check silently dropped every later, different summary. A serial bulletin title
+# names the series, not the story, so such releases are de-duplicated by their text.
+_GENERIC_BULLETIN=re.compile(r'(?:onnettomuus|tilanne|vaara|media|lehdistö|uutis|liikenne)?tiedote|'
+                             r'tehtäväkooste|tilannekatsaus')
+_BULLETIN_ISSUER=re.compile(r'pelastuslaitos|poliisi\w*|kaupunki|kunta|hyvinvointialue|'
+                            r'\w*laitos|\w*virasto|\w*keskus')
+
+
+def press_wire_generic_title(value):
+ tokens=press_wire_title_key(value).split()
+ if not tokens or not _GENERIC_BULLETIN.fullmatch(tokens[-1]) or len(tokens)>7:return False
+ if any(re.search(r'\d',token) for token in tokens):return False
+ return len(tokens)==1 or any(_BULLETIN_ISSUER.fullmatch(token) for token in tokens[:-1])
+
+
+def press_wire_body_key(text):
+ return ' '.join(re.findall(r'[a-z0-9åäö]+',str(text).casefold()))[:500]
+
+
+def press_wire_duplicate(title,page,excluded,text=None):
  excluded=set(excluded)
  if any(link.get('href') in excluded or 'url:'+link.get('href','') in excluded
         for link in page.links):return 'duplicate URL/story key'
+ if press_wire_generic_title(title):
+  if text is None:return None
+  body=press_wire_body_key(text)
+  bodies=[value[5:] for value in excluded if isinstance(value,str) and value.startswith('body:')]
+  if any(body==old or SequenceMatcher(None,body,old).ratio()>=.90 for old in bodies):
+   return 'duplicate bulletin text'
+  return None
  key=press_wire_title_key(title)
  existing=[value[6:] for value in excluded if isinstance(value,str) and value.startswith('title:')]
  if any(key==old or SequenceMatcher(None,key,old).ratio()>=.90 for old in existing):
@@ -506,8 +534,8 @@ def _sttinfo_parts(raw,url,now,*,archive=False):
  return fields,page,publisher,reason
 
 
-def _sttinfo_duplicate(title,page,excluded):
- return press_wire_duplicate(title,page,excluded)
+def _sttinfo_duplicate(title,page,excluded,text=None):
+ return press_wire_duplicate(title,page,excluded,text)
 
 
 class PressWireRejection(ValueError):
@@ -549,7 +577,7 @@ def sttinfo_candidates(raw,spec,now,excluded,response):
   article=response(url,spec['hosts'])
   fields,page,publisher,reason=_sttinfo_parts(article,url,now)
   if fields['title']!=feed_title:raise ValueError('STT Info feed/article title mismatch')
-  duplicate=_sttinfo_duplicate(feed_title,page,excluded)
+  duplicate=_sttinfo_duplicate(feed_title,page,excluded,fields['text'])
   if duplicate:raise ValueError(duplicate)
   return article,publisher,reason
  article,publisher,reason=_inspect_pick(url,check)
@@ -626,7 +654,7 @@ def epressi_candidates(raw,spec,now,excluded,response):
   article=response(url,spec['hosts'])
   fields,page,publisher,reason=_epressi_parts(article,url,now)
   if fields['title']!=feed_title:raise ValueError('ePressi feed/article title mismatch')
-  duplicate=press_wire_duplicate(feed_title,page,excluded)
+  duplicate=press_wire_duplicate(feed_title,page,excluded,fields.get('text'))
   if duplicate:raise ValueError(duplicate)
   return article,publisher,reason
  article,publisher,reason=_inspect_pick(url,check)

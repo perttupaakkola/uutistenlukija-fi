@@ -4394,12 +4394,14 @@ Turun julistus klo 12 on valtakunnallinen, mutta moni kaupunki julistaa jouluaat
 - **Kuopio**: klo 13–13.30 Puijon laella (Puijontie 135), jouluaaton hartaus ja joulurauhan julistus suomeksi ja englanniksi. Puijon tuolihissi kulkee maksutta klo 12–16; klo 12.30–14 lakialueen pihaan ei pääse autolla. ([Hello Kuopio](https://www.hellokuopio.fi/tapahtuma/joulurauhan-julistus-puijolla/), [Kuopion seurakunnat](https://kuopionseurakunnat.fi/tapahtumahaku/jouluaaton-hartaus-ja-joulurauhan-julistus-suomi-englanti-puijon-laella/))
 - **Kotka**: klo 13 Langinkosken keisarillisella kalastusmajalla (Keisarinmajantie 118); järjestäjä Kotka-Kymin seurakunta. ([Kotka-Kymin seurakunta](https://kotka-kyminseurakunta.fi/tapahtumahaku/joulurauhan-julistus/))
 - **Joensuu, Uimaharju**: klo 13 Uimaharjun torilla (Harjunraitti); järjestäjä Joensuun seurakunnat, maksuton. Aattohartaus samana päivänä klo 14 Enon kirkossa (Enontie 28). ([Joensuun tapahtumakalenteri](https://tapahtumat.joensuu.fi/fi-FI/page/6b1a5f40704f80000776fbb4))
+- **Lappeenranta**: klo 12 Kansalaistorilla; julistuksen lukee apulaiskaupunginjohtaja Jari Iskanius. Musiikista vastaavat Rakuunasoittokunta ja Kimpisen koulun musiikkiluokkien kuoro, lopuksi yhteinen jouluvirsi Enkeli taivaan. ([Lappeenrannan kaupunki](https://www.lappeenranta.fi/fi/ajankohtaista/lappeenrannan-joulurauha-julistetaan-kansalaistorilla-jouluaattona-24-12-2026-klo-12))
 - **Pelkosenniemi, Pyhätunturi**: klo 12–12.30 Tajukankaalla (Kultakeronkatu 21), noin 400 metrin kävelymatka hotelli Pyhätunturilta eturinteiden läpi. ([Pyhä](https://www.pyha.fi/fi/joulurauhan-julistus))
 
 ### Ennen aattoa
 
 - **Forssa**: su 20.12. klo 16–16.45 Ronttismäen tehtaalaismuseon pihapiirissä (II linja 5–7); kirkkoherra Sanna Kuisma ja kanttori Outi Aro-Heinilä, joululauluja, glögiä ja pipareita, oma lyhty mukaan. Maksuton. ([Visit Häme / Kalliomäen omakotiyhdistys ja Forssan seurakunta](https://visithame.fi/event/6b0585ab230f4c00071fd41c/))
 - **Lappeenranta, Kauskila**: ma 21.12. klo 18 joulurauhan julistus ja Kauneimmat joululaulut. ([Lappeenrannan seurakuntien joulusivu](https://lappeenrannanseurakunnat.fi/joulu))
+- **Imatra, Niskalampi**: ke 23.12. klo 15 eläinten joulurauhan julistus, Kauneimmat Joululaulut ja joulupukin vierailu (Melulantie 12); Niskalammen asukasyhdistyksen joulukalenteriluukku. ([Imatran seurakunta](https://imatranseurakunta.fi/tule-mukaan/joulunajan-ohjelma))
 - **Mikkeli, Suomenniemi**: ke 23.12. klo 18 Houtun kylätalolla (Houtunsaarentie 180); järjestäjä Suomenniemen alueseurakunta. ([Mikkelin tuomiokirkkoseurakunta](https://mikkelintuomiokirkkoseurakunta.fi/tapahtumahaku/joulurauhan-julistus-houtun-kylatalo/))
 
 Tornion perinteisestä aattojulistuksesta ei löytynyt vielä kaupungin omaa vuoden 2026 ilmoitusta 20.12.2026.

@@ -74,7 +74,8 @@ def record(store, identity, url, now, outcome, decision=None, reason=""):
 
 def inventory(store):
     """Combine the existing URL/title exclusions and event scan in a single pass."""
-    from .official_additional import press_wire_title_key
+    from .official_additional import (press_wire_body_key, press_wire_generic_title,
+                                      press_wire_title_key)
     excluded, events = set(), set()
     rows = store.db.execute(
         "SELECT j.packet,j.source_url,j.story_key,j.status,p.status FROM jobs j "
@@ -92,6 +93,9 @@ def inventory(store):
                 for source in packet.get("sources", []):
                     if isinstance(source.get("title"), str):
                         excluded.add("title:" + press_wire_title_key(source["title"]))
+                        if (press_wire_generic_title(source["title"])
+                                and isinstance(source.get("text"), str)):
+                            excluded.add("body:" + press_wire_body_key(source["text"]))
             key = consequence.event_key(packet)
             if key:
                 events.add(key)
