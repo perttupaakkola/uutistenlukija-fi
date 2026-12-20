@@ -4,386 +4,57 @@
   "origin": "https://uutistenlukija.fi",
   "ga4_id": "G-35XERS8V6J",
   "source_commit": "663c1d08ef411dc32b1ad1c1c06fb9ee9f0d7c2f",
-  "job_id": "8177f40d2f3cf9c9c41c3acf94727ae8360dcd2bf3b25b249e63449e42708bfa",
-  "packet_sha256": "dfe9ea7719ce5d180dac607362a42a6980f2ee1feb309e45f3c3eb7b6c64e479",
-  "draft_sha256": "b1facde310898fa6d390037d9beb0541ce07fefe4bcd4414319657492293285d",
-  "image_sha256": null,
+  "job_id": "8f0e77ad57bdc2a70ac579e742c6255a62c89c57bb3092b191b384132d014408",
+  "packet_sha256": "a77627f22f12ab8357d5c5deb2d86377ca17eba144f227a825c279466b650958",
+  "draft_sha256": "f204c3978abe604019ab7d4a436b43059185ef7af611670d7388c0a31e09c511",
+  "image_sha256": "521f0e0df3e74017114c23e9249b04df2cc16972afaa1b43ee9c4a9b4d4fde93",
   "text_only": {
     "policy": "official-text-v1",
     "policy_sha256": "d01ef84b79a4da8fa0dfa006a670e7fcb06acd84f4a5adaa43a0536b0f4742c8",
-    "provenance_sha256": "c12514ff750ac4a40810adf2ef33833d9638d104e610526aabc303a2593c4257"
+    "provenance_sha256": "71116a9fd6c70000c7e19bf78fe74c042edb5c0b7299671cd3045f8ba940f746"
   },
-  "stock_image": {
-    "alt": "Kuvituskuva: Autoja ajaa pimeällä tiellä lumisateessa, ja vastaantulevien ajovalot valaisevat lumihiutaleita tuulilasin takana.",
-    "caption": "Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.",
-    "classifier_output": {
-      "category": "Kotimaa",
-      "concepts": [
-        {
-          "depictable_scene": "Kapea kaksikaistainen maantie kulkee lumisen havumetsän läpi pimeänä aamuyönä. Tiheä lumisade näkyy katuvalojen valokeiloissa, tien pinta on lumen peitossa ja siinä näkyy pyöränuria, ja tienreunassa on ohuita lumikeppejä.",
-          "must_avoid": [
-            "people",
-            "faces",
-            "hands",
-            "vehicles in a crash",
-            "readable text or road signs with text",
-            "logos"
-          ],
-          "must_show": [
-            "snow-covered road with tire ruts",
-            "heavy falling snow in streetlight glow"
-          ],
-          "rank": 1,
-          "safe_to_generate": true,
-          "search_queries": [
-            "lumisade maantie pimeä",
-            "snowy road night Finland",
-            "Rovaniemi lumisade tie",
-            "snow covered road ruts",
-            "Lapland snowfall forest road"
-          ],
-          "subject": "lumisade pohjoisen maantiellä aamuyöllä"
-        },
-        {
-          "depictable_scene": "Henkilöautot ajavat hitaasti peräkkäin lumisella valtatiellä pimeänä talviaamuna, ajovalot palavat ja lumihiutaleet näkyvät valoissa. Kuljettajia voi näkyä tuulilasien läpi.",
-          "must_avoid": [
-            "crashed vehicles",
-            "injured people",
-            "identifiable license plates"
-          ],
-          "must_show": [
-            "cars with headlights on snowy highway",
-            "falling snow"
-          ],
-          "rank": 2,
-          "safe_to_generate": false,
-          "search_queries": [
-            "liikenne lumisade Lappi",
-            "cars snowy highway night",
-            "Kainuu talviliikenne",
-            "traffic heavy snowfall Finland",
-            "slow traffic snow headlights"
-          ],
-          "subject": "liikenne lumisateessa"
-        },
-        {
-          "depictable_scene": "Tasaisen, lumisen peltomaiseman halki kulkee suora maantie hämärässä aamussa. Lunta sataa vinosti, tien reunoilla on lumivalleja ja kaukana erottuu matala metsänreuna.",
-          "must_avoid": [
-            "people",
-            "faces",
-            "hands",
-            "vehicles",
-            "readable text or road signs with text"
-          ],
-          "must_show": [
-            "straight snowy road across flat open fields",
-            "snowfall in dim morning light"
-          ],
-          "rank": 3,
-          "safe_to_generate": true,
-          "search_queries": [
-            "Pohjois-Pohjanmaa lumisade tie",
-            "snowy rural road flat fields",
-            "lumisade peltotie aamu",
-            "snowbanks along country road"
-          ],
-          "subject": "lumisade Pohjois-Pohjanmaata halkovalla tiellä"
-        }
-      ],
-      "version": "article-first-v1"
-    },
-    "credit": "Photo by Brett Jordan on Unsplash",
-    "depicted": null,
-    "generated": false,
-    "hotlink": true,
-    "license": "Unsplash License",
-    "license_url": "https://unsplash.com/license",
-    "pixel_review": {
-      "alt_fi": "Autoja ajaa pimeällä tiellä lumisateessa, ja vastaantulevien ajovalot valaisevat lumihiutaleita tuulilasin takana.",
-      "approved": true,
-      "article_text_sha256": "5dd30e51b62a2dcaa4fffe73ffbaf2f5fe35e28ddd4d6d7f68e414f113d4ec86",
-      "concept_sha256": "cfd8c09b03aa6e2f69e9dc7a903c8eb2e51e656b3698f86d40a292de17459bc7",
-      "description": "Nighttime road traffic viewed through a windshield, with cars ahead, bright oncoming headlights and falling snow illuminated over the road.",
-      "fit_score": 9,
-      "image_sha256": "e1e55bfdaaeeb4c4199a5586259548e62a19dc8c08c7344c67c1a8030b4c1407",
-      "model": "codex-oauth:gpt-6.1-sol",
-      "must_show_visible": [
-        true,
-        true
-      ],
-      "no_people": true,
-      "reason": "The visible cars, headlights and falling snow directly illustrate the article's subject of potentially poor driving conditions caused by snowfall. Darkness, glare and reduced visibility support the selected scene, without establishing the forecast's location, date or traffic speed.",
-      "reviewed_at": "2026-12-20T08:13:32.553121+00:00"
-    },
-    "pixels": {
-      "height": 1152,
-      "mode": "RGB",
-      "variance": 2882.2,
-      "width": 1536
-    },
-    "relevance_check": {
-      "accepted": true,
-      "evidence": "Nighttime road traffic viewed through a windshield, with cars ahead, bright oncoming headlights and falling snow illuminated over the road.",
-      "matched": [
-        "cars",
-        "falling",
-        "headlights",
-        "snow",
-        "traffic"
-      ],
-      "method": "vision",
-      "reason": "Exact-pixel full-article score meets the 8/10 threshold"
-    },
-    "selection_evidence": {
-      "article_text_sha256": "5dd30e51b62a2dcaa4fffe73ffbaf2f5fe35e28ddd4d6d7f68e414f113d4ec86",
-      "decision_sha256": "a0e45e944982e69fd4c42e2ee19bba6bf2815475981c3edfa6023f74714b737d",
-      "minimum_real_fit": 8,
-      "searches": [
-        {
-          "candidates": [],
-          "concept_rank": 1,
-          "outcome": "no_qualifying_candidate",
-          "provider": "pexels",
-          "queries": [
-            "lumisade maantie pimeä",
-            "snowy road night Finland",
-            "Rovaniemi lumisade tie"
-          ]
-        },
-        {
-          "candidates": [
-            {
-              "approved": false,
-              "fit_score": 4,
-              "image_sha256": "8d3cf6d6377c9379938b814deeb10553e05cec1204433cccff17816cbf1c69cd",
-              "license": "Unsplash License",
-              "reason": "The snow provides only a broad winter connection to the article about snowfall impairing driving conditions. The visible scene does not show a road or either required element of the selected concept. One or more required concept elements are not visible.",
-              "source_url": "https://unsplash.com/photos/a-snow-covered-field-with-trees-in-the-background-tYFJ4Xd9Fpk?utm_source=uutistenlukija&utm_medium=referral"
-            },
-            {
-              "approved": false,
-              "fit_score": 7,
-              "image_sha256": "2093fe13564ff33155207bbfa34c828594c5fb5e6c59a94584bf2764d0292097",
-              "license": "Unsplash License",
-              "reason": "The snowy road and tire ruts illustrate winter driving conditions, but the selected concept requires heavy falling snow in streetlight glow, which is absent from the visible scene. One or more required concept elements are not visible.",
-              "source_url": "https://unsplash.com/photos/pine-trees-covered-with-snow-_I2kdWYp--w?utm_source=uutistenlukija&utm_medium=referral"
-            }
-          ],
-          "concept_rank": 1,
-          "outcome": "no_qualifying_candidate",
-          "provider": "unsplash",
-          "queries": [
-            "lumisade maantie pimeä",
-            "snowy road night Finland",
-            "Rovaniemi lumisade tie"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 1,
-          "outcome": "no_qualifying_candidate",
-          "provider": "wikimedia",
-          "queries": [
-            "lumisade maantie pimeä",
-            "snowy road night Finland",
-            "Rovaniemi lumisade tie"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 1,
-          "outcome": "no_qualifying_candidate",
-          "provider": "google",
-          "queries": [
-            "lumisade maantie pimeä",
-            "snowy road night Finland",
-            "Rovaniemi lumisade tie"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 2,
-          "outcome": "no_qualifying_candidate",
-          "provider": "pexels",
-          "queries": [
-            "liikenne lumisade Lappi",
-            "cars snowy highway night",
-            "Kainuu talviliikenne"
-          ]
-        },
-        {
-          "candidates": [
-            {
-              "approved": true,
-              "fit_score": 9,
-              "image_sha256": "e1e55bfdaaeeb4c4199a5586259548e62a19dc8c08c7344c67c1a8030b4c1407",
-              "license": "Unsplash License",
-              "reason": "The visible cars, headlights and falling snow directly illustrate the article's subject of potentially poor driving conditions caused by snowfall. Darkness, glare and reduced visibility support the selected scene, without establishing the forecast's location, date or traffic speed.",
-              "source_url": "https://unsplash.com/photos/driving-on-a-wet-road-at-night-with-headlights-CI9HnDmRjH0?utm_source=uutistenlukija&utm_medium=referral"
-            }
-          ],
-          "concept_rank": 2,
-          "outcome": "accepted",
-          "provider": "unsplash",
-          "queries": [
-            "liikenne lumisade Lappi",
-            "cars snowy highway night",
-            "Kainuu talviliikenne"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 3,
-          "outcome": "no_qualifying_candidate",
-          "provider": "pexels",
-          "queries": [
-            "Pohjois-Pohjanmaa lumisade tie",
-            "snowy rural road flat fields",
-            "lumisade peltotie aamu"
-          ]
-        },
-        {
-          "candidates": [
-            {
-              "approved": false,
-              "fit_score": 4,
-              "image_sha256": "6cd18e7da3be2a2346f8467d70f4a381e677b8efc77178f01bb4bc2bf24de86a",
-              "license": "Unsplash License",
-              "reason": "The snowy landscape relates broadly to northern winter conditions, but it does not show a straight snowy road across open fields or visible falling snow. It therefore does not concretely illustrate the selected scene or the article's hazardous driving conditions. One or more required concept elements are not visible.",
-              "source_url": "https://unsplash.com/photos/an-aerial-view-of-a-snow-covered-forest-IPSB5Jcft-A?utm_source=uutistenlukija&utm_medium=referral"
-            },
-            {
-              "approved": false,
-              "fit_score": 6,
-              "image_sha256": "3932cbb218d3cdd28db42837a7c4bd568a63f13ed3f212a164b2ad285aef4a8e",
-              "license": "Unsplash License",
-              "reason": "The snowy street relates to winter driving conditions, but it runs between houses rather than across flat open fields. Falling snow and dim morning conditions are not clearly shown, and a distant pedestrian conflicts with the selected concept. One or more required concept elements are not visible.",
-              "source_url": "https://unsplash.com/photos/a-snowy-street-with-houses-and-a-street-light-3zc-i79Fw04?utm_source=uutistenlukija&utm_medium=referral"
-            },
-            {
-              "approved": false,
-              "fit_score": 4,
-              "image_sha256": "22d84da3053951371866b6c80d16ea0f9ca9a53942fd23da4f1d7354f261f653",
-              "license": "Unsplash License",
-              "reason": "The snow provides only a broad winter connection to the traffic-weather article. The image shows a sunny recreation area rather than a straight road across flat fields, and no snowfall or dim morning light is visible. People are also present despite the concept's exclusion. One or more required concept elements are not visible.",
-              "source_url": "https://unsplash.com/photos/sunny-ski-resort-scene-with-fresh-snow-exCYNSvnScA?utm_source=uutistenlukija&utm_medium=referral"
-            },
-            {
-              "approved": false,
-              "fit_score": 4,
-              "image_sha256": "3866d9d75172e98c23eab036508393bf833e362386fa90bad83b23c266592699",
-              "license": "Unsplash License",
-              "reason": "The snow provides broad winter context, but the scene shows a building complex and yard rather than a straight snowy road across open fields. Falling snow and morning timing are not clearly visible, so neither required concept element is established. One or more required concept elements are not visible.",
-              "source_url": "https://unsplash.com/photos/a-small-church-in-the-middle-of-a-snowy-field-mK3r6olsK08?utm_source=uutistenlukija&utm_medium=referral"
-            }
-          ],
-          "concept_rank": 3,
-          "outcome": "no_qualifying_candidate",
-          "provider": "unsplash",
-          "queries": [
-            "Pohjois-Pohjanmaa lumisade tie",
-            "snowy rural road flat fields",
-            "lumisade peltotie aamu"
-          ]
-        },
-        {
-          "candidates": [
-            {
-              "approved": false,
-              "fit_score": 5,
-              "image_sha256": "290759d05bd0c13befd43166a552082fe8ab93cc6b5bcaef4b71e0cd6bfcc77d",
-              "license": "CC BY-SA 4.0",
-              "reason": "The snow provides broad context for the article's winter weather warning, but the image shows a woodland path rather than a straight road across flat open fields. Falling snow and dim morning light are not clearly visible. One or more required concept elements are not visible.",
-              "source_url": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,%20Dernekamp,%20W%C3%A4ldchen%20beim%20Haus%20Visbeck%20--%202021%20--%204449.jpg"
-            }
-          ],
-          "concept_rank": 3,
-          "outcome": "no_qualifying_candidate",
-          "provider": "wikimedia",
-          "queries": [
-            "Pohjois-Pohjanmaa lumisade tie",
-            "snowy rural road flat fields",
-            "lumisade peltotie aamu"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 3,
-          "outcome": "no_qualifying_candidate",
-          "provider": "google",
-          "queries": [
-            "Pohjois-Pohjanmaa lumisade tie",
-            "snowy rural road flat fields",
-            "lumisade peltotie aamu"
-          ]
-        }
-      ],
-      "selected": {
-        "concept_rank": 2,
-        "fit_score": 9,
-        "image_sha256": "e1e55bfdaaeeb4c4199a5586259548e62a19dc8c08c7344c67c1a8030b4c1407",
-        "kind": "real"
-      },
-      "version": "article-first-v1"
-    },
-    "source_url": "https://unsplash.com/photos/driving-on-a-wet-road-at-night-with-headlights-CI9HnDmRjH0?utm_source=uutistenlukija&utm_medium=referral",
-    "stock_provenance": {
-      "download_tracking": {
-        "successful": true,
-        "url": "https://api.unsplash.com/photos/CI9HnDmRjH0/download?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxfHxjYXJzJTIwc25vd3klMjBoaWdod2F5JTIwbmlnaHR8ZW58MHwwfHx8MTc5Nzc1NDQwM3ww"
-      },
-      "image_url": "https://images.unsplash.com/photo-1765389122313-e8eb73621ed1?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxfHxjYXJzJTIwc25vd3klMjBoaWdod2F5JTIwbmlnaHR8ZW58MHwwfHx8MTc5Nzc1NDQwM3ww&w=1536&q=80&fm=jpg&fit=crop",
-      "photo_id": "CI9HnDmRjH0",
-      "photo_url": "https://unsplash.com/photos/driving-on-a-wet-road-at-night-with-headlights-CI9HnDmRjH0?utm_source=uutistenlukija&utm_medium=referral",
-      "photographer": "Brett Jordan",
-      "photographer_url": "https://unsplash.com/@brett_jordan?utm_source=uutistenlukija&utm_medium=referral",
-      "provider": "unsplash",
-      "query": "cars snowy highway night",
-      "retrieved_at": "2026-12-20T08:13:23Z"
-    },
-    "stock_provenance_sha256": "5f23baebe7fc3e4f7e4631483184854921e223451663aafa6f268d7d98cd73cf",
-    "url": "https://images.unsplash.com/photo-1765389122313-e8eb73621ed1?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxfHxjYXJzJTIwc25vd3klMjBoaWdod2F5JTIwbmlnaHR8ZW58MHwwfHx8MTc5Nzc1NDQwM3ww&w=1536&q=80&fm=jpg&fit=crop"
-  },
-  "new_article_files": [],
+  "new_article_files": [
+    "uutiset/onnettomuus-sulki-kaistan-tiella-72-pieksamaella-8f0e77ad57bd/index.html"
+  ],
   "files": {
     "0bce47347326f83e8507a46c6b0c3bdb.txt": "f1a2b584ad8690f8447736e1c18c93360e63182fd2e6fe49ec7359a97c9b40c5",
     "404.html": "74b2d7fc1dae67357db02ca05931292837b7bb66fb1a9074045721d4e36141e4",
-    "_redirects": "474a59fd6142fc6dd5f9f2d6112ade63fae857a6c5d559f6d295e169aa8e8a2d",
+    "_redirects": "6bf01cab8f1eaa0df003451eca92068cec95b3301b3f30cbd5cbc286f22d091f",
     "ai-kuvat/index.html": "a8b2392533a1ce9f54d2e493247e7afb90567e2e1aa1595fbea0ca43cab30278",
-    "assets/search-index.json": "218a621884e1d9dbadb42d84907b2bd3068e6768ff186ccfeecca98f564264a2",
-    "categories/kotimaa/index.html": "2b721f344b291123ea068d5fa2a24067f44359d5b914b612b048b24baf8f9a1a",
-    "categories/kotimaa/rss.xml": "ca1052519b0e6aeb003f5a8d9f870b14334c27dc3bd108849743470cbfc26593",
-    "categories/kotimaa/sivu/10/index.html": "1e11258679d51d2939dfdc896b16cd4ceb56f7d78b580fcd186e5be950c45e73",
-    "categories/kotimaa/sivu/11/index.html": "2398821a7ca3cb14b13987a088347062b0b8fad06a4556d62dae2b952657f36c",
-    "categories/kotimaa/sivu/12/index.html": "df039916d44385a02028c9426d34c4c97a02a362b10d8d514fba162e16e33ccd",
-    "categories/kotimaa/sivu/13/index.html": "4ba51a9203ae0cd099edc92765198ab8a49126e1207b109519cf13e964055569",
-    "categories/kotimaa/sivu/14/index.html": "f20684741c2c6f656be574f6867ea5a51afd9bd8db89d0675b578bf5903b4956",
-    "categories/kotimaa/sivu/15/index.html": "5aa7df6f06cf3ab43fa50c0676215ea5d9d5846d93f36acd7dd21d18c54faa01",
-    "categories/kotimaa/sivu/16/index.html": "d815ad8e4aa010d137e58d09ebdb3c11d0185ac2b2f467600ea0c04997d7970c",
-    "categories/kotimaa/sivu/17/index.html": "fd97ea8411c5d9db288e2487b109f5bc63e4ea642891f837e636ad45e118eeb9",
-    "categories/kotimaa/sivu/18/index.html": "441366d3e345638432babf7849bc88cb951e452c04fde985bd44fe4025733bba",
-    "categories/kotimaa/sivu/19/index.html": "cafd28f5f8ae513d2860c6c6214af96330cd120e792ff3bd3332f7fd686d544b",
-    "categories/kotimaa/sivu/2/index.html": "d2c1a85a58fc1a5705e9b302dd917ab044e331afd75293423022916602049f22",
-    "categories/kotimaa/sivu/20/index.html": "5c609b00066724e61d93f0ceccb9b3b1d154554f6cff1d3934ee4b26b3313dfb",
-    "categories/kotimaa/sivu/21/index.html": "64d78a4fa9e672bdde8ae1515eef587c26314c3a43be5aa38ce62767241a7789",
-    "categories/kotimaa/sivu/22/index.html": "9d70e742a68db9ba4abc71d05141cff200f45dd68a3b88198cea2d05565fdb51",
-    "categories/kotimaa/sivu/23/index.html": "928e9ce23acf5a116291053789e4e7180ff409932ec67e891838c94a0396959c",
-    "categories/kotimaa/sivu/24/index.html": "a4ed6e47a2149f066145b6b485457dac6675e368f9fae3ae130570464047083c",
-    "categories/kotimaa/sivu/25/index.html": "82aa0b07ecdd6566c2a9c9b8d79a7395e71dc2a19d00071840a464bc61426c33",
-    "categories/kotimaa/sivu/26/index.html": "31c14f82f563f60d760f6cfb7907f383f80307c8888b4b3741aeeb17a4597799",
-    "categories/kotimaa/sivu/27/index.html": "709c2145b7bf365d5127e932678a0f25cd571e021c9bf8712c5c6934b686e286",
-    "categories/kotimaa/sivu/28/index.html": "5b4538b1fdd1a3db67af6cf4ae5cea79d955266e22b7f62fecc26a8ee69a6340",
-    "categories/kotimaa/sivu/29/index.html": "0f5fb9c998b8c709affbc9ae49c608aea33fd6d990c3f8ee76e5a2d8da6aba7e",
-    "categories/kotimaa/sivu/3/index.html": "89e6d0879220aace505b5ad51933a10c7e36a92cc043b094be91b3afc60dce4f",
-    "categories/kotimaa/sivu/30/index.html": "2e20d44ff8c52781034fb20d9da44ca58358374496da953677cbf53a25599178",
-    "categories/kotimaa/sivu/31/index.html": "87108f78c2c1ba7986dc96375a24856a098d36ace313fd3cde93dff0efc00444",
-    "categories/kotimaa/sivu/32/index.html": "ae3c6ff85cbc860d6b68f12959604d080f502620abaea9a6871b899ba716a08e",
-    "categories/kotimaa/sivu/4/index.html": "09c1ef76ea6461415ae839d4d9e81c05b4a8b93c4d1751734ad46294c618e1cc",
-    "categories/kotimaa/sivu/5/index.html": "307422ddc5bea4e0532c67b9fdf4c059ca7041ddc87b2e89121b28c46790b3bd",
-    "categories/kotimaa/sivu/6/index.html": "686572ad90de6a07f436dd4b184b9b010a22a01dc589a50a7c57ad1bb42bade3",
-    "categories/kotimaa/sivu/7/index.html": "d9cf95240b1e1686567261d451e7e52e9ab8b571a5bc3e78ef487a443784dc3e",
-    "categories/kotimaa/sivu/8/index.html": "16d0b8a43a5269d399518dbbffa250ad4089b27668503b73eb56613f19df7a87",
-    "categories/kotimaa/sivu/9/index.html": "fc74e93a2e57c04044bda23fe36332cc892bb9461ad47c98bf6b8e433eeec7d2",
+    "assets/search-index.json": "6e24d1f337fbf038c742f88f0501ae63e8020d2191c483c26b6c831009d0b76d",
+    "categories/kotimaa/index.html": "c84e8a6dd8d244ce24124ef255fb1bf389728c81a7d7e352e8864057ebd27982",
+    "categories/kotimaa/rss.xml": "fe0fdd9b67533e9d4e68b0289c210a0836fac2b284adb09bdc31e283d02ffbff",
+    "categories/kotimaa/sivu/10/index.html": "12c08fa69c9d0364bd386dc780121a6d7bbce2683d1a01f1cb65cd27e0b6c1e7",
+    "categories/kotimaa/sivu/11/index.html": "4df456da754dbaa86d2767106f8c1473c1fbf89d7db679dd5ce824f699d17364",
+    "categories/kotimaa/sivu/12/index.html": "2ad85f0d49a5a591517df974f91e3818514d54695a2dedcef90ef714130b747f",
+    "categories/kotimaa/sivu/13/index.html": "1e45b81c651f6d0ee01b5f2520f67f5cbaadb653da5c19ffa2df46946b283281",
+    "categories/kotimaa/sivu/14/index.html": "ec5d0c933d76bae439ea5ca04cc83ce2d428bd9d581b68ffd2df3016ef912234",
+    "categories/kotimaa/sivu/15/index.html": "6b20dd7cd44cedacef2dbbb5450fa6867a408ff048e3ecaa36d1965b260fc7e4",
+    "categories/kotimaa/sivu/16/index.html": "704ddcf655115aefb18355c02aeb52050b4e0cd9c26440bab6371bd4510cb3ca",
+    "categories/kotimaa/sivu/17/index.html": "045039fb1dcc53a97ac1d90305fd7d31fd5d0234595c1d9a3e2d968847025e23",
+    "categories/kotimaa/sivu/18/index.html": "5f45528328a1cf84acf3aaca852c022e6aa923aa3722f851d6ab38c66dbbcb2e",
+    "categories/kotimaa/sivu/19/index.html": "b23cbb527f55506b43832a12c102243437b9824787d7bea854b41bd4ad80bac4",
+    "categories/kotimaa/sivu/2/index.html": "ecb2e00d78dddb0a7f2e2c39e7bb3e48899a246dc4b193f7b5644d5727afa2e4",
+    "categories/kotimaa/sivu/20/index.html": "2bd1053be5ba368b9464a888c23d1bd4c5f0f1e7537264efa988173504b60a01",
+    "categories/kotimaa/sivu/21/index.html": "5981456f092b9bf281e77bb4e1085517f437b078d44d1cfea5a2aaef8e6e96c0",
+    "categories/kotimaa/sivu/22/index.html": "09b3ee25bcfd7457856b0635d1e5a2d14e9d53b7edba376d5bcadc614efb7c97",
+    "categories/kotimaa/sivu/23/index.html": "d0c6e6b36c1940d4ca391a4375527bf210ffdc6f112c9709f4e4a2c955640d8e",
+    "categories/kotimaa/sivu/24/index.html": "d64af2e0425156ad87b253a348bdbeaa49c6c0e20b0125c2ef2a269693a25bd0",
+    "categories/kotimaa/sivu/25/index.html": "2080a15f3e9d15c78a81370fa6328006646ba93faa4c3d3e2104de402064138f",
+    "categories/kotimaa/sivu/26/index.html": "b7bd806e515a5cd6fcae9c02e4af99f07ada02aaae12701912e464b080b3fa60",
+    "categories/kotimaa/sivu/27/index.html": "b618fed6ca1268b36642690312ea0d4e7c539b83e33dc680366c1a5ca2e88c9a",
+    "categories/kotimaa/sivu/28/index.html": "43cbaafe23f031a79536e2f06f3627edb2432c187047be2da45e5027fc9b1856",
+    "categories/kotimaa/sivu/29/index.html": "cae5db467a8921aef34014d72c666bb5e58532d69d69f3faac15632e7b355d91",
+    "categories/kotimaa/sivu/3/index.html": "cd4521a4ce459dd5ff010eada01ae9780934334072177b679984f8b8e380dd42",
+    "categories/kotimaa/sivu/30/index.html": "8a29123f120380db71cbbfee3e074d89a223e8f2c48f1fd2c47bca0c4cb15f7d",
+    "categories/kotimaa/sivu/31/index.html": "8c97fb2883c7f9c2a871ce80ea25d03df6be1ab55b406f87aaf856f23ade9c9a",
+    "categories/kotimaa/sivu/32/index.html": "969ccbf1922efefeb6df7e3f6a3ca06a99ba652decc06a5ddae4da5f1b268d4f",
+    "categories/kotimaa/sivu/4/index.html": "3537c392886e906a95eb3282ff30a16819606e15d110f72faf5140cd5d547cf5",
+    "categories/kotimaa/sivu/5/index.html": "2e23245227e1f6dcc4ee68c13c9828d5cbbc389453e12ce0a415fca1b6bbcbaf",
+    "categories/kotimaa/sivu/6/index.html": "e0f906606529db0474236c836f9733d78048bb550c88778610669e4db4570c0b",
+    "categories/kotimaa/sivu/7/index.html": "c70a0e584987a0e10f3ddf4d479bf2b37dd05bbbe3e9f671cba7f6ece8d3d503",
+    "categories/kotimaa/sivu/8/index.html": "3385324471f964624d0d8550ad29b1db373337d6d67e8fe418e5c545fce19372",
+    "categories/kotimaa/sivu/9/index.html": "34b699e5a207203bf84961345154a357136e063ef89d04c503d5fde41b7074ca",
     "categories/kulttuuri/index.html": "2a1b189b965e8feffb6546882a7c52d6c53dd0309ce30dc23a3bb2c8b7b4ea64",
     "categories/kulttuuri/rss.xml": "a73e2f8a23477fc8bcdaffd37934a7760a525fbdcac2da259e818551d9e283ea",
     "categories/kulttuuri/sivu/2/index.html": "35b80ba84485746721146377a17fd468457a01e39ef63e83ead28afd3e954473",
@@ -411,7 +82,7 @@
     "data/junavahti-history.json": "4f92596bc0f2b6a37dab844ecd22b8a4033bb0fff909b2c0de280d844a28ea90",
     "favicon.ico": "a3e9191f39ad1a254e6e26137eb27fc6d897c45aab4d70c57aa3bfd30848be9f",
     "haku/index.html": "f8f52d1e7d672fd55873f50b1352f09a6a5dae53f33cb8d54ccf6ab0990dd1bc",
-    "index.html": "86a96e94d84db1dbd45444ad358be52c0bf0549a101373a5162aec9d27c19833",
+    "index.html": "1eb39b0e885b0676d31bc31e7220f9b72305b6323862f085f6f09bb4bd0d19ce",
     "junavahti/index.html": "219edad36eabb96272382bda6688336062c9ef5c0f8d506e70da013819e8959b",
     "junavahti/junavahti.csv": "64a8a6ce122ced2d520cc53c94ed72ba0cc3ed928c2bb978c0a5004439c3d707",
     "kalenteri/kelan-maksupaivat-2027.ics": "ab4584cc4337814459d60f5c6414d9e747796ebac5bade142b0e194fae2ec644",
@@ -887,6 +558,7 @@
     "mvp-assets/5200b9790785c2600d6b93c07e254bd7af8f753ae7df941c7d18c2291169bb03.jpg": "5200b9790785c2600d6b93c07e254bd7af8f753ae7df941c7d18c2291169bb03",
     "mvp-assets/52039a7ca67cd85d48bfdc4973bd60694a1d48adcfe5e7f466efc9952d86ee45.jpg": "52039a7ca67cd85d48bfdc4973bd60694a1d48adcfe5e7f466efc9952d86ee45",
     "mvp-assets/5211f35ef1ba634d5be3b5180fd51de5445397396748dadb99219412d2e11229.jpg": "5211f35ef1ba634d5be3b5180fd51de5445397396748dadb99219412d2e11229",
+    "mvp-assets/521f0e0df3e74017114c23e9249b04df2cc16972afaa1b43ee9c4a9b4d4fde93.jpg": "521f0e0df3e74017114c23e9249b04df2cc16972afaa1b43ee9c4a9b4d4fde93",
     "mvp-assets/5256f2eb32fb9df2985d31a96b9599a57b9acea34691ca895e5e94e60ae87c2f.jpg": "5256f2eb32fb9df2985d31a96b9599a57b9acea34691ca895e5e94e60ae87c2f",
     "mvp-assets/525addaf68e8c37e96f7cc680f0d1604ac9bf498f61314e4b2756d655b46c728.jpg": "525addaf68e8c37e96f7cc680f0d1604ac9bf498f61314e4b2756d655b46c728",
     "mvp-assets/52799f918f107c8bfb1da0d35a7e82e2aff56930bd0b74f198188a6225f1c51b.jpg": "52799f918f107c8bfb1da0d35a7e82e2aff56930bd0b74f198188a6225f1c51b",
@@ -1969,7 +1641,7 @@
     "mvp-assets/ffd38ad3ccfa538d38b43baba1f42c1d9d00c6a1f9c4b027ab925a61d5f80974.jpg": "ffd38ad3ccfa538d38b43baba1f42c1d9d00c6a1f9c4b027ab925a61d5f80974",
     "mvp-assets/ffe1ad8b8cdf278f466f2f1d643cd6aea5028a774b62856acac2220d502d66da.jpg": "ffe1ad8b8cdf278f466f2f1d643cd6aea5028a774b62856acac2220d502d66da",
     "mvp-assets/fff5bba226ac75008c92d270c58cb9a1aa786cb9706b34fcea217b81add872c3.jpg": "fff5bba226ac75008c92d270c58cb9a1aa786cb9706b34fcea217b81add872c3",
-    "mvp-assets/header-data.json": "b2f4ef29baa57491603365294fe17ace7e93482a143a37dfd43b6792d46ea1d5",
+    "mvp-assets/header-data.json": "b63b7b2ded545ffd292809a05fb31969eeccf4f5d9af7abe0d9bbde7224c9f8e",
     "mvp-assets/header.js": "cc868695f8df082f46d450661e1703788e12c3d77f992dd2011100b097d7f360",
     "mvp-assets/images/apple-touch-icon.png": "5fadb5f25ffc7825df52d47d65a79cba7e0d04f057a29c7e4d03262900aac2f7",
     "mvp-assets/images/categories/kotimaa.jpg": "b6c59392b7191645fe4686781c8ba119a308afba16fbae0980d9c49e5d02c623",
@@ -1993,7 +1665,7 @@
     "mvp-assets/images/og-urheilu.svg": "797bb8b906724b791e08a0439c2cb6279a7689c69587ed249f87d5e6e9dfdb6f",
     "mvp-assets/images/publisher-logo.png": "d36ad588267df4482c916c646ea1ece5d2e29af5617660e246994dc0bdc46993",
     "mvp-assets/oma-kunta.js": "79b9290e587755e949e6f59b7743d48cf35e31537a4f224ef87cee4ce6696632",
-    "mvp-assets/oma-kunta.json": "81c5b49d0cd95f50ca57486f37283919ede275b753131768daaa38e047193067",
+    "mvp-assets/oma-kunta.json": "6e321cd18e4ec39d3071f7c1634600baa02399e3fcd6f56c089878caf9a2d045",
     "mvp-assets/portal.js": "f1bf8af10cba602365381f066d77ed1689918fc6ae87b927da5ba26da38afe49",
     "mvp-assets/responsive/00c7fdad5796f1b026f223b3d287cd98c40029d89de041dfcbb5302e8aadf76b-160-01f23f05a9ba069dfd28b6da7076e231e86f1172f3424559170c059dffda9a33.jpg": "01f23f05a9ba069dfd28b6da7076e231e86f1172f3424559170c059dffda9a33",
     "mvp-assets/responsive/00c7fdad5796f1b026f223b3d287cd98c40029d89de041dfcbb5302e8aadf76b-320-00022078f8df99c1c52dc3a43887d015dc268b058c81188ad5644e58e0e3f6f3.jpg": "00022078f8df99c1c52dc3a43887d015dc268b058c81188ad5644e58e0e3f6f3",
@@ -2011,6 +1683,9 @@
     "mvp-assets/responsive/471a956892f96a034cafa2d4a0bb7a58c296ed5907e9e4412497863b629e109b-320-9042b19cec02a5681bebc519f9731f58e68c62f082b2dd185f6ff835521b66bf.jpg": "9042b19cec02a5681bebc519f9731f58e68c62f082b2dd185f6ff835521b66bf",
     "mvp-assets/responsive/5199868fc8eb7ec4eb829b4f3986e7806b1bb9c8aede8192a88cfecb996d955b-160-e09d966a0651dccf15830ecc1b9cd88c8e384613310b3c861be17fb30568bd13.jpg": "e09d966a0651dccf15830ecc1b9cd88c8e384613310b3c861be17fb30568bd13",
     "mvp-assets/responsive/5199868fc8eb7ec4eb829b4f3986e7806b1bb9c8aede8192a88cfecb996d955b-320-5e60fcb54f697d73f912dd809fb3096977c6eb64a8687e36c6e86f78aea6a336.jpg": "5e60fcb54f697d73f912dd809fb3096977c6eb64a8687e36c6e86f78aea6a336",
+    "mvp-assets/responsive/521f0e0df3e74017114c23e9249b04df2cc16972afaa1b43ee9c4a9b4d4fde93-1280-82b7322fdf5a9d0cd84be240964e9782b547ec4d99d37f8b75b7c606948534eb.jpg": "82b7322fdf5a9d0cd84be240964e9782b547ec4d99d37f8b75b7c606948534eb",
+    "mvp-assets/responsive/521f0e0df3e74017114c23e9249b04df2cc16972afaa1b43ee9c4a9b4d4fde93-640-1be4329635fe07d61013623cda3c1fcbc665aec060f3a7330652302440648146.jpg": "1be4329635fe07d61013623cda3c1fcbc665aec060f3a7330652302440648146",
+    "mvp-assets/responsive/521f0e0df3e74017114c23e9249b04df2cc16972afaa1b43ee9c4a9b4d4fde93-800-4547e4113f600e4ce158da539dfc279df2f6e8cdc59594b8078d363f413314d1.jpg": "4547e4113f600e4ce158da539dfc279df2f6e8cdc59594b8078d363f413314d1",
     "mvp-assets/responsive/664d98612e7b5b29f00d917c56e9970ef362beac1a313f1b4cc71bd6b520b56e-160-2243c2fddd88702547cb5d6e1a924901c18db8755136fba347da7d892a8f97df.jpg": "2243c2fddd88702547cb5d6e1a924901c18db8755136fba347da7d892a8f97df",
     "mvp-assets/responsive/664d98612e7b5b29f00d917c56e9970ef362beac1a313f1b4cc71bd6b520b56e-320-6efb2e96635069b7e09a0d351d39bf9baafcaaab4ffa70d23ad15008e01456c5.jpg": "6efb2e96635069b7e09a0d351d39bf9baafcaaab4ffa70d23ad15008e01456c5",
     "mvp-assets/responsive/679ce17a2fca5c82b0aef7e1183dabab0c4c76d4206671ea7a582c409603340e-160-573664aa0ee4161e61f6f1376afbbbd74b25d6feee03130104d9868f0fd4206d.jpg": "573664aa0ee4161e61f6f1376afbbbd74b25d6feee03130104d9868f0fd4206d",
@@ -2045,7 +1720,7 @@
     "mvp-assets/style-readability.css": "a491ba9dc9db4e113193d154d87f4604b5ed7a0c7cdb6ad2257aee29c62b7101",
     "mvp-assets/style.css": "d64276bdb29931cc23237d9713fbbf48dfab69af7c93fb0003b393489d8ae7b8",
     "mvp-assets/tanaan.js": "e28e8ebc0fb7562346647f436444088da45c19f8fcc48f2f9c7b5306e8c2b1ae",
-    "oma-kunta/index.html": "35906562ee4d209ffff577a48efe846b48659e5c419eccbcdff986179eed8d29",
+    "oma-kunta/index.html": "aa67083eb253ad518f6fdd45b7ca387769ae63c96d152367de214c621fb9ce9c",
     "oppaat/adventti-2026/index.html": "e7b52da32622c9d4028f60a17d54c3778bc80e0801f30ebc7e43fb1bd74235ea",
     "oppaat/adventti-2026/index.md": "a0a5f548144eb035ef5100a9a6e1c21f3aaeba33cfad8d53fc1cce61213bbb89",
     "oppaat/black-friday-2026/index.html": "8b0e0985a634fee372a6a94c0287018be001bb8cd8887705796a295604be1f56",
@@ -2067,7 +1742,7 @@
     "oppaat/itsenaisyyspaiva-2026/index.md": "d698ca76d2b0aa051cb8fcd9c21b01f2b86832b6f02abb2b405151b9133b02ca",
     "oppaat/joulu-2026/index.html": "091033245bbcb708bd0265cf59b3ad3b3c2fdfe4f085de040015f2cc4ab2a10b",
     "oppaat/joulu-2026/index.md": "b74189e4a6d5ce5ecc82d8ede8e74106ec9bd7b2f8e5ebf9e22354028baf4bf8",
-    "oppaat/joulumarkkinat-2026/index.html": "9f0c3a7c298b1cb4bef63b74fd420ac659656f3d7ba5103ebb7c0ea7144ba780",
+    "oppaat/joulumarkkinat-2026/index.html": "dc0d3d13bc61525314bdd11e42f89b6e9ec858ccfef929c767ef1920a9a1eb25",
     "oppaat/joulumarkkinat-2026/index.md": "d11124f5a9a2621861eb520e41f67e1e8685ce95d92bae7cca58dc46a6bccfac",
     "oppaat/joulupaketit-2026/index.html": "af889deee821df5cf9c6026fe4be17a0fe8b84cd8d0ab31096d084bf73e6727e",
     "oppaat/joulupaketit-2026/index.md": "56a4c064a9e33f9b92e07c219c21c7ed66f44969324831cfe953f9cf3e465c03",
@@ -2121,61 +1796,61 @@
     "oppaat/veronpalautus-2026/index.html": "f469cd829df5a709133756721003a8c35076a42c758707b4d272d89411dbfe03",
     "oppaat/veronpalautus-2026/index.md": "e3376272ee2839af9ecb56d5e27b28723de9bea673e4c4836aa7aa81e94bb9fd",
     "robots.txt": "6dc23d5568c5bc8604aa1f40cc531e4ba269d6434cad28e660c4d327f2527a13",
-    "rss.xml": "10cc1b0d8df79ab95020bd044d554baecf8780ccd7cc1c1e86798dcec402a8f1",
+    "rss.xml": "8bdbb143f21e324197149fd14514d01f4f3bdbe41e974ed8ab1c9c34b44be496",
     "seuraa/index.html": "e8e0e93ac0ccb709ca10347da089f7e12df454f0a5a431cd5983c53d522049f9",
-    "sitemap.xml": "60279b009690fe65ee0a750e9574ada508b7fbf066b05f522e50e3f96bffc6f6",
+    "sitemap.xml": "ef920e786c61d38641e84a927ee68fd448238f128b59b2fc1960165326577bb1",
     "syysloma-2026/index.html": "357ea1135f18306c5d327851c1204c4c980d126c64ba9652c62e2737e094f23c",
     "talous/menetelma/index.html": "3bdc4d9c80c3f8dffe2a3a3d5a9d0473e72b4ac54504231f2cfea12d4e9b9364",
-    "tanaan/index.html": "0d668e215f11fdf3a6ae88e66c6c65b38731742ea3ae93a6ea30450fa0877fe9",
+    "tanaan/index.html": "8a2432c3ed46011a57990a0bb6f7864e3f57accfda5722997df7f567039acf86",
     "tietoja/index.html": "1855f5f9654eb13bc99c06f961d9f4c37cf6f14b034f1bd8c040d2b92df83b18",
     "tietosuoja/index.html": "055d8ff1669e7585bd9d4f90e53cadc7ad8b5a909df39316bd92e588ac71fb1a",
-    "tuoreimmat/index.html": "71c57253e3dd84aa9035c8d4cb83334fc836e07bed4d90a89439f5cb3deee762",
-    "tuoreimmat/sivu/10/index.html": "ec3431d1aaa16191b9f6cdf867b26cdd5f668db32a52056d50eebabc1dc7498a",
-    "tuoreimmat/sivu/11/index.html": "130c8638a160da130e4bab39d6a26a4e4e126a4837a057a0ddbee5ffd5fe84df",
-    "tuoreimmat/sivu/12/index.html": "2074e6bc0a19a249ffbce6a348e504d04dc860fe02e723acb603ca37cd99ef8f",
-    "tuoreimmat/sivu/13/index.html": "5fba217dc14a6b558c7652df778b024465f2ca4228c34bc1ec9aa06ce5fe34e4",
-    "tuoreimmat/sivu/14/index.html": "1d82f82030ce613d5b2283abadf93d9e773d9dd11e2bf0e11c256c93ad8a6545",
-    "tuoreimmat/sivu/15/index.html": "f6ac96ad5a61cabf0eb0901fa1194961dfd38f5fc701c9ff3592d42787540e77",
-    "tuoreimmat/sivu/16/index.html": "9433b5ad50f11b474565539ddd3d9f6d5ea21ce84c0939802652b4b8ba46cbdd",
-    "tuoreimmat/sivu/17/index.html": "0239a83e699ae59455878f4ce03ae85c580b60476f6a214497d1702ec9062bfd",
-    "tuoreimmat/sivu/18/index.html": "3e5a26a0bc6bdea9d6d12c9d9af9c7f5187445941ebac99602859e198f0ba4a4",
-    "tuoreimmat/sivu/19/index.html": "f1d7c1aa6997bdce583792e7d2b5314cae3f03645c42ef632907098cb0a46499",
-    "tuoreimmat/sivu/2/index.html": "8665639e8bde96b3fdb642b30356ab45b2e915edcde97d132166ea83ec69df0e",
-    "tuoreimmat/sivu/20/index.html": "5faf42c815e8963f23688f2cc8922a9f497b5a97576cec370634be1cf792aee0",
-    "tuoreimmat/sivu/21/index.html": "87bc0d7f0dd953a9648045642aabd5ec1cbff2b4de89c4fc45ebe009dbdf189d",
-    "tuoreimmat/sivu/22/index.html": "fd6d515dacd9bba265562a6abc9a03510d2d814c079d90bbfa910d404e1b581d",
-    "tuoreimmat/sivu/23/index.html": "19451570b71a8a6476d3a5c3201599ad1b4d41b692d1acce3f9d1d407eeb0002",
-    "tuoreimmat/sivu/24/index.html": "fee403a45ebebe9974ca962345a16429552b2cde6ab6817e4a47f47cd5f8fbd1",
-    "tuoreimmat/sivu/25/index.html": "545c5ed30988918136bab6e829083b639ad1901544b1e3eebdf838a55031a213",
-    "tuoreimmat/sivu/26/index.html": "067c988d5c85108731b092ea245018e059a48ee77380f9f021652f3a7368092e",
-    "tuoreimmat/sivu/27/index.html": "60749a5d8f871fe9cbcaa2527604e96658d1203cc22f8b06ebdc87030b75d3ff",
-    "tuoreimmat/sivu/28/index.html": "d3c8a4982eb8643d66ba0d1d4712272d60e1cc293904e4c5dd8695c8ac4da61e",
-    "tuoreimmat/sivu/29/index.html": "aed2652495e9c21e1b1c5685e1496d39fb6d1fc07f95ad4d489db745a99fddef",
-    "tuoreimmat/sivu/3/index.html": "41b4200b2191ce16bbb1a3b6a56acaf9058c83e76f9015d03c4b57a03087c3d4",
-    "tuoreimmat/sivu/30/index.html": "bb4c5e552f21b4e6ecafb6022d6dd8c878e8e2ca688cdcde547f60bc1c29936c",
-    "tuoreimmat/sivu/31/index.html": "a294685fcea29d545b869fcfedd2682e2eac6b62eeabf8494f46308c9da3e486",
-    "tuoreimmat/sivu/32/index.html": "15a2854e2cf1ce67f362a217d862b3eab0d1430029fbf2c0293185a1cc4731f4",
-    "tuoreimmat/sivu/33/index.html": "2e25704ab299d353a297ed1d6fe368d475bf3d196ebef1a52bb102b71414c48a",
-    "tuoreimmat/sivu/34/index.html": "78ecc259110888b6c8bbb7f06fa42630cb4e009b156382dce40b7b08323f9f3e",
-    "tuoreimmat/sivu/35/index.html": "4a373a937858c525773f54d2c20f5edc2f5d079abc16efc42db10cb608c28791",
-    "tuoreimmat/sivu/36/index.html": "5be274d615f49b6e7df2278d5a1a3369df8d42e8303c388fd460cd276fa2ff51",
-    "tuoreimmat/sivu/37/index.html": "b09c909984a82b134769f93a0ba43ff684b996c7414e7f03f25eb37682712d16",
-    "tuoreimmat/sivu/38/index.html": "e30805260c9805d09b998a6f8a045b034ab063378f2bd7ad6e2755c098c2ae5c",
-    "tuoreimmat/sivu/39/index.html": "7f57616e99d1b2f724e6c2393b2b747624d36b300ad6e37e5dd7601188eee12e",
-    "tuoreimmat/sivu/4/index.html": "2792b37f487246901befc8d2d34f4836ecf04d4e0850a582790c4053ae429378",
-    "tuoreimmat/sivu/40/index.html": "274b8c8d95175c0feb36ea6f959f24be54cf31b971646892c9b6281e751cec1c",
-    "tuoreimmat/sivu/41/index.html": "9c7a9babb5c75323d473e75a39bd49ae8518a2722956e091def09118730b5fc0",
-    "tuoreimmat/sivu/42/index.html": "0afb864c8cec9ff78c95b7824bb75da0efe6e6b67db2276d56fddc02a814a35d",
-    "tuoreimmat/sivu/43/index.html": "ca856ba3717166c57f043c35dd10da521821c52593b7ca0e97bdc6c0703174d3",
-    "tuoreimmat/sivu/44/index.html": "7d28e007832cebf4ef6d6b158d1258ea4c4107f447adc511d44f586a21f69872",
-    "tuoreimmat/sivu/45/index.html": "581b666adb47d6dee7a4185c119834596657a4aa96d381706786b34434d80a49",
-    "tuoreimmat/sivu/46/index.html": "b65645e0503093c29648ceded79b7f45cb57f9f92030df4bc9dde45fe80be4b1",
-    "tuoreimmat/sivu/47/index.html": "a00909050f54f296848e1a63afe9bf8f40d68bf4344a9fd1d9fbc9fedfff10da",
-    "tuoreimmat/sivu/5/index.html": "17a170d5342b1675abd144e00e7571e5067c1ee3735350f3cabe8206be71541a",
-    "tuoreimmat/sivu/6/index.html": "c6a2d7573df909598e2ab26d992f0af0d2795dc58fd105c4fb3812e914c341d0",
-    "tuoreimmat/sivu/7/index.html": "960ab0f1429c566c6271c28640733038dba463193a313d8d80ff8b3cf5b14d73",
-    "tuoreimmat/sivu/8/index.html": "5d69b8873a67eb9bcb3ee070601117a2a03e9832a72a13bf3652d813b8a66a5d",
-    "tuoreimmat/sivu/9/index.html": "a5f3314a260fd9c72f9dfcf025837bdfba9852a3f48727b73acf8f241dfa4984",
+    "tuoreimmat/index.html": "9221488ca8711e886ed2acd0946ccd71f43bbb049c416f9842082bada1863274",
+    "tuoreimmat/sivu/10/index.html": "7735c9baeff1e56bc0d9a76b115b019fa9356c62e4e06b34080f61acd2e73a3f",
+    "tuoreimmat/sivu/11/index.html": "0b32bdc005150f4507de2b8888e59e1694601c6747733293e161ce3e77f14d4f",
+    "tuoreimmat/sivu/12/index.html": "cbb4dbef302288339c5e96229475a31efafe102392751d9763cd587f8068a33c",
+    "tuoreimmat/sivu/13/index.html": "299cfc8fe12301855d3bd9adf3365b6f4fca81909291a5d0aecf0f8b33369983",
+    "tuoreimmat/sivu/14/index.html": "ef0f6a56c58449ebdddf438b8347937c8e1d90fdaf13b90d3b5f6f6b9e83207f",
+    "tuoreimmat/sivu/15/index.html": "298088b52621e4c467025dfbcb55683f632e9bcae8dae799ccb7a0afd6bf30b1",
+    "tuoreimmat/sivu/16/index.html": "7b395bad4689f5338a4e08decd64ed94085c942557ff10807838f2354c00e305",
+    "tuoreimmat/sivu/17/index.html": "2587a956c6593582108534539ce3b113feae205fd9b4256524864b90ccda2fc8",
+    "tuoreimmat/sivu/18/index.html": "37ca8c6836dc434394c7f12557998d17eff262f85080bd9a79931764846ec03e",
+    "tuoreimmat/sivu/19/index.html": "d0651240b978b2af4693a4114b6d575fda812e188ef801c46272b267158d214e",
+    "tuoreimmat/sivu/2/index.html": "04b24c5e3579a836f229be3d5bc871449c386523a8469cd66296e3019ac2dddc",
+    "tuoreimmat/sivu/20/index.html": "3813aef69d6b3c1002f2b1a2974231774ffb91b0028eaa5a507a26fbd4a17aa4",
+    "tuoreimmat/sivu/21/index.html": "aa0b9745e8adb97eb622703a99fd7b1157a7de030b00a4a0d50aacaf906faefd",
+    "tuoreimmat/sivu/22/index.html": "0649309668019ec672226ea47a8a38a786a19ef53eeb5b5c0cc12064214d815b",
+    "tuoreimmat/sivu/23/index.html": "64063ae0ec4020bf8f968b6749fd11719565123557bb7af02c956d4da38d7d0f",
+    "tuoreimmat/sivu/24/index.html": "99bb28300610c9796b0a6396a8f8c4089dc1adeff45a1cafca8c287abb892cf1",
+    "tuoreimmat/sivu/25/index.html": "777f1c0eeb5ed52c889ad327704c13fb9bef1ce75aebfab24b0f7a9f524c8f1b",
+    "tuoreimmat/sivu/26/index.html": "6164542877223675e025553a8231c126d77c4c32ed5e17df4fee0e6b3a71429e",
+    "tuoreimmat/sivu/27/index.html": "4ac725f0a856796351406b576719dd0203c2e3381ec973ba2af95e735d9578a9",
+    "tuoreimmat/sivu/28/index.html": "91a1334ac0b9b5a259a5124e101e79d07d320def0b10545de51aff91a158df6a",
+    "tuoreimmat/sivu/29/index.html": "b1859c349fac727e18ac1942d4d86fb4798b175a7bb55c3184f61b0a774c87a1",
+    "tuoreimmat/sivu/3/index.html": "20e99fb86185cf6fdb73e9b8e9cb48efcc738d3605b8e69fc6fb8fe37728f53e",
+    "tuoreimmat/sivu/30/index.html": "3a20173627a37f6a4290cc4e57800a49860b4bc0d61bdf8838a19d655d69ce73",
+    "tuoreimmat/sivu/31/index.html": "548ee27fcd464578f2ed367201fe4a199dbacf7e4ffec437e80185e485f43cab",
+    "tuoreimmat/sivu/32/index.html": "4e8d5511bd9b8c9ac9d400c97ee085c95d4bd0ae9e85bd9e1db77462a41bb3dd",
+    "tuoreimmat/sivu/33/index.html": "026d3752a38e6ccf613ab388e4b17de3b44ae7fca4917e93837cad42878ca863",
+    "tuoreimmat/sivu/34/index.html": "ca89e261e07e4a76413caf197aea26dcf46cd6928571be64ee980c73c04738da",
+    "tuoreimmat/sivu/35/index.html": "9372a61a1870b025b1eef220a04738f79b522de96ff11aa82ffa0e55b2371107",
+    "tuoreimmat/sivu/36/index.html": "0cd4444d652c938d87e57352c439a142d398a5596ca3c7cd53de3dbdf736ace1",
+    "tuoreimmat/sivu/37/index.html": "8375dc5668362733f4ed7e2710adedb6b2425a61dff5c3a120f218652655fbd0",
+    "tuoreimmat/sivu/38/index.html": "b6b6c2f77804a3ba67aa5eb959005de6f1955d70c192fa5bc90f622211e13675",
+    "tuoreimmat/sivu/39/index.html": "4243f3bb07b7578b3ff13c310726f29f510251c4e742ebba19bab67ab7bd8657",
+    "tuoreimmat/sivu/4/index.html": "0a87d201b41fce415928e9173da8274bab24e5cd0bd6b14a0ff32f7c6d14cba5",
+    "tuoreimmat/sivu/40/index.html": "5b93eca6c1bc0e63928a0186205124f6a632eb42578b38047cbca73f8f059cb6",
+    "tuoreimmat/sivu/41/index.html": "a9e0ef59922a23e1a523ec45ba2ff11b56f6957275453d045a7045a3dff13dad",
+    "tuoreimmat/sivu/42/index.html": "a76fc5fa33b4296b23c55efa9a93625b2b79927992e17c6b5e948fa448be3d53",
+    "tuoreimmat/sivu/43/index.html": "7b9db21261bf844ad19d96c00f5cf2b7fb1dd8d01e18344ab5313f8cb654e54b",
+    "tuoreimmat/sivu/44/index.html": "9881453f6d557e0855bdece0f8cb9fe20c5cdf5317e87067ad5a999f282fcf7c",
+    "tuoreimmat/sivu/45/index.html": "d1e69d7c809c99ed3f1cb43f80aac8d1ddd47c43e90abc1f11fc12edb2a6197d",
+    "tuoreimmat/sivu/46/index.html": "37d8a8ff92db33f70d97cffd6bca79c9ffcc454f1cbac5d3830f01612f024878",
+    "tuoreimmat/sivu/47/index.html": "a5ba5c5e7c8f38c96a678cd724194d1c177bb24088d022fb664ae9b07f02fd5b",
+    "tuoreimmat/sivu/5/index.html": "17814f32de2dcd5b6742370e6d7c30a17f873645ff582eda85529e78398ab681",
+    "tuoreimmat/sivu/6/index.html": "55be51e0977b5745e951f98038c343050aa4b825e718159c77713f4d466c7afe",
+    "tuoreimmat/sivu/7/index.html": "c6cd1c1490595cfe51d2787973fbaafda393a2742a1c7a008a95ae320bc4c3c7",
+    "tuoreimmat/sivu/8/index.html": "9fa737a50b3a450a660a6d30695409dfec13555de56c5df53d94feb2541c345f",
+    "tuoreimmat/sivu/9/index.html": "19da42848c18cdacdeb184c293787d045a0615813b4ca93f7caf94ac8e600511",
     "uutiset/17f3a9e55a5d4d88935f20a8572a23b2522e0894cb422211d2e7f4022b290d36/index.html": "f8bba59d140818710fd0b40e5ea2acd3f6d2506cbd877d3547afff9fc7ca7049",
     "uutiset/23759dbb8476ae59710577bdfd0d4cba3960e107147aed62bf13cbb38659c5c1/index.html": "4e8b636f577e02f15669e12445b1ab4b6ea95f13bc60ac86179b39f96ce0dc64",
     "uutiset/38c33234e1a7981b6f66bfd1545876e5e55061ef2fe11e6664dfa123c3800986/index.html": "1b3db1560585175d085bebc71afb133498c294c57a408510c54ed527f8695b68",
@@ -2936,6 +2611,7 @@
     "uutiset/olli-rehn-eu-n-arktinen-lahettilas-puhuvat-oulussa-bfd7e533446d/index.html": "873c2720ff76b01c1676d9fabdd9aa212437f54da631fac653c088cd2bf9ae2c",
     "uutiset/omalaakarivertailu-laki-yksin-turvaa-hoidon-jatkuvuutta-625db4eba6cb/index.html": "e1d466dcd9399fa325fa4ebd94b4153a9d6a92672752b3877505e7997d803481",
     "uutiset/omankielinen-digikaveri-sai-vuoden-digitukitunnustuksen-302f86f5a897/index.html": "aba719457cae391f40707188536f21433f3d156cfadc893d9e8e1f87e629d192",
+    "uutiset/onnettomuus-sulki-kaistan-tiella-72-pieksamaella-8f0e77ad57bd/index.html": "e7181ca579b09b2e6bec976f42fe9168df451a275678b2d03338c9f0936cf9ef",
     "uutiset/oodi-juhlii-kahdeksatta-syntymapaivaansa-5-6-joulukuuta-1fcae2c7b5ca/index.html": "92dd0420f3c6c9ca60d7e16e37498098ba9de9e3a5780eadce09d03d664ac389",
     "uutiset/oodin-pommiuhkaus-oli-peraton-epailty-mies-otettiin-kiinni-b153771ef671/index.html": "4fd01e12c155784214a794abca8947cc32d097acc874705e24c25606063baf2f",
     "uutiset/opiskelijan-kaupunki-kysely-keraa-vastauksia-8-11-asti-3d4a2d5d422b/index.html": "8a1b0109f21cd14550736f6d034af34dab1c50bd109b1270ca2fb98e3bf5360d",
@@ -3594,137 +3270,136 @@
     "uutiset/zelenskyin-vierailu-katkaisee-liikennetta-helsingissa-6d2e6fa949b4/index.html": "5d5de56ec47cfd9af35022ab9c8d25158646c576531e6c0cff2d6f0766258faa",
     "uutiset/zelenskyin-vierailu-paattyi-liikenne-palautuu-normaaliksi-6fab564c2db2/index.html": "4a95add458185934d4acea2e5f8bc34cc524db503ba30c2c4d848ca48dea554c"
   },
-  "schema_version": 4,
-  "release_kind": "site_refresh",
-  "anchor_job_id": "8177f40d2f3cf9c9c41c3acf94727ae8360dcd2bf3b25b249e63449e42708bfa",
-  "anchor_article_file": "uutiset/huonon-ajokelin-riski-pohjoisessa-tiistaiaamuna-22-12-8177f40d2f3c/index.html",
-  "style_sha256": "d64276bdb29931cc23237d9713fbbf48dfab69af7c93fb0003b393489d8ae7b8",
+  "schema_version": 2,
   "packet": {
     "fixture": false,
     "image": {
-      "alt": "Kuvituskuva: Autoja ajaa pimeällä tiellä lumisateessa, ja vastaantulevien ajovalot valaisevat lumihiutaleita tuulilasin takana.",
-      "caption": "Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.",
+      "alt": "AI-generoitu kuva: Oranssit liikennekartiot ja keltaisena loistava nuolitaulu rajaavat kaistaa märällä tiellä lumisten puiden keskellä.",
+      "attempts": 1,
+      "caption": "AI-generoitu kuva. Ei valokuva tapahtumasta.",
       "classifier_output": {
         "category": "Kotimaa",
         "concepts": [
           {
-            "depictable_scene": "Kapea kaksikaistainen maantie kulkee lumisen havumetsän läpi pimeänä aamuyönä. Tiheä lumisade näkyy katuvalojen valokeiloissa, tien pinta on lumen peitossa ja siinä näkyy pyöränuria, ja tienreunassa on ohuita lumikeppejä.",
+            "depictable_scene": "A snowy two-lane highway at night where one lane is blocked by a diagonal row of orange-and-white traffic cones leading to a barrier trailer with a flashing amber arrow light. The open lane continues beside it, and the wet asphalt reflects the amber glow between snowbanks and dark conifer trees.",
             "must_avoid": [
               "people",
               "faces",
-              "hands",
-              "vehicles in a crash",
-              "readable text or road signs with text",
-              "logos"
+              "hands or other body parts",
+              "crashed or damaged vehicles",
+              "injured persons",
+              "readable text, signs or logos"
             ],
             "must_show": [
-              "snow-covered road with tire ruts",
-              "heavy falling snow in streetlight glow"
+              "orange traffic cones blocking one lane",
+              "flashing amber warning light"
             ],
             "rank": 1,
             "safe_to_generate": true,
             "search_queries": [
-              "lumisade maantie pimeä",
-              "snowy road night Finland",
-              "Rovaniemi lumisade tie",
-              "snow covered road ruts",
-              "Lapland snowfall forest road"
+              "tie 72 kaista suljettu",
+              "traffic cones closed lane night",
+              "lane closure winter highway",
+              "liikennekartiot suljettu ajokaista",
+              "amber arrow board road closure"
             ],
-            "subject": "lumisade pohjoisen maantiellä aamuyöllä"
+            "subject": "Suljettu ajokaista tiellä 72"
           },
           {
-            "depictable_scene": "Henkilöautot ajavat hitaasti peräkkäin lumisella valtatiellä pimeänä talviaamuna, ajovalot palavat ja lumihiutaleet näkyvät valoissa. Kuljettajia voi näkyä tuulilasien läpi.",
+            "depictable_scene": "A real news photograph of an evening road accident scene on a Finnish winter highway. Rescue or police personnel in reflective vests direct traffic past one closed lane, with emergency vehicle lights visible.",
             "must_avoid": [
-              "crashed vehicles",
-              "injured people",
-              "identifiable license plates"
+              "identifiable victims",
+              "injuries or blood",
+              "close-up faces of people involved"
             ],
             "must_show": [
-              "cars with headlights on snowy highway",
-              "falling snow"
+              "emergency vehicles with blue lights",
+              "responders in reflective vests"
             ],
             "rank": 2,
             "safe_to_generate": false,
             "search_queries": [
-              "liikenne lumisade Lappi",
-              "cars snowy highway night",
-              "Kainuu talviliikenne",
-              "traffic heavy snowfall Finland",
-              "slow traffic snow headlights"
+              "Pieksämäki onnettomuus tie 72",
+              "tie 72 Pieksämäki",
+              "road accident scene Finland winter",
+              "emergency vehicles highway night",
+              "pelastuslaitos onnettomuuspaikka maantie"
             ],
-            "subject": "liikenne lumisateessa"
+            "subject": "Onnettomuuspaikka Pieksämäellä"
           },
           {
-            "depictable_scene": "Tasaisen, lumisen peltomaiseman halki kulkee suora maantie hämärässä aamussa. Lunta sataa vinosti, tien reunoilla on lumivalleja ja kaukana erottuu matala metsänreuna.",
+            "depictable_scene": "A licensed real photograph of the Fintraffic road traffic management centre control room, with a large wall of monitors showing road maps and traffic camera feeds and operators at their workstations.",
             "must_avoid": [
-              "people",
-              "faces",
-              "hands",
-              "vehicles",
-              "readable text or road signs with text"
+              "invented interior of the real control room",
+              "fabricated screen content tied to this accident"
             ],
             "must_show": [
-              "straight snowy road across flat open fields",
-              "snowfall in dim morning light"
+              "wall of monitors with road maps",
+              "control room workstations"
             ],
             "rank": 3,
-            "safe_to_generate": true,
+            "safe_to_generate": false,
             "search_queries": [
-              "Pohjois-Pohjanmaa lumisade tie",
-              "snowy rural road flat fields",
-              "lumisade peltotie aamu",
-              "snowbanks along country road"
+              "Fintraffic Tieliikennekeskus valvomo",
+              "Fintraffic traffic management centre",
+              "traffic control room monitors",
+              "Tieliikennekeskus Tampere"
             ],
-            "subject": "lumisade Pohjois-Pohjanmaata halkovalla tiellä"
+            "subject": "Fintrafficin Tieliikennekeskuksen valvomo"
           }
         ],
         "version": "article-first-v1"
       },
-      "credit": "Photo by Brett Jordan on Unsplash",
-      "depicted": null,
-      "generated": false,
-      "hotlink": true,
-      "license": "Unsplash License",
-      "license_url": "https://unsplash.com/license",
+      "credit": "AI-kuvitus",
+      "depicted": "Orange-and-white traffic cones close one lane of a wet two-lane road beside a trailer displaying an illuminated amber arrow and warning lights. Snowbanks and dark conifers line the road at night. No people or readable text are visible.",
+      "generated": true,
+      "license": "AI-generated image",
+      "license_url": "https://uutistenlukija.fi/ai-kuvat/",
+      "local_path": "media/521f0e0df3e74017114c23e9249b04df2cc16972afaa1b43ee9c4a9b4d4fde93.jpg",
+      "model": "codex-oauth:gpt-image-2",
       "pixel_review": {
-        "alt_fi": "Autoja ajaa pimeällä tiellä lumisateessa, ja vastaantulevien ajovalot valaisevat lumihiutaleita tuulilasin takana.",
+        "alt_fi": "Oranssit liikennekartiot ja keltaisena loistava nuolitaulu rajaavat kaistaa märällä tiellä lumisten puiden keskellä.",
         "approved": true,
-        "article_text_sha256": "5dd30e51b62a2dcaa4fffe73ffbaf2f5fe35e28ddd4d6d7f68e414f113d4ec86",
-        "concept_sha256": "cfd8c09b03aa6e2f69e9dc7a903c8eb2e51e656b3698f86d40a292de17459bc7",
-        "description": "Nighttime road traffic viewed through a windshield, with cars ahead, bright oncoming headlights and falling snow illuminated over the road.",
+        "article_text_sha256": "b2d742d046df54ea7514227d02b96750997999fac261dfe81065a59eab5d88a2",
+        "concept_sha256": "29920f19b4dceaf391ce52c23145a7b2e40e8dda6b3f3a78c05582d0cb76deca",
+        "description": "Orange-and-white traffic cones close one lane of a wet two-lane road beside a trailer displaying an illuminated amber arrow and warning lights. Snowbanks and dark conifers line the road at night. No people or readable text are visible.",
         "fit_score": 9,
-        "image_sha256": "e1e55bfdaaeeb4c4199a5586259548e62a19dc8c08c7344c67c1a8030b4c1407",
+        "image_sha256": "521f0e0df3e74017114c23e9249b04df2cc16972afaa1b43ee9c4a9b4d4fde93",
         "model": "codex-oauth:gpt-6.1-sol",
         "must_show_visible": [
           true,
           true
         ],
         "no_people": true,
-        "reason": "The visible cars, headlights and falling snow directly illustrate the article's subject of potentially poor driving conditions caused by snowfall. Darkness, glare and reduced visibility support the selected scene, without establishing the forecast's location, date or traffic speed.",
-        "reviewed_at": "2026-12-20T08:13:32.553121+00:00"
+        "reason": "The scene closely matches the selected concept and concretely illustrates a lane closure relevant to the article. Amber warning lights are visibly illuminated, although flashing cannot be confirmed from a still image. The scene does not establish the actual accident location.",
+        "reviewed_at": "2026-12-20T18:16:06.765142+00:00",
+        "text_audit": {
+          "examples": [],
+          "readable_text_present": false
+        }
       },
       "pixels": {
-        "height": 1152,
+        "height": 1024,
         "mode": "RGB",
-        "variance": 2882.2,
+        "variance": 4175.2,
         "width": 1536
       },
+      "prompt_sha256": "3bc93e47a33791e6a1f3ba7fa63135219019038810a140849f1231f0dc8f3b14",
+      "prompt_version": "imagery-v4-article-first-exact-concept",
       "relevance_check": {
         "accepted": true,
-        "evidence": "Nighttime road traffic viewed through a windshield, with cars ahead, bright oncoming headlights and falling snow illuminated over the road.",
+        "evidence": "A snowy two-lane highway at night where one lane is blocked by a diagonal row of orange-and-white traffic cones leading to a barrier trailer with a flashing amber arrow light. The open lane continues beside it, and the wet asphalt reflects the amber glow between snowbanks and dark conifer trees.",
         "matched": [
-          "cars",
-          "falling",
-          "headlights",
-          "snow",
-          "traffic"
+          "orange traffic cones blocking one lane",
+          "flashing amber warning light"
         ],
-        "method": "vision",
-        "reason": "Exact-pixel full-article score meets the 8/10 threshold"
+        "method": "generation",
+        "reason": "generated from the accepted scene"
       },
+      "review_note": "Tekoälyn tuottama kuva vastaa valittua konkreettista aihetta. Artikkeli kertoo selvästi, ettei kuva ole valokuva tapahtumasta. Kuva ei esitä tunnistettavaa todellista henkilöä.",
       "selection_evidence": {
-        "article_text_sha256": "5dd30e51b62a2dcaa4fffe73ffbaf2f5fe35e28ddd4d6d7f68e414f113d4ec86",
-        "decision_sha256": "a0e45e944982e69fd4c42e2ee19bba6bf2815475981c3edfa6023f74714b737d",
+        "article_text_sha256": "b2d742d046df54ea7514227d02b96750997999fac261dfe81065a59eab5d88a2",
+        "decision_sha256": "8c05a3ce8306caf63beb20b633b6719c7da91d7a0c9119cb2b44a92eded92e56",
         "minimum_real_fit": 8,
         "searches": [
           {
@@ -3733,165 +3408,210 @@
             "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "lumisade maantie pimeä",
-              "snowy road night Finland",
-              "Rovaniemi lumisade tie"
+              "tie 72 kaista suljettu",
+              "traffic cones closed lane night",
+              "lane closure winter highway"
             ]
           },
           {
             "candidates": [
               {
                 "approved": false,
-                "fit_score": 4,
-                "image_sha256": "8d3cf6d6377c9379938b814deeb10553e05cec1204433cccff17816cbf1c69cd",
+                "fit_score": 0,
+                "image_sha256": "453be4e6af70947ca82d41e9df6842dfdd41257171a1b3e4aff9c864130dee05",
                 "license": "Unsplash License",
-                "reason": "The snow provides only a broad winter connection to the article about snowfall impairing driving conditions. The visible scene does not show a road or either required element of the selected concept. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/a-snow-covered-field-with-trees-in-the-background-tYFJ4Xd9Fpk?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The building does not illustrate the reported road accident or selected lane closure scene. No traffic cones or amber warning light are visible. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/red-and-white-wooden-house-G8SIyGjPUvY?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
-                "fit_score": 7,
-                "image_sha256": "2093fe13564ff33155207bbfa34c828594c5fb5e6c59a94584bf2764d0292097",
+                "fit_score": 2,
+                "image_sha256": "4bd30f37338098fbea4441094db0d2fcbe188d71e4e21cd06456ab679d3ce865",
                 "license": "Unsplash License",
-                "reason": "The snowy road and tire ruts illustrate winter driving conditions, but the selected concept requires heavy falling snow in streetlight glow, which is absent from the visible scene. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/pine-trees-covered-with-snow-_I2kdWYp--w?utm_source=uutistenlukija&utm_medium=referral"
-              }
-            ],
-            "concept_rank": 1,
-            "outcome": "no_qualifying_candidate",
-            "provider": "unsplash",
-            "queries": [
-              "lumisade maantie pimeä",
-              "snowy road night Finland",
-              "Rovaniemi lumisade tie"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 1,
-            "outcome": "no_qualifying_candidate",
-            "provider": "wikimedia",
-            "queries": [
-              "lumisade maantie pimeä",
-              "snowy road night Finland",
-              "Rovaniemi lumisade tie"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 1,
-            "outcome": "no_qualifying_candidate",
-            "provider": "google",
-            "queries": [
-              "lumisade maantie pimeä",
-              "snowy road night Finland",
-              "Rovaniemi lumisade tie"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
-            "provider": "pexels",
-            "queries": [
-              "liikenne lumisade Lappi",
-              "cars snowy highway night",
-              "Kainuu talviliikenne"
-            ]
-          },
-          {
-            "candidates": [
-              {
-                "approved": true,
-                "fit_score": 9,
-                "image_sha256": "e1e55bfdaaeeb4c4199a5586259548e62a19dc8c08c7344c67c1a8030b4c1407",
-                "license": "Unsplash License",
-                "reason": "The visible cars, headlights and falling snow directly illustrate the article's subject of potentially poor driving conditions caused by snowfall. Darkness, glare and reduced visibility support the selected scene, without establishing the forecast's location, date or traffic speed.",
-                "source_url": "https://unsplash.com/photos/driving-on-a-wet-road-at-night-with-headlights-CI9HnDmRjH0?utm_source=uutistenlukija&utm_medium=referral"
-              }
-            ],
-            "concept_rank": 2,
-            "outcome": "accepted",
-            "provider": "unsplash",
-            "queries": [
-              "liikenne lumisade Lappi",
-              "cars snowy highway night",
-              "Kainuu talviliikenne"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 3,
-            "outcome": "no_qualifying_candidate",
-            "provider": "pexels",
-            "queries": [
-              "Pohjois-Pohjanmaa lumisade tie",
-              "snowy rural road flat fields",
-              "lumisade peltotie aamu"
-            ]
-          },
-          {
-            "candidates": [
-              {
-                "approved": false,
-                "fit_score": 4,
-                "image_sha256": "6cd18e7da3be2a2346f8467d70f4a381e677b8efc77178f01bb4bc2bf24de86a",
-                "license": "Unsplash License",
-                "reason": "The snowy landscape relates broadly to northern winter conditions, but it does not show a straight snowy road across open fields or visible falling snow. It therefore does not concretely illustrate the selected scene or the article's hazardous driving conditions. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/an-aerial-view-of-a-snow-covered-forest-IPSB5Jcft-A?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The image shows a tram rather than the article's road accident or a closed highway lane. Neither orange traffic cones blocking a lane nor an amber warning light is visible, and the scene does not match the selected winter nighttime road closure concept. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/red-and-white-bus-N7bruK4454k?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
-                "fit_score": 6,
-                "image_sha256": "3932cbb218d3cdd28db42837a7c4bd568a63f13ed3f212a164b2ad285aef4a8e",
+                "fit_score": 1,
+                "image_sha256": "9f57802463515c8d61591aa69d433d11564e1b8a57ba7164a50e3e798b53c3ed",
                 "license": "Unsplash License",
-                "reason": "The snowy street relates to winter driving conditions, but it runs between houses rather than across flat open fields. Falling snow and dim morning conditions are not clearly shown, and a distant pedestrian conflicts with the selected concept. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/a-snowy-street-with-houses-and-a-street-light-3zc-i79Fw04?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The tram and platform do not illustrate the article's road accident or closed highway lane. Neither orange traffic cones blocking a lane nor an amber warning light is visible, and a person is present. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/a-black-and-white-photo-of-a-train-at-a-train-station-qN2aHkaF8jE?utm_source=uutistenlukija&utm_medium=referral"
               },
-              {
-                "approved": false,
-                "fit_score": 4,
-                "image_sha256": "22d84da3053951371866b6c80d16ea0f9ca9a53942fd23da4f1d7354f261f653",
-                "license": "Unsplash License",
-                "reason": "The snow provides only a broad winter connection to the traffic-weather article. The image shows a sunny recreation area rather than a straight road across flat fields, and no snowfall or dim morning light is visible. People are also present despite the concept's exclusion. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/sunny-ski-resort-scene-with-fresh-snow-exCYNSvnScA?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 4,
-                "image_sha256": "3866d9d75172e98c23eab036508393bf833e362386fa90bad83b23c266592699",
-                "license": "Unsplash License",
-                "reason": "The snow provides broad winter context, but the scene shows a building complex and yard rather than a straight snowy road across open fields. Falling snow and morning timing are not clearly visible, so neither required concept element is established. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/a-small-church-in-the-middle-of-a-snowy-field-mK3r6olsK08?utm_source=uutistenlukija&utm_medium=referral"
-              }
-            ],
-            "concept_rank": 3,
-            "outcome": "no_qualifying_candidate",
-            "provider": "unsplash",
-            "queries": [
-              "Pohjois-Pohjanmaa lumisade tie",
-              "snowy rural road flat fields",
-              "lumisade peltotie aamu"
-            ]
-          },
-          {
-            "candidates": [
               {
                 "approved": false,
                 "fit_score": 5,
-                "image_sha256": "290759d05bd0c13befd43166a552082fe8ab93cc6b5bcaef4b71e0cd6bfcc77d",
-                "license": "CC BY-SA 4.0",
-                "reason": "The snow provides broad context for the article's winter weather warning, but the image shows a woodland path rather than a straight road across flat open fields. Falling snow and dim morning light are not clearly visible. One or more required concept elements are not visible.",
-                "source_url": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,%20Dernekamp,%20W%C3%A4ldchen%20beim%20Haus%20Visbeck%20--%202021%20--%204449.jpg"
+                "image_sha256": "c9edb9233e25d4797c72d2d971b357643045d64e82571c5a831226cb631e4b89",
+                "license": "Unsplash License",
+                "reason": "The cone has a general connection to traffic restrictions, but it does not visibly block a lane. The required flashing amber warning light is absent, and the scene does not depict the selected highway lane closure. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/orange-and-white-traffic-cone-p3Ip8U0eNNM?utm_source=uutistenlukija&utm_medium=referral"
+              }
+            ],
+            "concept_rank": 1,
+            "outcome": "no_qualifying_candidate",
+            "provider": "unsplash",
+            "queries": [
+              "tie 72 kaista suljettu",
+              "traffic cones closed lane night",
+              "lane closure winter highway"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 1,
+            "outcome": "no_qualifying_candidate",
+            "provider": "wikimedia",
+            "queries": [
+              "tie 72 kaista suljettu",
+              "traffic cones closed lane night",
+              "lane closure winter highway"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 1,
+            "outcome": "no_qualifying_candidate",
+            "provider": "google",
+            "queries": [
+              "tie 72 kaista suljettu",
+              "traffic cones closed lane night",
+              "lane closure winter highway"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 2,
+            "outcome": "no_qualifying_candidate",
+            "provider": "pexels",
+            "queries": [
+              "Pieksämäki onnettomuus tie 72",
+              "tie 72 Pieksämäki",
+              "road accident scene Finland winter"
+            ]
+          },
+          {
+            "candidates": [
+              {
+                "approved": false,
+                "fit_score": 4,
+                "image_sha256": "320d7e5996e3569f10fea1d496162c62f8a25a07053e93d700c14c03b2e4b630",
+                "license": "Unsplash License",
+                "reason": "The winter road provides only broad context for the article. No accident, closed lane, emergency vehicles with blue lights, or responders in reflective vests are visible, and the location cannot be verified from the pixels. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/a-snow-covered-road-surrounded-by-trees-under-a-blue-sky-i9eg7BY2Yc4?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 4,
+                "image_sha256": "3231c74e34ee8c219125f20893bb8c9bab6901bb2aa41d06d13c2a4f767695c3",
+                "license": "Unsplash License",
+                "reason": "The winter road provides only broad traffic context. It shows no accident, closed lane, emergency vehicles with blue lights, or responders in reflective vests, and the visible location cannot be verified as the article's accident site. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/road-covered-with-snow-phv0kzqMJyk?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 4,
+                "image_sha256": "41d59d870c89ec6332071fe91b1015d3d5a819426aa880fc6cd581bbbfff4efc",
+                "license": "Unsplash License",
+                "reason": "The winter road provides only broad traffic context. It shows neither an accident nor a closed lane, blue emergency lights or responders in reflective vests. The visible route number 83 also differs from the article's road 72. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/red-car-on-snowy-forest-road-4tVAWayYO0k?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 4,
+                "image_sha256": "bc9430f07156ab58c386775148cf706bd9c4cc0052c54c540f529df1604ca2ab",
+                "license": "Unsplash License",
+                "reason": "The winter road provides only general traffic context. No accident, closed lane, emergency vehicles with blue lights, or responders in reflective vests are visible, and the location cannot be verified from the pixels. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/driving-on-a-snowy-road-at-dusk-CeKueeLtw0Y?utm_source=uutistenlukija&utm_medium=referral"
+              }
+            ],
+            "concept_rank": 2,
+            "outcome": "no_qualifying_candidate",
+            "provider": "unsplash",
+            "queries": [
+              "Pieksämäki onnettomuus tie 72",
+              "tie 72 Pieksämäki",
+              "road accident scene Finland winter"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 2,
+            "outcome": "no_qualifying_candidate",
+            "provider": "wikimedia",
+            "queries": [
+              "Pieksämäki onnettomuus tie 72",
+              "tie 72 Pieksämäki",
+              "road accident scene Finland winter"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 2,
+            "outcome": "no_qualifying_candidate",
+            "provider": "google",
+            "queries": [
+              "Pieksämäki onnettomuus tie 72",
+              "tie 72 Pieksämäki",
+              "road accident scene Finland winter"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 3,
+            "outcome": "no_qualifying_candidate",
+            "provider": "pexels",
+            "queries": [
+              "Fintraffic Tieliikennekeskus valvomo",
+              "Fintraffic traffic management centre",
+              "traffic control room monitors"
+            ]
+          },
+          {
+            "candidates": [
+              {
+                "approved": false,
+                "fit_score": 2,
+                "image_sha256": "de934808fbc583f816e28d9c8c8986429f8e16c936a67208d6bfa6e20208f6ce",
+                "license": "Unsplash License",
+                "reason": "The image shows parking restriction signs, not the selected traffic management control room. Neither a wall of monitors with road maps nor control room workstations is visible, and the scene has no concrete visible connection to the reported accident or lane closure. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/several-traffic-signs-lined-up-on-orange-wall-background-towhD1B5ngE?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 4,
+                "image_sha256": "53c2da078374c5ec3f79321dfce52c19c55433952d25b8b3cc8528664add512d",
+                "license": "Unsplash License",
+                "reason": "The image shows a road junction, not a traffic management control room. Neither required element is visible, and there is no visible accident or closed lane connecting the scene concretely to the reported incident. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/yellow-truck-and-cars-at-a-road-intersection-GOmj27PqhuA?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 4,
+                "image_sha256": "e7d2263b9e9f6d56467879bd8fd294f3d8ff269e716bcd8600473313c7807d11",
+                "license": "Unsplash License",
+                "reason": "The outdoor street scene does not show the selected traffic management control room, a wall of monitors with road maps, or control room workstations. It also shows no accident or closed traffic lane connected to the article. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/no-through-road-sign-and-buildings-M6DBrn0KL_M?utm_source=uutistenlukija&utm_medium=referral"
               }
             ],
             "concept_rank": 3,
             "outcome": "no_qualifying_candidate",
+            "provider": "unsplash",
+            "queries": [
+              "Fintraffic Tieliikennekeskus valvomo",
+              "Fintraffic traffic management centre",
+              "traffic control room monitors"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 3,
+            "outcome": "no_qualifying_candidate",
             "provider": "wikimedia",
             "queries": [
-              "Pohjois-Pohjanmaa lumisade tie",
-              "snowy rural road flat fields",
-              "lumisade peltotie aamu"
+              "Fintraffic Tieliikennekeskus valvomo",
+              "Fintraffic traffic management centre",
+              "traffic control room monitors"
             ]
           },
           {
@@ -3900,203 +3620,193 @@
             "outcome": "no_qualifying_candidate",
             "provider": "google",
             "queries": [
-              "Pohjois-Pohjanmaa lumisade tie",
-              "snowy rural road flat fields",
-              "lumisade peltotie aamu"
+              "Fintraffic Tieliikennekeskus valvomo",
+              "Fintraffic traffic management centre",
+              "traffic control room monitors"
             ]
           }
         ],
         "selected": {
-          "concept_rank": 2,
+          "concept_rank": 1,
           "fit_score": 9,
-          "image_sha256": "e1e55bfdaaeeb4c4199a5586259548e62a19dc8c08c7344c67c1a8030b4c1407",
-          "kind": "real"
+          "image_sha256": "521f0e0df3e74017114c23e9249b04df2cc16972afaa1b43ee9c4a9b4d4fde93",
+          "kind": "generated"
         },
         "version": "article-first-v1"
       },
-      "source_url": "https://unsplash.com/photos/driving-on-a-wet-road-at-night-with-headlights-CI9HnDmRjH0?utm_source=uutistenlukija&utm_medium=referral",
-      "stock_provenance": {
-        "download_tracking": {
-          "successful": true,
-          "url": "https://api.unsplash.com/photos/CI9HnDmRjH0/download?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxfHxjYXJzJTIwc25vd3klMjBoaWdod2F5JTIwbmlnaHR8ZW58MHwwfHx8MTc5Nzc1NDQwM3ww"
-        },
-        "image_url": "https://images.unsplash.com/photo-1765389122313-e8eb73621ed1?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxfHxjYXJzJTIwc25vd3klMjBoaWdod2F5JTIwbmlnaHR8ZW58MHwwfHx8MTc5Nzc1NDQwM3ww&w=1536&q=80&fm=jpg&fit=crop",
-        "photo_id": "CI9HnDmRjH0",
-        "photo_url": "https://unsplash.com/photos/driving-on-a-wet-road-at-night-with-headlights-CI9HnDmRjH0?utm_source=uutistenlukija&utm_medium=referral",
-        "photographer": "Brett Jordan",
-        "photographer_url": "https://unsplash.com/@brett_jordan?utm_source=uutistenlukija&utm_medium=referral",
-        "provider": "unsplash",
-        "query": "cars snowy highway night",
-        "retrieved_at": "2026-12-20T08:13:23Z"
-      },
-      "stock_provenance_sha256": "5f23baebe7fc3e4f7e4631483184854921e223451663aafa6f268d7d98cd73cf",
-      "url": "https://images.unsplash.com/photo-1765389122313-e8eb73621ed1?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxfHxjYXJzJTIwc25vd3klMjBoaWdod2F5JTIwbmlnaHR8ZW58MHwwfHx8MTc5Nzc1NDQwM3ww&w=1536&q=80&fm=jpg&fit=crop"
+      "sha256": "521f0e0df3e74017114c23e9249b04df2cc16972afaa1b43ee9c4a9b4d4fde93",
+      "source_url": "https://uutistenlukija.fi/ai-kuvat/",
+      "subject": "Suljettu ajokaista tiellä 72",
+      "url": "https://uutistenlukija.fi/media/521f0e0df3e74017114c23e9249b04df2cc16972afaa1b43ee9c4a9b4d4fde93.jpg"
     },
     "publication_basis": {
       "policy": "official-text-v1",
       "policy_sha256": "d01ef84b79a4da8fa0dfa006a670e7fcb06acd84f4a5adaa43a0536b0f4742c8",
-      "provider": "fmi-warnings",
+      "provider": "fintraffic-traffic",
       "related_sources": 0,
-      "source_endpoint": "https://alerts.fmi.fi/cap/feed/atom_fi-FI.xml",
-      "source_fields_sha256": "ced1e697ad6bed44642af5b30d07c4f6e1f3e87a9114196dd4a79818448f900e",
-      "source_sha256": "e3a485e281cee85a962a42544d1f047259c180bcb1ef5147c2c57512b01ee18c",
-      "story_key": "fmi-warning:2026-12-22:trafficWeather:Moderate"
+      "source_endpoint": "https://tie.digitraffic.fi/api/traffic-message/v1/messages?situationType=TRAFFIC_ANNOUNCEMENT&inactiveHours=0",
+      "source_fields_sha256": "b1ac5fa3bcb9aeddfba13a08d8d95684db318e5c6885a48352ebe17fc7865515",
+      "source_sha256": "d31c1ba86ded19ee3beb896e5291c1d94f1aa28253c538965b15d38302ee34e6",
+      "story_key": "fintraffic-traffic:GUID50475062"
     },
     "sources": [
       {
         "id": "A",
-        "published_at": "2026-12-20T06:41:16+00:00",
-        "publisher": "Ilmatieteen laitos",
+        "published_at": "2026-12-20T17:19:51.259000+00:00",
+        "publisher": "Fintraffic / Digitraffic",
         "reuse": {
           "changes": "Itsenäinen suomenkielinen uutisteksti; lähteen tietoja on tiivistetty.",
-          "license": "Creative Commons Nimeä 4.0 Kansainvälinen (CC BY 4.0)",
+          "license": "Creative Commons 4.0 Nimeä (CC BY 4.0)",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
-          "notice": "Lähde: Ilmatieteen laitos, CC BY 4.0",
-          "url": "https://www.ilmatieteenlaitos.fi/avoin-data-lisenssi"
+          "notice": "Liikennetietojen lähde Fintraffic / digitraffic.fi, lisenssi CC 4.0 BY",
+          "url": "https://www.digitraffic.fi/kayttoehdot/"
         },
-        "text": "Ilmatieteen laitoksen CAP-varoituspäivitys julkaistiin 20.12.2026 klo 08.41 (Suomen aika).\nVaroitustyyppi: Liikennesää. Vakavuus: Moderate. Väri: yellow. Alueet: Pohjois-Pohjanmaa, Sodankylä, Rovaniemi, Kainuu, Posio, Kemijärvi, Savukoski, Salla, Pelkosenniemi ja Ranua.\nKeltainen liikennesää: Paikoin maan pohjoisosa, ti 0.00 - 8.00 Alueet: Pohjois-Pohjanmaa, Sodankylä, Rovaniemi, Kainuu, Posio, Kemijärvi, Savukoski, Salla, Pelkosenniemi ja Ranua. Voimassa 22.12.2026 klo 00.00 (Suomen aika)–22.12.2026 klo 08.00 (Suomen aika). Kuvaus: Liikennesää: Huonon ajokelin todennäköisyys on 30 % maanantain ja tiistain välisenä yönä ja tiistaina aamulla lumisateen vuoksi. Varoituksessa ilmoitettu tyypillinen vaikutus: Liikenteen sujuvuus heikentyy ja keskinopeus laskee. Onnettomuusriski on kohonnut. Varmuus: Possible.",
-        "title": "Liikennesää tiistaina: Pohjois-Pohjanmaa ja Sodankylä sekä 8 muuta aluetta",
-        "url": "https://www.ilmatieteenlaitos.fi/varoitukset"
+        "text": "Tie 72, Pieksämäki. Liikennetiedote onnettomuudesta.\nSijainti: Tie 72 välillä Mikkeli - Pieksämäki, Pieksämäki.\nTarkempi paikka: Välillä Virtasalmentie - Rikonlahti, Vehmaskyläntie.\nTiedotteen versio: 8. Tiedotetyyppi: ACCIDENT_REPORT. Lähettäjä: Fintraffic Tieliikennekeskus.\nJulkaistu 20.12.2026 klo 18.53 (Suomen aika); viimeisin versio 20.12.2026 klo 19.19 (Suomen aika).\nTilanne alkaa 20.12.2026 klo 18.53 (Suomen aika).\nLiikennevaikutukset: Onnettomuus; Ajokaista suljettu liikenteeltä.\nLisätieto: Liikenne- ja kelitiedot verkossa: https://liikennetilanne.fintraffic.fi/",
+        "title": "Tie 72, Pieksämäki. Liikennetiedote onnettomuudesta.",
+        "url": "https://tie.digitraffic.fi/api/traffic-message/v1/messages/GUID50475062"
       }
     ],
-    "story_key": "fmi-warning:2026-12-22:trafficWeather:Moderate",
+    "story_key": "fintraffic-traffic:GUID50475062",
     "supporting_documents": [
       {
         "id": "RIGHTS",
         "purpose": "structured-data reuse permission; not news or image evidence",
-        "retrieved_at": "2026-12-20T08:09:06.077850+00:00",
-        "sha256": "aca98b830cc348211d4e0045768ca4758dc929112ea4eefd1f7ce29829978d7c",
-        "text": "Ilmatieteen laitoksen avoimen datan palvelussa sovelletaan Creative Commons Nimeä 4.0 Kansainvälinen -lisenssiä (CC BY 4.0).",
-        "url": "https://www.ilmatieteenlaitos.fi/avoin-data-lisenssi"
+        "retrieved_at": "2026-12-20T17:33:30.748463+00:00",
+        "sha256": "a395d736def74844c9a059da409501be314a5c3ce4fd582c4bddb58a1c710bd0",
+        "text": "Fintrafficin avoimen datan aineistoja koskee Creative Commons 4.0 Nimeä -käyttölupa.",
+        "url": "https://www.digitraffic.fi/kayttoehdot/"
       }
     ]
   },
   "draft": {
     "category": "Kotimaa",
     "image": {
-      "alt": "Kuvituskuva: Autoja ajaa pimeällä tiellä lumisateessa, ja vastaantulevien ajovalot valaisevat lumihiutaleita tuulilasin takana.",
-      "caption": "Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.",
+      "alt": "AI-generoitu kuva: Oranssit liikennekartiot ja keltaisena loistava nuolitaulu rajaavat kaistaa märällä tiellä lumisten puiden keskellä.",
+      "attempts": 1,
+      "caption": "AI-generoitu kuva. Ei valokuva tapahtumasta.",
       "classifier_output": {
         "category": "Kotimaa",
         "concepts": [
           {
-            "depictable_scene": "Kapea kaksikaistainen maantie kulkee lumisen havumetsän läpi pimeänä aamuyönä. Tiheä lumisade näkyy katuvalojen valokeiloissa, tien pinta on lumen peitossa ja siinä näkyy pyöränuria, ja tienreunassa on ohuita lumikeppejä.",
+            "depictable_scene": "A snowy two-lane highway at night where one lane is blocked by a diagonal row of orange-and-white traffic cones leading to a barrier trailer with a flashing amber arrow light. The open lane continues beside it, and the wet asphalt reflects the amber glow between snowbanks and dark conifer trees.",
             "must_avoid": [
               "people",
               "faces",
-              "hands",
-              "vehicles in a crash",
-              "readable text or road signs with text",
-              "logos"
+              "hands or other body parts",
+              "crashed or damaged vehicles",
+              "injured persons",
+              "readable text, signs or logos"
             ],
             "must_show": [
-              "snow-covered road with tire ruts",
-              "heavy falling snow in streetlight glow"
+              "orange traffic cones blocking one lane",
+              "flashing amber warning light"
             ],
             "rank": 1,
             "safe_to_generate": true,
             "search_queries": [
-              "lumisade maantie pimeä",
-              "snowy road night Finland",
-              "Rovaniemi lumisade tie",
-              "snow covered road ruts",
-              "Lapland snowfall forest road"
+              "tie 72 kaista suljettu",
+              "traffic cones closed lane night",
+              "lane closure winter highway",
+              "liikennekartiot suljettu ajokaista",
+              "amber arrow board road closure"
             ],
-            "subject": "lumisade pohjoisen maantiellä aamuyöllä"
+            "subject": "Suljettu ajokaista tiellä 72"
           },
           {
-            "depictable_scene": "Henkilöautot ajavat hitaasti peräkkäin lumisella valtatiellä pimeänä talviaamuna, ajovalot palavat ja lumihiutaleet näkyvät valoissa. Kuljettajia voi näkyä tuulilasien läpi.",
+            "depictable_scene": "A real news photograph of an evening road accident scene on a Finnish winter highway. Rescue or police personnel in reflective vests direct traffic past one closed lane, with emergency vehicle lights visible.",
             "must_avoid": [
-              "crashed vehicles",
-              "injured people",
-              "identifiable license plates"
+              "identifiable victims",
+              "injuries or blood",
+              "close-up faces of people involved"
             ],
             "must_show": [
-              "cars with headlights on snowy highway",
-              "falling snow"
+              "emergency vehicles with blue lights",
+              "responders in reflective vests"
             ],
             "rank": 2,
             "safe_to_generate": false,
             "search_queries": [
-              "liikenne lumisade Lappi",
-              "cars snowy highway night",
-              "Kainuu talviliikenne",
-              "traffic heavy snowfall Finland",
-              "slow traffic snow headlights"
+              "Pieksämäki onnettomuus tie 72",
+              "tie 72 Pieksämäki",
+              "road accident scene Finland winter",
+              "emergency vehicles highway night",
+              "pelastuslaitos onnettomuuspaikka maantie"
             ],
-            "subject": "liikenne lumisateessa"
+            "subject": "Onnettomuuspaikka Pieksämäellä"
           },
           {
-            "depictable_scene": "Tasaisen, lumisen peltomaiseman halki kulkee suora maantie hämärässä aamussa. Lunta sataa vinosti, tien reunoilla on lumivalleja ja kaukana erottuu matala metsänreuna.",
+            "depictable_scene": "A licensed real photograph of the Fintraffic road traffic management centre control room, with a large wall of monitors showing road maps and traffic camera feeds and operators at their workstations.",
             "must_avoid": [
-              "people",
-              "faces",
-              "hands",
-              "vehicles",
-              "readable text or road signs with text"
+              "invented interior of the real control room",
+              "fabricated screen content tied to this accident"
             ],
             "must_show": [
-              "straight snowy road across flat open fields",
-              "snowfall in dim morning light"
+              "wall of monitors with road maps",
+              "control room workstations"
             ],
             "rank": 3,
-            "safe_to_generate": true,
+            "safe_to_generate": false,
             "search_queries": [
-              "Pohjois-Pohjanmaa lumisade tie",
-              "snowy rural road flat fields",
-              "lumisade peltotie aamu",
-              "snowbanks along country road"
+              "Fintraffic Tieliikennekeskus valvomo",
+              "Fintraffic traffic management centre",
+              "traffic control room monitors",
+              "Tieliikennekeskus Tampere"
             ],
-            "subject": "lumisade Pohjois-Pohjanmaata halkovalla tiellä"
+            "subject": "Fintrafficin Tieliikennekeskuksen valvomo"
           }
         ],
         "version": "article-first-v1"
       },
-      "credit": "Photo by Brett Jordan on Unsplash",
-      "depicted": null,
-      "generated": false,
-      "hotlink": true,
-      "license": "Unsplash License",
-      "license_url": "https://unsplash.com/license",
+      "credit": "AI-kuvitus",
+      "depicted": "Orange-and-white traffic cones close one lane of a wet two-lane road beside a trailer displaying an illuminated amber arrow and warning lights. Snowbanks and dark conifers line the road at night. No people or readable text are visible.",
+      "generated": true,
+      "license": "AI-generated image",
+      "license_url": "https://uutistenlukija.fi/ai-kuvat/",
+      "local_path": "media/521f0e0df3e74017114c23e9249b04df2cc16972afaa1b43ee9c4a9b4d4fde93.jpg",
+      "model": "codex-oauth:gpt-image-2",
       "pixel_review": {
-        "alt_fi": "Autoja ajaa pimeällä tiellä lumisateessa, ja vastaantulevien ajovalot valaisevat lumihiutaleita tuulilasin takana.",
+        "alt_fi": "Oranssit liikennekartiot ja keltaisena loistava nuolitaulu rajaavat kaistaa märällä tiellä lumisten puiden keskellä.",
         "approved": true,
-        "article_text_sha256": "5dd30e51b62a2dcaa4fffe73ffbaf2f5fe35e28ddd4d6d7f68e414f113d4ec86",
-        "concept_sha256": "cfd8c09b03aa6e2f69e9dc7a903c8eb2e51e656b3698f86d40a292de17459bc7",
-        "description": "Nighttime road traffic viewed through a windshield, with cars ahead, bright oncoming headlights and falling snow illuminated over the road.",
+        "article_text_sha256": "b2d742d046df54ea7514227d02b96750997999fac261dfe81065a59eab5d88a2",
+        "concept_sha256": "29920f19b4dceaf391ce52c23145a7b2e40e8dda6b3f3a78c05582d0cb76deca",
+        "description": "Orange-and-white traffic cones close one lane of a wet two-lane road beside a trailer displaying an illuminated amber arrow and warning lights. Snowbanks and dark conifers line the road at night. No people or readable text are visible.",
         "fit_score": 9,
-        "image_sha256": "e1e55bfdaaeeb4c4199a5586259548e62a19dc8c08c7344c67c1a8030b4c1407",
+        "image_sha256": "521f0e0df3e74017114c23e9249b04df2cc16972afaa1b43ee9c4a9b4d4fde93",
         "model": "codex-oauth:gpt-6.1-sol",
         "must_show_visible": [
           true,
           true
         ],
         "no_people": true,
-        "reason": "The visible cars, headlights and falling snow directly illustrate the article's subject of potentially poor driving conditions caused by snowfall. Darkness, glare and reduced visibility support the selected scene, without establishing the forecast's location, date or traffic speed.",
-        "reviewed_at": "2026-12-20T08:13:32.553121+00:00"
+        "reason": "The scene closely matches the selected concept and concretely illustrates a lane closure relevant to the article. Amber warning lights are visibly illuminated, although flashing cannot be confirmed from a still image. The scene does not establish the actual accident location.",
+        "reviewed_at": "2026-12-20T18:16:06.765142+00:00",
+        "text_audit": {
+          "examples": [],
+          "readable_text_present": false
+        }
       },
       "pixels": {
-        "height": 1152,
+        "height": 1024,
         "mode": "RGB",
-        "variance": 2882.2,
+        "variance": 4175.2,
         "width": 1536
       },
+      "prompt_sha256": "3bc93e47a33791e6a1f3ba7fa63135219019038810a140849f1231f0dc8f3b14",
+      "prompt_version": "imagery-v4-article-first-exact-concept",
       "relevance_check": {
         "accepted": true,
-        "evidence": "Nighttime road traffic viewed through a windshield, with cars ahead, bright oncoming headlights and falling snow illuminated over the road.",
+        "evidence": "A snowy two-lane highway at night where one lane is blocked by a diagonal row of orange-and-white traffic cones leading to a barrier trailer with a flashing amber arrow light. The open lane continues beside it, and the wet asphalt reflects the amber glow between snowbanks and dark conifer trees.",
         "matched": [
-          "cars",
-          "falling",
-          "headlights",
-          "snow",
-          "traffic"
+          "orange traffic cones blocking one lane",
+          "flashing amber warning light"
         ],
-        "method": "vision",
-        "reason": "Exact-pixel full-article score meets the 8/10 threshold"
+        "method": "generation",
+        "reason": "generated from the accepted scene"
       },
+      "review_note": "Tekoälyn tuottama kuva vastaa valittua konkreettista aihetta. Artikkeli kertoo selvästi, ettei kuva ole valokuva tapahtumasta. Kuva ei esitä tunnistettavaa todellista henkilöä.",
       "selection_evidence": {
-        "article_text_sha256": "5dd30e51b62a2dcaa4fffe73ffbaf2f5fe35e28ddd4d6d7f68e414f113d4ec86",
-        "decision_sha256": "a0e45e944982e69fd4c42e2ee19bba6bf2815475981c3edfa6023f74714b737d",
+        "article_text_sha256": "b2d742d046df54ea7514227d02b96750997999fac261dfe81065a59eab5d88a2",
+        "decision_sha256": "8c05a3ce8306caf63beb20b633b6719c7da91d7a0c9119cb2b44a92eded92e56",
         "minimum_real_fit": 8,
         "searches": [
           {
@@ -4105,165 +3815,210 @@
             "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "lumisade maantie pimeä",
-              "snowy road night Finland",
-              "Rovaniemi lumisade tie"
+              "tie 72 kaista suljettu",
+              "traffic cones closed lane night",
+              "lane closure winter highway"
             ]
           },
           {
             "candidates": [
               {
                 "approved": false,
-                "fit_score": 4,
-                "image_sha256": "8d3cf6d6377c9379938b814deeb10553e05cec1204433cccff17816cbf1c69cd",
+                "fit_score": 0,
+                "image_sha256": "453be4e6af70947ca82d41e9df6842dfdd41257171a1b3e4aff9c864130dee05",
                 "license": "Unsplash License",
-                "reason": "The snow provides only a broad winter connection to the article about snowfall impairing driving conditions. The visible scene does not show a road or either required element of the selected concept. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/a-snow-covered-field-with-trees-in-the-background-tYFJ4Xd9Fpk?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The building does not illustrate the reported road accident or selected lane closure scene. No traffic cones or amber warning light are visible. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/red-and-white-wooden-house-G8SIyGjPUvY?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
-                "fit_score": 7,
-                "image_sha256": "2093fe13564ff33155207bbfa34c828594c5fb5e6c59a94584bf2764d0292097",
+                "fit_score": 2,
+                "image_sha256": "4bd30f37338098fbea4441094db0d2fcbe188d71e4e21cd06456ab679d3ce865",
                 "license": "Unsplash License",
-                "reason": "The snowy road and tire ruts illustrate winter driving conditions, but the selected concept requires heavy falling snow in streetlight glow, which is absent from the visible scene. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/pine-trees-covered-with-snow-_I2kdWYp--w?utm_source=uutistenlukija&utm_medium=referral"
-              }
-            ],
-            "concept_rank": 1,
-            "outcome": "no_qualifying_candidate",
-            "provider": "unsplash",
-            "queries": [
-              "lumisade maantie pimeä",
-              "snowy road night Finland",
-              "Rovaniemi lumisade tie"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 1,
-            "outcome": "no_qualifying_candidate",
-            "provider": "wikimedia",
-            "queries": [
-              "lumisade maantie pimeä",
-              "snowy road night Finland",
-              "Rovaniemi lumisade tie"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 1,
-            "outcome": "no_qualifying_candidate",
-            "provider": "google",
-            "queries": [
-              "lumisade maantie pimeä",
-              "snowy road night Finland",
-              "Rovaniemi lumisade tie"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
-            "provider": "pexels",
-            "queries": [
-              "liikenne lumisade Lappi",
-              "cars snowy highway night",
-              "Kainuu talviliikenne"
-            ]
-          },
-          {
-            "candidates": [
-              {
-                "approved": true,
-                "fit_score": 9,
-                "image_sha256": "e1e55bfdaaeeb4c4199a5586259548e62a19dc8c08c7344c67c1a8030b4c1407",
-                "license": "Unsplash License",
-                "reason": "The visible cars, headlights and falling snow directly illustrate the article's subject of potentially poor driving conditions caused by snowfall. Darkness, glare and reduced visibility support the selected scene, without establishing the forecast's location, date or traffic speed.",
-                "source_url": "https://unsplash.com/photos/driving-on-a-wet-road-at-night-with-headlights-CI9HnDmRjH0?utm_source=uutistenlukija&utm_medium=referral"
-              }
-            ],
-            "concept_rank": 2,
-            "outcome": "accepted",
-            "provider": "unsplash",
-            "queries": [
-              "liikenne lumisade Lappi",
-              "cars snowy highway night",
-              "Kainuu talviliikenne"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 3,
-            "outcome": "no_qualifying_candidate",
-            "provider": "pexels",
-            "queries": [
-              "Pohjois-Pohjanmaa lumisade tie",
-              "snowy rural road flat fields",
-              "lumisade peltotie aamu"
-            ]
-          },
-          {
-            "candidates": [
-              {
-                "approved": false,
-                "fit_score": 4,
-                "image_sha256": "6cd18e7da3be2a2346f8467d70f4a381e677b8efc77178f01bb4bc2bf24de86a",
-                "license": "Unsplash License",
-                "reason": "The snowy landscape relates broadly to northern winter conditions, but it does not show a straight snowy road across open fields or visible falling snow. It therefore does not concretely illustrate the selected scene or the article's hazardous driving conditions. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/an-aerial-view-of-a-snow-covered-forest-IPSB5Jcft-A?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The image shows a tram rather than the article's road accident or a closed highway lane. Neither orange traffic cones blocking a lane nor an amber warning light is visible, and the scene does not match the selected winter nighttime road closure concept. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/red-and-white-bus-N7bruK4454k?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
-                "fit_score": 6,
-                "image_sha256": "3932cbb218d3cdd28db42837a7c4bd568a63f13ed3f212a164b2ad285aef4a8e",
+                "fit_score": 1,
+                "image_sha256": "9f57802463515c8d61591aa69d433d11564e1b8a57ba7164a50e3e798b53c3ed",
                 "license": "Unsplash License",
-                "reason": "The snowy street relates to winter driving conditions, but it runs between houses rather than across flat open fields. Falling snow and dim morning conditions are not clearly shown, and a distant pedestrian conflicts with the selected concept. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/a-snowy-street-with-houses-and-a-street-light-3zc-i79Fw04?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The tram and platform do not illustrate the article's road accident or closed highway lane. Neither orange traffic cones blocking a lane nor an amber warning light is visible, and a person is present. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/a-black-and-white-photo-of-a-train-at-a-train-station-qN2aHkaF8jE?utm_source=uutistenlukija&utm_medium=referral"
               },
-              {
-                "approved": false,
-                "fit_score": 4,
-                "image_sha256": "22d84da3053951371866b6c80d16ea0f9ca9a53942fd23da4f1d7354f261f653",
-                "license": "Unsplash License",
-                "reason": "The snow provides only a broad winter connection to the traffic-weather article. The image shows a sunny recreation area rather than a straight road across flat fields, and no snowfall or dim morning light is visible. People are also present despite the concept's exclusion. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/sunny-ski-resort-scene-with-fresh-snow-exCYNSvnScA?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 4,
-                "image_sha256": "3866d9d75172e98c23eab036508393bf833e362386fa90bad83b23c266592699",
-                "license": "Unsplash License",
-                "reason": "The snow provides broad winter context, but the scene shows a building complex and yard rather than a straight snowy road across open fields. Falling snow and morning timing are not clearly visible, so neither required concept element is established. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/a-small-church-in-the-middle-of-a-snowy-field-mK3r6olsK08?utm_source=uutistenlukija&utm_medium=referral"
-              }
-            ],
-            "concept_rank": 3,
-            "outcome": "no_qualifying_candidate",
-            "provider": "unsplash",
-            "queries": [
-              "Pohjois-Pohjanmaa lumisade tie",
-              "snowy rural road flat fields",
-              "lumisade peltotie aamu"
-            ]
-          },
-          {
-            "candidates": [
               {
                 "approved": false,
                 "fit_score": 5,
-                "image_sha256": "290759d05bd0c13befd43166a552082fe8ab93cc6b5bcaef4b71e0cd6bfcc77d",
-                "license": "CC BY-SA 4.0",
-                "reason": "The snow provides broad context for the article's winter weather warning, but the image shows a woodland path rather than a straight road across flat open fields. Falling snow and dim morning light are not clearly visible. One or more required concept elements are not visible.",
-                "source_url": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,%20Dernekamp,%20W%C3%A4ldchen%20beim%20Haus%20Visbeck%20--%202021%20--%204449.jpg"
+                "image_sha256": "c9edb9233e25d4797c72d2d971b357643045d64e82571c5a831226cb631e4b89",
+                "license": "Unsplash License",
+                "reason": "The cone has a general connection to traffic restrictions, but it does not visibly block a lane. The required flashing amber warning light is absent, and the scene does not depict the selected highway lane closure. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/orange-and-white-traffic-cone-p3Ip8U0eNNM?utm_source=uutistenlukija&utm_medium=referral"
+              }
+            ],
+            "concept_rank": 1,
+            "outcome": "no_qualifying_candidate",
+            "provider": "unsplash",
+            "queries": [
+              "tie 72 kaista suljettu",
+              "traffic cones closed lane night",
+              "lane closure winter highway"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 1,
+            "outcome": "no_qualifying_candidate",
+            "provider": "wikimedia",
+            "queries": [
+              "tie 72 kaista suljettu",
+              "traffic cones closed lane night",
+              "lane closure winter highway"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 1,
+            "outcome": "no_qualifying_candidate",
+            "provider": "google",
+            "queries": [
+              "tie 72 kaista suljettu",
+              "traffic cones closed lane night",
+              "lane closure winter highway"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 2,
+            "outcome": "no_qualifying_candidate",
+            "provider": "pexels",
+            "queries": [
+              "Pieksämäki onnettomuus tie 72",
+              "tie 72 Pieksämäki",
+              "road accident scene Finland winter"
+            ]
+          },
+          {
+            "candidates": [
+              {
+                "approved": false,
+                "fit_score": 4,
+                "image_sha256": "320d7e5996e3569f10fea1d496162c62f8a25a07053e93d700c14c03b2e4b630",
+                "license": "Unsplash License",
+                "reason": "The winter road provides only broad context for the article. No accident, closed lane, emergency vehicles with blue lights, or responders in reflective vests are visible, and the location cannot be verified from the pixels. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/a-snow-covered-road-surrounded-by-trees-under-a-blue-sky-i9eg7BY2Yc4?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 4,
+                "image_sha256": "3231c74e34ee8c219125f20893bb8c9bab6901bb2aa41d06d13c2a4f767695c3",
+                "license": "Unsplash License",
+                "reason": "The winter road provides only broad traffic context. It shows no accident, closed lane, emergency vehicles with blue lights, or responders in reflective vests, and the visible location cannot be verified as the article's accident site. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/road-covered-with-snow-phv0kzqMJyk?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 4,
+                "image_sha256": "41d59d870c89ec6332071fe91b1015d3d5a819426aa880fc6cd581bbbfff4efc",
+                "license": "Unsplash License",
+                "reason": "The winter road provides only broad traffic context. It shows neither an accident nor a closed lane, blue emergency lights or responders in reflective vests. The visible route number 83 also differs from the article's road 72. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/red-car-on-snowy-forest-road-4tVAWayYO0k?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 4,
+                "image_sha256": "bc9430f07156ab58c386775148cf706bd9c4cc0052c54c540f529df1604ca2ab",
+                "license": "Unsplash License",
+                "reason": "The winter road provides only general traffic context. No accident, closed lane, emergency vehicles with blue lights, or responders in reflective vests are visible, and the location cannot be verified from the pixels. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/driving-on-a-snowy-road-at-dusk-CeKueeLtw0Y?utm_source=uutistenlukija&utm_medium=referral"
+              }
+            ],
+            "concept_rank": 2,
+            "outcome": "no_qualifying_candidate",
+            "provider": "unsplash",
+            "queries": [
+              "Pieksämäki onnettomuus tie 72",
+              "tie 72 Pieksämäki",
+              "road accident scene Finland winter"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 2,
+            "outcome": "no_qualifying_candidate",
+            "provider": "wikimedia",
+            "queries": [
+              "Pieksämäki onnettomuus tie 72",
+              "tie 72 Pieksämäki",
+              "road accident scene Finland winter"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 2,
+            "outcome": "no_qualifying_candidate",
+            "provider": "google",
+            "queries": [
+              "Pieksämäki onnettomuus tie 72",
+              "tie 72 Pieksämäki",
+              "road accident scene Finland winter"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 3,
+            "outcome": "no_qualifying_candidate",
+            "provider": "pexels",
+            "queries": [
+              "Fintraffic Tieliikennekeskus valvomo",
+              "Fintraffic traffic management centre",
+              "traffic control room monitors"
+            ]
+          },
+          {
+            "candidates": [
+              {
+                "approved": false,
+                "fit_score": 2,
+                "image_sha256": "de934808fbc583f816e28d9c8c8986429f8e16c936a67208d6bfa6e20208f6ce",
+                "license": "Unsplash License",
+                "reason": "The image shows parking restriction signs, not the selected traffic management control room. Neither a wall of monitors with road maps nor control room workstations is visible, and the scene has no concrete visible connection to the reported accident or lane closure. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/several-traffic-signs-lined-up-on-orange-wall-background-towhD1B5ngE?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 4,
+                "image_sha256": "53c2da078374c5ec3f79321dfce52c19c55433952d25b8b3cc8528664add512d",
+                "license": "Unsplash License",
+                "reason": "The image shows a road junction, not a traffic management control room. Neither required element is visible, and there is no visible accident or closed lane connecting the scene concretely to the reported incident. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/yellow-truck-and-cars-at-a-road-intersection-GOmj27PqhuA?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 4,
+                "image_sha256": "e7d2263b9e9f6d56467879bd8fd294f3d8ff269e716bcd8600473313c7807d11",
+                "license": "Unsplash License",
+                "reason": "The outdoor street scene does not show the selected traffic management control room, a wall of monitors with road maps, or control room workstations. It also shows no accident or closed traffic lane connected to the article. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/no-through-road-sign-and-buildings-M6DBrn0KL_M?utm_source=uutistenlukija&utm_medium=referral"
               }
             ],
             "concept_rank": 3,
             "outcome": "no_qualifying_candidate",
+            "provider": "unsplash",
+            "queries": [
+              "Fintraffic Tieliikennekeskus valvomo",
+              "Fintraffic traffic management centre",
+              "traffic control room monitors"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 3,
+            "outcome": "no_qualifying_candidate",
             "provider": "wikimedia",
             "queries": [
-              "Pohjois-Pohjanmaa lumisade tie",
-              "snowy rural road flat fields",
-              "lumisade peltotie aamu"
+              "Fintraffic Tieliikennekeskus valvomo",
+              "Fintraffic traffic management centre",
+              "traffic control room monitors"
             ]
           },
           {
@@ -4272,89 +4027,64 @@
             "outcome": "no_qualifying_candidate",
             "provider": "google",
             "queries": [
-              "Pohjois-Pohjanmaa lumisade tie",
-              "snowy rural road flat fields",
-              "lumisade peltotie aamu"
+              "Fintraffic Tieliikennekeskus valvomo",
+              "Fintraffic traffic management centre",
+              "traffic control room monitors"
             ]
           }
         ],
         "selected": {
-          "concept_rank": 2,
+          "concept_rank": 1,
           "fit_score": 9,
-          "image_sha256": "e1e55bfdaaeeb4c4199a5586259548e62a19dc8c08c7344c67c1a8030b4c1407",
-          "kind": "real"
+          "image_sha256": "521f0e0df3e74017114c23e9249b04df2cc16972afaa1b43ee9c4a9b4d4fde93",
+          "kind": "generated"
         },
         "version": "article-first-v1"
       },
-      "source_url": "https://unsplash.com/photos/driving-on-a-wet-road-at-night-with-headlights-CI9HnDmRjH0?utm_source=uutistenlukija&utm_medium=referral",
-      "stock_provenance": {
-        "download_tracking": {
-          "successful": true,
-          "url": "https://api.unsplash.com/photos/CI9HnDmRjH0/download?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxfHxjYXJzJTIwc25vd3klMjBoaWdod2F5JTIwbmlnaHR8ZW58MHwwfHx8MTc5Nzc1NDQwM3ww"
-        },
-        "image_url": "https://images.unsplash.com/photo-1765389122313-e8eb73621ed1?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxfHxjYXJzJTIwc25vd3klMjBoaWdod2F5JTIwbmlnaHR8ZW58MHwwfHx8MTc5Nzc1NDQwM3ww&w=1536&q=80&fm=jpg&fit=crop",
-        "photo_id": "CI9HnDmRjH0",
-        "photo_url": "https://unsplash.com/photos/driving-on-a-wet-road-at-night-with-headlights-CI9HnDmRjH0?utm_source=uutistenlukija&utm_medium=referral",
-        "photographer": "Brett Jordan",
-        "photographer_url": "https://unsplash.com/@brett_jordan?utm_source=uutistenlukija&utm_medium=referral",
-        "provider": "unsplash",
-        "query": "cars snowy highway night",
-        "retrieved_at": "2026-12-20T08:13:23Z"
-      },
-      "stock_provenance_sha256": "5f23baebe7fc3e4f7e4631483184854921e223451663aafa6f268d7d98cd73cf",
-      "url": "https://images.unsplash.com/photo-1765389122313-e8eb73621ed1?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxfHxjYXJzJTIwc25vd3klMjBoaWdod2F5JTIwbmlnaHR8ZW58MHwwfHx8MTc5Nzc1NDQwM3ww&w=1536&q=80&fm=jpg&fit=crop"
+      "sha256": "521f0e0df3e74017114c23e9249b04df2cc16972afaa1b43ee9c4a9b4d4fde93",
+      "source_url": "https://uutistenlukija.fi/ai-kuvat/",
+      "subject": "Suljettu ajokaista tiellä 72",
+      "url": "https://uutistenlukija.fi/media/521f0e0df3e74017114c23e9249b04df2cc16972afaa1b43ee9c4a9b4d4fde93.jpg"
     },
     "paragraphs": [
       {
         "source_ids": [
           "A"
         ],
-        "text": "Ilmatieteen laitoksen liikennesäävaroitus on voimassa tiistaina 22.12.2026 kello 00.00–08.00 Suomen aikaa. Se koskee maanantain ja tiistain välistä yötä sekä tiistaiaamua."
+        "text": "Fintrafficin Tieliikennekeskuksen mukaan onnettomuuspaikka on Pieksämäellä Virtasalmentien ja Rikonlahden välisellä osuudella. Tarkemmaksi paikaksi tiedotteessa mainitaan Vehmaskyläntie."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Varoitus koskee Pohjois-Pohjanmaata ja Kainuuta. Lapissa se koskee Rovaniemeä, Sodankylää, Kemijärveä, Posiota, Ranuaa, Sallaa, Savukoskea ja Pelkosenniemeä."
+        "text": "Tilanne alkoi sunnuntaina 20.12.2026 kello 18.53 Suomen aikaa. Tiedotteessa ei kerrota, milloin kaista avataan liikenteelle."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Syynä on lumisade. Laitoksen arvion mukaan huonon ajokelin todennäköisyys on 30 prosenttia, joten huono keli on mahdollinen mutta ei varma."
-      },
-      {
-        "source_ids": [
-          "A"
-        ],
-        "text": "Varoituksen mukaan liikenne voi sujua tavallista hitaammin ja keskinopeudet laskea. Onnettomuusriski on kohonnut."
-      },
-      {
-        "source_ids": [
-          "A"
-        ],
-        "text": "Lähde: Ilmatieteen laitos, CC BY 4.0"
+        "text": "Ajantasaiset liikenne- ja kelitiedot löytyvät Fintrafficin Liikennetilanne-palvelusta. Liikennetietojen lähde Fintraffic / digitraffic.fi, lisenssi CC 4.0 BY."
       }
     ],
-    "summary": "Lumisade voi heikentää ajokeliä paikoin maan pohjoisosassa tiistaina 22.12.2026 kello 0–8. Ilmatieteen laitos arvioi huonon ajokelin todennäköisyydeksi 30 prosenttia.",
-    "title": "Huonon ajokelin riski pohjoisessa tiistaiaamuna 22.12."
+    "summary": "Tiellä 72 Mikkelin ja Pieksämäen välillä on yksi ajokaista suljettu sunnuntai-iltana tapahtuneen onnettomuuden vuoksi.",
+    "title": "Onnettomuus sulki kaistan tiellä 72 Pieksämäellä"
   },
   "review": {
     "approved": true,
-    "draft_sha256": "b1facde310898fa6d390037d9beb0541ce07fefe4bcd4414319657492293285d",
+    "draft_sha256": "f204c3978abe604019ab7d4a436b43059185ef7af611670d7388c0a31e09c511",
     "fixable": false,
     "reasons": [
-      "Paketissa on yksi uutislähde A, Ilmatieteen laitoksen varoitus julkaistu 20.12.2026 (related_sources 0). Otsikko, ingressi ja kaikki kappaleet perustuvat A:han. RIGHTS-dokumentti tukee vain uudelleenkäyttöoikeutta. Toisesta mediasta lainattua aineistoa ei ole.",
-      "Aika: A:n mukaan varoitus on voimassa 22.12.2026 klo 00.00–08.00 Suomen aikaa, maanantain ja tiistain välisenä yönä ja tiistaiaamuna. Kappale 1 ja ingressi vastaavat tätä. 20.12.2026 on sunnuntai, joten 22.12. on tiistai, kuten jutussa sanotaan.",
-      "Alueet: kappale 2 luettelee A:n kaikki kymmenen aluetta ilman laajennusta: Pohjois-Pohjanmaa, Kainuu, Rovaniemi, Sodankylä, Kemijärvi, Posio, Ranua, Salla, Savukoski ja Pelkosenniemi. Lappi-maininta on maantieteellisesti oikea ryhmittely. Paikannimien partitiivit ovat oikein. Ingressin 'paikoin maan pohjoisosassa' on A:n oma ilmaus.",
-      "Syy ja epävarmuus: A:n mukaan huonon ajokelin todennäköisyys on 30 % lumisateen vuoksi. Kappale 3 säilyttää luvun, syyn ja epävarmuuden ('mahdollinen mutta ei varma') ja attribuoi arvion laitokselle. Vaikutukset: kappaleen 4 sujuvuus, keskinopeus ja kohonnut onnettomuusriski vastaavat A:n tyypillistä vaikutusta, ja ne on attribuoitu varoitukselle. Lisättyjä vaikutuksia, henkilövahinkoja tai pääteltyä vakavuutta ei ole.",
-      "Tekninen metadata on jätetty pois: CAP-julkaisuaikaa, versio- tai päivitystietoja ja luokkia (Moderate, yellow, Possible) ei selosteta. Otsikko ei ala varoitusvärillä. Vaadittu attribuutio 'Lähde: Ilmatieteen laitos, CC BY 4.0' on mukana.",
-      "Otsikko on 54 merkkiä ja alkaa lukijavaikutuksella (huonon ajokelin riski). Siinä on täsmällinen päivä. Ingressi ja kappaleet 1 ja 3 jakavat ajan ja todennäköisyyden, mutta kappaleet tuovat uutta tietoa: yöajoituksen, alueluettelon, epävarmuuden selityksen ja liikennevaikutukset. Kyse ei ole sanasta sanaan toistosta.",
-      "Lukijavaikutus ja käytännön apu: juttu kertoo, missä ja milloin ajokeli voi heiketä ja miten liikenne voi hidastua. Omaa vertailua ei ole. A ei ilmoita seuraavaa tarkistus- tai päivityspäivää, joten sitä ei ole tiedossa. Juttu ei myöskään lupaa seurantaa.",
-      "Kuva: Brett Jordanin Unsplash-kuva (photo_id CI9HnDmRjH0) Unsplash-lisenssillä. Krediitti, lisenssilinkki ja latausseuranta ovat tallessa. Kuvatietue on identtinen draftissa ja source_packetissa.",
-      "Kuvan valinta: konseptin 1 haut kaikilta tarjoajilta tuottivat vain alle 8/10 ehdokkaita. Valittu kuva tuli konseptin 2 hausta, ja sen exact-pixel-sopivuus koko artikkeliin on 9/10. Näkyvät autot, ajovalot ja lumisade pimeällä tiellä havainnollistavat jutun aihetta, lumisateen heikentämää ajokeliä. Kuvassa ei ole ihmisiä eikä kolaria.",
-      "Kuvateksti merkitsee kuvan kuvituskuvaksi, joka ei esitä uutisen tapahtumaa. Unsplash-osoitteen slug puhuu märästä tiestä, mutta itsenäinen pikselitarkastus kirjaa näkyvän lumisateen, joten alt-tekstin lumisade-kuvaus hyväksytään sen varassa.",
-      "Hyväksyntä koskee vain tätä draft_sha256-versiota. Se on arvio, ei todiste lähteen totuudesta eikä julkaisulupa."
+      "Lähdepaketissa on yksi lähde A (Fintraffic / Digitraffic), related_sources 0. Kaikki kappaleet on merkitty A:lle, eikä muun median aineistoa tai STT:tä ole käytetty.",
+      "Otsikko 'Onnettomuus sulki kaistan tiellä 72 Pieksämäellä' on 49 merkkiä. Lukijavaikutus (kaistan sulkeminen), tie ja paikka ovat alussa, eikä otsikossa ole varoitusväriä tai järjestelmäjargonia. Pieksämäellä on oikein taivutettu. Syy-seuraus perustuu A:n onnettomuustiedotteen liikennevaikutuksiin 'Onnettomuus; Ajokaista suljettu liikenteeltä'. Vakavuutta, syytä tai henkilövahinkoja ei ole päätelty.",
+      "Ingressin tie 72 sekä väli Mikkeli–Pieksämäki ja suljettu ajokaista vastaavat A:n kenttiä 'Sijainti' ja 'Liikennevaikutukset'. Sunnuntai-ilta vastaa alkamisaikaa 20.12.2026 klo 18.53 Suomen aikaa, ja 20.12.2026 on sunnuntai.",
+      "Kappaleen 1 Virtasalmentien ja Rikonlahden väli sekä Vehmaskyläntie vastaavat A:n 'Tarkempi paikka' -kenttää ja tiedotteen lähettäjää Fintraffic Tieliikennekeskus. Kappale tuo ingressiin uutta tietoa eikä toista sitä.",
+      "Kappaleen 2 alkamisaika 20.12.2026 klo 18.53 Suomen aikaa vastaa A:ta. Ainoa puutemaininta on lukijalle olennainen tieto siitä, ettei avautumisaikaa kerrota, ja se on sallittu.",
+      "Kappale 3 ohjaa Liikennetilanne-palveluun ilman raakaa verkko-osoitetta ja sisältää vaaditun attribuution täsmälleen: 'Liikennetietojen lähde Fintraffic / digitraffic.fi, lisenssi CC 4.0 BY'. Lisenssi on vahvistettu A:n reuse-kentässä ja RIGHTS-asiakirjassa.",
+      "Juttu ei selosta teknistä metadataa: versiota 8, ACCIDENT_REPORT-tyyppiä tai päivitysaikaa 19.19 ei mainita.",
+      "Uusi vaikutus on parhaillaan suljettu ajokaista tiellä 72 Pieksämäellä. Käytännön apu on tarkka sijainti sekä ohjaus ajantasaisiin liikennetietoihin. Lähde ei ilmoita seuraavaa tarkistus- tai päättymispäivää, eikä juttu arvaa sitä.",
+      "Ajankohtaisuus: viimeisin versio julkaistiin 20.12.2026 klo 19.19 Suomen aikaa (17:19:51 UTC), ja tilanne on lähteen mukaan voimassa. Juttu ei koske päättynyttä häiriötä.",
+      "Juttu ei sisällä henkilötietoja, uhreja eikä vahvistamattomia väitteitä. Kategoria Kotimaa sopii aiheeseen.",
+      "Kuva on AI-generoitu ja vastaa korkeimmalle sijoitettua turvallista konseptia 1 (suljettu ajokaista). Kuvassa on krediitti AI-kuvitus, ja kuvateksti kertoo, ettei se ole valokuva tapahtumasta. Konsepteja on kolme, ja jokaiselle on tehty haut neljästä palvelusta. Yksikään oikea kuva ei saavuttanut vähimmäispistemäärää 8, korkein oli 5. Erillinen pikselitarkastus antoi pisteet 9/10: ihmisiä, luettavaa tekstiä tai vaurioituneita ajoneuvoja ei näy, joten must_avoid-rajat täyttyvät. Kuvatietue on luonnoksessa ja lähdepaketissa yhtenevä."
     ]
   }
 }
