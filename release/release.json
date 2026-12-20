@@ -4,55 +4,388 @@
   "origin": "https://uutistenlukija.fi",
   "ga4_id": "G-35XERS8V6J",
   "source_commit": "127503329befdc3be02b74660928a16e77ba136e",
-  "job_id": "207c49a5e26f7767464278f34e50af55ba692a3cae1600431df0387361a6935a",
-  "packet_sha256": "e2708309a9d8c8080c109968a2a7d01588b648d225371d2af9f1c4e7714b5bad",
-  "draft_sha256": "78b6a4a8ef3e72efa1ca6380d981f0b7afa7215fbd5c9a111f063c65e4fe4587",
-  "image_sha256": "c152d09046e5279132de00727b28d7a1388c90fe9c5a8caf8ceead573096fede",
+  "job_id": "8177f40d2f3cf9c9c41c3acf94727ae8360dcd2bf3b25b249e63449e42708bfa",
+  "packet_sha256": "dfe9ea7719ce5d180dac607362a42a6980f2ee1feb309e45f3c3eb7b6c64e479",
+  "draft_sha256": "b1facde310898fa6d390037d9beb0541ce07fefe4bcd4414319657492293285d",
+  "image_sha256": null,
   "text_only": {
     "policy": "official-text-v1",
     "policy_sha256": "d01ef84b79a4da8fa0dfa006a670e7fcb06acd84f4a5adaa43a0536b0f4742c8",
-    "provenance_sha256": "71c7f86f4a755f96be426f3956962b9dfcad6e481985e5c821f6e821b61425e5"
+    "provenance_sha256": "c12514ff750ac4a40810adf2ef33833d9638d104e610526aabc303a2593c4257"
   },
-  "new_article_files": [],
+  "stock_image": {
+    "alt": "Kuvituskuva: Autoja ajaa pimeällä tiellä lumisateessa, ja vastaantulevien ajovalot valaisevat lumihiutaleita tuulilasin takana.",
+    "caption": "Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.",
+    "classifier_output": {
+      "category": "Kotimaa",
+      "concepts": [
+        {
+          "depictable_scene": "Kapea kaksikaistainen maantie kulkee lumisen havumetsän läpi pimeänä aamuyönä. Tiheä lumisade näkyy katuvalojen valokeiloissa, tien pinta on lumen peitossa ja siinä näkyy pyöränuria, ja tienreunassa on ohuita lumikeppejä.",
+          "must_avoid": [
+            "people",
+            "faces",
+            "hands",
+            "vehicles in a crash",
+            "readable text or road signs with text",
+            "logos"
+          ],
+          "must_show": [
+            "snow-covered road with tire ruts",
+            "heavy falling snow in streetlight glow"
+          ],
+          "rank": 1,
+          "safe_to_generate": true,
+          "search_queries": [
+            "lumisade maantie pimeä",
+            "snowy road night Finland",
+            "Rovaniemi lumisade tie",
+            "snow covered road ruts",
+            "Lapland snowfall forest road"
+          ],
+          "subject": "lumisade pohjoisen maantiellä aamuyöllä"
+        },
+        {
+          "depictable_scene": "Henkilöautot ajavat hitaasti peräkkäin lumisella valtatiellä pimeänä talviaamuna, ajovalot palavat ja lumihiutaleet näkyvät valoissa. Kuljettajia voi näkyä tuulilasien läpi.",
+          "must_avoid": [
+            "crashed vehicles",
+            "injured people",
+            "identifiable license plates"
+          ],
+          "must_show": [
+            "cars with headlights on snowy highway",
+            "falling snow"
+          ],
+          "rank": 2,
+          "safe_to_generate": false,
+          "search_queries": [
+            "liikenne lumisade Lappi",
+            "cars snowy highway night",
+            "Kainuu talviliikenne",
+            "traffic heavy snowfall Finland",
+            "slow traffic snow headlights"
+          ],
+          "subject": "liikenne lumisateessa"
+        },
+        {
+          "depictable_scene": "Tasaisen, lumisen peltomaiseman halki kulkee suora maantie hämärässä aamussa. Lunta sataa vinosti, tien reunoilla on lumivalleja ja kaukana erottuu matala metsänreuna.",
+          "must_avoid": [
+            "people",
+            "faces",
+            "hands",
+            "vehicles",
+            "readable text or road signs with text"
+          ],
+          "must_show": [
+            "straight snowy road across flat open fields",
+            "snowfall in dim morning light"
+          ],
+          "rank": 3,
+          "safe_to_generate": true,
+          "search_queries": [
+            "Pohjois-Pohjanmaa lumisade tie",
+            "snowy rural road flat fields",
+            "lumisade peltotie aamu",
+            "snowbanks along country road"
+          ],
+          "subject": "lumisade Pohjois-Pohjanmaata halkovalla tiellä"
+        }
+      ],
+      "version": "article-first-v1"
+    },
+    "credit": "Photo by Brett Jordan on Unsplash",
+    "depicted": null,
+    "generated": false,
+    "hotlink": true,
+    "license": "Unsplash License",
+    "license_url": "https://unsplash.com/license",
+    "pixel_review": {
+      "alt_fi": "Autoja ajaa pimeällä tiellä lumisateessa, ja vastaantulevien ajovalot valaisevat lumihiutaleita tuulilasin takana.",
+      "approved": true,
+      "article_text_sha256": "5dd30e51b62a2dcaa4fffe73ffbaf2f5fe35e28ddd4d6d7f68e414f113d4ec86",
+      "concept_sha256": "cfd8c09b03aa6e2f69e9dc7a903c8eb2e51e656b3698f86d40a292de17459bc7",
+      "description": "Nighttime road traffic viewed through a windshield, with cars ahead, bright oncoming headlights and falling snow illuminated over the road.",
+      "fit_score": 9,
+      "image_sha256": "e1e55bfdaaeeb4c4199a5586259548e62a19dc8c08c7344c67c1a8030b4c1407",
+      "model": "codex-oauth:gpt-6.1-sol",
+      "must_show_visible": [
+        true,
+        true
+      ],
+      "no_people": true,
+      "reason": "The visible cars, headlights and falling snow directly illustrate the article's subject of potentially poor driving conditions caused by snowfall. Darkness, glare and reduced visibility support the selected scene, without establishing the forecast's location, date or traffic speed.",
+      "reviewed_at": "2026-12-20T08:13:32.553121+00:00"
+    },
+    "pixels": {
+      "height": 1152,
+      "mode": "RGB",
+      "variance": 2882.2,
+      "width": 1536
+    },
+    "relevance_check": {
+      "accepted": true,
+      "evidence": "Nighttime road traffic viewed through a windshield, with cars ahead, bright oncoming headlights and falling snow illuminated over the road.",
+      "matched": [
+        "cars",
+        "falling",
+        "headlights",
+        "snow",
+        "traffic"
+      ],
+      "method": "vision",
+      "reason": "Exact-pixel full-article score meets the 8/10 threshold"
+    },
+    "selection_evidence": {
+      "article_text_sha256": "5dd30e51b62a2dcaa4fffe73ffbaf2f5fe35e28ddd4d6d7f68e414f113d4ec86",
+      "decision_sha256": "a0e45e944982e69fd4c42e2ee19bba6bf2815475981c3edfa6023f74714b737d",
+      "minimum_real_fit": 8,
+      "searches": [
+        {
+          "candidates": [],
+          "concept_rank": 1,
+          "outcome": "no_qualifying_candidate",
+          "provider": "pexels",
+          "queries": [
+            "lumisade maantie pimeä",
+            "snowy road night Finland",
+            "Rovaniemi lumisade tie"
+          ]
+        },
+        {
+          "candidates": [
+            {
+              "approved": false,
+              "fit_score": 4,
+              "image_sha256": "8d3cf6d6377c9379938b814deeb10553e05cec1204433cccff17816cbf1c69cd",
+              "license": "Unsplash License",
+              "reason": "The snow provides only a broad winter connection to the article about snowfall impairing driving conditions. The visible scene does not show a road or either required element of the selected concept. One or more required concept elements are not visible.",
+              "source_url": "https://unsplash.com/photos/a-snow-covered-field-with-trees-in-the-background-tYFJ4Xd9Fpk?utm_source=uutistenlukija&utm_medium=referral"
+            },
+            {
+              "approved": false,
+              "fit_score": 7,
+              "image_sha256": "2093fe13564ff33155207bbfa34c828594c5fb5e6c59a94584bf2764d0292097",
+              "license": "Unsplash License",
+              "reason": "The snowy road and tire ruts illustrate winter driving conditions, but the selected concept requires heavy falling snow in streetlight glow, which is absent from the visible scene. One or more required concept elements are not visible.",
+              "source_url": "https://unsplash.com/photos/pine-trees-covered-with-snow-_I2kdWYp--w?utm_source=uutistenlukija&utm_medium=referral"
+            }
+          ],
+          "concept_rank": 1,
+          "outcome": "no_qualifying_candidate",
+          "provider": "unsplash",
+          "queries": [
+            "lumisade maantie pimeä",
+            "snowy road night Finland",
+            "Rovaniemi lumisade tie"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 1,
+          "outcome": "no_qualifying_candidate",
+          "provider": "wikimedia",
+          "queries": [
+            "lumisade maantie pimeä",
+            "snowy road night Finland",
+            "Rovaniemi lumisade tie"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 1,
+          "outcome": "no_qualifying_candidate",
+          "provider": "google",
+          "queries": [
+            "lumisade maantie pimeä",
+            "snowy road night Finland",
+            "Rovaniemi lumisade tie"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 2,
+          "outcome": "no_qualifying_candidate",
+          "provider": "pexels",
+          "queries": [
+            "liikenne lumisade Lappi",
+            "cars snowy highway night",
+            "Kainuu talviliikenne"
+          ]
+        },
+        {
+          "candidates": [
+            {
+              "approved": true,
+              "fit_score": 9,
+              "image_sha256": "e1e55bfdaaeeb4c4199a5586259548e62a19dc8c08c7344c67c1a8030b4c1407",
+              "license": "Unsplash License",
+              "reason": "The visible cars, headlights and falling snow directly illustrate the article's subject of potentially poor driving conditions caused by snowfall. Darkness, glare and reduced visibility support the selected scene, without establishing the forecast's location, date or traffic speed.",
+              "source_url": "https://unsplash.com/photos/driving-on-a-wet-road-at-night-with-headlights-CI9HnDmRjH0?utm_source=uutistenlukija&utm_medium=referral"
+            }
+          ],
+          "concept_rank": 2,
+          "outcome": "accepted",
+          "provider": "unsplash",
+          "queries": [
+            "liikenne lumisade Lappi",
+            "cars snowy highway night",
+            "Kainuu talviliikenne"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 3,
+          "outcome": "no_qualifying_candidate",
+          "provider": "pexels",
+          "queries": [
+            "Pohjois-Pohjanmaa lumisade tie",
+            "snowy rural road flat fields",
+            "lumisade peltotie aamu"
+          ]
+        },
+        {
+          "candidates": [
+            {
+              "approved": false,
+              "fit_score": 4,
+              "image_sha256": "6cd18e7da3be2a2346f8467d70f4a381e677b8efc77178f01bb4bc2bf24de86a",
+              "license": "Unsplash License",
+              "reason": "The snowy landscape relates broadly to northern winter conditions, but it does not show a straight snowy road across open fields or visible falling snow. It therefore does not concretely illustrate the selected scene or the article's hazardous driving conditions. One or more required concept elements are not visible.",
+              "source_url": "https://unsplash.com/photos/an-aerial-view-of-a-snow-covered-forest-IPSB5Jcft-A?utm_source=uutistenlukija&utm_medium=referral"
+            },
+            {
+              "approved": false,
+              "fit_score": 6,
+              "image_sha256": "3932cbb218d3cdd28db42837a7c4bd568a63f13ed3f212a164b2ad285aef4a8e",
+              "license": "Unsplash License",
+              "reason": "The snowy street relates to winter driving conditions, but it runs between houses rather than across flat open fields. Falling snow and dim morning conditions are not clearly shown, and a distant pedestrian conflicts with the selected concept. One or more required concept elements are not visible.",
+              "source_url": "https://unsplash.com/photos/a-snowy-street-with-houses-and-a-street-light-3zc-i79Fw04?utm_source=uutistenlukija&utm_medium=referral"
+            },
+            {
+              "approved": false,
+              "fit_score": 4,
+              "image_sha256": "22d84da3053951371866b6c80d16ea0f9ca9a53942fd23da4f1d7354f261f653",
+              "license": "Unsplash License",
+              "reason": "The snow provides only a broad winter connection to the traffic-weather article. The image shows a sunny recreation area rather than a straight road across flat fields, and no snowfall or dim morning light is visible. People are also present despite the concept's exclusion. One or more required concept elements are not visible.",
+              "source_url": "https://unsplash.com/photos/sunny-ski-resort-scene-with-fresh-snow-exCYNSvnScA?utm_source=uutistenlukija&utm_medium=referral"
+            },
+            {
+              "approved": false,
+              "fit_score": 4,
+              "image_sha256": "3866d9d75172e98c23eab036508393bf833e362386fa90bad83b23c266592699",
+              "license": "Unsplash License",
+              "reason": "The snow provides broad winter context, but the scene shows a building complex and yard rather than a straight snowy road across open fields. Falling snow and morning timing are not clearly visible, so neither required concept element is established. One or more required concept elements are not visible.",
+              "source_url": "https://unsplash.com/photos/a-small-church-in-the-middle-of-a-snowy-field-mK3r6olsK08?utm_source=uutistenlukija&utm_medium=referral"
+            }
+          ],
+          "concept_rank": 3,
+          "outcome": "no_qualifying_candidate",
+          "provider": "unsplash",
+          "queries": [
+            "Pohjois-Pohjanmaa lumisade tie",
+            "snowy rural road flat fields",
+            "lumisade peltotie aamu"
+          ]
+        },
+        {
+          "candidates": [
+            {
+              "approved": false,
+              "fit_score": 5,
+              "image_sha256": "290759d05bd0c13befd43166a552082fe8ab93cc6b5bcaef4b71e0cd6bfcc77d",
+              "license": "CC BY-SA 4.0",
+              "reason": "The snow provides broad context for the article's winter weather warning, but the image shows a woodland path rather than a straight road across flat open fields. Falling snow and dim morning light are not clearly visible. One or more required concept elements are not visible.",
+              "source_url": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,%20Dernekamp,%20W%C3%A4ldchen%20beim%20Haus%20Visbeck%20--%202021%20--%204449.jpg"
+            }
+          ],
+          "concept_rank": 3,
+          "outcome": "no_qualifying_candidate",
+          "provider": "wikimedia",
+          "queries": [
+            "Pohjois-Pohjanmaa lumisade tie",
+            "snowy rural road flat fields",
+            "lumisade peltotie aamu"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 3,
+          "outcome": "no_qualifying_candidate",
+          "provider": "google",
+          "queries": [
+            "Pohjois-Pohjanmaa lumisade tie",
+            "snowy rural road flat fields",
+            "lumisade peltotie aamu"
+          ]
+        }
+      ],
+      "selected": {
+        "concept_rank": 2,
+        "fit_score": 9,
+        "image_sha256": "e1e55bfdaaeeb4c4199a5586259548e62a19dc8c08c7344c67c1a8030b4c1407",
+        "kind": "real"
+      },
+      "version": "article-first-v1"
+    },
+    "source_url": "https://unsplash.com/photos/driving-on-a-wet-road-at-night-with-headlights-CI9HnDmRjH0?utm_source=uutistenlukija&utm_medium=referral",
+    "stock_provenance": {
+      "download_tracking": {
+        "successful": true,
+        "url": "https://api.unsplash.com/photos/CI9HnDmRjH0/download?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxfHxjYXJzJTIwc25vd3klMjBoaWdod2F5JTIwbmlnaHR8ZW58MHwwfHx8MTc5Nzc1NDQwM3ww"
+      },
+      "image_url": "https://images.unsplash.com/photo-1765389122313-e8eb73621ed1?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxfHxjYXJzJTIwc25vd3klMjBoaWdod2F5JTIwbmlnaHR8ZW58MHwwfHx8MTc5Nzc1NDQwM3ww&w=1536&q=80&fm=jpg&fit=crop",
+      "photo_id": "CI9HnDmRjH0",
+      "photo_url": "https://unsplash.com/photos/driving-on-a-wet-road-at-night-with-headlights-CI9HnDmRjH0?utm_source=uutistenlukija&utm_medium=referral",
+      "photographer": "Brett Jordan",
+      "photographer_url": "https://unsplash.com/@brett_jordan?utm_source=uutistenlukija&utm_medium=referral",
+      "provider": "unsplash",
+      "query": "cars snowy highway night",
+      "retrieved_at": "2026-12-20T08:13:23Z"
+    },
+    "stock_provenance_sha256": "5f23baebe7fc3e4f7e4631483184854921e223451663aafa6f268d7d98cd73cf",
+    "url": "https://images.unsplash.com/photo-1765389122313-e8eb73621ed1?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxfHxjYXJzJTIwc25vd3klMjBoaWdod2F5JTIwbmlnaHR8ZW58MHwwfHx8MTc5Nzc1NDQwM3ww&w=1536&q=80&fm=jpg&fit=crop"
+  },
+  "new_article_files": [
+    "uutiset/huonon-ajokelin-riski-pohjoisessa-tiistaiaamuna-22-12-8177f40d2f3c/index.html"
+  ],
   "files": {
     "0bce47347326f83e8507a46c6b0c3bdb.txt": "f1a2b584ad8690f8447736e1c18c93360e63182fd2e6fe49ec7359a97c9b40c5",
     "404.html": "74b2d7fc1dae67357db02ca05931292837b7bb66fb1a9074045721d4e36141e4",
-    "_redirects": "baf28e919bc70db57be80f092c37975e45f70bbe2622c9ad0531cb0a58494152",
+    "_redirects": "474a59fd6142fc6dd5f9f2d6112ade63fae857a6c5d559f6d295e169aa8e8a2d",
     "ai-kuvat/index.html": "a8b2392533a1ce9f54d2e493247e7afb90567e2e1aa1595fbea0ca43cab30278",
-    "assets/search-index.json": "a35deb491845fa1ae5ac7b4e4a2b7c974118ba6989600131a39871365a9521a2",
-    "categories/kotimaa/index.html": "b8c5539b10e9983a7a9d6517e62687c029bb72da574052638f38f5c378dac5d6",
-    "categories/kotimaa/rss.xml": "f6874c8a190a3c70d77531bd7ec3efa290f5f6fcc099c166b407be7ce7654f2f",
-    "categories/kotimaa/sivu/10/index.html": "ef80995443093b0657ffd783ef05ce990e31826236aec0331691a74581cd730d",
-    "categories/kotimaa/sivu/11/index.html": "91a51e554f51f3ca012dd28c8c80d50b62d539d5e5babc919a78c74a92be8785",
-    "categories/kotimaa/sivu/12/index.html": "051fbf9b16eea598b92471bff2c1a1dc8c89626212bad22d0bde04f333d6ef86",
-    "categories/kotimaa/sivu/13/index.html": "56649330562f53b2040837b12a490598796c218ea112b4bc432cbeafe0146f7f",
-    "categories/kotimaa/sivu/14/index.html": "c906e8bebc5e57074b8cb1b29dd49aea9f715bb37fa4ebfc80e5ff3da86c620d",
-    "categories/kotimaa/sivu/15/index.html": "2e72ebe51499b72b29f1421367f556f0fee3ce7c7871f00189b523f317f98dd8",
-    "categories/kotimaa/sivu/16/index.html": "4ee289dca379bc793c62317e4164795f9001bd8a109912cbd610f49097a0103f",
-    "categories/kotimaa/sivu/17/index.html": "02f9354d8d3f814929e0f30b4cf343c4531d9a865bdaff57ed719c308c5d243f",
-    "categories/kotimaa/sivu/18/index.html": "09142a48471b2f2076cea5ad1397e71ed41fd07c65045e3bfc0a87941f00069c",
-    "categories/kotimaa/sivu/19/index.html": "27b8a66946bf30c76fe816d3b1b90c8e618f65437dc2cbcdb7e1a9208246cec5",
-    "categories/kotimaa/sivu/2/index.html": "6bc9d8cc019134ac40dc62b0964197394c2a86875b2bf8d3f1b96143fefb4b3e",
-    "categories/kotimaa/sivu/20/index.html": "c3581b3ddf24fcb443f5ae41356a2247c44e61983dfa55d135b49c33759e3348",
-    "categories/kotimaa/sivu/21/index.html": "8ac6c370619861fd6e2e3a0719f1ef37a94bb4a4fcaeb30d5f015d13af67d507",
-    "categories/kotimaa/sivu/22/index.html": "32684341df1b3e1148d229d3345ba877a335b10458a6e050b3b8f4405f42a413",
-    "categories/kotimaa/sivu/23/index.html": "e46b798c4c724a680128075d1634f23605068e472b3d2c48a4789576ae4e9c5f",
-    "categories/kotimaa/sivu/24/index.html": "2f6505a59bcf8ddaf3382ea4d9c4699b1c087f9be3d2512053d199802c283520",
-    "categories/kotimaa/sivu/25/index.html": "e45ad70114cc4280bd1898a5027d635540ea609d90937cf53e6519cc1748395b",
-    "categories/kotimaa/sivu/26/index.html": "dd7b93dda0f3449abb34356c28df8c44fa4be73ebec1fbbc23bae91d95b5178a",
-    "categories/kotimaa/sivu/27/index.html": "d9bc6501e6132efacc19bb47c7f443660b8bc5b7a421bdf5b1108e367cfe6b04",
-    "categories/kotimaa/sivu/28/index.html": "b7ea771c040a8be8baa9d5dcaa5f2e89a03dd08f07c04025555eabac798b62f2",
-    "categories/kotimaa/sivu/29/index.html": "cecb14a8a40756378163f3181ef006fb5c7723a4ca88021835f2bb0ca7b892bc",
-    "categories/kotimaa/sivu/3/index.html": "adad619e68c9bf26f8a38230e66f85612e22ebbcc9be0d33ebb6fd39641ff149",
-    "categories/kotimaa/sivu/30/index.html": "d646665706592fd2970f7e2582229990bc8a70d0c2838c0d95bfaa282396e639",
-    "categories/kotimaa/sivu/31/index.html": "7c7bb6fb5290807f351e75f08192945856d12912d2d5c09cfbc3b659a41f2fc2",
-    "categories/kotimaa/sivu/32/index.html": "1a8d2d5f4e9f18131a46d772ecebe6da3256401aa576fc4343682db2f4911254",
-    "categories/kotimaa/sivu/4/index.html": "d0367d152ae4d1c2570597b19ee9ea50c357fb8906c0c79fce16ebfa3b5dc749",
-    "categories/kotimaa/sivu/5/index.html": "e0afcd776f83b86b772ad0b75c5d3e52cfe3f0c4d2259ad29f085eae411291a4",
-    "categories/kotimaa/sivu/6/index.html": "aa9c82d2428890671f7f7546ae9fd307440864115fe4eab5c1d1c1617ad02462",
-    "categories/kotimaa/sivu/7/index.html": "a79725621690eff13b8841be444d595490019e5d20f6a595541b400c38b3131f",
-    "categories/kotimaa/sivu/8/index.html": "191e7fe5dc331b88ecb2e7530ec53bc9da696b73b9791a00b3a0f714afc28845",
-    "categories/kotimaa/sivu/9/index.html": "0c476d1e27520df42b3b697c2f734f7fbe67597d7d9cf607cb228014a6602dc8",
+    "assets/search-index.json": "712091c8d9d3c7852c803cbf77379e1491def51693d309ff5bfc7e3abea60bc6",
+    "categories/kotimaa/index.html": "2b721f344b291123ea068d5fa2a24067f44359d5b914b612b048b24baf8f9a1a",
+    "categories/kotimaa/rss.xml": "ca1052519b0e6aeb003f5a8d9f870b14334c27dc3bd108849743470cbfc26593",
+    "categories/kotimaa/sivu/10/index.html": "1e11258679d51d2939dfdc896b16cd4ceb56f7d78b580fcd186e5be950c45e73",
+    "categories/kotimaa/sivu/11/index.html": "2398821a7ca3cb14b13987a088347062b0b8fad06a4556d62dae2b952657f36c",
+    "categories/kotimaa/sivu/12/index.html": "df039916d44385a02028c9426d34c4c97a02a362b10d8d514fba162e16e33ccd",
+    "categories/kotimaa/sivu/13/index.html": "4ba51a9203ae0cd099edc92765198ab8a49126e1207b109519cf13e964055569",
+    "categories/kotimaa/sivu/14/index.html": "f20684741c2c6f656be574f6867ea5a51afd9bd8db89d0675b578bf5903b4956",
+    "categories/kotimaa/sivu/15/index.html": "5aa7df6f06cf3ab43fa50c0676215ea5d9d5846d93f36acd7dd21d18c54faa01",
+    "categories/kotimaa/sivu/16/index.html": "d815ad8e4aa010d137e58d09ebdb3c11d0185ac2b2f467600ea0c04997d7970c",
+    "categories/kotimaa/sivu/17/index.html": "fd97ea8411c5d9db288e2487b109f5bc63e4ea642891f837e636ad45e118eeb9",
+    "categories/kotimaa/sivu/18/index.html": "441366d3e345638432babf7849bc88cb951e452c04fde985bd44fe4025733bba",
+    "categories/kotimaa/sivu/19/index.html": "cafd28f5f8ae513d2860c6c6214af96330cd120e792ff3bd3332f7fd686d544b",
+    "categories/kotimaa/sivu/2/index.html": "d2c1a85a58fc1a5705e9b302dd917ab044e331afd75293423022916602049f22",
+    "categories/kotimaa/sivu/20/index.html": "5c609b00066724e61d93f0ceccb9b3b1d154554f6cff1d3934ee4b26b3313dfb",
+    "categories/kotimaa/sivu/21/index.html": "64d78a4fa9e672bdde8ae1515eef587c26314c3a43be5aa38ce62767241a7789",
+    "categories/kotimaa/sivu/22/index.html": "9d70e742a68db9ba4abc71d05141cff200f45dd68a3b88198cea2d05565fdb51",
+    "categories/kotimaa/sivu/23/index.html": "928e9ce23acf5a116291053789e4e7180ff409932ec67e891838c94a0396959c",
+    "categories/kotimaa/sivu/24/index.html": "a4ed6e47a2149f066145b6b485457dac6675e368f9fae3ae130570464047083c",
+    "categories/kotimaa/sivu/25/index.html": "82aa0b07ecdd6566c2a9c9b8d79a7395e71dc2a19d00071840a464bc61426c33",
+    "categories/kotimaa/sivu/26/index.html": "31c14f82f563f60d760f6cfb7907f383f80307c8888b4b3741aeeb17a4597799",
+    "categories/kotimaa/sivu/27/index.html": "709c2145b7bf365d5127e932678a0f25cd571e021c9bf8712c5c6934b686e286",
+    "categories/kotimaa/sivu/28/index.html": "5b4538b1fdd1a3db67af6cf4ae5cea79d955266e22b7f62fecc26a8ee69a6340",
+    "categories/kotimaa/sivu/29/index.html": "0f5fb9c998b8c709affbc9ae49c608aea33fd6d990c3f8ee76e5a2d8da6aba7e",
+    "categories/kotimaa/sivu/3/index.html": "89e6d0879220aace505b5ad51933a10c7e36a92cc043b094be91b3afc60dce4f",
+    "categories/kotimaa/sivu/30/index.html": "2e20d44ff8c52781034fb20d9da44ca58358374496da953677cbf53a25599178",
+    "categories/kotimaa/sivu/31/index.html": "87108f78c2c1ba7986dc96375a24856a098d36ace313fd3cde93dff0efc00444",
+    "categories/kotimaa/sivu/32/index.html": "ae3c6ff85cbc860d6b68f12959604d080f502620abaea9a6871b899ba716a08e",
+    "categories/kotimaa/sivu/4/index.html": "09c1ef76ea6461415ae839d4d9e81c05b4a8b93c4d1751734ad46294c618e1cc",
+    "categories/kotimaa/sivu/5/index.html": "307422ddc5bea4e0532c67b9fdf4c059ca7041ddc87b2e89121b28c46790b3bd",
+    "categories/kotimaa/sivu/6/index.html": "686572ad90de6a07f436dd4b184b9b010a22a01dc589a50a7c57ad1bb42bade3",
+    "categories/kotimaa/sivu/7/index.html": "d9cf95240b1e1686567261d451e7e52e9ab8b571a5bc3e78ef487a443784dc3e",
+    "categories/kotimaa/sivu/8/index.html": "16d0b8a43a5269d399518dbbffa250ad4089b27668503b73eb56613f19df7a87",
+    "categories/kotimaa/sivu/9/index.html": "fc74e93a2e57c04044bda23fe36332cc892bb9461ad47c98bf6b8e433eeec7d2",
     "categories/kulttuuri/index.html": "2a1b189b965e8feffb6546882a7c52d6c53dd0309ce30dc23a3bb2c8b7b4ea64",
     "categories/kulttuuri/rss.xml": "a73e2f8a23477fc8bcdaffd37934a7760a525fbdcac2da259e818551d9e283ea",
     "categories/kulttuuri/sivu/2/index.html": "35b80ba84485746721146377a17fd468457a01e39ef63e83ead28afd3e954473",
@@ -80,7 +413,7 @@
     "data/junavahti-history.json": "5b954ed73c7a229f2f9f4b59aa32f845ae7eab11ea55d02f141d5b855bc0dc48",
     "favicon.ico": "a3e9191f39ad1a254e6e26137eb27fc6d897c45aab4d70c57aa3bfd30848be9f",
     "haku/index.html": "1b5d1c23f8b00c026301dfa52e3fb5d27c97eb03b29275a0e56de04ef8c724fe",
-    "index.html": "b894bbd1e726448242f1ff31ede69fddd9e66144967032cacba6506fc341acda",
+    "index.html": "e5ed990e12e3cedf965d808af0ea07f2031fc2eb2945b4e65199310d343a52e0",
     "junavahti/index.html": "3405a937a26b3ec5c6cdef194523e0c0fe888be3ea36ee9df33b28c8fb498072",
     "junavahti/junavahti.csv": "d3061c0a55f1cbc111bf8826c559c6a1d3e55b1696fdb15567d502ff745d7cab",
     "kalenteri/kelan-maksupaivat-2027.ics": "ab4584cc4337814459d60f5c6414d9e747796ebac5bade142b0e194fae2ec644",
@@ -1638,7 +1971,7 @@
     "mvp-assets/ffd38ad3ccfa538d38b43baba1f42c1d9d00c6a1f9c4b027ab925a61d5f80974.jpg": "ffd38ad3ccfa538d38b43baba1f42c1d9d00c6a1f9c4b027ab925a61d5f80974",
     "mvp-assets/ffe1ad8b8cdf278f466f2f1d643cd6aea5028a774b62856acac2220d502d66da.jpg": "ffe1ad8b8cdf278f466f2f1d643cd6aea5028a774b62856acac2220d502d66da",
     "mvp-assets/fff5bba226ac75008c92d270c58cb9a1aa786cb9706b34fcea217b81add872c3.jpg": "fff5bba226ac75008c92d270c58cb9a1aa786cb9706b34fcea217b81add872c3",
-    "mvp-assets/header-data.json": "97fdb8008f9ecf18ec05aab3202475e97c7a30f91c2a6cc47d258e5c5b24e383",
+    "mvp-assets/header-data.json": "188d26015464f89ed531a1cf62287749c3cb97af119c393569099be2783ed851",
     "mvp-assets/header.js": "cc868695f8df082f46d450661e1703788e12c3d77f992dd2011100b097d7f360",
     "mvp-assets/images/apple-touch-icon.png": "5fadb5f25ffc7825df52d47d65a79cba7e0d04f057a29c7e4d03262900aac2f7",
     "mvp-assets/images/categories/kotimaa.jpg": "b6c59392b7191645fe4686781c8ba119a308afba16fbae0980d9c49e5d02c623",
@@ -1662,7 +1995,7 @@
     "mvp-assets/images/og-urheilu.svg": "797bb8b906724b791e08a0439c2cb6279a7689c69587ed249f87d5e6e9dfdb6f",
     "mvp-assets/images/publisher-logo.png": "d36ad588267df4482c916c646ea1ece5d2e29af5617660e246994dc0bdc46993",
     "mvp-assets/oma-kunta.js": "79b9290e587755e949e6f59b7743d48cf35e31537a4f224ef87cee4ce6696632",
-    "mvp-assets/oma-kunta.json": "2cc388daafdb0c17ae6bfd94f392f85820e3e60f8075af356bb5ce1cc67db820",
+    "mvp-assets/oma-kunta.json": "422cfd89393e627e41d6ce947e92ff7502d5b49f1c71819fd4ecd8df48cf3350",
     "mvp-assets/portal.js": "f1bf8af10cba602365381f066d77ed1689918fc6ae87b927da5ba26da38afe49",
     "mvp-assets/responsive/00c7fdad5796f1b026f223b3d287cd98c40029d89de041dfcbb5302e8aadf76b-160-01f23f05a9ba069dfd28b6da7076e231e86f1172f3424559170c059dffda9a33.jpg": "01f23f05a9ba069dfd28b6da7076e231e86f1172f3424559170c059dffda9a33",
     "mvp-assets/responsive/00c7fdad5796f1b026f223b3d287cd98c40029d89de041dfcbb5302e8aadf76b-320-00022078f8df99c1c52dc3a43887d015dc268b058c81188ad5644e58e0e3f6f3.jpg": "00022078f8df99c1c52dc3a43887d015dc268b058c81188ad5644e58e0e3f6f3",
@@ -1694,9 +2027,8 @@
     "mvp-assets/responsive/9e3a3df312255bb6ef114f0916f400fa05b6cab6e0405484dbfd7456bdd398d3-320-578cad7ca775ea08ebc089a23817533e0f50807501a5d65ec803c40b6c966f5e.jpg": "578cad7ca775ea08ebc089a23817533e0f50807501a5d65ec803c40b6c966f5e",
     "mvp-assets/responsive/a7a3938f95da7145efea8e77d3feb4e89f7b77c91723421e4b779662d10a4600-160-1549136622af4674066cce2c869254877bcfbe10a78f8a63385d5c22252fddf9.jpg": "1549136622af4674066cce2c869254877bcfbe10a78f8a63385d5c22252fddf9",
     "mvp-assets/responsive/a7a3938f95da7145efea8e77d3feb4e89f7b77c91723421e4b779662d10a4600-320-ddc937225dba5b98df719d49a64b2c6829b8a83b963154d757dab7032e39f7ad.jpg": "ddc937225dba5b98df719d49a64b2c6829b8a83b963154d757dab7032e39f7ad",
-    "mvp-assets/responsive/a97c61bb01b837f64868384d7d233ada5fc23e46d12bcdcdd2c9f1426e4b04e1-1280-700b0a173995fa0d810d4587c1b17ad3d2bc88e776d7ea7c9ebeb388ca281a55.jpg": "700b0a173995fa0d810d4587c1b17ad3d2bc88e776d7ea7c9ebeb388ca281a55",
-    "mvp-assets/responsive/a97c61bb01b837f64868384d7d233ada5fc23e46d12bcdcdd2c9f1426e4b04e1-640-11b8662aa6c52a401ee517cf22547910973e8f39fc3f24f64934b8c531dce6c6.jpg": "11b8662aa6c52a401ee517cf22547910973e8f39fc3f24f64934b8c531dce6c6",
-    "mvp-assets/responsive/a97c61bb01b837f64868384d7d233ada5fc23e46d12bcdcdd2c9f1426e4b04e1-800-1453237bcfcc3e68c40a44a5cd8033df16c2c926494734498e9d5f8f602e11b8.jpg": "1453237bcfcc3e68c40a44a5cd8033df16c2c926494734498e9d5f8f602e11b8",
+    "mvp-assets/responsive/a97c61bb01b837f64868384d7d233ada5fc23e46d12bcdcdd2c9f1426e4b04e1-160-4c6a82be3580bcdec7ecba5f55cdf9833f50ac4d9a8b5d24d24b34e98f29fca3.jpg": "4c6a82be3580bcdec7ecba5f55cdf9833f50ac4d9a8b5d24d24b34e98f29fca3",
+    "mvp-assets/responsive/a97c61bb01b837f64868384d7d233ada5fc23e46d12bcdcdd2c9f1426e4b04e1-320-c5d8921e1f43753c2a0e9805f05b118e559b3e5a0dde6b52572cb47d62b1f07e.jpg": "c5d8921e1f43753c2a0e9805f05b118e559b3e5a0dde6b52572cb47d62b1f07e",
     "mvp-assets/responsive/ae92aea55da4182dbeef206bec2120a83d0db0d30f6dd15ce65c938d1e30eb64-160-2ba4582c13de23458a0af8e5ce5c19345396fb2b7e6b51bf4ed507751499c964.jpg": "2ba4582c13de23458a0af8e5ce5c19345396fb2b7e6b51bf4ed507751499c964",
     "mvp-assets/responsive/ae92aea55da4182dbeef206bec2120a83d0db0d30f6dd15ce65c938d1e30eb64-320-2bd54777d88fd2f1d4414f605cb42eb8dff1c3c53d3973faa037a7ba106c0827.jpg": "2bd54777d88fd2f1d4414f605cb42eb8dff1c3c53d3973faa037a7ba106c0827",
     "mvp-assets/responsive/c152d09046e5279132de00727b28d7a1388c90fe9c5a8caf8ceead573096fede-160-2f2766b73ecac88c5f4b217055f632b8907f3d399a210ca3c75c51bfbf3dc504.jpg": "2f2766b73ecac88c5f4b217055f632b8907f3d399a210ca3c75c51bfbf3dc504",
@@ -1715,7 +2047,7 @@
     "mvp-assets/style-readability.css": "a491ba9dc9db4e113193d154d87f4604b5ed7a0c7cdb6ad2257aee29c62b7101",
     "mvp-assets/style.css": "d64276bdb29931cc23237d9713fbbf48dfab69af7c93fb0003b393489d8ae7b8",
     "mvp-assets/tanaan.js": "e28e8ebc0fb7562346647f436444088da45c19f8fcc48f2f9c7b5306e8c2b1ae",
-    "oma-kunta/index.html": "7c4eb82e24d4b9d11f8afc2a0bcfc746c46682392e19750ca920e0302b9f0127",
+    "oma-kunta/index.html": "050efe680a77a94d2af0f26350136d5ffd0adbaaa107409c1b84e728111dc84f",
     "oppaat/adventti-2026/index.html": "e7b52da32622c9d4028f60a17d54c3778bc80e0801f30ebc7e43fb1bd74235ea",
     "oppaat/adventti-2026/index.md": "a0a5f548144eb035ef5100a9a6e1c21f3aaeba33cfad8d53fc1cce61213bbb89",
     "oppaat/black-friday-2026/index.html": "8b0e0985a634fee372a6a94c0287018be001bb8cd8887705796a295604be1f56",
@@ -1791,61 +2123,61 @@
     "oppaat/veronpalautus-2026/index.html": "f469cd829df5a709133756721003a8c35076a42c758707b4d272d89411dbfe03",
     "oppaat/veronpalautus-2026/index.md": "e3376272ee2839af9ecb56d5e27b28723de9bea673e4c4836aa7aa81e94bb9fd",
     "robots.txt": "6dc23d5568c5bc8604aa1f40cc531e4ba269d6434cad28e660c4d327f2527a13",
-    "rss.xml": "cb558be629e9a5cad8278e78947b2b6502f732891d4ad8991bbf36c892cca3c6",
+    "rss.xml": "10cc1b0d8df79ab95020bd044d554baecf8780ccd7cc1c1e86798dcec402a8f1",
     "seuraa/index.html": "e8e0e93ac0ccb709ca10347da089f7e12df454f0a5a431cd5983c53d522049f9",
-    "sitemap.xml": "b8ee063a7b77d3cfe564f81fb6ba637fa5648f309e66b8e08f1f600554867ac1",
+    "sitemap.xml": "60279b009690fe65ee0a750e9574ada508b7fbf066b05f522e50e3f96bffc6f6",
     "syysloma-2026/index.html": "357ea1135f18306c5d327851c1204c4c980d126c64ba9652c62e2737e094f23c",
     "talous/menetelma/index.html": "3bdc4d9c80c3f8dffe2a3a3d5a9d0473e72b4ac54504231f2cfea12d4e9b9364",
-    "tanaan/index.html": "5831ac153d1a8072b9baa23a698c7fafc578561ef35acf684f7e730ec5f9560f",
+    "tanaan/index.html": "580e3d98898cfcb7b4e1672dd7b4f6816a4d5ffb3da0e47143b9773a4eb57443",
     "tietoja/index.html": "1855f5f9654eb13bc99c06f961d9f4c37cf6f14b034f1bd8c040d2b92df83b18",
     "tietosuoja/index.html": "055d8ff1669e7585bd9d4f90e53cadc7ad8b5a909df39316bd92e588ac71fb1a",
-    "tuoreimmat/index.html": "e134f3f03025692c032c67c08ea5e3566da8467dc9d4d99a473314942ec95b04",
-    "tuoreimmat/sivu/10/index.html": "bdfd6576124fe5988d54c74ea65f50a8d60af95111d8140240b3d6e3cab0598b",
-    "tuoreimmat/sivu/11/index.html": "e2c20f25aa673f186198128c4002f27db586ae308bebdc264774a28222486972",
-    "tuoreimmat/sivu/12/index.html": "782de245a3352a6f04752540acd25f5b2544575dd31d1e034d1adca19075015e",
-    "tuoreimmat/sivu/13/index.html": "b96e90b8a199459dc2772139cdccbe85a338fbde7fc8507c06f433fa2a895247",
-    "tuoreimmat/sivu/14/index.html": "4562579715e451094c3067494ef933359fb6a47e128694f5eaa0b43375d4fb80",
-    "tuoreimmat/sivu/15/index.html": "e95b4f5bdaebd6fdc4c1c67aafb1b070917425003bbe82ccbab2e18ffe3911fd",
-    "tuoreimmat/sivu/16/index.html": "f1da3a0bb35c69022bdee46d68832834e12109b747f7751513306e586eb5e987",
-    "tuoreimmat/sivu/17/index.html": "57f11052f82c99cfc2019e3983e65b3cffbb8a22c4031c324c05853b6ae3a604",
-    "tuoreimmat/sivu/18/index.html": "19c0d158ef906ae5fb998ebd3e552fea8ba7f7f87f4d12ef4d5350b696ad7f02",
-    "tuoreimmat/sivu/19/index.html": "4568415ba94ce016aed3422c7d7f47b1ad6279c5ddefebead2d37b46afdb6050",
-    "tuoreimmat/sivu/2/index.html": "f24a87d676cebc66de3b4f644784ff54da859fc74ab7f1e6923b65171ca583d5",
-    "tuoreimmat/sivu/20/index.html": "939ad32bcf75bb8058ff25438c0669a8a9c3778c0038a210d18da05fc6d3e79e",
-    "tuoreimmat/sivu/21/index.html": "69a5a3e7635d61b1ba8be5dd9747f0863e76c7960831d2414239fceecac52963",
-    "tuoreimmat/sivu/22/index.html": "8c82ebe227f312a8471a8fb1b4cca06f070e7e37b50e8dc8a3b3a905d83d400d",
-    "tuoreimmat/sivu/23/index.html": "9ae262cea01ca5828a60f9eed9986364907b7541ff2aa9241c81450990b40733",
-    "tuoreimmat/sivu/24/index.html": "fc3336bced18dc149cc4c819e897e4d31132db93bf968243454db4186d573e0c",
-    "tuoreimmat/sivu/25/index.html": "352e5257a519355a30d9cb691d8ea87d1b45d5eed80961ef070f4975b7cb8387",
-    "tuoreimmat/sivu/26/index.html": "aa54df7300fa9e50aea6fb85e08ffb2979d1797c495a6ab91729bd839bca1134",
-    "tuoreimmat/sivu/27/index.html": "f223961902616ed73fe677c103791e56804a7f1ddbc133aef22ab8405194f892",
-    "tuoreimmat/sivu/28/index.html": "2d46cbdaa7451a38d5f10f8f422a6d0dea6dd4c14455075b023f88e60640b402",
-    "tuoreimmat/sivu/29/index.html": "a404fbde5d34448387e742c68580a0f5aa06ea46290e1535cc9dddfc1a3b1aab",
-    "tuoreimmat/sivu/3/index.html": "b30013d848b55135b76e799e35ebe1dae5cf1caa067c6b3e79dad896698ca525",
-    "tuoreimmat/sivu/30/index.html": "7723f5ddab718596ee5cbe3e828c317627376beff39cf0389b1fe05546fb2f98",
-    "tuoreimmat/sivu/31/index.html": "26b7296a2377ae7cf9f8ee713504fc8b245fbc06bd546af94ae83ad7c751834a",
-    "tuoreimmat/sivu/32/index.html": "dfdf8898069ec2e9f0a57eff4fb3b59b311a23b293f80f685c782da47cc56067",
-    "tuoreimmat/sivu/33/index.html": "20c7e3d30a2688e673b0c147f5ae45291546e264c3cf5743c6a25dfd2b9be8c7",
-    "tuoreimmat/sivu/34/index.html": "26b8d1ba9a05ce2a069bf6df9e111c1c9cdbd7851c40a2900ee7dc001eefca25",
-    "tuoreimmat/sivu/35/index.html": "44fdd44bb70c94287570df9ee7c576500c9fde53ef4cb6a915d435b9c622df58",
-    "tuoreimmat/sivu/36/index.html": "b8f9328d4b1ca38364d5f155e6389a3277abe3c368fe46c19a44f13f4ff8cde1",
-    "tuoreimmat/sivu/37/index.html": "b0b38cdc7903ca1f03c73d6e667b2aa46d1c480f9e176a0eaac9cb43c1c49f54",
-    "tuoreimmat/sivu/38/index.html": "956d31855b2055ff8fa550d959d6f2e327da9e64a82eb365c217e4a283e6f0fb",
-    "tuoreimmat/sivu/39/index.html": "f96965ae0b450a9535a92102510007687a8ebc6ab93068dd5687bb88cc0dd8dc",
-    "tuoreimmat/sivu/4/index.html": "de12141346e1420130b106f905c05ed86459c1d96abc0484f551336d942b06ca",
-    "tuoreimmat/sivu/40/index.html": "c818b9995c987ef2246a6d73637d31cfc1b5cc342361c701e6e6b842eaaed6c7",
-    "tuoreimmat/sivu/41/index.html": "7332fafdcb2b07ca9682786f4b3af92a8c685e373206f986eb54565adf82a6bf",
-    "tuoreimmat/sivu/42/index.html": "603361e48c05c896e7805f8aacd79157bf480f21b377aa4f75c17440e08a4fc8",
-    "tuoreimmat/sivu/43/index.html": "bdfbeb6b507550f7f9f54869cf20a1e34cafe7a4387ba6762f8f544a3bb79b11",
-    "tuoreimmat/sivu/44/index.html": "a5bbb371e98345f99a6cf3c45a7cb05474c7840d7ffe4d6d140079ebeaca3535",
-    "tuoreimmat/sivu/45/index.html": "c6831fa423cf9fbe3ef4e0217c224ee9fe3a5c31c75fdd9d63d15aad8f2d18c4",
-    "tuoreimmat/sivu/46/index.html": "d11e5efec480c8ba124dcd75161d5883dd357bf6765878318c25df131a96a1c7",
-    "tuoreimmat/sivu/47/index.html": "b4741657187ec8d9d3791a581bffdb1a1a0209ea846a7c040286fcfd9d17ccc0",
-    "tuoreimmat/sivu/5/index.html": "9a6a5137eccfb7efd61af2f526dc158ef71cca2dc27952bcf23334e446927c4a",
-    "tuoreimmat/sivu/6/index.html": "4fef1cef19ca301103aa31bba23a64b5764659c794cc5182f8cd1ccd032a46da",
-    "tuoreimmat/sivu/7/index.html": "856656966d6a684284256c481a025b32eb1b6b3da5e0f8bb830e40822647b14f",
-    "tuoreimmat/sivu/8/index.html": "338f91407dfa564451721595dc69d6f9f8bfeaaab52c6c7d67eeef3a939f9e96",
-    "tuoreimmat/sivu/9/index.html": "4b2f08d46a1c6f24f3adb605850154ca1aed258d0b720a2b8789e57ef96433f9",
+    "tuoreimmat/index.html": "71c57253e3dd84aa9035c8d4cb83334fc836e07bed4d90a89439f5cb3deee762",
+    "tuoreimmat/sivu/10/index.html": "ec3431d1aaa16191b9f6cdf867b26cdd5f668db32a52056d50eebabc1dc7498a",
+    "tuoreimmat/sivu/11/index.html": "130c8638a160da130e4bab39d6a26a4e4e126a4837a057a0ddbee5ffd5fe84df",
+    "tuoreimmat/sivu/12/index.html": "2074e6bc0a19a249ffbce6a348e504d04dc860fe02e723acb603ca37cd99ef8f",
+    "tuoreimmat/sivu/13/index.html": "5fba217dc14a6b558c7652df778b024465f2ca4228c34bc1ec9aa06ce5fe34e4",
+    "tuoreimmat/sivu/14/index.html": "1d82f82030ce613d5b2283abadf93d9e773d9dd11e2bf0e11c256c93ad8a6545",
+    "tuoreimmat/sivu/15/index.html": "f6ac96ad5a61cabf0eb0901fa1194961dfd38f5fc701c9ff3592d42787540e77",
+    "tuoreimmat/sivu/16/index.html": "9433b5ad50f11b474565539ddd3d9f6d5ea21ce84c0939802652b4b8ba46cbdd",
+    "tuoreimmat/sivu/17/index.html": "0239a83e699ae59455878f4ce03ae85c580b60476f6a214497d1702ec9062bfd",
+    "tuoreimmat/sivu/18/index.html": "3e5a26a0bc6bdea9d6d12c9d9af9c7f5187445941ebac99602859e198f0ba4a4",
+    "tuoreimmat/sivu/19/index.html": "f1d7c1aa6997bdce583792e7d2b5314cae3f03645c42ef632907098cb0a46499",
+    "tuoreimmat/sivu/2/index.html": "8665639e8bde96b3fdb642b30356ab45b2e915edcde97d132166ea83ec69df0e",
+    "tuoreimmat/sivu/20/index.html": "5faf42c815e8963f23688f2cc8922a9f497b5a97576cec370634be1cf792aee0",
+    "tuoreimmat/sivu/21/index.html": "87bc0d7f0dd953a9648045642aabd5ec1cbff2b4de89c4fc45ebe009dbdf189d",
+    "tuoreimmat/sivu/22/index.html": "fd6d515dacd9bba265562a6abc9a03510d2d814c079d90bbfa910d404e1b581d",
+    "tuoreimmat/sivu/23/index.html": "19451570b71a8a6476d3a5c3201599ad1b4d41b692d1acce3f9d1d407eeb0002",
+    "tuoreimmat/sivu/24/index.html": "fee403a45ebebe9974ca962345a16429552b2cde6ab6817e4a47f47cd5f8fbd1",
+    "tuoreimmat/sivu/25/index.html": "545c5ed30988918136bab6e829083b639ad1901544b1e3eebdf838a55031a213",
+    "tuoreimmat/sivu/26/index.html": "067c988d5c85108731b092ea245018e059a48ee77380f9f021652f3a7368092e",
+    "tuoreimmat/sivu/27/index.html": "60749a5d8f871fe9cbcaa2527604e96658d1203cc22f8b06ebdc87030b75d3ff",
+    "tuoreimmat/sivu/28/index.html": "d3c8a4982eb8643d66ba0d1d4712272d60e1cc293904e4c5dd8695c8ac4da61e",
+    "tuoreimmat/sivu/29/index.html": "aed2652495e9c21e1b1c5685e1496d39fb6d1fc07f95ad4d489db745a99fddef",
+    "tuoreimmat/sivu/3/index.html": "41b4200b2191ce16bbb1a3b6a56acaf9058c83e76f9015d03c4b57a03087c3d4",
+    "tuoreimmat/sivu/30/index.html": "bb4c5e552f21b4e6ecafb6022d6dd8c878e8e2ca688cdcde547f60bc1c29936c",
+    "tuoreimmat/sivu/31/index.html": "a294685fcea29d545b869fcfedd2682e2eac6b62eeabf8494f46308c9da3e486",
+    "tuoreimmat/sivu/32/index.html": "15a2854e2cf1ce67f362a217d862b3eab0d1430029fbf2c0293185a1cc4731f4",
+    "tuoreimmat/sivu/33/index.html": "2e25704ab299d353a297ed1d6fe368d475bf3d196ebef1a52bb102b71414c48a",
+    "tuoreimmat/sivu/34/index.html": "78ecc259110888b6c8bbb7f06fa42630cb4e009b156382dce40b7b08323f9f3e",
+    "tuoreimmat/sivu/35/index.html": "4a373a937858c525773f54d2c20f5edc2f5d079abc16efc42db10cb608c28791",
+    "tuoreimmat/sivu/36/index.html": "5be274d615f49b6e7df2278d5a1a3369df8d42e8303c388fd460cd276fa2ff51",
+    "tuoreimmat/sivu/37/index.html": "b09c909984a82b134769f93a0ba43ff684b996c7414e7f03f25eb37682712d16",
+    "tuoreimmat/sivu/38/index.html": "e30805260c9805d09b998a6f8a045b034ab063378f2bd7ad6e2755c098c2ae5c",
+    "tuoreimmat/sivu/39/index.html": "7f57616e99d1b2f724e6c2393b2b747624d36b300ad6e37e5dd7601188eee12e",
+    "tuoreimmat/sivu/4/index.html": "2792b37f487246901befc8d2d34f4836ecf04d4e0850a582790c4053ae429378",
+    "tuoreimmat/sivu/40/index.html": "274b8c8d95175c0feb36ea6f959f24be54cf31b971646892c9b6281e751cec1c",
+    "tuoreimmat/sivu/41/index.html": "9c7a9babb5c75323d473e75a39bd49ae8518a2722956e091def09118730b5fc0",
+    "tuoreimmat/sivu/42/index.html": "0afb864c8cec9ff78c95b7824bb75da0efe6e6b67db2276d56fddc02a814a35d",
+    "tuoreimmat/sivu/43/index.html": "ca856ba3717166c57f043c35dd10da521821c52593b7ca0e97bdc6c0703174d3",
+    "tuoreimmat/sivu/44/index.html": "7d28e007832cebf4ef6d6b158d1258ea4c4107f447adc511d44f586a21f69872",
+    "tuoreimmat/sivu/45/index.html": "581b666adb47d6dee7a4185c119834596657a4aa96d381706786b34434d80a49",
+    "tuoreimmat/sivu/46/index.html": "b65645e0503093c29648ceded79b7f45cb57f9f92030df4bc9dde45fe80be4b1",
+    "tuoreimmat/sivu/47/index.html": "a00909050f54f296848e1a63afe9bf8f40d68bf4344a9fd1d9fbc9fedfff10da",
+    "tuoreimmat/sivu/5/index.html": "17a170d5342b1675abd144e00e7571e5067c1ee3735350f3cabe8206be71541a",
+    "tuoreimmat/sivu/6/index.html": "c6a2d7573df909598e2ab26d992f0af0d2795dc58fd105c4fb3812e914c341d0",
+    "tuoreimmat/sivu/7/index.html": "960ab0f1429c566c6271c28640733038dba463193a313d8d80ff8b3cf5b14d73",
+    "tuoreimmat/sivu/8/index.html": "5d69b8873a67eb9bcb3ee070601117a2a03e9832a72a13bf3652d813b8a66a5d",
+    "tuoreimmat/sivu/9/index.html": "a5f3314a260fd9c72f9dfcf025837bdfba9852a3f48727b73acf8f241dfa4984",
     "uutiset/17f3a9e55a5d4d88935f20a8572a23b2522e0894cb422211d2e7f4022b290d36/index.html": "f8bba59d140818710fd0b40e5ea2acd3f6d2506cbd877d3547afff9fc7ca7049",
     "uutiset/23759dbb8476ae59710577bdfd0d4cba3960e107147aed62bf13cbb38659c5c1/index.html": "4e8b636f577e02f15669e12445b1ab4b6ea95f13bc60ac86179b39f96ce0dc64",
     "uutiset/38c33234e1a7981b6f66bfd1545876e5e55061ef2fe11e6664dfa123c3800986/index.html": "1b3db1560585175d085bebc71afb133498c294c57a408510c54ed527f8695b68",
@@ -2185,6 +2517,7 @@
     "uutiset/huittisten-liikennepaon-epailty-myonsi-epaillyt-rikokset-762434b926b5/index.html": "875fae82537ae5b68df0b735487d53705a73865861b2677d150e9ba39143bb1c",
     "uutiset/huittisten-museossa-sateenkaarihistoriaa-runonlausuntaa-14bcdd950c90/index.html": "f67b2a007c57abd38f8eb46091666458af18427c014f6fd478711018b6153558",
     "uutiset/huono-ajokeli-mahdollinen-maan-itaosassa-maanantaina-772c166ed5ed/index.html": "683e4fcdc8d5bd3c3e56be5e2f39aef381f816bbbfac1a3712979dbcf1f31eba",
+    "uutiset/huonon-ajokelin-riski-pohjoisessa-tiistaiaamuna-22-12-8177f40d2f3c/index.html": "fd8d739a3114869650b8fd22fcb56ac67bcbe224332345267fc6544f449f051f",
     "uutiset/hurrikaani-polo-toiseksi-voimakkain-tyynenmeren-itaosassa-df134e357787/index.html": "04e838b60fc396acb6d3dda239177bad3b991efb268a908a0983589a84545e57",
     "uutiset/hurrikaani-simon-voi-voimistua-jalleen-meksikon-edustalla-b4c606e1aba3/index.html": "8b1c44d839b3ea948f2a47956e8be46ae5570f2cd4609c5fd8a42fe0eb9d3353",
     "uutiset/huumekuolemat-nousivat-ennatykseen-suomessa-vuonna-2025-eedd81ac8614/index.html": "d211233bb37c32dfd91059da1cc4e4255ca2bbf59d85178bcf6f8dcadbc7dd36",
@@ -3263,134 +3596,133 @@
     "uutiset/zelenskyin-vierailu-katkaisee-liikennetta-helsingissa-6d2e6fa949b4/index.html": "5d5de56ec47cfd9af35022ab9c8d25158646c576531e6c0cff2d6f0766258faa",
     "uutiset/zelenskyin-vierailu-paattyi-liikenne-palautuu-normaaliksi-6fab564c2db2/index.html": "4a95add458185934d4acea2e5f8bc34cc524db503ba30c2c4d848ca48dea554c"
   },
-  "schema_version": 4,
-  "release_kind": "site_refresh",
-  "anchor_job_id": "207c49a5e26f7767464278f34e50af55ba692a3cae1600431df0387361a6935a",
-  "anchor_article_file": "uutiset/korkeakoulujen-uudistusselvitys-valmiiksi-30-4-2027-207c49a5e26f/index.html",
-  "style_sha256": "d64276bdb29931cc23237d9713fbbf48dfab69af7c93fb0003b393489d8ae7b8",
+  "schema_version": 2,
   "packet": {
     "fixture": false,
     "image": {
-      "alt": "AI-generoitu kuva: Tyhjässä porrastetussa luentosalissa on puisia istuinrivejä kirjoitustasoineen, edessä pöytä ja suuri valkoinen taulu.",
-      "attempts": 1,
-      "caption": "AI-generoitu kuva. Ei valokuva tapahtumasta.",
+      "alt": "Kuvituskuva: Autoja ajaa pimeällä tiellä lumisateessa, ja vastaantulevien ajovalot valaisevat lumihiutaleita tuulilasin takana.",
+      "caption": "Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.",
       "classifier_output": {
         "category": "Kotimaa",
         "concepts": [
           {
-            "depictable_scene": "Tyhjä porrastettu luentosali päivänvalossa: nousevat puiset istuinrivit kääntyvine kirjoitustasoineen, salin edessä luennoitsijan pöytä ja tyhjä vaalea taulu.",
+            "depictable_scene": "Kapea kaksikaistainen maantie kulkee lumisen havumetsän läpi pimeänä aamuyönä. Tiheä lumisade näkyy katuvalojen valokeiloissa, tien pinta on lumen peitossa ja siinä näkyy pyöränuria, ja tienreunassa on ohuita lumikeppejä.",
             "must_avoid": [
               "people",
               "faces",
-              "hands or other body parts",
-              "readable text or logos"
+              "hands",
+              "vehicles in a crash",
+              "readable text or road signs with text",
+              "logos"
             ],
             "must_show": [
-              "tiered rows of empty wooden lecture seats",
-              "lecturer desk at the front of the hall"
+              "snow-covered road with tire ruts",
+              "heavy falling snow in streetlight glow"
             ],
             "rank": 1,
             "safe_to_generate": true,
             "search_queries": [
-              "tyhjä luentosali yliopisto",
-              "empty university lecture hall",
-              "tiered lecture hall seats",
-              "luentosali istuinrivit"
+              "lumisade maantie pimeä",
+              "snowy road night Finland",
+              "Rovaniemi lumisade tie",
+              "snow covered road ruts",
+              "Lapland snowfall forest road"
             ],
-            "subject": "yliopistoja ja ammattikorkeakouluja: tyhjä luentosali"
+            "subject": "lumisade pohjoisen maantiellä aamuyöllä"
           },
           {
-            "depictable_scene": "Opetus- ja kulttuuriministeriön virastorakennuksen julkisivu Helsingin Kruununhaassa katutasolta kuvattuna, todellinen lisensoitu valokuva.",
+            "depictable_scene": "Henkilöautot ajavat hitaasti peräkkäin lumisella valtatiellä pimeänä talviaamuna, ajovalot palavat ja lumihiutaleet näkyvät valoissa. Kuljettajia voi näkyä tuulilasien läpi.",
             "must_avoid": [
-              "a different ministry or government building",
-              "named working group members"
+              "crashed vehicles",
+              "injured people",
+              "identifiable license plates"
             ],
             "must_show": [
-              "exterior facade of the ministry building"
+              "cars with headlights on snowy highway",
+              "falling snow"
             ],
             "rank": 2,
             "safe_to_generate": false,
             "search_queries": [
-              "opetus- ja kulttuuriministeriö rakennus",
-              "Meritullinkatu 10 Helsinki",
-              "Ministry of Education and Culture Finland building",
-              "government building facade Helsinki"
+              "liikenne lumisade Lappi",
+              "cars snowy highway night",
+              "Kainuu talviliikenne",
+              "traffic heavy snowfall Finland",
+              "slow traffic snow headlights"
             ],
-            "subject": "Ministeriö: opetus- ja kulttuuriministeriön rakennus Helsingissä"
+            "subject": "liikenne lumisateessa"
           },
           {
-            "depictable_scene": "Opiskelijoita istumassa yliopiston tai ammattikorkeakoulun luentosalissa muistiinpanojen ja kannettavien tietokoneiden ääressä, opettaja salin edessä; todellinen lisensoitu valokuva.",
+            "depictable_scene": "Tasaisen, lumisen peltomaiseman halki kulkee suora maantie hämärässä aamussa. Lunta sataa vinosti, tien reunoilla on lumivalleja ja kaukana erottuu matala metsänreuna.",
             "must_avoid": [
-              "named working group members",
-              "staged reconstructions presented as the working group"
+              "people",
+              "faces",
+              "hands",
+              "vehicles",
+              "readable text or road signs with text"
             ],
             "must_show": [
-              "students seated in a lecture hall",
-              "laptops and notebooks on desks"
+              "straight snowy road across flat open fields",
+              "snowfall in dim morning light"
             ],
             "rank": 3,
-            "safe_to_generate": false,
+            "safe_to_generate": true,
             "search_queries": [
-              "yliopisto luento opiskelijat",
-              "ammattikorkeakoulu opiskelijat luokka",
-              "university students lecture Finland",
-              "students laptops lecture hall"
+              "Pohjois-Pohjanmaa lumisade tie",
+              "snowy rural road flat fields",
+              "lumisade peltotie aamu",
+              "snowbanks along country road"
             ],
-            "subject": "korkeakoulujen opetus: opiskelijat yliopiston luennolla"
+            "subject": "lumisade Pohjois-Pohjanmaata halkovalla tiellä"
           }
         ],
         "version": "article-first-v1"
       },
-      "credit": "AI-kuvitus",
-      "depicted": "An empty tiered lecture hall with wooden seats and folding writing surfaces, a lecturer desk with a monitor and microphone, a blank whiteboard, and large windows.",
-      "generated": true,
-      "license": "AI-generated image",
-      "license_url": "https://uutistenlukija.fi/ai-kuvat/",
-      "local_path": "media/c152d09046e5279132de00727b28d7a1388c90fe9c5a8caf8ceead573096fede.jpg",
-      "model": "codex-oauth:gpt-image-2",
+      "credit": "Photo by Brett Jordan on Unsplash",
+      "depicted": null,
+      "generated": false,
+      "hotlink": true,
+      "license": "Unsplash License",
+      "license_url": "https://unsplash.com/license",
       "pixel_review": {
-        "alt_fi": "Tyhjässä porrastetussa luentosalissa on puisia istuinrivejä kirjoitustasoineen, edessä pöytä ja suuri valkoinen taulu.",
+        "alt_fi": "Autoja ajaa pimeällä tiellä lumisateessa, ja vastaantulevien ajovalot valaisevat lumihiutaleita tuulilasin takana.",
         "approved": true,
-        "article_text_sha256": "c78a54b913d4e040048951d5d5c31614efad7fbc3f223f9251bbd6c92eba5ce2",
-        "concept_sha256": "e5405be39bed5f1fa3302038c06f5b78728fc2faf353701da4f3d0a94fb73ee4",
-        "description": "An empty tiered lecture hall with wooden seats and folding writing surfaces, a lecturer desk with a monitor and microphone, a blank whiteboard, and large windows.",
-        "fit_score": 8,
-        "image_sha256": "c152d09046e5279132de00727b28d7a1388c90fe9c5a8caf8ceead573096fede",
+        "article_text_sha256": "5dd30e51b62a2dcaa4fffe73ffbaf2f5fe35e28ddd4d6d7f68e414f113d4ec86",
+        "concept_sha256": "cfd8c09b03aa6e2f69e9dc7a903c8eb2e51e656b3698f86d40a292de17459bc7",
+        "description": "Nighttime road traffic viewed through a windshield, with cars ahead, bright oncoming headlights and falling snow illuminated over the road.",
+        "fit_score": 9,
+        "image_sha256": "e1e55bfdaaeeb4c4199a5586259548e62a19dc8c08c7344c67c1a8030b4c1407",
         "model": "codex-oauth:gpt-6.1-sol",
         "must_show_visible": [
           true,
           true
         ],
         "no_people": true,
-        "reason": "The visible scene closely matches the selected concept, with both required elements clearly present. It concretely illustrates the educational facilities relevant to the higher education reform article without claiming to document the working group or a specific institution. No people or readable text are visible.",
-        "reviewed_at": "2026-12-19T16:40:54.805235+00:00",
-        "text_audit": {
-          "examples": [],
-          "readable_text_present": false
-        }
+        "reason": "The visible cars, headlights and falling snow directly illustrate the article's subject of potentially poor driving conditions caused by snowfall. Darkness, glare and reduced visibility support the selected scene, without establishing the forecast's location, date or traffic speed.",
+        "reviewed_at": "2026-12-20T08:13:32.553121+00:00"
       },
       "pixels": {
-        "height": 1024,
+        "height": 1152,
         "mode": "RGB",
-        "variance": 5708.4,
+        "variance": 2882.2,
         "width": 1536
       },
-      "prompt_sha256": "6a315e48f018397967571b875e4233584fdbf32a8c0d40c51397a33d2635fc19",
-      "prompt_version": "imagery-v4-article-first-exact-concept",
       "relevance_check": {
         "accepted": true,
-        "evidence": "Tyhjä porrastettu luentosali päivänvalossa: nousevat puiset istuinrivit kääntyvine kirjoitustasoineen, salin edessä luennoitsijan pöytä ja tyhjä vaalea taulu.",
+        "evidence": "Nighttime road traffic viewed through a windshield, with cars ahead, bright oncoming headlights and falling snow illuminated over the road.",
         "matched": [
-          "tiered rows of empty wooden lecture seats",
-          "lecturer desk at the front of the hall"
+          "cars",
+          "falling",
+          "headlights",
+          "snow",
+          "traffic"
         ],
-        "method": "generation",
-        "reason": "generated from the accepted scene"
+        "method": "vision",
+        "reason": "Exact-pixel full-article score meets the 8/10 threshold"
       },
-      "review_note": "Tekoälyn tuottama kuva vastaa valittua konkreettista aihetta. Artikkeli kertoo selvästi, ettei kuva ole valokuva tapahtumasta. Kuva ei esitä tunnistettavaa todellista henkilöä.",
       "selection_evidence": {
-        "article_text_sha256": "c78a54b913d4e040048951d5d5c31614efad7fbc3f223f9251bbd6c92eba5ce2",
-        "decision_sha256": "2051a1c1b665580b1a76ed55fd5174debdcbfb2c4301c8134e0ec654b592dfd2",
+        "article_text_sha256": "5dd30e51b62a2dcaa4fffe73ffbaf2f5fe35e28ddd4d6d7f68e414f113d4ec86",
+        "decision_sha256": "a0e45e944982e69fd4c42e2ee19bba6bf2815475981c3edfa6023f74714b737d",
         "minimum_real_fit": 8,
         "searches": [
           {
@@ -3399,185 +3731,165 @@
             "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "tyhjä luentosali yliopisto",
-              "empty university lecture hall",
-              "tiered lecture hall seats"
+              "lumisade maantie pimeä",
+              "snowy road night Finland",
+              "Rovaniemi lumisade tie"
             ]
           },
           {
             "candidates": [
               {
                 "approved": false,
-                "fit_score": 6,
-                "image_sha256": "add14d7e7e6830185d26efc9730e3b96a51f3244f6f7d36c6e6fcdb193877aa7",
+                "fit_score": 4,
+                "image_sha256": "8d3cf6d6377c9379938b814deeb10553e05cec1204433cccff17816cbf1c69cd",
                 "license": "Unsplash License",
-                "reason": "The lecture hall provides context for the article about higher education reform, but it does not document the reform or working group. The required lecturer desk at the front is not visible. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/empty-lecture-hall-with-rows-of-seats-I8PUo5Xk8DU?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The snow provides only a broad winter connection to the article about snowfall impairing driving conditions. The visible scene does not show a road or either required element of the selected concept. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/a-snow-covered-field-with-trees-in-the-background-tYFJ4Xd9Fpk?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
                 "fit_score": 7,
-                "image_sha256": "9fbb84ff308e96de4e13ec0e85eb3d0dfb85932a45c31fec8250e3eb32c1c53d",
+                "image_sha256": "2093fe13564ff33155207bbfa34c828594c5fb5e6c59a94584bf2764d0292097",
                 "license": "Unsplash License",
-                "reason": "The empty tiered lecture hall matches the selected concept and illustrates the educational facilities of the higher education institutions discussed in the article. Both required elements are visible, and no people are present. It does not document the reform or identify a specific institution. Readable text is visible in the pixels.",
-                "source_url": "https://unsplash.com/photos/lecture-hall-with-wooden-chairs-kj93W30zuXk?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 6,
-                "image_sha256": "07f6780d9aa1dc8127688196248e6b69159dbf7b4a4f8efec6fbe55dcb88651d",
-                "license": "Unsplash License",
-                "reason": "The empty teaching room provides contextual relevance to higher education, but the seats are not wooden or clearly tiered. The foreground tabletop cannot be identified as a lecturer's desk. Both required concept elements are absent, and the room does not visibly establish a specific higher education venue or the reform process. One or more required",
-                "source_url": "https://unsplash.com/photos/empty-classroom-chairs-with-desks-9alfSW-szT4?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 6,
-                "image_sha256": "b6d13080641be7ff0d072095c138895961d96d55552be7131130ebf866017530",
-                "license": "Unsplash License",
-                "reason": "The seating provides general educational context for the higher education reform article, but the selected scene is incomplete: the chairs are not visibly wooden and no lecturer desk at the front is shown. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/empty-chairs-with-desks-in-classroom-r-fQhUkbMsg?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The snowy road and tire ruts illustrate winter driving conditions, but the selected concept requires heavy falling snow in streetlight glow, which is absent from the visible scene. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/pine-trees-covered-with-snow-_I2kdWYp--w?utm_source=uutistenlukija&utm_medium=referral"
               }
             ],
             "concept_rank": 1,
             "outcome": "no_qualifying_candidate",
             "provider": "unsplash",
             "queries": [
-              "tyhjä luentosali yliopisto",
-              "empty university lecture hall",
-              "tiered lecture hall seats"
+              "lumisade maantie pimeä",
+              "snowy road night Finland",
+              "Rovaniemi lumisade tie"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 1,
+            "outcome": "no_qualifying_candidate",
+            "provider": "wikimedia",
+            "queries": [
+              "lumisade maantie pimeä",
+              "snowy road night Finland",
+              "Rovaniemi lumisade tie"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 1,
+            "outcome": "no_qualifying_candidate",
+            "provider": "google",
+            "queries": [
+              "lumisade maantie pimeä",
+              "snowy road night Finland",
+              "Rovaniemi lumisade tie"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 2,
+            "outcome": "no_qualifying_candidate",
+            "provider": "pexels",
+            "queries": [
+              "liikenne lumisade Lappi",
+              "cars snowy highway night",
+              "Kainuu talviliikenne"
+            ]
+          },
+          {
+            "candidates": [
+              {
+                "approved": true,
+                "fit_score": 9,
+                "image_sha256": "e1e55bfdaaeeb4c4199a5586259548e62a19dc8c08c7344c67c1a8030b4c1407",
+                "license": "Unsplash License",
+                "reason": "The visible cars, headlights and falling snow directly illustrate the article's subject of potentially poor driving conditions caused by snowfall. Darkness, glare and reduced visibility support the selected scene, without establishing the forecast's location, date or traffic speed.",
+                "source_url": "https://unsplash.com/photos/driving-on-a-wet-road-at-night-with-headlights-CI9HnDmRjH0?utm_source=uutistenlukija&utm_medium=referral"
+              }
+            ],
+            "concept_rank": 2,
+            "outcome": "accepted",
+            "provider": "unsplash",
+            "queries": [
+              "liikenne lumisade Lappi",
+              "cars snowy highway night",
+              "Kainuu talviliikenne"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 3,
+            "outcome": "no_qualifying_candidate",
+            "provider": "pexels",
+            "queries": [
+              "Pohjois-Pohjanmaa lumisade tie",
+              "snowy rural road flat fields",
+              "lumisade peltotie aamu"
             ]
           },
           {
             "candidates": [
               {
                 "approved": false,
-                "fit_score": 1,
-                "image_sha256": "e9597dbaae27e761fe5507c32fd9c71bc2f8d7324dadc3965fcff01067f1d956",
-                "license": "CC BY 4.0",
-                "reason": "The historical satirical scene does not concretely illustrate the Finnish higher education reform or the selected empty lecture hall. Neither tiered rows of empty wooden lecture seats nor a lecturer desk at the front of a hall is visible. People, faces and extensive text also conflict with the concept. One or more required concept elements are not ",
-                "source_url": "https://commons.wikimedia.org/wiki/File:A%20large%20table%20in%20a%20lecture%20hall%20with%20many%20medical%20practition%20Wellcome%20L0010557.jpg"
+                "fit_score": 4,
+                "image_sha256": "6cd18e7da3be2a2346f8467d70f4a381e677b8efc77178f01bb4bc2bf24de86a",
+                "license": "Unsplash License",
+                "reason": "The snowy landscape relates broadly to northern winter conditions, but it does not show a straight snowy road across open fields or visible falling snow. It therefore does not concretely illustrate the selected scene or the article's hazardous driving conditions. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/an-aerial-view-of-a-snow-covered-forest-IPSB5Jcft-A?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
-                "fit_score": 1,
-                "image_sha256": "ebfde7d08a68078c0491bfe7fb20facbcedd3e7151ab8bd0a9d937c7967d3845",
-                "license": "CC BY 4.0",
-                "reason": "The historical scene does not concretely illustrate the Finnish higher education reform. Neither empty tiered wooden lecture seats nor a lecturer desk at the front of a hall is visible. Numerous people and readable text also conflict with the selected concept. One or more required concept elements are not visible.",
-                "source_url": "https://commons.wikimedia.org/wiki/File:A%20large%20table%20in%20a%20lecture%20hall%20with%20many%20medical%20practition%20Wellcome%20V0016196.jpg"
+                "fit_score": 6,
+                "image_sha256": "3932cbb218d3cdd28db42837a7c4bd568a63f13ed3f212a164b2ad285aef4a8e",
+                "license": "Unsplash License",
+                "reason": "The snowy street relates to winter driving conditions, but it runs between houses rather than across flat open fields. Falling snow and dim morning conditions are not clearly shown, and a distant pedestrian conflicts with the selected concept. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/a-snowy-street-with-houses-and-a-street-light-3zc-i79Fw04?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
                 "fit_score": 4,
-                "image_sha256": "29c36b250ea590d234cda00dd62ec0910481192c1d1544350fcfc28ab4ddec88",
-                "license": "CC BY-SA 4.0",
-                "reason": "The exterior offers only a broad higher-education context for the Finnish reform article. It does not show the selected lecture hall, empty wooden lecture seats or lecturer desk. One or more required concept elements are not visible.",
-                "source_url": "https://commons.wikimedia.org/wiki/File:Maxwell%E2%80%93Eggers%20complex,%20Syracuse%20University%2001.jpg"
+                "image_sha256": "22d84da3053951371866b6c80d16ea0f9ca9a53942fd23da4f1d7354f261f653",
+                "license": "Unsplash License",
+                "reason": "The snow provides only a broad winter connection to the traffic-weather article. The image shows a sunny recreation area rather than a straight road across flat fields, and no snowfall or dim morning light is visible. People are also present despite the concept's exclusion. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/sunny-ski-resort-scene-with-fresh-snow-exCYNSvnScA?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
                 "fit_score": 4,
-                "image_sha256": "a301384a1e0019cef32b62a2cb21a85e308db40f3ab3e990e5fb33cbc4fd009a",
-                "license": "CC BY-SA 4.0",
-                "reason": "The exterior provides only a broad higher-education context for the Finnish reform article. It does not depict the selected lecture hall scene: neither tiered wooden lecture seats nor a lecturer desk is visible. Lettering is also visible on the facade. One or more required concept elements are not visible.",
-                "source_url": "https://commons.wikimedia.org/wiki/File:Eggers%20Hall,%20Syracuse%20University,%20South%20facade.jpg"
+                "image_sha256": "3866d9d75172e98c23eab036508393bf833e362386fa90bad83b23c266592699",
+                "license": "Unsplash License",
+                "reason": "The snow provides broad winter context, but the scene shows a building complex and yard rather than a straight snowy road across open fields. Falling snow and morning timing are not clearly visible, so neither required concept element is established. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/a-small-church-in-the-middle-of-a-snowy-field-mK3r6olsK08?utm_source=uutistenlukija&utm_medium=referral"
               }
             ],
-            "concept_rank": 1,
-            "outcome": "unavailable",
-            "provider": "wikimedia",
-            "queries": [
-              "tyhjä luentosali yliopisto",
-              "empty university lecture hall",
-              "tiered lecture hall seats"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 1,
-            "outcome": "no_qualifying_candidate",
-            "provider": "google",
-            "queries": [
-              "tyhjä luentosali yliopisto",
-              "empty university lecture hall",
-              "tiered lecture hall seats"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
-            "provider": "pexels",
-            "queries": [
-              "opetus- ja kulttuuriministeriö rakennus",
-              "Meritullinkatu 10 Helsinki",
-              "Ministry of Education and Culture Finland building"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
-            "provider": "unsplash",
-            "queries": [
-              "opetus- ja kulttuuriministeriö rakennus",
-              "Meritullinkatu 10 Helsinki",
-              "Ministry of Education and Culture Finland building"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
-            "provider": "wikimedia",
-            "queries": [
-              "opetus- ja kulttuuriministeriö rakennus",
-              "Meritullinkatu 10 Helsinki",
-              "Ministry of Education and Culture Finland building"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
-            "provider": "google",
-            "queries": [
-              "opetus- ja kulttuuriministeriö rakennus",
-              "Meritullinkatu 10 Helsinki",
-              "Ministry of Education and Culture Finland building"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 3,
-            "outcome": "no_qualifying_candidate",
-            "provider": "pexels",
-            "queries": [
-              "yliopisto luento opiskelijat",
-              "ammattikorkeakoulu opiskelijat luokka",
-              "university students lecture Finland"
-            ]
-          },
-          {
-            "candidates": [],
             "concept_rank": 3,
             "outcome": "no_qualifying_candidate",
             "provider": "unsplash",
             "queries": [
-              "yliopisto luento opiskelijat",
-              "ammattikorkeakoulu opiskelijat luokka",
-              "university students lecture Finland"
+              "Pohjois-Pohjanmaa lumisade tie",
+              "snowy rural road flat fields",
+              "lumisade peltotie aamu"
             ]
           },
           {
-            "candidates": [],
+            "candidates": [
+              {
+                "approved": false,
+                "fit_score": 5,
+                "image_sha256": "290759d05bd0c13befd43166a552082fe8ab93cc6b5bcaef4b71e0cd6bfcc77d",
+                "license": "CC BY-SA 4.0",
+                "reason": "The snow provides broad context for the article's winter weather warning, but the image shows a woodland path rather than a straight road across flat open fields. Falling snow and dim morning light are not clearly visible. One or more required concept elements are not visible.",
+                "source_url": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,%20Dernekamp,%20W%C3%A4ldchen%20beim%20Haus%20Visbeck%20--%202021%20--%204449.jpg"
+              }
+            ],
             "concept_rank": 3,
             "outcome": "no_qualifying_candidate",
             "provider": "wikimedia",
             "queries": [
-              "yliopisto luento opiskelijat",
-              "ammattikorkeakoulu opiskelijat luokka",
-              "university students lecture Finland"
+              "Pohjois-Pohjanmaa lumisade tie",
+              "snowy rural road flat fields",
+              "lumisade peltotie aamu"
             ]
           },
           {
@@ -3586,185 +3898,203 @@
             "outcome": "no_qualifying_candidate",
             "provider": "google",
             "queries": [
-              "yliopisto luento opiskelijat",
-              "ammattikorkeakoulu opiskelijat luokka",
-              "university students lecture Finland"
+              "Pohjois-Pohjanmaa lumisade tie",
+              "snowy rural road flat fields",
+              "lumisade peltotie aamu"
             ]
           }
         ],
         "selected": {
-          "concept_rank": 1,
-          "fit_score": 8,
-          "image_sha256": "c152d09046e5279132de00727b28d7a1388c90fe9c5a8caf8ceead573096fede",
-          "kind": "generated"
+          "concept_rank": 2,
+          "fit_score": 9,
+          "image_sha256": "e1e55bfdaaeeb4c4199a5586259548e62a19dc8c08c7344c67c1a8030b4c1407",
+          "kind": "real"
         },
         "version": "article-first-v1"
       },
-      "sha256": "c152d09046e5279132de00727b28d7a1388c90fe9c5a8caf8ceead573096fede",
-      "source_url": "https://uutistenlukija.fi/ai-kuvat/",
-      "subject": "yliopistoja ja ammattikorkeakouluja: tyhjä luentosali",
-      "url": "https://uutistenlukija.fi/media/c152d09046e5279132de00727b28d7a1388c90fe9c5a8caf8ceead573096fede.jpg"
+      "source_url": "https://unsplash.com/photos/driving-on-a-wet-road-at-night-with-headlights-CI9HnDmRjH0?utm_source=uutistenlukija&utm_medium=referral",
+      "stock_provenance": {
+        "download_tracking": {
+          "successful": true,
+          "url": "https://api.unsplash.com/photos/CI9HnDmRjH0/download?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxfHxjYXJzJTIwc25vd3klMjBoaWdod2F5JTIwbmlnaHR8ZW58MHwwfHx8MTc5Nzc1NDQwM3ww"
+        },
+        "image_url": "https://images.unsplash.com/photo-1765389122313-e8eb73621ed1?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxfHxjYXJzJTIwc25vd3klMjBoaWdod2F5JTIwbmlnaHR8ZW58MHwwfHx8MTc5Nzc1NDQwM3ww&w=1536&q=80&fm=jpg&fit=crop",
+        "photo_id": "CI9HnDmRjH0",
+        "photo_url": "https://unsplash.com/photos/driving-on-a-wet-road-at-night-with-headlights-CI9HnDmRjH0?utm_source=uutistenlukija&utm_medium=referral",
+        "photographer": "Brett Jordan",
+        "photographer_url": "https://unsplash.com/@brett_jordan?utm_source=uutistenlukija&utm_medium=referral",
+        "provider": "unsplash",
+        "query": "cars snowy highway night",
+        "retrieved_at": "2026-12-20T08:13:23Z"
+      },
+      "stock_provenance_sha256": "5f23baebe7fc3e4f7e4631483184854921e223451663aafa6f268d7d98cd73cf",
+      "url": "https://images.unsplash.com/photo-1765389122313-e8eb73621ed1?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxfHxjYXJzJTIwc25vd3klMjBoaWdod2F5JTIwbmlnaHR8ZW58MHwwfHx8MTc5Nzc1NDQwM3ww&w=1536&q=80&fm=jpg&fit=crop"
     },
     "publication_basis": {
       "policy": "official-text-v1",
       "policy_sha256": "d01ef84b79a4da8fa0dfa006a670e7fcb06acd84f4a5adaa43a0536b0f4742c8",
-      "provider": "valtioneuvosto",
+      "provider": "fmi-warnings",
       "related_sources": 0,
-      "source_fields_sha256": "fcbedf1a554463c76e5475971c4634f54fcd70616ae504c14abc880283ed0525",
-      "source_sha256": "1789140cb3706a3a647a9295c8c6709ecfb219dc0bce9eb839323feb03f70087"
+      "source_endpoint": "https://alerts.fmi.fi/cap/feed/atom_fi-FI.xml",
+      "source_fields_sha256": "ced1e697ad6bed44642af5b30d07c4f6e1f3e87a9114196dd4a79818448f900e",
+      "source_sha256": "e3a485e281cee85a962a42544d1f047259c180bcb1ef5147c2c57512b01ee18c",
+      "story_key": "fmi-warning:2026-12-22:trafficWeather:Moderate"
     },
     "sources": [
       {
         "id": "A",
-        "published_at": "2026-12-18T14:41+0200",
-        "publisher": "Valtioneuvoston kanslia",
+        "published_at": "2026-12-20T06:41:16+00:00",
+        "publisher": "Ilmatieteen laitos",
         "reuse": {
           "changes": "Itsenäinen suomenkielinen uutisteksti; lähteen tietoja on tiivistetty.",
-          "license": "Valtioneuvoston sivuston käyttöehdot: tekstiaineiston käyttö ja siihen linkitys on sallittu hyvän tavan mukaisissa asiayhteyksissä, kun lähde mainitaan; aineiston käytöstä kaupalliseen tarkoitukseen on sovittava erikseen",
-          "license_url": "https://valtioneuvosto.fi/tietoa-sivustosta",
-          "notice": "Lähde: Valtioneuvosto. Tekstin uudelleenkäyttö sallittu lähde mainiten; kaupallinen käyttö vaatii erillisen sopimuksen.",
-          "url": "https://valtioneuvosto.fi/tietoa-sivustosta"
+          "license": "Creative Commons Nimeä 4.0 Kansainvälinen (CC BY 4.0)",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "notice": "Lähde: Ilmatieteen laitos, CC BY 4.0",
+          "url": "https://www.ilmatieteenlaitos.fi/avoin-data-lisenssi"
         },
-        "text": "Julkaisuajankohta 18.12.2026 14.41\nTyyppi:Tiedote\nKorkeakoulutuksen ja tutkimuksen vision 2040 mukaisesti opetus- ja kulttuuriministeriö käynnistää korkeakoulujärjestelmän uudistamistyön. Uudistuksen päämääränä on laadukas, kansainvälisesti kilpailukykyinen ja taloudellisesti kestävä korkeakoulujärjestelmä myös tulevaisuudessa.\nUudistamistyön tavoitteena on tukea yliopistojen ja ammattikorkeakoulujen omista lähtökohdista tapahtuvaa toiminnallista ja rakenteellista kehittämistä vastaamaan yhteiskunnan muuttuviin tarpeisiin.\nVäestörakenteen kehitys ja pitkäjänteinen ylivaalikautinen sitoutuminen valtion velan hillitsemiseen korostavat korkeakouluille osoitetun julkisen rahoituksen tehokasta käyttöä. Korkeakoulujen toiminnan on oltava jatkossakin kansallisesti ja alueellisesti vaikuttavaa. Lähtökohtana on varmistaa tutkimustoiminnan ja korkeakoulutuksen monimuotoisuus, huomioimalla myös uudet ratkaisut kuten lyhyttutkinnot sekä eurooppalaisen koulutus- ja tutkimusalueen kehitys.\nUudistamisen tueksi ministeriö asettaa selvitysryhmän. Sen tulee arvioida laajasti korkeakoulujärjestelmää koskevan lainsäädännön, korkeakoulujärjestelmän rakenteiden sekä toiminta- ja hallintomallien muutostarpeita korkeakoulujärjestelmän elinvoimaisuuden turvaamiseksi. Tavoitteena on varmistaa parhaat edellytykset korkeakoulujärjestelmän kehittymiselle, laadukkaalle tutkimustoiminnalle, taiteelliselle toiminnalle ja koulutukselle myös tulevaisuudessa.\nSelvitysryhmän tehtävänä on hahmotella vaihtoehtoisia skenaarioita ja kehityspolkuja korkeakoulujärjestelmän vaiheittaiselle kehittämiselle sekä lisäselvitysten tarpeita uudistamistyön tueksi. Selvitysryhmän puheenjohtajaksi opetus- ja kulttuuriministeriö on kutsunut professori Niku Määttäsen ja jäseniksi professori, pääjohtaja Antti Koivulan, hallituksen puheenjohtaja Ilona Lundströmin ja professori emerita Taina Pihlajaniemen.\nSelvitysryhmä aloittaa työnsä tammikuussa 2027 ja luovuttaa raporttinsa opetus- ja kulttuuriministeriölle 30.4.2027 mennessä.\nSelvitysryhmän tiedot\nKorkeakoulutuksen ja tutkimuksen visio 2040\nLisätietoja:\nylijohtaja Sirkku Linna, p. 0295 330 515\njohtaja Erja Heikkinen, p. 0295 330 101\nopetusneuvos Maarit Palonen, p. 0295 330 243\nSelvitysryhmän asettaminen: Korkeakoulujärjestelmän uudistamisen linjaukset\nKorkeakoulutus ja tiede Koulutus\nammattikorkeakoulukirjastot korkeakoulut korkeakoulut koulutus yliopistot",
-        "title": "Korkeakoulujärjestelmän uudistaminen käynnistyy muutostarpeita arvioivalla selvityksellä",
-        "url": "https://valtioneuvosto.fi/-/1410845/korkeakoulujarjestelman-uudistaminen-kaynnistyy-muutostarpeita-arvioivalla-selvityksella"
+        "text": "Ilmatieteen laitoksen CAP-varoituspäivitys julkaistiin 20.12.2026 klo 08.41 (Suomen aika).\nVaroitustyyppi: Liikennesää. Vakavuus: Moderate. Väri: yellow. Alueet: Pohjois-Pohjanmaa, Sodankylä, Rovaniemi, Kainuu, Posio, Kemijärvi, Savukoski, Salla, Pelkosenniemi ja Ranua.\nKeltainen liikennesää: Paikoin maan pohjoisosa, ti 0.00 - 8.00 Alueet: Pohjois-Pohjanmaa, Sodankylä, Rovaniemi, Kainuu, Posio, Kemijärvi, Savukoski, Salla, Pelkosenniemi ja Ranua. Voimassa 22.12.2026 klo 00.00 (Suomen aika)–22.12.2026 klo 08.00 (Suomen aika). Kuvaus: Liikennesää: Huonon ajokelin todennäköisyys on 30 % maanantain ja tiistain välisenä yönä ja tiistaina aamulla lumisateen vuoksi. Varoituksessa ilmoitettu tyypillinen vaikutus: Liikenteen sujuvuus heikentyy ja keskinopeus laskee. Onnettomuusriski on kohonnut. Varmuus: Possible.",
+        "title": "Liikennesää tiistaina: Pohjois-Pohjanmaa ja Sodankylä sekä 8 muuta aluetta",
+        "url": "https://www.ilmatieteenlaitos.fi/varoitukset"
       }
     ],
-    "story_key": "url:https://valtioneuvosto.fi/-/1410845/korkeakoulujarjestelman-uudistaminen-kaynnistyy-muutostarpeita-arvioivalla-selvityksella",
+    "story_key": "fmi-warning:2026-12-22:trafficWeather:Moderate",
     "supporting_documents": [
       {
         "id": "RIGHTS",
-        "purpose": "text reuse permission; not news or image evidence",
-        "retrieved_at": "2026-12-19T16:36:59.219425+00:00",
-        "sha256": "33aa85eb566ca9a7f8b3f44500e4cc91ac5f3fa4d05a90662f97ed93a3122f09",
-        "text": "Tekijänoikeudet\nValtioneuvoston kanslialla tai muulla aineiston yhteydessä ilmoitetulla tiedontuottajalla on oikeudet sivustossa julkaistavaan teksti- ja kuva-aineistoon. Tekstiaineiston käyttö ja siihen linkitys on sallittu hyvän tavan mukaisissa asiayhteyksissä, kun lähde mainitaan. Aineiston käytöstä kaupalliseen tarkoitukseen on sovittava erikseen.\nValtioneuvoston kuvia välitetään Creative Commons -lisensseillä valtioneuvoston aineistopankissa ja Flickr-kuvapalvelussa. Niissä tarjottavat kuvat on tarkoitettu vapaaseen viestinnälliseen käyttöön. Kuvien tarkat käyttöehdot on ilmoitettu kunkin kuvan kohdalla.\n",
-        "url": "https://valtioneuvosto.fi/tietoa-sivustosta"
+        "purpose": "structured-data reuse permission; not news or image evidence",
+        "retrieved_at": "2026-12-20T08:09:06.077850+00:00",
+        "sha256": "aca98b830cc348211d4e0045768ca4758dc929112ea4eefd1f7ce29829978d7c",
+        "text": "Ilmatieteen laitoksen avoimen datan palvelussa sovelletaan Creative Commons Nimeä 4.0 Kansainvälinen -lisenssiä (CC BY 4.0).",
+        "url": "https://www.ilmatieteenlaitos.fi/avoin-data-lisenssi"
       }
     ]
   },
   "draft": {
     "category": "Kotimaa",
     "image": {
-      "alt": "AI-generoitu kuva: Tyhjässä porrastetussa luentosalissa on puisia istuinrivejä kirjoitustasoineen, edessä pöytä ja suuri valkoinen taulu.",
-      "attempts": 1,
-      "caption": "AI-generoitu kuva. Ei valokuva tapahtumasta.",
+      "alt": "Kuvituskuva: Autoja ajaa pimeällä tiellä lumisateessa, ja vastaantulevien ajovalot valaisevat lumihiutaleita tuulilasin takana.",
+      "caption": "Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.",
       "classifier_output": {
         "category": "Kotimaa",
         "concepts": [
           {
-            "depictable_scene": "Tyhjä porrastettu luentosali päivänvalossa: nousevat puiset istuinrivit kääntyvine kirjoitustasoineen, salin edessä luennoitsijan pöytä ja tyhjä vaalea taulu.",
+            "depictable_scene": "Kapea kaksikaistainen maantie kulkee lumisen havumetsän läpi pimeänä aamuyönä. Tiheä lumisade näkyy katuvalojen valokeiloissa, tien pinta on lumen peitossa ja siinä näkyy pyöränuria, ja tienreunassa on ohuita lumikeppejä.",
             "must_avoid": [
               "people",
               "faces",
-              "hands or other body parts",
-              "readable text or logos"
+              "hands",
+              "vehicles in a crash",
+              "readable text or road signs with text",
+              "logos"
             ],
             "must_show": [
-              "tiered rows of empty wooden lecture seats",
-              "lecturer desk at the front of the hall"
+              "snow-covered road with tire ruts",
+              "heavy falling snow in streetlight glow"
             ],
             "rank": 1,
             "safe_to_generate": true,
             "search_queries": [
-              "tyhjä luentosali yliopisto",
-              "empty university lecture hall",
-              "tiered lecture hall seats",
-              "luentosali istuinrivit"
+              "lumisade maantie pimeä",
+              "snowy road night Finland",
+              "Rovaniemi lumisade tie",
+              "snow covered road ruts",
+              "Lapland snowfall forest road"
             ],
-            "subject": "yliopistoja ja ammattikorkeakouluja: tyhjä luentosali"
+            "subject": "lumisade pohjoisen maantiellä aamuyöllä"
           },
           {
-            "depictable_scene": "Opetus- ja kulttuuriministeriön virastorakennuksen julkisivu Helsingin Kruununhaassa katutasolta kuvattuna, todellinen lisensoitu valokuva.",
+            "depictable_scene": "Henkilöautot ajavat hitaasti peräkkäin lumisella valtatiellä pimeänä talviaamuna, ajovalot palavat ja lumihiutaleet näkyvät valoissa. Kuljettajia voi näkyä tuulilasien läpi.",
             "must_avoid": [
-              "a different ministry or government building",
-              "named working group members"
+              "crashed vehicles",
+              "injured people",
+              "identifiable license plates"
             ],
             "must_show": [
-              "exterior facade of the ministry building"
+              "cars with headlights on snowy highway",
+              "falling snow"
             ],
             "rank": 2,
             "safe_to_generate": false,
             "search_queries": [
-              "opetus- ja kulttuuriministeriö rakennus",
-              "Meritullinkatu 10 Helsinki",
-              "Ministry of Education and Culture Finland building",
-              "government building facade Helsinki"
+              "liikenne lumisade Lappi",
+              "cars snowy highway night",
+              "Kainuu talviliikenne",
+              "traffic heavy snowfall Finland",
+              "slow traffic snow headlights"
             ],
-            "subject": "Ministeriö: opetus- ja kulttuuriministeriön rakennus Helsingissä"
+            "subject": "liikenne lumisateessa"
           },
           {
-            "depictable_scene": "Opiskelijoita istumassa yliopiston tai ammattikorkeakoulun luentosalissa muistiinpanojen ja kannettavien tietokoneiden ääressä, opettaja salin edessä; todellinen lisensoitu valokuva.",
+            "depictable_scene": "Tasaisen, lumisen peltomaiseman halki kulkee suora maantie hämärässä aamussa. Lunta sataa vinosti, tien reunoilla on lumivalleja ja kaukana erottuu matala metsänreuna.",
             "must_avoid": [
-              "named working group members",
-              "staged reconstructions presented as the working group"
+              "people",
+              "faces",
+              "hands",
+              "vehicles",
+              "readable text or road signs with text"
             ],
             "must_show": [
-              "students seated in a lecture hall",
-              "laptops and notebooks on desks"
+              "straight snowy road across flat open fields",
+              "snowfall in dim morning light"
             ],
             "rank": 3,
-            "safe_to_generate": false,
+            "safe_to_generate": true,
             "search_queries": [
-              "yliopisto luento opiskelijat",
-              "ammattikorkeakoulu opiskelijat luokka",
-              "university students lecture Finland",
-              "students laptops lecture hall"
+              "Pohjois-Pohjanmaa lumisade tie",
+              "snowy rural road flat fields",
+              "lumisade peltotie aamu",
+              "snowbanks along country road"
             ],
-            "subject": "korkeakoulujen opetus: opiskelijat yliopiston luennolla"
+            "subject": "lumisade Pohjois-Pohjanmaata halkovalla tiellä"
           }
         ],
         "version": "article-first-v1"
       },
-      "credit": "AI-kuvitus",
-      "depicted": "An empty tiered lecture hall with wooden seats and folding writing surfaces, a lecturer desk with a monitor and microphone, a blank whiteboard, and large windows.",
-      "generated": true,
-      "license": "AI-generated image",
-      "license_url": "https://uutistenlukija.fi/ai-kuvat/",
-      "local_path": "media/c152d09046e5279132de00727b28d7a1388c90fe9c5a8caf8ceead573096fede.jpg",
-      "model": "codex-oauth:gpt-image-2",
+      "credit": "Photo by Brett Jordan on Unsplash",
+      "depicted": null,
+      "generated": false,
+      "hotlink": true,
+      "license": "Unsplash License",
+      "license_url": "https://unsplash.com/license",
       "pixel_review": {
-        "alt_fi": "Tyhjässä porrastetussa luentosalissa on puisia istuinrivejä kirjoitustasoineen, edessä pöytä ja suuri valkoinen taulu.",
+        "alt_fi": "Autoja ajaa pimeällä tiellä lumisateessa, ja vastaantulevien ajovalot valaisevat lumihiutaleita tuulilasin takana.",
         "approved": true,
-        "article_text_sha256": "c78a54b913d4e040048951d5d5c31614efad7fbc3f223f9251bbd6c92eba5ce2",
-        "concept_sha256": "e5405be39bed5f1fa3302038c06f5b78728fc2faf353701da4f3d0a94fb73ee4",
-        "description": "An empty tiered lecture hall with wooden seats and folding writing surfaces, a lecturer desk with a monitor and microphone, a blank whiteboard, and large windows.",
-        "fit_score": 8,
-        "image_sha256": "c152d09046e5279132de00727b28d7a1388c90fe9c5a8caf8ceead573096fede",
+        "article_text_sha256": "5dd30e51b62a2dcaa4fffe73ffbaf2f5fe35e28ddd4d6d7f68e414f113d4ec86",
+        "concept_sha256": "cfd8c09b03aa6e2f69e9dc7a903c8eb2e51e656b3698f86d40a292de17459bc7",
+        "description": "Nighttime road traffic viewed through a windshield, with cars ahead, bright oncoming headlights and falling snow illuminated over the road.",
+        "fit_score": 9,
+        "image_sha256": "e1e55bfdaaeeb4c4199a5586259548e62a19dc8c08c7344c67c1a8030b4c1407",
         "model": "codex-oauth:gpt-6.1-sol",
         "must_show_visible": [
           true,
           true
         ],
         "no_people": true,
-        "reason": "The visible scene closely matches the selected concept, with both required elements clearly present. It concretely illustrates the educational facilities relevant to the higher education reform article without claiming to document the working group or a specific institution. No people or readable text are visible.",
-        "reviewed_at": "2026-12-19T16:40:54.805235+00:00",
-        "text_audit": {
-          "examples": [],
-          "readable_text_present": false
-        }
+        "reason": "The visible cars, headlights and falling snow directly illustrate the article's subject of potentially poor driving conditions caused by snowfall. Darkness, glare and reduced visibility support the selected scene, without establishing the forecast's location, date or traffic speed.",
+        "reviewed_at": "2026-12-20T08:13:32.553121+00:00"
       },
       "pixels": {
-        "height": 1024,
+        "height": 1152,
         "mode": "RGB",
-        "variance": 5708.4,
+        "variance": 2882.2,
         "width": 1536
       },
-      "prompt_sha256": "6a315e48f018397967571b875e4233584fdbf32a8c0d40c51397a33d2635fc19",
-      "prompt_version": "imagery-v4-article-first-exact-concept",
       "relevance_check": {
         "accepted": true,
-        "evidence": "Tyhjä porrastettu luentosali päivänvalossa: nousevat puiset istuinrivit kääntyvine kirjoitustasoineen, salin edessä luennoitsijan pöytä ja tyhjä vaalea taulu.",
+        "evidence": "Nighttime road traffic viewed through a windshield, with cars ahead, bright oncoming headlights and falling snow illuminated over the road.",
         "matched": [
-          "tiered rows of empty wooden lecture seats",
-          "lecturer desk at the front of the hall"
+          "cars",
+          "falling",
+          "headlights",
+          "snow",
+          "traffic"
         ],
-        "method": "generation",
-        "reason": "generated from the accepted scene"
+        "method": "vision",
+        "reason": "Exact-pixel full-article score meets the 8/10 threshold"
       },
-      "review_note": "Tekoälyn tuottama kuva vastaa valittua konkreettista aihetta. Artikkeli kertoo selvästi, ettei kuva ole valokuva tapahtumasta. Kuva ei esitä tunnistettavaa todellista henkilöä.",
       "selection_evidence": {
-        "article_text_sha256": "c78a54b913d4e040048951d5d5c31614efad7fbc3f223f9251bbd6c92eba5ce2",
-        "decision_sha256": "2051a1c1b665580b1a76ed55fd5174debdcbfb2c4301c8134e0ec654b592dfd2",
+        "article_text_sha256": "5dd30e51b62a2dcaa4fffe73ffbaf2f5fe35e28ddd4d6d7f68e414f113d4ec86",
+        "decision_sha256": "a0e45e944982e69fd4c42e2ee19bba6bf2815475981c3edfa6023f74714b737d",
         "minimum_real_fit": 8,
         "searches": [
           {
@@ -3773,185 +4103,165 @@
             "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "tyhjä luentosali yliopisto",
-              "empty university lecture hall",
-              "tiered lecture hall seats"
+              "lumisade maantie pimeä",
+              "snowy road night Finland",
+              "Rovaniemi lumisade tie"
             ]
           },
           {
             "candidates": [
               {
                 "approved": false,
-                "fit_score": 6,
-                "image_sha256": "add14d7e7e6830185d26efc9730e3b96a51f3244f6f7d36c6e6fcdb193877aa7",
+                "fit_score": 4,
+                "image_sha256": "8d3cf6d6377c9379938b814deeb10553e05cec1204433cccff17816cbf1c69cd",
                 "license": "Unsplash License",
-                "reason": "The lecture hall provides context for the article about higher education reform, but it does not document the reform or working group. The required lecturer desk at the front is not visible. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/empty-lecture-hall-with-rows-of-seats-I8PUo5Xk8DU?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The snow provides only a broad winter connection to the article about snowfall impairing driving conditions. The visible scene does not show a road or either required element of the selected concept. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/a-snow-covered-field-with-trees-in-the-background-tYFJ4Xd9Fpk?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
                 "fit_score": 7,
-                "image_sha256": "9fbb84ff308e96de4e13ec0e85eb3d0dfb85932a45c31fec8250e3eb32c1c53d",
+                "image_sha256": "2093fe13564ff33155207bbfa34c828594c5fb5e6c59a94584bf2764d0292097",
                 "license": "Unsplash License",
-                "reason": "The empty tiered lecture hall matches the selected concept and illustrates the educational facilities of the higher education institutions discussed in the article. Both required elements are visible, and no people are present. It does not document the reform or identify a specific institution. Readable text is visible in the pixels.",
-                "source_url": "https://unsplash.com/photos/lecture-hall-with-wooden-chairs-kj93W30zuXk?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 6,
-                "image_sha256": "07f6780d9aa1dc8127688196248e6b69159dbf7b4a4f8efec6fbe55dcb88651d",
-                "license": "Unsplash License",
-                "reason": "The empty teaching room provides contextual relevance to higher education, but the seats are not wooden or clearly tiered. The foreground tabletop cannot be identified as a lecturer's desk. Both required concept elements are absent, and the room does not visibly establish a specific higher education venue or the reform process. One or more required",
-                "source_url": "https://unsplash.com/photos/empty-classroom-chairs-with-desks-9alfSW-szT4?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 6,
-                "image_sha256": "b6d13080641be7ff0d072095c138895961d96d55552be7131130ebf866017530",
-                "license": "Unsplash License",
-                "reason": "The seating provides general educational context for the higher education reform article, but the selected scene is incomplete: the chairs are not visibly wooden and no lecturer desk at the front is shown. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/empty-chairs-with-desks-in-classroom-r-fQhUkbMsg?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The snowy road and tire ruts illustrate winter driving conditions, but the selected concept requires heavy falling snow in streetlight glow, which is absent from the visible scene. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/pine-trees-covered-with-snow-_I2kdWYp--w?utm_source=uutistenlukija&utm_medium=referral"
               }
             ],
             "concept_rank": 1,
             "outcome": "no_qualifying_candidate",
             "provider": "unsplash",
             "queries": [
-              "tyhjä luentosali yliopisto",
-              "empty university lecture hall",
-              "tiered lecture hall seats"
+              "lumisade maantie pimeä",
+              "snowy road night Finland",
+              "Rovaniemi lumisade tie"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 1,
+            "outcome": "no_qualifying_candidate",
+            "provider": "wikimedia",
+            "queries": [
+              "lumisade maantie pimeä",
+              "snowy road night Finland",
+              "Rovaniemi lumisade tie"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 1,
+            "outcome": "no_qualifying_candidate",
+            "provider": "google",
+            "queries": [
+              "lumisade maantie pimeä",
+              "snowy road night Finland",
+              "Rovaniemi lumisade tie"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 2,
+            "outcome": "no_qualifying_candidate",
+            "provider": "pexels",
+            "queries": [
+              "liikenne lumisade Lappi",
+              "cars snowy highway night",
+              "Kainuu talviliikenne"
+            ]
+          },
+          {
+            "candidates": [
+              {
+                "approved": true,
+                "fit_score": 9,
+                "image_sha256": "e1e55bfdaaeeb4c4199a5586259548e62a19dc8c08c7344c67c1a8030b4c1407",
+                "license": "Unsplash License",
+                "reason": "The visible cars, headlights and falling snow directly illustrate the article's subject of potentially poor driving conditions caused by snowfall. Darkness, glare and reduced visibility support the selected scene, without establishing the forecast's location, date or traffic speed.",
+                "source_url": "https://unsplash.com/photos/driving-on-a-wet-road-at-night-with-headlights-CI9HnDmRjH0?utm_source=uutistenlukija&utm_medium=referral"
+              }
+            ],
+            "concept_rank": 2,
+            "outcome": "accepted",
+            "provider": "unsplash",
+            "queries": [
+              "liikenne lumisade Lappi",
+              "cars snowy highway night",
+              "Kainuu talviliikenne"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 3,
+            "outcome": "no_qualifying_candidate",
+            "provider": "pexels",
+            "queries": [
+              "Pohjois-Pohjanmaa lumisade tie",
+              "snowy rural road flat fields",
+              "lumisade peltotie aamu"
             ]
           },
           {
             "candidates": [
               {
                 "approved": false,
-                "fit_score": 1,
-                "image_sha256": "e9597dbaae27e761fe5507c32fd9c71bc2f8d7324dadc3965fcff01067f1d956",
-                "license": "CC BY 4.0",
-                "reason": "The historical satirical scene does not concretely illustrate the Finnish higher education reform or the selected empty lecture hall. Neither tiered rows of empty wooden lecture seats nor a lecturer desk at the front of a hall is visible. People, faces and extensive text also conflict with the concept. One or more required concept elements are not ",
-                "source_url": "https://commons.wikimedia.org/wiki/File:A%20large%20table%20in%20a%20lecture%20hall%20with%20many%20medical%20practition%20Wellcome%20L0010557.jpg"
+                "fit_score": 4,
+                "image_sha256": "6cd18e7da3be2a2346f8467d70f4a381e677b8efc77178f01bb4bc2bf24de86a",
+                "license": "Unsplash License",
+                "reason": "The snowy landscape relates broadly to northern winter conditions, but it does not show a straight snowy road across open fields or visible falling snow. It therefore does not concretely illustrate the selected scene or the article's hazardous driving conditions. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/an-aerial-view-of-a-snow-covered-forest-IPSB5Jcft-A?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
-                "fit_score": 1,
-                "image_sha256": "ebfde7d08a68078c0491bfe7fb20facbcedd3e7151ab8bd0a9d937c7967d3845",
-                "license": "CC BY 4.0",
-                "reason": "The historical scene does not concretely illustrate the Finnish higher education reform. Neither empty tiered wooden lecture seats nor a lecturer desk at the front of a hall is visible. Numerous people and readable text also conflict with the selected concept. One or more required concept elements are not visible.",
-                "source_url": "https://commons.wikimedia.org/wiki/File:A%20large%20table%20in%20a%20lecture%20hall%20with%20many%20medical%20practition%20Wellcome%20V0016196.jpg"
+                "fit_score": 6,
+                "image_sha256": "3932cbb218d3cdd28db42837a7c4bd568a63f13ed3f212a164b2ad285aef4a8e",
+                "license": "Unsplash License",
+                "reason": "The snowy street relates to winter driving conditions, but it runs between houses rather than across flat open fields. Falling snow and dim morning conditions are not clearly shown, and a distant pedestrian conflicts with the selected concept. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/a-snowy-street-with-houses-and-a-street-light-3zc-i79Fw04?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
                 "fit_score": 4,
-                "image_sha256": "29c36b250ea590d234cda00dd62ec0910481192c1d1544350fcfc28ab4ddec88",
-                "license": "CC BY-SA 4.0",
-                "reason": "The exterior offers only a broad higher-education context for the Finnish reform article. It does not show the selected lecture hall, empty wooden lecture seats or lecturer desk. One or more required concept elements are not visible.",
-                "source_url": "https://commons.wikimedia.org/wiki/File:Maxwell%E2%80%93Eggers%20complex,%20Syracuse%20University%2001.jpg"
+                "image_sha256": "22d84da3053951371866b6c80d16ea0f9ca9a53942fd23da4f1d7354f261f653",
+                "license": "Unsplash License",
+                "reason": "The snow provides only a broad winter connection to the traffic-weather article. The image shows a sunny recreation area rather than a straight road across flat fields, and no snowfall or dim morning light is visible. People are also present despite the concept's exclusion. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/sunny-ski-resort-scene-with-fresh-snow-exCYNSvnScA?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
                 "fit_score": 4,
-                "image_sha256": "a301384a1e0019cef32b62a2cb21a85e308db40f3ab3e990e5fb33cbc4fd009a",
-                "license": "CC BY-SA 4.0",
-                "reason": "The exterior provides only a broad higher-education context for the Finnish reform article. It does not depict the selected lecture hall scene: neither tiered wooden lecture seats nor a lecturer desk is visible. Lettering is also visible on the facade. One or more required concept elements are not visible.",
-                "source_url": "https://commons.wikimedia.org/wiki/File:Eggers%20Hall,%20Syracuse%20University,%20South%20facade.jpg"
+                "image_sha256": "3866d9d75172e98c23eab036508393bf833e362386fa90bad83b23c266592699",
+                "license": "Unsplash License",
+                "reason": "The snow provides broad winter context, but the scene shows a building complex and yard rather than a straight snowy road across open fields. Falling snow and morning timing are not clearly visible, so neither required concept element is established. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/a-small-church-in-the-middle-of-a-snowy-field-mK3r6olsK08?utm_source=uutistenlukija&utm_medium=referral"
               }
             ],
-            "concept_rank": 1,
-            "outcome": "unavailable",
-            "provider": "wikimedia",
-            "queries": [
-              "tyhjä luentosali yliopisto",
-              "empty university lecture hall",
-              "tiered lecture hall seats"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 1,
-            "outcome": "no_qualifying_candidate",
-            "provider": "google",
-            "queries": [
-              "tyhjä luentosali yliopisto",
-              "empty university lecture hall",
-              "tiered lecture hall seats"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
-            "provider": "pexels",
-            "queries": [
-              "opetus- ja kulttuuriministeriö rakennus",
-              "Meritullinkatu 10 Helsinki",
-              "Ministry of Education and Culture Finland building"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
-            "provider": "unsplash",
-            "queries": [
-              "opetus- ja kulttuuriministeriö rakennus",
-              "Meritullinkatu 10 Helsinki",
-              "Ministry of Education and Culture Finland building"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
-            "provider": "wikimedia",
-            "queries": [
-              "opetus- ja kulttuuriministeriö rakennus",
-              "Meritullinkatu 10 Helsinki",
-              "Ministry of Education and Culture Finland building"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
-            "provider": "google",
-            "queries": [
-              "opetus- ja kulttuuriministeriö rakennus",
-              "Meritullinkatu 10 Helsinki",
-              "Ministry of Education and Culture Finland building"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 3,
-            "outcome": "no_qualifying_candidate",
-            "provider": "pexels",
-            "queries": [
-              "yliopisto luento opiskelijat",
-              "ammattikorkeakoulu opiskelijat luokka",
-              "university students lecture Finland"
-            ]
-          },
-          {
-            "candidates": [],
             "concept_rank": 3,
             "outcome": "no_qualifying_candidate",
             "provider": "unsplash",
             "queries": [
-              "yliopisto luento opiskelijat",
-              "ammattikorkeakoulu opiskelijat luokka",
-              "university students lecture Finland"
+              "Pohjois-Pohjanmaa lumisade tie",
+              "snowy rural road flat fields",
+              "lumisade peltotie aamu"
             ]
           },
           {
-            "candidates": [],
+            "candidates": [
+              {
+                "approved": false,
+                "fit_score": 5,
+                "image_sha256": "290759d05bd0c13befd43166a552082fe8ab93cc6b5bcaef4b71e0cd6bfcc77d",
+                "license": "CC BY-SA 4.0",
+                "reason": "The snow provides broad context for the article's winter weather warning, but the image shows a woodland path rather than a straight road across flat open fields. Falling snow and dim morning light are not clearly visible. One or more required concept elements are not visible.",
+                "source_url": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,%20Dernekamp,%20W%C3%A4ldchen%20beim%20Haus%20Visbeck%20--%202021%20--%204449.jpg"
+              }
+            ],
             "concept_rank": 3,
             "outcome": "no_qualifying_candidate",
             "provider": "wikimedia",
             "queries": [
-              "yliopisto luento opiskelijat",
-              "ammattikorkeakoulu opiskelijat luokka",
-              "university students lecture Finland"
+              "Pohjois-Pohjanmaa lumisade tie",
+              "snowy rural road flat fields",
+              "lumisade peltotie aamu"
             ]
           },
           {
@@ -3960,81 +4270,89 @@
             "outcome": "no_qualifying_candidate",
             "provider": "google",
             "queries": [
-              "yliopisto luento opiskelijat",
-              "ammattikorkeakoulu opiskelijat luokka",
-              "university students lecture Finland"
+              "Pohjois-Pohjanmaa lumisade tie",
+              "snowy rural road flat fields",
+              "lumisade peltotie aamu"
             ]
           }
         ],
         "selected": {
-          "concept_rank": 1,
-          "fit_score": 8,
-          "image_sha256": "c152d09046e5279132de00727b28d7a1388c90fe9c5a8caf8ceead573096fede",
-          "kind": "generated"
+          "concept_rank": 2,
+          "fit_score": 9,
+          "image_sha256": "e1e55bfdaaeeb4c4199a5586259548e62a19dc8c08c7344c67c1a8030b4c1407",
+          "kind": "real"
         },
         "version": "article-first-v1"
       },
-      "sha256": "c152d09046e5279132de00727b28d7a1388c90fe9c5a8caf8ceead573096fede",
-      "source_url": "https://uutistenlukija.fi/ai-kuvat/",
-      "subject": "yliopistoja ja ammattikorkeakouluja: tyhjä luentosali",
-      "url": "https://uutistenlukija.fi/media/c152d09046e5279132de00727b28d7a1388c90fe9c5a8caf8ceead573096fede.jpg"
+      "source_url": "https://unsplash.com/photos/driving-on-a-wet-road-at-night-with-headlights-CI9HnDmRjH0?utm_source=uutistenlukija&utm_medium=referral",
+      "stock_provenance": {
+        "download_tracking": {
+          "successful": true,
+          "url": "https://api.unsplash.com/photos/CI9HnDmRjH0/download?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxfHxjYXJzJTIwc25vd3klMjBoaWdod2F5JTIwbmlnaHR8ZW58MHwwfHx8MTc5Nzc1NDQwM3ww"
+        },
+        "image_url": "https://images.unsplash.com/photo-1765389122313-e8eb73621ed1?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxfHxjYXJzJTIwc25vd3klMjBoaWdod2F5JTIwbmlnaHR8ZW58MHwwfHx8MTc5Nzc1NDQwM3ww&w=1536&q=80&fm=jpg&fit=crop",
+        "photo_id": "CI9HnDmRjH0",
+        "photo_url": "https://unsplash.com/photos/driving-on-a-wet-road-at-night-with-headlights-CI9HnDmRjH0?utm_source=uutistenlukija&utm_medium=referral",
+        "photographer": "Brett Jordan",
+        "photographer_url": "https://unsplash.com/@brett_jordan?utm_source=uutistenlukija&utm_medium=referral",
+        "provider": "unsplash",
+        "query": "cars snowy highway night",
+        "retrieved_at": "2026-12-20T08:13:23Z"
+      },
+      "stock_provenance_sha256": "5f23baebe7fc3e4f7e4631483184854921e223451663aafa6f268d7d98cd73cf",
+      "url": "https://images.unsplash.com/photo-1765389122313-e8eb73621ed1?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxfHxjYXJzJTIwc25vd3klMjBoaWdod2F5JTIwbmlnaHR8ZW58MHwwfHx8MTc5Nzc1NDQwM3ww&w=1536&q=80&fm=jpg&fit=crop"
     },
     "paragraphs": [
       {
         "source_ids": [
           "A"
         ],
-        "text": "Selvitysryhmä aloittaa työnsä tammikuussa 2027. Sen on luovutettava raporttinsa opetus- ja kulttuuriministeriölle viimeistään 30.4.2027, joten työhön on aikaa enintään noin neljä kuukautta."
+        "text": "Ilmatieteen laitoksen liikennesäävaroitus on voimassa tiistaina 22.12.2026 kello 00.00–08.00 Suomen aikaa. Se koskee maanantain ja tiistain välistä yötä sekä tiistaiaamua."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Ryhmä arvioi muutostarpeita korkeakouluja koskevassa lainsäädännössä, korkeakoulujärjestelmän rakenteissa sekä korkeakoulujen toiminta- ja hallintomalleissa. Lisäksi sen on hahmoteltava vaihtoehtoisia tapoja kehittää järjestelmää vaiheittain ja kerrottava, mitä lisäselvityksiä uudistus vaatii."
+        "text": "Varoitus koskee Pohjois-Pohjanmaata ja Kainuuta. Lapissa se koskee Rovaniemeä, Sodankylää, Kemijärveä, Posiota, Ranuaa, Sallaa, Savukoskea ja Pelkosenniemeä."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Uudistus koskee yliopistoja ja ammattikorkeakouluja. Ministeriön mukaan muutosten on tarkoitus lähteä korkeakoulujen omista lähtökohdista, ja työ pohjaa korkeakoulutuksen ja tutkimuksen visioon 2040."
+        "text": "Syynä on lumisade. Laitoksen arvion mukaan huonon ajokelin todennäköisyys on 30 prosenttia, joten huono keli on mahdollinen mutta ei varma."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Ministeriö perustelee uudistusta väestörakenteen kehityksellä ja pitkäaikaisella, yli vaalikausien ulottuvalla sitoumuksella hillitä valtion velkaa. Sen mukaan nämä korostavat tarvetta käyttää korkeakouluille annettu julkinen raha tehokkaasti."
+        "text": "Varoituksen mukaan liikenne voi sujua tavallista hitaammin ja keskinopeudet laskea. Onnettomuusriski on kohonnut."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Ministeriön mukaan korkeakoulujen on jatkossakin vaikutettava sekä koko maassa että alueillaan. Tutkimuksen ja koulutuksen monimuotoisuuden turvaamisessa se nostaa esiin myös lyhyttutkinnot ja eurooppalaisen koulutus- ja tutkimusalueen kehityksen."
-      },
-      {
-        "source_ids": [
-          "A"
-        ],
-        "text": "Ryhmän puheenjohtajana toimii professori Niku Määttänen. Jäseniksi on kutsuttu professori, pääjohtaja Antti Koivula, hallituksen puheenjohtaja Ilona Lundström ja professori emerita Taina Pihlajaniemi."
+        "text": "Lähde: Ilmatieteen laitos, CC BY 4.0"
       }
     ],
-    "summary": "Opetus- ja kulttuuriministeriö on asettanut selvitysryhmän arvioimaan, miten yliopistojen ja ammattikorkeakoulujen lainsäädäntöä, rakenteita ja hallintoa pitäisi muuttaa. Ministeriö perustelee uudistusta väestörakenteen kehityksellä ja valtion velan hillitsemisellä.",
-    "title": "Korkeakoulujen uudistusselvitys valmiiksi 30.4.2027"
+    "summary": "Lumisade voi heikentää ajokeliä paikoin maan pohjoisosassa tiistaina 22.12.2026 kello 0–8. Ilmatieteen laitos arvioi huonon ajokelin todennäköisyydeksi 30 prosenttia.",
+    "title": "Huonon ajokelin riski pohjoisessa tiistaiaamuna 22.12."
   },
   "review": {
     "approved": true,
-    "draft_sha256": "78b6a4a8ef3e72efa1ca6380d981f0b7afa7215fbd5c9a111f063c65e4fe4587",
+    "draft_sha256": "b1facde310898fa6d390037d9beb0541ce07fefe4bcd4414319657492293285d",
     "fixable": false,
     "reasons": [
-      "Ydin tulee lähteestä A (Valtioneuvoston kanslian tiedote 18.12.2026). Opetus- ja kulttuuriministeriö käynnistää korkeakoulujärjestelmän uudistamisen ja asettaa selvitysryhmän arvioimaan lainsäädännön, rakenteiden sekä toiminta- ja hallintomallien muutostarpeita. Lähde on vuorokauden vanha ja ajankohtainen. Paketissa ei ole related-lähteitä, joten juttu ei nojaa muuhun mediaan.",
-      "Otsikko 'Korkeakoulujen uudistusselvitys valmiiksi 30.4.2027' on 51 merkkiä. Toimija on alussa ja täsmällinen määräpäivä on mukana. A:n mukaan raportti luovutetaan '30.4.2027 mennessä', ja kappale 1 kertoo tämän täsmällisesti muodossa 'viimeistään 30.4.2027'.",
-      "Kappale 1 vastaa A:ta: työ alkaa tammikuussa 2027 ja raportti luovutetaan ministeriölle 30.4.2027 mennessä. Arvio 'enintään noin neljä kuukautta' on jutun oma, lähteen päivistä suoraan johdettu vertailu ja lukijalle uusi tieto. Seuraava lähteen ilmoittama tarkistuspäivä on 30.4.2027. Työn tarkkaa aloituspäivää A ei kerro, vain kuukauden.",
-      "Kappale 2 vastaa A:n tehtävänantoa: muutostarpeiden arviointi, vaihtoehtoiset skenaariot ja kehityspolut vaiheittaiselle kehittämiselle sekä lisäselvitysten tarpeet. Kappaleet 3 ja 5 vastaavat A:ta: yliopistot ja ammattikorkeakoulut, kehittäminen niiden omista lähtökohdista, visio 2040, kansallinen ja alueellinen vaikuttavuus, monimuotoisuus, lyhyttutkinnot ja eurooppalainen koulutus- ja tutkimusalue. Väitteet on attribuoitu ministeriölle.",
-      "Ingressin ja kappaleen 4 perustelu vastaa A:n lausetta, jonka mukaan väestörakenteen kehitys ja ylivaalikautinen sitoutuminen valtion velan hillitsemiseen korostavat julkisen rahoituksen tehokasta käyttöä. Kappale 4 tuo ingressiin nähden uutta tietoa: ylivaalikautisuuden ja rahoituksen tehokkaan käytön. Kyse ei siis ole pelkästä toistosta, eikä luonnos lisää lähteestä puuttuvaa syy-seurausta.",
-      "Kappaleen 6 nimet ja tittelit vastaavat A:ta oikein taivutettuina: puheenjohtaja professori Niku Määttänen sekä jäsenet professori, pääjohtaja Antti Koivula, hallituksen puheenjohtaja Ilona Lundström ja professori emerita Taina Pihlajaniemi. He ovat julkisessa roolissa nimettyjä henkilöitä, eikä juttu sisällä arkaluonteisia henkilötietoja. Yhteyshenkilöiden puhelinnumeroita ei ole kopioitu.",
-      "Kaikki kappaleet on merkitty tunnisteella A, ja A tukee jokaista niistä. Kategoria Kotimaa sopii. Kieli on neutraalia omin sanoin kirjoitettua suomea. Leipätekstissä ei ole raakoja verkko-osoitteita, erillistä Lähde-riviä, teknistä metadataa eikä täyteluetteloa. A:n reuse-tiedot ja RIGHTS-dokumentti sallivat tekstin käytön lähde mainiten. Ne ovat vain lupanäyttöä, eivät uutisväitteiden tukea. Kaupallisen käytön sopimusehto jää julkaisijan varmistettavaksi.",
-      "Kuva on AI-generoitu. Credit on 'AI-kuvitus', ja kuvateksti ja alt-teksti kertovat kuvan olevan tekoälyn tuottama, ei valokuva tapahtumasta. Kuva vastaa korkeimmalle sijoitettua turvallista konseptia (rank 1, safe_to_generate true). Konsepteja on kolme, ja kaikille on tehty haut neljästä palvelusta. Yksikään oikea kuvaehdokas ei saavuttanut sovituspistemäärää 8. Erillinen pikselitarkastus antoi 8/10: molemmat must_show-elementit näkyvät, ihmisiä tai luettavaa tekstiä ei ole, ja must_avoid-rajat täyttyvät.",
-      "Kuvan tiivistearvo c152d09046e5279132de00727b28d7a1388c90fe9c5a8caf8ceead573096fede on sama sha256-, local_path-, pixel_review- ja selected-kentissä. Kuvatietue on luonnoksessa ja lähdepaketissa samansisältöinen. Pikselitarkastuksen article_text_sha256-arvon vastaavuutta lopulliseen tekstiin en voi laskea ilman työkaluja, joten sitä koskeva sidonta jää tältä osin varmistamatta.",
-      "Tyhjä luentosali kuvittaa yliopistojen ja ammattikorkeakoulujen uudistusta esittämättä selvitysryhmää tai tiettyä korkeakoulua. Päätös koskee vain tätä tarkastettua versiota, eikä se ole julkaisulupa."
+      "Paketissa on yksi uutislähde A, Ilmatieteen laitoksen varoitus julkaistu 20.12.2026 (related_sources 0). Otsikko, ingressi ja kaikki kappaleet perustuvat A:han. RIGHTS-dokumentti tukee vain uudelleenkäyttöoikeutta. Toisesta mediasta lainattua aineistoa ei ole.",
+      "Aika: A:n mukaan varoitus on voimassa 22.12.2026 klo 00.00–08.00 Suomen aikaa, maanantain ja tiistain välisenä yönä ja tiistaiaamuna. Kappale 1 ja ingressi vastaavat tätä. 20.12.2026 on sunnuntai, joten 22.12. on tiistai, kuten jutussa sanotaan.",
+      "Alueet: kappale 2 luettelee A:n kaikki kymmenen aluetta ilman laajennusta: Pohjois-Pohjanmaa, Kainuu, Rovaniemi, Sodankylä, Kemijärvi, Posio, Ranua, Salla, Savukoski ja Pelkosenniemi. Lappi-maininta on maantieteellisesti oikea ryhmittely. Paikannimien partitiivit ovat oikein. Ingressin 'paikoin maan pohjoisosassa' on A:n oma ilmaus.",
+      "Syy ja epävarmuus: A:n mukaan huonon ajokelin todennäköisyys on 30 % lumisateen vuoksi. Kappale 3 säilyttää luvun, syyn ja epävarmuuden ('mahdollinen mutta ei varma') ja attribuoi arvion laitokselle. Vaikutukset: kappaleen 4 sujuvuus, keskinopeus ja kohonnut onnettomuusriski vastaavat A:n tyypillistä vaikutusta, ja ne on attribuoitu varoitukselle. Lisättyjä vaikutuksia, henkilövahinkoja tai pääteltyä vakavuutta ei ole.",
+      "Tekninen metadata on jätetty pois: CAP-julkaisuaikaa, versio- tai päivitystietoja ja luokkia (Moderate, yellow, Possible) ei selosteta. Otsikko ei ala varoitusvärillä. Vaadittu attribuutio 'Lähde: Ilmatieteen laitos, CC BY 4.0' on mukana.",
+      "Otsikko on 54 merkkiä ja alkaa lukijavaikutuksella (huonon ajokelin riski). Siinä on täsmällinen päivä. Ingressi ja kappaleet 1 ja 3 jakavat ajan ja todennäköisyyden, mutta kappaleet tuovat uutta tietoa: yöajoituksen, alueluettelon, epävarmuuden selityksen ja liikennevaikutukset. Kyse ei ole sanasta sanaan toistosta.",
+      "Lukijavaikutus ja käytännön apu: juttu kertoo, missä ja milloin ajokeli voi heiketä ja miten liikenne voi hidastua. Omaa vertailua ei ole. A ei ilmoita seuraavaa tarkistus- tai päivityspäivää, joten sitä ei ole tiedossa. Juttu ei myöskään lupaa seurantaa.",
+      "Kuva: Brett Jordanin Unsplash-kuva (photo_id CI9HnDmRjH0) Unsplash-lisenssillä. Krediitti, lisenssilinkki ja latausseuranta ovat tallessa. Kuvatietue on identtinen draftissa ja source_packetissa.",
+      "Kuvan valinta: konseptin 1 haut kaikilta tarjoajilta tuottivat vain alle 8/10 ehdokkaita. Valittu kuva tuli konseptin 2 hausta, ja sen exact-pixel-sopivuus koko artikkeliin on 9/10. Näkyvät autot, ajovalot ja lumisade pimeällä tiellä havainnollistavat jutun aihetta, lumisateen heikentämää ajokeliä. Kuvassa ei ole ihmisiä eikä kolaria.",
+      "Kuvateksti merkitsee kuvan kuvituskuvaksi, joka ei esitä uutisen tapahtumaa. Unsplash-osoitteen slug puhuu märästä tiestä, mutta itsenäinen pikselitarkastus kirjaa näkyvän lumisateen, joten alt-tekstin lumisade-kuvaus hyväksytään sen varassa.",
+      "Hyväksyntä koskee vain tätä draft_sha256-versiota. Se on arvio, ei todiste lähteen totuudesta eikä julkaisulupa."
     ]
   }
 }
