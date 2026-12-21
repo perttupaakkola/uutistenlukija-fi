@@ -346,9 +346,21 @@ Varsinais-Suomen pelastuslaitoksen mukaan Turussa, Naantalissa, Raisiossa, Parai
 
 Kainuun pelastuslaitos on kieltänyt omien ilotulitteiden ampumisen Kajaanin keskusta-alueella ja Kajaaninjoen ympäristössä 31.12.2026 klo 18 – 1.1.2027 klo 02. Kieltoalue on merkitty kaupungin tiedotteen karttaan (21.12.2026). [Kajaanin kaupunki: Vuodenvaihteen ilotulituskielto](https://kajaani.fi/tiedotteet/vuodenvaihteen-ilotulituskielto-kaupungin-keskusta-alueella-ja-kajaaninjoen-ymparistossa/).
 
+## Kieltoalue Lahden keskustassa
+
+Päijät-Hämeen pelastuslaitoksen asettamalla käyttökieltoalueella Lahden keskustassa omien ilotulitteiden käyttö on kiellettyä myös uudenvuoden sallittuna aikana 31.12. klo 18 – 1.1. klo 02. Kielto on pysyvä; tarkistettu pelastuslaitoksen sivulta 21.12.2026. [Päijät-Hämeen pelastuslaitos: Ilotulitteet](https://pelastustoimi.fi/paijat-hame/palvelut/neuvonta-ja-valvonta/ilotulitteet).
+
+## Kieltoalueet Porvoossa ja Loviisassa
+
+Itä-Uudenmaan pelastuslaitoksen ilotulitteiden ammuntakielto koskee 8.12.2025 lähtien Vanhan Porvoon aluetta, Kilpilahden yritysaluetta ja Loviisan voimalaitoksen aluetta. Rajat näkyvät pelastuslaitoksen kartalla; tarkistettu 21.12.2026. [Itä-Uudenmaan pelastuslaitos: Ilotulitteet, tehosteet ja tulenteko](https://pelastustoimi.fi/ita-uusimaa/lomakkeet-ja-ohjeet/ilotulitteet-tehosteet-tulenteko).
+
+## Kieltoalueet Pohjanmaalla
+
+Pohjanmaan pelastuslaitoksen kieltoalueilla omien ilotulitteiden käyttö on kiellettyä myös uudenvuoden sallittuna aikana: rajatut alueet Uudessakaarlepyyssä, Vaasassa, Närpiössä, Kaskisissa ja Kristiinankaupungissa (kartat pelastuslaitoksen sivulla). Kielto ei koske ilmoitettuja ilotulitusnäytöksiä; tarkistettu 21.12.2026. [Pohjanmaan hyvinvointialue, pelastuslaitos: Ilotulitteet ja räjähteet](https://pohjanmaanhyvinvointi.fi/palvelumme/pelastuslaitos/onnettomuuksien-ehkaisy/vaaralliset-kemikaalit/ilotulitteet-ja-rajahteet/).
+
 ## Muut kaupungit
 
-Muiden pelastuslaitosten vuoden 2026 kieltoalueita (esimerkiksi Tampereen, Lahden, Jyväskylän ja Joensuun keskustat, joissa käyttö oli kielletty viime vuonna) ei ollut vielä julkaistu 21.12.2026. Tarkista oman alueesi rajoitukset pelastuslaitokselta ennen aattoa.
+Muiden pelastuslaitosten vuoden 2026 kieltoalueita (esimerkiksi Tampereen, Jyväskylän ja Joensuun keskustat, joissa käyttö oli kielletty viime vuonna) ei ollut vielä julkaistu 21.12.2026. Tarkista oman alueesi rajoitukset pelastuslaitokselta ennen aattoa.
 
 ## Paikalliset rajoitukset
 
