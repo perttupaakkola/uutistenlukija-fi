@@ -338,10 +338,6 @@ Etelä-Karjalan pelastuslaitos kielsi 20.11.2026 kaikkien ilotulitteiden käytö
 
 Pohjois-Savon pelastuslaitos on kieltänyt ilotulitteiden yksityisen käytön Kuopion ydinkeskustassa (Puistokadun, Asemakadun, Satamakadun ja Kirkkokadun rajaama alue), Petosen keskustassa, Nilsiän Tahkolla sekä Varkauden Päiviönsaaressa. Päätös on tehty 4.11.2026. [Pohjois-Savon pelastuslaitos: Ilotulitteet](https://pelastustoimi.fi/pohjois-savo/lomakkeet-ja-ohjeet/ilotulitus).
 
-## Muut kaupungit
-
-Muiden pelastuslaitosten vuoden 2026 kieltoalueita (esimerkiksi Tampereen, Turun, Jyväskylän ja Joensuun keskustat, joissa käyttö oli kielletty viime vuonna) ei ollut vielä julkaistu 19.12.2026. Tarkista oman alueesi rajoitukset pelastuslaitokselta ennen aattoa.
-
 ## Paikalliset rajoitukset
 
 Tarkista oman alueesi ajantasaiset rajoitukset pelastuslaitokselta. [Poliisi: Juhli uutta vuotta turvallisesti](https://poliisi.fi/-/juhli-uutta-vuotta-turvallisesti-ilotulitteita-vain-taysi-ikaisen-kayttoon).

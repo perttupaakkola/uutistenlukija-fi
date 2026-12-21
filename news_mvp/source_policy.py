@@ -37,7 +37,8 @@ PUBLIC_ISSUERS = {
     "69819791": "Vaasan yliopisto",
     "69819221": "Keski-Uudenmaan hyvinvointialue (Keusote)",
     "60590288": "Helsingin kaupunki, kaupunginkanslia",
-    "69821059": "Paraisten kaupunki"
+    "69821059": "Paraisten kaupunki",
+    "69820130": "Varsinais-Suomen hyvinvointialue, Varha"
 }
 
 # All web-search hits are secondary, even if an unknown newsroom or another

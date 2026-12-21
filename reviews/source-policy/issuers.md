@@ -31,6 +31,7 @@ ID | Linked profile | Deployed | Basis for the candidate decision
 69819221 | Keski-Uudenmaan hyvinvointialue (Keusote) | 0 | Wellbeing services county (added 21 Dec 2026)
 60590288 | Helsingin kaupunki, kaupunginkanslia | 0 | City division (added 21 Dec 2026)
 69821059 | Paraisten kaupunki | 0 | City (added 21 Dec 2026)
+69820130 | Varsinais-Suomen hyvinvointialue, Varha | 0 | Wellbeing services county (added 21 Dec 2026)
 
 Helsinki and Oulu are listed as public-law universities under [section 1 of the Universities Act](https://www.finlex.fi/fi/lainsaadanto/2009/558/vertaile-kieliversioita). See also [the Finnish Institute of Occupational Health’s organisation](https://www.ttl.fi/tietoa-meista/organisaatio-ja-johtaminen). An institution’s name ending in “keskus” or containing “ammattikorkeakoulu” does not establish its eligibility.
 
