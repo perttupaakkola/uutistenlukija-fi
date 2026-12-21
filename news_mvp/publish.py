@@ -1411,6 +1411,65 @@ def is_missing_commit_tree(text):
 RUN_LOOKUP_RECENT = 30
 
 
+# 20 Dec 2026 real case: site refresh ef30e341c, commit b8271ccc, run 50691569578. GitHub
+# accepted the dispatch but left the run 'queued' with no job for 37 minutes (no other run
+# held the concurrency group, no GitHub status incident). The refresh process sat in an
+# unbounded `gh run watch`, holding the publisher lock, so the 23:05 and 23:20 ticks were
+# 'busy' and no article could publish. A cancel + rerun started the run in seconds.
+# A run queued this long is rescued once (cancel, then rerun the same run: same commit,
+# idempotent deploy, serialised by the concurrency group); rerun makes run_attempt 2, so
+# the rescue cannot loop. The watch is bounded so a slow run never holds the lock.
+QUEUED_STALL_SECONDS = 15*60
+WATCH_TIMEOUT_SECONDS = 240
+
+
+def _run_info(run_id):
+    return json.loads(cmd('gh','api',f'repos/{REPO}/actions/runs/{run_id}'))
+
+
+def _run_jobs_never_ran(run_id):
+    jobs=json.loads(cmd('gh','api',f'repos/{REPO}/actions/runs/{run_id}/jobs')).get('jobs') or []
+    return all(not job.get('runner_name') and not any(step.get('conclusion') or step.get('started_at')
+                                                     for step in job.get('steps') or []) for job in jobs)
+
+
+def rescue_queued_run(run, now=None, sleep=time.sleep):
+    """Cancel and rerun a first-attempt deploy run GitHub never started.
+
+    Returns None (nothing to do), 'cancelling' (cancel sent, rerun next tick) or 'rerun'.
+    Also reruns a first-attempt run that ended 'cancelled' before any job ran (our own
+    cancel whose rerun did not go through, or a stall GitHub cancelled itself).
+    """
+    if not run or (run.get('status')!='queued' and run.get('conclusion')!='cancelled'):return None
+    info=_run_info(run['databaseId'])
+    if int(info.get('run_attempt') or 1)!=1:return None
+    now=now or datetime.now(timezone.utc)
+    if info.get('status')=='queued':
+        created=datetime.fromisoformat(info['created_at'].replace('Z','+00:00'))
+        if (now-created).total_seconds()<QUEUED_STALL_SECONDS:return None
+        if not _run_jobs_never_ran(run['databaseId']):return None
+        cmd('gh','run','cancel',str(run['databaseId']),'--repo',REPO)
+        for _ in range(12):
+            sleep(5)
+            info=_run_info(run['databaseId'])
+            if info.get('status')=='completed':break
+        else:
+            return 'cancelling'
+    if info.get('status')!='completed' or info.get('conclusion')!='cancelled':return None
+    if not _run_jobs_never_ran(run['databaseId']):return None
+    cmd('gh','run','rerun',str(run['databaseId']),'--repo',REPO)
+    return 'rerun'
+
+
+def watch_run(run_id, timeout=WATCH_TIMEOUT_SECONDS):
+    """Wait for a deploy run, but never longer than `timeout` (the caller re-checks)."""
+    try:
+        subprocess.run(['gh','run','watch',str(run_id),'--repo',REPO,'--exit-status'],cwd=ROOT,
+                       capture_output=True,text=True,timeout=timeout)
+    except subprocess.TimeoutExpired:
+        pass
+
+
 def matching_runs(commit):
     """Deploy runs for one commit, newest first.
 
@@ -1721,11 +1780,12 @@ def site_refresh(config, config_path):
                 with release_state.record(store.db, row):
                     store.db.execute("UPDATE site_refreshes SET run_id=?,status='dispatched' WHERE id=?",
                                      (run['databaseId'],row['id']))
+            rescued = rescue_queued_run(run)
+            if rescued:
+                return {'status':'deploying','site_refresh_id':row['id'],'run_id':run['databaseId'],
+                        'remote_commit':row['remote_commit'],'reason':'deploy run stuck queued at GitHub; '+rescued}
             if run['status'] != 'completed':
-                try:
-                    cmd('gh','run','watch',str(run['databaseId']),'--repo',REPO,'--exit-status')
-                except subprocess.CalledProcessError:
-                    pass
+                watch_run(run['databaseId'])
                 visible = [candidate for candidate in matching_runs(row['remote_commit'])
                            if candidate['databaseId'] == run['databaseId']]
                 if visible:
@@ -1989,6 +2049,9 @@ def publish(store,job,state,config_path):
             with release_state.record(store.db, row):
                 store.db.execute("UPDATE publications SET run_id=?,status='dispatched' WHERE job_id=?",
                                  (run['databaseId'], job['id']))
+        rescued=rescue_queued_run(run)
+        if rescued:return {'status':'deploying','job_id':job['id'],'run_id':run['databaseId'],
+                           'reason':'deploy run stuck queued at GitHub; '+rescued}
         if run['status']!='completed':return {'status':'deploying','job_id':job['id'],'run_id':run['databaseId']}
         if run['conclusion']!='success':
             with release_state.record(store.db, row):store.db.execute("UPDATE publications SET status='failed',error='ConfirmedCompletedRunFailure' WHERE job_id=?",(job['id'],))
