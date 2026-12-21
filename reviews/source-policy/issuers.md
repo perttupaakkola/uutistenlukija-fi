@@ -24,6 +24,13 @@ ID | Linked profile | Deployed | Basis for the candidate decision
 3385 | [Espoon kaupunki - Esbo stad](https://www.sttinfo.fi/uutishuone/3385/espoon-kaupunki---esbo-stad) | 1 | City
 69820726 | [Oma Häme](https://www.sttinfo.fi/uutishuone/69820726/oma-hame) | 0 | Wellbeing services county
 67975446 | [Vaasan kaupunki - Vasa stad](https://www.sttinfo.fi/uutishuone/67975446/vaasan-kaupunki---vasa-stad) | 1 | City
+69821609 | Pohjanmaan elinvoimakeskus | 0 | Regional state administration (added 21 Dec 2026)
+69818616 | Valtiokonttori | 0 | State agency (Ministry of Finance) (added 21 Dec 2026)
+69817172 | Jyväskylän yliopisto | 0 | Public-law university (added 21 Dec 2026)
+69819791 | Vaasan yliopisto | 0 | Public-law university (added 21 Dec 2026)
+69819221 | Keski-Uudenmaan hyvinvointialue (Keusote) | 0 | Wellbeing services county (added 21 Dec 2026)
+60590288 | Helsingin kaupunki, kaupunginkanslia | 0 | City division (added 21 Dec 2026)
+69821059 | Paraisten kaupunki | 0 | City (added 21 Dec 2026)
 
 Helsinki and Oulu are listed as public-law universities under [section 1 of the Universities Act](https://www.finlex.fi/fi/lainsaadanto/2009/558/vertaile-kieliversioita). See also [the Finnish Institute of Occupational Health’s organisation](https://www.ttl.fi/tietoa-meista/organisaatio-ja-johtaminen). An institution’s name ending in “keskus” or containing “ammattikorkeakoulu” does not establish its eligibility.
 
@@ -33,3 +40,7 @@ Helsinki and Oulu are listed as public-law universities under [section 1 of the 
 - For `eac2c46a24f7`, [Hanasaari’s description](https://hanaholmen.fi/fi/tarina-ja-historia) does not establish public-body status. [The organiser’s programme](https://hanaholmen.fi/sv/events/ord-som-br) supplies the event date, language, planned talk and subject. The copy makes no claim that the event or talk took place.
 
 Both direct pages were checked on 14 December 2026. Each [case](cases.json) includes a separate draft for a new direct capture. Its A refers exclusively to the direct URL. Never bind it to the old distributor packet. Obtain and check direct source bytes, permission and the scope of any exclusions, then obtain independent review of the final wording and media. If that fails, request an individually reviewed withdrawal and dated notice. Neither draft authorises a publication.
+
+## Adding a new issuer
+
+A release from an issuer not listed here is refused with `Unverified STT Info public issuer: <name> (<id>)`. The monitor flags it on first sight. Check the body is a public authority, university, wellbeing county or municipality, add the exact header name and ID to `PUBLIC_ISSUERS` and this table, then update `source_policy_sha256` in the steady-state policy in the same locked change.

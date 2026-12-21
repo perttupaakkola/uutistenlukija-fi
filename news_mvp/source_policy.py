@@ -28,7 +28,16 @@ PUBLIC_ISSUERS = {
     "69818722": "Kokkolan kaupunki",
     "3385": "Espoon kaupunki - Esbo stad",
     "69820726": "Oma Häme",
-    "67975446": "Vaasan kaupunki - Vasa stad"
+    "67975446": "Vaasan kaupunki - Vasa stad",
+    # Reviewed 21 Dec 2026 (first releases 16-21 Dec were refused): state agencies,
+    # public-law universities, a wellbeing services county and a city division.
+    "69821609": "Pohjanmaan elinvoimakeskus",
+    "69818616": "Valtiokonttori",
+    "69817172": "Jyväskylän yliopisto",
+    "69819791": "Vaasan yliopisto",
+    "69819221": "Keski-Uudenmaan hyvinvointialue (Keusote)",
+    "60590288": "Helsingin kaupunki, kaupunginkanslia",
+    "69821059": "Paraisten kaupunki"
 }
 
 # All web-search hits are secondary, even if an unknown newsroom or another
@@ -123,7 +132,10 @@ def sttinfo_id(canonical, url, issuer):
     ids = parse_qs(urlsplit(canonical).query, keep_blank_values=True).get("publisherId", [])
     requested = parse_qs(urlsplit(url).query, keep_blank_values=True).get("publisherId", ids)
     if len(ids) != 1 or ids != requested or PUBLIC_ISSUERS.get(ids[0]) != issuer:
-        raise ValueError("Unverified STT Info public issuer")
+        # Name the issuer and ID: a public body missing from the reviewed list must be
+        # visible to the monitor on first sight, not hidden behind one generic line.
+        raise ValueError("Unverified STT Info public issuer: %s (%s)"
+                         % (issuer, ids[0] if len(ids) == 1 else "no ID"))
     return ids[0]
 
 
