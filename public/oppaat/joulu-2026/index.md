@@ -4378,6 +4378,8 @@ Joulurauha julistetaan Turussa jouluaattona kello 12, ja julistusta voi seurata 
 
 Turun julistus klo 12 on valtakunnallinen, mutta moni kaupunki julistaa jouluaattona torstaina 24.12.2026 myös oman joulurauhansa. Ajat on tarkistettu kaupunkien, seurakuntien ja järjestäjien omilta sivuilta 19.–23.12.2026; tarkista tilaisuus järjestäjän sivulta ennen lähtöä.
 
+Oulusta, Lahdesta, Jyväskylästä, Espoosta, Rovaniemeltä, Seinäjoelta ja Vaasasta ei löytynyt 23.12.2026 kaupungin ilmoitusta omasta jouluaaton julistuksesta. Rovaniemellä julistettiin joulurauha liikenteeseen jo 16.12. ja Seinäjoella oli lasten ja nuorten julistus 11.12. Turun julistuksen näkee kotona Yle TV1:ltä torstaina klo 11.55 alkaen.
+
 ### Jouluaattona to 24.12.2026
 
 - **Turku**: klo 12 Vanhalla Suurtorilla Brinkkalan talon parvekkeelta suomeksi ja ruotsiksi; julistuksen lukee kaupungin protokollapäällikkö Mika Akkanen. Yle TV1 lähettää julistuksen suorana klo 11.55 alkaen. Brinkkalan parvekkeelta on luettu julistus 140 vuotta. ([Turun tapahtumakalenteri](https://kalenteri.turku.fi/fi-FI/page/6ad9e5b4c25b1f0487f2139a))
