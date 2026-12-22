@@ -223,6 +223,15 @@ class NewYear(unittest.TestCase):
         self.data['answer_revision']['revised_at'] = '2026-12-01T10:00+02:00'
         self.assertEqual(self.build()['answer'], 'Uusi johdanto.')
 
+    def test_description_never_cites_a_row_superseded_at_that_time(self):
+        """23.12.: replacing (not adding) a revision made renders between two revisions fail."""
+        moments = {r['revised_at'] for r in self.data['events'] if r.get('supersedes')}
+        moments |= {r['revised_at'] for r in self.data['description_revision']}
+        for moment in sorted(moments):
+            with self.subTest(moment):
+                new_year.guide(self.guide['path'], 'https://uutistenlukija.fi',
+                               lambda town: town.lower(), new_year.timestamp(moment))
+
     def test_primary_link_must_be_an_independent_source(self):
         self.data['source'] = 'https://yle.fi/a/1234'
         with self.assertRaisesRegex(ValueError, 'independent primary'):

@@ -169,6 +169,15 @@ def _changes(url, title, events):
     return ET.tostring(root, encoding='unicode', xml_declaration=True)
 
 
+def _copy_at(released, revisions, now):
+    """The text live at `now`. Add a revision to the list, never replace an older one: a
+    render for the time in between would fall back to copy citing superseded rows."""
+    if isinstance(revisions, dict):
+        revisions = [revisions]
+    live = [r for r in revisions or () if timestamp(r['revised_at']) <= now]
+    return max(live, key=lambda r: timestamp(r['revised_at']))['text'] if live else released
+
+
 def guide(path, origin, anchor, now):
     data = json.loads(DATA_PATH.read_text(encoding='utf-8'))
     original = json.loads(RELEASE_PATH.read_text(encoding='utf-8'))
@@ -259,14 +268,10 @@ def guide(path, origin, anchor, now):
     # The released introduction and metadata highlight specific acts.
     # Avoid advertising a cancelled performance there.
     cancelled = any(event['status'] == 'cancelled' for event in events)
-    description_copy = data['description']
-    if (newer := data.get('description_revision')) and timestamp(newer['revised_at']) <= now:
-        description_copy = newer['text']
+    description_copy = _copy_at(data['description'], data.get('description_revision'), now)
     description = service['summary'] if cancelled else Template(_copy(description_copy)).substitute(clocks)
     # A rewritten lead applies from its revision time; earlier renders keep the released one.
-    lead = data['answer']
-    if (newer := data.get('answer_revision')) and timestamp(newer['revised_at']) <= now:
-        lead = newer['text']
+    lead = _copy_at(data['answer'], data.get('answer_revision'), now)
     answer = service['summary'] if cancelled else Template(_copy(lead)).substitute(clocks)
     return dict(path=path, title=title, service=service, updated=updated.isoformat(),
                 description=description, answer=answer,
