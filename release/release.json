@@ -4,24 +4,288 @@
   "origin": "https://uutistenlukija.fi",
   "ga4_id": "G-35XERS8V6J",
   "source_commit": "19e6b704d116f69d83b2f67c57d06d9085f93d06",
-  "job_id": "d799a9f35dad11f0b7ee45261e47062a17a1787db0d481b03c82dee303251edc",
-  "packet_sha256": "a8dc9d1e4ab6aca1b1c51bd2b0d72136a172d4c3927abbf11015f57173fac8f8",
-  "draft_sha256": "48df939b70f0030143c8f1614a4622ed7b8becdab31b05d0fbf0f18feafb3a61",
-  "image_sha256": "b3f5b067992a8aada6be302a0fe97a8c0cd146acc86df93a6452d27b0be4d506",
+  "job_id": "bb6aa20269d38cc248f2a540c951f10cd72479255082d9c1f4fcda3cb529c004",
+  "packet_sha256": "ede5a48c8582dd13a5c786ba2f8a33e9b37744338eaf6485cff85ca0f45153ac",
+  "draft_sha256": "bf33a1ab2ee1a34ea0dec987b94faa6b1eea26405d1635126fa59a995855ef8d",
+  "image_sha256": null,
   "text_only": {
     "policy": "official-text-v1",
     "policy_sha256": "d01ef84b79a4da8fa0dfa006a670e7fcb06acd84f4a5adaa43a0536b0f4742c8",
-    "provenance_sha256": "9a4d7604236f7c6257a7a5668e9853d2511540e81ed74d4e2438165ccc7e9eb4"
+    "provenance_sha256": "f5598fba4863505b8cc99c4a3ae6d191277f68505233f40231fa68c6733c5916"
+  },
+  "stock_image": {
+    "alt": "Kuvituskuva: Teollisuusalueen korkeat metalliset tornit, putkistot ja säiliöt erottuvat lämpimässä auringonvalossa.",
+    "caption": "Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.",
+    "classifier_output": {
+      "category": "Talous",
+      "concepts": [
+        {
+          "depictable_scene": "Öljynjalostamon korkeat metalliset tislauskolonnit, putkistot ja pyöreät varastosäiliöt pilvisessä päivänvalossa laajana ulkokuvana.",
+          "must_avoid": [
+            "ihmiset, kasvot, kädet ja muut ruumiinosat",
+            "tulipalo, räjähdys tai onnettomuus",
+            "luettava teksti ja yhtiölogot"
+          ],
+          "must_show": [
+            "tall metal distillation columns",
+            "industrial pipes"
+          ],
+          "rank": 1,
+          "safe_to_generate": true,
+          "search_queries": [
+            "oil refinery distillation columns",
+            "öljynjalostamo Suomi",
+            "oil refinery pipes",
+            "petroleum refinery storage tanks"
+          ],
+          "subject": "jalostetut maaöljytuotteet ja öljynjalostamo"
+        },
+        {
+          "depictable_scene": "Suurjännitelinjan teräksiset ristikkopylväät ja niiden väliin kaartuvat johdot havumetsän halki kulkevalla johtoaukealla harmaan taivaan alla.",
+          "must_avoid": [
+            "ihmiset, kasvot, kädet ja muut ruumiinosat",
+            "salamointi, kipinät tai vaurioituneet johdot",
+            "luettava teksti ja yhtiölogot"
+          ],
+          "must_show": [
+            "steel lattice power pylons",
+            "overhead power lines"
+          ],
+          "rank": 2,
+          "safe_to_generate": true,
+          "search_queries": [
+            "high voltage power lines",
+            "voimajohto Suomi",
+            "steel transmission towers forest",
+            "sähkölinja metsä"
+          ],
+          "subject": "sähkö ja voimajohdot"
+        },
+        {
+          "depictable_scene": "Suuria kiiltäviä teräskeloja riveissä teollisuushallin betonilattialla, kelojen kierteiset päädyt ja metallipinta näkyvissä lähietäisyydeltä.",
+          "must_avoid": [
+            "ihmiset, kasvot, kädet ja muut ruumiinosat",
+            "luettava teksti, etiketit ja yhtiölogot"
+          ],
+          "must_show": [
+            "large rolled steel coils"
+          ],
+          "rank": 3,
+          "safe_to_generate": true,
+          "search_queries": [
+            "steel coils warehouse",
+            "teräskelat varasto",
+            "rolled steel coils",
+            "steel coil industrial hall"
+          ],
+          "subject": "perusmetallit ja teräskelat"
+        }
+      ],
+      "version": "article-first-v1"
+    },
+    "credit": "Photo by Red Shuheart on Unsplash",
+    "depicted": null,
+    "generated": false,
+    "hotlink": true,
+    "license": "Unsplash License",
+    "license_url": "https://unsplash.com/license",
+    "pixel_review": {
+      "alt_fi": "Teollisuusalueen korkeat metalliset tornit, putkistot ja säiliöt erottuvat lämpimässä auringonvalossa.",
+      "approved": true,
+      "article_text_sha256": "15bb05bbc50133aa7669850d757b7826eeaccb3a84ee45dfc70b15ee3f50c0c0",
+      "concept_sha256": "cbc75aeb5c7d510865935356a3a8d29b904787c86b18be8bce5c972062cd74e5",
+      "description": "An industrial complex with tall metal processing columns, extensive pipes, cylindrical tanks and a crane in warm low sunlight. No people are visible.",
+      "fit_score": 9,
+      "image_sha256": "45b3de83c85ebce99ffd38c3e8c175a3f06363f14961d78684b113cea7cad56d",
+      "model": "codex-oauth:gpt-6.1-sol",
+      "must_show_visible": [
+        true,
+        true
+      ],
+      "no_people": true,
+      "reason": "The visible refinery structures and pipework concretely illustrate refined petroleum products, which the article identifies as a contributor to producer price increases. Both required elements are clearly visible. The warm sunlight differs from the concept's cloudy daylight, and small tank markings are visible.",
+      "reviewed_at": "2026-12-22T10:53:05.862198+00:00"
+    },
+    "pixels": {
+      "height": 1024,
+      "mode": "RGB",
+      "variance": 7991.4,
+      "width": 1536
+    },
+    "relevance_check": {
+      "accepted": true,
+      "evidence": "An industrial complex with tall metal processing columns, extensive pipes, cylindrical tanks and a crane in warm low sunlight. No people are visible.",
+      "matched": [
+        "columns",
+        "industrial",
+        "metal",
+        "pipes",
+        "tall"
+      ],
+      "method": "vision",
+      "reason": "Exact-pixel full-article score meets the 8/10 threshold"
+    },
+    "selection_evidence": {
+      "article_text_sha256": "15bb05bbc50133aa7669850d757b7826eeaccb3a84ee45dfc70b15ee3f50c0c0",
+      "decision_sha256": "5fe51b86fdc3ead372bb2587327e6149b337155ee9d0ca36df3ec819385efee9",
+      "minimum_real_fit": 8,
+      "searches": [
+        {
+          "candidates": [],
+          "concept_rank": 1,
+          "outcome": "no_qualifying_candidate",
+          "provider": "archive-image",
+          "queries": [
+            "already deployed rights-pinned image"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 1,
+          "outcome": "no_qualifying_candidate",
+          "provider": "pexels",
+          "queries": [
+            "oil refinery distillation columns",
+            "öljynjalostamo Suomi",
+            "oil refinery pipes"
+          ]
+        },
+        {
+          "candidates": [
+            {
+              "approved": true,
+              "fit_score": 9,
+              "image_sha256": "45b3de83c85ebce99ffd38c3e8c175a3f06363f14961d78684b113cea7cad56d",
+              "license": "Unsplash License",
+              "reason": "The visible refinery structures and pipework concretely illustrate refined petroleum products, which the article identifies as a contributor to producer price increases. Both required elements are clearly visible. The warm sunlight differs from the concept's cloudy daylight, and small tank markings are visible.",
+              "source_url": "https://unsplash.com/photos/industrial-refinery-towers-and-crane-eXblvZg_ulc?utm_source=uutistenlukija&utm_medium=referral"
+            }
+          ],
+          "concept_rank": 1,
+          "outcome": "accepted",
+          "provider": "unsplash",
+          "queries": [
+            "oil refinery distillation columns",
+            "öljynjalostamo Suomi",
+            "oil refinery pipes"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 2,
+          "outcome": "no_qualifying_candidate",
+          "provider": "archive-image",
+          "queries": [
+            "already deployed rights-pinned image"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 2,
+          "outcome": "no_qualifying_candidate",
+          "provider": "pexels",
+          "queries": [
+            "high voltage power lines",
+            "voimajohto Suomi",
+            "steel transmission towers forest"
+          ]
+        },
+        {
+          "candidates": [
+            {
+              "approved": true,
+              "fit_score": 8,
+              "image_sha256": "c386da767a0f48c2aded7450e6531e5c272a2f31de8d8b1baa57172d412790a2",
+              "license": "Unsplash License",
+              "reason": "The visible pylons and overhead lines concretely illustrate electricity, which the article identifies as contributing to rising producer prices. Both required elements are clearly present, although the sunset and low tree line differ from the intended grey sky and forest corridor.",
+              "source_url": "https://unsplash.com/photos/a-couple-of-power-lines-sitting-next-to-each-other-FXw3zkbqd0w?utm_source=uutistenlukija&utm_medium=referral"
+            }
+          ],
+          "concept_rank": 2,
+          "outcome": "accepted",
+          "provider": "unsplash",
+          "queries": [
+            "high voltage power lines",
+            "voimajohto Suomi",
+            "steel transmission towers forest"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 3,
+          "outcome": "no_qualifying_candidate",
+          "provider": "archive-image",
+          "queries": [
+            "already deployed rights-pinned image"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 3,
+          "outcome": "no_qualifying_candidate",
+          "provider": "pexels",
+          "queries": [
+            "steel coils warehouse",
+            "teräskelat varasto",
+            "rolled steel coils"
+          ]
+        },
+        {
+          "candidates": [
+            {
+              "approved": true,
+              "fit_score": 9,
+              "image_sha256": "eca30e6f643ea9f8c8b1b452e66f0521b569ca63ccc10dde5419d17d3dba9b39",
+              "license": "Unsplash License",
+              "reason": "The visible large steel coils match the selected concept and concretely illustrate the base metals explicitly mentioned as contributing to the monthly increase in producer prices. The photograph does not establish price changes itself, but has no visible defects that undermine its relevance.",
+              "source_url": "https://unsplash.com/photos/rolls-of-steel-are-lined-up-in-a-warehouse--kWkoUkFyp0?utm_source=uutistenlukija&utm_medium=referral"
+            }
+          ],
+          "concept_rank": 3,
+          "outcome": "accepted",
+          "provider": "unsplash",
+          "queries": [
+            "steel coils warehouse",
+            "teräskelat varasto",
+            "rolled steel coils"
+          ]
+        }
+      ],
+      "selected": {
+        "concept_rank": 1,
+        "fit_score": 9,
+        "image_sha256": "45b3de83c85ebce99ffd38c3e8c175a3f06363f14961d78684b113cea7cad56d",
+        "kind": "real"
+      },
+      "version": "article-first-v1"
+    },
+    "source_url": "https://unsplash.com/photos/industrial-refinery-towers-and-crane-eXblvZg_ulc?utm_source=uutistenlukija&utm_medium=referral",
+    "stock_provenance": {
+      "download_tracking": {
+        "successful": true,
+        "url": "https://api.unsplash.com/photos/eXblvZg_ulc/download?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxMHx8b2lsJTIwcmVmaW5lcnklMjBkaXN0aWxsYXRpb24lMjBjb2x1bW5zfGVufDB8MHx8fDE3OTc5MzY3NzZ8MA"
+      },
+      "image_url": "https://images.unsplash.com/photo-1786532852258-8305f40f9925?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxMHx8b2lsJTIwcmVmaW5lcnklMjBkaXN0aWxsYXRpb24lMjBjb2x1bW5zfGVufDB8MHx8fDE3OTc5MzY3NzZ8MA&w=1536&q=80&fm=jpg&fit=crop",
+      "photo_id": "eXblvZg_ulc",
+      "photo_url": "https://unsplash.com/photos/industrial-refinery-towers-and-crane-eXblvZg_ulc?utm_source=uutistenlukija&utm_medium=referral",
+      "photographer": "Red Shuheart",
+      "photographer_url": "https://unsplash.com/@mirrors_are_more_fun?utm_source=uutistenlukija&utm_medium=referral",
+      "provider": "unsplash",
+      "query": "oil refinery distillation columns",
+      "retrieved_at": "2026-12-22T10:52:56Z"
+    },
+    "stock_provenance_sha256": "e969ab3ad6aba54f734dff26f5fac2df061e7043f478fafc72647268e9904253",
+    "url": "https://images.unsplash.com/photo-1786532852258-8305f40f9925?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxMHx8b2lsJTIwcmVmaW5lcnklMjBkaXN0aWxsYXRpb24lMjBjb2x1bW5zfGVufDB8MHx8fDE3OTc5MzY3NzZ8MA&w=1536&q=80&fm=jpg&fit=crop"
   },
   "new_article_files": [
-    "uutiset/huono-ajokeli-mahdollinen-joulupaivana-viidella-alueella-d799a9f35dad/index.html"
+    "uutiset/teollisuuden-tuottajahinnat-nousivat-9-7-prosentilla-bb6aa20269d3/index.html"
   ],
   "files": {
     "0bce47347326f83e8507a46c6b0c3bdb.txt": "f1a2b584ad8690f8447736e1c18c93360e63182fd2e6fe49ec7359a97c9b40c5",
     "404.html": "74b2d7fc1dae67357db02ca05931292837b7bb66fb1a9074045721d4e36141e4",
-    "_redirects": "66ead3f81819d8c65bd2b628af5f054e123cbdddc6bf480d30b4d84e2528fc82",
+    "_redirects": "ea2076840d0341ac654a1922a48121647f03377cdf7f18e9e50b0d421a3c88da",
     "ai-kuvat/index.html": "a8b2392533a1ce9f54d2e493247e7afb90567e2e1aa1595fbea0ca43cab30278",
-    "assets/search-index.json": "75e04db7524c2ef3c3f2b27a12eb0b8c6d6f2cf242d14c02c1f20ac3951ae513",
+    "assets/search-index.json": "ee646cbf4b8eb2a01028c07b95f343db1db0697ff3f52395b171ec2faf2aa114",
     "categories/kotimaa/index.html": "2e348442eba1ead22e31b5f2eda432fafb2412b46a65ac93752f0ba123293bba",
     "categories/kotimaa/rss.xml": "88949e9caf335a8c82d90d79ca204b33afc0c1b9bff186443cc4e0e202333c1d",
     "categories/kotimaa/sivu/10/index.html": "b5dc9e56364857b8847e5b6e11dc47a412a6ddcda781932d17dbbbee8047f82f",
@@ -60,15 +324,15 @@
     "categories/kulttuuri/sivu/2/index.html": "85e13a9291f2eb6330a9b453c785af8a2230f99679b9b1e33855d1f6fcf1b8a8",
     "categories/kulttuuri/sivu/3/index.html": "0bd8557c8f83f9151325c6f9fe87f7a84875f44728752200badc9d17b1e59102",
     "categories/kulttuuri/sivu/4/index.html": "dae1ba80bdde130cb4b27cd590b3251b62e8db2ff639cd50811636d5cd000a6b",
-    "categories/talous/index.html": "65f43dc35533da55524a3d51463037ecd11bf866375722a1750945b55dc7c963",
-    "categories/talous/rss.xml": "2347bc3d6ad603d8a47e7713ea93f4b269c0659b1e38c5ce66dba0ba585e4c2e",
-    "categories/talous/sivu/2/index.html": "fc4b77a62e7a6372c83fb91b9fef8a477d64b96432c6f9d78ce58cf9c5724065",
-    "categories/talous/sivu/3/index.html": "1108e579ec054235b73a54eaf26bd8ed5976138142ed660c35d4ba619a515e7a",
-    "categories/talous/sivu/4/index.html": "da9850c9fc9cf1cea6e9d07d2d3ae552fa532b7fc02df811e46a6e582d5cbc7d",
-    "categories/talous/sivu/5/index.html": "67533283122c425cdd93d834f9543c2a9f794c2b26f81ca672fb9bdffcc8b4a1",
-    "categories/talous/sivu/6/index.html": "26a7de9d9cb3467e3dd5a3d6773b8abb9d5bb82e4505e2ab216dacb19fc5b2bc",
-    "categories/talous/sivu/7/index.html": "72ae824b4d0e22fb97310672fbbaeec84ca7f5b7596f261fe2bccbf990b9eb00",
-    "categories/talous/sivu/8/index.html": "5c6ae3ea88936ca8bdf02381590faa076010ce99a9fa072ca93dc3a189454241",
+    "categories/talous/index.html": "58dd8b26c73558d9a8e10bb5fb7bcc6adaae7e88f20ae513367d154af80309ab",
+    "categories/talous/rss.xml": "f87d302ed19628c3f7315cc9d7297cf52e8b999be318d9ff2c7ba90e4b475d7d",
+    "categories/talous/sivu/2/index.html": "ea09553677864b51de32ac9dd3296f7713dfa7e4bd6403e26e5e21b65f377a9d",
+    "categories/talous/sivu/3/index.html": "5e1521db54e29835398a5636cf27d764944a6c6353cbf044ba22bc0f39f057e5",
+    "categories/talous/sivu/4/index.html": "ca202cc381fe170cee5e0c6e5cd75be9ead1b48e1a689f4c81f840bb9fc46391",
+    "categories/talous/sivu/5/index.html": "0c9e699742d02348da623a8ef93681fe3ffc55ed37da0f7a34349dc468f47515",
+    "categories/talous/sivu/6/index.html": "86e435a0c15206eff1792e03a7e0705fee948e2cfbe5786061a973480221cf5a",
+    "categories/talous/sivu/7/index.html": "e901e66fdcddd9bd6f8e6879f77894820fe254913c13da37102f01517bdb9c4b",
+    "categories/talous/sivu/8/index.html": "099f104bd4c807c9275a1a2c53afb4b1dab7ed36dc9fc26eb2bcca4049be74fd",
     "categories/teknologia/index.html": "1f388de201091c432744fb6f83158a26d1f769cdeb2c1f47a7055699d3ed975c",
     "categories/tiede/index.html": "57ee71f240f3202e60aa45344023ce786974080031d38de823fd90288604be29",
     "categories/tiede/rss.xml": "cc465d4da70314ef8640d307d02c47a6977d709aa3339bda1dbd7cde866928b3",
@@ -82,7 +346,7 @@
     "data/junavahti-history.json": "355f0eadfa54632f8e4178fb27d015d60a9bf4db4b1ead5f7077415fdf62ebc0",
     "favicon.ico": "a3e9191f39ad1a254e6e26137eb27fc6d897c45aab4d70c57aa3bfd30848be9f",
     "haku/index.html": "f8f52d1e7d672fd55873f50b1352f09a6a5dae53f33cb8d54ccf6ab0990dd1bc",
-    "index.html": "227e1512cbe0c65f57d7c3d7146792aa05438f3a2fc23c21cd50d37b65a7b456",
+    "index.html": "3c69cd15c7d440af24849a28f94d721ec68ed53736db9d2bac32304cefa589a3",
     "junavahti/index.html": "dbdf0a56cbe46a6097576582d88fc86e24798d44463ec074187375bdfb0b1861",
     "junavahti/junavahti.csv": "2d1efc4fa3a3ea29a1a65e4c27ff4716859471835413a0bc1a70907c557ac3d6",
     "kalenteri/kelan-maksupaivat-2027.ics": "80301437898cd87a6f349e81360ece706a0fbaff0c225e8d62b6dfb8c56ae4f9",
@@ -1649,7 +1913,7 @@
     "mvp-assets/ffd38ad3ccfa538d38b43baba1f42c1d9d00c6a1f9c4b027ab925a61d5f80974.jpg": "ffd38ad3ccfa538d38b43baba1f42c1d9d00c6a1f9c4b027ab925a61d5f80974",
     "mvp-assets/ffe1ad8b8cdf278f466f2f1d643cd6aea5028a774b62856acac2220d502d66da.jpg": "ffe1ad8b8cdf278f466f2f1d643cd6aea5028a774b62856acac2220d502d66da",
     "mvp-assets/fff5bba226ac75008c92d270c58cb9a1aa786cb9706b34fcea217b81add872c3.jpg": "fff5bba226ac75008c92d270c58cb9a1aa786cb9706b34fcea217b81add872c3",
-    "mvp-assets/header-data.json": "6a80a104b1abcf8cfa2d8ee01ec0b448d1fa12988ae7298c56dea2436821ee54",
+    "mvp-assets/header-data.json": "bfa98d7e4a6f755d3a90cec79d4be194f2cdfddb9472b479b38f30b64dc4d91f",
     "mvp-assets/header.js": "cc868695f8df082f46d450661e1703788e12c3d77f992dd2011100b097d7f360",
     "mvp-assets/images/apple-touch-icon.png": "5fadb5f25ffc7825df52d47d65a79cba7e0d04f057a29c7e4d03262900aac2f7",
     "mvp-assets/images/categories/kotimaa.jpg": "b6c59392b7191645fe4686781c8ba119a308afba16fbae0980d9c49e5d02c623",
@@ -1726,8 +1990,6 @@
     "mvp-assets/responsive/c877d215d87b1cfe2fc7a54601056cef30bcb0f4063f8a63cf89408d76b5a1de-320-04a871f7c56f3872aa69c6cb94885914b5c7d555f2e4f84e845a7450c5730cf2.jpg": "04a871f7c56f3872aa69c6cb94885914b5c7d555f2e4f84e845a7450c5730cf2",
     "mvp-assets/responsive/cebc1689891fe04dee9d6a34cccbaf619a0681a820e8f14b5cae16f8e909de76-160-56cfc5ddf4f194b089c460b8a926bab00c69158ae24ce7f2b8d0a1474f9b0679.jpg": "56cfc5ddf4f194b089c460b8a926bab00c69158ae24ce7f2b8d0a1474f9b0679",
     "mvp-assets/responsive/cebc1689891fe04dee9d6a34cccbaf619a0681a820e8f14b5cae16f8e909de76-320-8642e2072bde24465fbe9a6aaa98102287278f0ea87963baa99533ff23d0c9aa.jpg": "8642e2072bde24465fbe9a6aaa98102287278f0ea87963baa99533ff23d0c9aa",
-    "mvp-assets/responsive/e66c075aee66ea7248c6dbf8ba9c2b93ab5461b83e158233278473c9763cc5e0-160-35986ee892dec1885915b6270d4778e91147b383d209c1bd6254150c9aa61116.jpg": "35986ee892dec1885915b6270d4778e91147b383d209c1bd6254150c9aa61116",
-    "mvp-assets/responsive/e66c075aee66ea7248c6dbf8ba9c2b93ab5461b83e158233278473c9763cc5e0-320-4b68895251decd45b21498554babc851dfb89befe73fa8269560c4062f3b5f80.jpg": "4b68895251decd45b21498554babc851dfb89befe73fa8269560c4062f3b5f80",
     "mvp-assets/responsive/ee68187d54d988ea938f4556ad075efb126b0fba31f60570199cd5babe01e3aa-160-c909fdd4a74f83944acccbb428dfd9d0b9611673739477d8a6633b3d97f1a525.jpg": "c909fdd4a74f83944acccbb428dfd9d0b9611673739477d8a6633b3d97f1a525",
     "mvp-assets/responsive/ee68187d54d988ea938f4556ad075efb126b0fba31f60570199cd5babe01e3aa-320-1f764bf010f9b8c9bcafc570537fb539143f659636124a6f2f001101623fde42.jpg": "1f764bf010f9b8c9bcafc570537fb539143f659636124a6f2f001101623fde42",
     "mvp-assets/responsive/f176d9034e75ef4795955338c598e02123dee0cd20fc7c8287535c95ff4187a2-160-f214f4457c7d09928fd4d5f7766ae0fff620c7b4625526bc4a119eaf920cc98f.jpg": "f214f4457c7d09928fd4d5f7766ae0fff620c7b4625526bc4a119eaf920cc98f",
@@ -1812,61 +2074,61 @@
     "oppaat/veronpalautus-2026/index.html": "f469cd829df5a709133756721003a8c35076a42c758707b4d272d89411dbfe03",
     "oppaat/veronpalautus-2026/index.md": "e3376272ee2839af9ecb56d5e27b28723de9bea673e4c4836aa7aa81e94bb9fd",
     "robots.txt": "6dc23d5568c5bc8604aa1f40cc531e4ba269d6434cad28e660c4d327f2527a13",
-    "rss.xml": "7379c591a14a07d8d3935bc5d0346db6e029b20a5bc6ac203e94100af8578c7e",
+    "rss.xml": "2de6c914ddf9c82e239920bd3d29af72dc0dd4ab47e5b687e117110d618bc410",
     "seuraa/index.html": "e8e0e93ac0ccb709ca10347da089f7e12df454f0a5a431cd5983c53d522049f9",
-    "sitemap.xml": "47e5e3f54fbe4afc430db599b63157598404fe7e147462d5ca8bc6e818dcf517",
+    "sitemap.xml": "ead54f8f28eea75b0b73c388400c43b0b19be8ed9c894a6ffe7d9d744593010a",
     "syysloma-2026/index.html": "357ea1135f18306c5d327851c1204c4c980d126c64ba9652c62e2737e094f23c",
     "talous/menetelma/index.html": "3bdc4d9c80c3f8dffe2a3a3d5a9d0473e72b4ac54504231f2cfea12d4e9b9364",
-    "tanaan/index.html": "f18644ae11b17a37dfd7589a262f1e73e03393afbcdba8051d920446cbffd974",
+    "tanaan/index.html": "6d22d4aa910d1ae712e139d4bd69ce8f61ace71361e8f50bc33ca6a971209c53",
     "tietoja/index.html": "1855f5f9654eb13bc99c06f961d9f4c37cf6f14b034f1bd8c040d2b92df83b18",
     "tietosuoja/index.html": "055d8ff1669e7585bd9d4f90e53cadc7ad8b5a909df39316bd92e588ac71fb1a",
-    "tuoreimmat/index.html": "d8a51be7e9f6ae864e09e849cdbd72db1e080d31b7b9808964f14a11ca016793",
-    "tuoreimmat/sivu/10/index.html": "b77675781d487edec42e413b07cc9eba4f18a93fe2dfe13ddf8aa7812ec81b80",
-    "tuoreimmat/sivu/11/index.html": "24dd6a8e108ec3f028588dcc6af75143510215eb9ac28e9295b171b7c133869b",
-    "tuoreimmat/sivu/12/index.html": "f04ae1724ced58b4b7ae0589eaa51cf4b8047416e73882204ef47ee2c79b1a62",
-    "tuoreimmat/sivu/13/index.html": "7876d86942ae868abb674f83ec12179d7be49561af6d9ee51a57f9dc863ca113",
-    "tuoreimmat/sivu/14/index.html": "24c536ddc6b7103f5c19f129b900a235728e4bd066a64d7161e74cfd20412369",
-    "tuoreimmat/sivu/15/index.html": "076f8d1373cc2595539f37eb83e127e1797e52f1681ed12e733870afe6635828",
-    "tuoreimmat/sivu/16/index.html": "84fc2909a4c52cd207d809d534272772bdea745ebc96764dd2ed7398a366c999",
-    "tuoreimmat/sivu/17/index.html": "55868542a6455b0e7564f401b92e54db641a54568c612a38ffcee27fabf0f262",
-    "tuoreimmat/sivu/18/index.html": "f89bc04af4505472242ffccd5c67f1d74e2dfd315f173b1ade1bfa0c225945e8",
-    "tuoreimmat/sivu/19/index.html": "25d3b03c533068b308095c4db7ac0b92c17f9f13dd1f1d5fdc792ce408f00ab5",
-    "tuoreimmat/sivu/2/index.html": "a353f0c59ca3fa1dfdf215f5727f6cbd259369ba78ad9cdf66027e5bda4fc218",
-    "tuoreimmat/sivu/20/index.html": "e54cc6a84a685696b7df2ced67eabb98bd34862ed0c1b25659b80cc816452b98",
-    "tuoreimmat/sivu/21/index.html": "8894a08ed9e72897f5d0c41cb7cb1bab7db0a3d654a70a83dad697d2cfef72cc",
-    "tuoreimmat/sivu/22/index.html": "55d6933a8e8accecf35d8adfdf1a1b4fbfec61cf48ac5b7e9a8dd15c669f9d51",
-    "tuoreimmat/sivu/23/index.html": "86a553795571fe738b668549b491b334fe61035f7ac6f6eeba6226d049413c90",
-    "tuoreimmat/sivu/24/index.html": "b65503e44a23f9b4dfb4fa1402a25d07a4ce9b455dd4c892cab976b84ac5fa7a",
-    "tuoreimmat/sivu/25/index.html": "552571451cfde3c846f7dc977f8b6842abea850fa7a9b0db94aff804f3efcacb",
-    "tuoreimmat/sivu/26/index.html": "c27c33872eaa67db49e4a0fe693062120c1f9a40f3e2204f283d0a2c882446ce",
-    "tuoreimmat/sivu/27/index.html": "91c36fd2c80e77c7bd65bae51398df6343aa282463f21aff142610bbf7e4316e",
-    "tuoreimmat/sivu/28/index.html": "597959a80293faa60481230957cf7f63679ed1abd9c34900db9615643ac40bb6",
-    "tuoreimmat/sivu/29/index.html": "7b1eb659546acdc2f4202887756ab69559594673e8b242f8466bf7b4999959d9",
-    "tuoreimmat/sivu/3/index.html": "67b9680a2e1d0a1e438e2448deb2d3ab5961043d4db1009d58580c1af10c4ddb",
-    "tuoreimmat/sivu/30/index.html": "e691a93e56bc061f27cf8d6949d41b6d910453209481f49b80ad2df7d3df1d4b",
-    "tuoreimmat/sivu/31/index.html": "a205295c96f3a78709c099e2c2affe5aeb375a62475f2eefd7f389482b171612",
-    "tuoreimmat/sivu/32/index.html": "dde3589717ea00ac6aca083dbfa75ef5f778ca214d6438620e5adccbc89ad657",
-    "tuoreimmat/sivu/33/index.html": "8a644c1f60393274959082e4b1e39833d2c9ddc1c87119f31f5d433c48b416ae",
-    "tuoreimmat/sivu/34/index.html": "cf428c4846db30dfe06705aa42add450eb4d7a097fec0b5aa4826ad869f7fb47",
-    "tuoreimmat/sivu/35/index.html": "7be9167f7650e299750bad9018a43f98281a9f836dacba4cf48b301779c02f7a",
-    "tuoreimmat/sivu/36/index.html": "fa185b70337e0c6c3a59ac93e8f2bd30587a016b4cf8190e0641841a2d038d66",
-    "tuoreimmat/sivu/37/index.html": "986bc7b769810171fc398abb10c7a2b9f46cc8ebb36c6309d14a97edd9d780dd",
-    "tuoreimmat/sivu/38/index.html": "35600230dc6c9d50a2807d787b8b3e00ad069ffbe2dde2a3828ecea8028dfc6f",
-    "tuoreimmat/sivu/39/index.html": "6de0841f8e3234ed7fd567e78afc60dae4e60856bc5f064e6b92184ac6566235",
-    "tuoreimmat/sivu/4/index.html": "1df17564b8f702b72e8d610d97f9df1de40b6ba89d2f987ca2297f102763c542",
-    "tuoreimmat/sivu/40/index.html": "33702e0022f26e1532b16bff3114bbb6384e7aca2f8b7cad821acc538214b6b6",
-    "tuoreimmat/sivu/41/index.html": "6d553051c21cf92ec72168936a2621f870f89da7421d1319663e78384fb4648c",
-    "tuoreimmat/sivu/42/index.html": "72f2d682225d69745b92ad84ce9693cb244baa323fac494b0561f8c38ad4f459",
-    "tuoreimmat/sivu/43/index.html": "3869c23af1f20ed0cc8f0e44d8df27ade11a32059d0fc7a4cf238caf44f5b5a2",
-    "tuoreimmat/sivu/44/index.html": "746ae06cb634f33e8962bb2fbd8726838132879cdcc0b0cb667023ec84724539",
-    "tuoreimmat/sivu/45/index.html": "4f159355eaa8115e1a75570816136db93f211c50fa071a3fa7c967979b7b4561",
-    "tuoreimmat/sivu/46/index.html": "7a57fd44b35ab3484bc01367b5f281b065f32ecdb7fce0880002bcb571c9f088",
-    "tuoreimmat/sivu/47/index.html": "b7a75ae3058a392120ba96614ad072270d03def37c50fb4fd33ad8d4eaf6a3b0",
-    "tuoreimmat/sivu/5/index.html": "aa00957bbd883a9f1b633f795d3709f74ea14b9103f05d8da646111d32c7a43c",
-    "tuoreimmat/sivu/6/index.html": "aa6079b8f549614f0a29c682b04e64cb10b6c0e906440c9fb0486d21ebc4b3cf",
-    "tuoreimmat/sivu/7/index.html": "dc62803e755e2b5ae5e55dab006867635c40666ec93323057e70229eb261092c",
-    "tuoreimmat/sivu/8/index.html": "30c355002bb9238b0c2faa26e952345b99812a6d1a9f724daaffb6b2b8d872cf",
-    "tuoreimmat/sivu/9/index.html": "037219c2ab2e2e06883739c532bd783c98936cf650d69de9162986d732253b93",
+    "tuoreimmat/index.html": "fd77d9e7581363122dbfa01daa85a4f9a937d17f2bdda2ec0e1f02c8ac67bc62",
+    "tuoreimmat/sivu/10/index.html": "0c8f9eeab382a3f6aa4c1157802336c8e0874e869d00f4d430edd50ff5444415",
+    "tuoreimmat/sivu/11/index.html": "41de21ad06da84875e29cce9aedf5554682c3e879c7603067add59256ad469c6",
+    "tuoreimmat/sivu/12/index.html": "25ddff17c62c9ae3e4766360c8d4609e623908cf1058a1598fe8cabeeec3ba38",
+    "tuoreimmat/sivu/13/index.html": "bb76362d0df42d00dfbf3e98fe6958a8b5b6c398ee075a0e353050573871b267",
+    "tuoreimmat/sivu/14/index.html": "10ecbb34593b258541de3553514a1ae9c13dc4a0227229f4225d1356351b984b",
+    "tuoreimmat/sivu/15/index.html": "413333734e97fb87b0d1cb51c73b6be1de1e623019ecf5d529b1c541c4567b92",
+    "tuoreimmat/sivu/16/index.html": "d3edcb2f15085bccb7853e883c5d85e278a1fa7f6c83ae03b6c2694c4a6032bc",
+    "tuoreimmat/sivu/17/index.html": "e44cde5f91be2bae8d6bc7f3ab46bcb97283c435d288c641dd81830e72be5f17",
+    "tuoreimmat/sivu/18/index.html": "a332464c11d551a749bb9b4e95a7785b91acc00bb7749d14eba1c5dff8c17dbe",
+    "tuoreimmat/sivu/19/index.html": "1a0741671b6869f4e7acf4139941b9a1d41b1f3613fb2c30657d29fb1a6937cd",
+    "tuoreimmat/sivu/2/index.html": "0bb01172d136b6e5eb5d2ba07e9da22903cac08c532d2a0125e3381cc9e008a9",
+    "tuoreimmat/sivu/20/index.html": "6a5d359df7b6229097d14f488e2bd6b5ea7b99804a1d0719b9f47560804b015c",
+    "tuoreimmat/sivu/21/index.html": "d8294b3ba36973039927bf6446b5d08486eeee53eac3b7156f806b4953f215d1",
+    "tuoreimmat/sivu/22/index.html": "d80f53786fcb41a19aaf6ae5376f5ab5df0c0d4819b5752b5d6c69c0cc6c9aca",
+    "tuoreimmat/sivu/23/index.html": "e1e2a6a560ebbb92680224018e8a0196cf0c51fb568a498579012c882ee29b81",
+    "tuoreimmat/sivu/24/index.html": "44e0c8d381cb432d3777c8c6d2a05474f03fee2222480ca020c12fdd3574d131",
+    "tuoreimmat/sivu/25/index.html": "911cf688a213f9348fd8a0d8fe7740153de3222d0e46b534c30300fa87858e39",
+    "tuoreimmat/sivu/26/index.html": "d893e5de233292f3e2bf982b40734dd79538ce2f163c04e0de751cff56696335",
+    "tuoreimmat/sivu/27/index.html": "8feb0edb7f93634eb5a8a80015e289de0fa6bbef22fcb86ba9dc73d8ff5b5706",
+    "tuoreimmat/sivu/28/index.html": "51a9b2ea0e64803832250077b29efd5602080590b8b912699f26861740ee165c",
+    "tuoreimmat/sivu/29/index.html": "90794f3f06be39688c193bab2ee09ea5892b89f93c9a6a05ab74c60b16e796ac",
+    "tuoreimmat/sivu/3/index.html": "9293bcce526885b13e8173f3b3e04cc82856dc7af4ca3dec6f1f2efc52d61706",
+    "tuoreimmat/sivu/30/index.html": "6afca09f347c56cb283f22c0e0c14f9b9467829148da4d5ac005cf3dc2e6f2a8",
+    "tuoreimmat/sivu/31/index.html": "4013c069cd48d87ac6550a41cbaefa59850b28f159386c16d3242b5c0e4c0f5d",
+    "tuoreimmat/sivu/32/index.html": "a45b2695f1fa06606d520df4e37dae365edfcbd9a9900cc5df02881d7bdf58ce",
+    "tuoreimmat/sivu/33/index.html": "ed235c357186c027a02d366972f2977b9391bbdfba4acbc8b93823b7dfd732a8",
+    "tuoreimmat/sivu/34/index.html": "221c44542f6255d8fc1cee2ba3dfaf8c627799786dcdcc1f224dce3821936ff2",
+    "tuoreimmat/sivu/35/index.html": "78ee32f5ff98fe47d892f880dd28e23f592c0fc535ab7520a066d9b46b14dd3d",
+    "tuoreimmat/sivu/36/index.html": "c5c693a48efcde365c1f704004528ce8994e64dde9ce1c56f4ec7ed0503a54b8",
+    "tuoreimmat/sivu/37/index.html": "9f08932000a8e9df9b246e1a7bc10b6276e86ad155a18c352ac166c83bd37ced",
+    "tuoreimmat/sivu/38/index.html": "cc99e6690ceaccf69f2b981730d1dcc286b2835936c823b77c871e72fa0b9ecb",
+    "tuoreimmat/sivu/39/index.html": "c79661466ecaff8a8c80913bc9db96fd3ac808f4f8ef162c155d2fa5b7150077",
+    "tuoreimmat/sivu/4/index.html": "ea6804edc73336e27d0f18a1896ebfabf7d01f0eb5beb39b3e1aee34bece9349",
+    "tuoreimmat/sivu/40/index.html": "764a17ae317228058eba963dbcc0cb4ced8df31401ad5104ac2db0da94b2b448",
+    "tuoreimmat/sivu/41/index.html": "0f165e05a8daabbffb6bfba0cfb4ba4a481cce64dba2e6467697568f68695451",
+    "tuoreimmat/sivu/42/index.html": "2683329481a38007714d839d102aebea46faeb4a7f54b03e4d11014d6862ad6a",
+    "tuoreimmat/sivu/43/index.html": "bb4dd0bd298bd25184a29a7d6861fe97ed1df358f9d78578ad8e1692094b5822",
+    "tuoreimmat/sivu/44/index.html": "d94ea6df8edd4199005a82308f143b164d6cada8380d719e7cdae7fb62f4cd8a",
+    "tuoreimmat/sivu/45/index.html": "5aeaaecb4dc475b83a4e9d1df63d68f0bcade6881cd8eb08bc28e60eac5aa9a8",
+    "tuoreimmat/sivu/46/index.html": "681568ef0a05ed246608002d6f1f0153a2621af14547d6b020f1c21ebf7258c1",
+    "tuoreimmat/sivu/47/index.html": "6ef9f0adc5d9b1e0c7bfc6d50bb59661610828649c5d69e1838914a4bf25dbef",
+    "tuoreimmat/sivu/5/index.html": "604e395829980e3e4a271bd1e82149025be038c8499cc4cf1cf346a948918a62",
+    "tuoreimmat/sivu/6/index.html": "7c86d8ac75bc34375bbef78de2b5a5cce910e610c47d4c0195f9d8668d4e943c",
+    "tuoreimmat/sivu/7/index.html": "5bb007a846f048835d6c637964ab6d48c038f989a01484c904bebb1e63d97b0b",
+    "tuoreimmat/sivu/8/index.html": "9f41478d50da900e26d3c86ca57b64e7db1e6110fee8512807788f9e727a1dc6",
+    "tuoreimmat/sivu/9/index.html": "3d8b142e16e990b0a51bebedbe9a457d2a7e2dc8e0f029e346424fbd952dea75",
     "uutiset/17f3a9e55a5d4d88935f20a8572a23b2522e0894cb422211d2e7f4022b290d36/index.html": "f8bba59d140818710fd0b40e5ea2acd3f6d2506cbd877d3547afff9fc7ca7049",
     "uutiset/23759dbb8476ae59710577bdfd0d4cba3960e107147aed62bf13cbb38659c5c1/index.html": "4e8b636f577e02f15669e12445b1ab4b6ea95f13bc60ac86179b39f96ce0dc64",
     "uutiset/38c33234e1a7981b6f66bfd1545876e5e55061ef2fe11e6664dfa123c3800986/index.html": "1b3db1560585175d085bebc71afb133498c294c57a408510c54ed527f8695b68",
@@ -3027,6 +3289,7 @@
     "uutiset/temu-lupaa-lopettaa-harhaanjohtavat-myyntikeinot-eu-ssa-753582077709/index.html": "6d14aa51659cd8ceabf08b80e431263a14fb8ebf513cedf74fb66532af76c57e",
     "uutiset/teollisuuden-liikevaihto-kasvoi-syyskuussa-8-1-prosentilla-4a1c10e896dd/index.html": "9ffd6402ca589e31a56b7b32867a55a123fd9ea25ff8ef61fb00c315f980e7cf",
     "uutiset/teollisuuden-tuottajahinnat-nousivat-9-4-prosenttia-vuodessa-a0e49b212c62/index.html": "72684b3c39010369497a5d88857aacf513ef4063bd1fbcb9bcd7ed082f38c84e",
+    "uutiset/teollisuuden-tuottajahinnat-nousivat-9-7-prosentilla-bb6aa20269d3/index.html": "72e8c324983efcbea9d15a8c295d987e907dcb0fd792030a1a0a13337927570f",
     "uutiset/teollisuuden-tuottajahinnat-nousivat-9-8-vuodessa-bcc2ea4269c6/index.html": "bc81af5e8e30ca3b977a65bd16fd19b5d3296571ccff99812f8f5ffddc1884f2",
     "uutiset/teollisuuden-uudet-tilaukset-kasvoivat-24-5-prosentilla-1799d6fc1b40/index.html": "6782875caec351e329323e9186beb5a0d690f86f0cf90725480550cf22da04ee",
     "uutiset/teollisuustuotanto-kasvoi-syyskuussa-2-0-elokuusta-f2b1b20bc672/index.html": "78412d35db6aba45b617321c4cc250244459df299c9ca2d24b9c51a3f4605f13",
@@ -3298,203 +3561,169 @@
   "packet": {
     "fixture": false,
     "image": {
-      "alt": "AI-generoitu kuva: Lumisen maantien tummat renkaanjäljet kaartuvat havumetsän keskellä tiheän lumisateen hämärtäessä näkymää.",
-      "attempts": 1,
-      "caption": "AI-generoitu kuva. Ei valokuva tapahtumasta.",
+      "alt": "Kuvituskuva: Teollisuusalueen korkeat metalliset tornit, putkistot ja säiliöt erottuvat lämpimässä auringonvalossa.",
+      "caption": "Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.",
       "classifier_output": {
-        "category": "Kotimaa",
+        "category": "Talous",
         "concepts": [
           {
-            "depictable_scene": "Kaksikaistainen maantie kulkee havumetsän halki hämärässä talvivalossa. Ajoradan peittää märkä lumi ja sohjo, johon on painunut tummia renkaanjälkiä. Ilmassa sataa tiheästi lunta, ja tien kaukaisempi osa häipyy harmaaseen lumisateeseen.",
+            "depictable_scene": "Öljynjalostamon korkeat metalliset tislauskolonnit, putkistot ja pyöreät varastosäiliöt pilvisessä päivänvalossa laajana ulkokuvana.",
             "must_avoid": [
-              "people, faces, hands or other body parts",
-              "car crash or damaged vehicles",
-              "emergency vehicles",
-              "dry or bare summer road",
-              "sunny clear sky",
-              "readable text, road signs or logos"
+              "ihmiset, kasvot, kädet ja muut ruumiinosat",
+              "tulipalo, räjähdys tai onnettomuus",
+              "luettava teksti ja yhtiölogot"
             ],
             "must_show": [
-              "snow-covered two-lane road with wheel tracks",
-              "falling snow"
+              "tall metal distillation columns",
+              "industrial pipes"
             ],
             "rank": 1,
             "safe_to_generate": true,
             "search_queries": [
-              "Finland snowy road",
-              "slushy road wheel tracks",
-              "luminen maantie lumisade",
-              "snowfall on two-lane forest road"
+              "oil refinery distillation columns",
+              "öljynjalostamo Suomi",
+              "oil refinery pipes",
+              "petroleum refinery storage tanks"
             ],
-            "subject": "Huono ajokeli lumisella maantiellä"
+            "subject": "jalostetut maaöljytuotteet ja öljynjalostamo"
           },
           {
-            "depictable_scene": "Henkilöautoja ajaa peräkkäin lumisella maantiellä Pohjois-Suomessa ajovalot päällä. Lumisade ja autojen nostattama lumipöly heikentävät näkyvyyttä, ja kuljettajia voi erottua tuulilasien takaa.",
+            "depictable_scene": "Suurjännitelinjan teräksiset ristikkopylväät ja niiden väliin kaartuvat johdot havumetsän halki kulkevalla johtoaukealla harmaan taivaan alla.",
             "must_avoid": [
-              "car crash or injured people",
-              "emergency vehicles",
-              "recognizable close-up of a driver",
-              "city street without snow",
-              "left-hand traffic"
+              "ihmiset, kasvot, kädet ja muut ruumiinosat",
+              "salamointi, kipinät tai vaurioituneet johdot",
+              "luettava teksti ja yhtiölogot"
             ],
             "must_show": [
-              "cars with headlights on a snowy road",
-              "falling or blowing snow"
+              "steel lattice power pylons",
+              "overhead power lines"
             ],
             "rank": 2,
-            "safe_to_generate": false,
+            "safe_to_generate": true,
             "search_queries": [
-              "Lapland winter traffic",
-              "cars snowfall headlights",
-              "talviliikenne Lappi maantie",
-              "Finland highway snow cars"
+              "high voltage power lines",
+              "voimajohto Suomi",
+              "steel transmission towers forest",
+              "sähkölinja metsä"
             ],
-            "subject": "Hidas liikenne lumisateessa Pohjois-Suomen maantiellä"
+            "subject": "sähkö ja voimajohdot"
           },
           {
-            "depictable_scene": "Matalalta tien tasolta kuvattu lähinäkymä märästä asfaltista, jota peittää harmaanvalkoinen sohjo. Renkaanjäljet ovat uurtaneet sohjoon syviä, vettä kiiltäviä uria, ja suuria märkiä lumihiutaleita putoaa tien pintaan. Taustalla näkyy epätarkkana luminen tienpiennar.",
+            "depictable_scene": "Suuria kiiltäviä teräskeloja riveissä teollisuushallin betonilattialla, kelojen kierteiset päädyt ja metallipinta näkyvissä lähietäisyydeltä.",
             "must_avoid": [
-              "people, faces, hands, feet or other body parts",
-              "car crash or damaged vehicles",
-              "dry asphalt",
-              "readable text or logos"
+              "ihmiset, kasvot, kädet ja muut ruumiinosat",
+              "luettava teksti, etiketit ja yhtiölogot"
             ],
             "must_show": [
-              "wet slush on asphalt",
-              "tire tracks in slush"
+              "large rolled steel coils"
             ],
             "rank": 3,
             "safe_to_generate": true,
             "search_queries": [
-              "slush on asphalt",
-              "tire tracks slush",
-              "sohjoinen tie räntäsade",
-              "wet snow road surface closeup"
+              "steel coils warehouse",
+              "teräskelat varasto",
+              "rolled steel coils",
+              "steel coil industrial hall"
             ],
-            "subject": "Lumi- tai räntäsade ja sohjoinen tien pinta"
+            "subject": "perusmetallit ja teräskelat"
           }
         ],
         "version": "article-first-v1"
       },
-      "credit": "AI-kuvitus",
-      "depicted": "A snow-covered road curves through a dense conifer forest. Dark wheel tracks cross the slushy surface, while falling snow obscures the distant road. No people, vehicles, signs or text are visible.",
-      "generated": true,
-      "license": "AI-generated image",
-      "license_url": "https://uutistenlukija.fi/ai-kuvat/",
-      "local_path": "media/b3f5b067992a8aada6be302a0fe97a8c0cd146acc86df93a6452d27b0be4d506.jpg",
-      "model": "codex-oauth:gpt-image-2",
+      "credit": "Photo by Red Shuheart on Unsplash",
+      "depicted": null,
+      "generated": false,
+      "hotlink": true,
+      "license": "Unsplash License",
+      "license_url": "https://unsplash.com/license",
       "pixel_review": {
-        "alt_fi": "Lumisen maantien tummat renkaanjäljet kaartuvat havumetsän keskellä tiheän lumisateen hämärtäessä näkymää.",
+        "alt_fi": "Teollisuusalueen korkeat metalliset tornit, putkistot ja säiliöt erottuvat lämpimässä auringonvalossa.",
         "approved": true,
-        "article_text_sha256": "5193ddb25007515e7fe19dbd63a17a7a763a422fa52bb096b17bb32516e1ce07",
-        "concept_sha256": "4ee2b15c1f7b977cca55a235b39d6dede8e7713040364546a8f7d4c15ce37fe1",
-        "description": "A snow-covered road curves through a dense conifer forest. Dark wheel tracks cross the slushy surface, while falling snow obscures the distant road. No people, vehicles, signs or text are visible.",
+        "article_text_sha256": "15bb05bbc50133aa7669850d757b7826eeaccb3a84ee45dfc70b15ee3f50c0c0",
+        "concept_sha256": "cbc75aeb5c7d510865935356a3a8d29b904787c86b18be8bce5c972062cd74e5",
+        "description": "An industrial complex with tall metal processing columns, extensive pipes, cylindrical tanks and a crane in warm low sunlight. No people are visible.",
         "fit_score": 9,
-        "image_sha256": "b3f5b067992a8aada6be302a0fe97a8c0cd146acc86df93a6452d27b0be4d506",
+        "image_sha256": "45b3de83c85ebce99ffd38c3e8c175a3f06363f14961d78684b113cea7cad56d",
         "model": "codex-oauth:gpt-6.1-sol",
         "must_show_visible": [
           true,
           true
         ],
         "no_people": true,
-        "reason": "The scene directly illustrates the article’s concrete subject of poor driving conditions caused by snowfall. It closely matches the selected snowy forest road concept, including wheel tracks and reduced visibility, without claiming to document a particular location or forecast period.",
-        "reviewed_at": "2026-12-22T10:12:49.322206+00:00",
-        "text_audit": {
-          "examples": [],
-          "readable_text_present": false
-        }
+        "reason": "The visible refinery structures and pipework concretely illustrate refined petroleum products, which the article identifies as a contributor to producer price increases. Both required elements are clearly visible. The warm sunlight differs from the concept's cloudy daylight, and small tank markings are visible.",
+        "reviewed_at": "2026-12-22T10:53:05.862198+00:00"
       },
       "pixels": {
         "height": 1024,
         "mode": "RGB",
-        "variance": 4659.9,
+        "variance": 7991.4,
         "width": 1536
       },
-      "prompt_sha256": "34478be372dde0fdfe738db969214aa876df0b429b3bcb3c8a2526054d85f13f",
-      "prompt_version": "imagery-v4-article-first-exact-concept",
       "relevance_check": {
         "accepted": true,
-        "evidence": "Kaksikaistainen maantie kulkee havumetsän halki hämärässä talvivalossa. Ajoradan peittää märkä lumi ja sohjo, johon on painunut tummia renkaanjälkiä. Ilmassa sataa tiheästi lunta, ja tien kaukaisempi osa häipyy harmaaseen lumisateeseen.",
+        "evidence": "An industrial complex with tall metal processing columns, extensive pipes, cylindrical tanks and a crane in warm low sunlight. No people are visible.",
         "matched": [
-          "snow-covered two-lane road with wheel tracks",
-          "falling snow"
+          "columns",
+          "industrial",
+          "metal",
+          "pipes",
+          "tall"
         ],
-        "method": "generation",
-        "reason": "generated from the accepted scene"
+        "method": "vision",
+        "reason": "Exact-pixel full-article score meets the 8/10 threshold"
       },
-      "review_note": "Tekoälyn tuottama kuva vastaa valittua konkreettista aihetta. Artikkeli kertoo selvästi, ettei kuva ole valokuva tapahtumasta. Kuva ei esitä tunnistettavaa todellista henkilöä.",
       "selection_evidence": {
-        "article_text_sha256": "5193ddb25007515e7fe19dbd63a17a7a763a422fa52bb096b17bb32516e1ce07",
-        "decision_sha256": "e6b9d40d2a743d2cb0ddc9ed9b19ad2ff2a069b6e86647e4f7ba16c6f095969d",
+        "article_text_sha256": "15bb05bbc50133aa7669850d757b7826eeaccb3a84ee45dfc70b15ee3f50c0c0",
+        "decision_sha256": "5fe51b86fdc3ead372bb2587327e6149b337155ee9d0ca36df3ec819385efee9",
         "minimum_real_fit": 8,
         "searches": [
           {
             "candidates": [],
             "concept_rank": 1,
             "outcome": "no_qualifying_candidate",
+            "provider": "archive-image",
+            "queries": [
+              "already deployed rights-pinned image"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 1,
+            "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "Finland snowy road",
-              "slushy road wheel tracks",
-              "luminen maantie lumisade"
+              "oil refinery distillation columns",
+              "öljynjalostamo Suomi",
+              "oil refinery pipes"
             ]
           },
           {
             "candidates": [
               {
-                "approved": false,
-                "fit_score": 4,
-                "image_sha256": "15625abc9c8aa874a21fa81ef829ec3232be279eaf545b8abd7118acbb89f04c",
+                "approved": true,
+                "fit_score": 9,
+                "image_sha256": "45b3de83c85ebce99ffd38c3e8c175a3f06363f14961d78684b113cea7cad56d",
                 "license": "Unsplash License",
-                "reason": "The snow provides only a broad winter-weather connection to the article. The image shows a field rather than a two-lane road, and no falling snow is visible, so neither required element of the selected driving-weather scene is present. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/curved-tracks-in-a-snow-covered-field-at-sunset-LF_NLQgp5PQ?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 7,
-                "image_sha256": "ee8830525f2ec0fe173a0c1e5034c1168b2e166a393fda1bcdcc421e101689ec",
-                "license": "Unsplash License",
-                "reason": "The snowy road and tire tracks illustrate winter driving conditions discussed in the article, but falling snow and a clearly two-lane road required by the selected concept are not visible. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/snow-covered-field-during-daytime-TqP9zN4-3Sw?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 6,
-                "image_sha256": "fcfed0174015ffc704b7b913347af5740c1355f59442cbf813c04d97e10e840e",
-                "license": "Unsplash License",
-                "reason": "The tire tracks in snow relate to winter driving, but the close view does not establish a two-lane road or show falling snow. It only partially illustrates the article's possible poor driving conditions and does not depict the selected scene. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/a-couple-of-tracks-in-the-snow-that-are-in-the-snow-PRW7jaCnUAE?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The visible refinery structures and pipework concretely illustrate refined petroleum products, which the article identifies as a contributor to producer price increases. Both required elements are clearly visible. The warm sunlight differs from the concept's cloudy daylight, and small tank markings are visible.",
+                "source_url": "https://unsplash.com/photos/industrial-refinery-towers-and-crane-eXblvZg_ulc?utm_source=uutistenlukija&utm_medium=referral"
               }
             ],
             "concept_rank": 1,
-            "outcome": "no_qualifying_candidate",
+            "outcome": "accepted",
             "provider": "unsplash",
             "queries": [
-              "Finland snowy road",
-              "slushy road wheel tracks",
-              "luminen maantie lumisade"
+              "oil refinery distillation columns",
+              "öljynjalostamo Suomi",
+              "oil refinery pipes"
             ]
           },
           {
             "candidates": [],
-            "concept_rank": 1,
+            "concept_rank": 2,
             "outcome": "no_qualifying_candidate",
-            "provider": "wikimedia",
+            "provider": "archive-image",
             "queries": [
-              "Finland snowy road",
-              "slushy road wheel tracks",
-              "luminen maantie lumisade"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 1,
-            "outcome": "no_qualifying_candidate",
-            "provider": "google",
-            "queries": [
-              "Finland snowy road",
-              "slushy road wheel tracks",
-              "luminen maantie lumisade"
+              "already deployed rights-pinned image"
             ]
           },
           {
@@ -3503,374 +3732,300 @@
             "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "Lapland winter traffic",
-              "cars snowfall headlights",
-              "talviliikenne Lappi maantie"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
-            "provider": "unsplash",
-            "queries": [
-              "Lapland winter traffic",
-              "cars snowfall headlights",
-              "talviliikenne Lappi maantie"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
-            "provider": "wikimedia",
-            "queries": [
-              "Lapland winter traffic",
-              "cars snowfall headlights",
-              "talviliikenne Lappi maantie"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
-            "provider": "google",
-            "queries": [
-              "Lapland winter traffic",
-              "cars snowfall headlights",
-              "talviliikenne Lappi maantie"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 3,
-            "outcome": "no_qualifying_candidate",
-            "provider": "pexels",
-            "queries": [
-              "slush on asphalt",
-              "tire tracks slush",
-              "sohjoinen tie räntäsade"
+              "high voltage power lines",
+              "voimajohto Suomi",
+              "steel transmission towers forest"
             ]
           },
           {
             "candidates": [
               {
-                "approved": false,
-                "fit_score": 5,
-                "image_sha256": "cb5fd9298787d14208edd5c6f2f23975db8e5d345a8833967d23a22b0dd0a5e8",
+                "approved": true,
+                "fit_score": 8,
+                "image_sha256": "c386da767a0f48c2aded7450e6531e5c272a2f31de8d8b1baa57172d412790a2",
                 "license": "Unsplash License",
-                "reason": "The wet road relates broadly to driving conditions, but it does not visibly show the snow or slush central to the selected concept. Neither required element is clearly present. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/wet-street-with-tire-tracks-and-reflections-at-night-pAEFinobdOE?utm_source=uutistenlukija&utm_medium=referral"
-              },
+                "reason": "The visible pylons and overhead lines concretely illustrate electricity, which the article identifies as contributing to rising producer prices. Both required elements are clearly present, although the sunset and low tree line differ from the intended grey sky and forest corridor.",
+                "source_url": "https://unsplash.com/photos/a-couple-of-power-lines-sitting-next-to-each-other-FXw3zkbqd0w?utm_source=uutistenlukija&utm_medium=referral"
+              }
+            ],
+            "concept_rank": 2,
+            "outcome": "accepted",
+            "provider": "unsplash",
+            "queries": [
+              "high voltage power lines",
+              "voimajohto Suomi",
+              "steel transmission towers forest"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 3,
+            "outcome": "no_qualifying_candidate",
+            "provider": "archive-image",
+            "queries": [
+              "already deployed rights-pinned image"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 3,
+            "outcome": "no_qualifying_candidate",
+            "provider": "pexels",
+            "queries": [
+              "steel coils warehouse",
+              "teräskelat varasto",
+              "rolled steel coils"
+            ]
+          },
+          {
+            "candidates": [
               {
-                "approved": false,
-                "fit_score": 6,
-                "image_sha256": "10cbedd3696556dcec944cb6ad6f9ba37956c5544e0aae9ab838210c4f777d33",
+                "approved": true,
+                "fit_score": 9,
+                "image_sha256": "eca30e6f643ea9f8c8b1b452e66f0521b569ca63ccc10dde5419d17d3dba9b39",
                 "license": "Unsplash License",
-                "reason": "The road surface relates to winter driving conditions, but clearly wet slush and tire tracks in slush are absent. The granular coating appears frosty or snowy, without visible water or wet slush, so the selected scene is not established. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/a-white-line-on-a-textured-surface-with-tire-tracks-7j0VfcSSSNQ?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 3,
-                "image_sha256": "f117350b7fb9b58a99fe67c5388fc5187fdd50bcf28088f415cc5561f045dc39",
-                "license": "Unsplash License",
-                "reason": "The visible surface is sand, not wet slush on asphalt. The tire tracks therefore do not depict the selected scene or concretely illustrate the article's snow- and sleet-related driving conditions. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/tire-tracks-imprinted-in-the-sand-on-a-beach-uSukM_bUj-c?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 4,
-                "image_sha256": "1ebbfbfc7aec7bee894f72e190a78c702b62bd1985b8048b6ccc5f738e9ac478",
-                "license": "Unsplash License",
-                "reason": "The visible surface is sand, with no wet slush, asphalt, or snow visible. Tire marks alone provide only a broad traffic connection and do not illustrate the article's snowy or sleety driving conditions or the selected scene. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/a-close-up-of-a-tire-tread-in-the-sand-fPCG6gA2yPs?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The visible large steel coils match the selected concept and concretely illustrate the base metals explicitly mentioned as contributing to the monthly increase in producer prices. The photograph does not establish price changes itself, but has no visible defects that undermine its relevance.",
+                "source_url": "https://unsplash.com/photos/rolls-of-steel-are-lined-up-in-a-warehouse--kWkoUkFyp0?utm_source=uutistenlukija&utm_medium=referral"
               }
             ],
             "concept_rank": 3,
-            "outcome": "no_qualifying_candidate",
+            "outcome": "accepted",
             "provider": "unsplash",
             "queries": [
-              "slush on asphalt",
-              "tire tracks slush",
-              "sohjoinen tie räntäsade"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 3,
-            "outcome": "no_qualifying_candidate",
-            "provider": "wikimedia",
-            "queries": [
-              "slush on asphalt",
-              "tire tracks slush",
-              "sohjoinen tie räntäsade"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 3,
-            "outcome": "no_qualifying_candidate",
-            "provider": "google",
-            "queries": [
-              "slush on asphalt",
-              "tire tracks slush",
-              "sohjoinen tie räntäsade"
+              "steel coils warehouse",
+              "teräskelat varasto",
+              "rolled steel coils"
             ]
           }
         ],
         "selected": {
           "concept_rank": 1,
           "fit_score": 9,
-          "image_sha256": "b3f5b067992a8aada6be302a0fe97a8c0cd146acc86df93a6452d27b0be4d506",
-          "kind": "generated"
+          "image_sha256": "45b3de83c85ebce99ffd38c3e8c175a3f06363f14961d78684b113cea7cad56d",
+          "kind": "real"
         },
         "version": "article-first-v1"
       },
-      "sha256": "b3f5b067992a8aada6be302a0fe97a8c0cd146acc86df93a6452d27b0be4d506",
-      "source_url": "https://uutistenlukija.fi/ai-kuvat/",
-      "subject": "Huono ajokeli lumisella maantiellä",
-      "url": "https://uutistenlukija.fi/media/b3f5b067992a8aada6be302a0fe97a8c0cd146acc86df93a6452d27b0be4d506.jpg"
+      "source_url": "https://unsplash.com/photos/industrial-refinery-towers-and-crane-eXblvZg_ulc?utm_source=uutistenlukija&utm_medium=referral",
+      "stock_provenance": {
+        "download_tracking": {
+          "successful": true,
+          "url": "https://api.unsplash.com/photos/eXblvZg_ulc/download?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxMHx8b2lsJTIwcmVmaW5lcnklMjBkaXN0aWxsYXRpb24lMjBjb2x1bW5zfGVufDB8MHx8fDE3OTc5MzY3NzZ8MA"
+        },
+        "image_url": "https://images.unsplash.com/photo-1786532852258-8305f40f9925?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxMHx8b2lsJTIwcmVmaW5lcnklMjBkaXN0aWxsYXRpb24lMjBjb2x1bW5zfGVufDB8MHx8fDE3OTc5MzY3NzZ8MA&w=1536&q=80&fm=jpg&fit=crop",
+        "photo_id": "eXblvZg_ulc",
+        "photo_url": "https://unsplash.com/photos/industrial-refinery-towers-and-crane-eXblvZg_ulc?utm_source=uutistenlukija&utm_medium=referral",
+        "photographer": "Red Shuheart",
+        "photographer_url": "https://unsplash.com/@mirrors_are_more_fun?utm_source=uutistenlukija&utm_medium=referral",
+        "provider": "unsplash",
+        "query": "oil refinery distillation columns",
+        "retrieved_at": "2026-12-22T10:52:56Z"
+      },
+      "stock_provenance_sha256": "e969ab3ad6aba54f734dff26f5fac2df061e7043f478fafc72647268e9904253",
+      "url": "https://images.unsplash.com/photo-1786532852258-8305f40f9925?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxMHx8b2lsJTIwcmVmaW5lcnklMjBkaXN0aWxsYXRpb24lMjBjb2x1bW5zfGVufDB8MHx8fDE3OTc5MzY3NzZ8MA&w=1536&q=80&fm=jpg&fit=crop"
     },
     "publication_basis": {
       "policy": "official-text-v1",
       "policy_sha256": "d01ef84b79a4da8fa0dfa006a670e7fcb06acd84f4a5adaa43a0536b0f4742c8",
-      "provider": "fmi-warnings",
+      "provider": "stat",
       "related_sources": 0,
-      "source_endpoint": "https://alerts.fmi.fi/cap/feed/atom_fi-FI.xml",
-      "source_fields_sha256": "6c3f041ae513c1fc429fac13973dc4096eb0c07cbc0cc1ba321db83c44d62c9a",
-      "source_sha256": "aab3d3515037f558de87e25eb9e3a418469e629274969544bab408402f9654d0",
-      "story_key": "fmi-warning:2026-12-25:trafficWeather:Moderate"
+      "source_fields_sha256": "728b511d08846eccdedad0059a80c3af472f856924b1aaa4babd21afa9d11377",
+      "source_sha256": "b85a426d1111a095af045b1054ad98bf77de3af8d2dcf6ef817c9bc31abd3074"
     },
     "sources": [
       {
         "id": "A",
-        "published_at": "2026-12-22T09:46:37+00:00",
-        "publisher": "Ilmatieteen laitos",
+        "published_at": "2026-12-22T06:00:00.000Z",
+        "publisher": "Tilastokeskus",
         "reuse": {
           "changes": "Itsenäinen suomenkielinen uutisteksti; lähteen tietoja on tiivistetty.",
-          "license": "Creative Commons Nimeä 4.0 Kansainvälinen (CC BY 4.0)",
+          "license": "Creative Commons Nimeä 4.0 Kansainvälinen (CC BY 4.0): kopiointi, muokkaus ja edelleenjako sallittu, myös kaupallisiin tarkoituksiin; koskee tekstejä, taulukoita ja tilastokuvioita; lähde merkittävä (Lähde: Tilastokeskus)",
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
-          "notice": "Lähde: Ilmatieteen laitos, CC BY 4.0",
-          "url": "https://www.ilmatieteenlaitos.fi/avoin-data-lisenssi"
+          "url": "https://stat.fi/fi/tietoa-meista/tutustu-tilastokeskukseen/lainsaadanto/kayttoehdot"
         },
-        "text": "Ilmatieteen laitoksen CAP-varoituspäivitys julkaistiin 22.12.2026 klo 11.46 (Suomen aika).\nVaroitustyyppi: Liikennesää. Vakavuus: Moderate. Väri: yellow. Alueet: Pohjois-Pohjanmaa, Pohjois-Karjala, Kainuu, Lappi ja Pohjois-Savo.\nKeltainen liikennesää: Maan pohjois- ja paikoin keskiosa, pe 14.00 - la 15.00 Alueet: Pohjois-Pohjanmaa, Pohjois-Karjala, Kainuu, Lappi ja Pohjois-Savo. Voimassa 25.12.2026 klo 14.00 (Suomen aika)–26.12.2026 klo 15.00 (Suomen aika). Kuvaus: Liikennesää: Huonon ajokelin todennäköisyys on 30 % perjantaipäivästä lauantaipäivään lumi- tai räntäsateen vuoksi. Varoituksessa ilmoitettu tyypillinen vaikutus: Liikenteen sujuvuus heikentyy ja keskinopeus laskee. Onnettomuusriski on kohonnut. Varmuus: Possible.",
-        "title": "Liikennesää perjantaina: Pohjois-Pohjanmaa ja Pohjois-Karjala sekä 3 muuta aluetta",
-        "url": "https://www.ilmatieteenlaitos.fi/varoitukset"
+        "text": "Tilastokeskuksen mukaan teollisuuden tuottajahinnat nousivat keskimäärin 9,7 % vuoden 2025 marraskuusta vuoden 2026 marraskuuhun. Kotimaahan myytyjen teollisuustuotteiden tuottajahinnat nousivat 10,0 %, kun taas vientituotteiden tuottajahinnat nousivat 9,4 %.\nSisältöä ladataan\nKeskeisiä poimintoja\nTeollisuuden tuottajahinnat nousivat keskimäärin 9,7 % vuoden 2025 marraskuusta vuoden 2026 marraskuuhun.\nTuottajahintojen nousuun vaikuttivat erityisesti jalostetut maaöljytuotteet sekä sähkö, jotka kallistuivat edellisen vuoden marraskuusta.\nTuottajahintojen nousua hillitsivät etenkin massa sekä maitotaloustuotteet, jotka halpenivat vuoden takaisesta.\nVientihintaindeksi nousi 9,6 % ja tuontihintaindeksi nousi 10,6 % vuodessa.\nKotimarkkinoiden perushintaindeksi nousi 8,4 % ja verollinen kotimarkkinoiden perushintaindeksi nousi 7,3 % vuoden takaisesta.\nKeskeiset tuoteryhmät indeksimuutosten taustalla\nTeollisuuden tuottajahintaindeksi nousi 9,7 % vuoden takaisesta. Tuottajahintojen nousuun vaikuttivat erityisesti jalostetut maaöljytuotteet sekä sähkö, jotka kallistuivat edellisen vuoden marraskuusta. Tuottajahintojen nousua hillitsivät etenkin massa sekä maitotaloustuotteet, jotka halpenivat vuoden takaisesta.\nVientihintaindeksi nousi 9,6 % vuoden takaisesta. Vientihintaindeksin nousuun vaikuttivat erityisesti jalostetut maaöljytuotteet sekä viestintälaitteet, jotka kallistuivat edellisen vuoden marraskuusta. Vientihintojen nousua hillitsivät etenkin elintarvikkeet sekä massa, joiden hinta oli matalampi kuin vuotta aiemmin.\nTuontihintaindeksi nousi 10,6 % vuoden takaisesta. Tuontihintaindeksin nousuun vaikuttivat erityisesti raakaöljy sekä kemikaalit ja kemialliset tuotteet, jotka kallistuivat vuoden takaisesta. Tuontihintojen nousua hillitsivät etenkin jäte ja jätteenkeruupalvelut sekä elintarvikkeet, jotka halpenivat vuoden 2025 marraskuuhun verrattuna.\nKotimarkkinoiden perushintaindeksi nousi 8,4 % ja verollinen kotimarkkinoiden perushintaindeksi nousi 7,3 % vuoden takaisesta.\nLokakuusta marraskuuhun teollisuuden tuottajahinnat nousivat 0,6 %. Tuottajahintoja nostivat erityisesti sähkö sekä perusmetallit, jotka kallistuivat edelliseen kuukauteen verrattuna. Tuottajahintojen nousua hillitsivät etenkin jalostetut maaöljytuotteet sekä jäte ja jätteenkeruupalvelut, jotka halpenivat edelliseen kuukauteen verrattuna.",
+        "title": "Teollisuuden tuottajahinnat nousivat vuoden 2026 marraskuussa 9,7 % vuoden takaisesta",
+        "url": "https://stat.fi/fi/julkaisu/cmfgjovcy8aun07vxq3d46kpa"
       }
     ],
-    "story_key": "fmi-warning:2026-12-25:trafficWeather:Moderate",
+    "story_key": "url:https://stat.fi/fi/julkaisu/cmfgjovcy8aun07vxq3d46kpa",
     "supporting_documents": [
       {
         "id": "RIGHTS",
-        "purpose": "structured-data reuse permission; not news or image evidence",
-        "retrieved_at": "2026-12-22T10:09:36.429875+00:00",
-        "sha256": "a83b39e7c8665a4b42f2056fa3bb370abe4cc1347e00ee07d756b09cc9c81b0d",
-        "text": "Ilmatieteen laitoksen avoimen datan palvelussa sovelletaan Creative Commons Nimeä 4.0 Kansainvälinen -lisenssiä (CC BY 4.0).",
-        "url": "https://www.ilmatieteenlaitos.fi/avoin-data-lisenssi"
+        "purpose": "text reuse permission; not news or image evidence",
+        "retrieved_at": "2026-12-22T10:49:21.691374+00:00",
+        "sha256": "7c3b92dd0939a9382ef6abdb4ad22ccdd00ce4bd0d1fe1b75b96f71f4c449646",
+        "text": "Käyttöehdot\nMiten voit käyttää Tilastokeskuksen tietoja?\nPääperiaate: Voit käyttää Tilastokeskuksen tilastotietoja ja tekstejä, kunhan mainitset lähteeksi Tilastokeskuksen.\nTilastokeskuksen avoimen datan aineistoja ja verkkopalvelun julkisia sisältöjä koskee Creative Commons Nimeä 4.0 Kansainvälinen -käyttölupa. Luvan mukaisesti saat kopioida, muokata ja jakaa näitä aineistojamme edelleen joko alkuperäisessä tai muokatussa muodossa. Saat myös yhdistää aineistoja muihin aineistoihin ja käyttää aineistoja myös kaupallisiin tarkoituksiin. Tämä lupa koskee esimerkiksi tekstejä, taulukoita ja tilastokuvioita.\nKun käytät näitä aineistoja tai jaat niitä eteenpäin, merkitse lähteeksi vähintään Tilastokeskus (Lähde: Tilastokeskus).\nLisätietoa CC BY Nimeä 4.0 Kansainvälinen -käyttöluvasta (creativecommons.org)\nMitä lupa ei koske?\nLupa ei koske\nTilastokeskuksen sivuilla julkaistavia muiden organisaatioiden tuottamia tietoja. Ne ovat kunkin tiedontuottajan omien käyttöehtojen alaisia.\nvalokuvien ja kuvituskuvien käyttöä. Niiden tekijänoikeudet ovat joko kuvien tekijöillä tai Tilastokeskuksella. Tällaisen materiaalin käytöstä on aina sovittava erikseen.\ntoimeksiantoina ja maksullisina palveluina tuotettavia tietoja. Niiden käyttöehdot ovat sopimuskohtaisia.\nAineistojen oikeudet\nTilastokeskus on aineistojen tuottaja ja tekijänoikeuden haltija, ellei tuotteen, tiedon tai palvelun yhteydessä erikseen toisin ilmoiteta.\nMiten voit viitata aineistoon?\nLähdeviittauksen laajuus riippuu käyttöyhteydestä. Mainitse kuitenkin aina vähintään Tilastokeskus.\nKunkin tilaston sivulla on yksityiskohtainen kopioitava viittausohje kyseiseen tilastoon.\nKatso viittausohje-esimerkki väestörakennetilaston sivulta.\nEsimerkkejä viittaustavoista\nLähde: Tilastokeskus\nLähde: Tilastokeskus, väestörakenne\nSuomen virallinen tilasto (SVT): Kotimaan vesiliikenne [verkkojulkaisu]. Viiteajankohta: 2022, syyskuu. ISSN=2670-1952. Helsinki: Tilastokeskus [Viitattu: 21.5.2025]. Saantitapa: https://www.stat.fi/julkaisu/cktyfj0i028h80b50qy1up5dz\nSuomen virallinen tilasto (SVT): Väestörakenne [verkkojulkaisu]. ISSN = 1797-5379. Taulukko: 11rc -- Väestö iän (5-v.) ja sukupuolen mukaan, 1865-2024. Helsinki: Tilastokeskus [Viitattu 21.5.2025]. Saantitapa: https://pxdata.stat.fi/PxWeb/pxweb/fi/StatFin/StatFin__vaerak/statfin_vaerak_pxt_11rc.px/\nPostinumeroaluerajat, Tilastokeskus. Aineisto on ladattu Tilastokeskuksen rajapintapalvelusta 13.10.2024 lisenssillä CC BY 4.0.\nhttps://creativecommons.org/licenses/by/4.0/deed.fi",
+        "url": "https://stat.fi/fi/tietoa-meista/tutustu-tilastokeskukseen/lainsaadanto/kayttoehdot"
       }
     ]
   },
   "draft": {
-    "category": "Kotimaa",
+    "category": "Talous",
     "image": {
-      "alt": "AI-generoitu kuva: Lumisen maantien tummat renkaanjäljet kaartuvat havumetsän keskellä tiheän lumisateen hämärtäessä näkymää.",
-      "attempts": 1,
-      "caption": "AI-generoitu kuva. Ei valokuva tapahtumasta.",
+      "alt": "Kuvituskuva: Teollisuusalueen korkeat metalliset tornit, putkistot ja säiliöt erottuvat lämpimässä auringonvalossa.",
+      "caption": "Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.",
       "classifier_output": {
-        "category": "Kotimaa",
+        "category": "Talous",
         "concepts": [
           {
-            "depictable_scene": "Kaksikaistainen maantie kulkee havumetsän halki hämärässä talvivalossa. Ajoradan peittää märkä lumi ja sohjo, johon on painunut tummia renkaanjälkiä. Ilmassa sataa tiheästi lunta, ja tien kaukaisempi osa häipyy harmaaseen lumisateeseen.",
+            "depictable_scene": "Öljynjalostamon korkeat metalliset tislauskolonnit, putkistot ja pyöreät varastosäiliöt pilvisessä päivänvalossa laajana ulkokuvana.",
             "must_avoid": [
-              "people, faces, hands or other body parts",
-              "car crash or damaged vehicles",
-              "emergency vehicles",
-              "dry or bare summer road",
-              "sunny clear sky",
-              "readable text, road signs or logos"
+              "ihmiset, kasvot, kädet ja muut ruumiinosat",
+              "tulipalo, räjähdys tai onnettomuus",
+              "luettava teksti ja yhtiölogot"
             ],
             "must_show": [
-              "snow-covered two-lane road with wheel tracks",
-              "falling snow"
+              "tall metal distillation columns",
+              "industrial pipes"
             ],
             "rank": 1,
             "safe_to_generate": true,
             "search_queries": [
-              "Finland snowy road",
-              "slushy road wheel tracks",
-              "luminen maantie lumisade",
-              "snowfall on two-lane forest road"
+              "oil refinery distillation columns",
+              "öljynjalostamo Suomi",
+              "oil refinery pipes",
+              "petroleum refinery storage tanks"
             ],
-            "subject": "Huono ajokeli lumisella maantiellä"
+            "subject": "jalostetut maaöljytuotteet ja öljynjalostamo"
           },
           {
-            "depictable_scene": "Henkilöautoja ajaa peräkkäin lumisella maantiellä Pohjois-Suomessa ajovalot päällä. Lumisade ja autojen nostattama lumipöly heikentävät näkyvyyttä, ja kuljettajia voi erottua tuulilasien takaa.",
+            "depictable_scene": "Suurjännitelinjan teräksiset ristikkopylväät ja niiden väliin kaartuvat johdot havumetsän halki kulkevalla johtoaukealla harmaan taivaan alla.",
             "must_avoid": [
-              "car crash or injured people",
-              "emergency vehicles",
-              "recognizable close-up of a driver",
-              "city street without snow",
-              "left-hand traffic"
+              "ihmiset, kasvot, kädet ja muut ruumiinosat",
+              "salamointi, kipinät tai vaurioituneet johdot",
+              "luettava teksti ja yhtiölogot"
             ],
             "must_show": [
-              "cars with headlights on a snowy road",
-              "falling or blowing snow"
+              "steel lattice power pylons",
+              "overhead power lines"
             ],
             "rank": 2,
-            "safe_to_generate": false,
+            "safe_to_generate": true,
             "search_queries": [
-              "Lapland winter traffic",
-              "cars snowfall headlights",
-              "talviliikenne Lappi maantie",
-              "Finland highway snow cars"
+              "high voltage power lines",
+              "voimajohto Suomi",
+              "steel transmission towers forest",
+              "sähkölinja metsä"
             ],
-            "subject": "Hidas liikenne lumisateessa Pohjois-Suomen maantiellä"
+            "subject": "sähkö ja voimajohdot"
           },
           {
-            "depictable_scene": "Matalalta tien tasolta kuvattu lähinäkymä märästä asfaltista, jota peittää harmaanvalkoinen sohjo. Renkaanjäljet ovat uurtaneet sohjoon syviä, vettä kiiltäviä uria, ja suuria märkiä lumihiutaleita putoaa tien pintaan. Taustalla näkyy epätarkkana luminen tienpiennar.",
+            "depictable_scene": "Suuria kiiltäviä teräskeloja riveissä teollisuushallin betonilattialla, kelojen kierteiset päädyt ja metallipinta näkyvissä lähietäisyydeltä.",
             "must_avoid": [
-              "people, faces, hands, feet or other body parts",
-              "car crash or damaged vehicles",
-              "dry asphalt",
-              "readable text or logos"
+              "ihmiset, kasvot, kädet ja muut ruumiinosat",
+              "luettava teksti, etiketit ja yhtiölogot"
             ],
             "must_show": [
-              "wet slush on asphalt",
-              "tire tracks in slush"
+              "large rolled steel coils"
             ],
             "rank": 3,
             "safe_to_generate": true,
             "search_queries": [
-              "slush on asphalt",
-              "tire tracks slush",
-              "sohjoinen tie räntäsade",
-              "wet snow road surface closeup"
+              "steel coils warehouse",
+              "teräskelat varasto",
+              "rolled steel coils",
+              "steel coil industrial hall"
             ],
-            "subject": "Lumi- tai räntäsade ja sohjoinen tien pinta"
+            "subject": "perusmetallit ja teräskelat"
           }
         ],
         "version": "article-first-v1"
       },
-      "credit": "AI-kuvitus",
-      "depicted": "A snow-covered road curves through a dense conifer forest. Dark wheel tracks cross the slushy surface, while falling snow obscures the distant road. No people, vehicles, signs or text are visible.",
-      "generated": true,
-      "license": "AI-generated image",
-      "license_url": "https://uutistenlukija.fi/ai-kuvat/",
-      "local_path": "media/b3f5b067992a8aada6be302a0fe97a8c0cd146acc86df93a6452d27b0be4d506.jpg",
-      "model": "codex-oauth:gpt-image-2",
+      "credit": "Photo by Red Shuheart on Unsplash",
+      "depicted": null,
+      "generated": false,
+      "hotlink": true,
+      "license": "Unsplash License",
+      "license_url": "https://unsplash.com/license",
       "pixel_review": {
-        "alt_fi": "Lumisen maantien tummat renkaanjäljet kaartuvat havumetsän keskellä tiheän lumisateen hämärtäessä näkymää.",
+        "alt_fi": "Teollisuusalueen korkeat metalliset tornit, putkistot ja säiliöt erottuvat lämpimässä auringonvalossa.",
         "approved": true,
-        "article_text_sha256": "5193ddb25007515e7fe19dbd63a17a7a763a422fa52bb096b17bb32516e1ce07",
-        "concept_sha256": "4ee2b15c1f7b977cca55a235b39d6dede8e7713040364546a8f7d4c15ce37fe1",
-        "description": "A snow-covered road curves through a dense conifer forest. Dark wheel tracks cross the slushy surface, while falling snow obscures the distant road. No people, vehicles, signs or text are visible.",
+        "article_text_sha256": "15bb05bbc50133aa7669850d757b7826eeaccb3a84ee45dfc70b15ee3f50c0c0",
+        "concept_sha256": "cbc75aeb5c7d510865935356a3a8d29b904787c86b18be8bce5c972062cd74e5",
+        "description": "An industrial complex with tall metal processing columns, extensive pipes, cylindrical tanks and a crane in warm low sunlight. No people are visible.",
         "fit_score": 9,
-        "image_sha256": "b3f5b067992a8aada6be302a0fe97a8c0cd146acc86df93a6452d27b0be4d506",
+        "image_sha256": "45b3de83c85ebce99ffd38c3e8c175a3f06363f14961d78684b113cea7cad56d",
         "model": "codex-oauth:gpt-6.1-sol",
         "must_show_visible": [
           true,
           true
         ],
         "no_people": true,
-        "reason": "The scene directly illustrates the article’s concrete subject of poor driving conditions caused by snowfall. It closely matches the selected snowy forest road concept, including wheel tracks and reduced visibility, without claiming to document a particular location or forecast period.",
-        "reviewed_at": "2026-12-22T10:12:49.322206+00:00",
-        "text_audit": {
-          "examples": [],
-          "readable_text_present": false
-        }
+        "reason": "The visible refinery structures and pipework concretely illustrate refined petroleum products, which the article identifies as a contributor to producer price increases. Both required elements are clearly visible. The warm sunlight differs from the concept's cloudy daylight, and small tank markings are visible.",
+        "reviewed_at": "2026-12-22T10:53:05.862198+00:00"
       },
       "pixels": {
         "height": 1024,
         "mode": "RGB",
-        "variance": 4659.9,
+        "variance": 7991.4,
         "width": 1536
       },
-      "prompt_sha256": "34478be372dde0fdfe738db969214aa876df0b429b3bcb3c8a2526054d85f13f",
-      "prompt_version": "imagery-v4-article-first-exact-concept",
       "relevance_check": {
         "accepted": true,
-        "evidence": "Kaksikaistainen maantie kulkee havumetsän halki hämärässä talvivalossa. Ajoradan peittää märkä lumi ja sohjo, johon on painunut tummia renkaanjälkiä. Ilmassa sataa tiheästi lunta, ja tien kaukaisempi osa häipyy harmaaseen lumisateeseen.",
+        "evidence": "An industrial complex with tall metal processing columns, extensive pipes, cylindrical tanks and a crane in warm low sunlight. No people are visible.",
         "matched": [
-          "snow-covered two-lane road with wheel tracks",
-          "falling snow"
+          "columns",
+          "industrial",
+          "metal",
+          "pipes",
+          "tall"
         ],
-        "method": "generation",
-        "reason": "generated from the accepted scene"
+        "method": "vision",
+        "reason": "Exact-pixel full-article score meets the 8/10 threshold"
       },
-      "review_note": "Tekoälyn tuottama kuva vastaa valittua konkreettista aihetta. Artikkeli kertoo selvästi, ettei kuva ole valokuva tapahtumasta. Kuva ei esitä tunnistettavaa todellista henkilöä.",
       "selection_evidence": {
-        "article_text_sha256": "5193ddb25007515e7fe19dbd63a17a7a763a422fa52bb096b17bb32516e1ce07",
-        "decision_sha256": "e6b9d40d2a743d2cb0ddc9ed9b19ad2ff2a069b6e86647e4f7ba16c6f095969d",
+        "article_text_sha256": "15bb05bbc50133aa7669850d757b7826eeaccb3a84ee45dfc70b15ee3f50c0c0",
+        "decision_sha256": "5fe51b86fdc3ead372bb2587327e6149b337155ee9d0ca36df3ec819385efee9",
         "minimum_real_fit": 8,
         "searches": [
           {
             "candidates": [],
             "concept_rank": 1,
             "outcome": "no_qualifying_candidate",
+            "provider": "archive-image",
+            "queries": [
+              "already deployed rights-pinned image"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 1,
+            "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "Finland snowy road",
-              "slushy road wheel tracks",
-              "luminen maantie lumisade"
+              "oil refinery distillation columns",
+              "öljynjalostamo Suomi",
+              "oil refinery pipes"
             ]
           },
           {
             "candidates": [
               {
-                "approved": false,
-                "fit_score": 4,
-                "image_sha256": "15625abc9c8aa874a21fa81ef829ec3232be279eaf545b8abd7118acbb89f04c",
+                "approved": true,
+                "fit_score": 9,
+                "image_sha256": "45b3de83c85ebce99ffd38c3e8c175a3f06363f14961d78684b113cea7cad56d",
                 "license": "Unsplash License",
-                "reason": "The snow provides only a broad winter-weather connection to the article. The image shows a field rather than a two-lane road, and no falling snow is visible, so neither required element of the selected driving-weather scene is present. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/curved-tracks-in-a-snow-covered-field-at-sunset-LF_NLQgp5PQ?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 7,
-                "image_sha256": "ee8830525f2ec0fe173a0c1e5034c1168b2e166a393fda1bcdcc421e101689ec",
-                "license": "Unsplash License",
-                "reason": "The snowy road and tire tracks illustrate winter driving conditions discussed in the article, but falling snow and a clearly two-lane road required by the selected concept are not visible. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/snow-covered-field-during-daytime-TqP9zN4-3Sw?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 6,
-                "image_sha256": "fcfed0174015ffc704b7b913347af5740c1355f59442cbf813c04d97e10e840e",
-                "license": "Unsplash License",
-                "reason": "The tire tracks in snow relate to winter driving, but the close view does not establish a two-lane road or show falling snow. It only partially illustrates the article's possible poor driving conditions and does not depict the selected scene. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/a-couple-of-tracks-in-the-snow-that-are-in-the-snow-PRW7jaCnUAE?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The visible refinery structures and pipework concretely illustrate refined petroleum products, which the article identifies as a contributor to producer price increases. Both required elements are clearly visible. The warm sunlight differs from the concept's cloudy daylight, and small tank markings are visible.",
+                "source_url": "https://unsplash.com/photos/industrial-refinery-towers-and-crane-eXblvZg_ulc?utm_source=uutistenlukija&utm_medium=referral"
               }
             ],
             "concept_rank": 1,
-            "outcome": "no_qualifying_candidate",
+            "outcome": "accepted",
             "provider": "unsplash",
             "queries": [
-              "Finland snowy road",
-              "slushy road wheel tracks",
-              "luminen maantie lumisade"
+              "oil refinery distillation columns",
+              "öljynjalostamo Suomi",
+              "oil refinery pipes"
             ]
           },
           {
             "candidates": [],
-            "concept_rank": 1,
+            "concept_rank": 2,
             "outcome": "no_qualifying_candidate",
-            "provider": "wikimedia",
+            "provider": "archive-image",
             "queries": [
-              "Finland snowy road",
-              "slushy road wheel tracks",
-              "luminen maantie lumisade"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 1,
-            "outcome": "no_qualifying_candidate",
-            "provider": "google",
-            "queries": [
-              "Finland snowy road",
-              "slushy road wheel tracks",
-              "luminen maantie lumisade"
+              "already deployed rights-pinned image"
             ]
           },
           {
@@ -3879,178 +4034,149 @@
             "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "Lapland winter traffic",
-              "cars snowfall headlights",
-              "talviliikenne Lappi maantie"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
-            "provider": "unsplash",
-            "queries": [
-              "Lapland winter traffic",
-              "cars snowfall headlights",
-              "talviliikenne Lappi maantie"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
-            "provider": "wikimedia",
-            "queries": [
-              "Lapland winter traffic",
-              "cars snowfall headlights",
-              "talviliikenne Lappi maantie"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
-            "provider": "google",
-            "queries": [
-              "Lapland winter traffic",
-              "cars snowfall headlights",
-              "talviliikenne Lappi maantie"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 3,
-            "outcome": "no_qualifying_candidate",
-            "provider": "pexels",
-            "queries": [
-              "slush on asphalt",
-              "tire tracks slush",
-              "sohjoinen tie räntäsade"
+              "high voltage power lines",
+              "voimajohto Suomi",
+              "steel transmission towers forest"
             ]
           },
           {
             "candidates": [
               {
-                "approved": false,
-                "fit_score": 5,
-                "image_sha256": "cb5fd9298787d14208edd5c6f2f23975db8e5d345a8833967d23a22b0dd0a5e8",
+                "approved": true,
+                "fit_score": 8,
+                "image_sha256": "c386da767a0f48c2aded7450e6531e5c272a2f31de8d8b1baa57172d412790a2",
                 "license": "Unsplash License",
-                "reason": "The wet road relates broadly to driving conditions, but it does not visibly show the snow or slush central to the selected concept. Neither required element is clearly present. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/wet-street-with-tire-tracks-and-reflections-at-night-pAEFinobdOE?utm_source=uutistenlukija&utm_medium=referral"
-              },
+                "reason": "The visible pylons and overhead lines concretely illustrate electricity, which the article identifies as contributing to rising producer prices. Both required elements are clearly present, although the sunset and low tree line differ from the intended grey sky and forest corridor.",
+                "source_url": "https://unsplash.com/photos/a-couple-of-power-lines-sitting-next-to-each-other-FXw3zkbqd0w?utm_source=uutistenlukija&utm_medium=referral"
+              }
+            ],
+            "concept_rank": 2,
+            "outcome": "accepted",
+            "provider": "unsplash",
+            "queries": [
+              "high voltage power lines",
+              "voimajohto Suomi",
+              "steel transmission towers forest"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 3,
+            "outcome": "no_qualifying_candidate",
+            "provider": "archive-image",
+            "queries": [
+              "already deployed rights-pinned image"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 3,
+            "outcome": "no_qualifying_candidate",
+            "provider": "pexels",
+            "queries": [
+              "steel coils warehouse",
+              "teräskelat varasto",
+              "rolled steel coils"
+            ]
+          },
+          {
+            "candidates": [
               {
-                "approved": false,
-                "fit_score": 6,
-                "image_sha256": "10cbedd3696556dcec944cb6ad6f9ba37956c5544e0aae9ab838210c4f777d33",
+                "approved": true,
+                "fit_score": 9,
+                "image_sha256": "eca30e6f643ea9f8c8b1b452e66f0521b569ca63ccc10dde5419d17d3dba9b39",
                 "license": "Unsplash License",
-                "reason": "The road surface relates to winter driving conditions, but clearly wet slush and tire tracks in slush are absent. The granular coating appears frosty or snowy, without visible water or wet slush, so the selected scene is not established. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/a-white-line-on-a-textured-surface-with-tire-tracks-7j0VfcSSSNQ?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 3,
-                "image_sha256": "f117350b7fb9b58a99fe67c5388fc5187fdd50bcf28088f415cc5561f045dc39",
-                "license": "Unsplash License",
-                "reason": "The visible surface is sand, not wet slush on asphalt. The tire tracks therefore do not depict the selected scene or concretely illustrate the article's snow- and sleet-related driving conditions. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/tire-tracks-imprinted-in-the-sand-on-a-beach-uSukM_bUj-c?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 4,
-                "image_sha256": "1ebbfbfc7aec7bee894f72e190a78c702b62bd1985b8048b6ccc5f738e9ac478",
-                "license": "Unsplash License",
-                "reason": "The visible surface is sand, with no wet slush, asphalt, or snow visible. Tire marks alone provide only a broad traffic connection and do not illustrate the article's snowy or sleety driving conditions or the selected scene. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/a-close-up-of-a-tire-tread-in-the-sand-fPCG6gA2yPs?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The visible large steel coils match the selected concept and concretely illustrate the base metals explicitly mentioned as contributing to the monthly increase in producer prices. The photograph does not establish price changes itself, but has no visible defects that undermine its relevance.",
+                "source_url": "https://unsplash.com/photos/rolls-of-steel-are-lined-up-in-a-warehouse--kWkoUkFyp0?utm_source=uutistenlukija&utm_medium=referral"
               }
             ],
             "concept_rank": 3,
-            "outcome": "no_qualifying_candidate",
+            "outcome": "accepted",
             "provider": "unsplash",
             "queries": [
-              "slush on asphalt",
-              "tire tracks slush",
-              "sohjoinen tie räntäsade"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 3,
-            "outcome": "no_qualifying_candidate",
-            "provider": "wikimedia",
-            "queries": [
-              "slush on asphalt",
-              "tire tracks slush",
-              "sohjoinen tie räntäsade"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 3,
-            "outcome": "no_qualifying_candidate",
-            "provider": "google",
-            "queries": [
-              "slush on asphalt",
-              "tire tracks slush",
-              "sohjoinen tie räntäsade"
+              "steel coils warehouse",
+              "teräskelat varasto",
+              "rolled steel coils"
             ]
           }
         ],
         "selected": {
           "concept_rank": 1,
           "fit_score": 9,
-          "image_sha256": "b3f5b067992a8aada6be302a0fe97a8c0cd146acc86df93a6452d27b0be4d506",
-          "kind": "generated"
+          "image_sha256": "45b3de83c85ebce99ffd38c3e8c175a3f06363f14961d78684b113cea7cad56d",
+          "kind": "real"
         },
         "version": "article-first-v1"
       },
-      "sha256": "b3f5b067992a8aada6be302a0fe97a8c0cd146acc86df93a6452d27b0be4d506",
-      "source_url": "https://uutistenlukija.fi/ai-kuvat/",
-      "subject": "Huono ajokeli lumisella maantiellä",
-      "url": "https://uutistenlukija.fi/media/b3f5b067992a8aada6be302a0fe97a8c0cd146acc86df93a6452d27b0be4d506.jpg"
+      "source_url": "https://unsplash.com/photos/industrial-refinery-towers-and-crane-eXblvZg_ulc?utm_source=uutistenlukija&utm_medium=referral",
+      "stock_provenance": {
+        "download_tracking": {
+          "successful": true,
+          "url": "https://api.unsplash.com/photos/eXblvZg_ulc/download?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxMHx8b2lsJTIwcmVmaW5lcnklMjBkaXN0aWxsYXRpb24lMjBjb2x1bW5zfGVufDB8MHx8fDE3OTc5MzY3NzZ8MA"
+        },
+        "image_url": "https://images.unsplash.com/photo-1786532852258-8305f40f9925?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxMHx8b2lsJTIwcmVmaW5lcnklMjBkaXN0aWxsYXRpb24lMjBjb2x1bW5zfGVufDB8MHx8fDE3OTc5MzY3NzZ8MA&w=1536&q=80&fm=jpg&fit=crop",
+        "photo_id": "eXblvZg_ulc",
+        "photo_url": "https://unsplash.com/photos/industrial-refinery-towers-and-crane-eXblvZg_ulc?utm_source=uutistenlukija&utm_medium=referral",
+        "photographer": "Red Shuheart",
+        "photographer_url": "https://unsplash.com/@mirrors_are_more_fun?utm_source=uutistenlukija&utm_medium=referral",
+        "provider": "unsplash",
+        "query": "oil refinery distillation columns",
+        "retrieved_at": "2026-12-22T10:52:56Z"
+      },
+      "stock_provenance_sha256": "e969ab3ad6aba54f734dff26f5fac2df061e7043f478fafc72647268e9904253",
+      "url": "https://images.unsplash.com/photo-1786532852258-8305f40f9925?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxMHx8b2lsJTIwcmVmaW5lcnklMjBkaXN0aWxsYXRpb24lMjBjb2x1bW5zfGVufDB8MHx8fDE3OTc5MzY3NzZ8MA&w=1536&q=80&fm=jpg&fit=crop"
     },
     "paragraphs": [
       {
         "source_ids": [
           "A"
         ],
-        "text": "Liikennesäävaroitus koskee Lappia, Pohjois-Pohjanmaata, Kainuuta, Pohjois-Karjalaa ja Pohjois-Savoa. Se on voimassa perjantaista 25. joulukuuta kello 14 lauantaihin 26. joulukuuta kello 15."
+        "text": "Kotimaahan myytyjen teollisuustuotteiden tuottajahinnat nousivat enemmän kuin vientiin menneiden. Kotimaahan myydyissä tuotteissa nousu oli vuodessa 10,0 prosenttia ja vientituotteissa 9,4 prosenttia."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Varoitusaika kestää Uutistenlukijan laskelman mukaan yhteensä 25 tuntia. Se kattaa joulupäivän iltapäivän ja illan, seuraavan yön sekä tapaninpäivän aamun ja alkuiltapäivän."
+        "text": "Vuosinousuun vaikuttivat erityisesti jalostetut maaöljytuotteet ja sähkö, jotka kallistuivat edellisen vuoden marraskuusta."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Jos keli huononee, liikenne on Ilmatieteen laitoksen mukaan tyypillisesti tavallista hitaampaa ja vähemmän sujuvaa. Myös onnettomuusriski on silloin kohonnut."
+        "text": "Kaikki tuotteet eivät kallistuneet. Massa ja maitotaloustuotteet halpenivat vuodessa, mikä hillitsi tuottajahintojen keskimääräistä nousua."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Lähde: Ilmatieteen laitos, CC BY 4.0"
+        "text": "Lokakuusta marraskuuhun tuottajahinnat nousivat 0,6 prosenttia. Sähkö kallistui myös kuukaudessa, ja lisäksi hintoja nostivat perusmetallit."
+      },
+      {
+        "source_ids": [
+          "A"
+        ],
+        "text": "Jalostettujen maaöljytuotteiden suunta sen sijaan vaihtelee vertailujakson mukaan. Ne olivat marraskuussa kalliimpia kuin vuotta aiemmin mutta halvempia kuin lokakuussa."
       }
     ],
-    "summary": "Lumi- tai räntäsade voi heikentää ajokeliä maan pohjoisosassa ja paikoin keskiosassa joulupäivästä tapaninpäivään. Ilmatieteen laitos arvioi huonon ajokelin todennäköisyydeksi 30 prosenttia.",
-    "title": "Huono ajokeli mahdollinen joulupäivänä viidellä alueella"
+    "summary": "Teollisuuden tuottajahinnat nousivat keskimäärin 9,7 prosenttia vuoden 2025 marraskuusta vuoden 2026 marraskuuhun, kertoo Tilastokeskus. Luku kuvaa teollisuustuotteiden tuottajahintoja, ei kuluttajahintoja.",
+    "title": "Teollisuuden tuottajahinnat nousivat 9,7 prosentilla"
   },
   "review": {
     "approved": true,
-    "draft_sha256": "48df939b70f0030143c8f1614a4622ed7b8becdab31b05d0fbf0f18feafb3a61",
+    "draft_sha256": "bf33a1ab2ee1a34ea0dec987b94faa6b1eea26405d1635126fa59a995855ef8d",
     "fixable": false,
     "reasons": [
-      "Alueet ja aika (lähde A): luonnoksen viisi aluetta, Lappi, Pohjois-Pohjanmaa, Kainuu, Pohjois-Karjala ja Pohjois-Savo, ovat täsmälleen lähteen alueet. Voimassaolo perjantaista 25.12. kello 14 lauantaihin 26.12. kello 15 vastaa lähteen Suomen aikaa, ja viikonpäivät ovat oikein. Aluetta ei ole laajennettu: ingressin 'maan pohjoisosassa ja paikoin keskiosassa' vastaa lähteen rajausta.",
-      "Todennäköisyys ja syy (lähde A): 30 prosentin todennäköisyys huonolle ajokelille ja syy, lumi- tai räntäsade, ovat lähteessä. Epävarmuus säilyy sanoissa 'voi heikentää', 'mahdollinen' ja 'todennäköisyydeksi', ja arvio on merkitty Ilmatieteen laitoksen arvioksi.",
-      "Vaikutukset (lähde A): hitaampi ja vähemmän sujuva liikenne sekä kohonnut onnettomuusriski vastaavat varoituksen ilmoittamaa tyypillistä vaikutusta. Ne on esitetty ehdollisina ja attribuoitu laitokselle. Vakavuutta, vahinkoja tai ajo-ohjeita ei ole lisätty.",
-      "Uusi vaikutus ja käytännön apu: varoitus on tuore, julkaistu 22.12.2026, ja koskee tulevaa joulunajan liikennettä. Oma laskelma 25 tunnin kestosta on oikein ja merkitty Uutistenlukijan laskelmaksi vain kerran. Jaottelu iltapäivään, iltaan, yöhön ja tapaninpäivän alkuiltapäivään auttaa lukijaa ajoittamaan matkaa.",
-      "Seuraava tarkistuspäivä: lähde A ei ilmoita seuraavan päivityksen ajankohtaa, joten se ei ole tiedossa. Luonnos ei arvaa sitä. Tiedossa on vain varoituksen päättyminen 26.12. kello 15.",
-      "Otsikko: noin 56 merkkiä, alle 60 merkin tavoitteen. Se alkaa konkreettisella lukijavaikutuksella eikä varoitusvärillä tai jargonilla. Otsikko mainitsee vain joulupäivän, mutta ingressi ja ensimmäinen kappale kertovat jatkumisesta tapaninpäivään, joten se ei johda harhaan.",
-      "Lähteet ja muotoilu: ainoa uutislähde A on varoituksen antanut viranomainen ja riittää tähän rajattuun aiheeseen. Riippumatonta vahvistusta ei väitetä, ja kappaleiden source_ids-merkinnät ovat oikein. Teksti on tiivis, neutraali ja omin sanoin kirjoitettu, eikä siinä selosteta CAP-metadataa, vakavuusluokkaa tai väriä. Ingressi ja kappaleet eivät toista toisiaan olennaisesti.",
-      "Attribuutio ja käyttöoikeus: vaadittu 'Lähde: Ilmatieteen laitos, CC BY 4.0' on mukana täsmällisessä muodossa. RIGHTS-asiakirja tukee aineiston uudelleenkäyttöä, eikä sitä käytetä uutisväitteen lähteenä.",
-      "Kuva: generoitu kuva vastaa korkeimmalle sijoitettua turvallista konseptia, lumista maantietä renkaanjälkineen ja lumisateineen, ja liittyy suoraan jutun ajokeliaiheeseen. Pikselitarkistus on hyväksytty arvosanalla 9/10 ilman ihmisiä tai luettavaa tekstiä. Haut on kirjattu kaikille kolmelle konseptille, eikä yksikään todellinen kuva saavuttanut rajaa 8/10. Krediitti on 'AI-kuvitus', kuvateksti kertoo, ettei kyse ole valokuvasta, ja kuvatietue tiivisteineen on sama lähdepaketissa ja luonnoksessa."
+      "Otsikko: lähde A tukee 9,7 prosentin nousua suoraan. Otsikko on noin 52 merkkiä eli alle 60 merkin tavoitteen, alkaa konkreettisella aiheella ja sisältää täsmällisen luvun. Vertailujakso puuttuu otsikosta, mutta ingressi kertoo sen heti. Muotoilu \"nousivat 9,7 prosentilla\" on hieman kömpelömpi kuin \"9,7 prosenttia\", mutta se ei muuta sisältöä eikä ole hylkäysperuste.",
+      "Ingressi: lähde A vahvistaa keskimäärin 9,7 prosentin nousun vuoden 2025 marraskuusta vuoden 2026 marraskuuhun, ja tieto on attribuoitu Tilastokeskukselle. Tarkennus, ettei luku kuvaa kuluttajahintoja, on mittarin määritelmään perustuva rajaus. Se auttaa lukijaa eikä väitä mitään kuluttajahintojen kehityksestä.",
+      "Kappale 1: lähde A tukee lukuja 10,0 prosenttia (kotimaahan myydyt tuotteet) ja 9,4 prosenttia (vientituotteet). Vertailu on laskennallisesti oikein. Juttu ei sekoita vientituotteiden tuottajahintoja erilliseen vientihintaindeksiin, joka nousi 9,6 prosenttia.",
+      "Kappaleet 2 ja 3: lähde A nimeää vuosinousun keskeisiksi vaikuttajiksi jalostetut maaöljytuotteet ja sähkön sekä nousua hillinneiksi massan ja maitotaloustuotteet, jotka halpenivat vuoden takaisesta. Juttu ei lisää syitä, joita lähteessä ei ole.",
+      "Kappale 4: lähde A tukee 0,6 prosentin nousua lokakuusta marraskuuhun sekä sähkön ja perusmetallien kallistumista edelliskuusta. Kuukausi- ja vuosimuutos on erotettu selvästi.",
+      "Kappale 5: jutun oma vertailu on johdettu oikein lähteestä A. Jalostetut maaöljytuotteet olivat kalliimpia kuin vuotta aiemmin mutta halvempia kuin edelliskuussa. Havainto yhdistää lähteen kaksi erillistä tietoa ja tuo lisäarvoa pelkkään tiedotteen toistoon nähden.",
+      "Uutisarvo ja ajankohtaisuus: uutta on marraskuun 2026 tilastotieto, jonka lähde A julkaisi 22.12.2026. Käytännön apua ovat rajaus kuluttajahintoihin sekä vuosi- ja kuukausimuutoksen erottelu. Lähdepaketissa ei ilmoiteta seuraavaa julkaisu- tai tarkistuspäivää, eikä juttu arvaa sellaista.",
+      "Lähteet ja tekstin oikeudet: ainoa uutislähde A on tilaston tuottaja, joten se riittää tilastotietojen kertomiseen. Riippumatonta vahvistusta ei väitetä, ja kaikkien kappaleiden source_ids-merkinnät ovat oikein. RIGHTS-asiakirja osoittaa CC BY 4.0 -luvan tekstille ja tilastotiedoille, kun lähde mainitaan. Sitä ei käytetä uutisväitteiden näyttönä.",
+      "Rajaus ja kieli: teksti on neutraalia, tiivistä ja ymmärrettävää. Se pysyy tuottajahinnoissa eikä luettele tuonti- tai perushintaindeksejä. Ingressin faktoja ei kierrätetä kappaleissa, eikä tekstissä ole teknistä metadataa, mainoskieltä tai henkilötietoja.",
+      "Kuvan relevanssi: toimitetun pikselitarkistuksen mukaan todellisessa kuvassa näkyy jalostamon torneja, putkistoja ja säiliöitä ilman ihmisiä. Tämä liittyy konkreettisesti jalostettuihin maaöljytuotteisiin, joita käsitellään kappaleissa 2 ja 5. Kuva vastaa ykköseksi asetettua konseptia, molemmat vaaditut kohteet näkyvät ja soveltuvuus on 9/10. Lämmin valo ja nosturi eivät heikennä relevanssia. Säiliöissä mainitaan pieniä merkintöjä, mutta tarkistus ei kuvaa niitä luettavaksi tekstiksi tai yhtiölogoiksi.",
+      "Kuvan oikeudet ja tiedot: aineistossa ovat Unsplash License, kuvaajan nimi Red Shuheart, kuvasivu, kuvan tunniste ja onnistunut latausseuranta. Kaikille kolmelle konseptille on kirjattu haut. Source_packetin ja luonnoksen kuvatietueet vastaavat toisiaan, ja kuvan tiiviste on sama pikselitarkistuksessa ja valintatiedoissa. Kuvateksti kertoo selvästi, ettei kuva esitä uutisen tapahtumaa. Tiivisteitä ei ole laskettu tässä arviossa uudelleen, eikä kuvaa ole katsottu erikseen."
     ]
   }
 }
