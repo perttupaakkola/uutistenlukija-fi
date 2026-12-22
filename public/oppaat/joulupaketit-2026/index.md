@@ -4,7 +4,9 @@
 - Päivitetty: 2026-12-22
 - Ensisijainen lähde: [Matkahuolto: joulun paketit ja viimeiset lähetyspäivät 2026; Postin, PostNordin ja DSV:n päivät Shipitin koosteesta](https://www.matkahuolto.fi/joulu/paketit)
 
-Postin tavallisten kotimaan joulupakettien lähetysaika päättyi 18.12.2026 ja joulukorttien 16.12.2026. Matkahuollon ja DSV:n viimeinen ilmoitettu lähetyspäivä: 21.12.2026; PostNordin: 22.12.2026. Tavalliset lähetysajat ovat jo pääosin ohi. Tarkista mahdollinen jouluksi ehtivä toimitus kuljetusyhtiöltä.
+Oppaan viimeinen lähetyspäivä oli 22.12.2026.
+
+Postin tavallisten kotimaan joulupakettien viimeinen lähetyspäivä oli 18.12.2026 ja kotimaan joulukorttien 16.12.2026. Matkahuollon ja DSV:n viimeinen päivä oli 21.12.2026 ja PostNordin 22.12.2026. Tarkista kuljetusyhtiöltä, onko jouluksi ehtivää toimitusta enää saatavilla.
 
 ## Kotimaan joulupaketit 2026: viimeiset lähetyspäivät
 
