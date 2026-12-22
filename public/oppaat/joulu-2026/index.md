@@ -1,7 +1,7 @@
 # Joulu 2026: jouluaatto to 24.12. – välipäivät, arkipyhät ja uusivuosi pe 1.1.2027
 
 - Kanoninen sivu: https://uutistenlukija.fi/oppaat/joulu-2026/
-- Päivitetty: 2026-12-19
+- Päivitetty: 2026-12-22
 - Ensisijainen lähde: [Helsingin yliopiston almanakkatoimisto: almanakka, pyhä- ja liputuspäivät](https://almanakka.helsinki.fi/)
 
 Joulu 2026 osuu torstaista lauantaihin: jouluaatto on torstaina 24.12., joulupäivä perjantaina 25.12. ja tapaninpäivä lauantaina 26.12.2026 (viikko 52). Välipäivät ovat ma 28.–to 31.12., uudenvuodenpäivä on perjantaina 1.1.2027 ja loppiainen keskiviikkona 6.1.2027. Jos työskentelet maanantaista perjantaihin ja jouluaatto sekä pyhät ovat vapaita, neljä vapaata välipäivää riittää yhtenäiseen lomaan jouluaatosta sunnuntaihin 3.1.2027.
@@ -4376,7 +4376,7 @@ Joulurauha julistetaan Turussa jouluaattona kello 12, ja julistusta voi seurata 
 
 ## Joulurauhan julistukset 2026 kaupungeittain
 
-Turun julistus klo 12 on valtakunnallinen, mutta moni kaupunki julistaa jouluaattona torstaina 24.12.2026 myös oman joulurauhansa. Ajat on tarkistettu kaupunkien, seurakuntien ja järjestäjien omilta sivuilta 19.–20.12.2026; tarkista tilaisuus järjestäjän sivulta ennen lähtöä.
+Turun julistus klo 12 on valtakunnallinen, mutta moni kaupunki julistaa jouluaattona torstaina 24.12.2026 myös oman joulurauhansa. Ajat on tarkistettu kaupunkien, seurakuntien ja järjestäjien omilta sivuilta 19.–22.12.2026; tarkista tilaisuus järjestäjän sivulta ennen lähtöä.
 
 ### Jouluaattona to 24.12.2026
 
@@ -4393,6 +4393,8 @@ Turun julistus klo 12 on valtakunnallinen, mutta moni kaupunki julistaa jouluaat
 - **Hämeenlinna**: jo klo 8.30 kauppakeskus Goodmanissa; järjestäjä Hämeenlinna-Vanajan seurakunta. ([Hämeenlinna-Vanajan seurakunta](https://hameenlinna-vanajanseurakunta.fi/tapahtumahaku/joulurauhan-julistus-goodmannissa-klo-8-30/))
 - **Raasepori, Tammisaari**: klo 14 Ruiskuhuoneen aukiolla (Spruthusskvären) Raatihuoneentorilla Tammisaaressa; julistuksen lukevat kaupunginvaltuuston varapuheenjohtajat Anita Westerholm ja Isak Vilander sekä valtuutettu Petri Kajander, Dragsvikin perinnesoittokunta soittaa ([Raaseporin kaupungin tapahtumakalenteri](https://tapahtumat.raasepori.fi/sv-FI/page/6b1aaaf8200dfc4d42152b8f))
 - **Porvoo**: klo 16–16.20 Vanhalla Raatihuoneentorilla Vanhassa Porvoossa ([Porvoon tapahtumakalenteri](https://porvoo.cruncho.co/fi-FI/place/qj8gEp))
+- **Mäntsälä**: klo 15 Seurojentalon parvekkeelta (Huvitie 3); alkaa trumpetin soitolla, julistajana Vuoden 2025 mäntsäläläinen, lopuksi yhteislaulu Maa on niin kaunis. Liikenne pysäytetään Huvitiellä tilaisuuden ajaksi. ([Mäntsälän kunta](https://tapahtumat.mantsala.fi/fi-FI/page/6b1833c1831a864c59578e52))
+- **Parkano**: klo 13 Parkanon torilla (Parkanontie 62). ([Parkanon kaupunki](https://parkano.fi/tapahtuma/joulurauhan-julistus-2/))
 - **Helsinki, Arabianranta**: klo 10.30 Intiankadun Lippakioskilla; glögiä, pipareita, musiikkia ja joulupukin vierailu. Järjestäjä Arabianranta-Toukola-Vanhakaupunki-kaupunginosayhdistys. ([Artova ry 15.12.2026](https://kaupunginosat.fi/artova/jouluaattona-24-12-klo-10-30-joulurauhan-julistus/))
 - **Vantaa**: klo 11 kaupungintalon edustalla Tikkurilassa (Asematie 7); julistaa kaupunginhallituksen puheenjohtaja Ulla Kaukola, joululauluja Kansallisoopperan solisteilta, posetiivari klo 10.30 alkaen ja joulupuuroa klo 10.45 alkaen 300 ensimmäiselle. Viittomakielinen tulkkaus. ([Vantaan tapahtumakalenteri](https://tapahtumat.vantaa.fi/fi-FI/page/6aabf95268269661cfc632ad))
 - **Kuopio**: klo 13–13.30 Puijon laella (Puijontie 135), jouluaaton hartaus ja joulurauhan julistus suomeksi ja englanniksi. Puijon tuolihissi kulkee maksutta klo 12–16; klo 12.30–14 lakialueen pihaan ei pääse autolla. ([Hello Kuopio](https://www.hellokuopio.fi/tapahtuma/joulurauhan-julistus-puijolla/), [Kuopion seurakunnat](https://kuopionseurakunnat.fi/tapahtumahaku/jouluaaton-hartaus-ja-joulurauhan-julistus-suomi-englanti-puijon-laella/))
@@ -4404,10 +4406,10 @@ Turun julistus klo 12 on valtakunnallinen, mutta moni kaupunki julistaa jouluaat
 
 ### Ennen aattoa
 
-- **Forssa**: su 20.12. klo 16–16.45 Ronttismäen tehtaalaismuseon pihapiirissä (II linja 5–7); kirkkoherra Sanna Kuisma ja kanttori Outi Aro-Heinilä, joululauluja, glögiä ja pipareita, oma lyhty mukaan. Maksuton. ([Visit Häme / Kalliomäen omakotiyhdistys ja Forssan seurakunta](https://visithame.fi/event/6b0585ab230f4c00071fd41c/))
-- **Lappeenranta, Kauskila**: ma 21.12. klo 18 joulurauhan julistus ja Kauneimmat joululaulut. ([Lappeenrannan seurakuntien joulusivu](https://lappeenrannanseurakunnat.fi/joulu))
+- **Luhanka, Tammijärvi**: ke 23.12. klo 15 Peltolan Mäkitupalaismuseolla (Tammijärventie 164): kynttilälyhtyjä, joululauluja ja glögiä, julistajana Kotiseutuyhdistyksen Mikko Majanen. Vapaa pääsy, oma lyhty mukaan. ([Luhangan tapahtumakalenteri](https://www.luhanka.fi/tapahtuma/makitupalaismuseon-joulurauha-3/))
 - **Imatra, Niskalampi**: ke 23.12. klo 15 eläinten joulurauhan julistus, Kauneimmat Joululaulut ja joulupukin vierailu (Melulantie 12); Niskalammen asukasyhdistyksen joulukalenteriluukku. ([Imatran seurakunta](https://imatranseurakunta.fi/tule-mukaan/joulunajan-ohjelma))
 - **Ilomantsi**: ke 23.12. klo 16 ekumeeninen luomakunnan joulurauhan julistus Majatalo PikkuPrihassa (Pogostantie 42); glögiä ja pipareita, myös lemmikit ovat tervetulleita. ([Ortodoksinen kulttuurikeskus](https://ortodoksinenkulttuurikeskus.fi/fi/tulevat-tapahtumat))
+- **Merikarvia**: ke 23.12. klo 18 metsäkirkko ja joulurauhan julistus metsän eläimille metsästysseuran majalla (Korpimatintie 95). ([Merikarvian kunta](https://merikarvia.fi/tapahtuma/metsakirkko-ja-joulurauhan-julistus-metsan-elaimille/))
 - **Mikkeli, Suomenniemi**: ke 23.12. klo 18 Houtun kylätalolla (Houtunsaarentie 180); järjestäjä Suomenniemen alueseurakunta. ([Mikkelin tuomiokirkkoseurakunta](https://mikkelintuomiokirkkoseurakunta.fi/tapahtumahaku/joulurauhan-julistus-houtun-kylatalo/))
 
 ## Joulu 2027 ja tulevat vuodet
