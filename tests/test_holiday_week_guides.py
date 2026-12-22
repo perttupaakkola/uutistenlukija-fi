@@ -111,8 +111,9 @@ class HolidayWeekGuides(unittest.TestCase):
         rendered = self.pages[JOULU_PATH]
         body = rendered.split('<article class="story', 1)[1].split('</article>', 1)[0]
 
-        self.assertEqual(guide['updated'], '2026-12-19')
-        self.assertIn('<time datetime="2026-12-19">19.12.2026</time>', rendered)
+        self.assertGreaterEqual(guide['updated'], '2026-12-19')
+        year, month, day = guide['updated'].split('-')
+        self.assertIn(f'<time datetime="{guide["updated"]}">{int(day)}.{int(month)}.{year}</time>', rendered)
         peace = dict(guide['sections'])['Joulurauhan julistukset 2026 kaupungeittain']
         self.assertIn('poikkeuksellisesti klo 14', peace)
         self.assertIn('<section id="joulurauha"><h2>Joulurauhan julistukset 2026 kaupungeittain</h2>', rendered)

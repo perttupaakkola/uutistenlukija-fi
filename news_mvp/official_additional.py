@@ -679,6 +679,13 @@ def source_fields(raw,provider,url,now=None):
   # valid Valtioneuvosto article.
   if meta.canonicals:raise ValueError('Unexpected canonical tag')
   if canonical(meta.one('og:url'),provider)!=url:raise ValueError('Canonical article mismatch')
+ elif provider=='ecb':
+  # ECB echoes the path of whichever request filled its page cache, so the same page names
+  # itself with '/press', '//press' or '////press' from hour to hour (17-22 Dec 2026).
+  # Both tags must agree, and only those leading slashes may differ from the feed URL.
+  own=meta.one('og:url')
+  if meta.canonicals!=[own] or re.sub(r'(?<=\.eu)/+(?=press/)','//',own)!=url:
+   raise ValueError('Canonical article mismatch')
  elif meta.canonicals != [url] or canonical(meta.one('og:url'),provider)!=url:raise ValueError('Canonical article mismatch')
  title=meta.one('og:title');title=title.removesuffix(' | Kuntaliitto.fi').removesuffix(' - Kuopio').removesuffix(' | Vantaa').strip();heading=parse(raw,lambda t,a:t=='h1').text()
  # Some portal templates prepend a rubric/kicker to the <h1>, so the heading reads

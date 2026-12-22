@@ -3,58 +3,458 @@
   "hermes_step": 5,
   "origin": "https://uutistenlukija.fi",
   "ga4_id": "G-35XERS8V6J",
-  "source_commit": "93c3c37b17e99e34bebfcf19709d0fd5e7531940",
-  "job_id": "faef16e65b7b013394d329a4552f05b85074844ab3e8940bf19dcfdb6d38ed9a",
-  "packet_sha256": "7fa189c7677ae8fcc6d9dab387fdf5f5d1734aff41d07132b0cde850a8e87e2b",
-  "draft_sha256": "00ba18d0aa101e8fd323304ea981fc3ff742f3594cb457a7c439a2bfeb800631",
-  "image_sha256": "86f8a48fb06f7132b90c9a1123dbb74860a8813f6cd50f0a0c28955eb67ed1ee",
+  "source_commit": "b8452dd9960dc2ac5633b59597d8fe06872faebf",
+  "job_id": "c9323addda8b2594b2eb36b363fa2cacd22599ec446c1869cfd74a6ad4c67bd5",
+  "packet_sha256": "2023792487c9201b90e1f26db827a39bcc9da6583ad3f2b964eb12370270c43a",
+  "draft_sha256": "8df4b78e7282ab62c04d9b6cb8507d085a5d067d5187ef95b2ba57c7dd00f417",
+  "image_sha256": null,
   "text_only": {
     "policy": "official-text-v1",
     "policy_sha256": "d01ef84b79a4da8fa0dfa006a670e7fcb06acd84f4a5adaa43a0536b0f4742c8",
-    "provenance_sha256": "d1504cb49606bf1151769c0bacdb72a78bf3f2cbe31f566013a5f5ac1898fd97"
+    "provenance_sha256": "c459c79204a698a39bcdb84a481803b4852f95213a9264ebe4e1f381393ee15f"
+  },
+  "stock_image": {
+    "alt": "Kuvituskuva: Autoja on pysäköity peräkkäin asfalttikadun reunaan, ja vieressä kulkee jalkakäytävä puiden ja talojen lomassa.",
+    "caption": "Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.",
+    "classifier_output": {
+      "category": "Kotimaa",
+      "concepts": [
+        {
+          "depictable_scene": "Rivi tavallisia henkilöautoja pysäköitynä peräkkäin asfalttikadun reunakiven viereen. Taustalla näkyy tavanomaisia kerrostaloja ja jalkakäytävä pilvisen päivän tasaisessa valossa.",
+          "must_avoid": [
+            "people, faces, hands or other body parts",
+            "readable text, licence plates or logos",
+            "parking garage interior",
+            "identifiable real building in a generated image"
+          ],
+          "must_show": [
+            "row of cars parked along a street",
+            "street curb"
+          ],
+          "rank": 1,
+          "safe_to_generate": true,
+          "search_queries": [
+            "Espoo kadunvarsipysäköinti",
+            "cars parked along street",
+            "street parking Espoo Finland",
+            "parallel parked cars curb"
+          ],
+          "subject": "Kadunvarteen pysäköidyt autot, maksullista pysäköintiä Espoossa"
+        },
+        {
+          "depictable_scene": "Todellinen espoolainen metro- tai juna-asema ulkoa kuvattuna. Asemarakennus ja sen viereinen katu tai pysäköintialue autoineen näkyvät samassa kuvassa, ja ohikulkijoita voi näkyä taustalla.",
+          "must_avoid": [
+            "station outside Espoo",
+            "underground platform only",
+            "close-up of identifiable people"
+          ],
+          "must_show": [
+            "station building exterior",
+            "street or parking area beside the station"
+          ],
+          "rank": 2,
+          "safe_to_generate": false,
+          "search_queries": [
+            "Espoo metroasema",
+            "Espoo railway station exterior",
+            "Espoo metro station building",
+            "Espoon juna-asema pysäköinti"
+          ],
+          "subject": "Espoo: metro- ja juna-asemien ympäristöt, joihin maksullista pysäköintiä on laajennettu"
+        },
+        {
+          "depictable_scene": "Asfalttiin valkoisilla viivoilla maalattuja pysäköintiruutuja kadun reunassa. Yksi ruutu on vapaana kahden pysäköidyn henkilöauton välissä, ja asfaltin karkea pinta ja kuluneet maaliviivat erottuvat selvästi.",
+          "must_avoid": [
+            "people, faces, hands or other body parts",
+            "readable text, licence plates or logos",
+            "disabled parking symbol",
+            "parking garage interior"
+          ],
+          "must_show": [
+            "white painted parking lines on asphalt",
+            "empty parking space between parked cars"
+          ],
+          "rank": 3,
+          "safe_to_generate": true,
+          "search_queries": [
+            "empty parking space street",
+            "parking lines asphalt",
+            "pysäköintiruutu asfaltti",
+            "white painted parking bay markings"
+          ],
+          "subject": "Kadun pysäköintipaikkojen maalatut ruudut"
+        }
+      ],
+      "version": "article-first-v1"
+    },
+    "credit": "Photo by Linus Belanger on Unsplash",
+    "depicted": null,
+    "generated": false,
+    "hotlink": true,
+    "license": "Unsplash License",
+    "license_url": "https://unsplash.com/license",
+    "pixel_review": {
+      "alt_fi": "Autoja on pysäköity peräkkäin asfalttikadun reunaan, ja vieressä kulkee jalkakäytävä puiden ja talojen lomassa.",
+      "approved": true,
+      "article_text_sha256": "86045fd18ed52e76b77cb01134401a50720c977cf1dc5b2f03b32170d2c35ed5",
+      "concept_sha256": "93c87b61d1cc472783d8f4f9dd320396ecb11449c6d538d608000e32cb3f3a6e",
+      "description": "A row of cars is parked along a residential street beside a curb, with a sidewalk, trees and houses visible in warm sunlight. The photograph is soft-focused.",
+      "fit_score": 8,
+      "image_sha256": "f6f6b33e8ca2aa5b9b3ae6b5751bffd26b27883a5314d906902fc8ca8fa95f50",
+      "model": "codex-oauth:gpt-6.1-sol",
+      "must_show_visible": [
+        true,
+        true
+      ],
+      "no_people": true,
+      "reason": "The parked cars and visible curb concretely illustrate the article's subject of curbside parking and match both required elements. The image does not establish an Espoo location or paid parking, and its soft focus limits detail.",
+      "reviewed_at": "2026-12-22T19:02:54.260840+00:00",
+      "text_audit": {
+        "examples": [],
+        "readable_text_present": false
+      }
+    },
+    "pixels": {
+      "height": 1024,
+      "mode": "RGB",
+      "variance": 14452.7,
+      "width": 1536
+    },
+    "relevance_check": {
+      "accepted": true,
+      "evidence": "A row of cars is parked along a residential street beside a curb, with a sidewalk, trees and houses visible in warm sunlight. The photograph is soft-focused.",
+      "matched": [
+        "along",
+        "cars",
+        "curb",
+        "parked",
+        "row",
+        "street"
+      ],
+      "method": "vision",
+      "reason": "Exact-pixel full-article score meets the 8/10 threshold"
+    },
+    "selection_evidence": {
+      "article_text_sha256": "86045fd18ed52e76b77cb01134401a50720c977cf1dc5b2f03b32170d2c35ed5",
+      "decision_sha256": "1b8cd237c1a15ee05b6193420b547558b27faa1e56a9d4d2f70548961dc47947",
+      "minimum_real_fit": 8,
+      "searches": [
+        {
+          "candidates": [],
+          "concept_rank": 1,
+          "outcome": "no_qualifying_candidate",
+          "provider": "source-news",
+          "queries": [
+            "cited source image"
+          ]
+        },
+        {
+          "candidates": [
+            {
+              "approved": false,
+              "fit_score": 6,
+              "image_sha256": "a5a97c0bfd2b42341257ff152bd46f0f1ffa754d3a02d314a69f61d5a2dfbbb9",
+              "license": "CC BY-SA 3.0",
+              "reason": "The cars and curb match the selected scene, but this streetscape does not establish a concrete connection to Espoo or its parking areas. It provides only contextual street-parking imagery, and readable licence plates and signs conflict with the concept's exclusions.",
+              "source_url": "https://commons.wikimedia.org/wiki/File:Parked%20cars%20and%20houses%20along%20Catherine%20St,%20Macclesfield.jpg"
+            },
+            {
+              "approved": false,
+              "fit_score": 6,
+              "image_sha256": "f84463e2beed893245f98cbcd424a237c51a73eb25fc4ad15736615572b6513e",
+              "license": "CC BY-SA 2.0",
+              "reason": "The parked cars and curb match the selected scene, but this streetscape does not concretely illustrate Espoo's parking areas or monthly parking policy. Readable signs, licence plates and logos also conflict with the concept's exclusions.",
+              "source_url": "https://commons.wikimedia.org/wiki/File:Cars%20parked%20along%20Bridge%20Street,%20Omagh%20-%20geograph.org.uk%20-%206483060.jpg"
+            },
+            {
+              "approved": false,
+              "fit_score": 6,
+              "image_sha256": "2206c28adf7632129bb1be9133ccdd884f1a5f5d7fe4013526f36d4782b7898f",
+              "license": "CC BY-SA 2.0",
+              "reason": "The visible cars and curb match the selected street-parking scene, but the photograph does not establish a concrete connection to Espoo or its parking areas. It also contains a person and readable licence plates, contrary to the concept's exclusions.",
+              "source_url": "https://commons.wikimedia.org/wiki/File:Cars%20parked%20along%20High%20Street,%20Omagh%20-%20geograph.org.uk%20-%206514850.jpg"
+            },
+            {
+              "approved": false,
+              "fit_score": 5,
+              "image_sha256": "864ec8d7c59a3356675f43d505675bfa11d50e6f335057e2c41b6b9eb7f2416c",
+              "license": "CC BY-SA 2.0",
+              "reason": "The parked vehicles and curb match the selected scene, but this generic shopping street does not concretely illustrate Espoo's parking areas or monthly parking policy. Readable shop signs and logos also conflict with the concept's exclusions.",
+              "source_url": "https://commons.wikimedia.org/wiki/File:Cars%20parked%20along%20Main%20Street,%20Dromore%20-%20geograph.org.uk%20-%206560345.jpg"
+            }
+          ],
+          "concept_rank": 1,
+          "outcome": "unavailable",
+          "provider": "wikimedia",
+          "queries": [
+            "Espoo kadunvarsipysäköinti",
+            "cars parked along street",
+            "street parking Espoo Finland"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 1,
+          "outcome": "no_qualifying_candidate",
+          "provider": "pexels",
+          "queries": [
+            "Espoo kadunvarsipysäköinti",
+            "cars parked along street",
+            "street parking Espoo Finland"
+          ]
+        },
+        {
+          "candidates": [
+            {
+              "approved": false,
+              "fit_score": 7,
+              "image_sha256": "7d0700c9e83782b81e028248581e8d9a82af929f6211e5bc539e918418ea5767",
+              "license": "Unsplash License",
+              "reason": "The parked cars and clearly visible curb directly illustrate the article's subject of curbside parking and match both required concept elements. The pixels do not establish Espoo or paid parking. Visible licence plates and badges conflict with the concept's avoidance preferences. Readable text is visible in the pixels.",
+              "source_url": "https://unsplash.com/photos/parked-cars-along-narrow-street-hThwZhGOZ3Y?utm_source=uutistenlukija&utm_medium=referral"
+            },
+            {
+              "approved": false,
+              "fit_score": 6,
+              "image_sha256": "aaf19840961a19a5b82497ea492508822e3c4e2d3da7de57907b97c5cfa805a6",
+              "license": "Unsplash License",
+              "reason": "The parked cars and visible street curb match the selected scene, but the photograph provides no visible connection to Espoo or its paid parking areas. It offers only generic context for the article's specific municipal parking decision.",
+              "source_url": "https://unsplash.com/photos/row-of-parked-cars-on-a-street-with-houses-KF7sJt0m6D0?utm_source=uutistenlukija&utm_medium=referral"
+            },
+            {
+              "approved": false,
+              "fit_score": 7,
+              "image_sha256": "98fa37a52c87c4cfffa4bcb578ac37046b0aed3acf6384b59d0ad4b4e8d272fc",
+              "license": "Unsplash License",
+              "reason": "The parked cars and curb match the selected scene, but the image provides only contextual support for Espoo's monthly parking policy, with no visible evidence connecting this street to Espoo or its parking areas. Visible pedestrians and readable signs and vehicle markings also conflict with the concept's exclusions.",
+              "source_url": "https://unsplash.com/photos/a-street-with-cars-parked-along-it-GPRiZzoH4pw?utm_source=uutistenlukija&utm_medium=referral"
+            },
+            {
+              "approved": true,
+              "fit_score": 8,
+              "image_sha256": "f6f6b33e8ca2aa5b9b3ae6b5751bffd26b27883a5314d906902fc8ca8fa95f50",
+              "license": "Unsplash License",
+              "reason": "The parked cars and visible curb concretely illustrate the article's subject of curbside parking and match both required elements. The image does not establish an Espoo location or paid parking, and its soft focus limits detail.",
+              "source_url": "https://unsplash.com/photos/cars-parked-along-a-suburban-street-with-houses-aPVB9NVc2aI?utm_source=uutistenlukija&utm_medium=referral"
+            }
+          ],
+          "concept_rank": 1,
+          "outcome": "accepted",
+          "provider": "unsplash",
+          "queries": [
+            "Espoo kadunvarsipysäköinti",
+            "cars parked along street",
+            "street parking Espoo Finland"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 2,
+          "outcome": "no_qualifying_candidate",
+          "provider": "source-news",
+          "queries": [
+            "cited source image"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 2,
+          "outcome": "no_qualifying_candidate",
+          "provider": "wikimedia",
+          "queries": [
+            "Espoo metroasema",
+            "Espoo railway station exterior",
+            "Espoo metro station building"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 2,
+          "outcome": "no_qualifying_candidate",
+          "provider": "pexels",
+          "queries": [
+            "Espoo metroasema",
+            "Espoo railway station exterior",
+            "Espoo metro station building"
+          ]
+        },
+        {
+          "candidates": [
+            {
+              "approved": false,
+              "fit_score": 5,
+              "image_sha256": "ef218c9c6685f4a0d76afbd08063880dc4abb202f86d4ca415b74d74a2714511",
+              "license": "Unsplash License",
+              "reason": "The main subject is a tram stop, with no clearly identifiable metro or railway station exterior or visible parking area. The scene provides only broad transport context for the article about monthly street parking fees in Espoo. One or more required concept elements are not visible.",
+              "source_url": "https://unsplash.com/photos/a-train-track-going-down-the-middle-of-a-street--xc5mX3oojA?utm_source=uutistenlukija&utm_medium=referral"
+            },
+            {
+              "approved": false,
+              "fit_score": 4,
+              "image_sha256": "97b8737dec93ee39bbd54d5bf8e0dc14f5930e10dced4214eaeabefbbdf0133c",
+              "license": "Unsplash License",
+              "reason": "The visible subject is a tram stop, not the selected exterior of a metro or railway station with an adjacent street or parking area. No station building or parking area is clearly visible, and the scene does not concretely illustrate the article's monthly street-parking fee. One or more required concept elements are not visible.",
+              "source_url": "https://unsplash.com/photos/a-white-and-blue-train-traveling-down-train-tracks-hKUfGIVzShc?utm_source=uutistenlukija&utm_medium=referral"
+            },
+            {
+              "approved": false,
+              "fit_score": 4,
+              "image_sha256": "85e21b9b113b7b06bdd894d47bdd0f58cb67b536fbe9f6a6c63a89499166c93b",
+              "license": "Unsplash License",
+              "reason": "The main subject is a tram stop, not the selected metro or railway station exterior. No station building or adjacent parking area is clearly visible, and the scene does not concretely illustrate the article's street-parking fees. One or more required concept elements are not visible.",
+              "source_url": "https://unsplash.com/photos/a-silver-and-black-train-traveling-down-train-tracks-CTt6XzEZHks?utm_source=uutistenlukija&utm_medium=referral"
+            },
+            {
+              "approved": false,
+              "fit_score": 2,
+              "image_sha256": "1604776a94abc0824c23fa60925927052c7adcb937ec056d328f10abcf6f1c73",
+              "license": "Unsplash License",
+              "reason": "The image shows an interior escalator, with neither a station building exterior nor an adjacent street or parking area visible. It does not concretely illustrate the article's parking changes, and its location cannot be verified from the pixels. One or more required concept elements are not visible.",
+              "source_url": "https://unsplash.com/photos/an-escalator-in-a-building-with-a-person-sitting-on-it-GiKAFd4CC-o?utm_source=uutistenlukija&utm_medium=referral"
+            }
+          ],
+          "concept_rank": 2,
+          "outcome": "no_qualifying_candidate",
+          "provider": "unsplash",
+          "queries": [
+            "Espoo metroasema",
+            "Espoo railway station exterior",
+            "Espoo metro station building"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 2,
+          "outcome": "no_qualifying_candidate",
+          "provider": "google",
+          "queries": [
+            "Espoo metroasema",
+            "Espoo railway station exterior",
+            "Espoo metro station building"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 3,
+          "outcome": "no_qualifying_candidate",
+          "provider": "source-news",
+          "queries": [
+            "cited source image"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 3,
+          "outcome": "no_qualifying_candidate",
+          "provider": "wikimedia",
+          "queries": [
+            "empty parking space street",
+            "parking lines asphalt",
+            "pysäköintiruutu asfaltti"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 3,
+          "outcome": "no_qualifying_candidate",
+          "provider": "pexels",
+          "queries": [
+            "empty parking space street",
+            "parking lines asphalt",
+            "pysäköintiruutu asfaltti"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 3,
+          "outcome": "no_qualifying_candidate",
+          "provider": "unsplash",
+          "queries": [
+            "empty parking space street",
+            "parking lines asphalt",
+            "pysäköintiruutu asfaltti"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 3,
+          "outcome": "no_qualifying_candidate",
+          "provider": "google",
+          "queries": [
+            "empty parking space street",
+            "parking lines asphalt",
+            "pysäköintiruutu asfaltti"
+          ]
+        }
+      ],
+      "selected": {
+        "concept_rank": 1,
+        "fit_score": 8,
+        "image_sha256": "f6f6b33e8ca2aa5b9b3ae6b5751bffd26b27883a5314d906902fc8ca8fa95f50",
+        "kind": "real"
+      },
+      "version": "article-first-v1"
+    },
+    "source_url": "https://unsplash.com/photos/cars-parked-along-a-suburban-street-with-houses-aPVB9NVc2aI?utm_source=uutistenlukija&utm_medium=referral",
+    "stock_provenance": {
+      "download_tracking": {
+        "successful": true,
+        "url": "https://api.unsplash.com/photos/aPVB9NVc2aI/download?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw5fHxjYXJzJTIwcGFya2VkJTIwYWxvbmclMjBzdHJlZXR8ZW58MHwwfHx8MTc5Nzk2NjEyN3ww"
+      },
+      "image_url": "https://images.unsplash.com/photo-1778961419964-8d440523c5e3?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw5fHxjYXJzJTIwcGFya2VkJTIwYWxvbmclMjBzdHJlZXR8ZW58MHwwfHx8MTc5Nzk2NjEyN3ww&w=1536&q=80&fm=jpg&fit=crop",
+      "photo_id": "aPVB9NVc2aI",
+      "photo_url": "https://unsplash.com/photos/cars-parked-along-a-suburban-street-with-houses-aPVB9NVc2aI?utm_source=uutistenlukija&utm_medium=referral",
+      "photographer": "Linus Belanger",
+      "photographer_url": "https://unsplash.com/@linusbelanger?utm_source=uutistenlukija&utm_medium=referral",
+      "provider": "unsplash",
+      "query": "cars parked along street",
+      "retrieved_at": "2026-12-22T19:02:40Z"
+    },
+    "stock_provenance_sha256": "a3f8688ee207f0e099dc23c5d4017c9551b6d425cb252f3eeca38afab5817fab",
+    "url": "https://images.unsplash.com/photo-1778961419964-8d440523c5e3?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw5fHxjYXJzJTIwcGFya2VkJTIwYWxvbmclMjBzdHJlZXR8ZW58MHwwfHx8MTc5Nzk2NjEyN3ww&w=1536&q=80&fm=jpg&fit=crop"
   },
   "new_article_files": [
-    "uutiset/nuorten-tyottomyysaste-nousi-25-7-prosenttiin-marraskuussa-faef16e65b7b/index.html"
+    "uutiset/espooseen-45-euron-kuukausipysakointi-20-alueelle-c9323addda8b/index.html"
   ],
   "files": {
     "0bce47347326f83e8507a46c6b0c3bdb.txt": "f1a2b584ad8690f8447736e1c18c93360e63182fd2e6fe49ec7359a97c9b40c5",
     "404.html": "74b2d7fc1dae67357db02ca05931292837b7bb66fb1a9074045721d4e36141e4",
-    "_redirects": "62721f94f3202012acbbe74da2d9757f4dabaf2204846dd296bb7cd354e1e866",
+    "_redirects": "89fea58340e297195d124e6d4360bc22a35c27613b631a6a2ad561b6b9ee7f20",
     "ai-kuvat/index.html": "a8b2392533a1ce9f54d2e493247e7afb90567e2e1aa1595fbea0ca43cab30278",
-    "assets/search-index.json": "8711b0343de29017807e846e606d2ae7b885538b5938492000f555552f4e7776",
-    "categories/kotimaa/index.html": "2e348442eba1ead22e31b5f2eda432fafb2412b46a65ac93752f0ba123293bba",
-    "categories/kotimaa/rss.xml": "88949e9caf335a8c82d90d79ca204b33afc0c1b9bff186443cc4e0e202333c1d",
-    "categories/kotimaa/sivu/10/index.html": "b5dc9e56364857b8847e5b6e11dc47a412a6ddcda781932d17dbbbee8047f82f",
-    "categories/kotimaa/sivu/11/index.html": "78425052ad0f51ab7a3721de8b3e9bbdbc7a72d0772e3336ac2e0e90eb42b7c7",
-    "categories/kotimaa/sivu/12/index.html": "40f4f847b5ec958c0e340abd681eebbfd9935cdabd8fb2d076b5b5e4db0b9af9",
-    "categories/kotimaa/sivu/13/index.html": "334ebe360e6bb9417b6f688bfb4de552bce3f27c5f7e9b1218d3fe38418d1ba7",
-    "categories/kotimaa/sivu/14/index.html": "e40b880eef6fea6bee3c6e31c348a178f70041502241b1fac50dc8271ebdcda7",
-    "categories/kotimaa/sivu/15/index.html": "cc57990fdad26b4e3f568e06bcddd272525a71400a63c05e42a0ba3df414eb2a",
-    "categories/kotimaa/sivu/16/index.html": "17bb7ee1a878359df49ae28cd78c62f57d9c3e97fb32ac59a717d57c8f1416ff",
-    "categories/kotimaa/sivu/17/index.html": "806a41141b8a5931ee80fc95b548494cb8be5138d81e1b42f72511cc67812d34",
-    "categories/kotimaa/sivu/18/index.html": "05f22ddaa18533f5196acba1af337f4480bca70362e8a907afcab253dc76bac3",
-    "categories/kotimaa/sivu/19/index.html": "8724c84adcd93991f96ce669ba9cc33821776b7bcfe93aec1aa9f07218530179",
-    "categories/kotimaa/sivu/2/index.html": "d3fc278c31055e68d5fdbefb24e4738d2906e343f2d753b115e5d27bbeeee567",
-    "categories/kotimaa/sivu/20/index.html": "dfc0c3ae01ee79419b1f5849cf2bde5d10f04c3ee8867021ac1013bfbecfce02",
-    "categories/kotimaa/sivu/21/index.html": "cb450712988860632d888dc764f35f2bfd8fb07913480afb8464ca0cba6ba580",
-    "categories/kotimaa/sivu/22/index.html": "5fe1fef2d77a9904fa559dc1c238b501a04806ee71722b8c924702ef9ba32396",
-    "categories/kotimaa/sivu/23/index.html": "a8d807b417bc5cb32d1850d7962ce38ef64342a7836bd157e7b278cdacefb52e",
-    "categories/kotimaa/sivu/24/index.html": "0a7397f279f743e41d72f02c457e72257c80ef15ac8ad7cb91588cb5dfce9756",
-    "categories/kotimaa/sivu/25/index.html": "0863310a2d1ca48fdf84f7b2048ac9a1a1bbccfc6e2437e27f887c8ad5ccb581",
-    "categories/kotimaa/sivu/26/index.html": "c2a70b1802652b74b4710b93dfd9854790990d74e25cb95db4e878ff61f7e6e1",
-    "categories/kotimaa/sivu/27/index.html": "6b0cdcf1becffc0e14c3bbb07d4ade7533474fc1242e714065ff3beb2b8e11ec",
-    "categories/kotimaa/sivu/28/index.html": "e64d9f5fff0f5a03469e4bfe2321387ce12436466df3441464b7304fb764edb6",
-    "categories/kotimaa/sivu/29/index.html": "74055031242ca21ad48f490ac477ddca8bdcb8439590e825433f7f2caf78458c",
-    "categories/kotimaa/sivu/3/index.html": "ccf9d10e541a891c2b1c6fe5fde29546b43e44b9c160e3197de0a6b7800741aa",
-    "categories/kotimaa/sivu/30/index.html": "7a62eb3265b2f0fc8d24c12f9daacdad858546ac26d16f1b9526a08d495f9a1f",
-    "categories/kotimaa/sivu/31/index.html": "bdabe0758d06bbd9fdac7587ce0b39d1e2a6bd7dd958fc8ee480309008d0794e",
-    "categories/kotimaa/sivu/32/index.html": "a9bb058329a00e4c05599359ae3eba7a039fa39d32fbad0cc83a1292a00f5496",
-    "categories/kotimaa/sivu/4/index.html": "a74000f54eef45840b104bc1af0be573002d5ae19c9a23189ef7042904fe8fd9",
-    "categories/kotimaa/sivu/5/index.html": "fe76491ae692d98c511e3ac18f6a483f1e24fa17dde0acfb882d29a9572c6b32",
-    "categories/kotimaa/sivu/6/index.html": "122a18ab977c1027e9dea28289a91b4b8275fa90975e8b399713d2131fa80905",
-    "categories/kotimaa/sivu/7/index.html": "c548af71c8c67d29049ba1c8bd62e952fed46bb93407488bb037d7c81fa69963",
-    "categories/kotimaa/sivu/8/index.html": "69ff116492a626d0ca345563a574135b86952c881c75ea386355eb263e26126c",
-    "categories/kotimaa/sivu/9/index.html": "6bd4731af3580ef86ee26d76715e745abb1af3a92513c95e7901696e5c4e786a",
+    "assets/search-index.json": "7b09b7f468b09d7b2ed22eca0ce1bbb722c6d9fcdec935a36d81a38d17cd5be9",
+    "categories/kotimaa/index.html": "d67dbc55df60d9350e59e8aa66bff77bb2dcfb3681c437ec50819b991872fec6",
+    "categories/kotimaa/rss.xml": "b0f391bdf9d8e26157e2fde1534a2484aa47ab72e3874000e30cf22be667fc6a",
+    "categories/kotimaa/sivu/10/index.html": "76f0b75f42e434aba1e101558c2cdcd728c08316e5fe0a98d9b4b1de0e71a7ce",
+    "categories/kotimaa/sivu/11/index.html": "4d9be7f2a65f4fffd7f58fe671958ac83ebb24694769df80f3d8281242634985",
+    "categories/kotimaa/sivu/12/index.html": "a20d7c1fce64a0bc3c6690d2971ca98c36e9a770966b00c9847819c93536ba43",
+    "categories/kotimaa/sivu/13/index.html": "fff79201b0f85e94b67d35f83e6080f931473f6e84b1a84c49dc9d5963e408a1",
+    "categories/kotimaa/sivu/14/index.html": "b1f3c1ef670ff84a53bc085f66e7720f5da68b3c9c17bc0f1132c6bd629d88a3",
+    "categories/kotimaa/sivu/15/index.html": "2a6d5e22a477dc37e9eef7f4d7b9bf4cdfbbaa0392bf1de75f8d11d2a546b30b",
+    "categories/kotimaa/sivu/16/index.html": "5a60014256e5183f6e04f1d4cb57651009f4c9f3f423d982be9c69eb70d5e98f",
+    "categories/kotimaa/sivu/17/index.html": "d9c3ce906ded75ee71ffa2073c58bd224fca384eaf8a60a93f736142301e794a",
+    "categories/kotimaa/sivu/18/index.html": "703b5bfe6acd0ee252e3aa9b4846f6575c21043c36c6fce059ced7d42a1bf5a9",
+    "categories/kotimaa/sivu/19/index.html": "279d673130a2a91dee2aabb8fae7dcf1149debefa3844968498af77151a92565",
+    "categories/kotimaa/sivu/2/index.html": "5e91cbdd7fe2de4ec99af4a188bcfb74e66ca632de6449a6a95ce15dbc3b2c8f",
+    "categories/kotimaa/sivu/20/index.html": "6866bce2939afafaae172ec4497b8d62da9fe3d6a9fd8e61292d23a502f2529f",
+    "categories/kotimaa/sivu/21/index.html": "eefdbb68af110d75da0131d469623ceedcf42141cfe2430846400152a428f956",
+    "categories/kotimaa/sivu/22/index.html": "6db82de81101ea4dd9a085f974e41e56c7c22ca59b048af889ec4ad0a4b3b7b8",
+    "categories/kotimaa/sivu/23/index.html": "cc054ef26409fc82f127e19fc70573bce71db3016de6d2b9e9b909f98f018aac",
+    "categories/kotimaa/sivu/24/index.html": "854a8068138922a7eda0306dd0fe8142f69ac2ce8b17ea03d8bfcb3d349e2444",
+    "categories/kotimaa/sivu/25/index.html": "d6b6b7f949ad9d450101c0db6602c793b9b71dd8fe1642c6f22bcd66d88ab7d1",
+    "categories/kotimaa/sivu/26/index.html": "34efdcb2769149c83b320a10196a0c2758a893e0957f7b7a8157f1e8d7c7898a",
+    "categories/kotimaa/sivu/27/index.html": "d69a75f72244153dbcb0ed518c83e9d1cfbb251f6307d9789ddfcad7b4a417b9",
+    "categories/kotimaa/sivu/28/index.html": "311f78e57f770333b213daf91a2a7ef45f2ed0f27714d1167a5b730008e0c041",
+    "categories/kotimaa/sivu/29/index.html": "021887066fc1e3cdd8629a9ff03db6e878810122aa44164f859d18eed95d4da0",
+    "categories/kotimaa/sivu/3/index.html": "da8aa21c39f02e22332200002c7d8f6b94329d8101ee1a16fe4f4b27a3276e99",
+    "categories/kotimaa/sivu/30/index.html": "19d444ec8951aada0874803faafdd4c09f9a70db36fc89f493dc18e1a4b73e74",
+    "categories/kotimaa/sivu/31/index.html": "8dde81e42fc2e174e0358f07393e9e9a039e986b548345fb209faf1ade5c4c09",
+    "categories/kotimaa/sivu/32/index.html": "e3af8737bd70939776d65c465f4f3baf0992b871594b3ac2ce77f1e0cfa270a8",
+    "categories/kotimaa/sivu/4/index.html": "c5d6740c1925e9e6e7f868b7b0ebd7e434271a791636cdedd6f808b512fc9836",
+    "categories/kotimaa/sivu/5/index.html": "c337da32739187a3185f3e1f4b63686b5803bab963c2d0c578e79658ed7a6e8e",
+    "categories/kotimaa/sivu/6/index.html": "44b0934a176c59e51e0f616c02765917d882220c2af39c091bb5e231ddd97723",
+    "categories/kotimaa/sivu/7/index.html": "ced62a296172c35c3e82e9df7609bb16fe3248b57052b0716b80bfcf44e68b1c",
+    "categories/kotimaa/sivu/8/index.html": "336d10dbf91cbe60e276748fde393beaa4a2618be1daf6b19ae4c6e56b703f8a",
+    "categories/kotimaa/sivu/9/index.html": "924202d4301242848213ac152c884f6c420b494537b622331986e989b6e7bb34",
     "categories/kulttuuri/index.html": "0b3d8dd086d0965f895604516b908253d306eda017680f06993b42556d58df92",
     "categories/kulttuuri/rss.xml": "f6e8f4bcc819d8d8819293c990dcf92ce0de5b9940c2d4bf505f3793144821ce",
     "categories/kulttuuri/sivu/2/index.html": "85e13a9291f2eb6330a9b453c785af8a2230f99679b9b1e33855d1f6fcf1b8a8",
@@ -82,7 +482,7 @@
     "data/junavahti-history.json": "355f0eadfa54632f8e4178fb27d015d60a9bf4db4b1ead5f7077415fdf62ebc0",
     "favicon.ico": "a3e9191f39ad1a254e6e26137eb27fc6d897c45aab4d70c57aa3bfd30848be9f",
     "haku/index.html": "f8f52d1e7d672fd55873f50b1352f09a6a5dae53f33cb8d54ccf6ab0990dd1bc",
-    "index.html": "0446f8188ceaefe4d5e46631a6ee6db8c8d0af8ff0da523182216a6d7619fc50",
+    "index.html": "b7452353961121c2395d5bf4a00c23dc3f80fec834187b3935054392c408a670",
     "junavahti/index.html": "dbdf0a56cbe46a6097576582d88fc86e24798d44463ec074187375bdfb0b1861",
     "junavahti/junavahti.csv": "2d1efc4fa3a3ea29a1a65e4c27ff4716859471835413a0bc1a70907c557ac3d6",
     "kalenteri/kelan-maksupaivat-2027.ics": "80301437898cd87a6f349e81360ece706a0fbaff0c225e8d62b6dfb8c56ae4f9",
@@ -1650,7 +2050,7 @@
     "mvp-assets/ffd38ad3ccfa538d38b43baba1f42c1d9d00c6a1f9c4b027ab925a61d5f80974.jpg": "ffd38ad3ccfa538d38b43baba1f42c1d9d00c6a1f9c4b027ab925a61d5f80974",
     "mvp-assets/ffe1ad8b8cdf278f466f2f1d643cd6aea5028a774b62856acac2220d502d66da.jpg": "ffe1ad8b8cdf278f466f2f1d643cd6aea5028a774b62856acac2220d502d66da",
     "mvp-assets/fff5bba226ac75008c92d270c58cb9a1aa786cb9706b34fcea217b81add872c3.jpg": "fff5bba226ac75008c92d270c58cb9a1aa786cb9706b34fcea217b81add872c3",
-    "mvp-assets/header-data.json": "5fdcc111ed1faaae4f92fd07f9d14fa081f2c41b68640f28fba673aeb7b09943",
+    "mvp-assets/header-data.json": "30446a1dbd08c8fa4977942406aa4c1bb699264366f435779c4f82ba72342824",
     "mvp-assets/header.js": "cc868695f8df082f46d450661e1703788e12c3d77f992dd2011100b097d7f360",
     "mvp-assets/images/apple-touch-icon.png": "5fadb5f25ffc7825df52d47d65a79cba7e0d04f057a29c7e4d03262900aac2f7",
     "mvp-assets/images/categories/kotimaa.jpg": "b6c59392b7191645fe4686781c8ba119a308afba16fbae0980d9c49e5d02c623",
@@ -1674,7 +2074,7 @@
     "mvp-assets/images/og-urheilu.svg": "797bb8b906724b791e08a0439c2cb6279a7689c69587ed249f87d5e6e9dfdb6f",
     "mvp-assets/images/publisher-logo.png": "d36ad588267df4482c916c646ea1ece5d2e29af5617660e246994dc0bdc46993",
     "mvp-assets/oma-kunta.js": "79b9290e587755e949e6f59b7743d48cf35e31537a4f224ef87cee4ce6696632",
-    "mvp-assets/oma-kunta.json": "246319e9e32e583806d230883258d57e86f01dc533243bae823702bfea02c299",
+    "mvp-assets/oma-kunta.json": "3c7535e9f1539c09cd88392105bc03da4c8ca4982dae9c84ed7c1f589d00b053",
     "mvp-assets/portal.js": "f1bf8af10cba602365381f066d77ed1689918fc6ae87b927da5ba26da38afe49",
     "mvp-assets/responsive/00c7fdad5796f1b026f223b3d287cd98c40029d89de041dfcbb5302e8aadf76b-160-01f23f05a9ba069dfd28b6da7076e231e86f1172f3424559170c059dffda9a33.jpg": "01f23f05a9ba069dfd28b6da7076e231e86f1172f3424559170c059dffda9a33",
     "mvp-assets/responsive/00c7fdad5796f1b026f223b3d287cd98c40029d89de041dfcbb5302e8aadf76b-320-00022078f8df99c1c52dc3a43887d015dc268b058c81188ad5644e58e0e3f6f3.jpg": "00022078f8df99c1c52dc3a43887d015dc268b058c81188ad5644e58e0e3f6f3",
@@ -1704,8 +2104,6 @@
     "mvp-assets/responsive/7625e78369d2101fd6a833d87df55d2712659f4cd1eedfa6c38fffe317019664-320-cf4944879c17a6061232cc4a3d5c1b0869afb16ae950ed5f45e324ca7f92b685.jpg": "cf4944879c17a6061232cc4a3d5c1b0869afb16ae950ed5f45e324ca7f92b685",
     "mvp-assets/responsive/7929afad6597bfd58107c7568e3d26bcaba58552cd7ed9e495d908af7b7b9586-160-db7a22621e262367e81447b7f2649af85e8709e473739d0c6139b9235644eafe.jpg": "db7a22621e262367e81447b7f2649af85e8709e473739d0c6139b9235644eafe",
     "mvp-assets/responsive/7929afad6597bfd58107c7568e3d26bcaba58552cd7ed9e495d908af7b7b9586-320-c4b3b8b1ee28f37e5471c53e4f5907ce0e7647a2324d5825c2530bfeeead0a77.jpg": "c4b3b8b1ee28f37e5471c53e4f5907ce0e7647a2324d5825c2530bfeeead0a77",
-    "mvp-assets/responsive/8009d01bb718cdc098d62ca05c506f71d69254f94d1c70732a3aaeb95f4fd94d-160-2628dbcaa88c3dfdf60cdd2ef068618d32cd51d97c2e26f6c95449a199aaa0ab.jpg": "2628dbcaa88c3dfdf60cdd2ef068618d32cd51d97c2e26f6c95449a199aaa0ab",
-    "mvp-assets/responsive/8009d01bb718cdc098d62ca05c506f71d69254f94d1c70732a3aaeb95f4fd94d-320-dcd7ae57fa577ca2ddf31b836130784b551395ea8f31735f3a0867a73c757372.jpg": "dcd7ae57fa577ca2ddf31b836130784b551395ea8f31735f3a0867a73c757372",
     "mvp-assets/responsive/86f8a48fb06f7132b90c9a1123dbb74860a8813f6cd50f0a0c28955eb67ed1ee-1280-ce733a7b216c1c8debb91ca8bbded53be5afceba8cb9c1caf7aa7090093457f8.jpg": "ce733a7b216c1c8debb91ca8bbded53be5afceba8cb9c1caf7aa7090093457f8",
     "mvp-assets/responsive/86f8a48fb06f7132b90c9a1123dbb74860a8813f6cd50f0a0c28955eb67ed1ee-640-7fb569738a47a830549bed577a554b609fa1eb6ef4928e42109dccc473cd7095.jpg": "7fb569738a47a830549bed577a554b609fa1eb6ef4928e42109dccc473cd7095",
     "mvp-assets/responsive/86f8a48fb06f7132b90c9a1123dbb74860a8813f6cd50f0a0c28955eb67ed1ee-800-716a9de7b967f18c26a6398212c1712af51fc45304efe48a3d7c6cc706729a64.jpg": "716a9de7b967f18c26a6398212c1712af51fc45304efe48a3d7c6cc706729a64",
@@ -1735,7 +2133,7 @@
     "mvp-assets/style-readability.css": "a491ba9dc9db4e113193d154d87f4604b5ed7a0c7cdb6ad2257aee29c62b7101",
     "mvp-assets/style.css": "d64276bdb29931cc23237d9713fbbf48dfab69af7c93fb0003b393489d8ae7b8",
     "mvp-assets/tanaan.js": "e28e8ebc0fb7562346647f436444088da45c19f8fcc48f2f9c7b5306e8c2b1ae",
-    "oma-kunta/index.html": "d88c83975f42c57b4149102aba19b24366402e8ab1cc72efe7173c9eca493760",
+    "oma-kunta/index.html": "b6276a414ef87eb69a7f77910e2c35b6bcf39fb44f08642ac788fc03e8d63261",
     "oppaat/adventti-2026/index.html": "e7b52da32622c9d4028f60a17d54c3778bc80e0801f30ebc7e43fb1bd74235ea",
     "oppaat/adventti-2026/index.md": "a0a5f548144eb035ef5100a9a6e1c21f3aaeba33cfad8d53fc1cce61213bbb89",
     "oppaat/black-friday-2026/index.html": "8b0e0985a634fee372a6a94c0287018be001bb8cd8887705796a295604be1f56",
@@ -1811,61 +2209,61 @@
     "oppaat/veronpalautus-2026/index.html": "f469cd829df5a709133756721003a8c35076a42c758707b4d272d89411dbfe03",
     "oppaat/veronpalautus-2026/index.md": "e3376272ee2839af9ecb56d5e27b28723de9bea673e4c4836aa7aa81e94bb9fd",
     "robots.txt": "6dc23d5568c5bc8604aa1f40cc531e4ba269d6434cad28e660c4d327f2527a13",
-    "rss.xml": "2892b5cc23ff6a3873b429c684fc2c2b54e8f1a6ef28db2c26ba3de02a42bd1d",
+    "rss.xml": "80ad153a45d4a629a04b3006ef24bb67023d30a1a2d7ecde5523c35004d667c8",
     "seuraa/index.html": "e8e0e93ac0ccb709ca10347da089f7e12df454f0a5a431cd5983c53d522049f9",
-    "sitemap.xml": "784ce041d0556a317966572e606cc054c532f7570c324d3b3dfafa6c6249bad8",
+    "sitemap.xml": "138bc95dde0dbd056914a12718a05e4dcf07b1a1fe71096da2a1882aa70f9240",
     "syysloma-2026/index.html": "357ea1135f18306c5d327851c1204c4c980d126c64ba9652c62e2737e094f23c",
     "talous/menetelma/index.html": "3bdc4d9c80c3f8dffe2a3a3d5a9d0473e72b4ac54504231f2cfea12d4e9b9364",
-    "tanaan/index.html": "d42617d1ef485e835a1e326d31fe6063284af925d61fb6198526476d45a6d5c3",
+    "tanaan/index.html": "e3a79b0fa5de0a9bed29fa934c7e272a95beb2b10f16b19393a922b05391dcb9",
     "tietoja/index.html": "1855f5f9654eb13bc99c06f961d9f4c37cf6f14b034f1bd8c040d2b92df83b18",
     "tietosuoja/index.html": "055d8ff1669e7585bd9d4f90e53cadc7ad8b5a909df39316bd92e588ac71fb1a",
-    "tuoreimmat/index.html": "10ce03528566f3965c12709291781ab5b0554b00ae1035bc66f678a1b012e5ef",
-    "tuoreimmat/sivu/10/index.html": "af0c8b65a5d2b38b70622df4edcff5747d32e9510ad389e6d988b817aaaf2236",
-    "tuoreimmat/sivu/11/index.html": "8495c05900318e20f7b39a3fca7b654a1aed268696247d92841e3ffd90e3e6a0",
-    "tuoreimmat/sivu/12/index.html": "c45272b46a1448a1a849b108d650cc699ad86523679345d51bc4c3d361ea5606",
-    "tuoreimmat/sivu/13/index.html": "7f1f11d26e481ba63284023f1a1963f135983326d4c2a21d74bd67f07d34ad70",
-    "tuoreimmat/sivu/14/index.html": "f9325cd3cb951b89cfafc326e6ffcebedd9dbfff55d5583d4337ef97baa794ff",
-    "tuoreimmat/sivu/15/index.html": "a3cd44d1c18bc8f9d70e3b75a8f74148262612dca7ccf49c11c4cb85af5a0527",
-    "tuoreimmat/sivu/16/index.html": "9863e0362469dab5d12acf4c38eb1b26fd365cf3d9fac12fd47f22b6e3e77383",
-    "tuoreimmat/sivu/17/index.html": "e6d39161d51cd6661bc8db3fd9ef43267b2c79693a36a4897e0f4b9435620466",
-    "tuoreimmat/sivu/18/index.html": "86191e58b0515da7c5ab63bf788e22b5d7b7b8ec4664892b9bdea99ceb249b50",
-    "tuoreimmat/sivu/19/index.html": "45b4fc3719b5f56b860300b062c1240e9dfb2c49a3be19eed3cc6bf619635e5a",
-    "tuoreimmat/sivu/2/index.html": "f15132f3026bb3f75a01704d12b5073e3fbe6724916d9a0a6cefd482108620be",
-    "tuoreimmat/sivu/20/index.html": "bf9e06f24ead1e310dfc8e9cfe0271c49c13331ac6e8707aa7910a08b16496be",
-    "tuoreimmat/sivu/21/index.html": "ac294aa71ee2b2920bf322bad15349259a79592a425af84e92bd9380f9c89ed4",
-    "tuoreimmat/sivu/22/index.html": "a767c217300aa55e47646ed899c1d7a6aaf08cdce621e1a04ee4c7706c11d9cf",
-    "tuoreimmat/sivu/23/index.html": "fcd3f97b9b19b210aff87a7d898b46314ed09ce2c76ef1ef0040c2e1be1be2d6",
-    "tuoreimmat/sivu/24/index.html": "7962ee753cf2d645965d0ef93f7f86b3c8882d9628f24dbf077fa2acfde23d33",
-    "tuoreimmat/sivu/25/index.html": "373c7e7fcc3270a2517087237fd15625df01680e82f4d09636e1b1abba39fe14",
-    "tuoreimmat/sivu/26/index.html": "c801bb9219bc970c97992f4e0c6cb645fba3af59a93198eb09a535365a33d4fc",
-    "tuoreimmat/sivu/27/index.html": "5c291e7efd7a2e97de7917777112b65818dc78039ae1a60613e2f0230e050644",
-    "tuoreimmat/sivu/28/index.html": "21aafa9274725b4451b1a4fa8854669eea7c04d6abad2f3fc1d2ac92cccba6af",
-    "tuoreimmat/sivu/29/index.html": "fedebde17fd7ee5a1e867b3bab204d71f6ab54aa1bcd452921793249a65490d1",
-    "tuoreimmat/sivu/3/index.html": "28a92cdffa87c3c5c99fa8a9734cf3e3d3ab3f2398c423d97f2f9f03d5fdf645",
-    "tuoreimmat/sivu/30/index.html": "388c596d66be7b1353a3ddf9e3d1f00b9e0f19d0e42b53bb343fa07296532ed0",
-    "tuoreimmat/sivu/31/index.html": "de4a1eeca57e6312244a0498d659e5a57902a8a0514d5b6d0b8db1a9a656508e",
-    "tuoreimmat/sivu/32/index.html": "4f98d5e976192cd93703871d89f799170521155b2a02d1de419d103998562f05",
-    "tuoreimmat/sivu/33/index.html": "a3c9cc21a07ff0c5974480215ab5e10cd44f7c16c4423a13d5f986333e39fed4",
-    "tuoreimmat/sivu/34/index.html": "10d8b3510c8d707d276b600ef972feea92b7a0b5780d6619c3cbe8781462ad57",
-    "tuoreimmat/sivu/35/index.html": "185e5380f6a346f0331cbabb7d902e92cf92f4af59744e9a28869fa6d6ccc73e",
-    "tuoreimmat/sivu/36/index.html": "9121c54a649f1d6fae4a96d99191c2556dc74f40a0f48397ab831294677ef92d",
-    "tuoreimmat/sivu/37/index.html": "590ba99aee6f5d8e0f9b334a64c0d0f9319a2e057c0a2f23b74824a0aa68ba3a",
-    "tuoreimmat/sivu/38/index.html": "00ffb60e6be693e2e32093f8594c4e4cb589bbb24429cfdff4a64ddb24071434",
-    "tuoreimmat/sivu/39/index.html": "b0b0ac678b19000fc1b706dd6ac6d1a96b2d8db7b05c49cfcdb9e7322e039278",
-    "tuoreimmat/sivu/4/index.html": "33b5ef12e37b98e0acccb5647229d555dcd946b67f333ca6fd1ef8ac9f5b87c0",
-    "tuoreimmat/sivu/40/index.html": "8f86ba3b027c5b2cc1f9f7cca8ebb70f1dbba4b40cb29a35a69111658be23844",
-    "tuoreimmat/sivu/41/index.html": "dd2b0d4f0f658ba44651b4bdf4bb9e45866297feb9ee55fab0f38e54e4fc2de7",
-    "tuoreimmat/sivu/42/index.html": "f33a4e86f409e306c13b3d353837044cc513dc1b9d15e809e954f0aa571c1b51",
-    "tuoreimmat/sivu/43/index.html": "1105afa6e8a5c80ede19cb5c5e4fd88910628f00a94943f38d4a92befcbaf936",
-    "tuoreimmat/sivu/44/index.html": "8896ef6e403f7195d518468e0a52b592cbf63a8b09fb57603e283d4a591e3822",
-    "tuoreimmat/sivu/45/index.html": "f2e65f8702c8871aa108093adc718d66e44ef1d533c4463c4a82fc934b3449bf",
-    "tuoreimmat/sivu/46/index.html": "0d9c956ac43175abc3b663edfe5dea6dc218298b66968c7cb46e7c41580c5a99",
-    "tuoreimmat/sivu/47/index.html": "01856730a88a7e90963d14d72283c2ea21e7b10c1a86302d181dc328c5ddd2eb",
-    "tuoreimmat/sivu/5/index.html": "81c05244dc83d990a12858da386fc11a5051bedf289f3f98259dd420b8c42c74",
-    "tuoreimmat/sivu/6/index.html": "4117390ebf854cc1e9251dc63a1c5c8769ee042f70d25570f10573ad713a10b3",
-    "tuoreimmat/sivu/7/index.html": "08e388c20ef814ed63a1fe1d90731308878f1b766c6d14cfe25029a1e3384f08",
-    "tuoreimmat/sivu/8/index.html": "15bb429924d718da88a28ac3bee55de4ae66d7d9a069ab254999b12e5b76f784",
-    "tuoreimmat/sivu/9/index.html": "be4fb0999d75dbb92f8e86344cabf47cdec1912e3577670321b1e50e95f24543",
+    "tuoreimmat/index.html": "9010acaaaeb29a0b44a960088bf1b6fc36160fef7680d0bf7e78c493cd0cd9c1",
+    "tuoreimmat/sivu/10/index.html": "8f543240468cd4f1d53ace312518155c80ac390ef6ae11288a6fff63c433a850",
+    "tuoreimmat/sivu/11/index.html": "8211006d055293b473d1a5268893d4d17ff96d6832c94a5c93dd53c4aada7d42",
+    "tuoreimmat/sivu/12/index.html": "fc11cc2f8d217404ae59358179b3b12e53878483e4bf7ab9f08a845d057db55f",
+    "tuoreimmat/sivu/13/index.html": "69fa7b751a95386514748495ba4bc65c6fb47e37c6403d9d39b2aba04c4239f3",
+    "tuoreimmat/sivu/14/index.html": "61df55569cde4856f15c1d0e86da9022cdd4a7c4ed293a58a90da2ff39d51e4d",
+    "tuoreimmat/sivu/15/index.html": "d1503ab53e83d361f086d204e111acd7c1d0f02342da3dd35eec5f26b988f77f",
+    "tuoreimmat/sivu/16/index.html": "e39bc52aae9b9b6f5dd11397855c1a45bd021421260031bd4301282f779cffc7",
+    "tuoreimmat/sivu/17/index.html": "02758381c5ff52109ca1d0c00743b1cd584fab0706fa8c88f5024c9eadbc28a9",
+    "tuoreimmat/sivu/18/index.html": "0f0a1f1511609076b0ff025580f38ce431ccd84f3c329510fab296a47408ab03",
+    "tuoreimmat/sivu/19/index.html": "3a1f8be933aef4e442169dd3b8f8ebbc630b71d3a4708d7136aaaed2e979b3a0",
+    "tuoreimmat/sivu/2/index.html": "b92160ddcee4777c25f4e149daf268ec7c46b14d2a863bfd4dca2dfeb4201b9a",
+    "tuoreimmat/sivu/20/index.html": "25881f233df00267f07cd08e182209e1cd2c9b8803ea4abfa61995714ff02c07",
+    "tuoreimmat/sivu/21/index.html": "01d522b468c8d6da2eeeef6018445a0f6fc26de3e50a2f7e5c6464e7d288fb00",
+    "tuoreimmat/sivu/22/index.html": "8d126d69b51f9a4ca688c495b822b8e0a484aab9fd9c5ad7818201f0ffab3988",
+    "tuoreimmat/sivu/23/index.html": "d1deb0528e403eb1ad97378facef6ab3d5dafda2e6cf55bcecc0a4038eaad295",
+    "tuoreimmat/sivu/24/index.html": "ed637aaebb4c7796eb3455f708515f0274f5020ac93c21708b04f35b8e3b04d0",
+    "tuoreimmat/sivu/25/index.html": "fb7c6043a841f49944a325466226d3c408fa421f13775fdd5685d6318af726fc",
+    "tuoreimmat/sivu/26/index.html": "7855eac8cc139726140d7bbe7cdde532629716745ac18e4f461a252c986ec8ce",
+    "tuoreimmat/sivu/27/index.html": "be47d6152aac2952aef9264d47a816e3cd59647749b94c1b1a66b02d7b2f197b",
+    "tuoreimmat/sivu/28/index.html": "a2cd198531446c12d16dbba8abc1f4c4adf5e3a3d43d3099d3f30e8741a5ccde",
+    "tuoreimmat/sivu/29/index.html": "1b2c68769ef8e08af4de5afee94101ba8c9c54fa92530d0bc5421a9ae4835519",
+    "tuoreimmat/sivu/3/index.html": "78b029294afaa1714ab2b10c33c545b42b82e3a266b25e9b7eac214fbf2340f2",
+    "tuoreimmat/sivu/30/index.html": "0c92711bcb7a455da72b34c63c3c1465f108916c1f4c804d6832d4b7aa1a27a1",
+    "tuoreimmat/sivu/31/index.html": "f4dff8d613c6e2fcf69f50baa8e0eb75fd08e5cd1bb40297ec4d8627add46792",
+    "tuoreimmat/sivu/32/index.html": "5e21c49c19999eed55a5c2e46b3270b3360d29ebabcb947caa26fa93c8262599",
+    "tuoreimmat/sivu/33/index.html": "073e9f215081c194568ba5990f8409601884bd5aad63b822bd1eae3e45b6ec81",
+    "tuoreimmat/sivu/34/index.html": "b55e0b85b4ec2fc36fd398d2132aa5bea74e3c2030e3821381c8efe6ff66a280",
+    "tuoreimmat/sivu/35/index.html": "7c5b44c23a481936b05123f1ebce061f8e6dfb6cc06bcc9f32fd05234b52db8e",
+    "tuoreimmat/sivu/36/index.html": "9d8239edc3702315564e631bba58348004c68b09efdfc1efa73f5fec05c0ead6",
+    "tuoreimmat/sivu/37/index.html": "f1935bac2180cd778b1951a4436e5d3cceafbe4dfe2f414dfbcf2fbf7619d705",
+    "tuoreimmat/sivu/38/index.html": "8de498f6543675410dcb551df0100783e1f7041975e8528d9982b36a96f8e449",
+    "tuoreimmat/sivu/39/index.html": "70bcf42651984f600d24ccc84b2b78310ed8d8081fb11308698d801f3e4c795a",
+    "tuoreimmat/sivu/4/index.html": "cf8ca7bd8e4e507fbcc85e2c4fc7030a5f4567521ea1ce655a9952653ac0ad7f",
+    "tuoreimmat/sivu/40/index.html": "7efe14c738c3af7ec65e3af3d59a7c8c13dfa8690e95cb225a5f08a6260ac3fc",
+    "tuoreimmat/sivu/41/index.html": "c8cc98f58273091125dbedc43b98b1756189db58c55faf7e0db82fc111dff801",
+    "tuoreimmat/sivu/42/index.html": "fe9f684862d2df990a791c0de1a25f62b6d92af6a2ce97f4b165620b1977f4ac",
+    "tuoreimmat/sivu/43/index.html": "c0c1a06e9a4c7e3e570fc04b9a9e1a36dbe2be82e90100126012d15f3792c1fa",
+    "tuoreimmat/sivu/44/index.html": "7253afeb57b4cf9fe57f4e23b37b01b9f0775a7cd2de38f968c50525023e57b8",
+    "tuoreimmat/sivu/45/index.html": "ec4cb2c81b490e21070e9895c853684ed273b358075adffbcc4531e640a36e2f",
+    "tuoreimmat/sivu/46/index.html": "c00859422e83711308195ba9ee9df27ddb0c28ee8b1d68cb139a5b4fde43ff65",
+    "tuoreimmat/sivu/47/index.html": "a7e18e898296f55ac53edecaa4e8488a806228db1c961f1534569c219d9427ba",
+    "tuoreimmat/sivu/5/index.html": "bc23261095850f0ac0ccc69b93138a18cc5dff129002e78aa6ea914939ec03ed",
+    "tuoreimmat/sivu/6/index.html": "f6e1131011898985635e2cd85a0da98e173de66b7e9e584364532557dcc3667e",
+    "tuoreimmat/sivu/7/index.html": "1a499a21206e0d3fb44718b62296705b16aa72c915df27928f0092500d133080",
+    "tuoreimmat/sivu/8/index.html": "55038029dfe019688a9413ce137b86df4005d35083a036f5fe2a65770180e827",
+    "tuoreimmat/sivu/9/index.html": "0c014a19a7f2a80d493682f29f82f7e972a1b6d079995ba66d536e2c7088bcd2",
     "uutiset/17f3a9e55a5d4d88935f20a8572a23b2522e0894cb422211d2e7f4022b290d36/index.html": "f8bba59d140818710fd0b40e5ea2acd3f6d2506cbd877d3547afff9fc7ca7049",
     "uutiset/23759dbb8476ae59710577bdfd0d4cba3960e107147aed62bf13cbb38659c5c1/index.html": "4e8b636f577e02f15669e12445b1ab4b6ea95f13bc60ac86179b39f96ce0dc64",
     "uutiset/38c33234e1a7981b6f66bfd1545876e5e55061ef2fe11e6664dfa123c3800986/index.html": "1b3db1560585175d085bebc71afb133498c294c57a408510c54ed527f8695b68",
@@ -2004,6 +2402,7 @@
     "uutiset/espoon-varausjarjestelma-vaihtuu-kasittelyssa-tauko-43a5d49a3737/index.html": "e6c5adb0713c2ea24aee5f0eb5dbd7e0c6b1d4ce1370ec8e11730ac88e03b11d",
     "uutiset/espoon-yleiskaava-2060-ehdotus-tulee-asukkaiden-nahtaville-fef31841530a/index.html": "924e8db8bc4cdcf594f4b6496aa1fafc450182638d2373193fd0c7bb93f4a7b3",
     "uutiset/espoon-yleiskaavaehdotus-nahtaville-7-tammikuuta-6a1eabfdeb0e/index.html": "811e9b96aedd4c1901bc8c7a950683fd74eaa437ae56d02c54f02faa7723ff4b",
+    "uutiset/espooseen-45-euron-kuukausipysakointi-20-alueelle-c9323addda8b/index.html": "e05c62ffc279fbf57e40d8b9e5d7376ee40177b04a885fb120fc81c4b7c1f3d9",
     "uutiset/espoosta-loytyi-943-kiertotalouden-toimijaa-a88f8b19f7bf/index.html": "402abc6666c03fae7339d76895b8ce3c3eea42382f971454a88db6caab351feb",
     "uutiset/etela-koivurinteeseen-suunnitellaan-noin-135-uutta-1f3d2b8cfef3/index.html": "3625d6c96ba3f6d34c478472f65b85afba6b42fbb9e1cbb93b9a855772017053",
     "uutiset/etela-pohjanmaan-hyvinvointialueen-rahoitus-muutu-3ffc214b0810/index.html": "aaa0f59ccecec2fdb053da50cb57db80f82c5d75eef640f81ec04d84e15a3a9c",
@@ -3299,101 +3698,101 @@
   "packet": {
     "fixture": false,
     "image": {
-      "alt": "AI-generoitu kuva: Valkoisella paperilla on kaksi sinistä pylvästä, joista oikea on korkeampi, ja paperin vieressä on lyijykynä.",
-      "attempts": 1,
-      "caption": "AI-generoitu kuva. Ei valokuva tapahtumasta.",
+      "alt": "Kuvituskuva: Autoja on pysäköity peräkkäin asfalttikadun reunaan, ja vieressä kulkee jalkakäytävä puiden ja talojen lomassa.",
+      "caption": "Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.",
       "classifier_output": {
-        "category": "Talous",
+        "category": "Kotimaa",
         "concepts": [
           {
-            "depictable_scene": "Vaalealla työpöydällä on paperiarkki, johon on painettu yksinkertainen pylväskaavio. Kaaviossa on kaksi leveää, yksiväristä pylvästä vierekkäin samalla perusviivalla, ja oikeanpuoleinen pylväs on noin neljänneksen korkeampi kuin vasen. Arkin vieressä on lyijykynä. Kaavio täyttää suurimman osan kuvasta, ja pehmeä päivänvalo tulee sivulta.",
+            "depictable_scene": "Rivi tavallisia henkilöautoja pysäköitynä peräkkäin asfalttikadun reunakiven viereen. Taustalla näkyy tavanomaisia kerrostaloja ja jalkakäytävä pilvisen päivän tasaisessa valossa.",
             "must_avoid": [
               "people, faces, hands or other body parts",
-              "readable text, numbers or logos",
-              "falling bars or downward arrow",
-              "empty chairs, backpack or waiting room"
+              "readable text, licence plates or logos",
+              "parking garage interior",
+              "identifiable real building in a generated image"
             ],
             "must_show": [
-              "printed bar chart with two bars",
-              "right bar clearly taller than left bar"
+              "row of cars parked along a street",
+              "street curb"
             ],
             "rank": 1,
             "safe_to_generate": true,
             "search_queries": [
-              "printed bar chart paper",
-              "pylväskaavio paperilla",
-              "bar chart desk pencil",
-              "unemployment rate bar chart"
+              "Espoo kadunvarsipysäköinti",
+              "cars parked along street",
+              "street parking Espoo Finland",
+              "parallel parked cars curb"
             ],
-            "subject": "Nuorten työttömyysaste kahden vuoden vertailuna pylväskaaviossa"
+            "subject": "Kadunvarteen pysäköidyt autot, maksullista pysäköintiä Espoossa"
           },
           {
-            "depictable_scene": "Nuori aikuinen istuu pöydän ääressä kannettavan tietokoneen edessä ja selaa avoimia työpaikkoja. Pöydällä on muistivihko ja kynä, ja kuva on otettu sivulta arkisessa sisätilassa.",
+            "depictable_scene": "Todellinen espoolainen metro- tai juna-asema ulkoa kuvattuna. Asemarakennus ja sen viereinen katu tai pysäköintialue autoineen näkyvät samassa kuvassa, ja ohikulkijoita voi näkyä taustalla.",
             "must_avoid": [
-              "identifiable person presented as unemployed without basis",
-              "small children",
-              "dramatic despair pose"
+              "station outside Espoo",
+              "underground platform only",
+              "close-up of identifiable people"
             ],
             "must_show": [
-              "young adult using a laptop",
-              "notebook on a table"
+              "station building exterior",
+              "street or parking area beside the station"
             ],
             "rank": 2,
             "safe_to_generate": false,
             "search_queries": [
-              "nuori työnhakija tietokoneella",
-              "young job seeker laptop",
-              "youth job search",
-              "young adult laptop notebook"
+              "Espoo metroasema",
+              "Espoo railway station exterior",
+              "Espoo metro station building",
+              "Espoon juna-asema pysäköinti"
             ],
-            "subject": "Nuorten työttömyysaste: nuori aikuinen etsimässä työtä"
+            "subject": "Espoo: metro- ja juna-asemien ympäristöt, joihin maksullista pysäköintiä on laajennettu"
           },
           {
-            "depictable_scene": "Tilastokeskuksen todellinen toimitalo kadulta kuvattuna päivänvalossa niin, että rakennuksen julkisivu ja ikkunarivit näkyvät selvästi.",
+            "depictable_scene": "Asfalttiin valkoisilla viivoilla maalattuja pysäköintiruutuja kadun reunassa. Yksi ruutu on vapaana kahden pysäköidyn henkilöauton välissä, ja asfaltin karkea pinta ja kuluneet maaliviivat erottuvat selvästi.",
             "must_avoid": [
-              "other agency's building presented as Statistics Finland",
-              "invented building appearance",
-              "people as the main subject"
+              "people, faces, hands or other body parts",
+              "readable text, licence plates or logos",
+              "disabled parking symbol",
+              "parking garage interior"
             ],
             "must_show": [
-              "office building facade with rows of windows"
+              "white painted parking lines on asphalt",
+              "empty parking space between parked cars"
             ],
             "rank": 3,
-            "safe_to_generate": false,
+            "safe_to_generate": true,
             "search_queries": [
-              "Tilastokeskus Helsinki",
-              "Tilastokeskus toimitalo",
-              "Statistics Finland building",
-              "Statistics Finland office facade Helsinki"
+              "empty parking space street",
+              "parking lines asphalt",
+              "pysäköintiruutu asfaltti",
+              "white painted parking bay markings"
             ],
-            "subject": "Tilastokeskuksen toimitalo Helsingissä"
+            "subject": "Kadun pysäköintipaikkojen maalatut ruudut"
           }
         ],
         "version": "article-first-v1"
       },
-      "credit": "AI-kuvitus",
-      "depicted": "A sheet of white paper on a pale wooden desk shows two solid blue bars on a shared baseline. The right bar is taller, and a pencil lies beside the paper. No text or people are visible.",
-      "generated": true,
-      "license": "AI-generated image",
-      "license_url": "https://uutistenlukija.fi/ai-kuvat/",
-      "local_path": "media/86f8a48fb06f7132b90c9a1123dbb74860a8813f6cd50f0a0c28955eb67ed1ee.jpg",
-      "model": "codex-oauth:gpt-image-2",
+      "credit": "Photo by Linus Belanger on Unsplash",
+      "depicted": null,
+      "generated": false,
+      "hotlink": true,
+      "license": "Unsplash License",
+      "license_url": "https://unsplash.com/license",
       "pixel_review": {
-        "alt_fi": "Valkoisella paperilla on kaksi sinistä pylvästä, joista oikea on korkeampi, ja paperin vieressä on lyijykynä.",
+        "alt_fi": "Autoja on pysäköity peräkkäin asfalttikadun reunaan, ja vieressä kulkee jalkakäytävä puiden ja talojen lomassa.",
         "approved": true,
-        "article_text_sha256": "3e022f0f985bd0463aa29ca2c0e246ec527346670f4387067bbbe3601f2f8912",
-        "concept_sha256": "38209339a0e44319d61b830f41c4603837069f562915bce9ea9043c7e7717101",
-        "description": "A sheet of white paper on a pale wooden desk shows two solid blue bars on a shared baseline. The right bar is taller, and a pencil lies beside the paper. No text or people are visible.",
-        "fit_score": 9,
-        "image_sha256": "86f8a48fb06f7132b90c9a1123dbb74860a8813f6cd50f0a0c28955eb67ed1ee",
+        "article_text_sha256": "86045fd18ed52e76b77cb01134401a50720c977cf1dc5b2f03b32170d2c35ed5",
+        "concept_sha256": "93c87b61d1cc472783d8f4f9dd320396ecb11449c6d538d608000e32cb3f3a6e",
+        "description": "A row of cars is parked along a residential street beside a curb, with a sidewalk, trees and houses visible in warm sunlight. The photograph is soft-focused.",
+        "fit_score": 8,
+        "image_sha256": "f6f6b33e8ca2aa5b9b3ae6b5751bffd26b27883a5314d906902fc8ca8fa95f50",
         "model": "codex-oauth:gpt-6.1-sol",
         "must_show_visible": [
           true,
           true
         ],
         "no_people": true,
-        "reason": "The scene matches the selected concept and illustrates the article's year-over-year increase in youth unemployment with two rising comparison bars. The unlabeled chart does not independently establish the reported values. No visible defects or prohibited elements are present.",
-        "reviewed_at": "2026-12-22T18:07:10.191156+00:00",
+        "reason": "The parked cars and visible curb concretely illustrate the article's subject of curbside parking and match both required elements. The image does not establish an Espoo location or paid parking, and its soft focus limits detail.",
+        "reviewed_at": "2026-12-22T19:02:54.260840+00:00",
         "text_audit": {
           "examples": [],
           "readable_text_present": false
@@ -3402,157 +3801,143 @@
       "pixels": {
         "height": 1024,
         "mode": "RGB",
-        "variance": 6177.3,
+        "variance": 14452.7,
         "width": 1536
       },
-      "prompt_sha256": "23e63c3279825d29326303ec7b1e96ddd95b5471e1f497a36afa91f28b41e4d5",
-      "prompt_version": "imagery-v4-article-first-exact-concept",
       "relevance_check": {
         "accepted": true,
-        "evidence": "Vaalealla työpöydällä on paperiarkki, johon on painettu yksinkertainen pylväskaavio. Kaaviossa on kaksi leveää, yksiväristä pylvästä vierekkäin samalla perusviivalla, ja oikeanpuoleinen pylväs on noin neljänneksen korkeampi kuin vasen. Arkin vieressä on lyijykynä. Kaavio täyttää suurimman osan kuvasta, ja pehmeä päivänvalo tulee sivulta.",
+        "evidence": "A row of cars is parked along a residential street beside a curb, with a sidewalk, trees and houses visible in warm sunlight. The photograph is soft-focused.",
         "matched": [
-          "printed bar chart with two bars",
-          "right bar clearly taller than left bar"
+          "along",
+          "cars",
+          "curb",
+          "parked",
+          "row",
+          "street"
         ],
-        "method": "generation",
-        "reason": "generated from the accepted scene"
+        "method": "vision",
+        "reason": "Exact-pixel full-article score meets the 8/10 threshold"
       },
-      "review_note": "Tekoälyn tuottama kuva vastaa valittua konkreettista aihetta. Artikkeli kertoo selvästi, ettei kuva ole valokuva tapahtumasta. Kuva ei esitä tunnistettavaa todellista henkilöä.",
       "selection_evidence": {
-        "article_text_sha256": "3e022f0f985bd0463aa29ca2c0e246ec527346670f4387067bbbe3601f2f8912",
-        "decision_sha256": "f7862cf4bdb36a96842f0dee1c284a935ba6d20be70b90bf72eff275f688ae7f",
+        "article_text_sha256": "86045fd18ed52e76b77cb01134401a50720c977cf1dc5b2f03b32170d2c35ed5",
+        "decision_sha256": "1b8cd237c1a15ee05b6193420b547558b27faa1e56a9d4d2f70548961dc47947",
         "minimum_real_fit": 8,
         "searches": [
           {
             "candidates": [],
             "concept_rank": 1,
             "outcome": "no_qualifying_candidate",
-            "provider": "pexels",
+            "provider": "source-news",
             "queries": [
-              "printed bar chart paper",
-              "pylväskaavio paperilla",
-              "bar chart desk pencil"
+              "cited source image"
             ]
           },
           {
             "candidates": [
               {
                 "approved": false,
-                "fit_score": 4,
-                "image_sha256": "0c1b98be23eb1a2b6377b6f0e6ab497d6b77d191ebfd3f70592cd62cedb7ac2f",
-                "license": "Unsplash License",
-                "reason": "The visible financial newspaper content has only a broad economic connection to the article about youth unemployment. It shows a stock-price line chart rather than the required two-bar comparison, and contains readable text and numbers. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/financial-newspaper-with-stock-chart-XrIfY_4cK1w?utm_source=uutistenlukija&utm_medium=referral"
+                "fit_score": 6,
+                "image_sha256": "a5a97c0bfd2b42341257ff152bd46f0f1ffa754d3a02d314a69f61d5a2dfbbb9",
+                "license": "CC BY-SA 3.0",
+                "reason": "The cars and curb match the selected scene, but this streetscape does not establish a concrete connection to Espoo or its parking areas. It provides only contextual street-parking imagery, and readable licence plates and signs conflict with the concept's exclusions.",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Parked%20cars%20and%20houses%20along%20Catherine%20St,%20Macclesfield.jpg"
               },
               {
                 "approved": false,
-                "fit_score": 4,
-                "image_sha256": "ba2d28096d125b744c3116d80e9cc18220538662580e027cf41d1d7adb666779",
-                "license": "Unsplash License",
-                "reason": "The image offers only a broad statistical theme for the unemployment article. It shows a pie chart rather than the required two-bar comparison, and no visible content establishes a connection to youth unemployment. Readable percentages also conflict with the selected concept. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/a-pen-sitting-on-top-of-a-piece-of-paper-E944cBacpPQ?utm_source=uutistenlukija&utm_medium=referral"
+                "fit_score": 6,
+                "image_sha256": "f84463e2beed893245f98cbcd424a237c51a73eb25fc4ad15736615572b6513e",
+                "license": "CC BY-SA 2.0",
+                "reason": "The parked cars and curb match the selected scene, but this streetscape does not concretely illustrate Espoo's parking areas or monthly parking policy. Readable signs, licence plates and logos also conflict with the concept's exclusions.",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Cars%20parked%20along%20Bridge%20Street,%20Omagh%20-%20geograph.org.uk%20-%206483060.jpg"
               },
               {
                 "approved": false,
-                "fit_score": 1,
-                "image_sha256": "6d284a29f81dc8ef426447a58d46c8a3d955e5974a0c80d8a265c52e84c0d866",
-                "license": "Unsplash License",
-                "reason": "The papers show no recognizable printed two-bar chart or taller right bar. They do not concretely illustrate the article's unemployment statistics or the selected comparison scene. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/a-pile-of-white-paper-sitting-on-top-of-a-table-WTNs14KF64I?utm_source=uutistenlukija&utm_medium=referral"
+                "fit_score": 6,
+                "image_sha256": "2206c28adf7632129bb1be9133ccdd884f1a5f5d7fe4013526f36d4782b7898f",
+                "license": "CC BY-SA 2.0",
+                "reason": "The visible cars and curb match the selected street-parking scene, but the photograph does not establish a concrete connection to Espoo or its parking areas. It also contains a person and readable licence plates, contrary to the concept's exclusions.",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Cars%20parked%20along%20High%20Street,%20Omagh%20-%20geograph.org.uk%20-%206514850.jpg"
               },
               {
                 "approved": false,
-                "fit_score": 3,
-                "image_sha256": "efc49cd865d170a33de0512d20580719711e84bb75f8d3cb81df5f29ab874d94",
-                "license": "Unsplash License",
-                "reason": "The image shows drawing tools and blank graph paper, but no printed bar chart or comparison of two bars. It does not concretely illustrate the article's youth unemployment figures or the selected concept. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/white-ruler-on-paper-jWFXGclQr1M?utm_source=uutistenlukija&utm_medium=referral"
+                "fit_score": 5,
+                "image_sha256": "864ec8d7c59a3356675f43d505675bfa11d50e6f335057e2c41b6b9eb7f2416c",
+                "license": "CC BY-SA 2.0",
+                "reason": "The parked vehicles and curb match the selected scene, but this generic shopping street does not concretely illustrate Espoo's parking areas or monthly parking policy. Readable shop signs and logos also conflict with the concept's exclusions.",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Cars%20parked%20along%20Main%20Street,%20Dromore%20-%20geograph.org.uk%20-%206560345.jpg"
               }
             ],
             "concept_rank": 1,
-            "outcome": "no_qualifying_candidate",
-            "provider": "unsplash",
-            "queries": [
-              "printed bar chart paper",
-              "pylväskaavio paperilla",
-              "bar chart desk pencil"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 1,
-            "outcome": "no_qualifying_candidate",
+            "outcome": "unavailable",
             "provider": "wikimedia",
             "queries": [
-              "printed bar chart paper",
-              "pylväskaavio paperilla",
-              "bar chart desk pencil"
+              "Espoo kadunvarsipysäköinti",
+              "cars parked along street",
+              "street parking Espoo Finland"
             ]
           },
           {
             "candidates": [],
             "concept_rank": 1,
-            "outcome": "no_qualifying_candidate",
-            "provider": "google",
-            "queries": [
-              "printed bar chart paper",
-              "pylväskaavio paperilla",
-              "bar chart desk pencil"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 2,
             "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "nuori työnhakija tietokoneella",
-              "young job seeker laptop",
-              "youth job search"
+              "Espoo kadunvarsipysäköinti",
+              "cars parked along street",
+              "street parking Espoo Finland"
             ]
           },
           {
             "candidates": [
               {
                 "approved": false,
-                "fit_score": 1,
-                "image_sha256": "7431f348a27cf4a26524582ac53797dfe71c9d3629576c3dc9cb3b4a2e3afb90",
+                "fit_score": 7,
+                "image_sha256": "7d0700c9e83782b81e028248581e8d9a82af929f6211e5bc539e918418ea5767",
                 "license": "Unsplash License",
-                "reason": "The visible clothing and ribbon handling do not illustrate youth unemployment or the selected job-search scene. Neither a laptop nor a notebook on a table is visible. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/hands-braiding-a-young-girls-hair-with-beaded-bracelet-C8xY3JMS0_k?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The parked cars and clearly visible curb directly illustrate the article's subject of curbside parking and match both required concept elements. The pixels do not establish Espoo or paid parking. Visible licence plates and badges conflict with the concept's avoidance preferences. Readable text is visible in the pixels.",
+                "source_url": "https://unsplash.com/photos/parked-cars-along-narrow-street-hThwZhGOZ3Y?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
-                "fit_score": 5,
-                "image_sha256": "87772ff0f4330a7e38f2ce29190d783b7fe82d70d308c5be5b707529375de10e",
+                "fit_score": 6,
+                "image_sha256": "aaf19840961a19a5b82497ea492508822e3c4e2d3da7de57907b97c5cfa805a6",
                 "license": "Unsplash License",
-                "reason": "The laptop user provides only broad context for the article about youth unemployment. Job searching is not visible, and the required notebook on a table is absent. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/smiling-man-using-laptop-computer-while-sitting-on-black-leather-sofa-LCcFI_26diA?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The parked cars and visible street curb match the selected scene, but the photograph provides no visible connection to Espoo or its paid parking areas. It offers only generic context for the article's specific municipal parking decision.",
+                "source_url": "https://unsplash.com/photos/row-of-parked-cars-on-a-street-with-houses-KF7sJt0m6D0?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
-                "fit_score": 5,
-                "image_sha256": "46bf03286300e5d7eb4f05144085822fd478fcca3fedf8969db3451120af0719",
+                "fit_score": 7,
+                "image_sha256": "98fa37a52c87c4cfffa4bcb578ac37046b0aed3acf6384b59d0ad4b4e8d272fc",
                 "license": "Unsplash License",
-                "reason": "The laptop user and notebook match the visible elements of the selected concept, but the screen does not clearly show job listings or a job search. The scene provides only broad context for youth unemployment, and the person's employment status cannot be established.",
-                "source_url": "https://unsplash.com/photos/man-operating-laptop-on-top-of-table-C3V88BOoRoM?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The parked cars and curb match the selected scene, but the image provides only contextual support for Espoo's monthly parking policy, with no visible evidence connecting this street to Espoo or its parking areas. Visible pedestrians and readable signs and vehicle markings also conflict with the concept's exclusions.",
+                "source_url": "https://unsplash.com/photos/a-street-with-cars-parked-along-it-GPRiZzoH4pw?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
-                "approved": false,
-                "fit_score": 4,
-                "image_sha256": "04c953c9b195f3582b8f2bb9ba36d752f6d6f25bd64bcd798759f63228bf96d2",
+                "approved": true,
+                "fit_score": 8,
+                "image_sha256": "f6f6b33e8ca2aa5b9b3ae6b5751bffd26b27883a5314d906902fc8ca8fa95f50",
                 "license": "Unsplash License",
-                "reason": "The job search interface relates broadly to employment, but it does not illustrate the article's youth unemployment statistics or the selected scene. No young adult using a laptop or notebook on a table is visible. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/two-mobile-app-screens-showing-job-search-interface-MLVf-Di7kuY?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The parked cars and visible curb concretely illustrate the article's subject of curbside parking and match both required elements. The image does not establish an Espoo location or paid parking, and its soft focus limits detail.",
+                "source_url": "https://unsplash.com/photos/cars-parked-along-a-suburban-street-with-houses-aPVB9NVc2aI?utm_source=uutistenlukija&utm_medium=referral"
               }
             ],
-            "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
+            "concept_rank": 1,
+            "outcome": "accepted",
             "provider": "unsplash",
             "queries": [
-              "nuori työnhakija tietokoneella",
-              "young job seeker laptop",
-              "youth job search"
+              "Espoo kadunvarsipysäköinti",
+              "cars parked along street",
+              "street parking Espoo Finland"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 2,
+            "outcome": "no_qualifying_candidate",
+            "provider": "source-news",
+            "queries": [
+              "cited source image"
             ]
           },
           {
@@ -3561,9 +3946,64 @@
             "outcome": "no_qualifying_candidate",
             "provider": "wikimedia",
             "queries": [
-              "nuori työnhakija tietokoneella",
-              "young job seeker laptop",
-              "youth job search"
+              "Espoo metroasema",
+              "Espoo railway station exterior",
+              "Espoo metro station building"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 2,
+            "outcome": "no_qualifying_candidate",
+            "provider": "pexels",
+            "queries": [
+              "Espoo metroasema",
+              "Espoo railway station exterior",
+              "Espoo metro station building"
+            ]
+          },
+          {
+            "candidates": [
+              {
+                "approved": false,
+                "fit_score": 5,
+                "image_sha256": "ef218c9c6685f4a0d76afbd08063880dc4abb202f86d4ca415b74d74a2714511",
+                "license": "Unsplash License",
+                "reason": "The main subject is a tram stop, with no clearly identifiable metro or railway station exterior or visible parking area. The scene provides only broad transport context for the article about monthly street parking fees in Espoo. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/a-train-track-going-down-the-middle-of-a-street--xc5mX3oojA?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 4,
+                "image_sha256": "97b8737dec93ee39bbd54d5bf8e0dc14f5930e10dced4214eaeabefbbdf0133c",
+                "license": "Unsplash License",
+                "reason": "The visible subject is a tram stop, not the selected exterior of a metro or railway station with an adjacent street or parking area. No station building or parking area is clearly visible, and the scene does not concretely illustrate the article's monthly street-parking fee. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/a-white-and-blue-train-traveling-down-train-tracks-hKUfGIVzShc?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 4,
+                "image_sha256": "85e21b9b113b7b06bdd894d47bdd0f58cb67b536fbe9f6a6c63a89499166c93b",
+                "license": "Unsplash License",
+                "reason": "The main subject is a tram stop, not the selected metro or railway station exterior. No station building or adjacent parking area is clearly visible, and the scene does not concretely illustrate the article's street-parking fees. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/a-silver-and-black-train-traveling-down-train-tracks-CTt6XzEZHks?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 2,
+                "image_sha256": "1604776a94abc0824c23fa60925927052c7adcb937ec056d328f10abcf6f1c73",
+                "license": "Unsplash License",
+                "reason": "The image shows an interior escalator, with neither a station building exterior nor an adjacent street or parking area visible. It does not concretely illustrate the article's parking changes, and its location cannot be verified from the pixels. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/an-escalator-in-a-building-with-a-person-sitting-on-it-GiKAFd4CC-o?utm_source=uutistenlukija&utm_medium=referral"
+              }
+            ],
+            "concept_rank": 2,
+            "outcome": "no_qualifying_candidate",
+            "provider": "unsplash",
+            "queries": [
+              "Espoo metroasema",
+              "Espoo railway station exterior",
+              "Espoo metro station building"
             ]
           },
           {
@@ -3572,9 +4012,29 @@
             "outcome": "no_qualifying_candidate",
             "provider": "google",
             "queries": [
-              "nuori työnhakija tietokoneella",
-              "young job seeker laptop",
-              "youth job search"
+              "Espoo metroasema",
+              "Espoo railway station exterior",
+              "Espoo metro station building"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 3,
+            "outcome": "no_qualifying_candidate",
+            "provider": "source-news",
+            "queries": [
+              "cited source image"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 3,
+            "outcome": "no_qualifying_candidate",
+            "provider": "wikimedia",
+            "queries": [
+              "empty parking space street",
+              "parking lines asphalt",
+              "pysäköintiruutu asfaltti"
             ]
           },
           {
@@ -3583,9 +4043,9 @@
             "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "Tilastokeskus Helsinki",
-              "Tilastokeskus toimitalo",
-              "Statistics Finland building"
+              "empty parking space street",
+              "parking lines asphalt",
+              "pysäköintiruutu asfaltti"
             ]
           },
           {
@@ -3594,20 +4054,9 @@
             "outcome": "no_qualifying_candidate",
             "provider": "unsplash",
             "queries": [
-              "Tilastokeskus Helsinki",
-              "Tilastokeskus toimitalo",
-              "Statistics Finland building"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 3,
-            "outcome": "no_qualifying_candidate",
-            "provider": "wikimedia",
-            "queries": [
-              "Tilastokeskus Helsinki",
-              "Tilastokeskus toimitalo",
-              "Statistics Finland building"
+              "empty parking space street",
+              "parking lines asphalt",
+              "pysäköintiruutu asfaltti"
             ]
           },
           {
@@ -3616,159 +4065,171 @@
             "outcome": "no_qualifying_candidate",
             "provider": "google",
             "queries": [
-              "Tilastokeskus Helsinki",
-              "Tilastokeskus toimitalo",
-              "Statistics Finland building"
+              "empty parking space street",
+              "parking lines asphalt",
+              "pysäköintiruutu asfaltti"
             ]
           }
         ],
         "selected": {
           "concept_rank": 1,
-          "fit_score": 9,
-          "image_sha256": "86f8a48fb06f7132b90c9a1123dbb74860a8813f6cd50f0a0c28955eb67ed1ee",
-          "kind": "generated"
+          "fit_score": 8,
+          "image_sha256": "f6f6b33e8ca2aa5b9b3ae6b5751bffd26b27883a5314d906902fc8ca8fa95f50",
+          "kind": "real"
         },
         "version": "article-first-v1"
       },
-      "sha256": "86f8a48fb06f7132b90c9a1123dbb74860a8813f6cd50f0a0c28955eb67ed1ee",
-      "source_url": "https://uutistenlukija.fi/ai-kuvat/",
-      "subject": "Nuorten työttömyysaste kahden vuoden vertailuna pylväskaaviossa",
-      "url": "https://uutistenlukija.fi/media/86f8a48fb06f7132b90c9a1123dbb74860a8813f6cd50f0a0c28955eb67ed1ee.jpg"
+      "source_url": "https://unsplash.com/photos/cars-parked-along-a-suburban-street-with-houses-aPVB9NVc2aI?utm_source=uutistenlukija&utm_medium=referral",
+      "stock_provenance": {
+        "download_tracking": {
+          "successful": true,
+          "url": "https://api.unsplash.com/photos/aPVB9NVc2aI/download?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw5fHxjYXJzJTIwcGFya2VkJTIwYWxvbmclMjBzdHJlZXR8ZW58MHwwfHx8MTc5Nzk2NjEyN3ww"
+        },
+        "image_url": "https://images.unsplash.com/photo-1778961419964-8d440523c5e3?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw5fHxjYXJzJTIwcGFya2VkJTIwYWxvbmclMjBzdHJlZXR8ZW58MHwwfHx8MTc5Nzk2NjEyN3ww&w=1536&q=80&fm=jpg&fit=crop",
+        "photo_id": "aPVB9NVc2aI",
+        "photo_url": "https://unsplash.com/photos/cars-parked-along-a-suburban-street-with-houses-aPVB9NVc2aI?utm_source=uutistenlukija&utm_medium=referral",
+        "photographer": "Linus Belanger",
+        "photographer_url": "https://unsplash.com/@linusbelanger?utm_source=uutistenlukija&utm_medium=referral",
+        "provider": "unsplash",
+        "query": "cars parked along street",
+        "retrieved_at": "2026-12-22T19:02:40Z"
+      },
+      "stock_provenance_sha256": "a3f8688ee207f0e099dc23c5d4017c9551b6d425cb252f3eeca38afab5817fab",
+      "url": "https://images.unsplash.com/photo-1778961419964-8d440523c5e3?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw5fHxjYXJzJTIwcGFya2VkJTIwYWxvbmclMjBzdHJlZXR8ZW58MHwwfHx8MTc5Nzk2NjEyN3ww&w=1536&q=80&fm=jpg&fit=crop"
     },
     "publication_basis": {
       "policy": "official-text-v1",
       "policy_sha256": "d01ef84b79a4da8fa0dfa006a670e7fcb06acd84f4a5adaa43a0536b0f4742c8",
-      "provider": "stat",
+      "provider": "espoo",
       "related_sources": 0,
-      "source_fields_sha256": "5bfd214feaadd0eb285d352a083be2d6a92ee881160d938f190e7d2f0b1c88f1",
-      "source_sha256": "b4b1c1646e4d13d11fbbf520a6bbef4a0ceec7332fa1a2453fa2072db21c6c45"
+      "source_fields_sha256": "b93084c2720754d779f4d252a98e29ab4dfa6f698d69471ae371a4b4ba29f52c",
+      "source_sha256": "ed0b280093dd47330a176265f14dbe6dfa637d95ec71c2fda6d78b000a76ca83"
     },
     "sources": [
       {
         "id": "A",
-        "published_at": "2026-12-22T06:00:00.000Z",
-        "publisher": "Tilastokeskus",
+        "published_at": "2026-12-21T18:21:53+00:00",
+        "publisher": "Espoon kaupunki",
         "reuse": {
           "changes": "Itsenäinen suomenkielinen uutisteksti; lähteen tietoja on tiivistetty.",
-          "license": "Creative Commons Nimeä 4.0 Kansainvälinen (CC BY 4.0): kopiointi, muokkaus ja edelleenjako sallittu, myös kaupallisiin tarkoituksiin; koskee tekstejä, taulukoita ja tilastokuvioita; lähde merkittävä (Lähde: Tilastokeskus)",
-          "license_url": "https://creativecommons.org/licenses/by/4.0/",
-          "url": "https://stat.fi/fi/tietoa-meista/tutustu-tilastokeskukseen/lainsaadanto/kayttoehdot"
+          "license": "Espoo.fi-sivuston oikeudet: lehdistötiedotteet, uutiset ja muu julkiseksi tarkoitettu materiaali on vapaata julkaistavaksi; lähde on hyvä mainita",
+          "url": "https://www.espoo.fi/fi/tietoa-espoofi-sivustosta"
         },
-        "text": "Tilastokeskuksen työvoimatutkimuksen mukaan 15–74-vuotiaita työllisiä oli vuoden 2026 marraskuussa 14 000 enemmän kuin vuosi sitten. Saman ikäisiä työttömiä oli vuoden 2026 marraskuussa lähes saman verran vuoden takaiseen verrattuna. 20–64-vuotiaiden työllisyysasteen trendiluku oli 75,4 %. 15–74-vuotiaiden työttömyysasteen trendiluku oli 10,6 %.\nSisältöä ladataan\nKeskeisiä poimintoja\nMarraskuussa 2026 työllisiä oli 2 581 000 ja työttömiä 274 000.\nTyöllisiä miehiä oli lähes saman verran ja työllisiä naisia 16 000 enemmän kuin vuoden 2025 marraskuussa.\nTyöttömiä miehiä oli 6 000 enemmän ja työttömiä naisia 8 000 vähemmän kuin vuoden 2025 marraskuussa.\n20–64-vuotiaiden työllisyysasteen trendiluku oli marraskuussa 75,4 %.\n15–74-vuotiaiden työttömyysasteen trendiluku oli marraskuussa 10,6 %.\nTyöllisten määrä kasvoi edellisvuodesta\n15–74-vuotiaita työllisiä oli vuoden 2026 marraskuussa 2 581 000 (virhemarginaali ±31 000), mikä oli 14 000 enemmän kuin vuosi sitten. Työllisiä miehiä oli lähes saman verran ja työllisiä naisia 16 000 enemmän edellisvuoden marraskuuhun verrattuna.\n20–64-vuotiaiden kausitasoittamaton työllisyysaste eli työllisten osuus 20–64-vuotiaista oli marraskuussa 75,7 %, kun se vuotta aiemmin oli tässä ikäryhmässä 75,6 %. 20–64-vuotiaiden miesten työllisyysaste pysyi edellisvuoden tasolla 76,5 %:ssa, ja naisten työllisyysaste kasvoi 0,2 prosenttiyksikköä 74,8 %:iin.\nTyöllisyysaste 20–69-vuotiaiden ikäryhmässä kasvoi viime vuoden marraskuusta 0,6 prosenttiyksikköä 70,6 %:iin.\nTyöttömien määrä lähes ennallaan edellisvuoteen verrattuna\n15–74-vuotiaita työttömiä oli vuoden 2026 marraskuussa 274 000 (virhemarginaali ±26 000), mikä oli lähes saman verran kuin vuosi sitten. Työttömiä miehiä oli 157 000 ja työttömiä naisia 117 000.\n15–74-vuotiaiden kausitasoittamaton työttömyysaste, eli työttömien osuus työvoimasta, oli marraskuussa 9,6 %, kun se vuotta aiemmin oli 9,7 %. Miesten työttömyysaste oli 10,6 %, mikä oli 0,4 prosenttiyksikköä enemmän kuin vuosi sitten. Naisten työttömyysaste oli 8,5 %, mikä oli 0,7 prosenttiyksikköä vähemmän kuin vuosi sitten.\n15–24-vuotiaiden työttömien osuus työvoimasta oli marraskuussa 25,7 %, mikä oli 5,2 prosenttiyksikköä enemmän vuoden takaiseen verrattuna. Nuorten työttömyysasteen trendiluku oli 26,5 %. 15-24-vuotiaiden nuorten työttömien osuus saman ikäisestä väestöstä oli 11,6 %.\nValikko\nTyövoimatutkimuksen keskeisimmät tunnusluvut marraskuussa 2025 ja 20262025/11, %2026/11, %Muutos, 2025/11 - 2026/11, prosenttiyksikköäTyöllisyysaste, 20-64-vuotiaat75,675,70,1Työttömyysaste, 15-74-vuotiaat9,79,6-0,1Työvoimaosuus, 15-74-vuotiaat68,168,40,3\nTyövoiman ulkopuolella olevia vähemmän kuin vuosi sitten\nTyövoiman ulkopuolella olevia 15–74-vuotiaita oli vuoden 2026 marraskuussa 1 320 000, mikä oli 11 000 vähemmän kuin vuosi sitten. Työvoiman ulkopuolella olevia miehiä oli 4 000 vähemmän ja naisia 7 000 vähemmän kuin vuotta aiemmin.\nValikko\nVäestö työmarkkina-aseman mukaan marraskuussa 2025 ja 2026, 15–74-vuotiaat2025/11, 1000 henkilöä2026/11, 1000 henkilöäMuutos, 2025/11 - 2026/11, 1000 henkilöäMuutos, 2025/11 - 2026/11, %Väestö yhteensä4 1734 17410,0Työvoima yhteensä2 8432 854120,4- työlliset2 5662 581140,5- työttömät276274-2-0,9Työvoiman ulkopuolella olevat1 3311 320-11-0,8\nKausitasoitettu trendi\nTyöllisyys ja työttömyys vaihtelevat kuukausittain varsin paljon, ja muutos edellisen kuukauden havaintoon kertoo lähinnä kausi-ilmiöstä eikä suhdannekehityksestä. Tämän takia tuoreinta tilastotietoa verrataan edellisen vuoden vastaavaan ajankohtaan.\nSen sijaan trendisarjan luvut, joista on poistettu kausi- ja satunnaisvaihtelu, ovat keskenään vertailukelpoisia, ja näin aikasarjan trendistä on helpompi havaita pitkän aikavälin kehitykseen ja suhdannevaihteluihin liittyviä ilmiöitä.\nTrendi muuttuu yleensä jonkin verran, kun seuraavan kuukauden tiedot tulevat mukaan aikasarjaan. Tämän vuoksi trendilukuja käytettäessä tulee käyttää ainoastaan viimeksi julkaistua aikasarjaa. Viimeisimpien trendilukujen ennakollinen luonne on syytä ottaa huomioon päätelmiä tehtäessä.\nVuoden 2020 keväällä tapahtunut työllisyyden pudotus on tulkittu kausitasoitusmallissa tasomuutokseksi. Tässä julkistuksessa ilmoitetut luvut ovat kausitasoittamattomia, ellei erikseen mainita, että kyse on trendistä.\nLinkit\nKausitasoitettu trendi ja sen rajoitukset (PDF)\nKEHA-keskuksen Työllisyyskatsaus",
-        "title": "Työllisiä enemmän ja työttömiä lähes saman verran marraskuussa 2026 verrattuna vuoden takaiseen",
-        "url": "https://stat.fi/fi/julkaisu/cmfp9h1qaadpx08urnvyp1yg8"
+        "text": "Espoon kaupunginhallitus päätti ottaa käyttöön kuukausimaksullisen pysäköinnin ja hyväksyi 20 erillistä maksualuetta. Kuukausimaksu on 45 euroa yhdellä alueella.\nEspoo on laajentanut maksullista pysäköintiä vuoden 2026 aikana kaupungin viiteen kaupunkikeskukseen sekä metro- ja juna-asemien ympäristöihin. Asukkailta on tullut runsaasti palautetta muutoksesta, minkä vuoksi kaupunki alensi pysäköinnin tuntihintoja lokakuussa. Nyt käyttöön otetaan kuukausimaksullinen pysäköinti. Kaupunginhallitus päätti muuttaa hinnoittelua niin, että kuukausimaksun hinta on 45 e/kk yhdellä liitteen 1 mukaisella alueella.\nKaupunginhallituksen 21.12.2026 esityslistan liite 1: Kuukausimaksullisen pysäköinnin alueet\nKaupunginhallitus toteaa, että talousarvioneuvotteluissa päätetyn mukaisesti vuoden 2027 alussa käsitellään erillisenä asiana pienyritysten asiakaspysäköintikysymys. Lisäksi kaupunginhallitus kehottaa selvittämään, voidaanko yrityksille ottaa käyttöön pysäköintitunnus, jolla olisi mahdollista pysäköidä kaikilla liitteen 1 mukaisilla 20 alueilla.\nKaupunginhallitukselle tuodaan kesäkuussa osana seurantaa selvitys asuinpaikkaan sidotun asukaspysäköintitunnuksen tarpeesta ja mahdollisuudesta sekä kaupungin oman järjestelmän käyttöönotosta. Espoon seurakuntayhtymän hautaustoimen eteen valmistellaan yhdessä yhtymän kanssa riittävät opasteet, parkkipaikkojen lunastus tai muu parkkiratkaisu, joka on ikäihmisille helposti ymmärrettävä.\nKuukausimaksun käyttöönoton vaikutusta pysäköintiin seurataan ja arvioidaan aktiivisesti ja sen vaikutuksista raportoidaan kaupunginhallitukselle tarvittaessa ja vähintään vuoden 2027 kesäkuussa ja marraskuussa. Samalla tarkastellaan aluerajauksia ja alueiden pysäköintitarjonnassa ja -hinnoittelussa tapahtuneita muutoksia sekä seurataan vaikutusta markkinaehtoiseen pysäköintiin.\nLisäksi kaupunginhallitus kehottaa kaupunkisuunnittelukeskusta priorisoimaan kaavahankkeita, joilla on tarkoitus lisätä alueen pysäköintitarjontaa.\nMuun kuin kuukausimaksullisen kadunvarsipysäköinnin tuntihinnat pidetään toistaiseksi nykyisellä tasolla, eli vyöhykkeellä 1 tuntihinta on edelleen kaksi euroa ja vyöhykkeellä 2 yhden euron.\nPääkaupunkiseudun Kierrätyskeskus Oy:n omistajalinjaukset\nKaupunginhallitus hyväksyi Pääkaupunkiseudun Kierrätyskeskus Oy:n omistajalinjaukset. Omistajalinjaukset päivitetään ja hyväksytään valtuustokausittain. Yhteisökohtaiset omistajalinjaukset määrittelevät omistuksen tarkoituksen ja pitkän aikavälin tahtotilan. Omistajalinjausten avulla varmistetaan, että Espoon konserniyhteisöt palvelevat kaupungin ja sen asukkaiden etua myös tulevaisuudessa.\nEspoon kaupunki omistaa Pääkaupunkiseudun Kierrätyskeskus Oy:stä 7,7 prosenttia. Yhtiö järjestää kestävään elämäntapaan ja kiertotalouteen liittyviä palveluita sekä tavaran ilmaista ja maksullista uudelleenkäyttöä pääkaupunkiseudulla. Kaupunginhallitus tarkensi omistajalinjauksia siten, että linjauksista poistettiin kohta: ”Omistuksesta voidaan tarvittaessa luopua, mikäli yhtiön toiminta ei tuota kaupungille strategista lisäarvoa.”\nNuorisovaltuuston aloitteet ja kannanotot 2026\nKaupunginhallitus merkitsi omalta osaltaan tiedoksi yhteenvedon nuorisovaltuuston aloitteista ja kannanotoista vuonna 2026. Yhteenveto etenee seuraavaksi valtuuston käsittelyyn.\nNuorisovaltuusto hyväksyi vuonna 2026 kaksitoista aloitetta ja viisi kannanottoa. Aloitteet koskivat erityisesti koulutusta ja oppimisympäristöjä, nuorten osallisuutta, liikkumista sekä nuorten hyvinvointia.\n---\nLisäksi kaupunginhallitus käsitteli vastauksia valtuustokysymyksiin ja valtuustoaloitteisiin.\nJupperin uuden kirjaston yhteiskäyttötiloja koskevan valtuustokysymyksen osalta kaupunginhallitus totesi, että jatkovalmistelussa varmistetaan tilojen suunnittelussa ja toteutuksessa kirjaston ilta- ja viikonloppukäyttö, kuten valtuusto päätti.\nValtuustoaloite uudenvuoden ilotulitteiden käytön kieltämiseksi yksityishenkilöiltä palauttiin uudelleen valmisteltavaksi siten, että 1) vastaukseen sisällytetään Espoon kaupungin tahtotila rajoittaa ilotulitteiden käyttöä yksityishenkilöiltä, ja 2) valmistellaan Espoon kaupungin aloite Länsi-Uudenmaan hyvinvointialueen pelastusviranomaiselle ilotulitteiden käyttökieltoalueiden määrittämiseksi Espoossa, ensisijaisesti Espoon kaupunkikeskuksiin.\nMuut asiat päätettiin esitysten mukaan.\nKaupunginhallituksen esityslistat ja pöytäkirjat",
+        "title": "Kaupunginhallitus: Kuukausimaksullinen pysäköinti käyttöön 20 alueella",
+        "url": "https://www.espoo.fi/fi/uutiset/2026/12/kaupunginhallitus-kuukausimaksullinen-pysakointi-kayttoon-20-alueella"
       }
     ],
-    "story_key": "url:https://stat.fi/fi/julkaisu/cmfp9h1qaadpx08urnvyp1yg8",
+    "story_key": "url:https://www.espoo.fi/fi/uutiset/2026/12/kaupunginhallitus-kuukausimaksullinen-pysakointi-kayttoon-20-alueella",
     "supporting_documents": [
       {
         "id": "RIGHTS",
         "purpose": "text reuse permission; not news or image evidence",
-        "retrieved_at": "2026-12-22T17:45:36.927270+00:00",
-        "sha256": "7c3b92dd0939a9382ef6abdb4ad22ccdd00ce4bd0d1fe1b75b96f71f4c449646",
-        "text": "Käyttöehdot\nMiten voit käyttää Tilastokeskuksen tietoja?\nPääperiaate: Voit käyttää Tilastokeskuksen tilastotietoja ja tekstejä, kunhan mainitset lähteeksi Tilastokeskuksen.\nTilastokeskuksen avoimen datan aineistoja ja verkkopalvelun julkisia sisältöjä koskee Creative Commons Nimeä 4.0 Kansainvälinen -käyttölupa. Luvan mukaisesti saat kopioida, muokata ja jakaa näitä aineistojamme edelleen joko alkuperäisessä tai muokatussa muodossa. Saat myös yhdistää aineistoja muihin aineistoihin ja käyttää aineistoja myös kaupallisiin tarkoituksiin. Tämä lupa koskee esimerkiksi tekstejä, taulukoita ja tilastokuvioita.\nKun käytät näitä aineistoja tai jaat niitä eteenpäin, merkitse lähteeksi vähintään Tilastokeskus (Lähde: Tilastokeskus).\nLisätietoa CC BY Nimeä 4.0 Kansainvälinen -käyttöluvasta (creativecommons.org)\nMitä lupa ei koske?\nLupa ei koske\nTilastokeskuksen sivuilla julkaistavia muiden organisaatioiden tuottamia tietoja. Ne ovat kunkin tiedontuottajan omien käyttöehtojen alaisia.\nvalokuvien ja kuvituskuvien käyttöä. Niiden tekijänoikeudet ovat joko kuvien tekijöillä tai Tilastokeskuksella. Tällaisen materiaalin käytöstä on aina sovittava erikseen.\ntoimeksiantoina ja maksullisina palveluina tuotettavia tietoja. Niiden käyttöehdot ovat sopimuskohtaisia.\nAineistojen oikeudet\nTilastokeskus on aineistojen tuottaja ja tekijänoikeuden haltija, ellei tuotteen, tiedon tai palvelun yhteydessä erikseen toisin ilmoiteta.\nMiten voit viitata aineistoon?\nLähdeviittauksen laajuus riippuu käyttöyhteydestä. Mainitse kuitenkin aina vähintään Tilastokeskus.\nKunkin tilaston sivulla on yksityiskohtainen kopioitava viittausohje kyseiseen tilastoon.\nKatso viittausohje-esimerkki väestörakennetilaston sivulta.\nEsimerkkejä viittaustavoista\nLähde: Tilastokeskus\nLähde: Tilastokeskus, väestörakenne\nSuomen virallinen tilasto (SVT): Kotimaan vesiliikenne [verkkojulkaisu]. Viiteajankohta: 2022, syyskuu. ISSN=2670-1952. Helsinki: Tilastokeskus [Viitattu: 21.5.2025]. Saantitapa: https://www.stat.fi/julkaisu/cktyfj0i028h80b50qy1up5dz\nSuomen virallinen tilasto (SVT): Väestörakenne [verkkojulkaisu]. ISSN = 1797-5379. Taulukko: 11rc -- Väestö iän (5-v.) ja sukupuolen mukaan, 1865-2024. Helsinki: Tilastokeskus [Viitattu 21.5.2025]. Saantitapa: https://pxdata.stat.fi/PxWeb/pxweb/fi/StatFin/StatFin__vaerak/statfin_vaerak_pxt_11rc.px/\nPostinumeroaluerajat, Tilastokeskus. Aineisto on ladattu Tilastokeskuksen rajapintapalvelusta 13.10.2024 lisenssillä CC BY 4.0.\nhttps://creativecommons.org/licenses/by/4.0/deed.fi",
-        "url": "https://stat.fi/fi/tietoa-meista/tutustu-tilastokeskukseen/lainsaadanto/kayttoehdot"
+        "retrieved_at": "2026-12-22T19:00:46.320880+00:00",
+        "sha256": "a08dd5ee5a3db653f56048f13842eedcb33d3e460162f17f1fedda77841e8653",
+        "text": "Oikeudet\nEspoo.fi-verkkopalvelussa olevan aineiston oikeudet kuuluvat Espoon kaupungille, ellei toisin mainita. Sivuston sisältöön voi linkittää vapaasti, kun linkki avaa koko sivuston.\nLehdistötiedotteet, uutiset ja muu julkiseksi tarkoitettu materiaali on vapaata julkaistavaksi. Lähde on hyvä mainita julkaisun yhteydessä.\nEspoon kaupungin sivuilta on linkkejä myös muihin sivustoihin. Espoon kaupunki ei vastaa tällaisten ulkopuolisten palveluntarjoajien palvelujen sisällöstä, saatavuudesta, tietojen oikeellisuudesta taikka omistus- tai tekijänoikeuksista.\n",
+        "url": "https://www.espoo.fi/fi/tietoa-espoofi-sivustosta"
       }
     ]
   },
   "draft": {
-    "category": "Talous",
+    "category": "Kotimaa",
     "image": {
-      "alt": "AI-generoitu kuva: Valkoisella paperilla on kaksi sinistä pylvästä, joista oikea on korkeampi, ja paperin vieressä on lyijykynä.",
-      "attempts": 1,
-      "caption": "AI-generoitu kuva. Ei valokuva tapahtumasta.",
+      "alt": "Kuvituskuva: Autoja on pysäköity peräkkäin asfalttikadun reunaan, ja vieressä kulkee jalkakäytävä puiden ja talojen lomassa.",
+      "caption": "Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.",
       "classifier_output": {
-        "category": "Talous",
+        "category": "Kotimaa",
         "concepts": [
           {
-            "depictable_scene": "Vaalealla työpöydällä on paperiarkki, johon on painettu yksinkertainen pylväskaavio. Kaaviossa on kaksi leveää, yksiväristä pylvästä vierekkäin samalla perusviivalla, ja oikeanpuoleinen pylväs on noin neljänneksen korkeampi kuin vasen. Arkin vieressä on lyijykynä. Kaavio täyttää suurimman osan kuvasta, ja pehmeä päivänvalo tulee sivulta.",
+            "depictable_scene": "Rivi tavallisia henkilöautoja pysäköitynä peräkkäin asfalttikadun reunakiven viereen. Taustalla näkyy tavanomaisia kerrostaloja ja jalkakäytävä pilvisen päivän tasaisessa valossa.",
             "must_avoid": [
               "people, faces, hands or other body parts",
-              "readable text, numbers or logos",
-              "falling bars or downward arrow",
-              "empty chairs, backpack or waiting room"
+              "readable text, licence plates or logos",
+              "parking garage interior",
+              "identifiable real building in a generated image"
             ],
             "must_show": [
-              "printed bar chart with two bars",
-              "right bar clearly taller than left bar"
+              "row of cars parked along a street",
+              "street curb"
             ],
             "rank": 1,
             "safe_to_generate": true,
             "search_queries": [
-              "printed bar chart paper",
-              "pylväskaavio paperilla",
-              "bar chart desk pencil",
-              "unemployment rate bar chart"
+              "Espoo kadunvarsipysäköinti",
+              "cars parked along street",
+              "street parking Espoo Finland",
+              "parallel parked cars curb"
             ],
-            "subject": "Nuorten työttömyysaste kahden vuoden vertailuna pylväskaaviossa"
+            "subject": "Kadunvarteen pysäköidyt autot, maksullista pysäköintiä Espoossa"
           },
           {
-            "depictable_scene": "Nuori aikuinen istuu pöydän ääressä kannettavan tietokoneen edessä ja selaa avoimia työpaikkoja. Pöydällä on muistivihko ja kynä, ja kuva on otettu sivulta arkisessa sisätilassa.",
+            "depictable_scene": "Todellinen espoolainen metro- tai juna-asema ulkoa kuvattuna. Asemarakennus ja sen viereinen katu tai pysäköintialue autoineen näkyvät samassa kuvassa, ja ohikulkijoita voi näkyä taustalla.",
             "must_avoid": [
-              "identifiable person presented as unemployed without basis",
-              "small children",
-              "dramatic despair pose"
+              "station outside Espoo",
+              "underground platform only",
+              "close-up of identifiable people"
             ],
             "must_show": [
-              "young adult using a laptop",
-              "notebook on a table"
+              "station building exterior",
+              "street or parking area beside the station"
             ],
             "rank": 2,
             "safe_to_generate": false,
             "search_queries": [
-              "nuori työnhakija tietokoneella",
-              "young job seeker laptop",
-              "youth job search",
-              "young adult laptop notebook"
+              "Espoo metroasema",
+              "Espoo railway station exterior",
+              "Espoo metro station building",
+              "Espoon juna-asema pysäköinti"
             ],
-            "subject": "Nuorten työttömyysaste: nuori aikuinen etsimässä työtä"
+            "subject": "Espoo: metro- ja juna-asemien ympäristöt, joihin maksullista pysäköintiä on laajennettu"
           },
           {
-            "depictable_scene": "Tilastokeskuksen todellinen toimitalo kadulta kuvattuna päivänvalossa niin, että rakennuksen julkisivu ja ikkunarivit näkyvät selvästi.",
+            "depictable_scene": "Asfalttiin valkoisilla viivoilla maalattuja pysäköintiruutuja kadun reunassa. Yksi ruutu on vapaana kahden pysäköidyn henkilöauton välissä, ja asfaltin karkea pinta ja kuluneet maaliviivat erottuvat selvästi.",
             "must_avoid": [
-              "other agency's building presented as Statistics Finland",
-              "invented building appearance",
-              "people as the main subject"
+              "people, faces, hands or other body parts",
+              "readable text, licence plates or logos",
+              "disabled parking symbol",
+              "parking garage interior"
             ],
             "must_show": [
-              "office building facade with rows of windows"
+              "white painted parking lines on asphalt",
+              "empty parking space between parked cars"
             ],
             "rank": 3,
-            "safe_to_generate": false,
+            "safe_to_generate": true,
             "search_queries": [
-              "Tilastokeskus Helsinki",
-              "Tilastokeskus toimitalo",
-              "Statistics Finland building",
-              "Statistics Finland office facade Helsinki"
+              "empty parking space street",
+              "parking lines asphalt",
+              "pysäköintiruutu asfaltti",
+              "white painted parking bay markings"
             ],
-            "subject": "Tilastokeskuksen toimitalo Helsingissä"
+            "subject": "Kadun pysäköintipaikkojen maalatut ruudut"
           }
         ],
         "version": "article-first-v1"
       },
-      "credit": "AI-kuvitus",
-      "depicted": "A sheet of white paper on a pale wooden desk shows two solid blue bars on a shared baseline. The right bar is taller, and a pencil lies beside the paper. No text or people are visible.",
-      "generated": true,
-      "license": "AI-generated image",
-      "license_url": "https://uutistenlukija.fi/ai-kuvat/",
-      "local_path": "media/86f8a48fb06f7132b90c9a1123dbb74860a8813f6cd50f0a0c28955eb67ed1ee.jpg",
-      "model": "codex-oauth:gpt-image-2",
+      "credit": "Photo by Linus Belanger on Unsplash",
+      "depicted": null,
+      "generated": false,
+      "hotlink": true,
+      "license": "Unsplash License",
+      "license_url": "https://unsplash.com/license",
       "pixel_review": {
-        "alt_fi": "Valkoisella paperilla on kaksi sinistä pylvästä, joista oikea on korkeampi, ja paperin vieressä on lyijykynä.",
+        "alt_fi": "Autoja on pysäköity peräkkäin asfalttikadun reunaan, ja vieressä kulkee jalkakäytävä puiden ja talojen lomassa.",
         "approved": true,
-        "article_text_sha256": "3e022f0f985bd0463aa29ca2c0e246ec527346670f4387067bbbe3601f2f8912",
-        "concept_sha256": "38209339a0e44319d61b830f41c4603837069f562915bce9ea9043c7e7717101",
-        "description": "A sheet of white paper on a pale wooden desk shows two solid blue bars on a shared baseline. The right bar is taller, and a pencil lies beside the paper. No text or people are visible.",
-        "fit_score": 9,
-        "image_sha256": "86f8a48fb06f7132b90c9a1123dbb74860a8813f6cd50f0a0c28955eb67ed1ee",
+        "article_text_sha256": "86045fd18ed52e76b77cb01134401a50720c977cf1dc5b2f03b32170d2c35ed5",
+        "concept_sha256": "93c87b61d1cc472783d8f4f9dd320396ecb11449c6d538d608000e32cb3f3a6e",
+        "description": "A row of cars is parked along a residential street beside a curb, with a sidewalk, trees and houses visible in warm sunlight. The photograph is soft-focused.",
+        "fit_score": 8,
+        "image_sha256": "f6f6b33e8ca2aa5b9b3ae6b5751bffd26b27883a5314d906902fc8ca8fa95f50",
         "model": "codex-oauth:gpt-6.1-sol",
         "must_show_visible": [
           true,
           true
         ],
         "no_people": true,
-        "reason": "The scene matches the selected concept and illustrates the article's year-over-year increase in youth unemployment with two rising comparison bars. The unlabeled chart does not independently establish the reported values. No visible defects or prohibited elements are present.",
-        "reviewed_at": "2026-12-22T18:07:10.191156+00:00",
+        "reason": "The parked cars and visible curb concretely illustrate the article's subject of curbside parking and match both required elements. The image does not establish an Espoo location or paid parking, and its soft focus limits detail.",
+        "reviewed_at": "2026-12-22T19:02:54.260840+00:00",
         "text_audit": {
           "examples": [],
           "readable_text_present": false
@@ -3777,157 +4238,143 @@
       "pixels": {
         "height": 1024,
         "mode": "RGB",
-        "variance": 6177.3,
+        "variance": 14452.7,
         "width": 1536
       },
-      "prompt_sha256": "23e63c3279825d29326303ec7b1e96ddd95b5471e1f497a36afa91f28b41e4d5",
-      "prompt_version": "imagery-v4-article-first-exact-concept",
       "relevance_check": {
         "accepted": true,
-        "evidence": "Vaalealla työpöydällä on paperiarkki, johon on painettu yksinkertainen pylväskaavio. Kaaviossa on kaksi leveää, yksiväristä pylvästä vierekkäin samalla perusviivalla, ja oikeanpuoleinen pylväs on noin neljänneksen korkeampi kuin vasen. Arkin vieressä on lyijykynä. Kaavio täyttää suurimman osan kuvasta, ja pehmeä päivänvalo tulee sivulta.",
+        "evidence": "A row of cars is parked along a residential street beside a curb, with a sidewalk, trees and houses visible in warm sunlight. The photograph is soft-focused.",
         "matched": [
-          "printed bar chart with two bars",
-          "right bar clearly taller than left bar"
+          "along",
+          "cars",
+          "curb",
+          "parked",
+          "row",
+          "street"
         ],
-        "method": "generation",
-        "reason": "generated from the accepted scene"
+        "method": "vision",
+        "reason": "Exact-pixel full-article score meets the 8/10 threshold"
       },
-      "review_note": "Tekoälyn tuottama kuva vastaa valittua konkreettista aihetta. Artikkeli kertoo selvästi, ettei kuva ole valokuva tapahtumasta. Kuva ei esitä tunnistettavaa todellista henkilöä.",
       "selection_evidence": {
-        "article_text_sha256": "3e022f0f985bd0463aa29ca2c0e246ec527346670f4387067bbbe3601f2f8912",
-        "decision_sha256": "f7862cf4bdb36a96842f0dee1c284a935ba6d20be70b90bf72eff275f688ae7f",
+        "article_text_sha256": "86045fd18ed52e76b77cb01134401a50720c977cf1dc5b2f03b32170d2c35ed5",
+        "decision_sha256": "1b8cd237c1a15ee05b6193420b547558b27faa1e56a9d4d2f70548961dc47947",
         "minimum_real_fit": 8,
         "searches": [
           {
             "candidates": [],
             "concept_rank": 1,
             "outcome": "no_qualifying_candidate",
-            "provider": "pexels",
+            "provider": "source-news",
             "queries": [
-              "printed bar chart paper",
-              "pylväskaavio paperilla",
-              "bar chart desk pencil"
+              "cited source image"
             ]
           },
           {
             "candidates": [
               {
                 "approved": false,
-                "fit_score": 4,
-                "image_sha256": "0c1b98be23eb1a2b6377b6f0e6ab497d6b77d191ebfd3f70592cd62cedb7ac2f",
-                "license": "Unsplash License",
-                "reason": "The visible financial newspaper content has only a broad economic connection to the article about youth unemployment. It shows a stock-price line chart rather than the required two-bar comparison, and contains readable text and numbers. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/financial-newspaper-with-stock-chart-XrIfY_4cK1w?utm_source=uutistenlukija&utm_medium=referral"
+                "fit_score": 6,
+                "image_sha256": "a5a97c0bfd2b42341257ff152bd46f0f1ffa754d3a02d314a69f61d5a2dfbbb9",
+                "license": "CC BY-SA 3.0",
+                "reason": "The cars and curb match the selected scene, but this streetscape does not establish a concrete connection to Espoo or its parking areas. It provides only contextual street-parking imagery, and readable licence plates and signs conflict with the concept's exclusions.",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Parked%20cars%20and%20houses%20along%20Catherine%20St,%20Macclesfield.jpg"
               },
               {
                 "approved": false,
-                "fit_score": 4,
-                "image_sha256": "ba2d28096d125b744c3116d80e9cc18220538662580e027cf41d1d7adb666779",
-                "license": "Unsplash License",
-                "reason": "The image offers only a broad statistical theme for the unemployment article. It shows a pie chart rather than the required two-bar comparison, and no visible content establishes a connection to youth unemployment. Readable percentages also conflict with the selected concept. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/a-pen-sitting-on-top-of-a-piece-of-paper-E944cBacpPQ?utm_source=uutistenlukija&utm_medium=referral"
+                "fit_score": 6,
+                "image_sha256": "f84463e2beed893245f98cbcd424a237c51a73eb25fc4ad15736615572b6513e",
+                "license": "CC BY-SA 2.0",
+                "reason": "The parked cars and curb match the selected scene, but this streetscape does not concretely illustrate Espoo's parking areas or monthly parking policy. Readable signs, licence plates and logos also conflict with the concept's exclusions.",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Cars%20parked%20along%20Bridge%20Street,%20Omagh%20-%20geograph.org.uk%20-%206483060.jpg"
               },
               {
                 "approved": false,
-                "fit_score": 1,
-                "image_sha256": "6d284a29f81dc8ef426447a58d46c8a3d955e5974a0c80d8a265c52e84c0d866",
-                "license": "Unsplash License",
-                "reason": "The papers show no recognizable printed two-bar chart or taller right bar. They do not concretely illustrate the article's unemployment statistics or the selected comparison scene. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/a-pile-of-white-paper-sitting-on-top-of-a-table-WTNs14KF64I?utm_source=uutistenlukija&utm_medium=referral"
+                "fit_score": 6,
+                "image_sha256": "2206c28adf7632129bb1be9133ccdd884f1a5f5d7fe4013526f36d4782b7898f",
+                "license": "CC BY-SA 2.0",
+                "reason": "The visible cars and curb match the selected street-parking scene, but the photograph does not establish a concrete connection to Espoo or its parking areas. It also contains a person and readable licence plates, contrary to the concept's exclusions.",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Cars%20parked%20along%20High%20Street,%20Omagh%20-%20geograph.org.uk%20-%206514850.jpg"
               },
               {
                 "approved": false,
-                "fit_score": 3,
-                "image_sha256": "efc49cd865d170a33de0512d20580719711e84bb75f8d3cb81df5f29ab874d94",
-                "license": "Unsplash License",
-                "reason": "The image shows drawing tools and blank graph paper, but no printed bar chart or comparison of two bars. It does not concretely illustrate the article's youth unemployment figures or the selected concept. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/white-ruler-on-paper-jWFXGclQr1M?utm_source=uutistenlukija&utm_medium=referral"
+                "fit_score": 5,
+                "image_sha256": "864ec8d7c59a3356675f43d505675bfa11d50e6f335057e2c41b6b9eb7f2416c",
+                "license": "CC BY-SA 2.0",
+                "reason": "The parked vehicles and curb match the selected scene, but this generic shopping street does not concretely illustrate Espoo's parking areas or monthly parking policy. Readable shop signs and logos also conflict with the concept's exclusions.",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Cars%20parked%20along%20Main%20Street,%20Dromore%20-%20geograph.org.uk%20-%206560345.jpg"
               }
             ],
             "concept_rank": 1,
-            "outcome": "no_qualifying_candidate",
-            "provider": "unsplash",
-            "queries": [
-              "printed bar chart paper",
-              "pylväskaavio paperilla",
-              "bar chart desk pencil"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 1,
-            "outcome": "no_qualifying_candidate",
+            "outcome": "unavailable",
             "provider": "wikimedia",
             "queries": [
-              "printed bar chart paper",
-              "pylväskaavio paperilla",
-              "bar chart desk pencil"
+              "Espoo kadunvarsipysäköinti",
+              "cars parked along street",
+              "street parking Espoo Finland"
             ]
           },
           {
             "candidates": [],
             "concept_rank": 1,
-            "outcome": "no_qualifying_candidate",
-            "provider": "google",
-            "queries": [
-              "printed bar chart paper",
-              "pylväskaavio paperilla",
-              "bar chart desk pencil"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 2,
             "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "nuori työnhakija tietokoneella",
-              "young job seeker laptop",
-              "youth job search"
+              "Espoo kadunvarsipysäköinti",
+              "cars parked along street",
+              "street parking Espoo Finland"
             ]
           },
           {
             "candidates": [
               {
                 "approved": false,
-                "fit_score": 1,
-                "image_sha256": "7431f348a27cf4a26524582ac53797dfe71c9d3629576c3dc9cb3b4a2e3afb90",
+                "fit_score": 7,
+                "image_sha256": "7d0700c9e83782b81e028248581e8d9a82af929f6211e5bc539e918418ea5767",
                 "license": "Unsplash License",
-                "reason": "The visible clothing and ribbon handling do not illustrate youth unemployment or the selected job-search scene. Neither a laptop nor a notebook on a table is visible. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/hands-braiding-a-young-girls-hair-with-beaded-bracelet-C8xY3JMS0_k?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The parked cars and clearly visible curb directly illustrate the article's subject of curbside parking and match both required concept elements. The pixels do not establish Espoo or paid parking. Visible licence plates and badges conflict with the concept's avoidance preferences. Readable text is visible in the pixels.",
+                "source_url": "https://unsplash.com/photos/parked-cars-along-narrow-street-hThwZhGOZ3Y?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
-                "fit_score": 5,
-                "image_sha256": "87772ff0f4330a7e38f2ce29190d783b7fe82d70d308c5be5b707529375de10e",
+                "fit_score": 6,
+                "image_sha256": "aaf19840961a19a5b82497ea492508822e3c4e2d3da7de57907b97c5cfa805a6",
                 "license": "Unsplash License",
-                "reason": "The laptop user provides only broad context for the article about youth unemployment. Job searching is not visible, and the required notebook on a table is absent. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/smiling-man-using-laptop-computer-while-sitting-on-black-leather-sofa-LCcFI_26diA?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The parked cars and visible street curb match the selected scene, but the photograph provides no visible connection to Espoo or its paid parking areas. It offers only generic context for the article's specific municipal parking decision.",
+                "source_url": "https://unsplash.com/photos/row-of-parked-cars-on-a-street-with-houses-KF7sJt0m6D0?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
-                "fit_score": 5,
-                "image_sha256": "46bf03286300e5d7eb4f05144085822fd478fcca3fedf8969db3451120af0719",
+                "fit_score": 7,
+                "image_sha256": "98fa37a52c87c4cfffa4bcb578ac37046b0aed3acf6384b59d0ad4b4e8d272fc",
                 "license": "Unsplash License",
-                "reason": "The laptop user and notebook match the visible elements of the selected concept, but the screen does not clearly show job listings or a job search. The scene provides only broad context for youth unemployment, and the person's employment status cannot be established.",
-                "source_url": "https://unsplash.com/photos/man-operating-laptop-on-top-of-table-C3V88BOoRoM?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The parked cars and curb match the selected scene, but the image provides only contextual support for Espoo's monthly parking policy, with no visible evidence connecting this street to Espoo or its parking areas. Visible pedestrians and readable signs and vehicle markings also conflict with the concept's exclusions.",
+                "source_url": "https://unsplash.com/photos/a-street-with-cars-parked-along-it-GPRiZzoH4pw?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
-                "approved": false,
-                "fit_score": 4,
-                "image_sha256": "04c953c9b195f3582b8f2bb9ba36d752f6d6f25bd64bcd798759f63228bf96d2",
+                "approved": true,
+                "fit_score": 8,
+                "image_sha256": "f6f6b33e8ca2aa5b9b3ae6b5751bffd26b27883a5314d906902fc8ca8fa95f50",
                 "license": "Unsplash License",
-                "reason": "The job search interface relates broadly to employment, but it does not illustrate the article's youth unemployment statistics or the selected scene. No young adult using a laptop or notebook on a table is visible. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/two-mobile-app-screens-showing-job-search-interface-MLVf-Di7kuY?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The parked cars and visible curb concretely illustrate the article's subject of curbside parking and match both required elements. The image does not establish an Espoo location or paid parking, and its soft focus limits detail.",
+                "source_url": "https://unsplash.com/photos/cars-parked-along-a-suburban-street-with-houses-aPVB9NVc2aI?utm_source=uutistenlukija&utm_medium=referral"
               }
             ],
-            "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
+            "concept_rank": 1,
+            "outcome": "accepted",
             "provider": "unsplash",
             "queries": [
-              "nuori työnhakija tietokoneella",
-              "young job seeker laptop",
-              "youth job search"
+              "Espoo kadunvarsipysäköinti",
+              "cars parked along street",
+              "street parking Espoo Finland"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 2,
+            "outcome": "no_qualifying_candidate",
+            "provider": "source-news",
+            "queries": [
+              "cited source image"
             ]
           },
           {
@@ -3936,9 +4383,64 @@
             "outcome": "no_qualifying_candidate",
             "provider": "wikimedia",
             "queries": [
-              "nuori työnhakija tietokoneella",
-              "young job seeker laptop",
-              "youth job search"
+              "Espoo metroasema",
+              "Espoo railway station exterior",
+              "Espoo metro station building"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 2,
+            "outcome": "no_qualifying_candidate",
+            "provider": "pexels",
+            "queries": [
+              "Espoo metroasema",
+              "Espoo railway station exterior",
+              "Espoo metro station building"
+            ]
+          },
+          {
+            "candidates": [
+              {
+                "approved": false,
+                "fit_score": 5,
+                "image_sha256": "ef218c9c6685f4a0d76afbd08063880dc4abb202f86d4ca415b74d74a2714511",
+                "license": "Unsplash License",
+                "reason": "The main subject is a tram stop, with no clearly identifiable metro or railway station exterior or visible parking area. The scene provides only broad transport context for the article about monthly street parking fees in Espoo. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/a-train-track-going-down-the-middle-of-a-street--xc5mX3oojA?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 4,
+                "image_sha256": "97b8737dec93ee39bbd54d5bf8e0dc14f5930e10dced4214eaeabefbbdf0133c",
+                "license": "Unsplash License",
+                "reason": "The visible subject is a tram stop, not the selected exterior of a metro or railway station with an adjacent street or parking area. No station building or parking area is clearly visible, and the scene does not concretely illustrate the article's monthly street-parking fee. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/a-white-and-blue-train-traveling-down-train-tracks-hKUfGIVzShc?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 4,
+                "image_sha256": "85e21b9b113b7b06bdd894d47bdd0f58cb67b536fbe9f6a6c63a89499166c93b",
+                "license": "Unsplash License",
+                "reason": "The main subject is a tram stop, not the selected metro or railway station exterior. No station building or adjacent parking area is clearly visible, and the scene does not concretely illustrate the article's street-parking fees. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/a-silver-and-black-train-traveling-down-train-tracks-CTt6XzEZHks?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 2,
+                "image_sha256": "1604776a94abc0824c23fa60925927052c7adcb937ec056d328f10abcf6f1c73",
+                "license": "Unsplash License",
+                "reason": "The image shows an interior escalator, with neither a station building exterior nor an adjacent street or parking area visible. It does not concretely illustrate the article's parking changes, and its location cannot be verified from the pixels. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/an-escalator-in-a-building-with-a-person-sitting-on-it-GiKAFd4CC-o?utm_source=uutistenlukija&utm_medium=referral"
+              }
+            ],
+            "concept_rank": 2,
+            "outcome": "no_qualifying_candidate",
+            "provider": "unsplash",
+            "queries": [
+              "Espoo metroasema",
+              "Espoo railway station exterior",
+              "Espoo metro station building"
             ]
           },
           {
@@ -3947,9 +4449,29 @@
             "outcome": "no_qualifying_candidate",
             "provider": "google",
             "queries": [
-              "nuori työnhakija tietokoneella",
-              "young job seeker laptop",
-              "youth job search"
+              "Espoo metroasema",
+              "Espoo railway station exterior",
+              "Espoo metro station building"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 3,
+            "outcome": "no_qualifying_candidate",
+            "provider": "source-news",
+            "queries": [
+              "cited source image"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 3,
+            "outcome": "no_qualifying_candidate",
+            "provider": "wikimedia",
+            "queries": [
+              "empty parking space street",
+              "parking lines asphalt",
+              "pysäköintiruutu asfaltti"
             ]
           },
           {
@@ -3958,9 +4480,9 @@
             "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "Tilastokeskus Helsinki",
-              "Tilastokeskus toimitalo",
-              "Statistics Finland building"
+              "empty parking space street",
+              "parking lines asphalt",
+              "pysäköintiruutu asfaltti"
             ]
           },
           {
@@ -3969,20 +4491,9 @@
             "outcome": "no_qualifying_candidate",
             "provider": "unsplash",
             "queries": [
-              "Tilastokeskus Helsinki",
-              "Tilastokeskus toimitalo",
-              "Statistics Finland building"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 3,
-            "outcome": "no_qualifying_candidate",
-            "provider": "wikimedia",
-            "queries": [
-              "Tilastokeskus Helsinki",
-              "Tilastokeskus toimitalo",
-              "Statistics Finland building"
+              "empty parking space street",
+              "parking lines asphalt",
+              "pysäköintiruutu asfaltti"
             ]
           },
           {
@@ -3991,84 +4502,97 @@
             "outcome": "no_qualifying_candidate",
             "provider": "google",
             "queries": [
-              "Tilastokeskus Helsinki",
-              "Tilastokeskus toimitalo",
-              "Statistics Finland building"
+              "empty parking space street",
+              "parking lines asphalt",
+              "pysäköintiruutu asfaltti"
             ]
           }
         ],
         "selected": {
           "concept_rank": 1,
-          "fit_score": 9,
-          "image_sha256": "86f8a48fb06f7132b90c9a1123dbb74860a8813f6cd50f0a0c28955eb67ed1ee",
-          "kind": "generated"
+          "fit_score": 8,
+          "image_sha256": "f6f6b33e8ca2aa5b9b3ae6b5751bffd26b27883a5314d906902fc8ca8fa95f50",
+          "kind": "real"
         },
         "version": "article-first-v1"
       },
-      "sha256": "86f8a48fb06f7132b90c9a1123dbb74860a8813f6cd50f0a0c28955eb67ed1ee",
-      "source_url": "https://uutistenlukija.fi/ai-kuvat/",
-      "subject": "Nuorten työttömyysaste kahden vuoden vertailuna pylväskaaviossa",
-      "url": "https://uutistenlukija.fi/media/86f8a48fb06f7132b90c9a1123dbb74860a8813f6cd50f0a0c28955eb67ed1ee.jpg"
+      "source_url": "https://unsplash.com/photos/cars-parked-along-a-suburban-street-with-houses-aPVB9NVc2aI?utm_source=uutistenlukija&utm_medium=referral",
+      "stock_provenance": {
+        "download_tracking": {
+          "successful": true,
+          "url": "https://api.unsplash.com/photos/aPVB9NVc2aI/download?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw5fHxjYXJzJTIwcGFya2VkJTIwYWxvbmclMjBzdHJlZXR8ZW58MHwwfHx8MTc5Nzk2NjEyN3ww"
+        },
+        "image_url": "https://images.unsplash.com/photo-1778961419964-8d440523c5e3?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw5fHxjYXJzJTIwcGFya2VkJTIwYWxvbmclMjBzdHJlZXR8ZW58MHwwfHx8MTc5Nzk2NjEyN3ww&w=1536&q=80&fm=jpg&fit=crop",
+        "photo_id": "aPVB9NVc2aI",
+        "photo_url": "https://unsplash.com/photos/cars-parked-along-a-suburban-street-with-houses-aPVB9NVc2aI?utm_source=uutistenlukija&utm_medium=referral",
+        "photographer": "Linus Belanger",
+        "photographer_url": "https://unsplash.com/@linusbelanger?utm_source=uutistenlukija&utm_medium=referral",
+        "provider": "unsplash",
+        "query": "cars parked along street",
+        "retrieved_at": "2026-12-22T19:02:40Z"
+      },
+      "stock_provenance_sha256": "a3f8688ee207f0e099dc23c5d4017c9551b6d425cb252f3eeca38afab5817fab",
+      "url": "https://images.unsplash.com/photo-1778961419964-8d440523c5e3?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw5fHxjYXJzJTIwcGFya2VkJTIwYWxvbmclMjBzdHJlZXR8ZW58MHwwfHx8MTc5Nzk2NjEyN3ww&w=1536&q=80&fm=jpg&fit=crop"
     },
     "paragraphs": [
       {
         "source_ids": [
           "A"
         ],
-        "text": "Nuorten työttömyysaste kasvoi vuodessa 5,2 prosenttiyksikköä. Uutistenlukijan laskelman mukaan se oli vuoden 2025 marraskuussa siis 20,5 prosenttia."
+        "text": "Kaupunginhallitus päätti asiasta 21. joulukuuta. Kaupungin tiedotteessa ei kerrota, mistä päivästä alkaen kuukausimaksun voi ottaa käyttöön."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Luku ei tarkoita, että joka neljäs nuori olisi työtön. Työttömyysaste lasketaan työvoimasta eli työllisistä ja työttömistä, joten työvoiman ulkopuolella olevat nuoret eivät ole siinä mukana. Koko ikäryhmästä työttömiä oli 11,6 prosenttia."
+        "text": "Tuntihinnat pysyvät toistaiseksi ennallaan: vyöhykkeellä 1 tunti maksaa kaksi euroa ja vyöhykkeellä 2 yhden euron. Uutistenlukijan laskelman mukaan kuukausimaksu vastaa 22,5 tunnin pysäköintiä vyöhykkeellä 1 ja 45 tunnin pysäköintiä vyöhykkeellä 2."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Kaikkiaan 15–74-vuotiaita työttömiä oli 274 000, ja luvun virhemarginaali on ±26 000. Heidän työttömyysasteensa oli 9,6 prosenttia, kun se vuotta aiemmin oli 9,7 prosenttia."
+        "text": "Espoo on laajentanut maksullista pysäköintiä vuoden 2026 aikana viiteen kaupunkikeskukseen sekä metro- ja juna-asemien ympäristöihin. Kaupungin mukaan asukkailta tuli muutoksesta runsaasti palautetta, ja siksi tuntihintoja alennettiin lokakuussa."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Miesten ja naisten tilanne kehittyi eri suuntiin. Työttömiä miehiä oli 6 000 enemmän kuin vuotta aiemmin, ja miesten työttömyysaste nousi 10,6 prosenttiin. Työttömiä naisia oli 8 000 vähemmän, ja naisten työttömyysaste laski 8,5 prosenttiin."
+        "text": "Yrityksiä koskevat ratkaisut ovat vielä auki. Pienyritysten asiakaspysäköintiä käsitellään erikseen vuoden 2027 alussa. Lisäksi kaupunginhallitus haluaa selvittää, voisivatko yritykset saada tunnuksen, jolla pysäköinti onnistuisi kaikilla 20 alueella."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Työllisiä oli 2 581 000 eli 14 000 enemmän kuin vuosi sitten. Määrän virhemarginaali on ±31 000. Työllisiä naisia oli 16 000 enemmän, kun taas työllisten miesten määrä pysyi lähes samana. 20–64-vuotiaista työssä oli 75,7 prosenttia, kun osuus vuotta aiemmin oli 75,6 prosenttia."
+        "text": "Kesäkuussa kaupunginhallitus saa selvityksen siitä, tarvitaanko Espoossa asuinpaikkaan sidottua asukaspysäköintitunnusta ja olisiko se mahdollinen. Samalla selvitetään kaupungin oman järjestelmän käyttöönottoa."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Edellä olevista luvuista ei ole poistettu kausivaihtelua, joten niitä verrataan vuoden takaiseen eikä edelliseen kuukauteen. Trendiluvuissa kausi- ja satunnaisvaihtelu on poistettu. Trendin mukaan työttömyysaste oli nuorilla 26,5 prosenttia ja 15–74-vuotiailla 10,6 prosenttia. Tuoreimmat trendiluvut ovat ennakollisia ja voivat muuttua, kun seuraavan kuukauden tiedot lisätään."
+        "text": "Kuukausimaksun vaikutuksista raportoidaan kaupunginhallitukselle ainakin vuoden 2027 kesäkuussa ja marraskuussa. Seurannassa tarkastellaan myös aluerajoja sekä pysäköintipaikkojen tarjonnan ja hintojen muutoksia."
       }
     ],
-    "summary": "Työttömien osuus 15–24-vuotiaasta työvoimasta oli marraskuussa 2026 selvästi suurempi kuin vuotta aiemmin, vaikka 15–74-vuotiaiden työttömien määrä pysyi Tilastokeskuksen mukaan lähes ennallaan.",
-    "title": "Nuorten työttömyysaste nousi 25,7 prosenttiin marraskuussa"
+    "summary": "Espoossa voi jatkossa maksaa kadunvarsipysäköinnistä kuukausimaksun tuntihinnan sijaan. Kaupunginhallituksen hyväksymä 45 euron maksu kattaa yhden alueen kerrallaan.",
+    "title": "Espooseen 45 euron kuukausipysäköinti 20 alueelle"
   },
   "review": {
     "approved": true,
-    "draft_sha256": "00ba18d0aa101e8fd323304ea981fc3ff742f3594cb457a7c439a2bfeb800631",
+    "draft_sha256": "8df4b78e7282ab62c04d9b6cb8507d085a5d067d5187ef95b2ba57c7dd00f417",
     "fixable": false,
     "reasons": [
-      "Otsikko: lähde A ilmoittaa 15–24-vuotiaiden työttömien osuudeksi työvoimasta marraskuussa 2026 25,7 % ja kasvuksi 5,2 prosenttiyksikköä vuoden takaisesta. Otsikko on noin 58 merkkiä, alkaa konkreettisella kohderyhmällä ja sisältää täsmällisen luvun. Ingressi ja 1. kappale tekevät selväksi, että nousu on vuosivertailu eikä muutos edellisestä kuukaudesta.",
-      "Ingressi: lähde A tukee sekä nuorten osuuden kasvua että sitä, että 15–74-vuotiaita työttömiä oli lähes saman verran kuin vuotta aiemmin. Väite on attribuoitu Tilastokeskukselle. Ingressi ei toistu lähes samasanaisena kappaleissa, vaan ne tuovat uusia lukuja.",
-      "Uusi vaikutus ja oma vertailu (1. kappale): 5,2 prosenttiyksikön kasvu on lähteestä A. Vuoden 2025 marraskuun taso 20,5 % on oikein laskettu (25,7 − 5,2) ja merkitty kerran Uutistenlukijan laskelmaksi.",
-      "Käytännön apu (2. kappale): juttu selittää, ettei luku tarkoita joka neljännen nuoren olevan työtön. Lähde A määrittelee työttömyysasteen työttömien osuudeksi työvoimasta, taulukko osoittaa työvoiman koostuvan työllisistä ja työttömistä, ja osuus saman ikäisestä väestöstä on 11,6 %. Eri mittarit on erotettu toisistaan.",
-      "Kappaleet 3 ja 4 vastaavat lähdettä A: työttömiä 274 000 (±26 000), työttömyysaste 9,6 % ja vuotta aiemmin 9,7 %. Työttömiä miehiä oli 6 000 enemmän ja aste 10,6 % (+0,4 prosenttiyksikköä), työttömiä naisia 8 000 vähemmän ja aste 8,5 % (−0,7 prosenttiyksikköä). Syitä ei ole päätelty.",
-      "Kappale 5 vastaa lähdettä A: työllisiä 2 581 000 (±31 000), kasvua 14 000, työllisiä naisia 16 000 enemmän ja miehiä lähes saman verran, 20–64-vuotiaiden työllisyysaste 75,7 % ja vuotta aiemmin 75,6 %. Kappale on otsikon aihetta laajempi, mutta se on yksi tiivis taustakappale julkistuksen päätuloksesta eikä kaikkien alasektorien luettelo. Kuuden kappaleen pituus on hyväksyttävä.",
-      "Kappale 6 erottaa kausitasoittamattomat luvut trendistä lähteen A mukaisesti: trendi on nuorilla 26,5 % ja 15–74-vuotiailla 10,6 %. Trendilukujen ennakollisuus ja mahdollinen muuttuminen on kerrottu oikein.",
-      "Huomio, joka ei estä hyväksyntää: 25,7 prosenttia mainitaan vain otsikossa, joten 2. kappaleen alun 'Luku' voi hetkellisesti viitata edellisen virkkeen 20,5 prosenttiin. Ilmaus 'joka neljäs' ja otsikko osoittavat kuitenkin, että kyse on marraskuun 2026 luvusta. Kyse on lievästä tyyliseikasta, ei asiavirheestä.",
-      "Lähteet ja ajankohtaisuus: ainoa uutislähde A on Tilastokeskuksen oma julkistus 22.12.2026, ja se riittää koko jutun ytimeen. Kaikki source_ids-merkinnät ovat oikein. Related-lähteitä ei ole, eikä juttu väitä saaneensa riippumatonta vahvistusta. RIGHTS-asiakirja tukee tekstin CC BY 4.0 -käyttöä, ja Tilastokeskus on nimetty.",
-      "Seuraava tarkistuspäivä: lähde A ei ilmoita seuraavan julkistuksen päivää, eikä juttu arvaa sitä. Lähde kertoo vain, että trendi yleensä muuttuu seuraavan kuukauden tietojen myötä.",
-      "Kieli ja rajaus: teksti on neutraalia ja ymmärrettävää, muotoiltu itsenäisesti ja koskee koko maan tilastoa lähteen mukaisesti. Siinä ei ole henkilötietoja, mainoskieltä, teknistä metadataa, raakoja verkko-osoitteita eikä erillistä lähderiviä. Kategoria Talous sopii aiheeseen.",
-      "Kuva: tekoälykuva toteuttaa korkeimmalle sijoitetun turvallisen konseptin, jossa kaksi pylvästä kuvaa nuorten työttömyysasteen vuosivertailua. Pikseliarvion mukaan molemmat vaaditut elementit näkyvät, sopivuus on 9/10 eikä kuvassa ole ihmisiä tai luettavaa tekstiä. Kaikille kolmelle konseptille on kirjattu haut, eikä yksikään todellinen kuva yltänyt rajaan 8/10. Krediitti on AI-kuvitus, ja kuvateksti kertoo, ettei kyse ole valokuvasta.",
-      "Kuvatietue on lähdepaketissa ja luonnoksessa sisällöltään sama. Kuvan sha256 86f8a48fb06f7132b90c9a1123dbb74860a8813f6cd50f0a0c28955eb67ed1ee täsmää tietueessa, pikseliarviossa ja valintanäytössä, ja article_text_sha256 on sama pikseliarviossa ja valintanäytössä. Tiivisteitä ei ole laskettu uudelleen, koska arvio tehtiin ilman työkaluja; kuvan sisältöä koskeva arvio nojaa toimitettuun pikseliarvioon."
+      "Ydin on tuettu lähteessä A: Espoon kaupunginhallitus päätti ottaa käyttöön kuukausimaksullisen pysäköinnin, hyväksyi 20 maksualuetta ja asetti hinnaksi 45 euroa kuukaudessa yhdellä alueella. Ingressi kertoo oikein, että maksu kattaa yhden alueen kerrallaan, joten otsikon 20 aluetta ei jää harhaanjohtavaksi.",
+      "Otsikko 'Espooseen 45 euron kuukausipysäköinti 20 alueelle' on noin 49 merkkiä eli alle 60 merkin tavoitteen. Se alkaa paikalla ja sisältää täsmälliset luvut ilman jargonia.",
+      "Päätöspäivä 21. joulukuuta vastaa lähteen A mainintaa kaupunginhallituksen 21.12.2026 esityslistasta ja tiedotteen julkaisupäivää. Aihe on tuore.",
+      "Uusi vaikutus on mahdollisuus maksaa kadunvarsipysäköinnistä kuukausimaksu tuntihinnan sijaan. Käyttöönoton alkamispäivää ei ole lähteessä A, ja luonnos kertoo tämän yhtenä lukijalle olennaisena puutteena arvaamatta päivää.",
+      "Tuntihinnat ovat lähteen A mukaiset: vyöhykkeellä 1 kaksi euroa ja vyöhykkeellä 2 yksi euro, toistaiseksi ennallaan. Jutun oma vertailu on laskettu oikein: 45/2 = 22,5 tuntia ja 45/1 = 45 tuntia. Laskelma on merkitty Uutistenlukijan omaksi vain kerran.",
+      "Maksullisen pysäköinnin laajennus vuonna 2026 viiteen kaupunkikeskukseen sekä metro- ja juna-asemien ympäristöihin on lähteessä A. Myös palautteen ja lokakuun hinnanalennuksen syy-yhteys on lähteen oma, ja luonnos attribuoi sen kaupungille.",
+      "Yrityksiä koskevat tiedot vastaavat lähdettä A: pienyritysten asiakaspysäköinti käsitellään erikseen vuoden 2027 alussa, ja 20 alueen yritystunnuksen mahdollisuus selvitetään. Luonnos säilyttää epävarmuuden eikä lupaa tunnusta.",
+      "Asukaspysäköintitunnuksen tarve ja mahdollisuus sekä kaupungin oman järjestelmän käyttöönotto kuvataan oikein kesäkuussa tuotavaksi selvitykseksi. Seuraavat lähteen A ilmoittamat tarkistusajat ovat vuoden 2027 alku, kesäkuu ja marraskuu; tarkkoja päiviä ei ole tiedossa. Sana 'ainakin' säilyttää lähteen ilmauksen 'vähintään'.",
+      "Kaikkien kappaleiden source_ids-merkintä A on oikea. Paketissa on yksi virallinen ensisijainen lähde, joka riittää kaupungin omasta päätöksestä kertomiseen. Luonnos ei väitä riippumatonta vahvistusta eikä yleistä päätöstä Espoon ulkopuolelle.",
+      "Teksti on itsenäisesti muotoiltu, neutraali ja ymmärrettävä. Se rajautuu pysäköintiin ja jättää pois Kierrätyskeskuksen, nuorisovaltuuston ja ilotulitteet. Ingressiä ei toisteta kappaleissa, eikä tekstissä ole raakoja osoitteita, erillistä lähderiviä tai yksityisten henkilöiden tietoja.",
+      "Tekstin käyttöoikeutta tukee RIGHTS-asiakirja, jonka mukaan Espoon tiedotteet ja uutiset ovat vapaasti julkaistavissa. Lähde käy ilmi viittauksesta kaupungin tiedotteeseen.",
+      "Kuva sopii jutun konkreettiseen aiheeseen: siinä on kadunvarteen pysäköityjä autoja ja näkyvä reunakivi. Se vastaa ensisijaista kuvakonseptia, ja kuvatarkistus antoi pisteiksi 8/10 eikä havainnut ihmisiä tai luettavaa tekstiä. Kuva ei todista Espoota tai maksullista pysäköintiä, mutta kuvateksti ilmoittaa sen avoimesti kuvituskuvaksi.",
+      "Kuvan oikeustiedot ovat paketissa: Unsplash License, kuvaaja Linus Belanger, kuvan lähdesivu ja onnistunut latausseuranta. Luonnoksen ja lähdepaketin kuvatietueet vastaavat toisiaan, ja sama kuvan tiiviste toistuu kuvatarkistuksessa ja valintatiedoissa. Arvio kuvan sisällöstä perustuu toimitettuun kuvatarkistukseen, ei omaan pikselitarkasteluun."
     ]
   }
 }

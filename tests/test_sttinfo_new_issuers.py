@@ -4,13 +4,14 @@
 must now name the issuer and its ID so the monitor can flag a new one at once.
 The fixtures are real captured release pages (gzipped)."""
 import gzip
+import json
 import re
 import unittest
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from news_mvp import source_policy
-from news_mvp.official_additional import _sttinfo_parts
+from news_mvp.official_additional import _sttinfo_parts, policy, press_wire_publisher_allowed
 
 DIR = Path(__file__).parent / 'fixtures' / 'official_sources' / 'sttinfo_issuers_20261221'
 CASES = {
@@ -20,6 +21,7 @@ CASES = {
     '72608250': ('69819221', 'Keski-Uudenmaan hyvinvointialue (Keusote)'),
     '72602794': ('69819791', 'Vaasan yliopisto'),
     '72601573': ('60590288', 'Helsingin kaupunki, kaupunginkanslia'),
+    '72614938': ('69820042', 'Ilmatieteen laitos'),  # refused 22 Dec 2026
 }
 
 
@@ -55,6 +57,25 @@ class NewSTTInfoIssuerTests(unittest.TestCase):
         raw = raw.replace(b'publisherId=69818616', b'publisherId=69817172')
         with self.assertRaisesRegex(ValueError, 'Unverified STT Info public issuer'):
             _sttinfo_parts(raw, url, now)
+
+    def test_every_directory_newsroom_passing_the_name_rule_has_a_decision(self):
+        # 22 Dec 2026: the third body in two days lost its first release because the list
+        # grew one refusal at a time. The whole distributor directory is reviewed now.
+        names = json.loads((DIR.parent / 'sttinfo_directory_20261222.json').read_text())
+        self.assertGreater(len(names), 70)
+        spec = policy()['providers']['sttinfo']
+        for issuer_id, name in names.items():
+            with self.subTest(name=name):
+                self.assertTrue(press_wire_publisher_allowed(name, spec)[0])
+                self.assertEqual((source_policy.PUBLIC_ISSUERS.get(issuer_id) == name)
+                                 + (source_policy.HELD_ISSUERS.get(issuer_id) == name), 1)
+
+    def test_held_issuer_is_refused_as_a_decision(self):
+        self.assertFalse(set(source_policy.HELD_ISSUERS) & set(source_policy.PUBLIC_ISSUERS))
+        issuer_id, name = next(iter(source_policy.HELD_ISSUERS.items()))
+        url = 'https://www.sttinfo.fi/tiedote/1/x?lang=fi'
+        with self.assertRaisesRegex(ValueError, '^Held STT Info issuer: '):
+            source_policy.sttinfo_id(url + '&publisherId=' + issuer_id, url, name)
 
 
 if __name__ == '__main__':

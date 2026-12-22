@@ -32,6 +32,57 @@ ID | Linked profile | Deployed | Basis for the candidate decision
 60590288 | Helsingin kaupunki, kaupunginkanslia | 0 | City division (added 21 Dec 2026)
 69821059 | Paraisten kaupunki | 0 | City (added 21 Dec 2026)
 69820130 | Varsinais-Suomen hyvinvointialue, Varha | 0 | Wellbeing services county (added 21 Dec 2026)
+37936456 | Aalto-yliopisto | 0 | University under the Universities Act (added 22 Dec 2026)
+69820717 | Espoon seudun koulutuskuntayhtymä Omnia | 0 | Joint municipal authority (added 22 Dec 2026)
+69821603 | Etelä-Pohjanmaan elinvoimakeskus | 0 | Regional state administration (added 22 Dec 2026)
+69817444 | Finanssivalvonta | 0 | State authority (added 22 Dec 2026)
+60577833 | Helsingin kaupunki, kasvatuksen ja koulutuksen toimiala | 0 | City or municipality (added 22 Dec 2026)
+60577852 | Helsingin kaupunki, kaupunkiympäristön toimiala | 0 | City or municipality (added 22 Dec 2026)
+60579873 | Helsingin kaupunki, kulttuurin ja vapaa-ajan toimiala | 0 | City or municipality (added 22 Dec 2026)
+3345 | Huoltovarmuuskeskus | 0 | State agency or statutory public body (added 22 Dec 2026)
+69817797 | Hyvinkään kaupunki | 0 | City or municipality (added 22 Dec 2026)
+69820042 | Ilmatieteen laitos | 0 | State agency or statutory public body (added 22 Dec 2026)
+69821604 | Itä-Suomen elinvoimakeskus | 0 | Regional state administration (added 22 Dec 2026)
+69819601 | Itä-Uudenmaan hyvinvointialue – Östra Nylands välfärdsområde | 0 | Wellbeing services county (added 22 Dec 2026)
+69820474 | Juupajoen kunta | 0 | City or municipality (added 22 Dec 2026)
+69821064 | KEHA-keskus | 0 | State agency or statutory public body (added 22 Dec 2026)
+69821605 | Kaakkois-Suomen elinvoimakeskus | 0 | Regional state administration (added 22 Dec 2026)
+69820458 | Kauhajoen kaupunki | 0 | City or municipality (added 22 Dec 2026)
+69821606 | Keski-Suomen elinvoimakeskus | 0 | Regional state administration (added 22 Dec 2026)
+69818513 | Korkein hallinto-oikeus | 0 | Court (added 22 Dec 2026)
+69820156 | Koulutuskuntayhtymä OSAO | 0 | Joint municipal authority (added 22 Dec 2026)
+69820505 | Kymenlaakson hyvinvointialue | 0 | Wellbeing services county (added 22 Dec 2026)
+69821607 | Lapin elinvoimakeskus | 0 | Regional state administration (added 22 Dec 2026)
+69820980 | Lempäälän kunta | 0 | City or municipality (added 22 Dec 2026)
+69821039 | Lohjan kaupunki | 0 | City or municipality (added 22 Dec 2026)
+69821608 | Lounais-Suomen elinvoimakeskus | 0 | Regional state administration (added 22 Dec 2026)
+69818831 | Länsi-Uudenmaan hyvinvointialue – Västra Nylands välfärdsområde | 0 | Wellbeing services county (added 22 Dec 2026)
+69817837 | Maahanmuuttovirasto | 0 | State agency or statutory public body (added 22 Dec 2026)
+69817990 | Maanmittauslaitos | 0 | State agency or statutory public body (added 22 Dec 2026)
+69817951 | Museovirasto | 0 | State agency or statutory public body (added 22 Dec 2026)
+20959202 | Naantalin kaupunki | 0 | City or municipality (added 22 Dec 2026)
+69817768 | Pirkanmaan liitto | 0 | Regional council (added 22 Dec 2026)
+69819808 | Pirkanmaan pelastuslaitos | 0 | State agency or statutory public body (added 22 Dec 2026)
+69817636 | Pohjois-Pohjanmaan hyvinvointialue Pohde | 0 | Wellbeing services county (added 22 Dec 2026)
+69821610 | Pohjois-Suomen elinvoimakeskus | 0 | Regional state administration (added 22 Dec 2026)
+69820870 | Päijät-Hämeen hyvinvointialue | 0 | Wellbeing services county (added 22 Dec 2026)
+69820853 | Päijät-Hämeen liitto | 0 | Regional council (added 22 Dec 2026)
+69820768 | Rahoitusvakausvirasto | 0 | State agency or statutory public body (added 22 Dec 2026)
+2090 | Rikosseuraamuslaitos (RISE) - Brottspåföljdsmyndigheten | 0 | State agency or statutory public body (added 22 Dec 2026)
+69819062 | Suomen riistakeskus | 0 | State agency or statutory public body (added 22 Dec 2026)
+69819243 | Suomen ympäristökeskus | 0 | State agency or statutory public body (added 22 Dec 2026)
+64456131 | Säteilyturvakeskus (STUK) | 0 | State agency or statutory public body (added 22 Dec 2026)
+69817792 | Taideyliopisto | 0 | University under the Universities Act (added 22 Dec 2026)
+69819837 | Tampereen Kaupunki, Sivistyspalvelut/Kulttuuri | 0 | City or municipality (added 22 Dec 2026)
+69818730 | Tampereen yliopisto | 0 | University under the Universities Act (added 22 Dec 2026)
+69817778 | Terveyden ja hyvinvoinnin laitos THL | 0 | State agency or statutory public body (added 22 Dec 2026)
+69818838 | Tilastokeskus | 0 | State agency or statutory public body (added 22 Dec 2026)
+69817820 | Tuomioistuinvirasto | 0 | State agency or statutory public body (added 22 Dec 2026)
+69821258 | Turun yliopisto | 0 | University under the Universities Act (added 22 Dec 2026)
+69821596 | Ulosottolaitos | 0 | State agency or statutory public body (added 22 Dec 2026)
+69821612 | Uudenmaan elinvoimakeskus | 0 | Regional state administration (added 22 Dec 2026)
+1512 | VTV Valtiontalouden tarkastusvirasto | 0 | State agency or statutory public body (added 22 Dec 2026)
+69819818 | Vantaan ja Keravan hyvinvointialue | 0 | Wellbeing services county (added 22 Dec 2026)
 
 Helsinki and Oulu are listed as public-law universities under [section 1 of the Universities Act](https://www.finlex.fi/fi/lainsaadanto/2009/558/vertaile-kieliversioita). See also [the Finnish Institute of Occupational Health’s organisation](https://www.ttl.fi/tietoa-meista/organisaatio-ja-johtaminen). An institution’s name ending in “keskus” or containing “ammattikorkeakoulu” does not establish its eligibility.
 
@@ -41,6 +92,43 @@ Helsinki and Oulu are listed as public-law universities under [section 1 of the 
 - For `eac2c46a24f7`, [Hanasaari’s description](https://hanaholmen.fi/fi/tarina-ja-historia) does not establish public-body status. [The organiser’s programme](https://hanaholmen.fi/sv/events/ord-som-br) supplies the event date, language, planned talk and subject. The copy makes no claim that the event or talk took place.
 
 Both direct pages were checked on 14 December 2026. Each [case](cases.json) includes a separate draft for a new direct capture. Its A refers exclusively to the direct URL. Never bind it to the old distributor packet. Obtain and check direct source bytes, permission and the scope of any exclusions, then obtain independent review of the final wording and media. If that fails, request an individually reviewed withdrawal and dated notice. Neither draft authorises a publication.
+
+## Directory review · 22 December 2026
+
+Until now an issuer was reviewed only after one of its releases had been refused, so each public body lost its first story. On 22 December 2026 I went through the distributor’s whole newsroom directory (1,038 newsrooms) by name and opened the pages of those that could be public bodies. Every newsroom that passes the public-body name rule now has a decision, bound to the exact name its newsroom page shows. The public bodies are in the table above. The declined ones are in `HELD_ISSUERS` and are refused as `Held STT Info issuer: <name>`:
+
+- Diakonia-ammattikorkeakoulu (Diak): company
+- Diakonissalaitos: foundation
+- Elinvoimakeskukset: collective newsroom; the ten centres are listed separately
+- Eläketurvakeskus (ETK): pension-sector body, not an authority
+- Espoon seurakuntayhtymä: parish union, not an authority
+- Etelä-Savon ELY-keskus: abolished 1 January 2026
+- HYY – Helsingin Yliopiston Ylioppilaskunta: student union
+- Haaga-Helia ammattikorkeakoulu: company
+- Hanasaari - ruotsalais-suomalainen kulttuurikeskus: public-body status unproven
+- Hämeen ELY-keskus: abolished 1 January 2026
+- Kaakkois-Suomen ELY-keskus: abolished 1 January 2026
+- Kainuun ELY-keskus: abolished 1 January 2026
+- Keski-Suomen ELY-keskus: abolished 1 January 2026
+- Lapin ELY-keskus: abolished 1 January 2026
+- Liikennevakuutuskeskus: insurers' association
+- Messukeskus: company
+- Pirkanmaan ELY-keskus: abolished 1 January 2026
+- Pohjois-Karjalan ELY-keskus: abolished 1 January 2026
+- Pohjois-Pohjanmaan ELY-keskus: abolished 1 January 2026
+- Pohjois-Savon ELY-keskus: abolished 1 January 2026
+- Potilasvakuutuskeskus: insurers' association
+- Satakunnan ELY-keskus: abolished 1 January 2026
+- TYÖ2030 / Työterveyslaitos: programme brand, not an issuer of its own
+- Tampereen ammattikorkeakoulu: company
+- Tapaturmavakuutuskeskus (TVK): insurers' association
+- Uudenmaan ELY-keskus: abolished 1 January 2026
+- Vaasan ammattikorkeakoulu VAMK: company
+- Varsinais-Suomen ELY-keskus: abolished 1 January 2026
+- Yliopiston Apteekki: commercial pharmacy
+- Zodiak – Uuden tanssin keskus: dance theatre
+
+The monitor compares the directory with `directory-ids.json` once a day and reports a new newsroom with a public-body name before its releases are due. After reviewing it, add its ID there too.
 
 ## Adding a new issuer
 

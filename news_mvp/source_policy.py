@@ -38,7 +38,95 @@ PUBLIC_ISSUERS = {
     "69819221": "Keski-Uudenmaan hyvinvointialue (Keusote)",
     "60590288": "Helsingin kaupunki, kaupunginkanslia",
     "69821059": "Paraisten kaupunki",
-    "69820130": "Varsinais-Suomen hyvinvointialue, Varha"
+    "69820130": "Varsinais-Suomen hyvinvointialue, Varha",
+    # Reviewed 22 Dec 2026 from the distributor's whole newsroom directory, so a public
+    # body's first release is no longer lost while it waits for a review.
+    "37936456": "Aalto-yliopisto",
+    "69820717": "Espoon seudun koulutuskuntayhtymä Omnia",
+    "69821603": "Etelä-Pohjanmaan elinvoimakeskus",
+    "69817444": "Finanssivalvonta",
+    "60577833": "Helsingin kaupunki, kasvatuksen ja koulutuksen toimiala",
+    "60577852": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+    "60579873": "Helsingin kaupunki, kulttuurin ja vapaa-ajan toimiala",
+    "3345": "Huoltovarmuuskeskus",
+    "69817797": "Hyvinkään kaupunki",
+    "69820042": "Ilmatieteen laitos",
+    "69821604": "Itä-Suomen elinvoimakeskus",
+    "69819601": "Itä-Uudenmaan hyvinvointialue – Östra Nylands välfärdsområde",
+    "69820474": "Juupajoen kunta",
+    "69821064": "KEHA-keskus",
+    "69821605": "Kaakkois-Suomen elinvoimakeskus",
+    "69820458": "Kauhajoen kaupunki",
+    "69821606": "Keski-Suomen elinvoimakeskus",
+    "69818513": "Korkein hallinto-oikeus",
+    "69820156": "Koulutuskuntayhtymä OSAO",
+    "69820505": "Kymenlaakson hyvinvointialue",
+    "69821607": "Lapin elinvoimakeskus",
+    "69820980": "Lempäälän kunta",
+    "69821039": "Lohjan kaupunki",
+    "69821608": "Lounais-Suomen elinvoimakeskus",
+    "69818831": "Länsi-Uudenmaan hyvinvointialue – Västra Nylands välfärdsområde",
+    "69817837": "Maahanmuuttovirasto",
+    "69817990": "Maanmittauslaitos",
+    "69817951": "Museovirasto",
+    "20959202": "Naantalin kaupunki",
+    "69817768": "Pirkanmaan liitto",
+    "69819808": "Pirkanmaan pelastuslaitos",
+    "69817636": "Pohjois-Pohjanmaan hyvinvointialue Pohde",
+    "69821610": "Pohjois-Suomen elinvoimakeskus",
+    "69820870": "Päijät-Hämeen hyvinvointialue",
+    "69820853": "Päijät-Hämeen liitto",
+    "69820768": "Rahoitusvakausvirasto",
+    "2090": "Rikosseuraamuslaitos (RISE) - Brottspåföljdsmyndigheten",
+    "69819062": "Suomen riistakeskus",
+    "69819243": "Suomen ympäristökeskus",
+    "64456131": "Säteilyturvakeskus (STUK)",
+    "69817792": "Taideyliopisto",
+    "69819837": "Tampereen Kaupunki, Sivistyspalvelut/Kulttuuri",
+    "69818730": "Tampereen yliopisto",
+    "69817778": "Terveyden ja hyvinvoinnin laitos THL",
+    "69818838": "Tilastokeskus",
+    "69817820": "Tuomioistuinvirasto",
+    "69821258": "Turun yliopisto",
+    "69821596": "Ulosottolaitos",
+    "69821612": "Uudenmaan elinvoimakeskus",
+    "1512": "VTV Valtiontalouden tarkastusvirasto",
+    "69819818": "Vantaan ja Keravan hyvinvointialue",
+}
+
+# Pass the public-body name rule but were reviewed and declined (companies, associations,
+# foundations, abolished offices). Refused under their own label: a decision, not a gap.
+HELD_ISSUERS = {
+    "69818205": "Diakonia-ammattikorkeakoulu (Diak)",  # company
+    "4268": "Diakonissalaitos",  # foundation
+    "69821602": "Elinvoimakeskukset",  # collective newsroom; the ten centres are listed separately
+    "1634": "Eläketurvakeskus (ETK)",  # pension-sector body, not an authority
+    "69819767": "Espoon seurakuntayhtymä",  # parish union, not an authority
+    "69817875": "Etelä-Savon ELY-keskus",  # abolished 1 January 2026
+    "69819679": "HYY – Helsingin Yliopiston Ylioppilaskunta",  # student union
+    "69817828": "Haaga-Helia ammattikorkeakoulu",  # company
+    "58817177": "Hanasaari - ruotsalais-suomalainen kulttuurikeskus",  # public-body status unproven
+    "69817876": "Hämeen ELY-keskus",  # abolished 1 January 2026
+    "69817877": "Kaakkois-Suomen ELY-keskus",  # abolished 1 January 2026
+    "69817878": "Kainuun ELY-keskus",  # abolished 1 January 2026
+    "69817879": "Keski-Suomen ELY-keskus",  # abolished 1 January 2026
+    "69817880": "Lapin ELY-keskus",  # abolished 1 January 2026
+    "4379": "Liikennevakuutuskeskus",  # insurers' association
+    "1811": "Messukeskus",  # company
+    "69817881": "Pirkanmaan ELY-keskus",  # abolished 1 January 2026
+    "69817883": "Pohjois-Karjalan ELY-keskus",  # abolished 1 January 2026
+    "69817884": "Pohjois-Pohjanmaan ELY-keskus",  # abolished 1 January 2026
+    "69817885": "Pohjois-Savon ELY-keskus",  # abolished 1 January 2026
+    "4283": "Potilasvakuutuskeskus",  # insurers' association
+    "69817886": "Satakunnan ELY-keskus",  # abolished 1 January 2026
+    "69819041": "TYÖ2030 | Työterveyslaitos",  # programme brand, not an issuer of its own
+    "69818731": "Tampereen ammattikorkeakoulu",  # company
+    "69817216": "Tapaturmavakuutuskeskus (TVK)",  # insurers' association
+    "69817887": "Uudenmaan ELY-keskus",  # abolished 1 January 2026
+    "67975980": "Vaasan ammattikorkeakoulu VAMK",  # company
+    "69817888": "Varsinais-Suomen ELY-keskus",  # abolished 1 January 2026
+    "1629": "Yliopiston Apteekki",  # commercial pharmacy
+    "69820350": "Zodiak – Uuden tanssin keskus",  # dance theatre
 }
 
 # All web-search hits are secondary, even if an unknown newsroom or another
@@ -96,7 +184,8 @@ MAX_FACT_CHARS = 300
 
 def decision_digest():
     from .editorial import digest
-    return digest({"version": 2, "issuers": PUBLIC_ISSUERS, "outlets": OUTLETS,
+    return digest({"version": 2, "issuers": PUBLIC_ISSUERS, "held": HELD_ISSUERS,
+                   "outlets": OUTLETS,
                    "max_fact_chars": MAX_FACT_CHARS,
                    "agency": AGENCY.pattern, "restricted": DISTRIBUTORS, "run": MIN_SHARED_RUN})
 
@@ -133,6 +222,8 @@ def sttinfo_id(canonical, url, issuer):
     ids = parse_qs(urlsplit(canonical).query, keep_blank_values=True).get("publisherId", [])
     requested = parse_qs(urlsplit(url).query, keep_blank_values=True).get("publisherId", ids)
     if len(ids) != 1 or ids != requested or PUBLIC_ISSUERS.get(ids[0]) != issuer:
+        if len(ids) == 1 and HELD_ISSUERS.get(ids[0]) == issuer:
+            raise ValueError("Held STT Info issuer: " + issuer)
         # Name the issuer and ID: a public body missing from the reviewed list must be
         # visible to the monitor on first sight, not hidden behind one generic line.
         raise ValueError("Unverified STT Info public issuer: %s (%s)"
