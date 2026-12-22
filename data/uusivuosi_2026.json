@@ -36,6 +36,24 @@
   "calendar_note": "Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa.",
   "notes": [
     {
+      "heading": "Lahti: ei kaupungin ilotulitusta 2026",
+      "text": "Lahden kaupunki ei järjestä uudenvuodenaattona 31.12.2026 ilotulitusta, valonäytöstä eikä uudenvuodenjuhlaa. Kaupunki kertoi 21.12.2026, että syynä ovat talouden sopeuttamistoimet. Radiomastot, vesitorni ja Aleksanterinkadun talvivalot ovat valaistuina myös vuodenvaihteessa.",
+      "source": {
+        "url": "https://www.lahti.fi/uutiset/lahden-kaupunki-toivottaa-hyvaa-joulua-ja-uutta-vuotta-2027/",
+        "credit": "Lahden kaupunki 21.12.2026"
+      },
+      "revised_at": "2026-12-22T12:58:32+02:00"
+    },
+    {
+      "heading": "Jyväskylä: ei kaupungin ilotulitusta 2026",
+      "text": "Jyväskylän kaupunki ei järjestä uudenvuoden ilotulitusta tänäkään vuonna. Uudenvuodenaattona on kaksi maksutonta tapahtumaa: lapsiperheille Mäki-Matin perhepuistossa klo 14–17 ja 13–20-vuotiaille Veturitalleilla klo 18–23.",
+      "source": {
+        "url": "https://www.jyvaskyla.fi/uutiset/2026-12-18_uutta-vuotta-juhlitaan-jyvaskylassa-nuorten-ja-lapsiperheiden-tapahtumissa-kaupunki-ei-jarjesta",
+        "credit": "Jyväskylän kaupunki 18.12.2026"
+      },
+      "revised_at": "2026-12-22T12:58:32+02:00"
+    },
+    {
       "heading": "Milloin ilotulitteita saa ampua?",
       "text": "Kuluttajille myytäviä ilotulitteita saa käyttää ilman ilmoitusta torstaina 31.12.2026 klo 18.00 – perjantaina 1.1.2027 klo 02.00. Muuna aikana käyttöön tarvitaan pelastuslaitoksen lupa. Ilotulitus on kielletty kovalla tuulella ja maastopalovaroituksen aikana, ja ilotulitteet on kielletty alle 18-vuotiailta ja päihtyneiltä, myös tähtisädetikut.",
       "source": {
@@ -52,6 +70,24 @@
         "credit": "Helsingin pelastuslaitos: päätös ilotulitteiden käytön kiellosta"
       },
       "revised_at": "2026-12-19T08:50:32+02:00"
+    },
+    {
+      "heading": "Kieltoalueet Tampereella",
+      "text": "Pirkanmaan pelastuslaitos on kieltänyt omien ilotulitteiden käytön 31.12.2026 klo 18.00 – 1.1.2027 klo 02.00 Tampereen ydinkeskustassa, Messukylän vanhan kirkon alueella (Kivikirkontie 2) ja Haiharan kartanon alueella (Haiharankatu 30). Muualla Tampereella käyttö on sallittu samana aikana.",
+      "source": {
+        "url": "https://www.tampere.fi/ajankohtaista/joulumuistio-2026",
+        "credit": "Tampereen kaupunki: Joulumuistio 2026"
+      },
+      "revised_at": "2026-12-22T12:58:32+02:00"
+    },
+    {
+      "heading": "Kieltoalue Hämeenlinnassa",
+      "text": "Kuluttajien ilotulitteiden ampuminen on kielletty Hämeenlinnan keskustassa ja linnan alueella. Kaupunki ei järjestä omaa ilotulitusta.",
+      "source": {
+        "url": "https://www.hameenlinna.fi/tiedotteet/joulun-ja-uudenvuoden-ajan-aukioloajat/",
+        "credit": "Hämeenlinnan kaupunki 9.12.2026"
+      },
+      "revised_at": "2026-12-22T12:58:32+02:00"
     },
     {
       "heading": "Kieltoalue Lappeenrannassa",
@@ -118,8 +154,8 @@
     },
     {
       "heading": "Muut kaupungit",
-      "text": "Muiden pelastuslaitosten vuoden 2026 kieltoalueita (esimerkiksi Tampereen, Jyväskylän ja Joensuun keskustat, joissa käyttö oli kielletty viime vuonna) ei ollut vielä julkaistu 21.12.2026. Tarkista oman alueesi rajoitukset pelastuslaitokselta ennen aattoa.",
-      "revised_at": "2026-12-21T20:54:44+02:00"
+      "text": "Muiden pelastuslaitosten vuoden 2026 kieltoalueita (esimerkiksi Jyväskylän ja Joensuun keskustat, joissa käyttö oli kielletty viime vuonna) ei ollut vielä julkaistu 22.12.2026. Tarkista oman alueesi rajoitukset pelastuslaitokselta ennen aattoa.",
+      "revised_at": "2026-12-22T12:58:32+02:00"
     },
     {
       "heading": "Paikalliset rajoitukset",
@@ -2182,7 +2218,7 @@
       "town": "Pori",
       "locative": "Porissa",
       "venue": "Promenadisali (Yrjönkatu 17)",
-      "status": "fireworks-unannounced",
+      "status": "no-fireworks",
       "sessions": [
         {
           "label": "Valon Pori -installaatio",
@@ -2190,8 +2226,8 @@
           "end": "2026-12-31T21:00+02:00"
         }
       ],
-      "programme": "Klo ${s1}–${e1} Valon Pori -valoinstallaatio Promenadisalissa. Kaupungin ilotulitusta ei ole vielä ilmoitettu.",
-      "detail": "– kaupungin maksuton Valon Pori -valo- ja ääni-installaatio Promenadisalissa (Yrjönkatu 17) klo ${s1}–${e1}; noin 20 minuutin teos pyörii salin valkokankaalla tauotta, vapaa pääsy. Kaupungin omaa uudenvuoden vastaanottoa ja ilotulitusta ei ole vielä ilmoitettu.",
+      "programme": "Klo ${s1}–${e1} Valon Pori -valoinstallaatio",
+      "detail": "– kaupungin maksuton Valon Pori -valo- ja ääni-installaatio Promenadisalissa (Yrjönkatu 17) klo ${s1}–${e1}; noin 20 minuutin teos pyörii salin valkokankaalla tauotta, vapaa pääsy.",
       "issuer": "Porin kaupunki",
       "sources": [
         {
@@ -2199,13 +2235,13 @@
           "credit": "Porin tapahtumakalenteri"
         }
       ],
-      "checked_at": "2026-12-18T12:45+02:00",
-      "revised_at": "2026-12-18T12:45+02:00",
+      "checked_at": "2026-12-22T12:58:32+02:00",
+      "revised_at": "2026-12-22T12:58:32+02:00",
       "expires_at": "2027-01-01T00:00+02:00",
       "permission_evidence": {
         "basis": "reviewed-attribution",
-        "reference": "Checked 18.12.2026 against the organiser event page (Ajankohta: To 31.12.2026 klo 18:00–21:00).",
-        "review_sha256": "903640984e42668cd002b6ffe997121d7b7ad5fa28f727878a1ab5c95fc98760"
+        "reference": "Checked 18.12.2026 against the organiser event page; reception sentence removed 22.12.2026 (own row from city magazine 2/2026).",
+        "review_sha256": "1cf0ecf6892299db9365b64f862dd37bad5c60514328c3c1414728a33e061517"
       }
     },
     {
@@ -3002,6 +3038,172 @@
         "basis": "reviewed-attribution",
         "reference": "Checked 22.12.2026 against the linked organiser or municipal page (date 31.12.2026, time and place).",
         "review_sha256": "2a21b38e1acf8b3c3e81eeb31e348b7e14b793ceca21ced9292af0debbacb445"
+      }
+    },
+    {
+      "id": "uv26-mikkeli-pankalampi",
+      "town": "Mikkeli",
+      "locative": "Mikkelissä",
+      "venue": "Pankalampi",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Lasten ilotulitus",
+          "start": "2026-12-31T18:00+02:00"
+        }
+      ],
+      "programme": "Klo ${s1} lasten ilotulitus",
+      "detail": "– kaupungin lasten ilotulitus klo ${s1} Pankalammen rannalla. Pysäköintitilaa on vähän, joten kaupunki suosittelee tulemaan kävellen tai kimppakyydillä. Kaupunki ei järjestä keskiyön ilotulitusta, mutta yritysten näytös ammutaan Kaihun sillalta.",
+      "issuer": "Mikkelin kaupunki",
+      "sources": [
+        {
+          "url": "https://mikkeli.fi/2026/12/15/mikkeli-juhlii-uuttavuotta-lasten-ilotulituksella-ja-valonaytoksella/",
+          "credit": "Mikkelin kaupunki 15.12.2026"
+        }
+      ],
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-22T12:58:32+02:00",
+      "revised_at": "2026-12-22T12:58:32+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 22.12.2026 against the linked municipal page (date 31.12.2026, time and place).",
+        "review_sha256": "82c4cf97aa2ac88d987e03296ce68644173ba60d0f03002ffb4769223c6d7dda"
+      }
+    },
+    {
+      "id": "uv26-mikkeli-keskusta",
+      "town": "Mikkeli",
+      "locative": "Mikkelissä",
+      "venue": "Maaherrankatu ja pääkirjasto",
+      "status": "no-fireworks",
+      "sessions": [
+        {
+          "label": "Valonäytös",
+          "start": "2026-12-31T22:00+02:00",
+          "end": "2027-01-01T00:00+02:00"
+        },
+        {
+          "label": "Uudenvuoden vastaanotto",
+          "start": "2026-12-31T23:30+02:00"
+        }
+      ],
+      "programme": "Klo ${s1}–${e1_eve} valonäytös, ${s2} uudenvuoden vastaanotto",
+      "detail": "– valonäytös klo ${s1}–${e1_eve} entisen lääninhallituksen talon julkisivussa Maaherrankadulla ja kaupungin maksuton uudenvuoden vastaanotto klo ${s2} pääkirjaston edessä (Raatihuoneenkatu 6): Rakuunasoittokunta, Kari Kanto ja puheet. Kaupungintalon remontti siirsi molemmat uuteen paikkaan.",
+      "issuer": "Mikkelin kaupunki",
+      "sources": [
+        {
+          "url": "https://mikkeli.fi/2026/12/15/mikkeli-juhlii-uuttavuotta-lasten-ilotulituksella-ja-valonaytoksella/",
+          "credit": "Mikkelin kaupunki 15.12.2026"
+        }
+      ],
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-22T12:58:32+02:00",
+      "revised_at": "2026-12-22T12:58:32+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 22.12.2026 against the linked municipal page (date 31.12.2026, time and place).",
+        "review_sha256": "3381b8ee91853f037cf38295f4e712ab9386affead9bb6f7cffa815dee4e88d7"
+      }
+    },
+    {
+      "id": "uv26-pori-etelaranta",
+      "town": "Pori",
+      "locative": "Porissa",
+      "venue": "Raatihuone ja Eteläranta",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Uudenvuoden vastaanotto",
+          "start": "2026-12-31T17:50+02:00"
+        },
+        {
+          "label": "Pyroshow",
+          "start": "2026-12-31T18:30+02:00"
+        }
+      ],
+      "programme": "Klo ${s1} vastaanotto Raatihuoneella, ${s2} pyroshow Etelärannassa",
+      "detail": "– kaupungin uudenvuoden vastaanotto klo ${s1} Raatihuoneen edustalla: puhe ja soittokunnan musiikkia, ja päätteeksi pyroshow Etelärannassa klo ${s2}. Ajat ovat kaupungin asukaslehdestä (2/2026); tarkista mahdolliset muutokset kaupungin sivuilta ennen lähtöä.",
+      "issuer": "Porin kaupunki",
+      "sources": [
+        {
+          "url": "https://www.pori.fi/app/uploads/sites/2/2026/11/sytyket_02-2026-saavutettava-final.pdf",
+          "credit": "Porin kaupungin asukaslehti Sytyket 2/2026"
+        }
+      ],
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-22T12:58:32+02:00",
+      "revised_at": "2026-12-22T12:58:32+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 22.12.2026 against the linked municipal page (date 31.12.2026, time and place).",
+        "review_sha256": "953df550c13bb6a8da21b3031bc1460d9d6c4bad48942e664ac6544fddddf3b0"
+      }
+    },
+    {
+      "id": "uv26-kemijarvi-kulttuurikeskus",
+      "town": "Kemijärvi",
+      "locative": "Kemijärvellä",
+      "venue": "Kulttuurikeskus ja VPK:n talo",
+      "status": "fireworks-unannounced",
+      "sessions": [
+        {
+          "label": "Lapsiperheiden disco",
+          "start": "2026-12-31T13:00+02:00",
+          "end": "2026-12-31T15:00+02:00"
+        },
+        {
+          "label": "Kynttiläkulkue ja uudenvuodenpuhe",
+          "start": "2026-12-31T17:45+02:00",
+          "end": "2026-12-31T18:15+02:00"
+        }
+      ],
+      "programme": "Klo ${s2} kynttiläkulkue, puhe klo 18. Ilotulitusta ei ole ilmoitettu.",
+      "detail": "– kynttiläkulkue lähtee Kulttuurikeskukselta (Hietaniemenkatu 5) klo ${s2} kohti VPK:n taloa, jonka portailla on vt. kaupunginjohtajan uudenvuodenpuhe klo 18. Ilta jatkuu tansseilla VPK:lla. Lapsiperheiden maksuton disco on VPK:lla (Luusuantie 10) klo ${s1}–${e1}. Kaupunki ei ole ilmoittanut ilotulituksesta.",
+      "issuer": "Kemijärven kaupunki",
+      "sources": [
+        {
+          "url": "https://kemijarvi.fi/tapahtumat/uuttavuotta-juhlistava-kynttilakulkue-ja-vt-kaupunginjohtajan-puhe/",
+          "credit": "Kemijärven kaupunki"
+        }
+      ],
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-22T12:58:32+02:00",
+      "revised_at": "2026-12-22T12:58:32+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 22.12.2026 against the linked municipal page (date 31.12.2026, time and place).",
+        "review_sha256": "3617126fdd178969ce2c2f595720caa24377c396adbb6f75e566d5acd14a9224"
+      }
+    },
+    {
+      "id": "uv26-jyvaskyla-veturitallit",
+      "town": "Jyväskylä",
+      "locative": "Jyväskylässä",
+      "venue": "Veturitallit",
+      "status": "no-fireworks",
+      "sessions": [
+        {
+          "label": "Nuorten uusi vuosi",
+          "start": "2026-12-31T18:00+02:00",
+          "end": "2026-12-31T23:00+02:00"
+        }
+      ],
+      "programme": "Klo ${s1}–${e1} nuorten tapahtuma (13–20-vuotiaat)",
+      "detail": "– maksuton ja päihteetön tapahtuma 13–20-vuotiaille klo ${s1}–${e1} (Veturitallinkatu 6): pakopeli, työpajoja, peliturnaus ja DJ, bändit klo 21 ja 22.",
+      "issuer": "Jyväskylän kaupunki",
+      "sources": [
+        {
+          "url": "https://www.jyvaskyla.fi/uutiset/2026-12-18_uutta-vuotta-juhlitaan-jyvaskylassa-nuorten-ja-lapsiperheiden-tapahtumissa-kaupunki-ei-jarjesta",
+          "credit": "Jyväskylän kaupunki 18.12.2026"
+        }
+      ],
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-22T12:58:32+02:00",
+      "revised_at": "2026-12-22T12:58:32+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 22.12.2026 against the linked municipal page (date 31.12.2026, time and place).",
+        "review_sha256": "a5d9c8b7f3e1dfc03ef1e930b8801bd36de691f5c1ee54d29a76868e5569bc09"
       }
     }
   ]

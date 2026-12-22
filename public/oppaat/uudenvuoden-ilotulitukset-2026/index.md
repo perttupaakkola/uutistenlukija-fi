@@ -26,6 +26,7 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 | Joensuu | Klo 18.30 ilotulitus | Hammaslahti |
 | Joensuu | Klo 20–21 vastaanottajaiset torilla, 21 ilotulitus | Eno |
 | Jyväskylä | Klo 14–17 lapsiperheiden juhla. Ilotulitusta ei ole ilmoitettu. | Mäki-Matin perhepuisto |
+| Jyväskylä | Klo 18–23 nuorten tapahtuma (13–20-vuotiaat) | Veturitallit |
 | Jämsä | Klo 22 ilotulitus | Himos |
 | Järvenpää | Klo 17 ilotulitus, tapahtuma 17–19 | Haarajoki |
 | Kaarina | Klo 20.00–20.10 ilotulitus | keskusta |
@@ -34,6 +35,7 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 | Kauhava | Klo 16–18 perhetapahtuma, päätteeksi ilotulitus | Härmän Kylpylä |
 | Kemi | Klo 21 ilotulitus | Sisäsatama |
 | Kemi | Klo 19 ilotulitus, tapahtuma 19–19.30 | Kontionkadun asukaspuisto |
+| Kemijärvi | Klo 17.45 kynttiläkulkue, puhe klo 18. Ilotulitusta ei ole ilmoitettu. | Kulttuurikeskus ja VPK:n talo |
 | Kerava | Klo 18 ilotulitus | Aurinkomäki |
 | Kirkkonummi | Klo 18 ilotulitus | keskusta |
 | Kittilä | 1.1. klo 00.00 ilotulitus | Levi |
@@ -61,6 +63,8 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 | Luumäki | Tapahtuma klo 18–20, ilotulitus klo 19.45 | Taavetin linnoitus |
 | Maarianhamina | 1.1. klo 00.00 musiikki-ilotulitus | Miramarpuisto |
 | Mikkeli | 1.1. klo 00.00 ilotulitus (kaupungin päätös) | Kaihun silta |
+| Mikkeli | Klo 18 lasten ilotulitus | Pankalampi |
+| Mikkeli | Klo 22–24 valonäytös, 23.30 uudenvuoden vastaanotto | Maaherrankatu ja pääkirjasto |
 | Naantali | 1.1. klo 00.00 ilotulitus | Kylpylän edusta |
 | Nurmes | Ilotulitus klo 19 | Nurmeksen kauppatori |
 | Nurmijärvi | Noin klo 21 ilotulitus | Krannila |
@@ -69,7 +73,8 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 | Paimio | Klo 18 ilotulitus | Jokipuisto |
 | Pelkosenniemi | Klo 18.30 tulitaidetta, 23.55 soihtulasku ja sen jälkeen tulishow. Ei ilotulitusta. | Pyhätunturi |
 | Pomarkku | Klo 18 ilotulitus | keskusta |
-| Pori | Klo 18–21 Valon Pori -valoinstallaatio Promenadisalissa. Kaupungin ilotulitusta ei ole vielä ilmoitettu. | Promenadisali (Yrjönkatu 17) |
+| Pori | Klo 18–21 Valon Pori -valoinstallaatio | Promenadisali (Yrjönkatu 17) |
+| Pori | Klo 17.50 vastaanotto Raatihuoneella, 18.30 pyroshow Etelärannassa | Raatihuone ja Eteläranta |
 | Posio | Klo 17–18 juhla, 21 ilotulitus | Himmerkki |
 | Posio | 1.1. klo 00.00 ilotulitus | Kirikeskus |
 | Pudasjärvi | Klo 20.30–20.45 ilotulitus | keskusta |
@@ -188,6 +193,8 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 ### Uudenvuoden ilotulitus Mikkelissä 2026
 
 - **Mikkeli, Kaihun silta**: to 31.12.2026 – ammatti-ilotulitus klo 24.00 Kaihun uimarannalle johtavalta sillalta, kesto noin 5–10 minuuttia; yleisöalue on Mikkelipuiston suunnalla. Paikallisten yritysten kustantama, kaikille avoin ja ilmainen. Pursialankadun varteen ei saa pysäköidä. ([Mikkelin kaupunki, päätös 23.11.2026](https://mikkeli.cloudnc.fi/fi-FI/Viranhaltijat/PalvelujohtajaVuokraus_ja_kaumlyttoumlpalvelut/Ilotulitus_31122026_Kaihun_sillalla(86545)))
+- **Mikkeli, Pankalampi**: to 31.12.2026 – kaupungin lasten ilotulitus klo 18 Pankalammen rannalla. Pysäköintitilaa on vähän, joten kaupunki suosittelee tulemaan kävellen tai kimppakyydillä. Kaupunki ei järjestä keskiyön ilotulitusta, mutta yritysten näytös ammutaan Kaihun sillalta. ([Mikkelin kaupunki 15.12.2026](https://mikkeli.fi/2026/12/15/mikkeli-juhlii-uuttavuotta-lasten-ilotulituksella-ja-valonaytoksella/))
+- **Mikkeli, Maaherrankatu ja pääkirjasto**: to 31.12.2026 – valonäytös klo 22–24 entisen lääninhallituksen talon julkisivussa Maaherrankadulla ja kaupungin maksuton uudenvuoden vastaanotto klo 23.30 pääkirjaston edessä (Raatihuoneenkatu 6): Rakuunasoittokunta, Kari Kanto ja puheet. Kaupungintalon remontti siirsi molemmat uuteen paikkaan. ([Mikkelin kaupunki 15.12.2026](https://mikkeli.fi/2026/12/15/mikkeli-juhlii-uuttavuotta-lasten-ilotulituksella-ja-valonaytoksella/))
 
 ### Uudenvuoden ilotulitus Hirvensalmella 2026
 
@@ -258,6 +265,7 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 ### Uudenvuoden ilotulitus Jyväskylässä 2026
 
 - **Jyväskylä, Mäki-Matin perhepuisto**: to 31.12.2026 – kaupungin lapsiperheiden uusi vuosi klo 14–17 (Oikokatu 7): Mimi ja Kuku, Lastenteatteri Loihun Kämminkäiset, grilli omille eväille, urheiluseuran kahvio ja lettukahvila; vapaa pääsy. Kaupunki ei ole viime vuosina ampunut omaa ilotulitusta vaan käyttänyt rahat lasten ja nuorten tapahtumiin, ja keskustassa omien ilotulitteiden käyttö on ollut kielletty. ([Jyväskylän tapahtumakalenteri](https://kalenteri.jyvaskyla.fi/tapahtuma/07474ce6-aa0e-44d2-b136-450337faacd9), [Sisä-Suomen Lehti 2025](https://www.sjl.fi/paikalliset/9080395))
+- **Jyväskylä, Veturitallit**: to 31.12.2026 – maksuton ja päihteetön tapahtuma 13–20-vuotiaille klo 18–23 (Veturitallinkatu 6): pakopeli, työpajoja, peliturnaus ja DJ, bändit klo 21 ja 22. ([Jyväskylän kaupunki 18.12.2026](https://www.jyvaskyla.fi/uutiset/2026-12-18_uutta-vuotta-juhlitaan-jyvaskylassa-nuorten-ja-lapsiperheiden-tapahtumissa-kaupunki-ei-jarjesta))
 
 ### Uudenvuoden ilotulitus Tammelassa 2026
 
@@ -329,7 +337,8 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 
 ### Uudenvuoden ilotulitus Porissa 2026
 
-- **Pori, Promenadisali (Yrjönkatu 17)**: to 31.12.2026 – kaupungin maksuton Valon Pori -valo- ja ääni-installaatio Promenadisalissa (Yrjönkatu 17) klo 18–21; noin 20 minuutin teos pyörii salin valkokankaalla tauotta, vapaa pääsy. Kaupungin omaa uudenvuoden vastaanottoa ja ilotulitusta ei ole vielä ilmoitettu. ([Porin tapahtumakalenteri](https://tapahtumat.pori.fi/tapahtuma/systemmajyjm4khz/))
+- **Pori, Promenadisali (Yrjönkatu 17)**: to 31.12.2026 – kaupungin maksuton Valon Pori -valo- ja ääni-installaatio Promenadisalissa (Yrjönkatu 17) klo 18–21; noin 20 minuutin teos pyörii salin valkokankaalla tauotta, vapaa pääsy. ([Porin tapahtumakalenteri](https://tapahtumat.pori.fi/tapahtuma/systemmajyjm4khz/))
+- **Pori, Raatihuone ja Eteläranta**: to 31.12.2026 – kaupungin uudenvuoden vastaanotto klo 17.50 Raatihuoneen edustalla: puhe ja soittokunnan musiikkia, ja päätteeksi pyroshow Etelärannassa klo 18.30. Ajat ovat kaupungin asukaslehdestä (2/2026); tarkista mahdolliset muutokset kaupungin sivuilta ennen lähtöä. ([Porin kaupungin asukaslehti Sytyket 2/2026](https://www.pori.fi/app/uploads/sites/2/2026/11/sytyket_02-2026-saavutettava-final.pdf))
 
 ### Uudenvuoden ilotulitus Loviisassa 2026
 
@@ -393,6 +402,18 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 
 - **Simo, Simoniemen ranta**: to 31.12.2026 – Simoniemi-Viantie kyläyhdistyksen uudenvuoden vastaanotto Simoniemen rannassa klo 19.00 alkaen: glögiä, mehua, pipareita, lapsille sädetikkuja ja pienimuotoinen ilotulitus. Säävaraus. ([Simolainen-kuntatiedote, joulu–tammikuu](https://www.simo.fi/wp-content/uploads/2026/12/joulu-tammikuun-simolainen-2026-20272-1.pdf))
 
+### Uudenvuoden ilotulitus Kemijärvellä 2026
+
+- **Kemijärvi, Kulttuurikeskus ja VPK:n talo**: to 31.12.2026 – kynttiläkulkue lähtee Kulttuurikeskukselta (Hietaniemenkatu 5) klo 17.45 kohti VPK:n taloa, jonka portailla on vt. kaupunginjohtajan uudenvuodenpuhe klo 18. Ilta jatkuu tansseilla VPK:lla. Lapsiperheiden maksuton disco on VPK:lla (Luusuantie 10) klo 13–15. Kaupunki ei ole ilmoittanut ilotulituksesta. ([Kemijärven kaupunki](https://kemijarvi.fi/tapahtumat/uuttavuotta-juhlistava-kynttilakulkue-ja-vt-kaupunginjohtajan-puhe/))
+
+## Lahti: ei kaupungin ilotulitusta 2026
+
+Lahden kaupunki ei järjestä uudenvuodenaattona 31.12.2026 ilotulitusta, valonäytöstä eikä uudenvuodenjuhlaa. Kaupunki kertoi 21.12.2026, että syynä ovat talouden sopeuttamistoimet. Radiomastot, vesitorni ja Aleksanterinkadun talvivalot ovat valaistuina myös vuodenvaihteessa. [Lahden kaupunki 21.12.2026](https://www.lahti.fi/uutiset/lahden-kaupunki-toivottaa-hyvaa-joulua-ja-uutta-vuotta-2027/).
+
+## Jyväskylä: ei kaupungin ilotulitusta 2026
+
+Jyväskylän kaupunki ei järjestä uudenvuoden ilotulitusta tänäkään vuonna. Uudenvuodenaattona on kaksi maksutonta tapahtumaa: lapsiperheille Mäki-Matin perhepuistossa klo 14–17 ja 13–20-vuotiaille Veturitalleilla klo 18–23. [Jyväskylän kaupunki 18.12.2026](https://www.jyvaskyla.fi/uutiset/2026-12-18_uutta-vuotta-juhlitaan-jyvaskylassa-nuorten-ja-lapsiperheiden-tapahtumissa-kaupunki-ei-jarjesta).
+
 ## Milloin ilotulitteita saa ampua?
 
 Kuluttajille myytäviä ilotulitteita saa käyttää ilman ilmoitusta torstaina 31.12.2026 klo 18.00 – perjantaina 1.1.2027 klo 02.00. Muuna aikana käyttöön tarvitaan pelastuslaitoksen lupa. Ilotulitus on kielletty kovalla tuulella ja maastopalovaroituksen aikana, ja ilotulitteet on kielletty alle 18-vuotiailta ja päihtyneiltä, myös tähtisädetikut. [Pelastustoimi: Ilotulitus](https://pelastustoimi.fi/koti-ja-arki/tulen-kasittely/ilotulitus).
@@ -400,6 +421,14 @@ Kuluttajille myytäviä ilotulitteita saa käyttää ilman ilmoitusta torstaina 
 ## Kieltoalue Helsingissä
 
 Helsingin ydinkeskustassa ilotulitteiden käyttö on kielletty uudenvuodenyönä klo 18–02. Alue kattaa muun muassa Rautatientorin, Asema-aukion, Kansalaistorin, Musiikkitalon ja eduskuntatalon edustan, Narinkkatorin, Esplanadin puiston, Kauppatorin ja Senaatintorin. Pelastuslaitoksen päätös on voimassa toistaiseksi. [Helsingin pelastuslaitos: päätös ilotulitteiden käytön kiellosta](https://paatokset.hel.fi/fi/asia/hel-2025-019382).
+
+## Kieltoalueet Tampereella
+
+Pirkanmaan pelastuslaitos on kieltänyt omien ilotulitteiden käytön 31.12.2026 klo 18.00 – 1.1.2027 klo 02.00 Tampereen ydinkeskustassa, Messukylän vanhan kirkon alueella (Kivikirkontie 2) ja Haiharan kartanon alueella (Haiharankatu 30). Muualla Tampereella käyttö on sallittu samana aikana. [Tampereen kaupunki: Joulumuistio 2026](https://www.tampere.fi/ajankohtaista/joulumuistio-2026).
+
+## Kieltoalue Hämeenlinnassa
+
+Kuluttajien ilotulitteiden ampuminen on kielletty Hämeenlinnan keskustassa ja linnan alueella. Kaupunki ei järjestä omaa ilotulitusta. [Hämeenlinnan kaupunki 9.12.2026](https://www.hameenlinna.fi/tiedotteet/joulun-ja-uudenvuoden-ajan-aukioloajat/).
 
 ## Kieltoalue Lappeenrannassa
 
@@ -431,7 +460,7 @@ Pohjanmaan pelastuslaitoksen kieltoalueilla omien ilotulitteiden käyttö on kie
 
 ## Muut kaupungit
 
-Muiden pelastuslaitosten vuoden 2026 kieltoalueita (esimerkiksi Tampereen, Jyväskylän ja Joensuun keskustat, joissa käyttö oli kielletty viime vuonna) ei ollut vielä julkaistu 21.12.2026. Tarkista oman alueesi rajoitukset pelastuslaitokselta ennen aattoa.
+Muiden pelastuslaitosten vuoden 2026 kieltoalueita (esimerkiksi Jyväskylän ja Joensuun keskustat, joissa käyttö oli kielletty viime vuonna) ei ollut vielä julkaistu 22.12.2026. Tarkista oman alueesi rajoitukset pelastuslaitokselta ennen aattoa.
 
 ## Paikalliset rajoitukset
 
