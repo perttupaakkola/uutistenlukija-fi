@@ -4,7 +4,9 @@
 - Päivitetty: 2026-10-14
 - Ensisijainen lähde: [THL: koronarokotteet, ohje ammattilaisille](https://thl.fi/ohjeita-ammattilaisille/koronarokotteet)
 
-Syksyllä 2026 maksuton koronarokotteen tehosteannos annetaan THL:n suosituksen mukaan 75 vuotta täyttäneille, hoivakodeissa ja säännöllisessä kotihoidossa oleville iäkkäille, kaikenikäisille voimakkaasti immuunipuutteisille sekä yli 18-vuotiaille, joilla on vähintään kaksi vakavan koronataudin riskiä lisäävää sairautta. Rokotukset alkavat alueittain 5.–26.10.: Vantaalla 5.10., Helsingissä 6.10. (alle 75-vuotiaat 19.10.), Espoossa 7.10., Keski-Suomessa 24.10. ja Kanta-Hämeessä viikolla 44.
+Oppaan Keski-Suomen rokotusjakso päättyi 1.12.2026.
+
+Tämä opas kokoaa syksyn 2026 rokotuskampanjan tiedot. Tarkista nykyiset rokotusajat ja rokotusoikeus omalta hyvinvointialueeltasi.
 
 ## Kuka saa koronarokotteen maksutta syksyllä 2026?
 

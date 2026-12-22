@@ -1,0 +1,660 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ns0:feed xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2005/Atom" xmlns:ns2="urn:oasis:names:tc:emergency:cap:1.2" xml:lang="fi-FI">
+  <ns0:title>Ilmatieteen laitoksen varoitukset</ns0:title>
+  <ns0:link rel="alternate" type="application/atom+xml" href="https://alerts.fmi.fi/cap/feed/atom_sv-FI.xml" hreflang="sv-FI" />
+  <ns0:link rel="alternate" type="application/atom+xml" href="https://alerts.fmi.fi/cap/feed/atom_en-GB.xml" hreflang="en-GB" />
+  <ns0:link rel="related" href="https://www.ilmatieteenlaitos.fi/varoitukset" hreflang="fi-FI" />
+  <ns0:link rel="self" href="https://alerts.fmi.fi/cap/feed/atom_fi-FI.xml" />
+  <ns0:author>
+    <ns0:name>Ilmatieteen laitos</ns0:name>
+    <ns0:uri>https://www.ilmatieteenlaitos.fi</ns0:uri>
+    <ns0:email>cap@fmi.fi</ns0:email>
+  </ns0:author>
+  <ns0:subtitle>Ilmatieteen laitoksen avoimen datan (CAP) voimassa olevat varoitukset 0-5 vuorokautta</ns0:subtitle>
+  <ns0:id>https://alerts.fmi.fi/cap/feed/atom_fi-FI.xml</ns0:id>
+  <ns0:rights>Copyright Finnish Meteorological Institute. Licensed under Creative Commons BY 4.0</ns0:rights>
+  <ns0:updated>2026-12-22T18:14:47Z</ns0:updated>
+  <dc:rights>Copyright Finnish Meteorological Institute. Licensed under Creative Commons BY 4.0</dc:rights>
+  <ns0:entry>
+    <ns0:title>Keltainen liikennesää: Päijät-Häme sekä paikoin maan keskiosa, to 0.00 - 15.00</ns0:title>
+    <ns0:link type="application/cap+xml" href="https://alerts.fmi.fi/cap/2026/12-22/18-14-47Z/2.49.0.1.246.0.0.2026.30737687.231745181641118733347607306090452472423.xml" />
+    <ns0:category term="MET" />
+    <ns0:author>
+      <ns0:name>Ilmatieteen laitos</ns0:name>
+      <ns0:uri>https://www.ilmatieteenlaitos.fi</ns0:uri>
+      <ns0:email>cap@fmi.fi</ns0:email>
+    </ns0:author>
+    <ns0:id>urn:oid:2.49.0.1.246.0.0.2026.30737687.231745181641118733347607306090452472423</ns0:id>
+    <ns0:updated>2026-12-22T18:14:47Z</ns0:updated>
+    <ns0:published>2026-12-22T18:14:47Z</ns0:published>
+    <ns0:content type="text/xml">
+      <ns2:alert>
+        <ns2:identifier>urn:oid:2.49.0.1.246.0.0.2026.30737687.231745181641118733347607306090452472423</ns2:identifier>
+        <ns2:sender>urn:oid:2.49.0.0.246.0</ns2:sender>
+        <ns2:sent>2026-12-22T20:14:47+02:00</ns2:sent>
+        <ns2:status>Actual</ns2:status>
+        <ns2:msgType>Update</ns2:msgType>
+        <ns2:scope>Public</ns2:scope>
+        <ns2:code>profile:cap:https://alerts.fmi.fi/cap/profile/v1.1.0</ns2:code>
+        <ns2:code>profile:cap:https://git.smhi.se/metcoop/metcoop-cap-profile/blob/version-1.0/metcoop-cap-profile.md</ns2:code>
+        <ns2:references>urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30683201.231745181641118733347607306090452472423,2026-12-22T05:06:41+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30630763.231745181641118733347607306090452472423,2026-12-21T14:32:43+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30665028.231745181641118733347607306090452472423,2026-12-22T00:03:48+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30718804.231745181641118733347607306090452472423,2026-12-22T15:00:04+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30618318.231745181641118733347607306090452472423,2026-12-21T11:05:18+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30707197.231745181641118733347607306090452472423,2026-12-22T11:46:37+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30696481.231745181641118733347607306090452472423,2026-12-22T08:48:01+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30650724.231745181641118733347607306090452472423,2026-12-21T20:05:24+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30727806.231745181641118733347607306090452472423,2026-12-22T17:30:06+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30643181.231745181641118733347607306090452472423,2026-12-21T17:59:41+02:00</ns2:references>
+        <ns2:info>
+          <ns2:language>fi-FI</ns2:language>
+          <ns2:category>Met</ns2:category>
+          <ns2:event>Liikennesää</ns2:event>
+          <ns2:urgency>Future</ns2:urgency>
+          <ns2:severity>Moderate</ns2:severity>
+          <ns2:certainty>Possible</ns2:certainty>
+          <ns2:eventCode>
+            <ns2:valueName>profile:cap:https://alerts.fmi.fi/cap/profile/v1.1.0</ns2:valueName>
+            <ns2:value>trafficWeather</ns2:value>
+          </ns2:eventCode>
+          <ns2:onset>2026-12-24T00:00:00+02:00</ns2:onset>
+          <ns2:expires>2026-12-24T15:00:00+02:00</ns2:expires>
+          <ns2:senderName>Ilmatieteen laitos</ns2:senderName>
+          <ns2:headline>Keltainen liikennesää: Päijät-Häme sekä paikoin maan keskiosa, to 0.00 - 15.00</ns2:headline>
+          <ns2:description>Liikennesää: Huonon ajokelin todennäköisyys on 20 % keskiviikon ja torstain välisestä yöstä torstaipäivään lumi- tai räntäsateen vuoksi.</ns2:description>
+          <ns2:web>https://www.ilmatieteenlaitos.fi/varoitukset</ns2:web>
+          <ns2:contact>https://www.ilmatieteenlaitos.fi/yhteystiedot</ns2:contact>
+          <ns2:parameter>
+            <ns2:valueName>eventCause</ns2:valueName>
+            <ns2:value>snowOrSleet</ns2:value>
+          </ns2:parameter>
+          <ns2:parameter>
+            <ns2:valueName>color</ns2:valueName>
+            <ns2:value>yellow</ns2:value>
+          </ns2:parameter>
+          <ns2:parameter>
+            <ns2:valueName>probability</ns2:valueName>
+            <ns2:value>20</ns2:value>
+          </ns2:parameter>
+          <ns2:parameter>
+            <ns2:valueName>probabilityUom</ns2:valueName>
+            <ns2:value>%</ns2:value>
+          </ns2:parameter>
+          <ns2:parameter>
+            <ns2:valueName>typicalImpacts</ns2:valueName>
+            <ns2:value>Liikenteen sujuvuus heikentyy ja keskinopeus laskee. Onnettomuusriski on kohonnut.</ns2:value>
+          </ns2:parameter>
+          <ns2:area>
+            <ns2:areaDesc>Pohjois-Karjala</ns2:areaDesc>
+            <ns2:geocode>
+              <ns2:valueName>ISO 3166-2</ns2:valueName>
+              <ns2:value>FI-13</ns2:value>
+            </ns2:geocode>
+          </ns2:area>
+          <ns2:area>
+            <ns2:areaDesc>Etelä-Savo</ns2:areaDesc>
+            <ns2:geocode>
+              <ns2:valueName>ISO 3166-2</ns2:valueName>
+              <ns2:value>FI-04</ns2:value>
+            </ns2:geocode>
+          </ns2:area>
+          <ns2:area>
+            <ns2:areaDesc>Päijät-Häme</ns2:areaDesc>
+            <ns2:geocode>
+              <ns2:valueName>ISO 3166-2</ns2:valueName>
+              <ns2:value>FI-16</ns2:value>
+            </ns2:geocode>
+          </ns2:area>
+          <ns2:area>
+            <ns2:areaDesc>Pohjois-Savo</ns2:areaDesc>
+            <ns2:geocode>
+              <ns2:valueName>ISO 3166-2</ns2:valueName>
+              <ns2:value>FI-15</ns2:value>
+            </ns2:geocode>
+          </ns2:area>
+        </ns2:info>
+        <ns2:info>
+          <ns2:language>sv-FI</ns2:language>
+          <ns2:category>Met</ns2:category>
+          <ns2:event>Trafikvädret</ns2:event>
+          <ns2:urgency>Future</ns2:urgency>
+          <ns2:severity>Moderate</ns2:severity>
+          <ns2:certainty>Possible</ns2:certainty>
+          <ns2:eventCode>
+            <ns2:valueName>profile:cap:https://alerts.fmi.fi/cap/profile/v1.1.0</ns2:valueName>
+            <ns2:value>trafficWeather</ns2:value>
+          </ns2:eventCode>
+          <ns2:onset>2026-12-24T00:00:00+02:00</ns2:onset>
+          <ns2:expires>2026-12-24T15:00:00+02:00</ns2:expires>
+          <ns2:senderName>Meteorologiska institutet</ns2:senderName>
+          <ns2:headline>Gul trafikvädret: Päijänne-Tavastland och lokalt i landets mellersta del, to 0.00 - 15.00</ns2:headline>
+          <ns2:description>Trafikvädret: Från och med natten mellan onsdag och torsdag fram till torsdag är sannolikheten 20 % för dåligt väglag p.g.a. Snöfall eller snöblandat regn.</ns2:description>
+          <ns2:web>https://sv.ilmatieteenlaitos.fi/varningar</ns2:web>
+          <ns2:contact>https://sv.ilmatieteenlaitos.fi/kontaktuppgifter</ns2:contact>
+          <ns2:parameter>
+            <ns2:valueName>eventCause</ns2:valueName>
+            <ns2:value>snowOrSleet</ns2:value>
+          </ns2:parameter>
+          <ns2:parameter>
+            <ns2:valueName>color</ns2:valueName>
+            <ns2:value>yellow</ns2:value>
+          </ns2:parameter>
+          <ns2:parameter>
+            <ns2:valueName>probability</ns2:valueName>
+            <ns2:value>20</ns2:value>
+          </ns2:parameter>
+          <ns2:parameter>
+            <ns2:valueName>probabilityUom</ns2:valueName>
+            <ns2:value>%</ns2:value>
+          </ns2:parameter>
+          <ns2:parameter>
+            <ns2:valueName>typicalImpacts</ns2:valueName>
+            <ns2:value>Trafikens smidighet försämras och medelhastigheten sjunker. Ökad olycksrisk.</ns2:value>
+          </ns2:parameter>
+          <ns2:area>
+            <ns2:areaDesc>Norra Karelen</ns2:areaDesc>
+            <ns2:geocode>
+              <ns2:valueName>ISO 3166-2</ns2:valueName>
+              <ns2:value>FI-13</ns2:value>
+            </ns2:geocode>
+          </ns2:area>
+          <ns2:area>
+            <ns2:areaDesc>Södra Savolax</ns2:areaDesc>
+            <ns2:geocode>
+              <ns2:valueName>ISO 3166-2</ns2:valueName>
+              <ns2:value>FI-04</ns2:value>
+            </ns2:geocode>
+          </ns2:area>
+          <ns2:area>
+            <ns2:areaDesc>Päijänne-Tavastland</ns2:areaDesc>
+            <ns2:geocode>
+              <ns2:valueName>ISO 3166-2</ns2:valueName>
+              <ns2:value>FI-16</ns2:value>
+            </ns2:geocode>
+          </ns2:area>
+          <ns2:area>
+            <ns2:areaDesc>Norra Savolax</ns2:areaDesc>
+            <ns2:geocode>
+              <ns2:valueName>ISO 3166-2</ns2:valueName>
+              <ns2:value>FI-15</ns2:value>
+            </ns2:geocode>
+          </ns2:area>
+        </ns2:info>
+        <ns2:info>
+          <ns2:language>en-GB</ns2:language>
+          <ns2:category>Met</ns2:category>
+          <ns2:event>Traffic weather warning</ns2:event>
+          <ns2:urgency>Future</ns2:urgency>
+          <ns2:severity>Moderate</ns2:severity>
+          <ns2:certainty>Possible</ns2:certainty>
+          <ns2:eventCode>
+            <ns2:valueName>profile:cap:https://alerts.fmi.fi/cap/profile/v1.1.0</ns2:valueName>
+            <ns2:value>trafficWeather</ns2:value>
+          </ns2:eventCode>
+          <ns2:onset>2026-12-24T00:00:00+02:00</ns2:onset>
+          <ns2:expires>2026-12-24T15:00:00+02:00</ns2:expires>
+          <ns2:senderName>Finnish Meteorological Institute</ns2:senderName>
+          <ns2:headline>Yellow traffic weather warning: Päijät-Häme and locally in the middle part of the country, Thu 0.00 - 15.00</ns2:headline>
+          <ns2:description>Traffic weather warning: From the night between Wednesday and Thursday to Thursday noon, probability for bad road conditions is 20% because of snow or sleet.</ns2:description>
+          <ns2:web>https://en.ilmatieteenlaitos.fi/warnings</ns2:web>
+          <ns2:contact>https://en.ilmatieteenlaitos.fi/contact-information</ns2:contact>
+          <ns2:parameter>
+            <ns2:valueName>eventCause</ns2:valueName>
+            <ns2:value>snowOrSleet</ns2:value>
+          </ns2:parameter>
+          <ns2:parameter>
+            <ns2:valueName>color</ns2:valueName>
+            <ns2:value>yellow</ns2:value>
+          </ns2:parameter>
+          <ns2:parameter>
+            <ns2:valueName>probability</ns2:valueName>
+            <ns2:value>20</ns2:value>
+          </ns2:parameter>
+          <ns2:parameter>
+            <ns2:valueName>probabilityUom</ns2:valueName>
+            <ns2:value>%</ns2:value>
+          </ns2:parameter>
+          <ns2:parameter>
+            <ns2:valueName>typicalImpacts</ns2:valueName>
+            <ns2:value>Disruptions in traffic flow. Enhanced risk of traffic accidents.</ns2:value>
+          </ns2:parameter>
+          <ns2:area>
+            <ns2:areaDesc>North Karelia</ns2:areaDesc>
+            <ns2:geocode>
+              <ns2:valueName>ISO 3166-2</ns2:valueName>
+              <ns2:value>FI-13</ns2:value>
+            </ns2:geocode>
+          </ns2:area>
+          <ns2:area>
+            <ns2:areaDesc>Etelä-Savo</ns2:areaDesc>
+            <ns2:geocode>
+              <ns2:valueName>ISO 3166-2</ns2:valueName>
+              <ns2:value>FI-04</ns2:value>
+            </ns2:geocode>
+          </ns2:area>
+          <ns2:area>
+            <ns2:areaDesc>Päijät-Häme</ns2:areaDesc>
+            <ns2:geocode>
+              <ns2:valueName>ISO 3166-2</ns2:valueName>
+              <ns2:value>FI-16</ns2:value>
+            </ns2:geocode>
+          </ns2:area>
+          <ns2:area>
+            <ns2:areaDesc>Pohjois-Savo</ns2:areaDesc>
+            <ns2:geocode>
+              <ns2:valueName>ISO 3166-2</ns2:valueName>
+              <ns2:value>FI-15</ns2:value>
+            </ns2:geocode>
+          </ns2:area>
+        </ns2:info>
+      </ns2:alert>
+    </ns0:content>
+    <ns0:summary type="text">Liikennesää: Huonon ajokelin todennäköisyys on 20 % keskiviikon ja torstain välisestä yöstä torstaipäivään lumi- tai räntäsateen vuoksi.</ns0:summary>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:title>Keltainen liikennesää: Pohjois-Karjala, ke 18.00 - to 0.00</ns0:title>
+    <ns0:link type="application/cap+xml" href="https://alerts.fmi.fi/cap/2026/12-22/18-14-47Z/2.49.0.1.246.0.0.2026.30737687.222934007229948985374531263032986949168.xml" />
+    <ns0:category term="MET" />
+    <ns0:author>
+      <ns0:name>Ilmatieteen laitos</ns0:name>
+      <ns0:uri>https://www.ilmatieteenlaitos.fi</ns0:uri>
+      <ns0:email>cap@fmi.fi</ns0:email>
+    </ns0:author>
+    <ns0:id>urn:oid:2.49.0.1.246.0.0.2026.30737687.222934007229948985374531263032986949168</ns0:id>
+    <ns0:updated>2026-12-22T18:14:47Z</ns0:updated>
+    <ns0:published>2026-12-22T18:14:47Z</ns0:published>
+    <ns0:content type="text/xml">
+      <ns2:alert>
+        <ns2:identifier>urn:oid:2.49.0.1.246.0.0.2026.30737687.222934007229948985374531263032986949168</ns2:identifier>
+        <ns2:sender>urn:oid:2.49.0.0.246.0</ns2:sender>
+        <ns2:sent>2026-12-22T20:14:47+02:00</ns2:sent>
+        <ns2:status>Actual</ns2:status>
+        <ns2:msgType>Update</ns2:msgType>
+        <ns2:scope>Public</ns2:scope>
+        <ns2:code>profile:cap:https://alerts.fmi.fi/cap/profile/v1.1.0</ns2:code>
+        <ns2:code>profile:cap:https://git.smhi.se/metcoop/metcoop-cap-profile/blob/version-1.0/metcoop-cap-profile.md</ns2:code>
+        <ns2:references>urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30718804.222934007229948985374531263032986949168,2026-12-22T15:00:04+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30707197.222934007229948985374531263032986949168,2026-12-22T11:46:37+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30727806.222934007229948985374531263032986949168,2026-12-22T17:30:06+02:00</ns2:references>
+        <ns2:info>
+          <ns2:language>fi-FI</ns2:language>
+          <ns2:category>Met</ns2:category>
+          <ns2:event>Liikennesää</ns2:event>
+          <ns2:urgency>Future</ns2:urgency>
+          <ns2:severity>Moderate</ns2:severity>
+          <ns2:certainty>Possible</ns2:certainty>
+          <ns2:eventCode>
+            <ns2:valueName>profile:cap:https://alerts.fmi.fi/cap/profile/v1.1.0</ns2:valueName>
+            <ns2:value>trafficWeather</ns2:value>
+          </ns2:eventCode>
+          <ns2:onset>2026-12-23T18:00:00+02:00</ns2:onset>
+          <ns2:expires>2026-12-24T00:00:00+02:00</ns2:expires>
+          <ns2:senderName>Ilmatieteen laitos</ns2:senderName>
+          <ns2:headline>Keltainen liikennesää: Pohjois-Karjala, ke 18.00 - to 0.00</ns2:headline>
+          <ns2:description>Liikennesää: Ajokeli muuttuu huonoksi illalla lumi- tai räntäsateen vuoksi.</ns2:description>
+          <ns2:web>https://www.ilmatieteenlaitos.fi/varoitukset</ns2:web>
+          <ns2:contact>https://www.ilmatieteenlaitos.fi/yhteystiedot</ns2:contact>
+          <ns2:parameter>
+            <ns2:valueName>eventCause</ns2:valueName>
+            <ns2:value>snowOrSleet</ns2:value>
+          </ns2:parameter>
+          <ns2:parameter>
+            <ns2:valueName>color</ns2:valueName>
+            <ns2:value>yellow</ns2:value>
+          </ns2:parameter>
+          <ns2:parameter>
+            <ns2:valueName>probability</ns2:valueName>
+            <ns2:value>40</ns2:value>
+          </ns2:parameter>
+          <ns2:parameter>
+            <ns2:valueName>probabilityUom</ns2:valueName>
+            <ns2:value>%</ns2:value>
+          </ns2:parameter>
+          <ns2:parameter>
+            <ns2:valueName>typicalImpacts</ns2:valueName>
+            <ns2:value>Liikenteen sujuvuus heikentyy ja keskinopeus laskee. Onnettomuusriski on kohonnut.</ns2:value>
+          </ns2:parameter>
+          <ns2:area>
+            <ns2:areaDesc>Pohjois-Karjala</ns2:areaDesc>
+            <ns2:geocode>
+              <ns2:valueName>ISO 3166-2</ns2:valueName>
+              <ns2:value>FI-13</ns2:value>
+            </ns2:geocode>
+          </ns2:area>
+        </ns2:info>
+        <ns2:info>
+          <ns2:language>sv-FI</ns2:language>
+          <ns2:category>Met</ns2:category>
+          <ns2:event>Trafikvädret</ns2:event>
+          <ns2:urgency>Future</ns2:urgency>
+          <ns2:severity>Moderate</ns2:severity>
+          <ns2:certainty>Possible</ns2:certainty>
+          <ns2:eventCode>
+            <ns2:valueName>profile:cap:https://alerts.fmi.fi/cap/profile/v1.1.0</ns2:valueName>
+            <ns2:value>trafficWeather</ns2:value>
+          </ns2:eventCode>
+          <ns2:onset>2026-12-23T18:00:00+02:00</ns2:onset>
+          <ns2:expires>2026-12-24T00:00:00+02:00</ns2:expires>
+          <ns2:senderName>Meteorologiska institutet</ns2:senderName>
+          <ns2:headline>Gul trafikvädret: Norra Karelen, on 18.00 - to 0.00</ns2:headline>
+          <ns2:description>Trafikvädret: Väglaget blir dåligt på kvällen p.g.a. Snöfall eller snöblandat regn.</ns2:description>
+          <ns2:web>https://sv.ilmatieteenlaitos.fi/varningar</ns2:web>
+          <ns2:contact>https://sv.ilmatieteenlaitos.fi/kontaktuppgifter</ns2:contact>
+          <ns2:parameter>
+            <ns2:valueName>eventCause</ns2:valueName>
+            <ns2:value>snowOrSleet</ns2:value>
+          </ns2:parameter>
+          <ns2:parameter>
+            <ns2:valueName>color</ns2:valueName>
+            <ns2:value>yellow</ns2:value>
+          </ns2:parameter>
+          <ns2:parameter>
+            <ns2:valueName>probability</ns2:valueName>
+            <ns2:value>40</ns2:value>
+          </ns2:parameter>
+          <ns2:parameter>
+            <ns2:valueName>probabilityUom</ns2:valueName>
+            <ns2:value>%</ns2:value>
+          </ns2:parameter>
+          <ns2:parameter>
+            <ns2:valueName>typicalImpacts</ns2:valueName>
+            <ns2:value>Trafikens smidighet försämras och medelhastigheten sjunker. Ökad olycksrisk.</ns2:value>
+          </ns2:parameter>
+          <ns2:area>
+            <ns2:areaDesc>Norra Karelen</ns2:areaDesc>
+            <ns2:geocode>
+              <ns2:valueName>ISO 3166-2</ns2:valueName>
+              <ns2:value>FI-13</ns2:value>
+            </ns2:geocode>
+          </ns2:area>
+        </ns2:info>
+        <ns2:info>
+          <ns2:language>en-GB</ns2:language>
+          <ns2:category>Met</ns2:category>
+          <ns2:event>Traffic weather warning</ns2:event>
+          <ns2:urgency>Future</ns2:urgency>
+          <ns2:severity>Moderate</ns2:severity>
+          <ns2:certainty>Possible</ns2:certainty>
+          <ns2:eventCode>
+            <ns2:valueName>profile:cap:https://alerts.fmi.fi/cap/profile/v1.1.0</ns2:valueName>
+            <ns2:value>trafficWeather</ns2:value>
+          </ns2:eventCode>
+          <ns2:onset>2026-12-23T18:00:00+02:00</ns2:onset>
+          <ns2:expires>2026-12-24T00:00:00+02:00</ns2:expires>
+          <ns2:senderName>Finnish Meteorological Institute</ns2:senderName>
+          <ns2:headline>Yellow traffic weather warning: North Karelia, Wed 18.00 - Thu 0.00</ns2:headline>
+          <ns2:description>Traffic weather warning: Bad road conditions are expected in the evening because of snow or sleet.</ns2:description>
+          <ns2:web>https://en.ilmatieteenlaitos.fi/warnings</ns2:web>
+          <ns2:contact>https://en.ilmatieteenlaitos.fi/contact-information</ns2:contact>
+          <ns2:parameter>
+            <ns2:valueName>eventCause</ns2:valueName>
+            <ns2:value>snowOrSleet</ns2:value>
+          </ns2:parameter>
+          <ns2:parameter>
+            <ns2:valueName>color</ns2:valueName>
+            <ns2:value>yellow</ns2:value>
+          </ns2:parameter>
+          <ns2:parameter>
+            <ns2:valueName>probability</ns2:valueName>
+            <ns2:value>40</ns2:value>
+          </ns2:parameter>
+          <ns2:parameter>
+            <ns2:valueName>probabilityUom</ns2:valueName>
+            <ns2:value>%</ns2:value>
+          </ns2:parameter>
+          <ns2:parameter>
+            <ns2:valueName>typicalImpacts</ns2:valueName>
+            <ns2:value>Disruptions in traffic flow. Enhanced risk of traffic accidents.</ns2:value>
+          </ns2:parameter>
+          <ns2:area>
+            <ns2:areaDesc>North Karelia</ns2:areaDesc>
+            <ns2:geocode>
+              <ns2:valueName>ISO 3166-2</ns2:valueName>
+              <ns2:value>FI-13</ns2:value>
+            </ns2:geocode>
+          </ns2:area>
+        </ns2:info>
+      </ns2:alert>
+    </ns0:content>
+    <ns0:summary type="text">Liikennesää: Ajokeli muuttuu huonoksi illalla lumi- tai räntäsateen vuoksi.</ns0:summary>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:title>Keltainen liikennesää: Maan pohjois- ja paikoin keskiosa, pe 14.00 - la 15.00</ns0:title>
+    <ns0:link type="application/cap+xml" href="https://alerts.fmi.fi/cap/2026/12-22/18-14-47Z/2.49.0.1.246.0.0.2026.30737687.213382270480674612311590118030263847488.xml" />
+    <ns0:category term="MET" />
+    <ns0:author>
+      <ns0:name>Ilmatieteen laitos</ns0:name>
+      <ns0:uri>https://www.ilmatieteenlaitos.fi</ns0:uri>
+      <ns0:email>cap@fmi.fi</ns0:email>
+    </ns0:author>
+    <ns0:id>urn:oid:2.49.0.1.246.0.0.2026.30737687.213382270480674612311590118030263847488</ns0:id>
+    <ns0:updated>2026-12-22T18:14:47Z</ns0:updated>
+    <ns0:published>2026-12-22T18:14:47Z</ns0:published>
+    <ns0:content type="text/xml">
+      <ns2:alert>
+        <ns2:identifier>urn:oid:2.49.0.1.246.0.0.2026.30737687.213382270480674612311590118030263847488</ns2:identifier>
+        <ns2:sender>urn:oid:2.49.0.0.246.0</ns2:sender>
+        <ns2:sent>2026-12-22T20:14:47+02:00</ns2:sent>
+        <ns2:status>Actual</ns2:status>
+        <ns2:msgType>Update</ns2:msgType>
+        <ns2:scope>Public</ns2:scope>
+        <ns2:code>profile:cap:https://alerts.fmi.fi/cap/profile/v1.1.0</ns2:code>
+        <ns2:code>profile:cap:https://git.smhi.se/metcoop/metcoop-cap-profile/blob/version-1.0/metcoop-cap-profile.md</ns2:code>
+        <ns2:references>urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30665028.213382270480674612311590118030263847488,2026-12-22T00:03:48+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30707197.213382270480674612311590118030263847488,2026-12-22T11:46:37+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30727806.213382270480674612311590118030263847488,2026-12-22T17:30:06+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30683201.213382270480674612311590118030263847488,2026-12-22T05:06:41+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30718804.213382270480674612311590118030263847488,2026-12-22T15:00:04+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30696481.213382270480674612311590118030263847488,2026-12-22T08:48:01+02:00</ns2:references>
+        <ns2:info>
+          <ns2:language>fi-FI</ns2:language>
+          <ns2:category>Met</ns2:category>
+          <ns2:event>Liikennesää</ns2:event>
+          <ns2:urgency>Future</ns2:urgency>
+          <ns2:severity>Moderate</ns2:severity>
+          <ns2:certainty>Possible</ns2:certainty>
+          <ns2:eventCode>
+            <ns2:valueName>profile:cap:https://alerts.fmi.fi/cap/profile/v1.1.0</ns2:valueName>
+            <ns2:value>trafficWeather</ns2:value>
+          </ns2:eventCode>
+          <ns2:onset>2026-12-25T14:00:00+02:00</ns2:onset>
+          <ns2:expires>2026-12-26T15:00:00+02:00</ns2:expires>
+          <ns2:senderName>Ilmatieteen laitos</ns2:senderName>
+          <ns2:headline>Keltainen liikennesää: Maan pohjois- ja paikoin keskiosa, pe 14.00 - la 15.00</ns2:headline>
+          <ns2:description>Liikennesää: Huonon ajokelin todennäköisyys on 30 % perjantaipäivästä lauantaipäivään lumi- tai räntäsateen vuoksi.</ns2:description>
+          <ns2:web>https://www.ilmatieteenlaitos.fi/varoitukset</ns2:web>
+          <ns2:contact>https://www.ilmatieteenlaitos.fi/yhteystiedot</ns2:contact>
+          <ns2:parameter>
+            <ns2:valueName>eventCause</ns2:valueName>
+            <ns2:value>snowOrSleet</ns2:value>
+          </ns2:parameter>
+          <ns2:parameter>
+            <ns2:valueName>color</ns2:valueName>
+            <ns2:value>yellow</ns2:value>
+          </ns2:parameter>
+          <ns2:parameter>
+            <ns2:valueName>probability</ns2:valueName>
+            <ns2:value>30</ns2:value>
+          </ns2:parameter>
+          <ns2:parameter>
+            <ns2:valueName>probabilityUom</ns2:valueName>
+            <ns2:value>%</ns2:value>
+          </ns2:parameter>
+          <ns2:parameter>
+            <ns2:valueName>typicalImpacts</ns2:valueName>
+            <ns2:value>Liikenteen sujuvuus heikentyy ja keskinopeus laskee. Onnettomuusriski on kohonnut.</ns2:value>
+          </ns2:parameter>
+          <ns2:area>
+            <ns2:areaDesc>Pohjois-Pohjanmaa</ns2:areaDesc>
+            <ns2:geocode>
+              <ns2:valueName>ISO 3166-2</ns2:valueName>
+              <ns2:value>FI-14</ns2:value>
+            </ns2:geocode>
+          </ns2:area>
+          <ns2:area>
+            <ns2:areaDesc>Pohjois-Karjala</ns2:areaDesc>
+            <ns2:geocode>
+              <ns2:valueName>ISO 3166-2</ns2:valueName>
+              <ns2:value>FI-13</ns2:value>
+            </ns2:geocode>
+          </ns2:area>
+          <ns2:area>
+            <ns2:areaDesc>Kainuu</ns2:areaDesc>
+            <ns2:geocode>
+              <ns2:valueName>ISO 3166-2</ns2:valueName>
+              <ns2:value>FI-05</ns2:value>
+            </ns2:geocode>
+          </ns2:area>
+          <ns2:area>
+            <ns2:areaDesc>Lappi</ns2:areaDesc>
+            <ns2:geocode>
+              <ns2:valueName>ISO 3166-2</ns2:valueName>
+              <ns2:value>FI-10</ns2:value>
+            </ns2:geocode>
+          </ns2:area>
+          <ns2:area>
+            <ns2:areaDesc>Pohjois-Savo</ns2:areaDesc>
+            <ns2:geocode>
+              <ns2:valueName>ISO 3166-2</ns2:valueName>
+              <ns2:value>FI-15</ns2:value>
+            </ns2:geocode>
+          </ns2:area>
+        </ns2:info>
+        <ns2:info>
+          <ns2:language>sv-FI</ns2:language>
+          <ns2:category>Met</ns2:category>
+          <ns2:event>Trafikvädret</ns2:event>
+          <ns2:urgency>Future</ns2:urgency>
+          <ns2:severity>Moderate</ns2:severity>
+          <ns2:certainty>Possible</ns2:certainty>
+          <ns2:eventCode>
+            <ns2:valueName>profile:cap:https://alerts.fmi.fi/cap/profile/v1.1.0</ns2:valueName>
+            <ns2:value>trafficWeather</ns2:value>
+          </ns2:eventCode>
+          <ns2:onset>2026-12-25T14:00:00+02:00</ns2:onset>
+          <ns2:expires>2026-12-26T15:00:00+02:00</ns2:expires>
+          <ns2:senderName>Meteorologiska institutet</ns2:senderName>
+          <ns2:headline>Gul trafikvädret: Landets norra och lokalt i mellersta delar, fr 14.00 - lö 15.00</ns2:headline>
+          <ns2:description>Trafikvädret: Från och med fredag fram till lördag är sannolikheten 30 % för dåligt väglag p.g.a. Snöfall eller snöblandat regn.</ns2:description>
+          <ns2:web>https://sv.ilmatieteenlaitos.fi/varningar</ns2:web>
+          <ns2:contact>https://sv.ilmatieteenlaitos.fi/kontaktuppgifter</ns2:contact>
+          <ns2:parameter>
+            <ns2:valueName>eventCause</ns2:valueName>
+            <ns2:value>snowOrSleet</ns2:value>
+          </ns2:parameter>
+          <ns2:parameter>
+            <ns2:valueName>color</ns2:valueName>
+            <ns2:value>yellow</ns2:value>
+          </ns2:parameter>
+          <ns2:parameter>
+            <ns2:valueName>probability</ns2:valueName>
+            <ns2:value>30</ns2:value>
+          </ns2:parameter>
+          <ns2:parameter>
+            <ns2:valueName>probabilityUom</ns2:valueName>
+            <ns2:value>%</ns2:value>
+          </ns2:parameter>
+          <ns2:parameter>
+            <ns2:valueName>typicalImpacts</ns2:valueName>
+            <ns2:value>Trafikens smidighet försämras och medelhastigheten sjunker. Ökad olycksrisk.</ns2:value>
+          </ns2:parameter>
+          <ns2:area>
+            <ns2:areaDesc>Norra Österbotten</ns2:areaDesc>
+            <ns2:geocode>
+              <ns2:valueName>ISO 3166-2</ns2:valueName>
+              <ns2:value>FI-14</ns2:value>
+            </ns2:geocode>
+          </ns2:area>
+          <ns2:area>
+            <ns2:areaDesc>Norra Karelen</ns2:areaDesc>
+            <ns2:geocode>
+              <ns2:valueName>ISO 3166-2</ns2:valueName>
+              <ns2:value>FI-13</ns2:value>
+            </ns2:geocode>
+          </ns2:area>
+          <ns2:area>
+            <ns2:areaDesc>Kajanaland</ns2:areaDesc>
+            <ns2:geocode>
+              <ns2:valueName>ISO 3166-2</ns2:valueName>
+              <ns2:value>FI-05</ns2:value>
+            </ns2:geocode>
+          </ns2:area>
+          <ns2:area>
+            <ns2:areaDesc>Lappland</ns2:areaDesc>
+            <ns2:geocode>
+              <ns2:valueName>ISO 3166-2</ns2:valueName>
+              <ns2:value>FI-10</ns2:value>
+            </ns2:geocode>
+          </ns2:area>
+          <ns2:area>
+            <ns2:areaDesc>Norra Savolax</ns2:areaDesc>
+            <ns2:geocode>
+              <ns2:valueName>ISO 3166-2</ns2:valueName>
+              <ns2:value>FI-15</ns2:value>
+            </ns2:geocode>
+          </ns2:area>
+        </ns2:info>
+        <ns2:info>
+          <ns2:language>en-GB</ns2:language>
+          <ns2:category>Met</ns2:category>
+          <ns2:event>Traffic weather warning</ns2:event>
+          <ns2:urgency>Future</ns2:urgency>
+          <ns2:severity>Moderate</ns2:severity>
+          <ns2:certainty>Possible</ns2:certainty>
+          <ns2:eventCode>
+            <ns2:valueName>profile:cap:https://alerts.fmi.fi/cap/profile/v1.1.0</ns2:valueName>
+            <ns2:value>trafficWeather</ns2:value>
+          </ns2:eventCode>
+          <ns2:onset>2026-12-25T14:00:00+02:00</ns2:onset>
+          <ns2:expires>2026-12-26T15:00:00+02:00</ns2:expires>
+          <ns2:senderName>Finnish Meteorological Institute</ns2:senderName>
+          <ns2:headline>Yellow traffic weather warning: The northern and locally in middle parts of the country, Fri 14.00 - Sat 15.00</ns2:headline>
+          <ns2:description>Traffic weather warning: From Friday noon to Saturday noon, probability for bad road conditions is 30% because of snow or sleet.</ns2:description>
+          <ns2:web>https://en.ilmatieteenlaitos.fi/warnings</ns2:web>
+          <ns2:contact>https://en.ilmatieteenlaitos.fi/contact-information</ns2:contact>
+          <ns2:parameter>
+            <ns2:valueName>eventCause</ns2:valueName>
+            <ns2:value>snowOrSleet</ns2:value>
+          </ns2:parameter>
+          <ns2:parameter>
+            <ns2:valueName>color</ns2:valueName>
+            <ns2:value>yellow</ns2:value>
+          </ns2:parameter>
+          <ns2:parameter>
+            <ns2:valueName>probability</ns2:valueName>
+            <ns2:value>30</ns2:value>
+          </ns2:parameter>
+          <ns2:parameter>
+            <ns2:valueName>probabilityUom</ns2:valueName>
+            <ns2:value>%</ns2:value>
+          </ns2:parameter>
+          <ns2:parameter>
+            <ns2:valueName>typicalImpacts</ns2:valueName>
+            <ns2:value>Disruptions in traffic flow. Enhanced risk of traffic accidents.</ns2:value>
+          </ns2:parameter>
+          <ns2:area>
+            <ns2:areaDesc>North Ostrobothnia</ns2:areaDesc>
+            <ns2:geocode>
+              <ns2:valueName>ISO 3166-2</ns2:valueName>
+              <ns2:value>FI-14</ns2:value>
+            </ns2:geocode>
+          </ns2:area>
+          <ns2:area>
+            <ns2:areaDesc>North Karelia</ns2:areaDesc>
+            <ns2:geocode>
+              <ns2:valueName>ISO 3166-2</ns2:valueName>
+              <ns2:value>FI-13</ns2:value>
+            </ns2:geocode>
+          </ns2:area>
+          <ns2:area>
+            <ns2:areaDesc>Kainuu</ns2:areaDesc>
+            <ns2:geocode>
+              <ns2:valueName>ISO 3166-2</ns2:valueName>
+              <ns2:value>FI-05</ns2:value>
+            </ns2:geocode>
+          </ns2:area>
+          <ns2:area>
+            <ns2:areaDesc>Lapland</ns2:areaDesc>
+            <ns2:geocode>
+              <ns2:valueName>ISO 3166-2</ns2:valueName>
+              <ns2:value>FI-10</ns2:value>
+            </ns2:geocode>
+          </ns2:area>
+          <ns2:area>
+            <ns2:areaDesc>Pohjois-Savo</ns2:areaDesc>
+            <ns2:geocode>
+              <ns2:valueName>ISO 3166-2</ns2:valueName>
+              <ns2:value>FI-15</ns2:value>
+            </ns2:geocode>
+          </ns2:area>
+        </ns2:info>
+      </ns2:alert>
+    </ns0:content>
+    <ns0:summary type="text">Liikennesää: Huonon ajokelin todennäköisyys on 30 % perjantaipäivästä lauantaipäivään lumi- tai räntäsateen vuoksi.</ns0:summary>
+  </ns0:entry>
+</ns0:feed>

@@ -433,13 +433,17 @@ def guide_markdown(guide, *, origin=ORIGIN):
          f'- Ensisijainen lähde: [{source_label}]({source_url})'),
         _collapse(guide['answer']),
     ]
+    if guide.get('past_notice'):
+        blocks.insert(2, _collapse(guide['past_notice']))
 
     if guide.get('events'):
         events_md = _structured_events_markdown(guide, origin=base)
         if events_md:
             blocks.append(events_md)
 
-    for heading, fragment in guide.get('sections', ()):
+    sections = list(guide.get('sections', ()))
+    sections.extend(section for notes in guide.get('town_notes', {}).values() for section in notes)
+    for heading, fragment in dict.fromkeys(sections):
         section_md = html_to_markdown(fragment, origin=base)
         if not section_md:
             continue

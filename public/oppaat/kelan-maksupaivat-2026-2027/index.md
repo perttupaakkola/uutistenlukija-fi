@@ -1,7 +1,7 @@
 # Kelan maksupäivät 2026–2027: joulukuun loppu, tammikuu 2027 ja koko vuoden taulukko
 
 - Kanoninen sivu: https://uutistenlukija.fi/oppaat/kelan-maksupaivat-2026-2027/
-- Päivitetty: 2026-12-18
+- Päivitetty: 2026-12-22
 - Ensisijainen lähde: [Kela: maksupäivät (tukien maksusäännöt)](https://www.kela.fi/maksupaivat)
 
 Joulukuun 2026 lopun maksupäivät: takuueläke maksetaan tiistaina 22.12. ja lapsilisä pyhien vuoksi etukäteen keskiviikkona 23.12. Tammikuussa 2027 uudenvuodenpäivä (pe 1.1.) siirtää kuukauden alun maksut maanantaille 4.1.2027, jolloin maksetaan yleinen asumistuki, opintoraha, toimeentulotuki, useimmat työeläkkeet sekä eläkkeensaajan asumistuki. Kelan kansaneläke tulee loppiaisen (ke 6.1.) jälkeen torstaina 7.1., elatustuki etukäteen perjantaina 8.1. (10.1. on sunnuntai), takuueläke perjantaina 22.1. ja lapsilisä tiistaina 26.1.2027. Jos maksupäivä osuu viikonloppuun tai pyhään, Kela maksaa asumistuen ja opintorahan seuraavana pankkipäivänä, mutta eläkkeet, elatustuen ja lapsilisän edeltävänä pankkipäivänä.
@@ -39,7 +39,7 @@ Tammikuun 2027 maksuissa näkyvät myös vuodenvaihteen indeksitarkistukset ja u
 
 ## Kaikki maksupäivät marraskuusta 2026 joulukuuhun 2027
 
-Päivät on laskettu Kelan maksusäännöistä ja pankkien aukiolopäivistä. Vuoden 2026 päivät vastaavat Kelan ja eläkelaitosten julkaisemia päiviä.
+Päivät on laskettu Kelan maksusäännöistä ja pankkien aukiolopäivistä. Lapsilisän päivät on verrattu Kelan julkaisemaan taulukkoon; muiden etuuksien päivät on tarkistettu Kelan maksusäännöistä.
 
 - **Marraskuu 2026**: yleinen asumistuki, opintoraha ja työeläke ma 2.11. · eläkkeensaajan asumistuki ke 4.11. · kansaneläke pe 6.11. · elatustuki ti 10.11. · takuueläke pe 20.11. · lapsilisä to 26.11.
 - **Joulukuu 2026**: yleinen asumistuki, opintoraha ja työeläke ti 1.12. · eläkkeensaajan asumistuki pe 4.12. · kansaneläke ma 7.12. · elatustuki to 10.12. · takuueläke ti 22.12. · lapsilisä ke 23.12.
@@ -48,7 +48,7 @@ Päivät on laskettu Kelan maksusäännöistä ja pankkien aukiolopäivistä. Vu
 - **Maaliskuu 2027**: yleinen asumistuki, opintoraha ja työeläke ma 1.3. · eläkkeensaajan asumistuki to 4.3. · kansaneläke pe 5.3. · elatustuki ke 10.3. · takuueläke ma 22.3. · lapsilisä to 25.3.
 - **Huhtikuu 2027**: yleinen asumistuki, opintoraha ja työeläke to 1.4. · eläkkeensaajan asumistuki pe 2.4. · kansaneläke ke 7.4. · elatustuki pe 9.4. · takuueläke to 22.4. · lapsilisä pe 23.4.
 - **Toukokuu 2027**: yleinen asumistuki, opintoraha ja työeläke ma 3.5. · eläkkeensaajan asumistuki ti 4.5. · kansaneläke pe 7.5. · elatustuki ma 10.5. · takuueläke pe 21.5. · lapsilisä ke 26.5.
-- **Kesäkuu 2027**: yleinen asumistuki, opintoraha ja työeläke ti 1.6. · eläkkeensaajan asumistuki pe 4.6. · kansaneläke ma 7.6. · elatustuki to 10.6. · takuueläke ti 22.6. · lapsilisä to 24.6.
+- **Kesäkuu 2027**: yleinen asumistuki, opintoraha ja työeläke ti 1.6. · eläkkeensaajan asumistuki pe 4.6. · kansaneläke ma 7.6. · elatustuki to 10.6. · takuueläke ti 22.6. · lapsilisä pe 25.6.
 - **Heinäkuu 2027**: yleinen asumistuki, opintoraha ja työeläke to 1.7. · eläkkeensaajan asumistuki pe 2.7. · kansaneläke ke 7.7. · elatustuki pe 9.7. · takuueläke to 22.7. · lapsilisä pe 23.7.
 - **Elokuu 2027**: yleinen asumistuki, opintoraha ja työeläke ma 2.8. · eläkkeensaajan asumistuki ke 4.8. · kansaneläke pe 6.8. · elatustuki ti 10.8. · takuueläke pe 20.8. · lapsilisä to 26.8.
 - **Syyskuu 2027**: yleinen asumistuki, opintoraha ja työeläke ke 1.9. · eläkkeensaajan asumistuki pe 3.9. · kansaneläke ti 7.9. · elatustuki pe 10.9. · takuueläke ke 22.9. · lapsilisä pe 24.9.
@@ -58,25 +58,25 @@ Päivät on laskettu Kelan maksusäännöistä ja pankkien aukiolopäivistä. Vu
 
 ## Lapsilisän maksupäivät 2026 ja 2027
 
-**2026:** pe 23.1., to 26.2., to 26.3., pe 24.4., ti 26.5., pe 26.6., pe 24.7., ke 26.8., pe 25.9., pe 23.10., to 26.11., ke 23.12..
+**2026:** pe 23.1., to 26.2., to 26.3., pe 24.4., ti 26.5., pe 26.6., pe 24.7., ke 26.8., pe 25.9., pe 23.10., to 26.11., ke 23.12.
 
-**2027:** ti 26.1., pe 26.2., to 25.3., pe 23.4., ke 26.5., to 24.6., pe 23.7., to 26.8., pe 24.9., ti 26.10., pe 26.11., to 23.12..
+**2027:** ti 26.1., pe 26.2., to 25.3., pe 23.4., ke 26.5., pe 25.6., pe 23.7., to 26.8., pe 24.9., ti 26.10., pe 26.11., to 23.12.
 
 Lapsilisä ei nouse vuonna 2027, koska indeksijäädytys jatkuu. Ensimmäisestä vähintään 3-vuotiaasta lapsesta maksetaan 94,88 euroa kuukaudessa. Maksu alkaa lapsen syntymää seuraavan kuukauden alusta.
 
 ## Eläkkeen maksupäivät 2027
 
-**Työeläke** (Elo, Varma, Ilmarinen, Veritas ja muut yksityiset eläkelaitokset, kuun 1. pankkipäivä): ma 4.1., ma 1.2., ma 1.3., to 1.4., ma 3.5., ti 1.6., to 1.7., ma 2.8., ke 1.9., pe 1.10., ma 1.11., ke 1.12..
+**Työeläke** (Elo, Varma, Ilmarinen, Veritas ja muut yksityiset eläkelaitokset, kuun 1. pankkipäivä): ma 4.1., ma 1.2., ma 1.3., to 1.4., ma 3.5., ti 1.6., to 1.7., ma 2.8., ke 1.9., pe 1.10., ma 1.11., ke 1.12.
 
-**Kelan kansaneläke**: to 7.1., pe 5.2., pe 5.3., ke 7.4., pe 7.5., ma 7.6., ke 7.7., pe 6.8., ti 7.9., to 7.10., pe 5.11., ti 7.12..
+**Kelan kansaneläke**: to 7.1., pe 5.2., pe 5.3., ke 7.4., pe 7.5., ma 7.6., ke 7.7., pe 6.8., ti 7.9., to 7.10., pe 5.11., ti 7.12.
 
-**Takuueläke**: pe 22.1., ma 22.2., ma 22.3., to 22.4., pe 21.5., ti 22.6., to 22.7., pe 20.8., ke 22.9., pe 22.10., ma 22.11., ke 22.12..
+**Takuueläke**: pe 22.1., ma 22.2., ma 22.3., to 22.4., pe 21.5., ti 22.6., to 22.7., pe 20.8., ke 22.9., pe 22.10., ma 22.11., ke 22.12.
 
 Kevan maksamat kuntien ja hyvinvointialueiden eläkkeet maksetaan kuun 3. päivänä ja valtion eläkkeet 20. päivänä (tai edeltävänä arkipäivänä). Eläkkeet nousevat tammikuussa 2027; katso korotukset [Eläkkeet 2027 -oppaasta](https://uutistenlukija.fi/oppaat/elakkeet-2027/).
 
 ## Asumistuen ja opintorahan maksupäivät 2027
 
-Yleinen asumistuki, opintoraha ja toimeentulotuki maksetaan vuonna 2027: ma 4.1., ma 1.2., ma 1.3., to 1.4., ma 3.5., ti 1.6., to 1.7., ma 2.8., ke 1.9., pe 1.10., ma 1.11., ke 1.12.. Tammikuun maksu tulee maanantaina 4.1.2027, koska 1.1. on uudenvuodenpäivä ja 2.–3.1. viikonloppu.
+Yleinen asumistuki, opintoraha ja toimeentulotuki maksetaan vuonna 2027: ma 4.1., ma 1.2., ma 1.3., to 1.4., ma 3.5., ti 1.6., to 1.7., ma 2.8., ke 1.9., pe 1.10., ma 1.11., ke 1.12. Tammikuun maksu tulee maanantaina 4.1.2027, koska 1.1. on uudenvuodenpäivä ja 2.–3.1. viikonloppu.
 
 ## Rahat eivät tulleet tilille – mitä teen?
 

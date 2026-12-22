@@ -1,0 +1,159 @@
+{
+  "type": "FeatureCollection",
+  "dataUpdatedTime": "2026-12-21T21:48:21Z",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "situationId": "GUID50475090",
+        "situationType": "TRAFFIC_ANNOUNCEMENT",
+        "trafficAnnouncementType": "PRELIMINARY_ACCIDENT_REPORT",
+        "version": 1,
+        "releaseTime": "2026-12-21T15:53:00.984Z",
+        "versionTime": "2026-12-21T15:53:00.878Z",
+        "announcements": [
+          {
+            "language": "FI",
+            "title": "Tie 16, Alajärvi. Ensitiedote liikenneonnettomuudesta. ",
+            "location": {
+              "countryCode": 6,
+              "locationTableNumber": 17,
+              "locationTableVersion": "1.11.45",
+              "description": "Tie 16 välillä Ylistaro - Kyyjärvi, Alajärvi.\nTarkempi paikka: Välillä Iiruu - Möksy."
+            },
+            "locationDetails": {
+              "roadAddressLocation": {
+                "primaryPoint": {
+                  "municipality": "Alajärvi",
+                  "province": "Etelä-Pohjanmaa",
+                  "country": "Suomi",
+                  "roadAddress": {
+                    "road": 16,
+                    "roadSection": 25,
+                    "distance": 0
+                  },
+                  "alertCLocation": {
+                    "locationCode": 882,
+                    "name": "Iiruu",
+                    "distance": 0
+                  }
+                },
+                "secondaryPoint": {
+                  "municipality": "Alajärvi",
+                  "province": "Etelä-Pohjanmaa",
+                  "country": "Suomi",
+                  "roadAddress": {
+                    "road": 16,
+                    "roadSection": 26,
+                    "distance": 6123
+                  },
+                  "alertCLocation": {
+                    "locationCode": 2161,
+                    "name": "Möksy",
+                    "distance": 0
+                  }
+                },
+                "direction": "UNKNOWN"
+              }
+            },
+            "locationOpenLr": {
+              "binary": "CxEcYCzSyAMHslCmAfADNxk=",
+              "secondaryBinary": "CxFB9izTrwMXNef7/w4nn37HX/8CA0dT"
+            },
+            "features": [
+              {
+                "name": "Onnettomuus"
+              }
+            ],
+            "roadWorkPhases": [],
+            "timeAndDuration": {
+              "startTime": "2026-12-21T15:52:00Z",
+              "endTime": "2026-12-21T16:23:00.916Z"
+            },
+            "additionalInformation": "Liikenne- ja kelitiedot verkossa: https://liikennetilanne.fintraffic.fi/",
+            "sender": "Fintraffic Tieliikennekeskus"
+          }
+        ],
+        "dataUpdatedTime": "2026-12-21T15:53:21Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "situationId": "GUID50475090",
+        "situationType": "TRAFFIC_ANNOUNCEMENT",
+        "trafficAnnouncementType": "ENDED",
+        "version": 45,
+        "releaseTime": "2026-12-21T15:53:00.984Z",
+        "versionTime": "2026-12-21T21:47:57.502Z",
+        "announcements": [
+          {
+            "language": "FI",
+            "title": "Tie 16, Alajärvi. Liikennetiedote onnettomuudesta. Tilanne ohi. ",
+            "location": {
+              "countryCode": 6,
+              "locationTableNumber": 17,
+              "locationTableVersion": "1.11.45",
+              "description": "Tie 16 välillä Ylistaro - Kyyjärvi, Alajärvi.\nTarkempi paikka: Välillä Iiruu - Möksy."
+            },
+            "locationDetails": {
+              "roadAddressLocation": {
+                "primaryPoint": {
+                  "municipality": "Alajärvi",
+                  "province": "Etelä-Pohjanmaa",
+                  "country": "Suomi",
+                  "roadAddress": {
+                    "road": 16,
+                    "roadSection": 25,
+                    "distance": 0
+                  },
+                  "alertCLocation": {
+                    "locationCode": 882,
+                    "name": "Iiruu",
+                    "distance": 0
+                  }
+                },
+                "secondaryPoint": {
+                  "municipality": "Alajärvi",
+                  "province": "Etelä-Pohjanmaa",
+                  "country": "Suomi",
+                  "roadAddress": {
+                    "road": 16,
+                    "roadSection": 26,
+                    "distance": 6123
+                  },
+                  "alertCLocation": {
+                    "locationCode": 2161,
+                    "name": "Möksy",
+                    "distance": 0
+                  }
+                },
+                "direction": "UNKNOWN"
+              }
+            },
+            "locationOpenLr": {
+              "binary": "CxEcYCzSyAMHslCmAfADNxk=",
+              "secondaryBinary": "CxFB9izTrwMXNef7/w4nn37HX/8CA0dT"
+            },
+            "features": [
+              {
+                "name": "Onnettomuus"
+              }
+            ],
+            "roadWorkPhases": [],
+            "earlyClosing": "CLOSED",
+            "timeAndDuration": {
+              "startTime": "2026-12-21T15:52:00Z",
+              "endTime": "2026-12-21T21:48:03.335707959Z"
+            },
+            "additionalInformation": "Liikenne- ja kelitiedot verkossa: https://liikennetilanne.fintraffic.fi/",
+            "sender": "Fintraffic Tieliikennekeskus"
+          }
+        ],
+        "dataUpdatedTime": "2026-12-21T21:48:21Z"
+      }
+    }
+  ]
+}

@@ -4,7 +4,9 @@
 - Päivitetty: 2026-10-16
 - Ensisijainen lähde: [Sisäministeriö: liputuspäivät ja -ajat](https://intermin.fi/suomen-lippu/liputuspaivat)
 
-Loppuvuoden 2026 viralliset liputuspäivät ovat isänpäivä sunnuntaina 8. marraskuuta ja itsenäisyyspäivä sunnuntaina 6. joulukuuta. Vakiintuneita liputuspäiviä ovat 24.10. YK:n päivä, 6.11. ruotsalaisuuden päivä, 20.11. lapsen oikeuksien päivä ja 8.12. Jean Sibeliuksen päivä. Liputus alkaa kello 8 ja päättyy auringon laskiessa; itsenäisyyspäivänä lippu lasketaan kello 20.
+Oppaan viimeinen liputuspäivä oli 8.12.2026.
+
+Loppuvuoden 2026 viralliset liputuspäivät olivat isänpäivä sunnuntaina 8. marraskuuta ja itsenäisyyspäivä sunnuntaina 6. joulukuuta. Vakiintuneita liputuspäiviä olivat 24.10. YK:n päivä, 6.11. ruotsalaisuuden päivä, 20.11. lapsen oikeuksien päivä ja 8.12. Jean Sibeliuksen päivä. Liputus alkaa kello 8 ja päättyy auringon laskiessa; itsenäisyyspäivänä lippu lasketaan kello 20.
 
 ## Liputuspäivät loka–joulukuussa 2026
 

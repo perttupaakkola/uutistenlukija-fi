@@ -20,10 +20,10 @@ class FrontGuidesRail(unittest.TestCase):
     def test_home_rail_links_seasonal_guides(self):
         current = services.current(self.catalogue)
         rail = site.guide_rail_html(current)
-        for href in ('/oppaat/kellojen-siirto-2026/', '/oppaat/halloween-tapahtumat-2026/', '/syysloma-2026/'):
+        for href in ('/oppaat/kellojen-siirto-2026/', '/oppaat/halloween-tapahtumat-2026/', '/syysloma-2026/', '/oppaat/lucian-paiva-2026/'):
             self.assertIn(href, self.catalogue)
             self.assertNotIn(href, rail)
-        for slug in ('joulumarkkinat-2026', 'lucian-paiva-2026', 'joulu-2026',
+        for slug in ('joulumarkkinat-2026', 'joulu-2026',
                      'uudenvuoden-ilotulitukset-2026', 'kunnallisvero-2027'):
             self.assertIn(f'href="/oppaat/{slug}/"', rail)
 

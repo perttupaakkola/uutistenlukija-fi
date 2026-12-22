@@ -3,6 +3,7 @@ import json
 import re
 import tempfile
 import unittest
+from datetime import datetime
 from pathlib import Path
 from unittest.mock import patch
 
@@ -211,7 +212,10 @@ class GuidesDiscoveryRoute(unittest.TestCase):
     def render_guides(self, jobs):
         with tempfile.TemporaryDirectory() as directory:
             output = Path(directory) / "site"
-            with patch("news_mvp.release_contract.media"):
+            # These assertions describe the active autumn-break edition. Later
+            # builds now deliberately omit its expired city/train instructions.
+            with patch("news_mvp.release_contract.media"), patch.object(site, "ClockDateTime", wraps=datetime) as clock:
+                clock.now.return_value = datetime.fromisoformat('2026-10-20T12:00:00+03:00')
                 site.render_site(FakeStore(jobs), output, public=True)
             return (
                 (output / "oppaat/index.html").read_text(encoding="utf-8"),

@@ -5,6 +5,7 @@ import json
 import os
 import re
 import subprocess
+import sys
 import time
 import urllib.error
 import http.client
@@ -305,10 +306,16 @@ def api(path, data=None, method=None):
     # with a freshly read credential; a truly revoked token still fails after
     # the bounded attempts and is NOT refunded as an outage (see _OUTAGE).
     retry_codes = (401,500,502,503,504) if content_addressed else (502,503,504)
+    reason = None
     for attempt in range(attempts):
         if attempt:request=build_request()
         try:
-            with urllib.request.urlopen(request,timeout=30) as response:return json.load(response)
+            with urllib.request.urlopen(request,timeout=30) as response:answer=json.load(response)
+            if reason:
+                # 22 Dec: a retry that worked left no trace, so nobody could tell the
+                # retries above from code that never ran. One fixed-form journal line.
+                print(f'Upload retry recovered: {path} after {reason}',file=sys.stderr,flush=True)
+            return answer
         except urllib.error.HTTPError as error:
             detail = ''
             try:
@@ -323,6 +330,7 @@ def api(path, data=None, method=None):
             retryable = error.code in retry_codes or (content_addressed and is_github_resubmit_400(error.code,detail))
             if not retryable or attempt+1 == attempts:
                 raise RuntimeError(f'GitHub {request.method} {path}: HTTP {error.code} {detail}') from None
+            reason=f'HTTP {error.code}'
             time.sleep(2 ** attempt)
         except (http.client.RemoteDisconnected, ConnectionError, TimeoutError, urllib.error.URLError) as error:
             # 18 Nov: GitHub closed the connection on a git/blobs POST without
@@ -331,6 +339,7 @@ def api(path, data=None, method=None):
             # is safe, so network-level drops get the same bounded retry.
             if not content_addressed or attempt+1 == attempts:
                 raise
+            reason=type(error).__name__
             time.sleep(2 ** attempt)
 
 
@@ -1593,7 +1602,9 @@ def _refresh_bundle(store, job, publication, state, source_commit, refresh_id):
         raise ValueError('Site refresh receipt differs from its deployed anchor')
     files = junavahti_release.receipt_files(receipt['files'])
     product = junavahti_release.product_digest(files)
-    if refresh_id != junavahti_release.refresh_id(source_commit, job['id'], product):
+    from . import current_facts
+    facts = current_facts.manifest_digest(receipt['files'])
+    if refresh_id != junavahti_release.refresh_id(source_commit, job['id'], product, facts):
         raise ValueError('Junavahti changed during site refresh preparation')
     return site, receipt
 
@@ -1618,14 +1629,18 @@ def site_refresh(config, config_path):
             raise ValueError('Multiple unresolved site refreshes require operator reconciliation')
 
         job, publication, binding = _site_refresh_anchor(store)
+        if not active or not active[0]['remote_commit']:
+            from .frontpage import refresh_if_enabled as refresh_frontpage
+            refresh_frontpage(config)
         source_commit = cmd('git','rev-parse','HEAD')
         # A recorded remote commit is immutable. Its deployment artifact, not
         # today's on-disk train snapshot, will be checked against the row.
         if active and active[0]['remote_commit']:
             refresh_id = active[0]['id']
         else:
+            from . import current_facts
             refresh_id = junavahti_release.refresh_id(
-                source_commit, job['id'], junavahti_release.snapshot_digest(state))
+                source_commit, job['id'], junavahti_release.snapshot_digest(state), current_facts.snapshot_digest(state))
         if active and _superseded_preparation(dict(active[0]), refresh_id):
             # 3 Nov: refresh d433e567 was left in 'preparing' (no remote commit) when its
             # run was interrupted; the next guide commit moved HEAD and every refresh and
@@ -1655,8 +1670,6 @@ def site_refresh(config, config_path):
                 return {'status':status,'site_refresh_id':row['id'],
                         'anchor_job_id':row['anchor_job_id'],
                         'remote_commit':row['remote_commit'],'run_id':row['run_id']}
-            from .frontpage import refresh_if_enabled as refresh_frontpage
-            refresh_frontpage(config)
             site, receipt = _refresh_bundle(store, job, publication, state, source_commit, refresh_id)
             with release_state.record(store.db, {'id': refresh_id}):
                 store.db.execute(
@@ -1692,8 +1705,6 @@ def site_refresh(config, config_path):
                 if source_commit != row['source_commit']:
                     raise ValueError('Site refresh source changed during preparation')
                 if receipt is None:
-                    from .frontpage import refresh_if_enabled as refresh_frontpage
-                    refresh_frontpage(config)
                     site, receipt = _refresh_bundle(store, job, publication, state, source_commit, refresh_id)
                 if receipt['style_sha256'] != row['style_sha256']:
                     raise ValueError('Site refresh stylesheet changed during preparation')
@@ -1819,7 +1830,11 @@ def site_refresh(config, config_path):
             text_only.check_deployment(live, binding, job['id'])
             if text_only.REVIEW_SHA in binding:
                 url = 'https://uutistenlukija.fi/' + article_path(job)
-                check_article(_read_live(url).decode(), json.loads(job['packet']),
+                from . import current_facts
+                facts = current_facts.verify_live(live, _read_live)
+                html = _read_live(url).decode()
+                projected = current_facts.article_packet(json.loads(job['packet']), html, facts)
+                check_article(html, projected,
                               json.loads(job['draft']), canonical=url)
             home = _read_live('https://uutistenlukija.fi/')
             style = _read_live('https://uutistenlukija.fi/mvp-assets/style.css')

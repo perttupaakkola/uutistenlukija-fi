@@ -222,14 +222,27 @@ async function runForHash(hash, customWeather) {
   const helsinkiOnly = { helsinki: weatherPayload.helsinki };
   const hki = await runForHash("#helsinki", helsinkiOnly);
   assert(hki.text.includes("Lämpötila (Helsinki): -2 °C"), hki.text);
-  assert(hki.text.includes("Ei voimassa olevia säävaroituksia alueella (Uusimaa)."), hki.text);
+  assert(hki.text.includes("Ajantasaiset säävaroitukset eivät ole saatavilla."), hki.text);
 
   // 3. Inari: no regional weather, no active warnings, no local news -> honest empty states
   const inari = await runForHash("#inari", weatherPayload);
   assert(inari.text.includes("Alueen säätieto ei ole juuri nyt saatavilla."), inari.text);
-  assert(inari.text.includes("Ei voimassa olevia säävaroituksia alueella (Lappi)."), inari.text);
+  assert(inari.text.includes("Ei säävaroituksia alueella (Lappi) FMI:n tuoreessa aineistossa."), inari.text);
   assert(inari.text.includes("Ei viimeaikaisia paikallisuutisia tästä kunnasta."), inari.text);
 
+  const future = JSON.parse(JSON.stringify(weatherPayload));
+  future.warnings.regions["17"][0].valid_from = "2026-12-16T06:00:00+02:00";
+  future.warnings.regions["17"][0].valid_until = "2026-12-16T22:00:00+02:00";
+  const futureCard = await runForHash("#oulu", future);
+  assert(futureCard.text.includes("16.12.2026 klo 06.00 alkaen"), futureCard.text);
+  assert(!futureCard.text.includes("Voimassa 16.12."), futureCard.text);
+  const stale = JSON.parse(JSON.stringify(weatherPayload));
+  stale.warnings.fetched_at = new Date(nowMs - 7200001).toISOString();
+  const staleCard = await runForHash("#oulu", stale);
+  assert(staleCard.text.includes("Ajantasaiset säävaroitukset eivät ole saatavilla."), staleCard.text);
+  assert(!staleCard.text.includes("Kova tuulivaroitus"), staleCard.text);
+  const missing = await runForHash("#oulu", {});
+  assert(missing.text.includes("Ajantasaiset säävaroitukset eivät ole saatavilla."), missing.text);
   process.stdout.write("OK\n");
 })().catch((err) => { process.stderr.write(err.stack + "\n"); process.exitCode = 1; });
 """
@@ -282,7 +295,7 @@ function findLinks(node) {
   return out;
 }
 
-async function runSession(storedValue) {
+async function runSession(storedValue, customWeather = weatherPayload) {
   const container = new Element("section", "tanaan-oma-kunta");
   container.setAttribute("data-url", dataUrl);
   container.setAttribute("data-weather-url", weatherUrl);
@@ -298,7 +311,7 @@ async function runSession(storedValue) {
     fetch(url, init) {
       fetches.push({ url, init });
       if (url === dataUrl) return Promise.resolve({ ok: true, json: () => Promise.resolve(kuntaPayload) });
-      if (url === weatherUrl) return Promise.resolve({ ok: true, json: () => Promise.resolve(weatherPayload) });
+      if (url === weatherUrl) return Promise.resolve({ ok: true, json: () => Promise.resolve(customWeather) });
       throw new Error("Unexpected external fetch: " + url);
     },
   };
@@ -353,10 +366,22 @@ async function runSession(storedValue) {
   // 4. Saved Inari -> no rail, no warning, no news -> honest empty states
   const inari = await runSession(JSON.stringify({ slug: "inari", name: "Inari" }));
   assert(inari.text.includes("Oma kunta: Inari"), inari.text);
-  assert(inari.text.includes("Ei voimassa olevia säävaroituksia alueella (Lappi)."), inari.text);
+  assert(inari.text.includes("Ei säävaroituksia alueella (Lappi) FMI:n tuoreessa aineistossa."), inari.text);
   assert(inari.text.includes("Ei uusia paikallisuutisia viime päiviltä."), inari.text);
   assert(!inari.text.includes("Junaliikenne"), "Inari has no measured rail station");
 
+  const future = JSON.parse(JSON.stringify(weatherPayload));
+  future.warnings.regions["17"][0].valid_from = "2026-12-16T06:00:00+02:00";
+  future.warnings.regions["17"][0].valid_until = "2026-12-16T22:00:00+02:00";
+  const futureCard = await runSession(JSON.stringify({slug: "oulu"}), future);
+  assert(futureCard.text.includes("16.12.2026 klo 06.00 alkaen"), futureCard.text);
+  const stale = JSON.parse(JSON.stringify(weatherPayload));
+  stale.warnings.fetched_at = new Date(nowMs - 7200001).toISOString();
+  const staleCard = await runSession(JSON.stringify({slug: "oulu"}), stale);
+  assert(staleCard.text.includes("Ajantasaiset säävaroitukset eivät ole saatavilla."), staleCard.text);
+  assert(!staleCard.text.includes("Kova tuulivaroitus"), staleCard.text);
+  const missing = await runSession(JSON.stringify({slug: "oulu"}), {});
+  assert(missing.text.includes("Ajantasaiset säävaroitukset eivät ole saatavilla."), missing.text);
   process.stdout.write("OK\n");
 })().catch((err) => { process.stderr.write(err.stack + "\n"); process.exitCode = 1; });
 """
@@ -630,6 +655,18 @@ class MorningReturnAndSeuraaTests(unittest.TestCase):
                     "17": {"city": "Oulu", **frontpage.parse_weather(_met_payload(-6.0, NOW_ISO))},
                 },
             }
+            # Current warnings come from the CAP snapshot, independently of
+            # which warning articles happened to be published.
+            snapshot["warnings"] = {
+                "fetched_at": NOW_ISO, "updated_at": NOW_ISO,
+                "regions": {str(code): [] for code in frontpage.REGION_CITIES},
+            }
+            snapshot["warnings"]["regions"]["17"] = [{
+                "id": "cap-oulu", "title": "Kova tuulivaroitus Pohjois-Pohjanmaalla",
+                "path": "https://www.ilmatieteenlaitos.fi/varoitukset",
+                "valid_from": "2026-12-15T06:00:00+02:00",
+                "valid_until": "2026-12-15T22:00:00+02:00",
+            }]
             with patch.object(site, "ClockDateTime", wraps=datetime) as clock, \
                     patch("news_mvp.release_contract.media"):
                 clock.now.return_value = datetime.fromisoformat(NOW_ISO)

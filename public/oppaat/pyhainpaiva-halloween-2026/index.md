@@ -4,7 +4,9 @@
 - Päivitetty: 2026-10-27
 - Ensisijainen lähde: [Evl.fi: pyhäinpäivä](https://evl.fi/perhejuhlat-ja-pyhat/pyhapaivat/pyhainpaiva)
 
-Halloween on lauantaina 31. lokakuuta 2026, samana päivänä kuin pyhäinpäivä. Keppostelupäivästä kunnat suosittelevat eri päiviä: Joensuu, Kontiolahti ja Liperi suosittelevat karkki vai kepponen -kierroksia lauantaiksi 31.10., Huittinen perjantaiksi 30.10. ja Muurame jo lauantaiksi 24.10., jotta pyhäinpäivä rauhoitetaan. Joensuu, Kontiolahti ja Huittinen pyytävät lopettamaan ovikierrokset viimeistään kello 19.30. Perjantai 30.10. on tavallinen arkipäivä, ei pyhäpäivä. Alkon kaikki myymälät ovat pyhäinpäivänä auki, ja ruokakauppojen aukioloajat vaihtelevat myymälöittäin.
+Tapahtuma oli 31.10.2026.
+
+Halloween oli lauantaina 31. lokakuuta 2026, samana päivänä kuin pyhäinpäivä. Keppostelupäivästä kunnat suosittelivat eri päiviä: Joensuu, Kontiolahti ja Liperi suosittelivat karkki vai kepponen -kierroksia lauantaiksi 31.10., Huittinen perjantaiksi 30.10. ja Muurame jo lauantaiksi 24.10., jotta pyhäinpäivä rauhoitetaan. Joensuu, Kontiolahti ja Huittinen pyysivät lopettamaan ovikierrokset viimeistään kello 19.30. Perjantai 30.10. oli tavallinen arkipäivä, ei pyhäpäivä. Alkon kaikki myymälät olivat pyhäinpäivänä auki, ja ruokakauppojen aukioloajat vaihtelevat myymälöittäin.
 
 ## Miksi pyhäinpäivä on juuri 31. lokakuuta 2026?
 
@@ -20,7 +22,7 @@ Karkki vai kepponen -kierrokselle ei ole Suomessa virallista päivää, mutta mo
 - **Huittinen: perjantai 30.10.** Koska lauantai on pyhäinpäivä, kaupunki suosittelee perjantaita. Kierros mielellään viimeistään klo 19.30 ja vain taloihin, joissa on kurpitsalyhty tai muu koriste. ([Huittisten kaupunki](https://www.huittinen.fi/2026/10/12/karkki-vai-kepponen-huittisten-kaupungin-suositus-halloween-kierroksille))
 - **Muurame: lauantai 24.10.** Kunta toivoo kierrosta lokakuun toiseksi viimeisenä lauantaina, koska viimeinen lauantai on tänä vuonna pyhäinpäivä, joka toivotaan rauhoitettavan kiertelyltä. Kierros vain oville, joissa on halloween-koristeita. Ohje perustuu kunnan 629 vastauksen kuntalaiskyselyyn. ([Muuramen kunta 18.10.2026](https://www.muurame.fi/nain-muuramessa-juhlitaan-halloweenia-2026))
 
-Tarkista oman kuntasi tiedotteet, sillä moni kunta julkaisee suosituksensa vasta halloweenviikolla. Jos kunnassasi ei ole suositusta, sopikaa päivä taloyhtiön, koulun vanhempien tai naapuruston kesken. Yleisin käytäntö on kiertää vain ovilla, joissa palaa valo ja on kurpitsa tai muu koriste. Täydennämme listaa, kun uusia suosituksia julkaistaan. Halloween-tapahtumat kaupungeittain ovat [tapahtumaoppaassa](https://uutistenlukija.fi/oppaat/halloween-tapahtumat-2026/).
+Tarkista oman kuntasi tiedotteet, sillä moni kunta julkaisee suosituksensa vasta halloweenviikolla. Jos kunnassasi ei ole suositusta, sopikaa päivä taloyhtiön, koulun vanhempien tai naapuruston kesken. Yleisin käytäntö on kiertää vain ovilla, joissa palaa valo ja on kurpitsa tai muu koriste. Tässä on vuoden 2026 tapahtumalista, kun uusia suosituksia julkaistaan. Halloween-tapahtumat kaupungeittain ovat [tapahtumaoppaassa](https://uutistenlukija.fi/oppaat/halloween-tapahtumat-2026/).
 
 ## Onko perjantai 30.10.2026 pyhäpäivä?
 
@@ -59,7 +61,7 @@ Kauppojen aukioloajat vapautettiin vuonna 2016, joten sama ketju voi olla eri pa
 
 ## Onko pyhäinpäivä vapaapäivä tai liputuspäivä?
 
-Pyhäinpäivä on kirkollinen juhlapyhä, joka on aina lauantai. Moni on siksi joka tapauksessa vapaalla, mutta työvuoroissa tai liikkeissä työskentelevien vapaapäivät ja mahdolliset pyhälisät määräytyvät oman työehtosopimuksen mukaan. Pyhäinpäivä ei ole sisäministeriön luettelossa liputuspäivä. Seuraavat liputuspäivät ovat 6.11. ruotsalaisuuden päivä ja 8.11. isänpäivä.
+Pyhäinpäivä on kirkollinen juhlapyhä, joka on aina lauantai. Moni on siksi joka tapauksessa vapaalla, mutta työvuoroissa tai liikkeissä työskentelevien vapaapäivät ja mahdolliset pyhälisät määräytyvät oman työehtosopimuksen mukaan. Pyhäinpäivä ei ole sisäministeriön luettelossa liputuspäivä. Vuoden 2026 marraskuun liputuspäiviä ovat 6.11. ruotsalaisuuden päivä ja 8.11. isänpäivä.
 
 ## Mitä tästä ei voi päätellä?
 

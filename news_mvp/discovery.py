@@ -146,6 +146,7 @@ def discover_mixed(config,now=None,excluded=(),errors=None,after_provider=None,r
     from .official import (discover as official_discover, PROVIDER_ORDER,
                            POLICE_PROVIDERS, active_police_providers)
     from .data_sources import FAMILIES as DATA_FAMILIES, discover_family
+    from . import source_outage
     errors=errors if errors is not None else []
     now=now or datetime.now(timezone.utc)
     limit=config['discovery'].get('max_candidates',5)
@@ -167,6 +168,11 @@ def discover_mixed(config,now=None,excluded=(),errors=None,after_provider=None,r
         if provider in POLICE_PROVIDERS and provider not in active_police:
             pools[provider]=[]
             continue
+        # A server that has not answered for a day is asked every few hours, not every tick.
+        if source_outage.paused(config.get('state_dir'),provider,now):
+            pools[provider]=[]
+            continue
+        logged=len(errors)
         try:
             if provider=='nasa-modis':
                 pools[provider]=discover({**config,'discovery':{'family':'nasa-modis','max_candidates':max(limit,3)}},now,excluded)
@@ -183,6 +189,9 @@ def discover_mixed(config,now=None,excluded=(),errors=None,after_provider=None,r
         except (ValueError,OSError) as error:
             errors.append({'provider':provider,'stage':'discovery','error':safe_error(error)})
             pools[provider]=[]
+        source_outage.record(config.get('state_dir'),provider,now,
+                             [e['error'] for e in errors[logged:] if e.get('stage')=='discovery']
+                             if not pools[provider] else [])
     # The published timeline is never reordered or relabelled. After four consecutive
     # civic stories, try any fresh statistical/science source before another municipal
     # one; collection, rights checks and the writer still decide whether it is usable.

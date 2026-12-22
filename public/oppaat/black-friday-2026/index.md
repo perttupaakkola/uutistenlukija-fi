@@ -4,7 +4,9 @@
 - Päivitetty: 2026-10-14
 - Ensisijainen lähde: [Kilpailu- ja kuluttajavirasto: alennusmyynnit ja verkkokauppa](https://www.kkv.fi/kuluttaja-asiat/markkinointi-alennukset-ja-hinnan-ilmoittaminen/alennusmyynnit/)
 
-Black Friday on vuonna 2026 perjantaina 27. marraskuuta, Yhdysvaltain kiitospäivän (to 26.11.) jälkeisenä päivänä. Cyber Monday on maanantaina 30.11.2026. Monet kaupat aloittavat tarjoukset jo aiemmin ”Black Week” -viikolla. Alennusmainoksessa myyjän on kerrottava tavaran alin hinta edeltäneiden 30 päivän ajalta, ja useimmat verkko-ostokset voi perua 14 päivän kuluessa.
+Tapahtuma oli 27.11.2026.
+
+Black Friday oli vuonna 2026 perjantaina 27. marraskuuta, Yhdysvaltain kiitospäivän (to 26.11.) jälkeisenä päivänä. Cyber Monday oli maanantaina 30.11.2026. Monet kaupat aloittavat tarjoukset jo aiemmin ”Black Week” -viikolla. Alennusmainoksessa myyjän on kerrottava tavaran alin hinta edeltäneiden 30 päivän ajalta, ja useimmat verkko-ostokset voi perua 14 päivän kuluessa.
 
 ## Tarjouspäivät loppuvuonna 2026
 

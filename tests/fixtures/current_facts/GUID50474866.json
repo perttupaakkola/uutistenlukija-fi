@@ -1,0 +1,159 @@
+{
+  "type": "FeatureCollection",
+  "dataUpdatedTime": "2026-12-15T14:24:41Z",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "situationId": "GUID50474866",
+        "situationType": "TRAFFIC_ANNOUNCEMENT",
+        "trafficAnnouncementType": "PRELIMINARY_ACCIDENT_REPORT",
+        "version": 1,
+        "releaseTime": "2026-12-15T12:37:05.408Z",
+        "versionTime": "2026-12-15T12:37:05.352Z",
+        "announcements": [
+          {
+            "language": "FI",
+            "title": "Tie 8, Eurajoki. Ensitiedote liikenneonnettomuudesta. ",
+            "location": {
+              "countryCode": 6,
+              "locationTableNumber": 17,
+              "locationTableVersion": "1.11.45",
+              "description": "Tie 8 välillä Turku - Pori, Eurajoki.\nTarkempi paikka: Välillä Luvian eteläinen liittymä - Luvia."
+            },
+            "locationDetails": {
+              "roadAddressLocation": {
+                "primaryPoint": {
+                  "municipality": "Eurajoki",
+                  "province": "Satakunta",
+                  "country": "Suomi",
+                  "roadAddress": {
+                    "road": 8,
+                    "roadSection": 124,
+                    "distance": 0
+                  },
+                  "alertCLocation": {
+                    "locationCode": 1629,
+                    "name": "Luvian eteläinen liittymä",
+                    "distance": 0
+                  }
+                },
+                "secondaryPoint": {
+                  "municipality": "Eurajoki",
+                  "province": "Satakunta",
+                  "country": "Suomi",
+                  "roadAddress": {
+                    "road": 8,
+                    "roadSection": 124,
+                    "distance": 2370
+                  },
+                  "alertCLocation": {
+                    "locationCode": 1630,
+                    "name": "Luvia",
+                    "distance": 0
+                  }
+                },
+                "direction": "UNKNOWN"
+              }
+            },
+            "locationOpenLr": {
+              "binary": "Cw9mRiufrgMeKv1XCIkDMQs=",
+              "secondaryBinary": "Cw9lCSujqAMRKgKp93cDXgs="
+            },
+            "features": [
+              {
+                "name": "Onnettomuus"
+              }
+            ],
+            "roadWorkPhases": [],
+            "timeAndDuration": {
+              "startTime": "2026-12-15T12:36:00Z",
+              "endTime": "2026-12-15T13:07:05.358Z"
+            },
+            "additionalInformation": "Liikenne- ja kelitiedot verkossa: https://liikennetilanne.fintraffic.fi/",
+            "sender": "Fintraffic Tieliikennekeskus"
+          }
+        ],
+        "dataUpdatedTime": "2026-12-15T12:37:31Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "situationId": "GUID50474866",
+        "situationType": "TRAFFIC_ANNOUNCEMENT",
+        "trafficAnnouncementType": "ENDED",
+        "version": 18,
+        "releaseTime": "2026-12-15T12:37:05.408Z",
+        "versionTime": "2026-12-15T14:24:29.800Z",
+        "announcements": [
+          {
+            "language": "FI",
+            "title": "Tie 8, Eurajoki. Liikennetiedote onnettomuudesta. Tilanne ohi. ",
+            "location": {
+              "countryCode": 6,
+              "locationTableNumber": 17,
+              "locationTableVersion": "1.11.45",
+              "description": "Tie 8 välillä Turku - Pori, Eurajoki.\nTarkempi paikka: Välillä Luvian eteläinen liittymä - Luvia."
+            },
+            "locationDetails": {
+              "roadAddressLocation": {
+                "primaryPoint": {
+                  "municipality": "Eurajoki",
+                  "province": "Satakunta",
+                  "country": "Suomi",
+                  "roadAddress": {
+                    "road": 8,
+                    "roadSection": 124,
+                    "distance": 0
+                  },
+                  "alertCLocation": {
+                    "locationCode": 1629,
+                    "name": "Luvian eteläinen liittymä",
+                    "distance": 0
+                  }
+                },
+                "secondaryPoint": {
+                  "municipality": "Eurajoki",
+                  "province": "Satakunta",
+                  "country": "Suomi",
+                  "roadAddress": {
+                    "road": 8,
+                    "roadSection": 124,
+                    "distance": 2370
+                  },
+                  "alertCLocation": {
+                    "locationCode": 1630,
+                    "name": "Luvia",
+                    "distance": 0
+                  }
+                },
+                "direction": "POS",
+                "directionDescription": "Pori"
+              }
+            },
+            "locationOpenLr": {
+              "binary": "Cw9mRiufrgMeKv1XCIkDMQs="
+            },
+            "features": [
+              {
+                "name": "Onnettomuus"
+              }
+            ],
+            "roadWorkPhases": [],
+            "earlyClosing": "CLOSED",
+            "timeAndDuration": {
+              "startTime": "2026-12-15T12:36:00Z",
+              "endTime": "2026-12-15T14:24:31.527091600Z"
+            },
+            "additionalInformation": "Liikenne- ja kelitiedot verkossa: https://liikennetilanne.fintraffic.fi/",
+            "sender": "Fintraffic Tieliikennekeskus"
+          }
+        ],
+        "dataUpdatedTime": "2026-12-15T14:24:41Z"
+      }
+    }
+  ]
+}

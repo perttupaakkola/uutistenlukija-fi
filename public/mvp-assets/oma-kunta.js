@@ -130,20 +130,26 @@
     };
   }
 
-  function activeWarningsFor(dataset, regionCode) {
-    var map = dataset && dataset.regional_warnings;
-    if (!map || typeof map !== "object") return [];
-    var items = map[String(regionCode || "")];
-    if (!Array.isArray(items)) return [];
+  function activeWarningsFor(weatherData, regionCode) {
+    var snapshot = weatherData && weatherData.warnings;
+    var fetched = snapshot && parseIsoMs(snapshot.fetched_at);
     var now = Date.now();
-    return items.filter(function (item) {
-      if (!item || typeof item.title !== "string" || typeof item.path !== "string") return false;
-      if (item.valid_until) {
-        var untilMs = parseIsoMs(item.valid_until);
-        if (!Number.isFinite(untilMs) || untilMs <= now) return false;
-      }
-      return true;
-    });
+    if (!Number.isFinite(fetched) || now < fetched || now - fetched > 7200000) return null;
+    var items = snapshot.regions && snapshot.regions[String(regionCode || "")];
+    if (!Array.isArray(items)) return null;
+    if (!items.every(function (item) {
+      return item && typeof item.title === "string" && item.path === FMI_WARNINGS_URL &&
+        Number.isFinite(parseIsoMs(item.valid_from)) && Number.isFinite(parseIsoMs(item.valid_until));
+    })) return null;
+    return items.filter(function (item) { return parseIsoMs(item.valid_until) > now; });
+  }
+
+  function warningPeriod(warn) {
+    var start = formatFiTimestamp(warn.valid_from);
+    var end = formatFiTimestamp(warn.valid_until);
+    return parseIsoMs(warn.valid_from) > Date.now()
+      ? start + " alkaen – " + end + " saakka"
+      : "Voimassa " + end + " saakka";
   }
 
   function readSaved() {
@@ -317,16 +323,16 @@
         weatherBox.appendChild(el("p", "oma-kunta-panel__empty",
           "Alueen s\u00e4\u00e4tieto ei ole juuri nyt saatavilla."));
       }
-      var warnings = activeWarningsFor(dataset, muni.region_code);
-      if (warnings.length) {
+      var warnings = activeWarningsFor(weatherData, muni.region_code);
+      if (warnings && warnings.length) {
         var warnList = el("ul", "oma-kunta-list oma-kunta-warnings");
         warnings.forEach(function (warn) {
           var li = el("li");
-          li.appendChild(linkEl(warn.path, warn.title, false));
+          li.appendChild(linkEl(warn.path, warn.title, true));
           if (warn.valid_until) {
             var untilText = formatFiTimestamp(warn.valid_until);
             if (untilText) {
-              li.appendChild(el("span", "oma-kunta-list__meta", "Voimassa " + untilText + " saakka"));
+              li.appendChild(el("span", "oma-kunta-list__meta", warningPeriod(warn)));
             }
           }
           warnList.appendChild(li);
@@ -334,8 +340,12 @@
         weatherBox.appendChild(warnList);
       } else {
         weatherBox.appendChild(el("p", "oma-kunta-panel__empty",
-          "Ei voimassa olevia s\u00e4\u00e4varoituksia alueella (" + muni.region + ")."));
+          warnings === null ? "Ajantasaiset s\u00e4\u00e4varoitukset eiv\u00e4t ole saatavilla. Tarkista Ilmatieteen laitoksen varoitukset." : "Ei s\u00e4\u00e4varoituksia alueella (" + muni.region + ") FMI:n tuoreessa aineistossa."));
       }
+    if (weatherData && weatherData.warnings && weatherData.warnings.fetched_at) {
+      weatherBox.appendChild(el("p", "oma-kunta-panel__note",
+        "Varoitukset haettu " + formatFiTimestamp(weatherData.warnings.fetched_at) + ", FMI, CC BY 4.0"));
+    }
       var weatherNote = el("p", "oma-kunta-panel__note");
       weatherNote.appendChild(document.createTextNode("S\u00e4\u00e4ennuste: "));
       weatherNote.appendChild(linkEl(MET_URL, "MET Norway", true));

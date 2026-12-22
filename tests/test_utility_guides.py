@@ -57,7 +57,7 @@ class UtilityGuides(unittest.TestCase):
         after = guides.guides(datetime.fromisoformat('2026-10-25T22:00:00+00:00'))[0]
         self.assertIn('siirretään', before['answer'])
         self.assertIn('siirrettiin', after['answer'])
-        self.assertIn('ei seuraavaa', after['answer'])
+        self.assertIn('kevään 2027 siirrosta', after['answer'])
         self.assertEqual(before['path'], after['path'])
         with self.assertRaises(ValueError): guides.guides(datetime(2026, 10, 9))
 

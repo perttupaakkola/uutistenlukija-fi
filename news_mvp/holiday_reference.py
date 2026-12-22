@@ -25,7 +25,7 @@ WEEK43_SOURCES = (
     ('https://nuortenoulu.fi/vapaa-aika/lomafiilis-tekemista-loma-aikoina', 'Nuorten Oulu: Lomafiilis'),
 )
 WEEK43_HTML = (
-    '<p>Syysloma on viikolla 43 (19.–23.10.2026) muun muassa Oulussa, Lahdessa, Porissa, Kotkassa, Kouvolassa, Mikkelissä ja Lappeenrannassa. Näissä kaupungeissa on vielä tulossa maksutonta ohjelmaa:</p>'
+    '<p>Syysloma on viikolla 43 (19.–23.10.2026) muun muassa Oulussa, Lahdessa, Porissa, Kotkassa, Kouvolassa, Mikkelissä ja Lappeenrannassa. Näiden kaupunkien syysloman 2026 maksuton ohjelma:</p>'
     '<ul><li><strong>Lahti:</strong> maksuttomat yleisöluisteluvuorot RTK areenalla ma 19.10. klo 11.30–12.45, ti 20.10. klo 11.30–12.45, ke 21.10. klo 13–14.45 (mailallinen), to 22.10. klo 11.30–12.45, pe 23.10. klo 12–13.45 ja la 24.10. klo 8.30–9.15. '
     'Koko perheen maksuton temppuiluvuoro Harjula-salissa ti 20.10. klo 13–14.30 ja ke 21.10. klo 10–11 ilman ennakkoilmoittautumista (valvoja paikalla, ei lastenhoitoa). '
     'Skeittauskokeilu Vipukulma Skateparkissa ma 19.10. klo 10–12 ja la 24.10. klo 11–13, laudat ja suojat lainaan. '

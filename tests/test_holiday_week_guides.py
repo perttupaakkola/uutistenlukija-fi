@@ -51,8 +51,8 @@ class HolidayWeekGuides(unittest.TestCase):
 
         self.assertNotIn('Lokakuun ja marraskuun 2026 seuraavat', guide['answer'])
         self.assertNotIn('Lokakuun ja marraskuun 2026 seuraavat', rendered)
-        self.assertEqual(guide['updated'], '2026-12-18')
-        self.assertIn('<time datetime="2026-12-18">18.12.2026</time>', rendered)
+        self.assertEqual(guide['updated'], '2026-12-22')
+        self.assertIn('<time datetime="2026-12-22">22.12.2026</time>', rendered)
 
         for phrase in (
             '22.12.', '23.12.', '4.1.2027', '7.1.', '8.1.', '22.1.', '26.1.',
@@ -96,7 +96,7 @@ class HolidayWeekGuides(unittest.TestCase):
         }
         for kind in ('WebPage', 'Article', 'Dataset'):
             self.assertIn(kind, schemas)
-            self.assertEqual(schemas[kind]['dateModified'], '2026-12-18')
+            self.assertEqual(schemas[kind]['dateModified'], '2026-12-22')
         dataset = schemas['Dataset']
         self.assertEqual(dataset['creator']['name'], 'Kela')
         self.assertEqual(

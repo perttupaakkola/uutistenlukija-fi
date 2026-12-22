@@ -4,7 +4,9 @@
 - Päivitetty: 2026-10-18
 - Ensisijainen lähde: [THL: influenssarokote, kansallinen rokotusohjelma](https://thl.fi/ohjeita-ammattilaisille/influenssarokote)
 
-Syksyn 2026 influenssarokotukset alkavat alueittain lokakuussa: Vantaalla ja Keravalla 5.10., Helsingissä 6.10. (alle 75-vuotiaat 19.10.), Varsinais-Suomessa viikolla 43, Länsi-Uudellamaalla muille kuin yli 75-vuotiaille 21.10. ja Keski-Suomessa 24.10. Maksuttoman rokotteen saavat muun muassa kaikki 65 vuotta täyttäneet, alle 7-vuotiaat, raskaana olevat ja riskiryhmiin kuuluvat.
+Oppaan Helsingin rokotusjakso päättyi 20.11.2026.
+
+Tämä opas kokoaa syksyn 2026 rokotuskampanjan tiedot. Tarkista nykyiset rokotusajat ja rokotusoikeus omalta hyvinvointialueeltasi.
 
 ## Alkamispäivät alueittain
 

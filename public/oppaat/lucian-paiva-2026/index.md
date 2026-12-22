@@ -4,6 +4,8 @@
 - Päivitetty: 2026-12-14
 - Ensisijainen lähde: [Folkhälsan: Suomen Lucia 2026; muiden paikkakuntien lähteet kunkin kohdan lopussa](https://www.folkhalsan.fi/fi/uutisia/2026/november/suomen-lucia-2026)
 
+Lucian päivä oli 13.12.2026.
+
 Helsingin Lucia-kulkue 13.12.2026 on päättynyt. Kruunajaisia sai seurata maksutta Senaatintorin näytöltä. Tuomiokirkkoon tarvittiin 10 euron lippu. Muiden paikkakuntien ajat ja paikat ovat alla.
 
 ## Milloin Lucian päivä on 2026?

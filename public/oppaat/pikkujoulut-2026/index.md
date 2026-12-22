@@ -4,7 +4,9 @@
 - Päivitetty: 2026-10-13
 - Ensisijainen lähde: [Verohallinto: henkilökuntaedut verotuksessa (virkistystoiminta)](https://www.vero.fi/syventavat-vero-ohjeet/ohje-hakusivu/62486/henkilokuntaedut-verotuksessa9)
 
-Pikkujouluja vietetään yleensä marraskuun lopun ja joulukuun puolivälin välillä. Vuonna 2026 sopivia perjantaita ovat 20.11., 27.11., 4.12., 11.12. ja 18.12. Itsenäisyyspäivä 6.12. on sunnuntai, joten viikonloppu 4.–6.12. on osalle pitkä juhlaviikonloppu. Työnantajan koko henkilöstölle järjestämät tavanomaiset ja kohtuulliset pikkujoulut ovat Verohallinnon mukaan työntekijälle verovapaa etu.
+Oppaan viimeinen pikkujouluviikonloppu päättyi 19.12.2026.
+
+Pikkujouluja vietetään yleensä marraskuun lopun ja joulukuun puolivälin välillä. Vuonna 2026 sopivia perjantaita olivat 20.11., 27.11., 4.12., 11.12. ja 18.12. Itsenäisyyspäivä 6.12. oli sunnuntai, joten viikonloppu 4.–6.12. oli osalle pitkä juhlaviikonloppu. Työnantajan koko henkilöstölle järjestämät tavanomaiset ja kohtuulliset pikkujoulut ovat Verohallinnon mukaan työntekijälle verovapaa etu.
 
 ## Pikkujoulukalenteri 2026
 

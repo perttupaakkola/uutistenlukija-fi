@@ -1,42 +1,58 @@
 # Täysikuu 2026–2027: milloin on seuraava täysikuu? Kuukalenteri kuun vaiheineen
 
 - Kanoninen sivu: https://uutistenlukija.fi/oppaat/taysikuu-2026-2027/
-- Päivitetty: 2026-10-15
-- Ensisijainen lähde: [Helsingin yliopiston almanakkatoimisto (laskelmien vertailu: kuun vaiheet)](https://almanakka.helsinki.fi/)
+- Päivitetty: 2026-12-22
+- Ensisijainen lähde: [USNO: kuun vaiheet 2026–2027 (UTC, muunnettu Suomen aikaan)](https://aa.usno.navy.mil/data/MoonPhases)
 
-Seuraava täysikuu on maanantaina 26. lokakuuta 2026 kello 6.11 Suomen aikaa. Sen jälkeen täysikuu on tiistaina 24.11.2026 klo 16.53 ja jouluaattona torstaina 24.12.2026 klo 3.28. Kuu näyttää paljaalle silmälle täydeltä noin vuorokauden ennen ja jälkeen tarkan hetken, joten paras katseluilta on täysikuuta edeltävä tai seuraava ilta.
+Seuraava täysikuu on 24.12.2026 klo 03.28 Suomen aikaa. Kuu näyttää täydeltä noin vuorokauden ennen ja jälkeen tarkan hetken.
 
 ## Täysikuu 2026–2027: kaikki päivät
 
-Täysikuun tarkat hetket Suomen aikaa lokakuusta 2026 vuoden 2027 loppuun. Ajat ovat kesäaikaa 28.3.–31.10.2027 ja muulloin normaaliaikaa.
+Täysikuut lokakuusta 2026 vuoden 2027 loppuun, Suomen aikaa:
 
-- **Lokakuu 2026**: ma 26.10.2026 klo 6.11
-- **Marraskuu 2026**: ti 24.11.2026 klo 16.53
-- **Joulukuu 2026**: to 24.12.2026 klo 3.28
-- **Tammikuu 2027**: pe 22.1.2027 klo 14.17
-- **Helmikuu 2027**: su 21.2.2027 klo 1.23
-- **Maaliskuu 2027**: ma 22.3.2027 klo 12.43
-- **Huhtikuu 2027**: ke 21.4.2027 klo 1.27
-- **Toukokuu 2027**: to 20.5.2027 klo 13.58
-- **Kesäkuu 2027**: la 19.6.2027 klo 3.44
-- **Heinäkuu 2027**: su 18.7.2027 klo 18.44
-- **Elokuu 2027**: ti 17.8.2027 klo 10.28
-- **Syyskuu 2027**: to 16.9.2027 klo 2.03
-
-Vuoden 2027 kesä- ja heinäkuun täysikuut osuvat valoisaan aikaan, jolloin kuu näkyy Etelä-Suomessakin matalalla ja kalpeana. Lapissa kesän täysikuu jää yöttömän yön valoon lähes näkymättömiin.
+- 26.10.2026 klo 06.12
+- 24.11.2026 klo 16.53
+- 24.12.2026 klo 03.28
+- 22.1.2027 klo 14.17
+- 21.2.2027 klo 01.23
+- 22.3.2027 klo 12.44
+- 21.4.2027 klo 01.27
+- 20.5.2027 klo 13.59
+- 19.6.2027 klo 03.44
+- 18.7.2027 klo 18.45
+- 17.8.2027 klo 10.29
+- 16.9.2027 klo 02.03
+- 15.10.2027 klo 16.47
+- 14.11.2027 klo 05.26
+- 13.12.2027 klo 18.09
 
 ## Kuukalenteri: kuun vaiheet loka–maaliskuussa
 
-Kuun neljä päävaihetta kuukausittain (uusikuu, ensimmäinen neljännes, täysikuu ja viimeinen neljännes) Suomen aikaa:
-
-- **Lokakuu 2026**: viimeinen neljännes la 3.10. klo 16.25 · uusikuu la 10.10. klo 18.50 · ensimmäinen neljännes su 18.10. klo 19.12 · täysikuu ma 26.10. klo 6.11
-- **Marraskuu 2026**: viimeinen neljännes su 1.11. klo 22.28 · uusikuu ma 9.11. klo 9.02 · ensimmäinen neljännes ti 17.11. klo 13.47 · täysikuu ti 24.11. klo 16.53
-- **Joulukuu 2026**: viimeinen neljännes ti 1.12. klo 8.08 · uusikuu ke 9.12. klo 2.51 · ensimmäinen neljännes to 17.12. klo 7.42 · täysikuu to 24.12. klo 3.28 · viimeinen neljännes ke 30.12. klo 20.59
-- **Tammikuu 2027**: uusikuu to 7.1. klo 22.24 · ensimmäinen neljännes pe 15.1. klo 22.34 · täysikuu pe 22.1. klo 14.17 · viimeinen neljännes pe 29.1. klo 12.55
-- **Helmikuu 2027**: uusikuu la 6.2. klo 17.56 · ensimmäinen neljännes su 14.2. klo 9.58 · täysikuu su 21.2. klo 1.23 · viimeinen neljännes su 28.2. klo 7.16
-- **Maaliskuu 2027**: uusikuu ma 8.3. klo 11.29 · ensimmäinen neljännes ma 15.3. klo 18.25 · täysikuu ma 22.3. klo 12.43 · viimeinen neljännes ti 30.3. klo 3.53
-
-Kasvava kuu näkyy illalla etelän ja lännen suunnalla, vähenevä kuu aamuyöllä ja aamulla. Uudenkuun aikaan kuu ei näy lainkaan, joten silloin taivas on pimein tähtien ja revontulten katseluun.
+- Viimeinen neljännes: 3.10.2026 klo 16.25
+- Uusikuu: 10.10.2026 klo 18.50
+- Ensimmäinen neljännes: 18.10.2026 klo 19.12
+- Täysikuu: 26.10.2026 klo 06.12
+- Viimeinen neljännes: 1.11.2026 klo 22.28
+- Uusikuu: 9.11.2026 klo 09.02
+- Ensimmäinen neljännes: 17.11.2026 klo 13.48
+- Täysikuu: 24.11.2026 klo 16.53
+- Viimeinen neljännes: 1.12.2026 klo 08.08
+- Uusikuu: 9.12.2026 klo 02.52
+- Ensimmäinen neljännes: 17.12.2026 klo 07.42
+- Täysikuu: 24.12.2026 klo 03.28
+- Viimeinen neljännes: 30.12.2026 klo 20.59
+- Uusikuu: 7.1.2027 klo 22.24
+- Ensimmäinen neljännes: 15.1.2027 klo 22.34
+- Täysikuu: 22.1.2027 klo 14.17
+- Viimeinen neljännes: 29.1.2027 klo 12.55
+- Uusikuu: 6.2.2027 klo 17.56
+- Ensimmäinen neljännes: 14.2.2027 klo 09.58
+- Täysikuu: 21.2.2027 klo 01.23
+- Viimeinen neljännes: 28.2.2027 klo 07.16
+- Uusikuu: 8.3.2027 klo 11.29
+- Ensimmäinen neljännes: 15.3.2027 klo 18.25
+- Täysikuu: 22.3.2027 klo 12.44
+- Viimeinen neljännes: 30.3.2027 klo 03.54
 
 ## Jouluaaton täysikuu 24.12.2026
 
@@ -55,7 +71,7 @@ Kirkas täysikuu vaalentaa taivasta ja peittää heikoimmat revontulet, mutta vo
 
 ## Miten ajat on laskettu?
 
-Kuun vaiheiden hetket on laskettu tähtitieteellisellä algoritmilla (Jean Meeus: Astronomical Algorithms), jonka tarkkuus on noin minuutin luokkaa, ja muunnettu Suomen aikaan kesäaikasiirrot huomioiden. Lokakuun 2026 täysikuun hetki täsmää kansainvälisesti julkaistuun aikaan 26.10.2026 kello 4.12 UTC. Virallisen suomalaisen kalenterin kuun vaiheet julkaisee Helsingin yliopiston almanakkatoimisto.
+Ajat perustuvat Yhdysvaltain laivaston observatorion (USNO) julkaistuihin kuun vaiheisiin ja on muunnettu Suomen aikaan.
 
 ## Mitä tästä ei voi päätellä?
 

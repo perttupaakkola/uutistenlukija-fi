@@ -1956,6 +1956,10 @@ def _deployment_fields(receipt, binding, commit):
             'source_commit':receipt['source_commit'],'packet_sha256':receipt['packet_sha256'],
             'draft_sha256':receipt['draft_sha256'],'job_id':receipt['job_id'],**binding}
     from .junavahti_release import receipt_files
+    from .current_facts import manifest_digest
+    facts = manifest_digest(receipt.get('files') or {})
+    if facts:
+        record['current_facts_sha256'] = facts
     train_files = receipt_files(receipt.get('files') or {})
     if train_files:
         record['junavahti_files'] = train_files

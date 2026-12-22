@@ -1,0 +1,159 @@
+{
+  "type": "FeatureCollection",
+  "dataUpdatedTime": "2026-12-15T09:40:41Z",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "situationId": "GUID50474856",
+        "situationType": "TRAFFIC_ANNOUNCEMENT",
+        "trafficAnnouncementType": "PRELIMINARY_ACCIDENT_REPORT",
+        "version": 1,
+        "releaseTime": "2026-12-15T08:52:34.840Z",
+        "versionTime": "2026-12-15T08:52:34.791Z",
+        "announcements": [
+          {
+            "language": "FI",
+            "title": "Tie 55, Mäntsälä. Ensitiedote liikenneonnettomuudesta. ",
+            "location": {
+              "countryCode": 6,
+              "locationTableNumber": 17,
+              "locationTableVersion": "1.11.45",
+              "description": "Tie 55 välillä Porvoo - Mäntsälä, Mäntsälä.\nTarkempi paikka: Välillä Onkimaan tienhaara - Pukkilan tienhaara."
+            },
+            "locationDetails": {
+              "roadAddressLocation": {
+                "primaryPoint": {
+                  "municipality": "Mäntsälä",
+                  "province": "Uusimaa",
+                  "country": "Suomi",
+                  "roadAddress": {
+                    "road": 55,
+                    "roadSection": 3,
+                    "distance": 11046
+                  },
+                  "alertCLocation": {
+                    "locationCode": 2959,
+                    "name": "Onkimaan tienhaara",
+                    "distance": 0
+                  }
+                },
+                "secondaryPoint": {
+                  "municipality": "Mäntsälä",
+                  "province": "Uusimaa",
+                  "country": "Suomi",
+                  "roadAddress": {
+                    "road": 55,
+                    "roadSection": 3,
+                    "distance": 12721
+                  },
+                  "alertCLocation": {
+                    "locationCode": 2961,
+                    "name": "Pukkilan tienhaara",
+                    "distance": 0
+                  }
+                },
+                "direction": "UNKNOWN"
+              }
+            },
+            "locationOpenLr": {
+              "binary": "CxIV6CsTHgs8HfeSBDsLbAED",
+              "secondaryBinary": "CxIR+ysVFwssHQhu+8ULfAMB"
+            },
+            "features": [
+              {
+                "name": "Onnettomuus"
+              }
+            ],
+            "roadWorkPhases": [],
+            "timeAndDuration": {
+              "startTime": "2026-12-15T08:52:00Z",
+              "endTime": "2026-12-15T09:22:34.796Z"
+            },
+            "additionalInformation": "Liikenne- ja kelitiedot verkossa: https://liikennetilanne.fintraffic.fi/",
+            "sender": "Fintraffic Tieliikennekeskus"
+          }
+        ],
+        "dataUpdatedTime": "2026-12-15T08:53:01Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "situationId": "GUID50474856",
+        "situationType": "TRAFFIC_ANNOUNCEMENT",
+        "trafficAnnouncementType": "ENDED",
+        "version": 31,
+        "releaseTime": "2026-12-15T08:52:34.840Z",
+        "versionTime": "2026-12-15T09:40:26.258Z",
+        "announcements": [
+          {
+            "language": "FI",
+            "title": "Tie 55, Mäntsälä. Liikennetiedote onnettomuudesta. Tilanne ohi. ",
+            "location": {
+              "countryCode": 6,
+              "locationTableNumber": 17,
+              "locationTableVersion": "1.11.45",
+              "description": "Tie 55 välillä Porvoo - Mäntsälä, Mäntsälä.\nTarkempi paikka: Välillä Onkimaan tienhaara - Pukkilan tienhaara."
+            },
+            "locationDetails": {
+              "roadAddressLocation": {
+                "primaryPoint": {
+                  "municipality": "Mäntsälä",
+                  "province": "Uusimaa",
+                  "country": "Suomi",
+                  "roadAddress": {
+                    "road": 55,
+                    "roadSection": 3,
+                    "distance": 11046
+                  },
+                  "alertCLocation": {
+                    "locationCode": 2959,
+                    "name": "Onkimaan tienhaara",
+                    "distance": 0
+                  }
+                },
+                "secondaryPoint": {
+                  "municipality": "Mäntsälä",
+                  "province": "Uusimaa",
+                  "country": "Suomi",
+                  "roadAddress": {
+                    "road": 55,
+                    "roadSection": 3,
+                    "distance": 12721
+                  },
+                  "alertCLocation": {
+                    "locationCode": 2961,
+                    "name": "Pukkilan tienhaara",
+                    "distance": 0
+                  }
+                },
+                "direction": "BOTH"
+              }
+            },
+            "locationOpenLr": {
+              "binary": "CxIV6CsTHgs8HfeSBDsLbAED",
+              "secondaryBinary": "CxIR+ysVFwssHQhu+8ULfAMB"
+            },
+            "features": [
+              {
+                "name": "Onnettomuus"
+              }
+            ],
+            "roadWorkPhases": [],
+            "earlyClosing": "CLOSED",
+            "timeAndDuration": {
+              "startTime": "2026-12-15T08:52:00Z",
+              "endTime": "2026-12-15T09:40:26.497109830Z"
+            },
+            "additionalInformation": "Liikenne- ja kelitiedot verkossa: https://liikennetilanne.fintraffic.fi/",
+            "sender": "Fintraffic Tieliikennekeskus"
+          }
+        ],
+        "dataUpdatedTime": "2026-12-15T09:40:41Z"
+      }
+    }
+  ]
+}

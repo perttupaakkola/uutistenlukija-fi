@@ -1,10 +1,10 @@
 # Pääsiäinen 2027: milloin on pääsiäinen? Pitkäperjantai 26.3.–2. pääsiäispäivä 29.3.
 
 - Kanoninen sivu: https://uutistenlukija.fi/oppaat/paasiainen-2027/
-- Päivitetty: 2026-10-16
+- Päivitetty: 2026-12-22
 - Ensisijainen lähde: [Helsingin yliopiston almanakkatoimisto: almanakka ja liputuspäivät](https://almanakka.helsinki.fi/)
 
-Pääsiäinen 2027 on maaliskuussa: pitkäperjantai perjantaina 26.3., pääsiäislauantai 27.3., pääsiäispäivä sunnuntaina 28.3. ja 2. pääsiäispäivä maanantaina 29.3.2027. Pitkäperjantai ja 2. pääsiäispäivä ovat arkipyhiä, joten pääsiäisestä tulee neljän päivän vapaa. Pääsiäinen on viikkojen 12 ja 13 vaihteessa, noin kaksi ja puoli viikkoa aiemmin kuin vuonna 2026.
+Pääsiäinen 2027 on maaliskuussa: pitkäperjantai perjantaina 26.3., pääsiäislauantai 27.3., pääsiäispäivä sunnuntaina 28.3. ja 2. pääsiäispäivä maanantaina 29.3.2027. Pitkäperjantai ja 2. pääsiäispäivä ovat arkipyhiä, joten pääsiäisestä tulee neljän päivän vapaa. Pääsiäinen on viikkojen 12 ja 13 vaihteessa, kalenterissa kahdeksan päivää aiemmin kuin vuonna 2026.
 
 ## Pääsiäisen 2027 päivät viikonpäivineen
 
@@ -49,7 +49,7 @@ Kauppojen aukioloaikoja ei ole Suomessa säännelty laissa vuoden 2016 jälkeen,
 
 ## Mitä tästä ei voi päätellä?
 
-Sivu kertoo Suomen evankelis-luterilaisen ja valtion kalenterin mukaiset päivät. Ortodoksinen pääsiäinen lasketaan eri kalenterista ja on vuonna 2027 myöhemmin. Oman työpaikkasi vapaat riippuvat työehtosopimuksesta.
+Sivu kertoo Suomen evankelis-luterilaisen ja valtion kalenterin mukaiset päivät. Juliaanisen kalenterin mukainen pääsiäinen lasketaan eri kalenterista ja on vuonna 2027 myöhemmin. Oman työpaikkasi vapaat riippuvat työehtosopimuksesta.
 
 ## Jatka lukemista
 

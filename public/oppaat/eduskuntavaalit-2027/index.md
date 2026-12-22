@@ -4,7 +4,7 @@
 - Päivitetty: 2026-10-15
 - Ensisijainen lähde: [Oikeusministeriö, vaalit.fi: vaalit 2024–2035 ja eduskuntavaalit](https://vaalit.fi/vaalit-2024-2035)
 
-Seuraavat eduskuntavaalit pidetään sunnuntaina 18.4.2027. Vaalipäivänä äänestyspaikat ovat auki kello 9–20. Ennakkoon voi äänestää kotimaassa keskiviikosta 7.4. tiistaihin 13.4.2027 ja ulkomailla 7.–10.4.2027. Äänestää saa jokainen Suomen kansalainen, joka täyttää 18 vuotta viimeistään vaalipäivänä, asuinpaikasta riippumatta. Vuonna 2026 ei ole lainkaan säännönmukaisia vaaleja.
+Vuoden 2027 eduskuntavaalien vaalipäivä on sunnuntai 18.4.2027. Vaalipäivänä äänestyspaikat ovat auki kello 9–20. Ennakkoon voi äänestää kotimaassa keskiviikosta 7.4. tiistaihin 13.4.2027 ja ulkomailla 7.–10.4.2027. Äänestää saa jokainen Suomen kansalainen, joka täyttää 18 vuotta viimeistään vaalipäivänä, asuinpaikasta riippumatta. Vuonna 2026 ei ole lainkaan säännönmukaisia vaaleja.
 
 ## Eduskuntavaalien 2027 tärkeät päivät
 
@@ -29,7 +29,7 @@ Eduskuntavaaleissa äänioikeus on jokaisella Suomen kansalaisella, joka täytt�
 
 Vaalipäivänä äänestetään vain omassa äänestyspaikassa, joka lukee äänioikeusilmoituksessa.
 
-## Milloin ovat seuraavat vaalit?
+## Vaalivuodet 2026–2031
 
 - **2026**: ei säännönmukaisia vaaleja
 - **2027**: eduskuntavaalit 18.4.2027

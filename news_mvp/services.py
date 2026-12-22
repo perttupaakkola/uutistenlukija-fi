@@ -35,7 +35,7 @@ WINDOWS = {
         "2026-11-01", "2027-01-11", 10),  # Vallila through 10 January
     "/oppaat/lucian-paiva-2026/": Window(
         "lucia", "Lucian päivän tapahtumat 2026", "Lucia-tilaisuuksien paikat ja päivät kunnittain.",
-        "2026-12-01", "2026-12-23", 20),  # Raasepori, 22 December
+        "2026-12-01", "2026-12-14", 20),
     "/oppaat/joulu-2026/": Window(
         "hours", "Joulu 2026 ja kauppojen aukioloajat", "Kauppakeskusten ja myymälöiden poikkeusajat 24.–26.12.",
         "2026-12-01", "2026-12-27", 30, lead_from="2026-12-23",
@@ -50,7 +50,7 @@ WINDOWS = {
         "2026-12-17", "2027-04-01", 62),
     "/oppaat/joulupaketit-2026/": Window(
         "parcels", "Joulupaketit 2026", "Viimeiset lähetyspäivät kuljetusyhtiöittäin.",
-        "2026-12-01", "2026-12-23", 70),
+        "2026-12-01", "2026-12-19", 70),
     "/oppaat/kauneimmat-joululaulut-2026/": Window(
         "carols", "Kauneimmat Joululaulut 2026", "Tilaisuudet paikkakunnittain.",
         "2026-11-20", "2027-01-07", 80),

@@ -1,10 +1,10 @@
 # Joulupaketit 2026: viimeiset lähetyspäivät – Posti, Matkahuolto, PostNord, DSV ja joulukortit
 
 - Kanoninen sivu: https://uutistenlukija.fi/oppaat/joulupaketit-2026/
-- Päivitetty: 2026-12-08
+- Päivitetty: 2026-12-22
 - Ensisijainen lähde: [Matkahuolto: joulun paketit ja viimeiset lähetyspäivät 2026; Postin, PostNordin ja DSV:n päivät Shipitin koosteesta](https://www.matkahuolto.fi/joulu/paketit)
 
-Postin oman henkilöasiakkaiden aikataulun mukaan kotimaan paketit ehtivät jouluksi, kun ne jättää automaattiin tai postiin viimeistään perjantaina 18.12.2026, ja kirjelaatikkoon mahtuvat pikkupaketit keskiviikkona 16.12. Matkahuollon ja DSV:n kautta viimeinen päivä on maanantai 21.12. ja PostNordilla tiistai 22.12. Joulukortit joulun ikimerkillä (1,80 €) pitää pudottaa kirjelaatikkoon torstaina 10.12. klo 24 mennessä; kotimaan tavallisella ikimerkillä (3,00 €) kortti ehtii, kun se postitetaan keskiviikkona 16.12.
+Postin tavallisten kotimaan joulupakettien lähetysaika päättyi 18.12.2026 ja joulukorttien 16.12.2026. Matkahuollon ja DSV:n viimeinen ilmoitettu lähetyspäivä: 21.12.2026; PostNordin: 22.12.2026. Tavalliset lähetysajat ovat jo pääosin ohi. Tarkista mahdollinen jouluksi ehtivä toimitus kuljetusyhtiöltä.
 
 ## Kotimaan joulupaketit 2026: viimeiset lähetyspäivät
 
@@ -37,9 +37,9 @@ Postin aikataulu henkilöasiakkaille ([Posti: Joulu 2026 – viimeiset postitusp
 - **Kirje tai kortti kotimaan ikimerkillä (3,00 €)**: ke 16.12.2026 kirjelaatikon tyhjennysaikataulun mukaan
 - **Postikortti netistä** (omakuvapostikortti, alk. 5,20 €): ti 15.12.2026
 - **Ulkomaille Priority-luokassa** (3,35 €): Tanska ti 8.12., Eurooppa ke 9.12., muut Pohjoismaat ja Baltia pe 11.12.; muihin maihin päivä oli jo to 26.11.
-- **Ulkomaille Economy-luokassa** (3,00 €): päivät menivät jo 20.11.–4.12., joten käytä nyt Priority-luokkaa.
+- **Ulkomaille Economy-luokassa** (3,00 €): päivät menivät jo 20.11.–4.12., ja myös Priority-luokan viimeiset lähetyspäivät olivat 8.–11.12.
 
-Jos myöhästyt joulun ikimerkin päivästä, kortti ehtii vielä kotimaan tavallisella ikimerkillä ke 16.12. asti.
+Kotimaan tavallisella ikimerkillä lähetettävien joulukorttien viimeinen lähetyspäivä oli ke 16.12.
 
 ## Joulupostin kalenteri
 

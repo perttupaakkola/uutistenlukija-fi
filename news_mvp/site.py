@@ -825,12 +825,13 @@ def article_paragraphs_html(link, packet, draft):
 def source_list_html(sources):
     """Only actual editorial evidence; reuse/mirror terms are rendered separately."""
     rows = []
+    from .road_status import public_url
     for index, source in enumerate(sources, 1):
         publisher = esc(source["publisher"])
         if source["publisher"].endswith((" / STT Info", " / ePressi")):
             publisher = "Lähde: " + publisher
         rows.append(
-            f'<li id="lahde-{index}"><a href="{esc(source["url"])}" rel="noopener noreferrer">'
+            f'<li id="lahde-{index}"><a href="{esc(public_url(source["url"]))}" rel="noopener noreferrer">'
             f'{publisher}: {esc(source["title"])}</a><br>'
             f'<small>Lähteen päiväys: {time_html(source["published_at"])}</small></li>'
         )
@@ -1809,6 +1810,9 @@ def render_site(store, output_dir, state_dir=None, public=False, include_ids=Non
     assets = "mvp-assets" if public else "assets"
     # Re-check stored decisions before writing any page; source-derived HTML is always escaped.
     articles = []
+    from . import road_status
+    road_clock = ClockDateTime.now(timezone.utc)
+    resolved_roads = set()
     from . import source_amendment
     if public:
         source_amendment.check_predecessors(store, jobs)
@@ -1891,6 +1895,12 @@ def render_site(store, output_dir, state_dir=None, public=False, include_ids=Non
         validate_review(review, draft)
         if not review["approved"]:
             raise ValueError("Unapproved record cannot be rendered")
+        traffic_notice = road_status.notice(packet, snapshot, job['created_at'], road_clock)
+        if traffic_notice:
+            resolved_roads.add(job['id'])
+            old_status = packet.get('article_status')
+            if not old_status or timestamp(old_status['at']) < timestamp(traffic_notice['at']):
+                packet = dict(packet, article_status=traffic_notice)
         articles.append((job, packet, draft, review))
     validate_round1_related_text_pins(articles)
     # Keep the manually curated guide references in their existing order.
@@ -1909,7 +1919,7 @@ def render_site(store, output_dir, state_dir=None, public=False, include_ids=Non
     eligible = []
     for row in articles:
         status = row[1].get("article_status")
-        if row[0]["id"] not in duplicate_ids and not (isinstance(status, dict) and status.get("kind") == "withdrawn"):
+        if row[0]["id"] not in duplicate_ids | resolved_roads and not (isinstance(status, dict) and status.get("kind") == "withdrawn"):
             eligible.append(row)
     # Bind this render's directory to the same visible rows used by the desk.
     technology_populated = any(category_page_slug(draft.get("category")) == "teknologia"
@@ -1918,6 +1928,12 @@ def render_site(store, output_dir, state_dir=None, public=False, include_ids=Non
     subjects = {job["id"]: continuations.subject(packet, draft)
                 for job, packet, draft, _review in articles}
     guide_now = ClockDateTime.now(timezone.utc)
+    from . import current_facts
+    facts_content = current_facts.content(snapshot, guide_now)
+    if facts_content is not None:
+        atomic_write(output_dir / current_facts.FILE, facts_content)
+    elif (output_dir / current_facts.FILE).is_file():
+        (output_dir / current_facts.FILE).unlink()
     guides = utility_guides.guides(guide_now)
     events = {guide["path"]: utility_guides.guide_events(guide) for guide in guides}
     for guide in guides:
@@ -2040,7 +2056,7 @@ def render_site(store, output_dir, state_dir=None, public=False, include_ids=Non
             original_packet, canonical = amendment
             check_article(rendered_page, original_packet, draft, canonical=canonical)
         atomic_write(output_dir / article_path(job) / "index.html", rendered_page)
-        if job["id"] not in duplicate_ids and not withdrawn:
+        if job["id"] not in duplicate_ids | resolved_roads and not withdrawn:
             listing_items.append((job, draft, link, date, fixture, image, image_url))
     pages = [listing_items[offset:offset + PAGE_SIZE] for offset in range(0, len(listing_items), PAGE_SIZE)] or [[]]
     page_count = len(pages)
@@ -2118,70 +2134,71 @@ def render_site(store, output_dir, state_dir=None, public=False, include_ids=Non
     if archive:
         guides_body += listing_feed_html(archive, "")
     guides_body += '</div>'
-    guides_body += (
-        '<section class="portal-list-page" aria-labelledby="oppaat-lisaa-title">'
-        '<header class="portal-list-header">'
-        '<p class="portal-list-header__eyebrow">'
-        'Oulu</p>'
-        '<div class="portal-list-header__title">'
-        '<h2 id="oppaat-lisaa-title">Lisää syyslomatekemistä</h2></div>'
-        '<p>Oulu: kaupungin Fiilis-sivulle on koottu lasten ja nuorten toimintaa '
-        'syyslomalle 19.–23.10.2026. Tarkista tapahtumien ikärajat, hinnat ja '
-        'ilmoittautuminen kaupungin sivulta.</p>'
-        '<p class="empty-recovery"><a href="https://www.ouka.fi/fiilis" rel="noopener noreferrer">'
-        'Oulun kaupungin syyslomatoiminta</a></p>'
-        '<p class="portal-list-header__eyebrow">'
-        'Turku</p>'
-        '<p>Turku: kaupungin ohjelmakoosteessa on tekemistä lasten ja nuorten syyslomalle '
-        '12.–18.10.2026. Tarkista maksut, ikärajat ja ennakkovaraukset tapahtuman tiedoista.</p>'
-        '<p class="empty-recovery"><a href="https://www.turku.fi/ajankohtaista/'
-        'turussa-tapahtuu-syyslomalla-joka-paiva" rel="noopener noreferrer">'
-        'Turun kaupungin syyslomaohjelma</a></p>'
-        '<p class="portal-list-header__eyebrow">'
-        'Jyväskylä</p>'
-        '<p>Jyväskylän Lomalokki kokoaa syyslomatekemistä lapsille, nuorille ja perheille. '
-        'Tarkista järjestäjän ohjelmasta ikärajat, hinnat ja ilmoittautuminen.</p>'
-        '<p class="empty-recovery"><a href="https://www.jyvaskyla.fi/harrastukset/lomalokki" '
-        'rel="noopener noreferrer">Jyväskylän kaupungin Lomalokki</a></p>'
-        '<p class="portal-list-header__eyebrow">'
-        'Kuopio</p>'
-        '<p>Kuopion kaupungin tapahtumakalenterista löytyy syyslomatekemistä lapsille ja nuorille. '
-        'Tarkista tapahtuman ikärajat, hinnat ja ilmoittautuminen järjestäjältä.</p>'
-        '<p class="empty-recovery"><a href="https://www.kuopionseina.fi/tapahtumat/'
-        '?event-search-s=Supersyysloma" rel="noopener noreferrer">'
-        'Kuopion kaupungin syyslomakalenteri</a></p>'
-        '<p class="portal-list-header__eyebrow">'
-        'Espoo</p>'
-        '<p>Espoon kaupungin sivulta löytyy lomatekemistä lapsille ja nuorille. '
-        'Tarkista ohjelmasta ikärajat, maksut ja ilmoittautumisen määräajat.</p>'
-        '<p class="empty-recovery"><a href="https://www.espoo.fi/fi/lomatekemista" '
-        'rel="noopener noreferrer">Espoon kaupungin lomaohjelma</a></p>'
-        '<p class="portal-list-header__eyebrow">'
-        'Tampere</p>'
-        '<p>Tampereen kaupungin sivulle on koottu syyslomatekemistä lapsille, nuorille ja perheille. '
-        'Tarkista järjestäjiltä ikärajat, hinnat ja ilmoittautuminen.</p>'
-        '<p class="empty-recovery"><a href="https://www.tampere.fi/ajankohtaista/'
-        'syyslomalla-tapahtuu-2026" rel="noopener noreferrer">'
-        'Tampereen kaupungin syyslomaohjelma</a></p>'
-        '</header></section>'
-    )
-    guides_body += (
-        '<section class="portal-list-page" aria-labelledby="oppaat-junamatka-title">'
-        '<header class="portal-list-header">'
-        '<p class="portal-list-header__eyebrow">'
-        'Junaliikenne</p>'
-        '<div class="portal-list-header__title">'
-        '<h2 id="oppaat-junamatka-title">'
-        'Junamatka syyslomalla: tarkista korvaava bussi ja lähtöpaikka</h2></div>'
-        '<p>Syyslomalla junalla pohjoiseen? VR korvaa osan Oulu–Rovaniemi–Kemijärvi-reitin '
-        'junista busseilla 13.–15. lokakuuta ja 20.–21. lokakuuta 2026. Oulussa korvaava '
-        'bussi lähtee linja-autoaseman tilausajolaiturista, noin 400 metrin päästä '
-        'rautatieasemalta. Tarkista oman matkan aikataulu lipusta ja VR:n ajantasaiselta '
-        'ratatyösivulta.</p>'
-        '<p class="empty-recovery"><a href="https://www.vr.fi/radalla/suunnitellut-ratatyot" '
-        'rel="noopener noreferrer">VR:n ratatyöt ja korvaavien bussien lähtöpaikat</a></p>'
-        '</header></section>'
-    )
+    if guide_now < holiday_reference.EXPIRES:
+        guides_body += (
+            '<section class="portal-list-page" aria-labelledby="oppaat-lisaa-title">'
+            '<header class="portal-list-header">'
+            '<p class="portal-list-header__eyebrow">'
+            'Oulu</p>'
+            '<div class="portal-list-header__title">'
+            '<h2 id="oppaat-lisaa-title">Lisää syyslomatekemistä</h2></div>'
+            '<p>Oulu: kaupungin Fiilis-sivulle on koottu lasten ja nuorten toimintaa '
+            'syyslomalle 19.–23.10.2026. Tarkista tapahtumien ikärajat, hinnat ja '
+            'ilmoittautuminen kaupungin sivulta.</p>'
+            '<p class="empty-recovery"><a href="https://www.ouka.fi/fiilis" rel="noopener noreferrer">'
+            'Oulun kaupungin syyslomatoiminta</a></p>'
+            '<p class="portal-list-header__eyebrow">'
+            'Turku</p>'
+            '<p>Turku: kaupungin ohjelmakoosteessa on tekemistä lasten ja nuorten syyslomalle '
+            '12.–18.10.2026. Tarkista maksut, ikärajat ja ennakkovaraukset tapahtuman tiedoista.</p>'
+            '<p class="empty-recovery"><a href="https://www.turku.fi/ajankohtaista/'
+            'turussa-tapahtuu-syyslomalla-joka-paiva" rel="noopener noreferrer">'
+            'Turun kaupungin syyslomaohjelma</a></p>'
+            '<p class="portal-list-header__eyebrow">'
+            'Jyväskylä</p>'
+            '<p>Jyväskylän Lomalokki kokoaa syyslomatekemistä lapsille, nuorille ja perheille. '
+            'Tarkista järjestäjän ohjelmasta ikärajat, hinnat ja ilmoittautuminen.</p>'
+            '<p class="empty-recovery"><a href="https://www.jyvaskyla.fi/harrastukset/lomalokki" '
+            'rel="noopener noreferrer">Jyväskylän kaupungin Lomalokki</a></p>'
+            '<p class="portal-list-header__eyebrow">'
+            'Kuopio</p>'
+            '<p>Kuopion kaupungin tapahtumakalenterista löytyy syyslomatekemistä lapsille ja nuorille. '
+            'Tarkista tapahtuman ikärajat, hinnat ja ilmoittautuminen järjestäjältä.</p>'
+            '<p class="empty-recovery"><a href="https://www.kuopionseina.fi/tapahtumat/'
+            '?event-search-s=Supersyysloma" rel="noopener noreferrer">'
+            'Kuopion kaupungin syyslomakalenteri</a></p>'
+            '<p class="portal-list-header__eyebrow">'
+            'Espoo</p>'
+            '<p>Espoon kaupungin sivulta löytyy lomatekemistä lapsille ja nuorille. '
+            'Tarkista ohjelmasta ikärajat, maksut ja ilmoittautumisen määräajat.</p>'
+            '<p class="empty-recovery"><a href="https://www.espoo.fi/fi/lomatekemista" '
+            'rel="noopener noreferrer">Espoon kaupungin lomaohjelma</a></p>'
+            '<p class="portal-list-header__eyebrow">'
+            'Tampere</p>'
+            '<p>Tampereen kaupungin sivulle on koottu syyslomatekemistä lapsille, nuorille ja perheille. '
+            'Tarkista järjestäjiltä ikärajat, hinnat ja ilmoittautuminen.</p>'
+            '<p class="empty-recovery"><a href="https://www.tampere.fi/ajankohtaista/'
+            'syyslomalla-tapahtuu-2026" rel="noopener noreferrer">'
+            'Tampereen kaupungin syyslomaohjelma</a></p>'
+            '</header></section>'
+        )
+        guides_body += (
+            '<section class="portal-list-page" aria-labelledby="oppaat-junamatka-title">'
+            '<header class="portal-list-header">'
+            '<p class="portal-list-header__eyebrow">'
+            'Junaliikenne</p>'
+            '<div class="portal-list-header__title">'
+            '<h2 id="oppaat-junamatka-title">'
+            'Junamatka syyslomalla: tarkista korvaava bussi ja lähtöpaikka</h2></div>'
+            '<p>Syyslomalla junalla pohjoiseen? VR korvaa osan Oulu–Rovaniemi–Kemijärvi-reitin '
+            'junista busseilla 13.–15. lokakuuta ja 20.–21. lokakuuta 2026. Oulussa korvaava '
+            'bussi lähtee linja-autoaseman tilausajolaiturista, noin 400 metrin päästä '
+            'rautatieasemalta. Tarkista oman matkan aikataulu lipusta ja VR:n ajantasaiselta '
+            'ratatyösivulta.</p>'
+            '<p class="empty-recovery"><a href="https://www.vr.fi/radalla/suunnitellut-ratatyot" '
+            'rel="noopener noreferrer">VR:n ratatyöt ja korvaavien bussien lähtöpaikat</a></p>'
+            '</header></section>'
+        )
     guides_body += '<section class="portal-list-page" aria-labelledby="oppaat-talvirenkaat-title"><header class="portal-list-header"><p class="portal-list-header__eyebrow">Liikenneturvallisuus</p><div class="portal-list-header__title"><h2 id="oppaat-talvirenkaat-title">Talvirenkaat: keli ratkaisee marraskuusta alkaen</h2></div><p>Henkilöautossa, jonka kokonaismassa on enintään 3,5 tonnia, sekä pakettiautossa on käytettävä talvirenkaita 1. marraskuuta–31. maaliskuuta, jos sää tai keli sitä edellyttää. Näissä ajoneuvoissa talvirenkaiden kulutuspinnan pääurien lakisääteinen vähimmäissyvyys on 3 millimetriä. Traficom suosittelee vaikeissa lumi- tai loskaoloissa vähintään 5 millimetrin kulutuspintaa. Henkilö- ja pakettiauton nastattomissa talvirenkaissa on oltava lumipitomerkintä; vaatimus on ollut voimassa 1. joulukuuta 2024 alkaen.</p><p class="empty-recovery"><a href="https://traficom.fi/fi/autoilijat/vinkkeja-liikenteeseen/auton-kesa-ja-talvirenkaat" rel="noopener noreferrer">Traficomin ohje auton renkaista</a></p></header></section>'
     guides_body += (
         '<section class="portal-list-page" aria-labelledby="oppaat-heijastin-title">'

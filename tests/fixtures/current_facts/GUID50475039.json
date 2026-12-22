@@ -1,0 +1,163 @@
+{
+  "type": "FeatureCollection",
+  "dataUpdatedTime": "2026-12-19T12:46:31Z",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "situationId": "GUID50475039",
+        "situationType": "TRAFFIC_ANNOUNCEMENT",
+        "trafficAnnouncementType": "PRELIMINARY_ACCIDENT_REPORT",
+        "version": 1,
+        "releaseTime": "2026-12-19T10:45:32.464Z",
+        "versionTime": "2026-12-19T10:45:32.406Z",
+        "announcements": [
+          {
+            "language": "FI",
+            "title": "Tie 4, eli Kemintie, Rovaniemi. Ensitiedote liikenneonnettomuudesta. ",
+            "location": {
+              "countryCode": 6,
+              "locationTableNumber": 17,
+              "locationTableVersion": "1.11.45",
+              "description": "Tie 4, eli Kemintie, Rovaniemi.\nTarkempi paikka: Välillä Hirvas - Valajaskoski."
+            },
+            "locationDetails": {
+              "roadAddressLocation": {
+                "primaryPoint": {
+                  "municipality": "Rovaniemi",
+                  "province": "Lappi",
+                  "country": "Suomi",
+                  "roadAddress": {
+                    "road": 4,
+                    "roadSection": 446,
+                    "distance": 6917
+                  },
+                  "roadName": "Kemintie",
+                  "alertCLocation": {
+                    "locationCode": 1257,
+                    "name": "Hirvas",
+                    "distance": 0
+                  }
+                },
+                "secondaryPoint": {
+                  "municipality": "Rovaniemi",
+                  "province": "Lappi",
+                  "country": "Suomi",
+                  "roadAddress": {
+                    "road": 4,
+                    "roadSection": 448,
+                    "distance": 1
+                  },
+                  "roadName": "Kemintie",
+                  "alertCLocation": {
+                    "locationCode": 37735,
+                    "name": "Valajaskoski",
+                    "distance": 0
+                  }
+                },
+                "direction": "UNKNOWN"
+              }
+            },
+            "locationOpenLr": {
+              "binary": "CxISyy87LwMCcDC7CBQCdQAJ",
+              "secondaryBinary": "CxIpgC8+8wIWcM9F9+wDYgkA"
+            },
+            "features": [
+              {
+                "name": "Onnettomuus"
+              }
+            ],
+            "roadWorkPhases": [],
+            "timeAndDuration": {
+              "startTime": "2026-12-19T10:45:00Z",
+              "endTime": "2026-12-19T11:15:32.411Z"
+            },
+            "additionalInformation": "Liikenne- ja kelitiedot verkossa: https://liikennetilanne.fintraffic.fi/",
+            "sender": "Fintraffic Tieliikennekeskus"
+          }
+        ],
+        "dataUpdatedTime": "2026-12-19T10:46:11Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "situationId": "GUID50475039",
+        "situationType": "TRAFFIC_ANNOUNCEMENT",
+        "trafficAnnouncementType": "ENDED",
+        "version": 25,
+        "releaseTime": "2026-12-19T10:45:32.464Z",
+        "versionTime": "2026-12-19T12:46:01.500Z",
+        "announcements": [
+          {
+            "language": "FI",
+            "title": "Tie 4, eli Kemintie, Rovaniemi. Liikennetiedote onnettomuudesta. Tilanne ohi. ",
+            "location": {
+              "countryCode": 6,
+              "locationTableNumber": 17,
+              "locationTableVersion": "1.11.45",
+              "description": "Tie 4, eli Kemintie, Rovaniemi.\nTarkempi paikka: Välillä Valajaskoski - Muurola."
+            },
+            "locationDetails": {
+              "roadAddressLocation": {
+                "primaryPoint": {
+                  "municipality": "Rovaniemi",
+                  "province": "Lappi",
+                  "country": "Suomi",
+                  "roadAddress": {
+                    "road": 4,
+                    "roadSection": 448,
+                    "distance": 1
+                  },
+                  "roadName": "Kemintie",
+                  "alertCLocation": {
+                    "locationCode": 37735,
+                    "name": "Valajaskoski",
+                    "distance": 0
+                  }
+                },
+                "secondaryPoint": {
+                  "municipality": "Rovaniemi",
+                  "province": "Lappi",
+                  "country": "Suomi",
+                  "roadAddress": {
+                    "road": 4,
+                    "roadSection": 446,
+                    "distance": 0
+                  },
+                  "roadName": "Kemintie",
+                  "alertCLocation": {
+                    "locationCode": 37734,
+                    "name": "Muurola",
+                    "distance": 0
+                  }
+                },
+                "direction": "UNKNOWN"
+              }
+            },
+            "locationOpenLr": {
+              "binary": "CxIpgC8+8wIW5rxj4hIDQwQ=",
+              "secondaryBinary": "CxIJ/i8xAQMD5kOdHe4CNQQ="
+            },
+            "features": [
+              {
+                "name": "Liikenne on palautumassa normaaliksi"
+              }
+            ],
+            "roadWorkPhases": [],
+            "earlyClosing": "CLOSED",
+            "timeAndDuration": {
+              "startTime": "2026-12-19T10:45:00Z",
+              "endTime": "2026-12-19T13:15:36.997Z"
+            },
+            "additionalInformation": "Liikenne- ja kelitiedot verkossa: https://liikennetilanne.fintraffic.fi/",
+            "sender": "Fintraffic Tieliikennekeskus"
+          }
+        ],
+        "dataUpdatedTime": "2026-12-19T12:46:31Z"
+      }
+    }
+  ]
+}

@@ -4,17 +4,13 @@
 - Päivitetty: 2026-11-02
 - Ensisijainen lähde: [Sisäministeriö: liputuspäivät (isänpäivä su 8.11.2026)](https://intermin.fi/suomen-lippu/liputuspaivat)
 
-Isänpäivä on sunnuntaina 8.11.2026. Tällä sivulla on yli 30 valmista isänpäivätervehdystä: lyhyet viestit WhatsAppiin, korttitekstit, pienen lapsen lauseet, tervehdykset papalle ja bonusisälle, hauskat toivotukset ja muistotervehdys isälle, joka ei ole enää täällä. Jokaisen voi lähettää yhdellä napautuksella WhatsAppissa ja muokata ennen lähettämistä.
+Tapahtuma oli 8.11.2026.
 
-## Isänpäivä 2026 on ohi: seuraavat tapahtumat marras–joulukuussa
+Isänpäivä oli sunnuntaina 8.11.2026. Tällä sivulla on yli 30 valmista isänpäivätervehdystä: lyhyet viestit WhatsAppiin, korttitekstit, pienen lapsen lauseet, tervehdykset papalle ja bonusisälle, hauskat toivotukset ja muistotervehdys isälle, joka ei ole enää täällä. Jokaisen voi lähettää yhdellä napautuksella WhatsAppissa ja muokata ennen lähettämistä.
 
-Isänpäivää vietettiin su 8.11.2026, ja tämän sivun tapahtumat ja lounaat ovat päättyneet. Listat jäävät tähän tiedoksi. Seuraavaksi kaupungeissa:
+## Isänpäivä 2026 on ohi
 
-- **Joulunavaukset alkaen la 14.11.**: Kuopio ja Tapiola la 14.11., Lohja pe 20.11., Helsinki, Tampere, Vaasa, Pori, Kouvola, Kajaani ja Joensuu 21.–22.11., Tuomaan Markkinat Senaatintorilla 27.11.–22.12.: [joulumarkkinat ja joulutorit 2026 kaupungeittain](https://uutistenlukija.fi/oppaat/joulumarkkinat-2026/).
-- **Kauneimmat Joululaulut 1. adventista su 29.11. alkaen**: tilaisuudet päivineen ja kellonaikoineen yli 20 kaupungissa: [Kauneimmat Joululaulut 2026](https://uutistenlukija.fi/oppaat/kauneimmat-joululaulut-2026/).
-- **Itsenäisyyspäivä su 6.12.**: soihtukulkueet ja kaupunkien juhlat: [itsenäisyyspäivä 2026](https://uutistenlukija.fi/oppaat/itsenaisyyspaiva-2026/).
-- **Lucian päivä su 13.12.**: Lucia-kulkue ja kruunajaiset: [Lucian päivä 2026](https://uutistenlukija.fi/oppaat/lucian-paiva-2026/).
-- **Joulupaketit**: viimeiset lähetyspäivät: [joulupaketit 2026](https://uutistenlukija.fi/oppaat/joulupaketit-2026/).
+Isänpäivän tapahtumat ja lounaat olivat 8.11.2026. Listat jäävät tähän arkistotiedoksi.
 
 ## Miten tervehdystä käytetään?
 
@@ -109,6 +105,5 @@ Tervehdykset ovat Uutistenlukijan itse kirjoittamia esimerkkejä, eivät lainauk
 
 ## Jatka lukemista
 
-- [Joulupaketit 2026](https://uutistenlukija.fi/oppaat/joulupaketit-2026/)
 - [Kotimaan uutiset](https://uutistenlukija.fi/categories/kotimaa/)
 - [Kaikki oppaat](https://uutistenlukija.fi/oppaat/)

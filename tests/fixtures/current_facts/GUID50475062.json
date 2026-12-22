@@ -1,0 +1,159 @@
+{
+  "type": "FeatureCollection",
+  "dataUpdatedTime": "2026-12-20T19:30:01Z",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "situationId": "GUID50475062",
+        "situationType": "TRAFFIC_ANNOUNCEMENT",
+        "trafficAnnouncementType": "PRELIMINARY_ACCIDENT_REPORT",
+        "version": 1,
+        "releaseTime": "2026-12-20T16:53:57.714Z",
+        "versionTime": "2026-12-20T16:53:57.615Z",
+        "announcements": [
+          {
+            "language": "FI",
+            "title": "Tie 72, Pieksämäki. Ensitiedote liikenneonnettomuudesta. ",
+            "location": {
+              "countryCode": 6,
+              "locationTableNumber": 17,
+              "locationTableVersion": "1.11.45",
+              "description": "Tie 72 välillä Mikkeli - Pieksämäki, Pieksämäki.\nTarkempi paikka: Välillä Virtasalmentie - Rikonlahti, Vehmaskyläntie."
+            },
+            "locationDetails": {
+              "roadAddressLocation": {
+                "primaryPoint": {
+                  "municipality": "Pieksämäki",
+                  "province": "Etelä-Savo",
+                  "country": "Suomi",
+                  "roadAddress": {
+                    "road": 72,
+                    "roadSection": 16,
+                    "distance": 0
+                  },
+                  "alertCLocation": {
+                    "locationCode": 5837,
+                    "name": "Virtasalmentie",
+                    "distance": 0
+                  }
+                },
+                "secondaryPoint": {
+                  "municipality": "Pieksämäki",
+                  "province": "Etelä-Savo",
+                  "country": "Suomi",
+                  "roadAddress": {
+                    "road": 72,
+                    "roadSection": 17,
+                    "distance": 1
+                  },
+                  "alertCLocation": {
+                    "locationCode": 5838,
+                    "name": "Rikonlahti, Vehmaskyläntie",
+                    "distance": 0
+                  }
+                },
+                "direction": "UNKNOWN"
+              }
+            },
+            "locationOpenLr": {
+              "binary": "CxNo4iw4nws+eebRFegLLBE=",
+              "secondaryBinary": "CxNdJSxC1AsseRkv6hgLXhE="
+            },
+            "features": [
+              {
+                "name": "Onnettomuus"
+              }
+            ],
+            "roadWorkPhases": [],
+            "timeAndDuration": {
+              "startTime": "2026-12-20T16:53:00Z",
+              "endTime": "2026-12-20T17:23:57.650Z"
+            },
+            "additionalInformation": "Liikenne- ja kelitiedot verkossa: https://liikennetilanne.fintraffic.fi/",
+            "sender": "Fintraffic Tieliikennekeskus"
+          }
+        ],
+        "dataUpdatedTime": "2026-12-20T16:54:31Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "situationId": "GUID50475062",
+        "situationType": "TRAFFIC_ANNOUNCEMENT",
+        "trafficAnnouncementType": "ENDED",
+        "version": 18,
+        "releaseTime": "2026-12-20T16:53:57.714Z",
+        "versionTime": "2026-12-20T19:29:31.420Z",
+        "announcements": [
+          {
+            "language": "FI",
+            "title": "Tie 72, Pieksämäki. Liikennetiedote onnettomuudesta. Tilanne ohi. ",
+            "location": {
+              "countryCode": 6,
+              "locationTableNumber": 17,
+              "locationTableVersion": "1.11.45",
+              "description": "Tie 72 välillä Mikkeli - Pieksämäki, Pieksämäki.\nTarkempi paikka: Välillä Virtasalmentie - Rikonlahti, Vehmaskyläntie."
+            },
+            "locationDetails": {
+              "roadAddressLocation": {
+                "primaryPoint": {
+                  "municipality": "Pieksämäki",
+                  "province": "Etelä-Savo",
+                  "country": "Suomi",
+                  "roadAddress": {
+                    "road": 72,
+                    "roadSection": 16,
+                    "distance": 0
+                  },
+                  "alertCLocation": {
+                    "locationCode": 5837,
+                    "name": "Virtasalmentie",
+                    "distance": 0
+                  }
+                },
+                "secondaryPoint": {
+                  "municipality": "Pieksämäki",
+                  "province": "Etelä-Savo",
+                  "country": "Suomi",
+                  "roadAddress": {
+                    "road": 72,
+                    "roadSection": 17,
+                    "distance": 1
+                  },
+                  "alertCLocation": {
+                    "locationCode": 5838,
+                    "name": "Rikonlahti, Vehmaskyläntie",
+                    "distance": 0
+                  }
+                },
+                "direction": "UNKNOWN"
+              }
+            },
+            "locationOpenLr": {
+              "binary": "CxNo4iw4nws+eebRFegLLBE=",
+              "secondaryBinary": "CxNdJSxC1AsseRkv6hgLXhE="
+            },
+            "features": [
+              {
+                "name": "Onnettomuus"
+              }
+            ],
+            "roadWorkPhases": [],
+            "earlyClosing": "CLOSED",
+            "timeAndDuration": {
+              "startTime": "2026-12-20T16:53:00Z",
+              "endTime": "2026-12-20T19:29:34.687135718Z"
+            },
+            "additionalInformation": "Liikenne- ja kelitiedot verkossa: https://liikennetilanne.fintraffic.fi/",
+            "sender": "Fintraffic Tieliikennekeskus"
+          }
+        ],
+        "dataUpdatedTime": "2026-12-20T19:30:01Z"
+      }
+    }
+  ]
+}

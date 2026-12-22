@@ -534,7 +534,6 @@ Tiedot on koottu seurakuntien omilta sivuilta, VUUM-tapahtumakalenterista ja Suo
 
 ## Jatka lukemista
 
-- [Lucian päivän tapahtumat 2026](https://uutistenlukija.fi/oppaat/lucian-paiva-2026/)
 - [Joulumarkkinat 2026](https://uutistenlukija.fi/oppaat/joulumarkkinat-2026/)
 - [Joulu 2026 ja kauppojen aukioloajat](https://uutistenlukija.fi/oppaat/joulu-2026/)
 - [Kotimaan uutiset](https://uutistenlukija.fi/categories/kotimaa/)

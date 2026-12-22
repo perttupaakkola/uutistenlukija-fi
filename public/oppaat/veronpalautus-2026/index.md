@@ -4,7 +4,9 @@
 - Päivitetty: 2026-10-15
 - Ensisijainen lähde: [Verohallinto: veronpalautuksen määrä ja maksupäivät](https://www.vero.fi/henkiloasiakkaat/maksaminen/veronpalautukset/veronpalautuksen-maara-ja-maksupaivat/)
 
-Loppuvuoden 2026 veronpalautukset maksetaan tiistaina 3.11.2026, jos verotuksesi päättyy syyskuussa, ja torstaina 3.12.2026, jos verotuksesi päättyy lokakuussa. Aiemmat maksupäivät olivat 3.7., 3.8., 3.9. ja 5.10.2026. Oma maksupäiväsi ja palautuksen määrä näkyvät verotuspäätöksessä ja OmaVeron etusivulla. Vuoden 2025 verotus päättyy kaikilla viimeistään lokakuun lopussa.
+Vuoden viimeinen veronpalautuspäivä oli 3.12.2026.
+
+Loppuvuoden 2026 veronpalautukset maksettiin tiistaina 3.11.2026, jos verotuksesi päättyi syyskuussa, ja torstaina 3.12.2026, jos verotuksesi päättyi lokakuussa. Aiemmat maksupäivät olivat 3.7., 3.8., 3.9. ja 5.10.2026. Oma maksupäiväsi ja palautuksen määrä näkyvät verotuspäätöksessä ja OmaVeron etusivulla. Vuoden 2025 verotus päättyi kaikilla viimeistään lokakuun lopussa.
 
 ## Kaikki veronpalautusten maksupäivät 2026
 

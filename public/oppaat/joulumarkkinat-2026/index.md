@@ -656,7 +656,6 @@ Päivät on koottu järjestäjien ja kaupunkien julkaisemista tiedoista lokakuus
 
 - [Kuopion Joulutori ja Puijon Joulupolku avautuvat 11.12.](https://uutistenlukija.fi/uutiset/kuopion-joulutori-puijon-joulupolku-avautuvat-11-12-cd7a5820037c/)
 - [Kauneimmat Joululaulut 2026](https://uutistenlukija.fi/oppaat/kauneimmat-joululaulut-2026/)
-- [Lucian päivän tapahtumat 2026](https://uutistenlukija.fi/oppaat/lucian-paiva-2026/)
 - [Joulu 2026 ja kauppojen aukioloajat](https://uutistenlukija.fi/oppaat/joulu-2026/)
 - [Kotimaan uutiset](https://uutistenlukija.fi/categories/kotimaa/)
 - [Kaikki oppaat](https://uutistenlukija.fi/oppaat/)

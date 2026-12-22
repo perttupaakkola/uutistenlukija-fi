@@ -4,7 +4,9 @@
 - Päivitetty: 2026-10-19
 - Ensisijainen lähde: [Finlex: kesäaika-asetus 753/2001, 1 ja 3 §](https://www.finlex.fi/fi/lainsaadanto/2001/753)
 
-Suomessa kelloja siirrettiin sunnuntaina 25. lokakuuta 2026 aamulla kello 04.00 takaisin kello 03.00. Tämä sivu käsittelee vuoden 2026 syksyn siirtoa, ei seuraavaa kellonsiirtoa.
+Kelloja siirrettiin 25.10.2026.
+
+Suomessa kelloja siirrettiin sunnuntaina 25. lokakuuta 2026 aamulla kello 04.00 takaisin kello 03.00. Tämä sivu käsittelee vuoden 2026 syksyn siirtoa ja kertoo myös kevään 2027 siirrosta.
 
 ## Milloin siirrytään talviaikaan 2026? Koska kelloja käännetään?
 
@@ -65,7 +67,7 @@ Ei vielä. Euroopan komissio ehdotti vuonna 2018 kellojen kahdesti vuodessa tapa
 
 Lähde: [EU:n neuvosto: kellojen siirto EU:ssa](https://www.consilium.europa.eu/fi/policies/seasonal-time-changes/).
 
-## Seuraava kellonsiirto: kevät 2027
+## Kevään 2027 kellonsiirto
 
 Asetuksen mukaan kesäaika alkaa maaliskuun viimeisenä sunnuntaina kello kolme, jolloin kelloa siirretään tunti eteenpäin. Vuonna 2027 se on **sunnuntai 28. maaliskuuta kello 03 → 04**. Päivä on laskettu samasta säännöstä vuoden 2027 kalenterista.
 

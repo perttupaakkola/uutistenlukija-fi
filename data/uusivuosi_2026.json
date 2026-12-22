@@ -42,7 +42,10 @@
         "url": "https://www.lahti.fi/uutiset/lahden-kaupunki-toivottaa-hyvaa-joulua-ja-uutta-vuotta-2027/",
         "credit": "Lahden kaupunki 21.12.2026"
       },
-      "revised_at": "2026-12-22T12:58:32+02:00"
+      "revised_at": "2026-12-22T12:58:32+02:00",
+      "towns": [
+        "Lahti"
+      ]
     },
     {
       "heading": "Jyväskylä: ei kaupungin ilotulitusta 2026",
@@ -56,7 +59,18 @@
     {
       "heading": "Kaupungit, jotka eivät ole ilmoittaneet ilotulituksesta",
       "text": "Vantaan, Porvoon, Hyvinkään, Riihimäen, Salon, Kotkan, Haminan, Tuusulan ja Nokian omilta sivuilta ei löytynyt 22.12.2026 tietoa kaupungin tai kunnan järjestämästä uudenvuoden ilotulituksesta. Asukasyhdistykset ja yritykset voivat silti järjestää omiaan. Vantaalta ja Tuusulasta lähimpiä listan tapahtumia ovat Helsingin Kansalaistori, Keravan Aurinkomäki klo 18 ja Järvenpään Haarajoki klo 17, Porvoosta Askola klo 17 ja 20 sekä Sipoon Nikkilä klo 18 ja Salosta Paimion Jokipuisto klo 18.",
-      "revised_at": "2026-12-22T21:11:00+02:00"
+      "revised_at": "2026-12-22T21:11:00+02:00",
+      "towns": [
+        "Vantaa",
+        "Porvoo",
+        "Hyvinkää",
+        "Riihimäki",
+        "Salo",
+        "Kotka",
+        "Hamina",
+        "Tuusula",
+        "Nokia"
+      ]
     },
     {
       "heading": "Milloin ilotulitteita saa ampua?",
@@ -114,12 +128,12 @@
     },
     {
       "heading": "Kieltoalueet Kuopiossa ja Varkaudessa",
-      "text": "Pohjois-Savon pelastuslaitos on kieltänyt ilotulitteiden yksityisen käytön Kuopion ydinkeskustassa (Puistokadun, Asemakadun, Satamakadun ja Kirkkokadun rajaama alue), Petosen keskustassa, Nilsiän Tahkolla sekä Varkauden Päiviönsaaressa. Päätös on tehty 4.11.2026.",
+      "text": "Pohjois-Savon pelastuslaitoksen julkaisemien rajoitusten mukaan omien ilotulitteiden käyttö on kielletty Kuopion ydinkeskustassa, Petosen keskustassa, Nilsiän Tahkolla ja Varkauden Päiviönsaaressa. Tarkista rajat pelastuslaitoksen kartasta ennen käyttöä.",
       "source": {
-        "url": "https://pelastustoimi.fi/pohjois-savo/lomakkeet-ja-ohjeet/ilotulitus",
-        "credit": "Pohjois-Savon pelastuslaitos: Ilotulitteet"
+        "url": "https://pshyvinvointialue.fi/w/turvallinen-ilotulitus-huomioi-ihmiset-el%C3%A4imet-ja-ymp%C3%A4rist%C3%B6",
+        "credit": "Pohjois-Savon hyvinvointialue: ilotulitteiden käyttörajoitukset"
       },
-      "revised_at": "2026-12-19T08:50:32+02:00"
+      "revised_at": "2026-12-22T22:36:00+02:00"
     },
     {
       "heading": "Kieltoalueet Varsinais-Suomessa",
@@ -3079,7 +3093,7 @@
         }
       ],
       "programme": "Klo ${s1} lasten ilotulitus",
-      "detail": "– kaupungin lasten ilotulitus klo ${s1} Pankalammen rannalla. Pysäköintitilaa on vähän, joten kaupunki suosittelee tulemaan kävellen tai kimppakyydillä. Kaupunki ei järjestä keskiyön ilotulitusta, mutta yritysten näytös ammutaan Kaihun sillalta.",
+      "detail": "– kaupungin lasten ilotulitus klo ${s1} Pankalammen rannalla. Pysäköintitilaa on vähän, joten kaupunki suosittelee tulemaan kävellen tai kimppakyydillä. Kaupunki ei järjestä keskiyön ilotulitusta.",
       "issuer": "Mikkelin kaupunki",
       "sources": [
         {
@@ -3088,12 +3102,12 @@
         }
       ],
       "expires_at": "2027-01-01T00:15+02:00",
-      "checked_at": "2026-12-22T12:58:32+02:00",
-      "revised_at": "2026-12-22T12:58:32+02:00",
+      "checked_at": "2026-12-22T22:36:00+02:00",
+      "revised_at": "2026-12-22T22:36:00+02:00",
       "permission_evidence": {
         "basis": "reviewed-attribution",
-        "reference": "Checked 22.12.2026 against the linked municipal page (date 31.12.2026, time and place).",
-        "review_sha256": "82c4cf97aa2ac88d987e03296ce68644173ba60d0f03002ffb4769223c6d7dda"
+        "reference": "reviews/source-policy/ui-d-facts-20261222.md",
+        "review_sha256": "ccb0ef79ff9296ca8d3384ce7113e133a06d4c93a5f15df9366a1705a78f3fff"
       }
     },
     {
@@ -3732,10 +3746,147 @@
         "reference": "Checked 22.12.2026 against the linked organiser or municipal page (date 31.12.2026, time and place).",
         "review_sha256": "558e34620db020afea21e1f9ca948d5308f9a805464c199b13646ea3b92bf99c"
       }
+    },
+    {
+      "id": "uv26-ylojarvi-liikuntakeskus-checked",
+      "town": "Ylöjärvi",
+      "locative": "Ylöjärvellä",
+      "venue": "Liikuntakeskus ja jäähalli",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Perhetapahtuma",
+          "start": "2026-12-31T16:00+02:00",
+          "end": "2026-12-31T20:00+02:00"
+        },
+        {
+          "label": "Sähköankerias",
+          "start": "2026-12-31T18:45+02:00"
+        },
+        {
+          "label": "Ilotulitus",
+          "start": "2026-12-31T20:00+02:00"
+        }
+      ],
+      "programme": "Klo ${s1}–${e1} perhetapahtuma, ${s3} ilotulitus",
+      "detail": "– kaupungin koko perheen uudenvuoden tapahtuma klo ${s1}–${e1} (Elotie 14): maksuton yleisöluistelu, salibandyn ja sulkapallon kokeilu, klo ${s2} lastenyhtye Sähköankerias; tapahtuma huipentuu ilotulitukseen klo ${s3}. Jäähallin pysäköintialue on suljettu ilotulituksen vuoksi.",
+      "issuer": "Ylöjärven kaupunki",
+      "sources": [
+        {
+          "url": "https://www.ylojarvi.fi/uudenvuodenaattona-liikuntaa-musiikkia-ja-ilotulitus-ylojarvella/",
+          "credit": "Ylöjärven kaupunki"
+        }
+      ],
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "reviews/source-policy/ui-d-facts-20261222.md",
+        "review_sha256": "4df7d6b31e01da51f02b9a7eec09973cdc80a77605d658d439697c6191497d63"
+      },
+      "checked_at": "2026-12-22T22:36:00+02:00",
+      "revised_at": "2026-12-22T22:36:00+02:00",
+      "expires_at": "2027-01-01T00:00+02:00",
+      "supersedes": "uv26-ylojarvi-liikuntakeskus"
+    },
+    {
+      "id": "uv26-mikkeli-kaihu-checked",
+      "town": "Mikkeli",
+      "locative": "Mikkelissä",
+      "venue": "Kaihun silta",
+      "status": "held",
+      "sessions": [
+        {
+          "label": "Ilotulitus",
+          "start": "2027-01-01T00:00+02:00"
+        }
+      ],
+      "programme": "1.1. klo ${s1} ilotulitus (kaupungin päätös)",
+      "detail": "– ammatti-ilotulitus klo ${s1_eve_full} Kaihun uimarannalle johtavalta sillalta, kesto noin 5–10 minuuttia; yleisöalue on Mikkelipuiston suunnalla. Paikallisten yritysten kustantama, kaikille avoin ja ilmainen. Pursialankadun varteen ei saa pysäköidä.",
+      "issuer": "Mikkelin kaupunki",
+      "sources": [
+        {
+          "url": "https://mikkeli.cloudnc.fi/fi-FI/Viranhaltijat/PalvelujohtajaVuokraus_ja_kaumlyttoumlpalvelut/Ilotulitus_31122026_Kaihun_sillalla(86545)",
+          "credit": "Mikkelin kaupunki, päätös 23.11.2026"
+        }
+      ],
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "reviews/source-policy/ui-d-facts-20261222.md",
+        "review_sha256": "d0c7f66b226dd1d2127cb5470f446b49fd1ea3068b2f646be9930cd249a6a90f"
+      },
+      "checked_at": "2026-12-22T22:36:00+02:00",
+      "revised_at": "2026-12-22T22:36:00+02:00",
+      "expires_at": "2027-01-01T00:00+02:00",
+      "supersedes": "uv26-mikkeli-kaihu"
+    },
+    {
+      "id": "uv26-kuopio-rahusenkangas-checked",
+      "town": "Kuopio",
+      "locative": "Kuopiossa",
+      "venue": "Rahusenkangas",
+      "status": "held",
+      "sessions": [
+        {
+          "label": "Ilotulitus",
+          "start": "2026-12-31T21:00+02:00"
+        }
+      ],
+      "programme": "Klo ${s1} ilotulitus (kaupungin päätös)",
+      "detail": "– Rahusenkankaan asukasyhdistyksen ammattilaisilta tilaama ilotulitus klo ${s1}, kesto noin 15 minuuttia; ammutaan Pitkälammen uimaranta- ja vesialueelta, ja jos jää ei ole turvallinen, Saarijärven rannalta.",
+      "issuer": "Kuopion kaupunki",
+      "sources": [
+        {
+          "url": "https://kuopio.oncloudos.com/vhp/2026262123.PDF",
+          "credit": "Kuopion kaupunki, päätös 16.11.2026"
+        }
+      ],
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "reviews/source-policy/ui-d-facts-20261222.md",
+        "review_sha256": "67c616e78bf9654d3c0cabe961e45e12280bc7ce22153a2cdb0530c26fd5abee"
+      },
+      "checked_at": "2026-12-22T22:36:00+02:00",
+      "revised_at": "2026-12-22T22:36:00+02:00",
+      "expires_at": "2027-01-01T00:00+02:00",
+      "supersedes": "uv26-kuopio-rahusenkangas"
+    },
+    {
+      "id": "uv26-maarianhamina-miramarpuisto-checked",
+      "town": "Maarianhamina",
+      "locative": "Maarianhaminassa",
+      "venue": "Miramarpuisto",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Musiikki-ilotulitus",
+          "start": "2027-01-01T00:00+02:00"
+        }
+      ],
+      "programme": "1.1. klo ${s1} musiikki-ilotulitus",
+      "detail": "– kaupungin musiikki-ilotulitus keskiyöllä klo ${s1_eve}, toteuttajana ahvenanmaalainen JoHo Pyro. Paras katselupaikka on Miramarpuiston ylätasanne kaupunginkirjaston vieressä (Strandgatan 29). Liikennejärjestelyistä kaupunki tiedottaa ennen aattoa.",
+      "issuer": "Maarianhaminan kaupunki",
+      "sources": [
+        {
+          "url": "https://www.mariehamn.ax/kalender/nyarsfyrverkeri",
+          "credit": "Maarianhaminan kaupunki"
+        }
+      ],
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "reviews/source-policy/ui-d-facts-20261222.md",
+        "review_sha256": "dbecbcfc90571bfc25faadbdaae2f5bc1460909c375f17f7c1bc3c0564c65d7e"
+      },
+      "checked_at": "2026-12-22T22:36:00+02:00",
+      "revised_at": "2026-12-22T22:36:00+02:00",
+      "expires_at": "2027-01-01T00:00+02:00",
+      "supersedes": "uv26-maarianhamina-miramarpuisto"
     }
   ],
   "answer_revision": {
     "revised_at": "2026-12-22T21:11:00+02:00",
     "text": "Tampereen ilotulitus on Ratinan suvannossa klo ${tampere_ratina_s1} ja Turun kaupungin ilotulitus Samppalinnanmäellä keskiyöllä. Helsingin Kansalaistorilla nähdään pyro- ja lasershow keskiyöllä. Lahden ja Jyväskylän kaupungit eivät järjestä ilotulitusta. Taulukossa ovat muiden paikkakuntien ajat ja paikat. Tarkista mahdolliset muutokset järjestäjän sivulta."
+  },
+  "description_revision": {
+    "revised_at": "2026-12-22T22:36:00+02:00",
+    "text": "Missä ja mihin aikaan uudenvuoden ilotulitus on 31.12.2026? Tampere Ratina klo ${tampere_ratina_s1}, Lappeenranta klo ${lappeenranta_satamatori_s1} ja ${lappeenranta_satamatori_s2_eve}, Kemi klo ${kemi_sisasatama_s1}, Kirkkonummi klo ${kirkkonummi_keskusta_s1}, Kaarina klo ${kaarina_keskusta_s1}, Levi klo ${kittila_levi_s1_eve}, Tornio kahdesti. Kaupunkien ja järjestäjien ilmoitukset sekä lupapäätökset."
   }
 }

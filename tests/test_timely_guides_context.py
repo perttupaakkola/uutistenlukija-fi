@@ -28,8 +28,8 @@ class TimelyGuidesContext(unittest.TestCase):
 
     def test_expired_place_or_year_never_promoted(self):
         title = "Raaseporin Lucia vierailee museossa"
-        self.assertIn("lucian-paiva", self.render(title, "2026-12-22T21:59+00:00"))
-        self.assertEqual(self.render(title, "2026-12-22T22:00+00:00"), "")
+        self.assertIn("lucian-paiva", self.render(title, "2026-12-13T21:59+00:00"))
+        self.assertEqual(self.render(title, "2026-12-13T22:00+00:00"), "")
         self.assertEqual(self.render("Vihdin uudenvuoden ilotulitukset 2025"), "")
         self.assertEqual(self.render("Helsingin Lucia-kulkue päättyi", "2026-12-22T12:00+02:00"), "")
 

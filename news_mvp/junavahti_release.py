@@ -38,11 +38,13 @@ def snapshot_digest(state, expected=None):
                            for name, text in junavahti.exports(result, history).items()})
 
 
-def refresh_id(source_commit, anchor_job_id, product):
+def refresh_id(source_commit, anchor_job_id, product, current_facts=None):
     identity = {'release_kind': 'site_refresh', 'source_commit': source_commit,
                 'anchor_job_id': anchor_job_id}
     if product:
         identity['junavahti_sha256'] = product
+    if current_facts:
+        identity['current_facts_sha256'] = current_facts
     return digest(identity)
 
 
@@ -78,8 +80,10 @@ def verify_live(live, read, refresh=None, *, confirmed=None):
     live.pop('live_junavahti_sha256', None)
     files = receipt_files(live.get('junavahti_files', {}))
     product = product_digest(files)
+    from . import current_facts
+    current_facts.verify_live(live, read)
     if refresh is not None and refresh['id'] != refresh_id(
-            refresh['source_commit'], refresh['anchor_job_id'], product):
+            refresh['source_commit'], refresh['anchor_job_id'], product, live.get('current_facts_sha256')):
         raise ValueError('Junavahti deployment identity mismatch')
     # An article that carries yesterday's already-verified export need not
     # fetch the same history and CSV again on every ordinary publication.
@@ -95,6 +99,8 @@ def verify_live(live, read, refresh=None, *, confirmed=None):
 def confirm(state, live):
     """Only mark a verified release, whether it came with an article or alone."""
     from .site import atomic_write
+    from . import current_facts
+    current_facts.confirm(state, live)
     if live.get('live_junavahti_sha256'):
         marker = {'sha256': live['live_junavahti_sha256'], 'remote_commit': live['remote_commit']}
         atomic_write(Path(state) / 'junavahti/published.json', json.dumps(marker) + '\n')

@@ -4,17 +4,13 @@
 - Päivitetty: 2026-11-06
 - Ensisijainen lähde: [Sisäministeriö: liputuspäivät ja -ajat](https://intermin.fi/suomen-lippu/liputuspaivat)
 
-Isänpäivää vietetään Suomessa marraskuun toisena sunnuntaina, vuonna 2026 sunnuntaina 8. marraskuuta. Se on virallinen liputuspäivä: lippu nostetaan kello 8 ja lasketaan auringon laskiessa. Vuonna 2027 isänpäivä on sunnuntaina 14. marraskuuta.
+Tapahtuma oli 8.11.2026.
 
-## Isänpäivä 2026 on ohi: seuraavat tapahtumat marras–joulukuussa
+Vuonna 2026 isänpäivä oli sunnuntaina 8. marraskuuta. Isänpäivää vietetään Suomessa marraskuun toisena sunnuntaina. Se on virallinen liputuspäivä: lippu nostetaan kello 8 ja lasketaan auringon laskiessa. Vuonna 2027 isänpäivä on sunnuntaina 14. marraskuuta.
 
-Isänpäivää vietettiin su 8.11.2026, ja tämän sivun tapahtumat ja lounaat ovat päättyneet. Listat jäävät tähän tiedoksi. Seuraavaksi kaupungeissa:
+## Isänpäivä 2026 on ohi
 
-- **Joulunavaukset alkaen la 14.11.**: Kuopio ja Tapiola la 14.11., Lohja pe 20.11., Helsinki, Tampere, Vaasa, Pori, Kouvola, Kajaani ja Joensuu 21.–22.11., Tuomaan Markkinat Senaatintorilla 27.11.–22.12.: [joulumarkkinat ja joulutorit 2026 kaupungeittain](https://uutistenlukija.fi/oppaat/joulumarkkinat-2026/).
-- **Kauneimmat Joululaulut 1. adventista su 29.11. alkaen**: tilaisuudet päivineen ja kellonaikoineen yli 20 kaupungissa: [Kauneimmat Joululaulut 2026](https://uutistenlukija.fi/oppaat/kauneimmat-joululaulut-2026/).
-- **Itsenäisyyspäivä su 6.12.**: soihtukulkueet ja kaupunkien juhlat: [itsenäisyyspäivä 2026](https://uutistenlukija.fi/oppaat/itsenaisyyspaiva-2026/).
-- **Lucian päivä su 13.12.**: Lucia-kulkue ja kruunajaiset: [Lucian päivä 2026](https://uutistenlukija.fi/oppaat/lucian-paiva-2026/).
-- **Joulupaketit**: viimeiset lähetyspäivät: [joulupaketit 2026](https://uutistenlukija.fi/oppaat/joulupaketit-2026/).
+Isänpäivän tapahtumat ja lounaat olivat 8.11.2026. Listat jäävät tähän arkistotiedoksi.
 
 ## Miksi juuri 8. marraskuuta?
 
@@ -328,7 +324,7 @@ Isänpäivä ei ole arkipyhä vaan tavallinen sunnuntai, joten kaupat ovat su 8.
 3. Valtion virastot liputtavat velvoitettuina; yksityishenkilöltä liputusta ei vaadita, mutta se on yleinen tapa.
 4. Taloyhtiössä liputuksesta huolehtii yleensä isännöitsijä tai hallitus.
 
-Seuraavat liputuspäivät ovat pe 20.11. lapsen oikeuksien päivä ja su 6.12. itsenäisyyspäivä. Koko loppuvuoden lista on [liputuspäiväoppaassa](https://uutistenlukija.fi/oppaat/liputuspaivat-2026/).
+Vuoden 2026 loppuvuoden liputuspäiviä ovat pe 20.11. lapsen oikeuksien päivä ja su 6.12. itsenäisyyspäivä. Koko loppuvuoden lista on [liputuspäiväoppaassa](https://uutistenlukija.fi/oppaat/liputuspaivat-2026/).
 
 ## Lahjaideat isälle: aikaa, tekemistä ja pieniä asioita
 

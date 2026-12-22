@@ -38,7 +38,7 @@ def upcoming_calendar(today, window_days=CALENDAR_WINDOW_DAYS):
     """Return verified Finnish calendar and Kela payment dates in [today, today + window_days]."""
     end = today + timedelta(days=window_days)
     items = []
-    for source_order, source in ((0, calendar_feed.EVENTS), (1, calendar_feed.KELA_EVENTS)):
+    for source_order, source in ((0, calendar_feed.EVENTS), (1, calendar_feed.KELA_2026_EVENTS + calendar_feed.KELA_EVENTS)):
         for event_day, summary, path in source:
             if today <= event_day <= end:
                 items.append((event_day, source_order, summary, path))

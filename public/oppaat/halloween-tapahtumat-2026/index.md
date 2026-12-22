@@ -4,16 +4,13 @@
 - Päivitetty: 2026-11-01
 - Ensisijainen lähde: [Järjestäjien tapahtumasivut (Heureka, Halloweenpuisto, Helsingin kaupunginmuseo, Kangasalan kaupunki, Puijo Peak ym.), linkit kunkin tapahtuman kohdalla](https://www.heureka.fi/blogs/ajankohtaista/lasten-halloween-2026)
 
-Halloween on lauantaina 31.10.2026, samana päivänä kuin pyhäinpäivä. Lapsiperheiden suurimmat tapahtumat ovat Heurekan Lasten Halloween Vantaalla la 31.10. klo 10–18 ja Puotilan kartanon kurpitsapuisto Halloweeks Helsingissä 1.11. asti. Pe 30.10. on Helsingin kaupunginmuseon kummituskävely ja Kuopion Kekri, Puijon Halloween on auki 31.10. asti, Raision Halloweenkylä 1.11. asti ja Lahden Maagiset Messut 31.10.–1.11. Kirjastoissa on halloween-viikolla maksutonta ohjelmaa lapsille. Moni kunta suosittelee karkki vai kepponen -kierrosta perjantaille 30.10. tai lauantaille 31.10.
+Oppaan tapahtumat päättyivät 1.11.2026.
 
-## Halloween 2026 on ohi: seuraavat tapahtumat marras–joulukuussa
+Halloween oli lauantaina 31.10.2026, samana päivänä kuin pyhäinpäivä. Lapsiperheiden suurimmat tapahtumat olivat Heurekan Lasten Halloween Vantaalla la 31.10. klo 10–18 ja Puotilan kartanon kurpitsapuisto Halloweeks Helsingissä 1.11. asti. Pe 30.10. oli Helsingin kaupunginmuseon kummituskävely ja Kuopion Kekri, Puijon Halloween oli auki 31.10. asti, Raision Halloweenkylä 1.11. asti ja Lahden Maagiset Messut 31.10.–1.11. Kirjastoissa oli halloween-viikolla maksutonta ohjelmaa lapsille. Moni kunta suositteli karkki vai kepponen -kierrosta perjantaille 30.10. tai lauantaille 31.10.
 
-Halloween ja pyhäinpäivä olivat la 31.10.2026, ja tämän sivun tapahtumat ovat päättyneet. Listat jäävät tähän tiedoksi. Seuraavat koko perheen tapahtumat:
+## Halloween 2026 on ohi
 
-- **Isänpäivä su 8.11.2026**: isänpäivän brunssit, lounaat ja tapahtumat Helsingissä, Espoossa, Vantaalla, Tampereella, Turussa, Oulussa, Jyväskylässä ja muissa kaupungeissa: [isänpäivä 2026 kaupungeittain](https://uutistenlukija.fi/oppaat/isanpaiva-2026/).
-- **Joulunavaukset alkaen la 14.11.**: Kuopio ja Tapiola la 14.11., Lohja pe 20.11., Helsinki, Tampere, Vaasa, Pori, Kouvola, Kajaani ja Joensuu 21.–22.11., Tuomaan Markkinat ja Turku 1. adventtina 27.–29.11.: [joulumarkkinat ja joulunavaukset 2026](https://uutistenlukija.fi/oppaat/joulumarkkinat-2026/).
-- **Pikkujoulut ja 1. adventti su 29.11.**: [pikkujoulut 2026](https://uutistenlukija.fi/oppaat/pikkujoulut-2026/) ja [adventtisunnuntait](https://uutistenlukija.fi/oppaat/adventti-2026/).
-- **Itsenäisyyspäivä su 6.12.**: soihtukulkueet ja kaupunkien juhlat: [itsenäisyyspäivä 2026](https://uutistenlukija.fi/oppaat/itsenaisyyspaiva-2026/).
+Tapahtumat olivat syksyllä 2026. Päivät ja paikat jäävät tähän arkistotiedoksi.
 
 ## Halloween la 31.10.2026: päivän tapahtumat kaupungeittain
 

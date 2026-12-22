@@ -437,6 +437,10 @@ def _finish(store, image_retry, config, config_path, errors):
             result=publish(store,backfilled[0],config['state_dir'],config_path)
             result['image_backfilled']=len(backfilled)
             return result
+    from . import current_facts
+    if current_facts.due(config, store):
+        from .publish import site_refresh
+        return {'status': 'current_facts_refresh', 'result': site_refresh(config, config_path)}
     result={'status':'idle','publications':store.db.execute("SELECT count(*) FROM publications WHERE status='deployed'").fetchone()[0]}
     if errors:result['source_errors']=errors
     return result

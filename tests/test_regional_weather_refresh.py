@@ -160,15 +160,15 @@ class RegionalWeatherRefreshTests(unittest.TestCase):
                 return _met_payload(temp=-3.0)
 
             refreshed = frontpage.refresh(state, NOW, fake_reader, include_regions=True)
-            # Helsinki/markets/inflation were fresh; region 1 reuses Helsinki -> exactly 18 regional fetches.
-            self.assertEqual(len(fetched_urls), len(frontpage.REGION_CITIES) - 1)
+            # Helsinki/markets/inflation were fresh; region 1 reuses Helsinki -> 18 regional fetches plus the current CAP check.
+            self.assertEqual(len(fetched_urls), len(frontpage.REGION_CITIES))
             self.assertEqual(len(refreshed.get('regions', {})), len(frontpage.REGION_CITIES))
             self.assertEqual(refreshed['regions']['1']['hours'][0]['temperature'], 2.0)
 
-            # A second refresh 1 minute later makes zero network fetches.
+            # A second refresh reuses forecasts but still checks current CAP data.
             second_urls = []
             frontpage.refresh(state, NOW + timedelta(minutes=1), lambda u: second_urls.append(u), include_regions=True)
-            self.assertEqual(second_urls, [])
+            self.assertEqual(second_urls, ['https://alerts.fmi.fi/cap/feed/atom_fi-FI.xml'])
 
             with database(state) as store:
                 site.render_site(store, out, state, public=True, snapshot=frontpage.load(state))

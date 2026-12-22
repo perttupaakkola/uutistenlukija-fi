@@ -4,7 +4,9 @@
 - Päivitetty: 2026-11-19
 - Ensisijainen lähde: [Puolustusvoimat: itsenäisyyspäivä ja valtakunnallinen paraati 2026](https://puolustusvoimat.fi/itsenaisyyspaiva)
 
-Itsenäisyyspäivää vietetään sunnuntaina 6. joulukuuta 2026, ja Suomi täyttää 109 vuotta. Päivä on virallinen liputuspäivä: lippu nostetaan kello 8 ja lasketaan kello 20. Puolustusvoimien valtakunnallinen paraati on tänä vuonna Porissa. Koska päivä osuu sunnuntaille, maanantai–perjantai-työssä se ei tuo ylimääräistä vapaapäivää.
+Tapahtuma oli 6.12.2026.
+
+Itsenäisyyspäivää vietettiin sunnuntaina 6. joulukuuta 2026, ja Suomi täytti 109 vuotta. Päivä on virallinen liputuspäivä: lippu nostetaan kello 8 ja lasketaan kello 20. Puolustusvoimien valtakunnallinen paraati oli vuonna 2026 Porissa. Koska päivä osui sunnuntaille, maanantai–perjantai-työssä se ei tuonut ylimääräistä vapaapäivää.
 
 ## Itsenäisyyspäivän 2026 päivät lyhyesti
 
@@ -38,7 +40,7 @@ Puolustusvoimien itsenäisyyspäivän valtakunnallinen paraati järjestetään 6
 
 ([Porin tapahtumakalenteri](https://tapahtumat.pori.fi/tapahtuma/visitporim8kcuxy9e9)) Paraatipaikkakunta vaihtuu vuosittain: vuonna 2024 se oli Lappeenranta ja vuonna 2025 Kouvola. Paraati näytetään tavallisesti suorana televisiossa.
 
-Tasavallan presidentin itsenäisyyspäivän juhlavastaanotto eli Linnan juhlat järjestetään perinteisesti itsenäisyyspäivän iltana Presidentinlinnassa, ja Yle lähettää sen suorana. Presidentin kanslia kertoo vastaanoton teeman, vierasmäärän ja aikataulun lähempänä juhlaa.
+Tasavallan presidentin itsenäisyyspäivän juhlavastaanotto eli Linnan juhlat järjestetään perinteisesti itsenäisyyspäivän iltana Presidentinlinnassa, ja Yle lähettää sen suorana. Tarkista vuoden 2026 vastaanoton tiedot presidentin kanslian julkaisuista.
 
 ## Itsenäisyyspäivän soihtukulkueet 2026
 

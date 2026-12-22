@@ -200,6 +200,16 @@ def guide(path, origin, anchor, now):
         ids.add(ident)
         if ident in superseded:
             continue
+        if row.get('status') == 'held' and row.get('permission_evidence'):
+            evidence = row.get('permission_evidence') or {}
+            if (not row.get('checked_at') or not row.get('revised_at') or
+                    evidence.get('basis') != 'reviewed-attribution' or
+                    not evidence.get('reference') or evidence.get('review_sha256') != review_digest(row)):
+                raise ValueError('Missing review for withheld programme')
+            revision = timestamp(row['revised_at'])
+            if revision <= now:
+                updated = max(updated, revision.astimezone(HELSINKI).date())
+                continue
         if ident not in release and (row.get('status') == 'held' or not row.get('permission_evidence')):
             continue
         # A new row reviewed after `now` did not exist yet at that moment: renders for an
@@ -222,6 +232,7 @@ def guide(path, origin, anchor, now):
         raise ValueError('Released events must be accounted for, including cancellations')
 
     sections = []
+    town_notes = {}
     for note in data['notes']:
         # A note added later (with revised_at) is left out of renders for an earlier clock,
         # so archived/fixed-clock renders stay reproducible.
@@ -232,7 +243,12 @@ def guide(path, origin, anchor, now):
         body = html.escape(_copy(note['text']))
         if 'source' in note:
             body += ' ' + _link(note['source'], primary=True) + '.'
-        sections.append((_copy(note['heading']), f'<p>{body}</p>'))
+        heading = _copy(note['heading'])
+        if note.get('towns'):
+            for town in note['towns']:
+                town_notes.setdefault(_copy(town), []).append((heading, f'<p>{body}</p>'))
+        else:
+            sections.append((heading, f'<p>{body}</p>'))
     if any(not re.fullmatch(r'/oppaat/[a-z0-9-]+/', url) for url, _ in data['related']):
         raise ValueError('Invalid guide crosslink')
     service = data['service']
@@ -243,7 +259,10 @@ def guide(path, origin, anchor, now):
     # The released introduction and metadata highlight specific acts.
     # Avoid advertising a cancelled performance there.
     cancelled = any(event['status'] == 'cancelled' for event in events)
-    description = service['summary'] if cancelled else Template(_copy(data['description'])).substitute(clocks)
+    description_copy = data['description']
+    if (newer := data.get('description_revision')) and timestamp(newer['revised_at']) <= now:
+        description_copy = newer['text']
+    description = service['summary'] if cancelled else Template(_copy(description_copy)).substitute(clocks)
     # A rewritten lead applies from its revision time; earlier renders keep the released one.
     lead = data['answer']
     if (newer := data.get('answer_revision')) and timestamp(newer['revised_at']) <= now:
@@ -254,6 +273,7 @@ def guide(path, origin, anchor, now):
                 source=data['source'], source_label=_copy(data['source_label']),
                 calendar_note=_copy(data['calendar_note']), sections=tuple(sections),
                 events=tuple(events), related=tuple(map(tuple, data['related'])),
+                town_notes=town_notes,
                 change_feed=FEED, downloads={FEED: _changes(origin + path, title, events)})
 
 

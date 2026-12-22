@@ -94,7 +94,7 @@ _KELA_2027_SCHEDULE = (
     (3, 1, 4, 5, 10, 22, 25),
     (4, 1, 2, 7, 9, 22, 23),
     (5, 3, 4, 7, 10, 21, 26),
-    (6, 1, 4, 7, 10, 22, 24),
+    (6, 1, 4, 7, 10, 22, 25),
     (7, 1, 2, 7, 9, 22, 23),
     (8, 2, 4, 6, 10, 20, 26),
     (9, 1, 3, 7, 10, 22, 24),
@@ -115,6 +115,14 @@ _KELA_BENEFIT_LABELS = (
 KELA_EVENTS = tuple(
     (date(2027, month, day), label, KELA_GUIDE_PATH)
     for month, *days in _KELA_2027_SCHEDULE
+    for day, (_slug, label) in zip(days, _KELA_BENEFIT_LABELS)
+)
+
+# The 2027 subscription keeps its existing URL and UIDs. The daily calendar
+# also needs the remaining payments of the previous year.
+KELA_2026_EVENTS = tuple(
+    (date(2026, month, day), label, KELA_GUIDE_PATH)
+    for month, days in ((11, (2, 4, 6, 10, 20, 26)), (12, (1, 4, 7, 10, 22, 23)))
     for day, (_slug, label) in zip(days, _KELA_BENEFIT_LABELS)
 )
 

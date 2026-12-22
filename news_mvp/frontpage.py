@@ -201,6 +201,8 @@ def refresh(state_dir, now=None, reader=fetch, *, include_regions=None):
     targets = {'helsinki': (HELSINKI_URL, parse_weather, 3600)}
     targets['markets'] = (ECB_URL, parse_markets, 21600)
     targets['finnish_inflation'] = (STATFI_URL, parse_inflation, 86400)
+    from . import current_alerts
+    targets['warnings'] = (current_alerts.URL, lambda raw: current_alerts.parse(raw, now), 0)
 
     def update(key):
         url, parser, ttl = targets[key]
@@ -212,7 +214,10 @@ def refresh(state_dir, now=None, reader=fetch, *, include_regions=None):
         except (KeyError, TypeError, ValueError):
             pass
         try:
-            raw = fetch_inflation(url) if key == 'finnish_inflation' and reader is fetch else reader(url)
+            if reader is fetch and key == 'warnings':
+                raw = current_alerts.fetch(url)
+            else:
+                raw = fetch_inflation(url) if key == 'finnish_inflation' and reader is fetch else reader(url)
             return key, {**parser(raw), 'fetched_at': now.isoformat()}
         except Exception:
             # No upstream exception text (or headers) goes into public output.
@@ -220,6 +225,11 @@ def refresh(state_dir, now=None, reader=fetch, *, include_regions=None):
 
     with ThreadPoolExecutor(max_workers=6) as executor:
         result = dict(executor.map(update, targets))
+    if not result.get('warnings'):
+        result.pop('warnings', None)
+    if reader is fetch:
+        from . import road_status
+        result['traffic'] = road_status.refresh(state_dir, cache.get('traffic'), now)
     want_regions = (reader is fetch) if include_regions is None else bool(include_regions)
     if want_regions:
         regions = build_regional_weather(
@@ -357,6 +367,11 @@ def header_data(snapshot=None):
     data = {}
     if not isinstance(snapshot, dict):
         return json.dumps(data, separators=(',', ':'), allow_nan=False) + '\n'
+    from . import current_alerts
+    try:
+        data['warnings'] = current_alerts.public(snapshot['warnings'])
+    except (TypeError, KeyError, ValueError, OverflowError):
+        pass
     try:
         data['helsinki'] = _allowlist_forecast(snapshot['helsinki'])
     except (TypeError, KeyError, ValueError, OverflowError):

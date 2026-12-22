@@ -1,0 +1,162 @@
+{
+  "type": "FeatureCollection",
+  "dataUpdatedTime": "2026-12-20T19:48:41Z",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "situationId": "GUID50475067",
+        "situationType": "TRAFFIC_ANNOUNCEMENT",
+        "trafficAnnouncementType": "ACCIDENT_REPORT",
+        "version": 1,
+        "releaseTime": "2026-12-20T17:36:38.807Z",
+        "versionTime": "2026-12-20T17:36:38.784Z",
+        "announcements": [
+          {
+            "language": "FI",
+            "title": "Tie 79, Rovaniemi. Liikennetiedote onnettomuudesta. ",
+            "location": {
+              "countryCode": 6,
+              "locationTableNumber": 17,
+              "locationTableVersion": "1.11.45",
+              "description": "Tie 79 välillä Rovaniemi - Kittilä, Rovaniemi.\nTarkempi paikka: Välillä Porokari - Jääskö."
+            },
+            "locationDetails": {
+              "roadAddressLocation": {
+                "primaryPoint": {
+                  "municipality": "Rovaniemi",
+                  "province": "Lappi",
+                  "country": "Suomi",
+                  "roadAddress": {
+                    "road": 79,
+                    "roadSection": 17,
+                    "distance": 2508
+                  },
+                  "alertCLocation": {
+                    "locationCode": 3364,
+                    "name": "Porokari",
+                    "distance": 0
+                  }
+                },
+                "secondaryPoint": {
+                  "municipality": "Rovaniemi",
+                  "province": "Lappi",
+                  "country": "Suomi",
+                  "roadAddress": {
+                    "road": 79,
+                    "roadSection": 14,
+                    "distance": 8885
+                  },
+                  "alertCLocation": {
+                    "locationCode": 3363,
+                    "name": "Jääskö",
+                    "distance": 0
+                  }
+                },
+                "direction": "UNKNOWN"
+              }
+            },
+            "locationOpenLr": {
+              "binary": "CxHUhC+55AsvtBHQ3T8LewIE",
+              "secondaryBinary": "CxHc0S+psgs7tO4wIsELbwQC"
+            },
+            "features": [
+              {
+                "name": "Onnettomuus"
+              },
+              {
+                "name": "Ajokaista suljettu liikenteeltä"
+              }
+            ],
+            "roadWorkPhases": [],
+            "comment": "",
+            "timeAndDuration": {
+              "startTime": "2026-12-20T17:35:00Z"
+            },
+            "additionalInformation": "Liikenne- ja kelitiedot verkossa: https://liikennetilanne.fintraffic.fi/",
+            "sender": "Fintraffic Tieliikennekeskus"
+          }
+        ],
+        "dataUpdatedTime": "2026-12-20T17:37:11Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "situationId": "GUID50475067",
+        "situationType": "TRAFFIC_ANNOUNCEMENT",
+        "trafficAnnouncementType": "ENDED",
+        "version": 11,
+        "releaseTime": "2026-12-20T17:36:38.807Z",
+        "versionTime": "2026-12-20T19:48:10.546Z",
+        "announcements": [
+          {
+            "language": "FI",
+            "title": "Tie 79, Rovaniemi. Liikennetiedote onnettomuudesta. Tilanne ohi. ",
+            "location": {
+              "countryCode": 6,
+              "locationTableNumber": 17,
+              "locationTableVersion": "1.11.45",
+              "description": "Tie 79 välillä Rovaniemi - Kittilä, Rovaniemi.\nTarkempi paikka: Välillä Porokari - Jääskö."
+            },
+            "locationDetails": {
+              "roadAddressLocation": {
+                "primaryPoint": {
+                  "municipality": "Rovaniemi",
+                  "province": "Lappi",
+                  "country": "Suomi",
+                  "roadAddress": {
+                    "road": 79,
+                    "roadSection": 17,
+                    "distance": 2508
+                  },
+                  "alertCLocation": {
+                    "locationCode": 3364,
+                    "name": "Porokari",
+                    "distance": 0
+                  }
+                },
+                "secondaryPoint": {
+                  "municipality": "Rovaniemi",
+                  "province": "Lappi",
+                  "country": "Suomi",
+                  "roadAddress": {
+                    "road": 79,
+                    "roadSection": 14,
+                    "distance": 8885
+                  },
+                  "alertCLocation": {
+                    "locationCode": 3363,
+                    "name": "Jääskö",
+                    "distance": 0
+                  }
+                },
+                "direction": "UNKNOWN"
+              }
+            },
+            "locationOpenLr": {
+              "binary": "CxHUhC+55AsvtBHQ3T8LewIE",
+              "secondaryBinary": "CxHc0S+psgs7tO4wIsELbwQC"
+            },
+            "features": [
+              {
+                "name": "Onnettomuus"
+              }
+            ],
+            "roadWorkPhases": [],
+            "earlyClosing": "CLOSED",
+            "timeAndDuration": {
+              "startTime": "2026-12-20T17:35:00Z",
+              "endTime": "2026-12-20T19:48:18.283482579Z"
+            },
+            "additionalInformation": "Liikenne- ja kelitiedot verkossa: https://liikennetilanne.fintraffic.fi/",
+            "sender": "Fintraffic Tieliikennekeskus"
+          }
+        ],
+        "dataUpdatedTime": "2026-12-20T19:48:41Z"
+      }
+    }
+  ]
+}

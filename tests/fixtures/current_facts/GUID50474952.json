@@ -1,0 +1,159 @@
+{
+  "type": "FeatureCollection",
+  "dataUpdatedTime": "2026-12-16T16:25:01Z",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "situationId": "GUID50474952",
+        "situationType": "TRAFFIC_ANNOUNCEMENT",
+        "trafficAnnouncementType": "PRELIMINARY_ACCIDENT_REPORT",
+        "version": 1,
+        "releaseTime": "2026-12-16T15:25:17.649Z",
+        "versionTime": "2026-12-16T15:25:17.586Z",
+        "announcements": [
+          {
+            "language": "FI",
+            "title": "Tie 3, Hämeenkyrö. Ensitiedote liikenneonnettomuudesta. ",
+            "location": {
+              "countryCode": 6,
+              "locationTableNumber": 17,
+              "locationTableVersion": "1.11.45",
+              "description": "Tie 3 välillä Tampere - Vaasa, Hämeenkyrö.\nTarkempi paikka: Välillä Sarkkila - Ahrola."
+            },
+            "locationDetails": {
+              "roadAddressLocation": {
+                "primaryPoint": {
+                  "municipality": "Hämeenkyrö",
+                  "province": "Pirkanmaa",
+                  "country": "Suomi",
+                  "roadAddress": {
+                    "road": 3,
+                    "roadSection": 205,
+                    "distance": 263
+                  },
+                  "alertCLocation": {
+                    "locationCode": 1003,
+                    "name": "Sarkkila",
+                    "distance": 0
+                  }
+                },
+                "secondaryPoint": {
+                  "municipality": "Hämeenkyrö",
+                  "province": "Pirkanmaa",
+                  "country": "Suomi",
+                  "roadAddress": {
+                    "road": 3,
+                    "roadSection": 205,
+                    "distance": 4854
+                  },
+                  "alertCLocation": {
+                    "locationCode": 1004,
+                    "name": "Ahrola",
+                    "distance": 0
+                  }
+                },
+                "direction": "UNKNOWN"
+              }
+            },
+            "locationOpenLr": {
+              "binary": "CxCamyvPagMZJ+84ATQnnC3tyQKmAmoAIA==",
+              "secondaryBinary": "CxCKgSvRIgIKUiKN/FEDeQ0A"
+            },
+            "features": [
+              {
+                "name": "Onnettomuus"
+              }
+            ],
+            "roadWorkPhases": [],
+            "timeAndDuration": {
+              "startTime": "2026-12-16T15:24:00Z",
+              "endTime": "2026-12-16T15:55:17.592Z"
+            },
+            "additionalInformation": "Liikenne- ja kelitiedot verkossa: https://liikennetilanne.fintraffic.fi/",
+            "sender": "Fintraffic Tieliikennekeskus"
+          }
+        ],
+        "dataUpdatedTime": "2026-12-16T15:26:01Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "situationId": "GUID50474952",
+        "situationType": "TRAFFIC_ANNOUNCEMENT",
+        "trafficAnnouncementType": "ENDED",
+        "version": 17,
+        "releaseTime": "2026-12-16T15:25:17.649Z",
+        "versionTime": "2026-12-16T16:24:27.174Z",
+        "announcements": [
+          {
+            "language": "FI",
+            "title": "Tie 3, Hämeenkyrö. Liikennetiedote onnettomuudesta. Tilanne ohi. ",
+            "location": {
+              "countryCode": 6,
+              "locationTableNumber": 17,
+              "locationTableVersion": "1.11.45",
+              "description": "Tie 3 välillä Tampere - Vaasa, Hämeenkyrö.\nTarkempi paikka: Välillä Sarkkila - Ahrola."
+            },
+            "locationDetails": {
+              "roadAddressLocation": {
+                "primaryPoint": {
+                  "municipality": "Hämeenkyrö",
+                  "province": "Pirkanmaa",
+                  "country": "Suomi",
+                  "roadAddress": {
+                    "road": 3,
+                    "roadSection": 205,
+                    "distance": 263
+                  },
+                  "alertCLocation": {
+                    "locationCode": 1003,
+                    "name": "Sarkkila",
+                    "distance": 0
+                  }
+                },
+                "secondaryPoint": {
+                  "municipality": "Hämeenkyrö",
+                  "province": "Pirkanmaa",
+                  "country": "Suomi",
+                  "roadAddress": {
+                    "road": 3,
+                    "roadSection": 205,
+                    "distance": 4854
+                  },
+                  "alertCLocation": {
+                    "locationCode": 1004,
+                    "name": "Ahrola",
+                    "distance": 0
+                  }
+                },
+                "direction": "NEG",
+                "directionDescription": "Tampere"
+              }
+            },
+            "locationOpenLr": {
+              "binary": "CxCKgSvRIgIKUiKN/FEDeQ0A"
+            },
+            "features": [
+              {
+                "name": "Onnettomuus"
+              }
+            ],
+            "roadWorkPhases": [],
+            "earlyClosing": "CLOSED",
+            "timeAndDuration": {
+              "startTime": "2026-12-16T15:24:00Z",
+              "endTime": "2026-12-16T16:24:27.912992045Z"
+            },
+            "additionalInformation": "Liikenne- ja kelitiedot verkossa: https://liikennetilanne.fintraffic.fi/",
+            "sender": "Fintraffic Tieliikennekeskus"
+          }
+        ],
+        "dataUpdatedTime": "2026-12-16T16:25:01Z"
+      }
+    }
+  ]
+}

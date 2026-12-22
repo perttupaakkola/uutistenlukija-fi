@@ -4,7 +4,9 @@
 - Päivitetty: 2026-10-15
 - Ensisijainen lähde: [Evankelis-luterilainen kirkko: kirkkovuosi (adventin ajankohta lasketaan joulupäivästä)](https://evl.fi/sanasto/adventti/)
 
-Ensimmäinen adventtisunnuntai on vuonna 2026 sunnuntaina 29. marraskuuta. Toinen adventti on 6.12., jolloin vietetään myös itsenäisyyspäivää, kolmas adventti 13.12. samana päivänä kuin Lucian päivä ja neljäs adventti 20.12. Jouluaatto on torstaina 24.12.2026.
+Neljäs adventti oli 20.12.2026.
+
+Ensimmäinen adventtisunnuntai oli vuonna 2026 sunnuntaina 29. marraskuuta. Toinen adventti oli 6.12., jolloin vietetään myös itsenäisyyspäivää, kolmas adventti 13.12. samana päivänä kuin Lucian päivä ja neljäs adventti 20.12. Jouluaatto on torstaina 24.12.2026.
 
 ## Adventtisunnuntait 2026
 

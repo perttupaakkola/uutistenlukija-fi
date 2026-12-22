@@ -55,8 +55,14 @@ def check(root, receipt):
         if image not in files or files[image]!=binding['image_sha256']:
             raise ValueError('Required reviewed image missing from bundle')
     if receipt.get('schema_version') in (2, 3, 4, text_only.SCHEMA):
+        from news_mvp import current_facts
+        facts = json.loads((root / current_facts.FILE).read_text()) if current_facts.FILE in files else None
+        if facts and facts['header_sha256'] != files.get('mvp-assets/header-data.json'):
+            raise ValueError('Current facts/header manifest mismatch')
         for name in article_files:
-            check_article((root/name).read_text(),receipt['packet'],receipt['draft'],
+            html = (root/name).read_text()
+            projected = current_facts.article_packet(receipt['packet'], html, facts)
+            check_article(html,projected,receipt['draft'],
                           canonical=canonical)
     def related_target(href):
         name = href.lstrip('/')+'index.html'

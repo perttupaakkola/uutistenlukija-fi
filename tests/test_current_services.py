@@ -103,7 +103,7 @@ class ServiceDiscovery(unittest.TestCase):
         self.assertNotIn("2 juttua", hub)
         self.assertNotIn("eilen", directory)
         self.assertIn("13.12.2026", directory)
-        self.assertEqual(paths[:6], [MARKETS, LUCIA, HOURS, NEW_YEAR, TAX, TRAIN])
+        self.assertEqual(paths[:5], [MARKETS, HOURS, NEW_YEAR, TAX, TRAIN])
         self.assertEqual(rail_paths(self.root), paths[:8])
         for route in paths:
             self.assertTrue((self.root / route.strip("/") / "index.html").is_file(), route)

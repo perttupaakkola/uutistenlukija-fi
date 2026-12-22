@@ -1,0 +1,159 @@
+{
+  "type": "FeatureCollection",
+  "dataUpdatedTime": "2026-12-16T11:34:21Z",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "situationId": "GUID50474924",
+        "situationType": "TRAFFIC_ANNOUNCEMENT",
+        "trafficAnnouncementType": "PRELIMINARY_ACCIDENT_REPORT",
+        "version": 1,
+        "releaseTime": "2026-12-16T09:02:34.634Z",
+        "versionTime": "2026-12-16T09:02:34.567Z",
+        "announcements": [
+          {
+            "language": "FI",
+            "title": "Tie 4, Toivakka, Joutsa. Ensitiedote liikenneonnettomuudesta. ",
+            "location": {
+              "countryCode": 6,
+              "locationTableNumber": 17,
+              "locationTableVersion": "1.11.45",
+              "description": "Tie 4 välillä Lahti - Jyväskylä.\nTarkempi paikka: Välillä Rutaranta, Joutsa - Viisarimäki, Toivakka."
+            },
+            "locationDetails": {
+              "roadAddressLocation": {
+                "primaryPoint": {
+                  "municipality": "Joutsa",
+                  "province": "Keski-Suomi",
+                  "country": "Suomi",
+                  "roadAddress": {
+                    "road": 4,
+                    "roadSection": 226,
+                    "distance": 0
+                  },
+                  "alertCLocation": {
+                    "locationCode": 1085,
+                    "name": "Rutaranta",
+                    "distance": 0
+                  }
+                },
+                "secondaryPoint": {
+                  "municipality": "Toivakka",
+                  "province": "Keski-Suomi",
+                  "country": "Suomi",
+                  "roadAddress": {
+                    "road": 4,
+                    "roadSection": 228,
+                    "distance": 0
+                  },
+                  "alertCLocation": {
+                    "locationCode": 1087,
+                    "name": "Viisarimäki",
+                    "distance": 0
+                  }
+                },
+                "direction": "UNKNOWN"
+              }
+            },
+            "locationOpenLr": {
+              "binary": "CxKKYCwRlAMdxfM3J3MDHlrnGA4uAy3/",
+              "secondaryBinary": "CxJ4zywqkwMNdxzy7EcnhqkIv94XA13C"
+            },
+            "features": [
+              {
+                "name": "Onnettomuus"
+              }
+            ],
+            "roadWorkPhases": [],
+            "timeAndDuration": {
+              "startTime": "2026-12-16T09:02:00Z",
+              "endTime": "2026-12-16T09:32:34.573Z"
+            },
+            "additionalInformation": "Liikenne- ja kelitiedot verkossa: https://liikennetilanne.fintraffic.fi/",
+            "sender": "Fintraffic Tieliikennekeskus"
+          }
+        ],
+        "dataUpdatedTime": "2026-12-16T09:03:01Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "situationId": "GUID50474924",
+        "situationType": "TRAFFIC_ANNOUNCEMENT",
+        "trafficAnnouncementType": "ENDED",
+        "version": 17,
+        "releaseTime": "2026-12-16T09:02:34.634Z",
+        "versionTime": "2026-12-16T11:33:46.062Z",
+        "announcements": [
+          {
+            "language": "FI",
+            "title": "Tie 4, Toivakka. Liikennetiedote onnettomuudesta. Tilanne ohi. ",
+            "location": {
+              "countryCode": 6,
+              "locationTableNumber": 17,
+              "locationTableVersion": "1.11.45",
+              "description": "Tie 4 välillä Lahti - Jyväskylä, Toivakka.\nTarkempi paikka: Paikasta Viisarimäki, vaikutusalue 3,9 km, suuntaan Rutaranta."
+            },
+            "locationDetails": {
+              "roadAddressLocation": {
+                "primaryPoint": {
+                  "municipality": "Toivakka",
+                  "province": "Keski-Suomi",
+                  "country": "Suomi",
+                  "roadAddress": {
+                    "road": 4,
+                    "roadSection": 228,
+                    "distance": 0
+                  },
+                  "alertCLocation": {
+                    "locationCode": 1087,
+                    "name": "Viisarimäki",
+                    "distance": 0
+                  }
+                },
+                "secondaryPoint": {
+                  "municipality": "Toivakka",
+                  "province": "Keski-Suomi",
+                  "country": "Suomi",
+                  "roadAddress": {
+                    "road": 4,
+                    "roadSection": 227,
+                    "distance": 1154
+                  },
+                  "alertCLocation": {
+                    "locationCode": 1085,
+                    "name": "Rutaranta",
+                    "distance": 7718
+                  }
+                },
+                "direction": "NEG",
+                "directionDescription": "Lahti"
+              }
+            },
+            "locationOpenLr": {
+              "binary": "CxJ4zywqkwMNdxzy7Ecnhjn/EvRUA2DCVw=="
+            },
+            "features": [
+              {
+                "name": "Onnettomuus"
+              }
+            ],
+            "roadWorkPhases": [],
+            "earlyClosing": "CLOSED",
+            "timeAndDuration": {
+              "startTime": "2026-12-16T09:02:00Z",
+              "endTime": "2026-12-16T11:33:55.500969816Z"
+            },
+            "additionalInformation": "Liikenne- ja kelitiedot verkossa: https://liikennetilanne.fintraffic.fi/",
+            "sender": "Fintraffic Tieliikennekeskus"
+          }
+        ],
+        "dataUpdatedTime": "2026-12-16T11:34:21Z"
+      }
+    }
+  ]
+}
