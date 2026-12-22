@@ -1,7 +1,7 @@
 # Joulu 2026: jouluaatto to 24.12. – välipäivät, arkipyhät ja uusivuosi pe 1.1.2027
 
 - Kanoninen sivu: https://uutistenlukija.fi/oppaat/joulu-2026/
-- Päivitetty: 2026-12-22
+- Päivitetty: 2026-12-23
 - Ensisijainen lähde: [Helsingin yliopiston almanakkatoimisto: almanakka, pyhä- ja liputuspäivät](https://almanakka.helsinki.fi/)
 
 Joulu 2026 osuu torstaista lauantaihin: jouluaatto on torstaina 24.12., joulupäivä perjantaina 25.12. ja tapaninpäivä lauantaina 26.12.2026 (viikko 52). Välipäivät ovat ma 28.–to 31.12., uudenvuodenpäivä on perjantaina 1.1.2027 ja loppiainen keskiviikkona 6.1.2027. Jos työskentelet maanantaista perjantaihin ja jouluaatto sekä pyhät ovat vapaita, neljä vapaata välipäivää riittää yhtenäiseen lomaan jouluaatosta sunnuntaihin 3.1.2027.
@@ -4376,7 +4376,7 @@ Joulurauha julistetaan Turussa jouluaattona kello 12, ja julistusta voi seurata 
 
 ## Joulurauhan julistukset 2026 kaupungeittain
 
-Turun julistus klo 12 on valtakunnallinen, mutta moni kaupunki julistaa jouluaattona torstaina 24.12.2026 myös oman joulurauhansa. Ajat on tarkistettu kaupunkien, seurakuntien ja järjestäjien omilta sivuilta 19.–22.12.2026; tarkista tilaisuus järjestäjän sivulta ennen lähtöä.
+Turun julistus klo 12 on valtakunnallinen, mutta moni kaupunki julistaa jouluaattona torstaina 24.12.2026 myös oman joulurauhansa. Ajat on tarkistettu kaupunkien, seurakuntien ja järjestäjien omilta sivuilta 19.–23.12.2026; tarkista tilaisuus järjestäjän sivulta ennen lähtöä.
 
 ### Jouluaattona to 24.12.2026
 
@@ -4394,6 +4394,8 @@ Turun julistus klo 12 on valtakunnallinen, mutta moni kaupunki julistaa jouluaat
 - **Raasepori, Tammisaari**: klo 14 Ruiskuhuoneen aukiolla (Spruthusskvären) Raatihuoneentorilla Tammisaaressa; julistuksen lukevat kaupunginvaltuuston varapuheenjohtajat Anita Westerholm ja Isak Vilander sekä valtuutettu Petri Kajander, Dragsvikin perinnesoittokunta soittaa ([Raaseporin kaupungin tapahtumakalenteri](https://tapahtumat.raasepori.fi/sv-FI/page/6b1aaaf8200dfc4d42152b8f))
 - **Porvoo**: klo 16–16.20 Vanhalla Raatihuoneentorilla Vanhassa Porvoossa ([Porvoon tapahtumakalenteri](https://porvoo.cruncho.co/fi-FI/place/qj8gEp))
 - **Mäntsälä**: klo 15 Seurojentalon parvekkeelta (Huvitie 3); alkaa trumpetin soitolla, julistajana Vuoden 2025 mäntsäläläinen, lopuksi yhteislaulu Maa on niin kaunis. Liikenne pysäytetään Huvitiellä tilaisuuden ajaksi. ([Mäntsälän kunta](https://tapahtumat.mantsala.fi/fi-FI/page/6b1833c1831a864c59578e52))
+- **Sastamala**: klo 11 Tyrvään Pappilan parvekkeelta (Asemakatu 4); joulupuuroa Pappilassa klo 10–13. ([Tyrvään Pappila](https://www.tyrvaanpappila.fi/fi/))
+- **Maarianhamina**: klo 13 torilla (Torget); stipendien jako ja Mariehamns Kvartettenin joululauluja, joulurauhan julistaa kaupunginhallituksen puheenjohtaja Christian Nordas. ([Maarianhaminan kaupunki](https://mariehamn.ax/kalender/julfriden-2026))
 - **Parkano**: klo 13 Parkanon torilla (Parkanontie 62). ([Parkanon kaupunki](https://parkano.fi/tapahtuma/joulurauhan-julistus-2/))
 - **Helsinki, Arabianranta**: klo 10.30 Intiankadun Lippakioskilla; glögiä, pipareita, musiikkia ja joulupukin vierailu. Järjestäjä Arabianranta-Toukola-Vanhakaupunki-kaupunginosayhdistys. ([Artova ry 15.12.2026](https://kaupunginosat.fi/artova/jouluaattona-24-12-klo-10-30-joulurauhan-julistus/))
 - **Vantaa**: klo 11 kaupungintalon edustalla Tikkurilassa (Asematie 7); julistaa kaupunginhallituksen puheenjohtaja Ulla Kaukola, joululauluja Kansallisoopperan solisteilta, posetiivari klo 10.30 alkaen ja joulupuuroa klo 10.45 alkaen 300 ensimmäiselle. Viittomakielinen tulkkaus. ([Vantaan tapahtumakalenteri](https://tapahtumat.vantaa.fi/fi-FI/page/6aabf95268269661cfc632ad))

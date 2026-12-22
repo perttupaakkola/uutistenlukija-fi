@@ -154,6 +154,15 @@
       "revised_at": "2026-12-21T17:00:43+02:00"
     },
     {
+      "heading": "Kieltoalueet Levillä, Kemissä ja Torniossa",
+      "text": "Lapin pelastuslaitos on kieltänyt omien ilotulitteiden käytön 31.12.2026 klo 18 – 1.1.2027 klo 02 Kittilän Levikeskuksen eturinteiden alueella, Kemin Sauvosaaressa ja Tornion Suensaaressa. Kielto ei koske järjestettyjä ilotulitusnäytöksiä. Tarkat rajat näkyvät pelastuslaitoksen kartoista (21.12.2026).",
+      "source": {
+        "url": "https://pelastustoimi.fi/-/uudenvuoden-ilotulituskiellot-lapissa",
+        "credit": "Lapin pelastuslaitos: Uudenvuoden ilotulituskiellot Lapissa"
+      },
+      "revised_at": "2026-12-23T01:06:00+02:00"
+    },
+    {
       "heading": "Kieltoalue Lahden keskustassa",
       "text": "Päijät-Hämeen pelastuslaitoksen asettamalla käyttökieltoalueella Lahden keskustassa omien ilotulitteiden käyttö on kiellettyä myös uudenvuoden sallittuna aikana 31.12. klo 18 – 1.1. klo 02. Kielto on pysyvä; tarkistettu pelastuslaitoksen sivulta 21.12.2026.",
       "source": {
@@ -193,7 +202,13 @@
     {
       "heading": "Muut kaupungit",
       "text": "Muiden pelastuslaitosten vuoden 2026 kieltoalueita (esimerkiksi Jyväskylän ja Joensuun keskustat, joissa käyttö oli kielletty viime vuonna) ei ollut vielä julkaistu 22.12.2026. Tarkista oman alueesi rajoitukset pelastuslaitokselta ennen aattoa.",
-      "revised_at": "2026-12-22T12:58:32+02:00"
+      "revised_at": "2026-12-22T12:58:32+02:00",
+      "superseded_at": "2026-12-23T01:06:00+02:00"
+    },
+    {
+      "heading": "Muut kaupungit",
+      "text": "Muiden pelastuslaitosten vuoden 2026 kieltoalueita (esimerkiksi Jyväskylän ja Joensuun keskustat, joissa käyttö oli kielletty viime vuonna) ei ollut vielä julkaistu 23.12.2026. Tarkista oman alueesi rajoitukset pelastuslaitokselta ennen aattoa.",
+      "revised_at": "2026-12-23T01:06:00+02:00"
     },
     {
       "heading": "Paikalliset rajoitukset",
@@ -3879,6 +3894,38 @@
       "revised_at": "2026-12-22T22:36:00+02:00",
       "expires_at": "2027-01-01T00:00+02:00",
       "supersedes": "uv26-maarianhamina-miramarpuisto"
+    },
+    {
+      "id": "uv26-kirkkonummi-urheilupuisto",
+      "supersedes": "uv26-kirkkonummi-keskusta",
+      "town": "Kirkkonummi",
+      "locative": "Kirkkonummella",
+      "venue": "keskustan urheilupuisto",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Musiikki-ilotulitus",
+          "start": "2026-12-31T18:00+02:00",
+          "end": "2026-12-31T18:10+02:00"
+        }
+      ],
+      "programme": "Klo ${s1_full}–${e1_full} musiikki-ilotulitus",
+      "detail": "– musiikin tahtiin ajoitettu ilotulitus klo ${s1_full}–${e1_full} keskustan urheilupuistossa (Vanha Rantatie 8), maksuton ja kaikille avoin. Järjestäjinä kunta, Kirkkonummen Ilotulitustaideyhdistys ja paikalliset toimijat. Lähialueella voi olla ajoneuvojen siirtokehotuksia.",
+      "issuer": "Kirkkonummen kunta",
+      "sources": [
+        {
+          "url": "https://kirkkonummi.fi/kirkkonummella-jarjestetaan-jalleen-perinteinen-uudenvuoden-ilotulitus/",
+          "credit": "Kirkkonummen kunta 22.12.2026"
+        }
+      ],
+      "expires_at": "2027-01-01T00:00+02:00",
+      "checked_at": "2026-12-23T01:06+02:00",
+      "revised_at": "2026-12-23T01:06+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 23.12.2026 against the municipality's own page of 22.12.2026 (date, time and place).",
+        "review_sha256": "3f97ff11148d54b4f917e2d94b897153bcb0c09b8e383980691881b62afee192"
+      }
     }
   ],
   "answer_revision": {
@@ -3886,7 +3933,7 @@
     "text": "Tampereen ilotulitus on Ratinan suvannossa klo ${tampere_ratina_s1} ja Turun kaupungin ilotulitus Samppalinnanmäellä keskiyöllä. Helsingin Kansalaistorilla nähdään pyro- ja lasershow keskiyöllä. Lahden ja Jyväskylän kaupungit eivät järjestä ilotulitusta. Taulukossa ovat muiden paikkakuntien ajat ja paikat. Tarkista mahdolliset muutokset järjestäjän sivulta."
   },
   "description_revision": {
-    "revised_at": "2026-12-22T22:36:00+02:00",
-    "text": "Missä ja mihin aikaan uudenvuoden ilotulitus on 31.12.2026? Tampere Ratina klo ${tampere_ratina_s1}, Lappeenranta klo ${lappeenranta_satamatori_s1} ja ${lappeenranta_satamatori_s2_eve}, Kemi klo ${kemi_sisasatama_s1}, Kirkkonummi klo ${kirkkonummi_keskusta_s1}, Kaarina klo ${kaarina_keskusta_s1}, Levi klo ${kittila_levi_s1_eve}, Tornio kahdesti. Kaupunkien ja järjestäjien ilmoitukset sekä lupapäätökset."
+    "revised_at": "2026-12-23T01:06:00+02:00",
+    "text": "Missä ja mihin aikaan uudenvuoden ilotulitus on 31.12.2026? Tampere Ratina klo ${tampere_ratina_s1}, Lappeenranta klo ${lappeenranta_satamatori_s1} ja ${lappeenranta_satamatori_s2_eve}, Kemi klo ${kemi_sisasatama_s1}, Kirkkonummi klo ${kirkkonummi_urheilupuisto_s1}, Kaarina klo ${kaarina_keskusta_s1}, Levi klo ${kittila_levi_s1_eve}, Tornio kahdesti. Kaupunkien ja järjestäjien ilmoitukset sekä lupapäätökset."
   }
 }

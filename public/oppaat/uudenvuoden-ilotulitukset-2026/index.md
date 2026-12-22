@@ -1,7 +1,7 @@
 # Uudenvuoden ilotulitukset 2026 kaupungeittain: ajat ja paikat to 31.12.
 
 - Kanoninen sivu: https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/
-- Päivitetty: 2026-12-22
+- Päivitetty: 2026-12-23
 - Ensisijainen lähde: [Kaupunkien ja järjestäjien ilmoitukset; lähde jokaisen kohdan lopussa](https://tapahtumat.hel.fi/fi/tapahtumat/helsinki:agqnqjjfku)
 
 Tampereen ilotulitus on Ratinan suvannossa klo 22 ja Turun kaupungin ilotulitus Samppalinnanmäellä keskiyöllä. Helsingin Kansalaistorilla nähdään pyro- ja lasershow keskiyöllä. Lahden ja Jyväskylän kaupungit eivät järjestä ilotulitusta. Taulukossa ovat muiden paikkakuntien ajat ja paikat. Tarkista mahdolliset muutokset järjestäjän sivulta.
@@ -41,7 +41,7 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 | Kemi | Klo 19 ilotulitus, tapahtuma 19–19.30 | Kontionkadun asukaspuisto |
 | Kemijärvi | Klo 17.45 kynttiläkulkue, puhe klo 18. Ilotulitusta ei ole ilmoitettu. | Kulttuurikeskus ja VPK:n talo |
 | Kerava | Klo 18 ilotulitus | Aurinkomäki |
-| Kirkkonummi | Klo 18 ilotulitus | keskusta |
+| Kirkkonummi | Klo 18.00–18.10 musiikki-ilotulitus | keskustan urheilupuisto |
 | Kittilä | 1.1. klo 00.00 ilotulitus | Levi |
 | Kittilä | Klo 18.10 ilotulitus | kirkonkylä |
 | Kiuruvesi | Klo 18.30 juhla alkaa, noin klo 19.20 ilotulitus | seurakuntatalon puistoalue |
@@ -145,10 +145,6 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 ### Uudenvuoden ilotulitus Oripäässä 2026
 
 - **Oripää, Mahdollisuuksien aukio**: to 31.12.2026 – MLL:n uudenvuoden ilotulitus klo 18.00–18.15. ([Oripään tapahtumat](https://oripaantapahtumat.fi/tapahtumat/uuden-vuoden-ilotulitus))
-
-### Uudenvuoden ilotulitus Kirkkonummella 2026
-
-- **Kirkkonummi, keskusta**: to 31.12.2026 – ilotulitus klo 18.00 Kirkkonummen keskustassa; järjestäjänä Kirkkonummen Ilotulitustaideyhdistys, tukijoina kunta ja paikalliset yritykset. ([Kirkkonummen Ilotulitustaideyhdistys KITY](https://www.kity.fi/))
 
 ### Uudenvuoden ilotulitus Järvenpäässä 2026
 
@@ -456,6 +452,10 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 
 - **Maarianhamina, Miramarpuisto**: to 31.12.2026 – kaupungin musiikki-ilotulitus keskiyöllä klo 24, toteuttajana ahvenanmaalainen JoHo Pyro. Paras katselupaikka on Miramarpuiston ylätasanne kaupunginkirjaston vieressä (Strandgatan 29). Liikennejärjestelyistä kaupunki tiedottaa ennen aattoa. ([Maarianhaminan kaupunki](https://www.mariehamn.ax/kalender/nyarsfyrverkeri))
 
+### Uudenvuoden ilotulitus Kirkkonummella 2026
+
+- **Kirkkonummi, keskustan urheilupuisto**: to 31.12.2026 – musiikin tahtiin ajoitettu ilotulitus klo 18.00–18.10 keskustan urheilupuistossa (Vanha Rantatie 8), maksuton ja kaikille avoin. Järjestäjinä kunta, Kirkkonummen Ilotulitustaideyhdistys ja paikalliset toimijat. Lähialueella voi olla ajoneuvojen siirtokehotuksia. ([Kirkkonummen kunta 22.12.2026](https://kirkkonummi.fi/kirkkonummella-jarjestetaan-jalleen-perinteinen-uudenvuoden-ilotulitus/))
+
 ## Jyväskylä: ei kaupungin ilotulitusta 2026
 
 Jyväskylän kaupunki ei järjestä uudenvuoden ilotulitusta tänäkään vuonna. Uudenvuodenaattona on kaksi maksutonta tapahtumaa: lapsiperheille Mäki-Matin perhepuistossa klo 14–17 ja 13–20-vuotiaille Veturitalleilla klo 18–23. [Jyväskylän kaupunki 18.12.2026](https://www.jyvaskyla.fi/uutiset/2026-12-18_uutta-vuotta-juhlitaan-jyvaskylassa-nuorten-ja-lapsiperheiden-tapahtumissa-kaupunki-ei-jarjesta).
@@ -496,6 +496,10 @@ Varsinais-Suomen pelastuslaitoksen mukaan Turussa, Naantalissa, Raisiossa, Parai
 
 Kainuun pelastuslaitos on kieltänyt omien ilotulitteiden ampumisen Kajaanin keskusta-alueella ja Kajaaninjoen ympäristössä 31.12.2026 klo 18 – 1.1.2027 klo 02. Kieltoalue on merkitty kaupungin tiedotteen karttaan (21.12.2026). [Kajaanin kaupunki: Vuodenvaihteen ilotulituskielto](https://kajaani.fi/tiedotteet/vuodenvaihteen-ilotulituskielto-kaupungin-keskusta-alueella-ja-kajaaninjoen-ymparistossa/).
 
+## Kieltoalueet Levillä, Kemissä ja Torniossa
+
+Lapin pelastuslaitos on kieltänyt omien ilotulitteiden käytön 31.12.2026 klo 18 – 1.1.2027 klo 02 Kittilän Levikeskuksen eturinteiden alueella, Kemin Sauvosaaressa ja Tornion Suensaaressa. Kielto ei koske järjestettyjä ilotulitusnäytöksiä. Tarkat rajat näkyvät pelastuslaitoksen kartoista (21.12.2026). [Lapin pelastuslaitos: Uudenvuoden ilotulituskiellot Lapissa](https://pelastustoimi.fi/-/uudenvuoden-ilotulituskiellot-lapissa).
+
 ## Kieltoalue Lahden keskustassa
 
 Päijät-Hämeen pelastuslaitoksen asettamalla käyttökieltoalueella Lahden keskustassa omien ilotulitteiden käyttö on kiellettyä myös uudenvuoden sallittuna aikana 31.12. klo 18 – 1.1. klo 02. Kielto on pysyvä; tarkistettu pelastuslaitoksen sivulta 21.12.2026. [Päijät-Hämeen pelastuslaitos: Ilotulitteet](https://pelastustoimi.fi/paijat-hame/palvelut/neuvonta-ja-valvonta/ilotulitteet).
@@ -510,7 +514,7 @@ Pohjanmaan pelastuslaitoksen kieltoalueilla omien ilotulitteiden käyttö on kie
 
 ## Muut kaupungit
 
-Muiden pelastuslaitosten vuoden 2026 kieltoalueita (esimerkiksi Jyväskylän ja Joensuun keskustat, joissa käyttö oli kielletty viime vuonna) ei ollut vielä julkaistu 22.12.2026. Tarkista oman alueesi rajoitukset pelastuslaitokselta ennen aattoa.
+Muiden pelastuslaitosten vuoden 2026 kieltoalueita (esimerkiksi Jyväskylän ja Joensuun keskustat, joissa käyttö oli kielletty viime vuonna) ei ollut vielä julkaistu 23.12.2026. Tarkista oman alueesi rajoitukset pelastuslaitokselta ennen aattoa.
 
 ## Paikalliset rajoitukset
 
