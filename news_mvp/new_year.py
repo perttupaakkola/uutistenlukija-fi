@@ -244,7 +244,11 @@ def guide(path, origin, anchor, now):
     # Avoid advertising a cancelled performance there.
     cancelled = any(event['status'] == 'cancelled' for event in events)
     description = service['summary'] if cancelled else Template(_copy(data['description'])).substitute(clocks)
-    answer = service['summary'] if cancelled else Template(_copy(data['answer'])).substitute(clocks)
+    # A rewritten lead applies from its revision time; earlier renders keep the released one.
+    lead = data['answer']
+    if (newer := data.get('answer_revision')) and timestamp(newer['revised_at']) <= now:
+        lead = newer['text']
+    answer = service['summary'] if cancelled else Template(_copy(lead)).substitute(clocks)
     return dict(path=path, title=title, service=service, updated=updated.isoformat(),
                 description=description, answer=answer,
                 source=data['source'], source_label=_copy(data['source_label']),

@@ -54,6 +54,11 @@
       "revised_at": "2026-12-22T12:58:32+02:00"
     },
     {
+      "heading": "Kaupungit, jotka eivät ole ilmoittaneet ilotulituksesta",
+      "text": "Vantaan, Porvoon, Hyvinkään, Riihimäen, Salon, Kotkan, Haminan, Tuusulan ja Nokian omilta sivuilta ei löytynyt 22.12.2026 tietoa kaupungin tai kunnan järjestämästä uudenvuoden ilotulituksesta. Asukasyhdistykset ja yritykset voivat silti järjestää omiaan. Vantaalta ja Tuusulasta lähimpiä listan tapahtumia ovat Helsingin Kansalaistori, Keravan Aurinkomäki klo 18 ja Järvenpään Haarajoki klo 17, Porvoosta Askola klo 17 ja 20 sekä Sipoon Nikkilä klo 18 ja Salosta Paimion Jokipuisto klo 18.",
+      "revised_at": "2026-12-22T21:11:00+02:00"
+    },
+    {
       "heading": "Milloin ilotulitteita saa ampua?",
       "text": "Kuluttajille myytäviä ilotulitteita saa käyttää ilman ilmoitusta torstaina 31.12.2026 klo 18.00 – perjantaina 1.1.2027 klo 02.00. Muuna aikana käyttöön tarvitaan pelastuslaitoksen lupa. Ilotulitus on kielletty kovalla tuulella ja maastopalovaroituksen aikana, ja ilotulitteet on kielletty alle 18-vuotiailta ja päihtyneiltä, myös tähtisädetikut.",
       "source": {
@@ -150,7 +155,17 @@
         "url": "https://pelastustoimi.fi/ita-uusimaa/lomakkeet-ja-ohjeet/ilotulitteet-tehosteet-tulenteko",
         "credit": "Itä-Uudenmaan pelastuslaitos: Ilotulitteet, tehosteet ja tulenteko"
       },
-      "revised_at": "2026-12-21T20:54:44+02:00"
+      "revised_at": "2026-12-21T20:54:44+02:00",
+      "superseded_at": "2026-12-22T21:11:00+02:00"
+    },
+    {
+      "heading": "Kieltoalueet Porvoossa ja Loviisassa",
+      "text": "Porvoon keskustassa ilotulitteiden käyttö on kielletty ympäri vuoden: kieltoalueeseen kuuluvat Vanha Porvoo, Linnamäki, empirekaupunginosa ja tori. Kielto koskee myös Kilpilahden yritysaluetta ja Loviisan voimalaitoksen aluetta. Itä-Uudenmaan pelastuslaitoksen päätös on ollut voimassa 8.12.2025 lähtien; tarkistettu 22.12.2026.",
+      "source": {
+        "url": "https://pelastustoimi.fi/ita-uusimaa/lomakkeet-ja-ohjeet/ilotulitteet-tehosteet-tulenteko",
+        "credit": "Itä-Uudenmaan pelastuslaitos: Ilotulitteet, tehosteet ja tulenteko"
+      },
+      "revised_at": "2026-12-22T21:11:00+02:00"
     },
     {
       "heading": "Kieltoalueet Pohjanmaalla",
@@ -3517,6 +3532,210 @@
         "reference": "Checked 22.12.2026 against the linked municipal page or decision (date 31.12.2026, time and place).",
         "review_sha256": "f183c563f8ee10dbab43ed7907591fbe51d59b2a5fce9292e59f3cf648db04b1"
       }
+    },
+    {
+      "id": "uv26-askola-korttia",
+      "town": "Askola",
+      "locative": "Askolassa",
+      "venue": "Korttia",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Ilotulitus",
+          "start": "2026-12-31T17:00+02:00"
+        }
+      ],
+      "programme": "Klo ${s1} ilotulitus",
+      "detail": "– Askola-Areenan ja paikallisten yrittäjien ilotulitus Korttian kylässä klo ${s1}, toteuttaja Suomen Pyrotekniikka. Maksuton.",
+      "issuer": "Askola-Areena",
+      "sources": [
+        {
+          "url": "https://www.itavayla.fi/vapaalla/askolassa-uutta-vuotta-juhlistetaan-kahdella-ilotulituksella-6.2.88024.9e7003d203",
+          "credit": "Itäväylä 21.12.2026"
+        }
+      ],
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-22T21:11+02:00",
+      "revised_at": "2026-12-22T21:11+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 22.12.2026 against the linked organiser or municipal page (date 31.12.2026, time and place).",
+        "review_sha256": "39c78407a85f3f89bd8af4a5896223a1b021c64b9bd25373ba706d26bf5ff041"
+      }
+    },
+    {
+      "id": "uv26-askola-areena",
+      "town": "Askola",
+      "locative": "Askolassa",
+      "venue": "Askola-Areena",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Tarjoilu",
+          "start": "2026-12-31T19:00+02:00"
+        },
+        {
+          "label": "Ilotulitus",
+          "start": "2026-12-31T20:00+02:00"
+        }
+      ],
+      "programme": "Klo ${s1} tarjoilu alkaa, ${s2} ilotulitus",
+      "detail": "– ilotulitus klo ${s2} Askola-Areenalla. Grillimakkaraa ja glögiä klo ${s1} alkaen, ja ennen näytöstä kunnanvaltuuston puheenjohtajan Hanna Simolan uudenvuodentoivotus. Maksuton.",
+      "issuer": "Askola-Areena",
+      "sources": [
+        {
+          "url": "https://www.itavayla.fi/vapaalla/askolassa-uutta-vuotta-juhlistetaan-kahdella-ilotulituksella-6.2.88024.9e7003d203",
+          "credit": "Itäväylä 21.12.2026"
+        }
+      ],
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-22T21:11+02:00",
+      "revised_at": "2026-12-22T21:11+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 22.12.2026 against the linked organiser or municipal page (date 31.12.2026, time and place).",
+        "review_sha256": "a32da490f5f74f1fe6d7f09c7ef8da3bc39418743e0c1a8b9114c631e03ae171"
+      }
+    },
+    {
+      "id": "uv26-rusko-vahto",
+      "town": "Rusko",
+      "locative": "Ruskolla",
+      "venue": "Vahto",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Ilotulitus",
+          "start": "2026-12-31T18:30+02:00"
+        }
+      ],
+      "programme": "Klo ${s1} alkaen ilotulitus",
+      "detail": "– Vahdon VPK:n perinteinen ilotulitus Vahdossa klo ${s1} alkaen, toteuttaja Suomen Pyrotekniikka. Ammutaan pellolta paloaseman eteläpuolelta (Puhdistamontie 1). Kellonaika on kunnan lupapäätöksestä 20.10.2026; säävaraus.",
+      "issuer": "Vahdon VPK",
+      "sources": [
+        {
+          "url": "https://www.facebook.com/vahdonvpk",
+          "credit": "Vahdon VPK; Ruskon kunnan lupapäätös 20.10.2026 § 38"
+        }
+      ],
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-22T21:11+02:00",
+      "revised_at": "2026-12-22T21:11+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 22.12.2026 against the linked organiser or municipal page (date 31.12.2026, time and place).",
+        "review_sha256": "b49a9ca535dcddb80bf5b088b7fa16915ad6f87c54775384aeb548739dd5a605"
+      }
+    },
+    {
+      "id": "uv26-kotka-haapasaari",
+      "town": "Kotka",
+      "locative": "Kotkassa",
+      "venue": "Haapasaari",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Ilotulitus",
+          "start": "2027-01-01T00:00+02:00"
+        }
+      ],
+      "programme": "1.1. klo ${s1_full} ilotulitus saaressa",
+      "detail": "– Haapasaaren Osuuskaupan ilotulitus klo ${s1_eve} kioskin kalliolla Haapasaaren ulkosaaressa; saaressa olijoita pyydetään ampumaan omat rakettinsa samassa paikassa. Kaupungin omaa ilotulitusta Kotkan sivuilla ei ollut 22.12.2026.",
+      "issuer": "Haapasaaren Osuuskauppa",
+      "sources": [
+        {
+          "url": "https://haapasaari.net/tapahtumat/",
+          "credit": "Haapasaaren tapahtumakalenteri"
+        }
+      ],
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-22T21:11+02:00",
+      "revised_at": "2026-12-22T21:11+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 22.12.2026 against the linked organiser or municipal page (date 31.12.2026, time and place).",
+        "review_sha256": "a1054db39b7186c8265768ecc42cd5930af8db1ce7be0daf5907253709fc2e64"
+      }
+    },
+    {
+      "id": "uv26-kuopio-kivennapa",
+      "town": "Kuopio",
+      "locative": "Kuopiossa",
+      "venue": "Kivennapa",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Savusauna ja avanto",
+          "start": "2026-12-31T17:00+02:00",
+          "end": "2026-12-31T21:00+02:00"
+        },
+        {
+          "label": "Karaoke",
+          "start": "2026-12-31T18:00+02:00",
+          "end": "2027-01-01T00:00+02:00"
+        },
+        {
+          "label": "Ilotulitus",
+          "start": "2026-12-31T21:00+02:00"
+        }
+      ],
+      "programme": "Klo ${s3} ilotulitus järven rannalla",
+      "detail": "– Maatilamatkailu Kivennavan uusivuosi Suuri-Pieksän rannalla (Saarvontie 233, Pieksänkoski): ilotulitus klo ${s3}, vapaa pääsy. Karaokea klo ${s2} alkaen, savusauna ja avanto klo ${s1}–${e1} (15 €/hlö).",
+      "issuer": "Maatilamatkailu Kivennapa",
+      "sources": [
+        {
+          "url": "https://www.kivennapa.com/tapahtumat/kivennavan-uusivuosi-taivas-taynna-taikaa-ilma-taynna-rytmia/",
+          "credit": "Kivennapa 18.12.2026"
+        }
+      ],
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-22T21:11+02:00",
+      "revised_at": "2026-12-22T21:11+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 22.12.2026 against the linked organiser or municipal page (date 31.12.2026, time and place).",
+        "review_sha256": "3cffc6b25b77b6e7263bf1599789626a852b5880ceb9072102d3c25171a6cf05"
+      }
+    },
+    {
+      "id": "uv26-nurmijarvi-krannila-lupa",
+      "supersedes": "uv26-nurmijarvi-krannila",
+      "town": "Nurmijärvi",
+      "locative": "Nurmijärvellä",
+      "venue": "Krannila",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Ilotulitus",
+          "start": "2026-12-31T21:00+02:00",
+          "approximate": true
+        }
+      ],
+      "programme": "Noin klo ${s1} ilotulitus",
+      "detail": "– Krannilan asukasyhdistyksen perinteinen uudenvuoden ilotulitus noin klo ${s1} Kirkonkylän liikuntapuistossa (Suojalantie 2), kesto noin 10 minuuttia. Kunnan lupapäätöksessä 21.12.2026 näytöksen ajaksi on merkitty noin klo 21.15. Seurata voi liikuntapuiston pysäköintialueelta ja Loutinpuistosta, joissa on glögimyynti klo 20 alkaen; omia ilotulitteita ei saa ampua alueella. Maksuton.",
+      "issuer": "Krannilan asukasyhdistys",
+      "sources": [
+        {
+          "url": "https://tapahtumat.nurmijarvi.fi/fi-FI/page/645b3550ad19c54b292fb2cd",
+          "credit": "Nurmijärven tapahtumakalenteri"
+        },
+        {
+          "url": "https://nurmijarvi10.oncloudos.com/cgi/../vhp/202677575.PDF",
+          "credit": "Nurmijärven kunta, lupapäätös 21.12.2026"
+        }
+      ],
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-22T21:11+02:00",
+      "revised_at": "2026-12-22T21:11+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 22.12.2026 against the linked organiser or municipal page (date 31.12.2026, time and place).",
+        "review_sha256": "558e34620db020afea21e1f9ca948d5308f9a805464c199b13646ea3b92bf99c"
+      }
     }
-  ]
+  ],
+  "answer_revision": {
+    "revised_at": "2026-12-22T21:11:00+02:00",
+    "text": "Tampereen ilotulitus on Ratinan suvannossa klo ${tampere_ratina_s1} ja Turun kaupungin ilotulitus Samppalinnanmäellä keskiyöllä. Helsingin Kansalaistorilla nähdään pyro- ja lasershow keskiyöllä. Lahden ja Jyväskylän kaupungit eivät järjestä ilotulitusta. Taulukossa ovat muiden paikkakuntien ajat ja paikat. Tarkista mahdolliset muutokset järjestäjän sivulta."
+  }
 }

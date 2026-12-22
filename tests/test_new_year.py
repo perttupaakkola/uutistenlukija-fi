@@ -217,6 +217,12 @@ class NewYear(unittest.TestCase):
         live = guides.guides(datetime.now().astimezone())[31]
         self.assertGreaterEqual(len(live['events']), 57)
 
+    def test_rewritten_lead_applies_only_from_its_revision_time(self):
+        self.data['answer_revision'] = {'revised_at': '2026-12-31T10:00+02:00', 'text': 'Uusi johdanto.'}
+        self.assertEqual(self.build()['answer'], self.guide['answer'])
+        self.data['answer_revision']['revised_at'] = '2026-12-01T10:00+02:00'
+        self.assertEqual(self.build()['answer'], 'Uusi johdanto.')
+
     def test_primary_link_must_be_an_independent_source(self):
         self.data['source'] = 'https://yle.fi/a/1234'
         with self.assertRaisesRegex(ValueError, 'independent primary'):

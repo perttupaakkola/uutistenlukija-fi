@@ -4,7 +4,7 @@
 - Päivitetty: 2026-12-22
 - Ensisijainen lähde: [Kaupunkien ja järjestäjien ilmoitukset; lähde jokaisen kohdan lopussa](https://tapahtumat.hel.fi/fi/tapahtumat/helsinki:agqnqjjfku)
 
-Tampereen ilotulitus on Ratinan suvannossa klo 22. Raisiossa nähdään tulishow ja Joensuussa valotaidetta. Taulukosta näet myös, missä ohjelma tai paikka on vielä avoinna. Tarkista mahdolliset muutokset järjestäjän sivulta.
+Tampereen ilotulitus on Ratinan suvannossa klo 22 ja Turun kaupungin ilotulitus Samppalinnanmäellä keskiyöllä. Helsingin Kansalaistorilla nähdään pyro- ja lasershow keskiyöllä. Lahden ja Jyväskylän kaupungit eivät järjestä ilotulitusta. Taulukossa ovat muiden paikkakuntien ajat ja paikat. Tarkista mahdolliset muutokset järjestäjän sivulta.
 
 ## Tapahtumat lyhyesti
 
@@ -12,6 +12,8 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 
 | Kunta | Aika ja ohjelma | Paikka |
 | --- | --- | --- |
+| Askola | Klo 17 ilotulitus | Korttia |
+| Askola | Klo 19 tarjoilu alkaa, 20 ilotulitus | Askola-Areena |
 | Espoo | Klo 17 lastenohjelmaa, 18–22 Tapiolan valot. Ilotulitusta ei ole ilmoitettu. | Tapiolan keskus |
 | Eurajoki | Klo 19.30 ilotulitus | liikuntakeskus |
 | Halsua | Klo 20 hartaus kirkossa, 21 vastaanotto. Ilotulitusta ei ole ilmoitettu. | liikekeskuksen piha |
@@ -46,12 +48,14 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 | Kivijärvi | Klo 20–21 vastaanotto. Ilotulitusta ei ole ilmoitettu. | Satamatori |
 | Kokkola | Klo 19–19.30 lasten ja perheiden vastaanotto. Ilotulitusta ei ole ilmoitettu. | Kauppatori |
 | Kolari | 1.1. noin klo 00.00 ilotulitus | Ylläs |
+| Kotka | 1.1. klo 00.00 ilotulitus saaressa | Haapasaari |
 | Kouvola | Klo 18.15 musiikki-ilotulitus | Kauppakeskus Veturi |
 | Kuhmo | Klo 18.30–19.15 taikashow, 20 ilotulitus | Kuhmo-talo |
 | Kuopio | Klo 21 ilotulitus (kaupungin päätös) | Rahusenkangas |
 | Kuopio | Klo 21 ilotulitus Tahkon sillalla | Tahko |
 | Kuopio | Klo 22 ilotulitus | Bellanranta |
 | Kuopio | Klo 18 tapahtuma alkaa, 19 ilotulitus | Kaislastenlahti |
+| Kuopio | Klo 21 ilotulitus järven rannalla | Kivennapa |
 | Kurikka | Klo 20 alkaen ilotulitus | Kiuaskallio |
 | Kuusamo | Klo 17–18 lasten juhla ja ilotulitus, toinen ilotulitus 1.1. klo 00.00 | Ruka |
 | Laitila | Klo 18–20 juhla, 19.30 ilotulitus | Wirvoitusjuomatehdas |
@@ -88,6 +92,7 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 | Raisio | Klo 19.30 tulishow Kuumotus. Ilotulitusta ei ole ilmoitettu. | Playa del Raisio (Hahdenniemi) |
 | Rauma | Klo 18 koko perheen ilotulitus | Kaaron koulu |
 | Rovaniemi | Klo 17–18.30 koko perheen juhla Aalto-keskuksessa, 1.1. klo 00.00 ilotulitus | Kemijoen ranta |
+| Rusko | Klo 18.30 alkaen ilotulitus | Vahto |
 | Savonlinna | Klo 21.30–21.45 tulishow | Punkaharju, Kruunupuisto |
 | Savonlinna | Klo 21.30–22 vastaanotto Waahdon terassilla, 22 ilotulitus | keskusta |
 | Seinäjoki | Klo 19 juhla alkaa, puheiden jälkeen ilotulitus. Ei keskiyön näytöstä. | Lakeudenpuisto |
@@ -164,10 +169,6 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 
 - **Lohja, tori**: to 31.12.2026 – kaupungin ja Lohjan Yrittäjien maksuton uudenvuodenaaton juhla torilla (Kalevankatu 3) klo 16–24: avaus ja trubaduurimusiikkia klo 16, lasten Tenavat Torilla klo 18–20 (Mölyapinat, Skidit-disko ja Rönni-Peikko, Taikuri Jari ja Valosirkus Spektrin LED-valoshow) ja Lohjan Yrittäjien aikuisempi ilta klo 20–24. Ilotulitusta kaupunki ei ole ohjelmassa ilmoittanut. Keskustan pysäköinti on pääosin maksutonta kiekkopaikoilla. ([Lohjan kaupunki](https://www.lohja.fi/muut-uutiset/uudenvuoden-karkelot-lohjan-torilla-to-31-12-2026), [Tenavat Torilla 2026](https://www.lohja.fi/kulttuuri-vapaa-aika-liikunta/yleinen-kulttuuri/uusivuosi-2026/))
 
-### Uudenvuoden ilotulitus Nurmijärvellä 2026
-
-- **Nurmijärvi, Krannila**: to 31.12.2026 – Krannilan asukasyhdistyksen perinteinen uudenvuoden ilotulitus noin klo 21 Kirkonkylän liikuntapuistossa (Suojalantie 2), kesto noin 10 minuuttia. Seurata voi liikuntapuiston pysäköintialueelta ja Loutinpuistosta, glögimyynti klo 20 alkaen; tule mieluiten jalan tai pysäköi kunnantalon tai virastotalon alueelle. Maksuton. ([Nurmijärven tapahtumakalenteri](https://tapahtumat.nurmijarvi.fi/fi-FI/page/645b3550ad19c54b292fb2cd/ilotulitus-krannilassa-ke-31-12-2025-klo-21))
-
 ### Uudenvuoden ilotulitus Keravalla 2026
 
 - **Kerava, Aurinkomäki**: to 31.12.2026 – kaupungin uudenvuoden ilotulitus klo 18 Aurinkomäellä (Otavankuja 1), kesto noin 7–8 minuuttia; näytös on ajoitettu lapsille ja koko perheelle. Vapaa pääsy. ([Keravan tapahtumakalenteri](https://tapahtumat.kerava.fi/fi-FI/page/6b06aeec0d9e144d559431d5))
@@ -213,6 +214,7 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 - **Kuopio (Nilsiä), Tahko**: to 31.12.2026 – maksuton Tahkon uudenvuoden ilotulitus klo 21.00 Tahkon sillalla; korkeimmat tähtipommit nousevat noin 80 metriin, joten näytöstä voi katsoa kauempaakin. Sillan läpikulkuliikennettä rajoitetaan hetki ennen ilotulitusta ja noin 5 minuuttia sen jälkeen. Keskusaukion pysäköinti on rajallinen: lisätilaa on Tahkolaakson pohjukassa (Tahkolaaksontie 1), josta näytöstä voi katsoa Tahkolahden rannalta. Omien ilotulitteiden ampuminen Tahkon keskustassa on kielletty. Ennen ilotulitusta SuperParkin Sparkle-ilta perheille klo 19–21. ([Tahko.com, Tahkon ilotulitus 31.12.2026](https://www.tahko.com/tapahtuma/ilotulitus/), [Tahko Spa, uuden vuoden ohjelma 2026](https://tahkospa.fi/uusi-vuosi-tahkolla/))
 - **Kuopio, Bellanranta**: to 31.12.2026 – Iso-Kallan Panimon ilotulitus klo 22.00 Kallaveden rannalla Bellanrannassa; panimon oluthuone on auki klo 14–23. ([Bellanranta 20.12.2026](https://www.bellanranta.com/joulun-aukioloajat-bellanranta-2026))
 - **Kuopio, Kaislastenlahti**: to 31.12.2026 – Länsi-Kuopion kylien uuden vuoden tapahtuma klo 18 alkaen von Wrightin koulun pihalla (Annikki-veturin tie 3): kahvio, arpajaiset, makkaraa, paloauto ja työkoneita. Ilotulitus klo 19. ([Kuopion Seinä -tapahtumakalenteri](https://www.kuopionseina.fi/tapahtumat/lansi-kuopion-kylien-uuden-vuoden-tapahtuma-ja-ilotulitus/))
+- **Kuopio, Kivennapa**: to 31.12.2026 – Maatilamatkailu Kivennavan uusivuosi Suuri-Pieksän rannalla (Saarvontie 233, Pieksänkoski): ilotulitus klo 21, vapaa pääsy. Karaokea klo 18 alkaen, savusauna ja avanto klo 17–21 (15 €/hlö). ([Kivennapa 18.12.2026](https://www.kivennapa.com/tapahtumat/kivennavan-uusivuosi-taivas-taynna-taikaa-ilma-taynna-rytmia/))
 
 ### Uudenvuoden ilotulitus Varkaudessa 2026
 
@@ -441,6 +443,23 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 
 - **Kajaani, linnanrauniot**: to 31.12.2026 – koko kaupungin uudenvuoden juhla klo 18 Kajaanin linnan raunioiden ympäristössä Rantapuistossa: tulitaideduo Tuluxxian tulitaidetta ja erikoistehosteita sekä kaupunginvaltuuston puheenjohtajan Peppiina Kahakan uudenvuodenpuhe. Kesto noin 30 minuuttia, ja juhlaa voi seurata Kajaaninjoen rannoilta. Linnansilta on suljettu ajoneuvoilta klo 17–19. ([Kajaanin kaupunki 22.12.2026](https://kajaani.fi/tiedotteet/linnansilta-suljetaan-ajoneuvoliikenteelta-uudenvuoden-juhlan-ajaksi-31-12-klo-17-19/))
 
+### Uudenvuoden ilotulitus Askolassa 2026
+
+- **Askola, Korttia**: to 31.12.2026 – Askola-Areenan ja paikallisten yrittäjien ilotulitus Korttian kylässä klo 17, toteuttaja Suomen Pyrotekniikka. Maksuton. ([Itäväylä 21.12.2026](https://www.itavayla.fi/vapaalla/askolassa-uutta-vuotta-juhlistetaan-kahdella-ilotulituksella-6.2.88024.9e7003d203))
+- **Askola, Askola-Areena**: to 31.12.2026 – ilotulitus klo 20 Askola-Areenalla. Grillimakkaraa ja glögiä klo 19 alkaen, ja ennen näytöstä kunnanvaltuuston puheenjohtajan Hanna Simolan uudenvuodentoivotus. Maksuton. ([Itäväylä 21.12.2026](https://www.itavayla.fi/vapaalla/askolassa-uutta-vuotta-juhlistetaan-kahdella-ilotulituksella-6.2.88024.9e7003d203))
+
+### Uudenvuoden ilotulitus Ruskolla 2026
+
+- **Rusko, Vahto**: to 31.12.2026 – Vahdon VPK:n perinteinen ilotulitus Vahdossa klo 18.30 alkaen, toteuttaja Suomen Pyrotekniikka. Ammutaan pellolta paloaseman eteläpuolelta (Puhdistamontie 1). Kellonaika on kunnan lupapäätöksestä 20.10.2026; säävaraus. ([Vahdon VPK; Ruskon kunnan lupapäätös 20.10.2026 § 38](https://www.facebook.com/vahdonvpk))
+
+### Uudenvuoden ilotulitus Kotkassa 2026
+
+- **Kotka, Haapasaari**: to 31.12.2026 – Haapasaaren Osuuskaupan ilotulitus klo 24 kioskin kalliolla Haapasaaren ulkosaaressa; saaressa olijoita pyydetään ampumaan omat rakettinsa samassa paikassa. Kaupungin omaa ilotulitusta Kotkan sivuilla ei ollut 22.12.2026. ([Haapasaaren tapahtumakalenteri](https://haapasaari.net/tapahtumat/))
+
+### Uudenvuoden ilotulitus Nurmijärvellä 2026
+
+- **Nurmijärvi, Krannila**: to 31.12.2026 – Krannilan asukasyhdistyksen perinteinen uudenvuoden ilotulitus noin klo 21 Kirkonkylän liikuntapuistossa (Suojalantie 2), kesto noin 10 minuuttia. Kunnan lupapäätöksessä 21.12.2026 näytöksen ajaksi on merkitty noin klo 21.15. Seurata voi liikuntapuiston pysäköintialueelta ja Loutinpuistosta, joissa on glögimyynti klo 20 alkaen; omia ilotulitteita ei saa ampua alueella. Maksuton. ([Nurmijärven tapahtumakalenteri](https://tapahtumat.nurmijarvi.fi/fi-FI/page/645b3550ad19c54b292fb2cd), [Nurmijärven kunta, lupapäätös 21.12.2026](https://nurmijarvi10.oncloudos.com/cgi/../vhp/202677575.PDF))
+
 ## Lahti: ei kaupungin ilotulitusta 2026
 
 Lahden kaupunki ei järjestä uudenvuodenaattona 31.12.2026 ilotulitusta, valonäytöstä eikä uudenvuodenjuhlaa. Kaupunki kertoi 21.12.2026, että syynä ovat talouden sopeuttamistoimet. Radiomastot, vesitorni ja Aleksanterinkadun talvivalot ovat valaistuina myös vuodenvaihteessa. [Lahden kaupunki 21.12.2026](https://www.lahti.fi/uutiset/lahden-kaupunki-toivottaa-hyvaa-joulua-ja-uutta-vuotta-2027/).
@@ -448,6 +467,10 @@ Lahden kaupunki ei järjestä uudenvuodenaattona 31.12.2026 ilotulitusta, valon�
 ## Jyväskylä: ei kaupungin ilotulitusta 2026
 
 Jyväskylän kaupunki ei järjestä uudenvuoden ilotulitusta tänäkään vuonna. Uudenvuodenaattona on kaksi maksutonta tapahtumaa: lapsiperheille Mäki-Matin perhepuistossa klo 14–17 ja 13–20-vuotiaille Veturitalleilla klo 18–23. [Jyväskylän kaupunki 18.12.2026](https://www.jyvaskyla.fi/uutiset/2026-12-18_uutta-vuotta-juhlitaan-jyvaskylassa-nuorten-ja-lapsiperheiden-tapahtumissa-kaupunki-ei-jarjesta).
+
+## Kaupungit, jotka eivät ole ilmoittaneet ilotulituksesta
+
+Vantaan, Porvoon, Hyvinkään, Riihimäen, Salon, Kotkan, Haminan, Tuusulan ja Nokian omilta sivuilta ei löytynyt 22.12.2026 tietoa kaupungin tai kunnan järjestämästä uudenvuoden ilotulituksesta. Asukasyhdistykset ja yritykset voivat silti järjestää omiaan. Vantaalta ja Tuusulasta lähimpiä listan tapahtumia ovat Helsingin Kansalaistori, Keravan Aurinkomäki klo 18 ja Järvenpään Haarajoki klo 17, Porvoosta Askola klo 17 ja 20 sekä Sipoon Nikkilä klo 18 ja Salosta Paimion Jokipuisto klo 18.
 
 ## Milloin ilotulitteita saa ampua?
 
@@ -491,7 +514,7 @@ Päijät-Hämeen pelastuslaitoksen asettamalla käyttökieltoalueella Lahden kes
 
 ## Kieltoalueet Porvoossa ja Loviisassa
 
-Itä-Uudenmaan pelastuslaitoksen ilotulitteiden ammuntakielto koskee 8.12.2025 lähtien Vanhan Porvoon aluetta, Kilpilahden yritysaluetta ja Loviisan voimalaitoksen aluetta. Rajat näkyvät pelastuslaitoksen kartalla; tarkistettu 21.12.2026. [Itä-Uudenmaan pelastuslaitos: Ilotulitteet, tehosteet ja tulenteko](https://pelastustoimi.fi/ita-uusimaa/lomakkeet-ja-ohjeet/ilotulitteet-tehosteet-tulenteko).
+Porvoon keskustassa ilotulitteiden käyttö on kielletty ympäri vuoden: kieltoalueeseen kuuluvat Vanha Porvoo, Linnamäki, empirekaupunginosa ja tori. Kielto koskee myös Kilpilahden yritysaluetta ja Loviisan voimalaitoksen aluetta. Itä-Uudenmaan pelastuslaitoksen päätös on ollut voimassa 8.12.2025 lähtien; tarkistettu 22.12.2026. [Itä-Uudenmaan pelastuslaitos: Ilotulitteet, tehosteet ja tulenteko](https://pelastustoimi.fi/ita-uusimaa/lomakkeet-ja-ohjeet/ilotulitteet-tehosteet-tulenteko).
 
 ## Kieltoalueet Pohjanmaalla
 
