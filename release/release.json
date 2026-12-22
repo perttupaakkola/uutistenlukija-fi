@@ -4,286 +4,24 @@
   "origin": "https://uutistenlukija.fi",
   "ga4_id": "G-35XERS8V6J",
   "source_commit": "93c3c37b17e99e34bebfcf19709d0fd5e7531940",
-  "job_id": "bb6aa20269d38cc248f2a540c951f10cd72479255082d9c1f4fcda3cb529c004",
-  "packet_sha256": "ede5a48c8582dd13a5c786ba2f8a33e9b37744338eaf6485cff85ca0f45153ac",
-  "draft_sha256": "bf33a1ab2ee1a34ea0dec987b94faa6b1eea26405d1635126fa59a995855ef8d",
-  "image_sha256": null,
+  "job_id": "faef16e65b7b013394d329a4552f05b85074844ab3e8940bf19dcfdb6d38ed9a",
+  "packet_sha256": "7fa189c7677ae8fcc6d9dab387fdf5f5d1734aff41d07132b0cde850a8e87e2b",
+  "draft_sha256": "00ba18d0aa101e8fd323304ea981fc3ff742f3594cb457a7c439a2bfeb800631",
+  "image_sha256": "86f8a48fb06f7132b90c9a1123dbb74860a8813f6cd50f0a0c28955eb67ed1ee",
   "text_only": {
     "policy": "official-text-v1",
     "policy_sha256": "d01ef84b79a4da8fa0dfa006a670e7fcb06acd84f4a5adaa43a0536b0f4742c8",
-    "provenance_sha256": "f5598fba4863505b8cc99c4a3ae6d191277f68505233f40231fa68c6733c5916"
+    "provenance_sha256": "d1504cb49606bf1151769c0bacdb72a78bf3f2cbe31f566013a5f5ac1898fd97"
   },
-  "stock_image": {
-    "alt": "Kuvituskuva: Teollisuusalueen korkeat metalliset tornit, putkistot ja säiliöt erottuvat lämpimässä auringonvalossa.",
-    "caption": "Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.",
-    "classifier_output": {
-      "category": "Talous",
-      "concepts": [
-        {
-          "depictable_scene": "Öljynjalostamon korkeat metalliset tislauskolonnit, putkistot ja pyöreät varastosäiliöt pilvisessä päivänvalossa laajana ulkokuvana.",
-          "must_avoid": [
-            "ihmiset, kasvot, kädet ja muut ruumiinosat",
-            "tulipalo, räjähdys tai onnettomuus",
-            "luettava teksti ja yhtiölogot"
-          ],
-          "must_show": [
-            "tall metal distillation columns",
-            "industrial pipes"
-          ],
-          "rank": 1,
-          "safe_to_generate": true,
-          "search_queries": [
-            "oil refinery distillation columns",
-            "öljynjalostamo Suomi",
-            "oil refinery pipes",
-            "petroleum refinery storage tanks"
-          ],
-          "subject": "jalostetut maaöljytuotteet ja öljynjalostamo"
-        },
-        {
-          "depictable_scene": "Suurjännitelinjan teräksiset ristikkopylväät ja niiden väliin kaartuvat johdot havumetsän halki kulkevalla johtoaukealla harmaan taivaan alla.",
-          "must_avoid": [
-            "ihmiset, kasvot, kädet ja muut ruumiinosat",
-            "salamointi, kipinät tai vaurioituneet johdot",
-            "luettava teksti ja yhtiölogot"
-          ],
-          "must_show": [
-            "steel lattice power pylons",
-            "overhead power lines"
-          ],
-          "rank": 2,
-          "safe_to_generate": true,
-          "search_queries": [
-            "high voltage power lines",
-            "voimajohto Suomi",
-            "steel transmission towers forest",
-            "sähkölinja metsä"
-          ],
-          "subject": "sähkö ja voimajohdot"
-        },
-        {
-          "depictable_scene": "Suuria kiiltäviä teräskeloja riveissä teollisuushallin betonilattialla, kelojen kierteiset päädyt ja metallipinta näkyvissä lähietäisyydeltä.",
-          "must_avoid": [
-            "ihmiset, kasvot, kädet ja muut ruumiinosat",
-            "luettava teksti, etiketit ja yhtiölogot"
-          ],
-          "must_show": [
-            "large rolled steel coils"
-          ],
-          "rank": 3,
-          "safe_to_generate": true,
-          "search_queries": [
-            "steel coils warehouse",
-            "teräskelat varasto",
-            "rolled steel coils",
-            "steel coil industrial hall"
-          ],
-          "subject": "perusmetallit ja teräskelat"
-        }
-      ],
-      "version": "article-first-v1"
-    },
-    "credit": "Photo by Red Shuheart on Unsplash",
-    "depicted": null,
-    "generated": false,
-    "hotlink": true,
-    "license": "Unsplash License",
-    "license_url": "https://unsplash.com/license",
-    "pixel_review": {
-      "alt_fi": "Teollisuusalueen korkeat metalliset tornit, putkistot ja säiliöt erottuvat lämpimässä auringonvalossa.",
-      "approved": true,
-      "article_text_sha256": "15bb05bbc50133aa7669850d757b7826eeaccb3a84ee45dfc70b15ee3f50c0c0",
-      "concept_sha256": "cbc75aeb5c7d510865935356a3a8d29b904787c86b18be8bce5c972062cd74e5",
-      "description": "An industrial complex with tall metal processing columns, extensive pipes, cylindrical tanks and a crane in warm low sunlight. No people are visible.",
-      "fit_score": 9,
-      "image_sha256": "45b3de83c85ebce99ffd38c3e8c175a3f06363f14961d78684b113cea7cad56d",
-      "model": "codex-oauth:gpt-6.1-sol",
-      "must_show_visible": [
-        true,
-        true
-      ],
-      "no_people": true,
-      "reason": "The visible refinery structures and pipework concretely illustrate refined petroleum products, which the article identifies as a contributor to producer price increases. Both required elements are clearly visible. The warm sunlight differs from the concept's cloudy daylight, and small tank markings are visible.",
-      "reviewed_at": "2026-12-22T10:53:05.862198+00:00"
-    },
-    "pixels": {
-      "height": 1024,
-      "mode": "RGB",
-      "variance": 7991.4,
-      "width": 1536
-    },
-    "relevance_check": {
-      "accepted": true,
-      "evidence": "An industrial complex with tall metal processing columns, extensive pipes, cylindrical tanks and a crane in warm low sunlight. No people are visible.",
-      "matched": [
-        "columns",
-        "industrial",
-        "metal",
-        "pipes",
-        "tall"
-      ],
-      "method": "vision",
-      "reason": "Exact-pixel full-article score meets the 8/10 threshold"
-    },
-    "selection_evidence": {
-      "article_text_sha256": "15bb05bbc50133aa7669850d757b7826eeaccb3a84ee45dfc70b15ee3f50c0c0",
-      "decision_sha256": "5fe51b86fdc3ead372bb2587327e6149b337155ee9d0ca36df3ec819385efee9",
-      "minimum_real_fit": 8,
-      "searches": [
-        {
-          "candidates": [],
-          "concept_rank": 1,
-          "outcome": "no_qualifying_candidate",
-          "provider": "archive-image",
-          "queries": [
-            "already deployed rights-pinned image"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 1,
-          "outcome": "no_qualifying_candidate",
-          "provider": "pexels",
-          "queries": [
-            "oil refinery distillation columns",
-            "öljynjalostamo Suomi",
-            "oil refinery pipes"
-          ]
-        },
-        {
-          "candidates": [
-            {
-              "approved": true,
-              "fit_score": 9,
-              "image_sha256": "45b3de83c85ebce99ffd38c3e8c175a3f06363f14961d78684b113cea7cad56d",
-              "license": "Unsplash License",
-              "reason": "The visible refinery structures and pipework concretely illustrate refined petroleum products, which the article identifies as a contributor to producer price increases. Both required elements are clearly visible. The warm sunlight differs from the concept's cloudy daylight, and small tank markings are visible.",
-              "source_url": "https://unsplash.com/photos/industrial-refinery-towers-and-crane-eXblvZg_ulc?utm_source=uutistenlukija&utm_medium=referral"
-            }
-          ],
-          "concept_rank": 1,
-          "outcome": "accepted",
-          "provider": "unsplash",
-          "queries": [
-            "oil refinery distillation columns",
-            "öljynjalostamo Suomi",
-            "oil refinery pipes"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 2,
-          "outcome": "no_qualifying_candidate",
-          "provider": "archive-image",
-          "queries": [
-            "already deployed rights-pinned image"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 2,
-          "outcome": "no_qualifying_candidate",
-          "provider": "pexels",
-          "queries": [
-            "high voltage power lines",
-            "voimajohto Suomi",
-            "steel transmission towers forest"
-          ]
-        },
-        {
-          "candidates": [
-            {
-              "approved": true,
-              "fit_score": 8,
-              "image_sha256": "c386da767a0f48c2aded7450e6531e5c272a2f31de8d8b1baa57172d412790a2",
-              "license": "Unsplash License",
-              "reason": "The visible pylons and overhead lines concretely illustrate electricity, which the article identifies as contributing to rising producer prices. Both required elements are clearly present, although the sunset and low tree line differ from the intended grey sky and forest corridor.",
-              "source_url": "https://unsplash.com/photos/a-couple-of-power-lines-sitting-next-to-each-other-FXw3zkbqd0w?utm_source=uutistenlukija&utm_medium=referral"
-            }
-          ],
-          "concept_rank": 2,
-          "outcome": "accepted",
-          "provider": "unsplash",
-          "queries": [
-            "high voltage power lines",
-            "voimajohto Suomi",
-            "steel transmission towers forest"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 3,
-          "outcome": "no_qualifying_candidate",
-          "provider": "archive-image",
-          "queries": [
-            "already deployed rights-pinned image"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 3,
-          "outcome": "no_qualifying_candidate",
-          "provider": "pexels",
-          "queries": [
-            "steel coils warehouse",
-            "teräskelat varasto",
-            "rolled steel coils"
-          ]
-        },
-        {
-          "candidates": [
-            {
-              "approved": true,
-              "fit_score": 9,
-              "image_sha256": "eca30e6f643ea9f8c8b1b452e66f0521b569ca63ccc10dde5419d17d3dba9b39",
-              "license": "Unsplash License",
-              "reason": "The visible large steel coils match the selected concept and concretely illustrate the base metals explicitly mentioned as contributing to the monthly increase in producer prices. The photograph does not establish price changes itself, but has no visible defects that undermine its relevance.",
-              "source_url": "https://unsplash.com/photos/rolls-of-steel-are-lined-up-in-a-warehouse--kWkoUkFyp0?utm_source=uutistenlukija&utm_medium=referral"
-            }
-          ],
-          "concept_rank": 3,
-          "outcome": "accepted",
-          "provider": "unsplash",
-          "queries": [
-            "steel coils warehouse",
-            "teräskelat varasto",
-            "rolled steel coils"
-          ]
-        }
-      ],
-      "selected": {
-        "concept_rank": 1,
-        "fit_score": 9,
-        "image_sha256": "45b3de83c85ebce99ffd38c3e8c175a3f06363f14961d78684b113cea7cad56d",
-        "kind": "real"
-      },
-      "version": "article-first-v1"
-    },
-    "source_url": "https://unsplash.com/photos/industrial-refinery-towers-and-crane-eXblvZg_ulc?utm_source=uutistenlukija&utm_medium=referral",
-    "stock_provenance": {
-      "download_tracking": {
-        "successful": true,
-        "url": "https://api.unsplash.com/photos/eXblvZg_ulc/download?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxMHx8b2lsJTIwcmVmaW5lcnklMjBkaXN0aWxsYXRpb24lMjBjb2x1bW5zfGVufDB8MHx8fDE3OTc5MzY3NzZ8MA"
-      },
-      "image_url": "https://images.unsplash.com/photo-1786532852258-8305f40f9925?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxMHx8b2lsJTIwcmVmaW5lcnklMjBkaXN0aWxsYXRpb24lMjBjb2x1bW5zfGVufDB8MHx8fDE3OTc5MzY3NzZ8MA&w=1536&q=80&fm=jpg&fit=crop",
-      "photo_id": "eXblvZg_ulc",
-      "photo_url": "https://unsplash.com/photos/industrial-refinery-towers-and-crane-eXblvZg_ulc?utm_source=uutistenlukija&utm_medium=referral",
-      "photographer": "Red Shuheart",
-      "photographer_url": "https://unsplash.com/@mirrors_are_more_fun?utm_source=uutistenlukija&utm_medium=referral",
-      "provider": "unsplash",
-      "query": "oil refinery distillation columns",
-      "retrieved_at": "2026-12-22T10:52:56Z"
-    },
-    "stock_provenance_sha256": "e969ab3ad6aba54f734dff26f5fac2df061e7043f478fafc72647268e9904253",
-    "url": "https://images.unsplash.com/photo-1786532852258-8305f40f9925?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxMHx8b2lsJTIwcmVmaW5lcnklMjBkaXN0aWxsYXRpb24lMjBjb2x1bW5zfGVufDB8MHx8fDE3OTc5MzY3NzZ8MA&w=1536&q=80&fm=jpg&fit=crop"
-  },
-  "new_article_files": [],
+  "new_article_files": [
+    "uutiset/nuorten-tyottomyysaste-nousi-25-7-prosenttiin-marraskuussa-faef16e65b7b/index.html"
+  ],
   "files": {
     "0bce47347326f83e8507a46c6b0c3bdb.txt": "f1a2b584ad8690f8447736e1c18c93360e63182fd2e6fe49ec7359a97c9b40c5",
     "404.html": "74b2d7fc1dae67357db02ca05931292837b7bb66fb1a9074045721d4e36141e4",
-    "_redirects": "ea2076840d0341ac654a1922a48121647f03377cdf7f18e9e50b0d421a3c88da",
+    "_redirects": "62721f94f3202012acbbe74da2d9757f4dabaf2204846dd296bb7cd354e1e866",
     "ai-kuvat/index.html": "a8b2392533a1ce9f54d2e493247e7afb90567e2e1aa1595fbea0ca43cab30278",
-    "assets/search-index.json": "225809a6d802939d1bf99bd3484eb52ba5cc968475c3356afe4fed9331ced78a",
+    "assets/search-index.json": "8711b0343de29017807e846e606d2ae7b885538b5938492000f555552f4e7776",
     "categories/kotimaa/index.html": "2e348442eba1ead22e31b5f2eda432fafb2412b46a65ac93752f0ba123293bba",
     "categories/kotimaa/rss.xml": "88949e9caf335a8c82d90d79ca204b33afc0c1b9bff186443cc4e0e202333c1d",
     "categories/kotimaa/sivu/10/index.html": "b5dc9e56364857b8847e5b6e11dc47a412a6ddcda781932d17dbbbee8047f82f",
@@ -322,15 +60,15 @@
     "categories/kulttuuri/sivu/2/index.html": "85e13a9291f2eb6330a9b453c785af8a2230f99679b9b1e33855d1f6fcf1b8a8",
     "categories/kulttuuri/sivu/3/index.html": "0bd8557c8f83f9151325c6f9fe87f7a84875f44728752200badc9d17b1e59102",
     "categories/kulttuuri/sivu/4/index.html": "dae1ba80bdde130cb4b27cd590b3251b62e8db2ff639cd50811636d5cd000a6b",
-    "categories/talous/index.html": "58dd8b26c73558d9a8e10bb5fb7bcc6adaae7e88f20ae513367d154af80309ab",
-    "categories/talous/rss.xml": "f87d302ed19628c3f7315cc9d7297cf52e8b999be318d9ff2c7ba90e4b475d7d",
-    "categories/talous/sivu/2/index.html": "ea09553677864b51de32ac9dd3296f7713dfa7e4bd6403e26e5e21b65f377a9d",
-    "categories/talous/sivu/3/index.html": "5e1521db54e29835398a5636cf27d764944a6c6353cbf044ba22bc0f39f057e5",
-    "categories/talous/sivu/4/index.html": "ca202cc381fe170cee5e0c6e5cd75be9ead1b48e1a689f4c81f840bb9fc46391",
-    "categories/talous/sivu/5/index.html": "0c9e699742d02348da623a8ef93681fe3ffc55ed37da0f7a34349dc468f47515",
-    "categories/talous/sivu/6/index.html": "86e435a0c15206eff1792e03a7e0705fee948e2cfbe5786061a973480221cf5a",
-    "categories/talous/sivu/7/index.html": "e901e66fdcddd9bd6f8e6879f77894820fe254913c13da37102f01517bdb9c4b",
-    "categories/talous/sivu/8/index.html": "099f104bd4c807c9275a1a2c53afb4b1dab7ed36dc9fc26eb2bcca4049be74fd",
+    "categories/talous/index.html": "418a70a6465106223e47f8cafd6addd64957b9f9507d9eb8c05377848660ca8a",
+    "categories/talous/rss.xml": "c060ec80fc40a02deac6b1c5234debf2f3b99477f2b8a4fe6f645b356337e9a7",
+    "categories/talous/sivu/2/index.html": "6e85167e667854abc15d66af35f2ad8d00e47bf363da284134abf4e3018ff6a7",
+    "categories/talous/sivu/3/index.html": "35f63208d72b3a17de2fa1edfb9b4ed67bcd511e6e0a04693e8f7f76a54e799d",
+    "categories/talous/sivu/4/index.html": "e3f4b0989b970e5462cf87edcbe61a55cff081f81993544a89fe83f165fff168",
+    "categories/talous/sivu/5/index.html": "fbc4a8b19efdd49c9d5af420c559a0ef0058aff20a217c21ee71fd4565ce6600",
+    "categories/talous/sivu/6/index.html": "8fb6c1d033c06d51ca1dc1b66b6295fae7211f30505b2af8aca190d8c60a69e5",
+    "categories/talous/sivu/7/index.html": "fe8419a322804d3ed56228fc3ae36541a12408b948176eead93893c547225837",
+    "categories/talous/sivu/8/index.html": "560c42d603b66b5766fd2347cac129c9d9059dd4ff65fb1b923a4cf99f184c59",
     "categories/teknologia/index.html": "1f388de201091c432744fb6f83158a26d1f769cdeb2c1f47a7055699d3ed975c",
     "categories/tiede/index.html": "57ee71f240f3202e60aa45344023ce786974080031d38de823fd90288604be29",
     "categories/tiede/rss.xml": "cc465d4da70314ef8640d307d02c47a6977d709aa3339bda1dbd7cde866928b3",
@@ -344,7 +82,7 @@
     "data/junavahti-history.json": "355f0eadfa54632f8e4178fb27d015d60a9bf4db4b1ead5f7077415fdf62ebc0",
     "favicon.ico": "a3e9191f39ad1a254e6e26137eb27fc6d897c45aab4d70c57aa3bfd30848be9f",
     "haku/index.html": "f8f52d1e7d672fd55873f50b1352f09a6a5dae53f33cb8d54ccf6ab0990dd1bc",
-    "index.html": "25cf27862b443f75834590cfde643581c48156610c0643dfcb116cd6bcef7350",
+    "index.html": "0446f8188ceaefe4d5e46631a6ee6db8c8d0af8ff0da523182216a6d7619fc50",
     "junavahti/index.html": "dbdf0a56cbe46a6097576582d88fc86e24798d44463ec074187375bdfb0b1861",
     "junavahti/junavahti.csv": "2d1efc4fa3a3ea29a1a65e4c27ff4716859471835413a0bc1a70907c557ac3d6",
     "kalenteri/kelan-maksupaivat-2027.ics": "80301437898cd87a6f349e81360ece706a0fbaff0c225e8d62b6dfb8c56ae4f9",
@@ -1156,6 +894,7 @@
     "mvp-assets/86cf119f885dbc08cead1d9f7e2d0a4128ebf864ed3d068febd3a24e5659c825.jpg": "86cf119f885dbc08cead1d9f7e2d0a4128ebf864ed3d068febd3a24e5659c825",
     "mvp-assets/86e219cfac2caefbc61a1589e719b3537de5df935b5aab1e41977c2ac9a2c0a6.jpg": "86e219cfac2caefbc61a1589e719b3537de5df935b5aab1e41977c2ac9a2c0a6",
     "mvp-assets/86ee5ece9ba9134b72f5e2de34d7355ba92a759078fac6a256a0b1e6ae104b7d.jpg": "86ee5ece9ba9134b72f5e2de34d7355ba92a759078fac6a256a0b1e6ae104b7d",
+    "mvp-assets/86f8a48fb06f7132b90c9a1123dbb74860a8813f6cd50f0a0c28955eb67ed1ee.jpg": "86f8a48fb06f7132b90c9a1123dbb74860a8813f6cd50f0a0c28955eb67ed1ee",
     "mvp-assets/87215827406e9bf658dd9a8cfec6ef83ccd69f8cf51c45ceeb88352969b1323e.jpg": "87215827406e9bf658dd9a8cfec6ef83ccd69f8cf51c45ceeb88352969b1323e",
     "mvp-assets/87503fd863a021c36b9b6f8313dac6eb12c501205b32b8a661e28bb37ef779cd.jpg": "87503fd863a021c36b9b6f8313dac6eb12c501205b32b8a661e28bb37ef779cd",
     "mvp-assets/8809fbd36cc239c7070f7c2f292493486f26c6f74d347a70aca5bba6a12dfea9.jpg": "8809fbd36cc239c7070f7c2f292493486f26c6f74d347a70aca5bba6a12dfea9",
@@ -1911,7 +1650,7 @@
     "mvp-assets/ffd38ad3ccfa538d38b43baba1f42c1d9d00c6a1f9c4b027ab925a61d5f80974.jpg": "ffd38ad3ccfa538d38b43baba1f42c1d9d00c6a1f9c4b027ab925a61d5f80974",
     "mvp-assets/ffe1ad8b8cdf278f466f2f1d643cd6aea5028a774b62856acac2220d502d66da.jpg": "ffe1ad8b8cdf278f466f2f1d643cd6aea5028a774b62856acac2220d502d66da",
     "mvp-assets/fff5bba226ac75008c92d270c58cb9a1aa786cb9706b34fcea217b81add872c3.jpg": "fff5bba226ac75008c92d270c58cb9a1aa786cb9706b34fcea217b81add872c3",
-    "mvp-assets/header-data.json": "437e74d96216a3e04073b91877718a4ac1f7cbde5ad69d20123f03ff16b84cb1",
+    "mvp-assets/header-data.json": "5fdcc111ed1faaae4f92fd07f9d14fa081f2c41b68640f28fba673aeb7b09943",
     "mvp-assets/header.js": "cc868695f8df082f46d450661e1703788e12c3d77f992dd2011100b097d7f360",
     "mvp-assets/images/apple-touch-icon.png": "5fadb5f25ffc7825df52d47d65a79cba7e0d04f057a29c7e4d03262900aac2f7",
     "mvp-assets/images/categories/kotimaa.jpg": "b6c59392b7191645fe4686781c8ba119a308afba16fbae0980d9c49e5d02c623",
@@ -1937,6 +1676,61 @@
     "mvp-assets/oma-kunta.js": "79b9290e587755e949e6f59b7743d48cf35e31537a4f224ef87cee4ce6696632",
     "mvp-assets/oma-kunta.json": "246319e9e32e583806d230883258d57e86f01dc533243bae823702bfea02c299",
     "mvp-assets/portal.js": "f1bf8af10cba602365381f066d77ed1689918fc6ae87b927da5ba26da38afe49",
+    "mvp-assets/responsive/00c7fdad5796f1b026f223b3d287cd98c40029d89de041dfcbb5302e8aadf76b-160-01f23f05a9ba069dfd28b6da7076e231e86f1172f3424559170c059dffda9a33.jpg": "01f23f05a9ba069dfd28b6da7076e231e86f1172f3424559170c059dffda9a33",
+    "mvp-assets/responsive/00c7fdad5796f1b026f223b3d287cd98c40029d89de041dfcbb5302e8aadf76b-320-00022078f8df99c1c52dc3a43887d015dc268b058c81188ad5644e58e0e3f6f3.jpg": "00022078f8df99c1c52dc3a43887d015dc268b058c81188ad5644e58e0e3f6f3",
+    "mvp-assets/responsive/0bbd392d293ae61c5791a52c3bc72471302ac2cb620d1670e2741e7d4f3db3a7-160-bba2ce289d535d2d89089af5e8e651fc533783e7332933555e5666e12f7eba99.jpg": "bba2ce289d535d2d89089af5e8e651fc533783e7332933555e5666e12f7eba99",
+    "mvp-assets/responsive/0bbd392d293ae61c5791a52c3bc72471302ac2cb620d1670e2741e7d4f3db3a7-320-e4549151a7a2fdf6d580b2e0b6c003e4ba70ad2ab1c811a587be28e28cc59630.jpg": "e4549151a7a2fdf6d580b2e0b6c003e4ba70ad2ab1c811a587be28e28cc59630",
+    "mvp-assets/responsive/28297391498dbdf782d29ff10ae9cd523c289f3a62332483cd19f96fe22aa627-160-f8b366374a67d966d282a055eb4058c137be27395c2d7f9e688957c7943088e3.jpg": "f8b366374a67d966d282a055eb4058c137be27395c2d7f9e688957c7943088e3",
+    "mvp-assets/responsive/28297391498dbdf782d29ff10ae9cd523c289f3a62332483cd19f96fe22aa627-320-9103363d120fc2ad0525614b665a679b9438b34a756232505b7ae18868fbc607.jpg": "9103363d120fc2ad0525614b665a679b9438b34a756232505b7ae18868fbc607",
+    "mvp-assets/responsive/3bd3c8320a3f28c34723073195f2cae5a62b2c1ad00d0885be4e4622c64285e5-160-4911e06a509be8418b1a59416a4ca7eacd7f4ffc61d03bffc1b40a677a7350f7.jpg": "4911e06a509be8418b1a59416a4ca7eacd7f4ffc61d03bffc1b40a677a7350f7",
+    "mvp-assets/responsive/3bd3c8320a3f28c34723073195f2cae5a62b2c1ad00d0885be4e4622c64285e5-320-62a4ca13507fd042f0d31496df028bfddfdce85e2ec169771ee1993d7ea40beb.jpg": "62a4ca13507fd042f0d31496df028bfddfdce85e2ec169771ee1993d7ea40beb",
+    "mvp-assets/responsive/471a956892f96a034cafa2d4a0bb7a58c296ed5907e9e4412497863b629e109b-160-6ad473c030bbf34d61efcad46ed13377a391ad97f997af0b3a78d5fa86715460.jpg": "6ad473c030bbf34d61efcad46ed13377a391ad97f997af0b3a78d5fa86715460",
+    "mvp-assets/responsive/471a956892f96a034cafa2d4a0bb7a58c296ed5907e9e4412497863b629e109b-320-9042b19cec02a5681bebc519f9731f58e68c62f082b2dd185f6ff835521b66bf.jpg": "9042b19cec02a5681bebc519f9731f58e68c62f082b2dd185f6ff835521b66bf",
+    "mvp-assets/responsive/4ea28716758fa2be998922b9fa11f0047328eaaaeb357ed1ce41bd5d3111bdf4-160-cafb7108d1327e707a65a200fdeb9658c1a765856f8fe46d214a6e5fb9276f13.jpg": "cafb7108d1327e707a65a200fdeb9658c1a765856f8fe46d214a6e5fb9276f13",
+    "mvp-assets/responsive/4ea28716758fa2be998922b9fa11f0047328eaaaeb357ed1ce41bd5d3111bdf4-320-e3072bfcb49b52ad1e7997e1d1f2809279fb7e3cc82668fd6da8f89ed8c947da.jpg": "e3072bfcb49b52ad1e7997e1d1f2809279fb7e3cc82668fd6da8f89ed8c947da",
+    "mvp-assets/responsive/5199868fc8eb7ec4eb829b4f3986e7806b1bb9c8aede8192a88cfecb996d955b-160-e09d966a0651dccf15830ecc1b9cd88c8e384613310b3c861be17fb30568bd13.jpg": "e09d966a0651dccf15830ecc1b9cd88c8e384613310b3c861be17fb30568bd13",
+    "mvp-assets/responsive/5199868fc8eb7ec4eb829b4f3986e7806b1bb9c8aede8192a88cfecb996d955b-320-5e60fcb54f697d73f912dd809fb3096977c6eb64a8687e36c6e86f78aea6a336.jpg": "5e60fcb54f697d73f912dd809fb3096977c6eb64a8687e36c6e86f78aea6a336",
+    "mvp-assets/responsive/521f0e0df3e74017114c23e9249b04df2cc16972afaa1b43ee9c4a9b4d4fde93-160-f46a4d9c6085fee53c1dd641929d837d49440240d79cec04911f4c3ca02b2fb5.jpg": "f46a4d9c6085fee53c1dd641929d837d49440240d79cec04911f4c3ca02b2fb5",
+    "mvp-assets/responsive/521f0e0df3e74017114c23e9249b04df2cc16972afaa1b43ee9c4a9b4d4fde93-320-fea369516bac9d7f4b6038d44d317835d8db085069a1b799496d35dda8238d77.jpg": "fea369516bac9d7f4b6038d44d317835d8db085069a1b799496d35dda8238d77",
+    "mvp-assets/responsive/664d98612e7b5b29f00d917c56e9970ef362beac1a313f1b4cc71bd6b520b56e-160-2243c2fddd88702547cb5d6e1a924901c18db8755136fba347da7d892a8f97df.jpg": "2243c2fddd88702547cb5d6e1a924901c18db8755136fba347da7d892a8f97df",
+    "mvp-assets/responsive/664d98612e7b5b29f00d917c56e9970ef362beac1a313f1b4cc71bd6b520b56e-320-6efb2e96635069b7e09a0d351d39bf9baafcaaab4ffa70d23ad15008e01456c5.jpg": "6efb2e96635069b7e09a0d351d39bf9baafcaaab4ffa70d23ad15008e01456c5",
+    "mvp-assets/responsive/67b50a62067e1d8ee8d1709e0e6e99c2b951113f4c3eb5546a2bd0daceaf951f-160-f38b45761c414c78da8518f21c4122542d70ea9f6d38fdcc0f467d64365719f2.jpg": "f38b45761c414c78da8518f21c4122542d70ea9f6d38fdcc0f467d64365719f2",
+    "mvp-assets/responsive/67b50a62067e1d8ee8d1709e0e6e99c2b951113f4c3eb5546a2bd0daceaf951f-320-db11ac67fda0d96c5bd9fa11d2651a56e0769eef645d4b05debb7dd75374267b.jpg": "db11ac67fda0d96c5bd9fa11d2651a56e0769eef645d4b05debb7dd75374267b",
+    "mvp-assets/responsive/6981484ecaef5366b3604086862c621a4fd2823222fdff844ee2ec48124cd53f-160-f83535bb910a2495c460f61c99d3213ba3c31e9d303e54d527e652499a38726b.jpg": "f83535bb910a2495c460f61c99d3213ba3c31e9d303e54d527e652499a38726b",
+    "mvp-assets/responsive/6981484ecaef5366b3604086862c621a4fd2823222fdff844ee2ec48124cd53f-320-9aa6e0f035cf2095c699a7f3acf175941ea016486e03fac3dcb441a95b88f1f1.jpg": "9aa6e0f035cf2095c699a7f3acf175941ea016486e03fac3dcb441a95b88f1f1",
+    "mvp-assets/responsive/69bdae87800935ffc0aa605c6123075003851eb5ed08993a1f7a041e188fcd81-160-abaae9093beccfa465936a7e99e4b1589bf673e866c503055b907c42f750482e.jpg": "abaae9093beccfa465936a7e99e4b1589bf673e866c503055b907c42f750482e",
+    "mvp-assets/responsive/69bdae87800935ffc0aa605c6123075003851eb5ed08993a1f7a041e188fcd81-320-e02f5b8666b55ca056b45b8480342ccf10ce2584a14510ab4ff40397138df48c.jpg": "e02f5b8666b55ca056b45b8480342ccf10ce2584a14510ab4ff40397138df48c",
+    "mvp-assets/responsive/7625e78369d2101fd6a833d87df55d2712659f4cd1eedfa6c38fffe317019664-160-3d0a2feec7d1de702b606991956943011a735327dfe791554e1b17da6638a5d9.jpg": "3d0a2feec7d1de702b606991956943011a735327dfe791554e1b17da6638a5d9",
+    "mvp-assets/responsive/7625e78369d2101fd6a833d87df55d2712659f4cd1eedfa6c38fffe317019664-320-cf4944879c17a6061232cc4a3d5c1b0869afb16ae950ed5f45e324ca7f92b685.jpg": "cf4944879c17a6061232cc4a3d5c1b0869afb16ae950ed5f45e324ca7f92b685",
+    "mvp-assets/responsive/7929afad6597bfd58107c7568e3d26bcaba58552cd7ed9e495d908af7b7b9586-160-db7a22621e262367e81447b7f2649af85e8709e473739d0c6139b9235644eafe.jpg": "db7a22621e262367e81447b7f2649af85e8709e473739d0c6139b9235644eafe",
+    "mvp-assets/responsive/7929afad6597bfd58107c7568e3d26bcaba58552cd7ed9e495d908af7b7b9586-320-c4b3b8b1ee28f37e5471c53e4f5907ce0e7647a2324d5825c2530bfeeead0a77.jpg": "c4b3b8b1ee28f37e5471c53e4f5907ce0e7647a2324d5825c2530bfeeead0a77",
+    "mvp-assets/responsive/8009d01bb718cdc098d62ca05c506f71d69254f94d1c70732a3aaeb95f4fd94d-160-2628dbcaa88c3dfdf60cdd2ef068618d32cd51d97c2e26f6c95449a199aaa0ab.jpg": "2628dbcaa88c3dfdf60cdd2ef068618d32cd51d97c2e26f6c95449a199aaa0ab",
+    "mvp-assets/responsive/8009d01bb718cdc098d62ca05c506f71d69254f94d1c70732a3aaeb95f4fd94d-320-dcd7ae57fa577ca2ddf31b836130784b551395ea8f31735f3a0867a73c757372.jpg": "dcd7ae57fa577ca2ddf31b836130784b551395ea8f31735f3a0867a73c757372",
+    "mvp-assets/responsive/86f8a48fb06f7132b90c9a1123dbb74860a8813f6cd50f0a0c28955eb67ed1ee-1280-ce733a7b216c1c8debb91ca8bbded53be5afceba8cb9c1caf7aa7090093457f8.jpg": "ce733a7b216c1c8debb91ca8bbded53be5afceba8cb9c1caf7aa7090093457f8",
+    "mvp-assets/responsive/86f8a48fb06f7132b90c9a1123dbb74860a8813f6cd50f0a0c28955eb67ed1ee-640-7fb569738a47a830549bed577a554b609fa1eb6ef4928e42109dccc473cd7095.jpg": "7fb569738a47a830549bed577a554b609fa1eb6ef4928e42109dccc473cd7095",
+    "mvp-assets/responsive/86f8a48fb06f7132b90c9a1123dbb74860a8813f6cd50f0a0c28955eb67ed1ee-800-716a9de7b967f18c26a6398212c1712af51fc45304efe48a3d7c6cc706729a64.jpg": "716a9de7b967f18c26a6398212c1712af51fc45304efe48a3d7c6cc706729a64",
+    "mvp-assets/responsive/900f3704022d3bdc47a8feed88b90c54b79d6feb94110c6a177a1ac28975b081-160-29c8646c8201d45f5e269883cb5ab1a8bdfbb671503be93ccb28c9a6eddbc1f5.jpg": "29c8646c8201d45f5e269883cb5ab1a8bdfbb671503be93ccb28c9a6eddbc1f5",
+    "mvp-assets/responsive/900f3704022d3bdc47a8feed88b90c54b79d6feb94110c6a177a1ac28975b081-320-f41c4d6bfcc466eff148991e90f97dc66355931f46267ecce5350c987ec4a259.jpg": "f41c4d6bfcc466eff148991e90f97dc66355931f46267ecce5350c987ec4a259",
+    "mvp-assets/responsive/9e3a3df312255bb6ef114f0916f400fa05b6cab6e0405484dbfd7456bdd398d3-160-d87705b78f5b9c6e8c8644c0dd69b1a38ff5860ddb732ba07bef9fd6b0399870.jpg": "d87705b78f5b9c6e8c8644c0dd69b1a38ff5860ddb732ba07bef9fd6b0399870",
+    "mvp-assets/responsive/9e3a3df312255bb6ef114f0916f400fa05b6cab6e0405484dbfd7456bdd398d3-320-578cad7ca775ea08ebc089a23817533e0f50807501a5d65ec803c40b6c966f5e.jpg": "578cad7ca775ea08ebc089a23817533e0f50807501a5d65ec803c40b6c966f5e",
+    "mvp-assets/responsive/a7a3938f95da7145efea8e77d3feb4e89f7b77c91723421e4b779662d10a4600-160-1549136622af4674066cce2c869254877bcfbe10a78f8a63385d5c22252fddf9.jpg": "1549136622af4674066cce2c869254877bcfbe10a78f8a63385d5c22252fddf9",
+    "mvp-assets/responsive/a7a3938f95da7145efea8e77d3feb4e89f7b77c91723421e4b779662d10a4600-320-ddc937225dba5b98df719d49a64b2c6829b8a83b963154d757dab7032e39f7ad.jpg": "ddc937225dba5b98df719d49a64b2c6829b8a83b963154d757dab7032e39f7ad",
+    "mvp-assets/responsive/a97c61bb01b837f64868384d7d233ada5fc23e46d12bcdcdd2c9f1426e4b04e1-160-4c6a82be3580bcdec7ecba5f55cdf9833f50ac4d9a8b5d24d24b34e98f29fca3.jpg": "4c6a82be3580bcdec7ecba5f55cdf9833f50ac4d9a8b5d24d24b34e98f29fca3",
+    "mvp-assets/responsive/a97c61bb01b837f64868384d7d233ada5fc23e46d12bcdcdd2c9f1426e4b04e1-320-c5d8921e1f43753c2a0e9805f05b118e559b3e5a0dde6b52572cb47d62b1f07e.jpg": "c5d8921e1f43753c2a0e9805f05b118e559b3e5a0dde6b52572cb47d62b1f07e",
+    "mvp-assets/responsive/b3f5b067992a8aada6be302a0fe97a8c0cd146acc86df93a6452d27b0be4d506-160-94f889ac1f17318b5c8fd8a2550cfbd39e7aba42abc445c33adeab3d75bfbd0e.jpg": "94f889ac1f17318b5c8fd8a2550cfbd39e7aba42abc445c33adeab3d75bfbd0e",
+    "mvp-assets/responsive/b3f5b067992a8aada6be302a0fe97a8c0cd146acc86df93a6452d27b0be4d506-320-5c78fefcbd278f73e0090e31b37515b8aea46659632f410215e600e010973774.jpg": "5c78fefcbd278f73e0090e31b37515b8aea46659632f410215e600e010973774",
+    "mvp-assets/responsive/b6239fb815fbe22a9b374f893e863396af4f4a1061b55e800cb98c030bb172ec-160-a7bbe2185262b951b96f53d90e8d90915fbe1a2bef4bb6a972cce87f49cc18b2.jpg": "a7bbe2185262b951b96f53d90e8d90915fbe1a2bef4bb6a972cce87f49cc18b2",
+    "mvp-assets/responsive/b6239fb815fbe22a9b374f893e863396af4f4a1061b55e800cb98c030bb172ec-320-7cdf88cf2ff58fccf1a53afef7db71060956d55bdbdf6bc27bb4ebe094949f4d.jpg": "7cdf88cf2ff58fccf1a53afef7db71060956d55bdbdf6bc27bb4ebe094949f4d",
+    "mvp-assets/responsive/c152d09046e5279132de00727b28d7a1388c90fe9c5a8caf8ceead573096fede-160-2f2766b73ecac88c5f4b217055f632b8907f3d399a210ca3c75c51bfbf3dc504.jpg": "2f2766b73ecac88c5f4b217055f632b8907f3d399a210ca3c75c51bfbf3dc504",
+    "mvp-assets/responsive/c152d09046e5279132de00727b28d7a1388c90fe9c5a8caf8ceead573096fede-320-1763b7830f6306cf8de152a698f5ad1b280136f920bc50028c09db683d7abbc0.jpg": "1763b7830f6306cf8de152a698f5ad1b280136f920bc50028c09db683d7abbc0",
+    "mvp-assets/responsive/c877d215d87b1cfe2fc7a54601056cef30bcb0f4063f8a63cf89408d76b5a1de-160-d75be38fed0ee98b3c08d8cf5fcffdbab0686b41edab1c9e1749ef53ddd53853.jpg": "d75be38fed0ee98b3c08d8cf5fcffdbab0686b41edab1c9e1749ef53ddd53853",
+    "mvp-assets/responsive/c877d215d87b1cfe2fc7a54601056cef30bcb0f4063f8a63cf89408d76b5a1de-320-04a871f7c56f3872aa69c6cb94885914b5c7d555f2e4f84e845a7450c5730cf2.jpg": "04a871f7c56f3872aa69c6cb94885914b5c7d555f2e4f84e845a7450c5730cf2",
+    "mvp-assets/responsive/cebc1689891fe04dee9d6a34cccbaf619a0681a820e8f14b5cae16f8e909de76-160-56cfc5ddf4f194b089c460b8a926bab00c69158ae24ce7f2b8d0a1474f9b0679.jpg": "56cfc5ddf4f194b089c460b8a926bab00c69158ae24ce7f2b8d0a1474f9b0679",
+    "mvp-assets/responsive/cebc1689891fe04dee9d6a34cccbaf619a0681a820e8f14b5cae16f8e909de76-320-8642e2072bde24465fbe9a6aaa98102287278f0ea87963baa99533ff23d0c9aa.jpg": "8642e2072bde24465fbe9a6aaa98102287278f0ea87963baa99533ff23d0c9aa",
+    "mvp-assets/responsive/ee68187d54d988ea938f4556ad075efb126b0fba31f60570199cd5babe01e3aa-160-c909fdd4a74f83944acccbb428dfd9d0b9611673739477d8a6633b3d97f1a525.jpg": "c909fdd4a74f83944acccbb428dfd9d0b9611673739477d8a6633b3d97f1a525",
+    "mvp-assets/responsive/ee68187d54d988ea938f4556ad075efb126b0fba31f60570199cd5babe01e3aa-320-1f764bf010f9b8c9bcafc570537fb539143f659636124a6f2f001101623fde42.jpg": "1f764bf010f9b8c9bcafc570537fb539143f659636124a6f2f001101623fde42",
+    "mvp-assets/responsive/f176d9034e75ef4795955338c598e02123dee0cd20fc7c8287535c95ff4187a2-160-f214f4457c7d09928fd4d5f7766ae0fff620c7b4625526bc4a119eaf920cc98f.jpg": "f214f4457c7d09928fd4d5f7766ae0fff620c7b4625526bc4a119eaf920cc98f",
+    "mvp-assets/responsive/f176d9034e75ef4795955338c598e02123dee0cd20fc7c8287535c95ff4187a2-320-20256d111111bf059cf697f2845b5a4c98c13cf8acf2c281bfb83722c09354e1.jpg": "20256d111111bf059cf697f2845b5a4c98c13cf8acf2c281bfb83722c09354e1",
     "mvp-assets/search.js": "7c5472d1a4c4b2719991bf200d575dac21d4eadd2b8f59a5ed45ffd065db5e14",
     "mvp-assets/style-readability.css": "a491ba9dc9db4e113193d154d87f4604b5ed7a0c7cdb6ad2257aee29c62b7101",
     "mvp-assets/style.css": "d64276bdb29931cc23237d9713fbbf48dfab69af7c93fb0003b393489d8ae7b8",
@@ -1963,7 +1757,7 @@
     "oppaat/itsenaisyyspaiva-2026/index.md": "d698ca76d2b0aa051cb8fcd9c21b01f2b86832b6f02abb2b405151b9133b02ca",
     "oppaat/joulu-2026/index.html": "5d1685708124ab7e53a4fc4fee27a4cfa509877390a7ff26ffd9ba51dca8b796",
     "oppaat/joulu-2026/index.md": "b11fa8b6d3ed0817c5f09676d921bb87d9ac739210451c876dbac57d343e5013",
-    "oppaat/joulumarkkinat-2026/index.html": "c4d19a185470b6bf6108d7e13fa2932d3c946496cce1604b240ad0a408f38168",
+    "oppaat/joulumarkkinat-2026/index.html": "73122cf71b6978e0d2b81b7a4bbbec3ac42a10bb8a2a1f867a1bd2792ded27da",
     "oppaat/joulumarkkinat-2026/index.md": "5060ca51534ebb772c29eb0ad31dae092c77a9b43cc8640de70adf24dd7f5a96",
     "oppaat/joulupaketit-2026/index.html": "af889deee821df5cf9c6026fe4be17a0fe8b84cd8d0ab31096d084bf73e6727e",
     "oppaat/joulupaketit-2026/index.md": "56a4c064a9e33f9b92e07c219c21c7ed66f44969324831cfe953f9cf3e465c03",
@@ -2017,61 +1811,61 @@
     "oppaat/veronpalautus-2026/index.html": "f469cd829df5a709133756721003a8c35076a42c758707b4d272d89411dbfe03",
     "oppaat/veronpalautus-2026/index.md": "e3376272ee2839af9ecb56d5e27b28723de9bea673e4c4836aa7aa81e94bb9fd",
     "robots.txt": "6dc23d5568c5bc8604aa1f40cc531e4ba269d6434cad28e660c4d327f2527a13",
-    "rss.xml": "2de6c914ddf9c82e239920bd3d29af72dc0dd4ab47e5b687e117110d618bc410",
+    "rss.xml": "2892b5cc23ff6a3873b429c684fc2c2b54e8f1a6ef28db2c26ba3de02a42bd1d",
     "seuraa/index.html": "e8e0e93ac0ccb709ca10347da089f7e12df454f0a5a431cd5983c53d522049f9",
-    "sitemap.xml": "ead54f8f28eea75b0b73c388400c43b0b19be8ed9c894a6ffe7d9d744593010a",
+    "sitemap.xml": "784ce041d0556a317966572e606cc054c532f7570c324d3b3dfafa6c6249bad8",
     "syysloma-2026/index.html": "357ea1135f18306c5d327851c1204c4c980d126c64ba9652c62e2737e094f23c",
     "talous/menetelma/index.html": "3bdc4d9c80c3f8dffe2a3a3d5a9d0473e72b4ac54504231f2cfea12d4e9b9364",
-    "tanaan/index.html": "94f54bdec197e0a62f11c027b232a47ddd16cc8788efb35eb6011fcd10445b70",
+    "tanaan/index.html": "d42617d1ef485e835a1e326d31fe6063284af925d61fb6198526476d45a6d5c3",
     "tietoja/index.html": "1855f5f9654eb13bc99c06f961d9f4c37cf6f14b034f1bd8c040d2b92df83b18",
     "tietosuoja/index.html": "055d8ff1669e7585bd9d4f90e53cadc7ad8b5a909df39316bd92e588ac71fb1a",
-    "tuoreimmat/index.html": "fd77d9e7581363122dbfa01daa85a4f9a937d17f2bdda2ec0e1f02c8ac67bc62",
-    "tuoreimmat/sivu/10/index.html": "0c8f9eeab382a3f6aa4c1157802336c8e0874e869d00f4d430edd50ff5444415",
-    "tuoreimmat/sivu/11/index.html": "41de21ad06da84875e29cce9aedf5554682c3e879c7603067add59256ad469c6",
-    "tuoreimmat/sivu/12/index.html": "25ddff17c62c9ae3e4766360c8d4609e623908cf1058a1598fe8cabeeec3ba38",
-    "tuoreimmat/sivu/13/index.html": "bb76362d0df42d00dfbf3e98fe6958a8b5b6c398ee075a0e353050573871b267",
-    "tuoreimmat/sivu/14/index.html": "10ecbb34593b258541de3553514a1ae9c13dc4a0227229f4225d1356351b984b",
-    "tuoreimmat/sivu/15/index.html": "413333734e97fb87b0d1cb51c73b6be1de1e623019ecf5d529b1c541c4567b92",
-    "tuoreimmat/sivu/16/index.html": "d3edcb2f15085bccb7853e883c5d85e278a1fa7f6c83ae03b6c2694c4a6032bc",
-    "tuoreimmat/sivu/17/index.html": "e44cde5f91be2bae8d6bc7f3ab46bcb97283c435d288c641dd81830e72be5f17",
-    "tuoreimmat/sivu/18/index.html": "a332464c11d551a749bb9b4e95a7785b91acc00bb7749d14eba1c5dff8c17dbe",
-    "tuoreimmat/sivu/19/index.html": "1a0741671b6869f4e7acf4139941b9a1d41b1f3613fb2c30657d29fb1a6937cd",
-    "tuoreimmat/sivu/2/index.html": "0bb01172d136b6e5eb5d2ba07e9da22903cac08c532d2a0125e3381cc9e008a9",
-    "tuoreimmat/sivu/20/index.html": "6a5d359df7b6229097d14f488e2bd6b5ea7b99804a1d0719b9f47560804b015c",
-    "tuoreimmat/sivu/21/index.html": "d8294b3ba36973039927bf6446b5d08486eeee53eac3b7156f806b4953f215d1",
-    "tuoreimmat/sivu/22/index.html": "d80f53786fcb41a19aaf6ae5376f5ab5df0c0d4819b5752b5d6c69c0cc6c9aca",
-    "tuoreimmat/sivu/23/index.html": "e1e2a6a560ebbb92680224018e8a0196cf0c51fb568a498579012c882ee29b81",
-    "tuoreimmat/sivu/24/index.html": "44e0c8d381cb432d3777c8c6d2a05474f03fee2222480ca020c12fdd3574d131",
-    "tuoreimmat/sivu/25/index.html": "911cf688a213f9348fd8a0d8fe7740153de3222d0e46b534c30300fa87858e39",
-    "tuoreimmat/sivu/26/index.html": "d893e5de233292f3e2bf982b40734dd79538ce2f163c04e0de751cff56696335",
-    "tuoreimmat/sivu/27/index.html": "8feb0edb7f93634eb5a8a80015e289de0fa6bbef22fcb86ba9dc73d8ff5b5706",
-    "tuoreimmat/sivu/28/index.html": "51a9b2ea0e64803832250077b29efd5602080590b8b912699f26861740ee165c",
-    "tuoreimmat/sivu/29/index.html": "90794f3f06be39688c193bab2ee09ea5892b89f93c9a6a05ab74c60b16e796ac",
-    "tuoreimmat/sivu/3/index.html": "9293bcce526885b13e8173f3b3e04cc82856dc7af4ca3dec6f1f2efc52d61706",
-    "tuoreimmat/sivu/30/index.html": "6afca09f347c56cb283f22c0e0c14f9b9467829148da4d5ac005cf3dc2e6f2a8",
-    "tuoreimmat/sivu/31/index.html": "4013c069cd48d87ac6550a41cbaefa59850b28f159386c16d3242b5c0e4c0f5d",
-    "tuoreimmat/sivu/32/index.html": "a45b2695f1fa06606d520df4e37dae365edfcbd9a9900cc5df02881d7bdf58ce",
-    "tuoreimmat/sivu/33/index.html": "ed235c357186c027a02d366972f2977b9391bbdfba4acbc8b93823b7dfd732a8",
-    "tuoreimmat/sivu/34/index.html": "221c44542f6255d8fc1cee2ba3dfaf8c627799786dcdcc1f224dce3821936ff2",
-    "tuoreimmat/sivu/35/index.html": "78ee32f5ff98fe47d892f880dd28e23f592c0fc535ab7520a066d9b46b14dd3d",
-    "tuoreimmat/sivu/36/index.html": "c5c693a48efcde365c1f704004528ce8994e64dde9ce1c56f4ec7ed0503a54b8",
-    "tuoreimmat/sivu/37/index.html": "9f08932000a8e9df9b246e1a7bc10b6276e86ad155a18c352ac166c83bd37ced",
-    "tuoreimmat/sivu/38/index.html": "cc99e6690ceaccf69f2b981730d1dcc286b2835936c823b77c871e72fa0b9ecb",
-    "tuoreimmat/sivu/39/index.html": "c79661466ecaff8a8c80913bc9db96fd3ac808f4f8ef162c155d2fa5b7150077",
-    "tuoreimmat/sivu/4/index.html": "ea6804edc73336e27d0f18a1896ebfabf7d01f0eb5beb39b3e1aee34bece9349",
-    "tuoreimmat/sivu/40/index.html": "764a17ae317228058eba963dbcc0cb4ced8df31401ad5104ac2db0da94b2b448",
-    "tuoreimmat/sivu/41/index.html": "0f165e05a8daabbffb6bfba0cfb4ba4a481cce64dba2e6467697568f68695451",
-    "tuoreimmat/sivu/42/index.html": "2683329481a38007714d839d102aebea46faeb4a7f54b03e4d11014d6862ad6a",
-    "tuoreimmat/sivu/43/index.html": "bb4dd0bd298bd25184a29a7d6861fe97ed1df358f9d78578ad8e1692094b5822",
-    "tuoreimmat/sivu/44/index.html": "d94ea6df8edd4199005a82308f143b164d6cada8380d719e7cdae7fb62f4cd8a",
-    "tuoreimmat/sivu/45/index.html": "5aeaaecb4dc475b83a4e9d1df63d68f0bcade6881cd8eb08bc28e60eac5aa9a8",
-    "tuoreimmat/sivu/46/index.html": "681568ef0a05ed246608002d6f1f0153a2621af14547d6b020f1c21ebf7258c1",
-    "tuoreimmat/sivu/47/index.html": "6ef9f0adc5d9b1e0c7bfc6d50bb59661610828649c5d69e1838914a4bf25dbef",
-    "tuoreimmat/sivu/5/index.html": "604e395829980e3e4a271bd1e82149025be038c8499cc4cf1cf346a948918a62",
-    "tuoreimmat/sivu/6/index.html": "7c86d8ac75bc34375bbef78de2b5a5cce910e610c47d4c0195f9d8668d4e943c",
-    "tuoreimmat/sivu/7/index.html": "5bb007a846f048835d6c637964ab6d48c038f989a01484c904bebb1e63d97b0b",
-    "tuoreimmat/sivu/8/index.html": "9f41478d50da900e26d3c86ca57b64e7db1e6110fee8512807788f9e727a1dc6",
-    "tuoreimmat/sivu/9/index.html": "3d8b142e16e990b0a51bebedbe9a457d2a7e2dc8e0f029e346424fbd952dea75",
+    "tuoreimmat/index.html": "10ce03528566f3965c12709291781ab5b0554b00ae1035bc66f678a1b012e5ef",
+    "tuoreimmat/sivu/10/index.html": "af0c8b65a5d2b38b70622df4edcff5747d32e9510ad389e6d988b817aaaf2236",
+    "tuoreimmat/sivu/11/index.html": "8495c05900318e20f7b39a3fca7b654a1aed268696247d92841e3ffd90e3e6a0",
+    "tuoreimmat/sivu/12/index.html": "c45272b46a1448a1a849b108d650cc699ad86523679345d51bc4c3d361ea5606",
+    "tuoreimmat/sivu/13/index.html": "7f1f11d26e481ba63284023f1a1963f135983326d4c2a21d74bd67f07d34ad70",
+    "tuoreimmat/sivu/14/index.html": "f9325cd3cb951b89cfafc326e6ffcebedd9dbfff55d5583d4337ef97baa794ff",
+    "tuoreimmat/sivu/15/index.html": "a3cd44d1c18bc8f9d70e3b75a8f74148262612dca7ccf49c11c4cb85af5a0527",
+    "tuoreimmat/sivu/16/index.html": "9863e0362469dab5d12acf4c38eb1b26fd365cf3d9fac12fd47f22b6e3e77383",
+    "tuoreimmat/sivu/17/index.html": "e6d39161d51cd6661bc8db3fd9ef43267b2c79693a36a4897e0f4b9435620466",
+    "tuoreimmat/sivu/18/index.html": "86191e58b0515da7c5ab63bf788e22b5d7b7b8ec4664892b9bdea99ceb249b50",
+    "tuoreimmat/sivu/19/index.html": "45b4fc3719b5f56b860300b062c1240e9dfb2c49a3be19eed3cc6bf619635e5a",
+    "tuoreimmat/sivu/2/index.html": "f15132f3026bb3f75a01704d12b5073e3fbe6724916d9a0a6cefd482108620be",
+    "tuoreimmat/sivu/20/index.html": "bf9e06f24ead1e310dfc8e9cfe0271c49c13331ac6e8707aa7910a08b16496be",
+    "tuoreimmat/sivu/21/index.html": "ac294aa71ee2b2920bf322bad15349259a79592a425af84e92bd9380f9c89ed4",
+    "tuoreimmat/sivu/22/index.html": "a767c217300aa55e47646ed899c1d7a6aaf08cdce621e1a04ee4c7706c11d9cf",
+    "tuoreimmat/sivu/23/index.html": "fcd3f97b9b19b210aff87a7d898b46314ed09ce2c76ef1ef0040c2e1be1be2d6",
+    "tuoreimmat/sivu/24/index.html": "7962ee753cf2d645965d0ef93f7f86b3c8882d9628f24dbf077fa2acfde23d33",
+    "tuoreimmat/sivu/25/index.html": "373c7e7fcc3270a2517087237fd15625df01680e82f4d09636e1b1abba39fe14",
+    "tuoreimmat/sivu/26/index.html": "c801bb9219bc970c97992f4e0c6cb645fba3af59a93198eb09a535365a33d4fc",
+    "tuoreimmat/sivu/27/index.html": "5c291e7efd7a2e97de7917777112b65818dc78039ae1a60613e2f0230e050644",
+    "tuoreimmat/sivu/28/index.html": "21aafa9274725b4451b1a4fa8854669eea7c04d6abad2f3fc1d2ac92cccba6af",
+    "tuoreimmat/sivu/29/index.html": "fedebde17fd7ee5a1e867b3bab204d71f6ab54aa1bcd452921793249a65490d1",
+    "tuoreimmat/sivu/3/index.html": "28a92cdffa87c3c5c99fa8a9734cf3e3d3ab3f2398c423d97f2f9f03d5fdf645",
+    "tuoreimmat/sivu/30/index.html": "388c596d66be7b1353a3ddf9e3d1f00b9e0f19d0e42b53bb343fa07296532ed0",
+    "tuoreimmat/sivu/31/index.html": "de4a1eeca57e6312244a0498d659e5a57902a8a0514d5b6d0b8db1a9a656508e",
+    "tuoreimmat/sivu/32/index.html": "4f98d5e976192cd93703871d89f799170521155b2a02d1de419d103998562f05",
+    "tuoreimmat/sivu/33/index.html": "a3c9cc21a07ff0c5974480215ab5e10cd44f7c16c4423a13d5f986333e39fed4",
+    "tuoreimmat/sivu/34/index.html": "10d8b3510c8d707d276b600ef972feea92b7a0b5780d6619c3cbe8781462ad57",
+    "tuoreimmat/sivu/35/index.html": "185e5380f6a346f0331cbabb7d902e92cf92f4af59744e9a28869fa6d6ccc73e",
+    "tuoreimmat/sivu/36/index.html": "9121c54a649f1d6fae4a96d99191c2556dc74f40a0f48397ab831294677ef92d",
+    "tuoreimmat/sivu/37/index.html": "590ba99aee6f5d8e0f9b334a64c0d0f9319a2e057c0a2f23b74824a0aa68ba3a",
+    "tuoreimmat/sivu/38/index.html": "00ffb60e6be693e2e32093f8594c4e4cb589bbb24429cfdff4a64ddb24071434",
+    "tuoreimmat/sivu/39/index.html": "b0b0ac678b19000fc1b706dd6ac6d1a96b2d8db7b05c49cfcdb9e7322e039278",
+    "tuoreimmat/sivu/4/index.html": "33b5ef12e37b98e0acccb5647229d555dcd946b67f333ca6fd1ef8ac9f5b87c0",
+    "tuoreimmat/sivu/40/index.html": "8f86ba3b027c5b2cc1f9f7cca8ebb70f1dbba4b40cb29a35a69111658be23844",
+    "tuoreimmat/sivu/41/index.html": "dd2b0d4f0f658ba44651b4bdf4bb9e45866297feb9ee55fab0f38e54e4fc2de7",
+    "tuoreimmat/sivu/42/index.html": "f33a4e86f409e306c13b3d353837044cc513dc1b9d15e809e954f0aa571c1b51",
+    "tuoreimmat/sivu/43/index.html": "1105afa6e8a5c80ede19cb5c5e4fd88910628f00a94943f38d4a92befcbaf936",
+    "tuoreimmat/sivu/44/index.html": "8896ef6e403f7195d518468e0a52b592cbf63a8b09fb57603e283d4a591e3822",
+    "tuoreimmat/sivu/45/index.html": "f2e65f8702c8871aa108093adc718d66e44ef1d533c4463c4a82fc934b3449bf",
+    "tuoreimmat/sivu/46/index.html": "0d9c956ac43175abc3b663edfe5dea6dc218298b66968c7cb46e7c41580c5a99",
+    "tuoreimmat/sivu/47/index.html": "01856730a88a7e90963d14d72283c2ea21e7b10c1a86302d181dc328c5ddd2eb",
+    "tuoreimmat/sivu/5/index.html": "81c05244dc83d990a12858da386fc11a5051bedf289f3f98259dd420b8c42c74",
+    "tuoreimmat/sivu/6/index.html": "4117390ebf854cc1e9251dc63a1c5c8769ee042f70d25570f10573ad713a10b3",
+    "tuoreimmat/sivu/7/index.html": "08e388c20ef814ed63a1fe1d90731308878f1b766c6d14cfe25029a1e3384f08",
+    "tuoreimmat/sivu/8/index.html": "15bb429924d718da88a28ac3bee55de4ae66d7d9a069ab254999b12e5b76f784",
+    "tuoreimmat/sivu/9/index.html": "be4fb0999d75dbb92f8e86344cabf47cdec1912e3577670321b1e50e95f24543",
     "uutiset/17f3a9e55a5d4d88935f20a8572a23b2522e0894cb422211d2e7f4022b290d36/index.html": "f8bba59d140818710fd0b40e5ea2acd3f6d2506cbd877d3547afff9fc7ca7049",
     "uutiset/23759dbb8476ae59710577bdfd0d4cba3960e107147aed62bf13cbb38659c5c1/index.html": "4e8b636f577e02f15669e12445b1ab4b6ea95f13bc60ac86179b39f96ce0dc64",
     "uutiset/38c33234e1a7981b6f66bfd1545876e5e55061ef2fe11e6664dfa123c3800986/index.html": "1b3db1560585175d085bebc71afb133498c294c57a408510c54ed527f8695b68",
@@ -2828,6 +2622,7 @@
     "uutiset/nuorten-rekrytointitukea-kaytetty-odotettua-vahemman-37e368cfb07b/index.html": "aa4f2fc54dd4b23fe9a0286ce363dad3bd7e0a2e0250b6d7be346b58fa987e7b",
     "uutiset/nuorten-rekrytointitukea-yha-kayttamatta-paakaupunkiseudulla-494ad3d9b9a9/index.html": "f79fdca4ad28a3e96b7eeb2b7a99d1832ff631a5529715157244ebd215280209",
     "uutiset/nuorten-tyollistamisseteli-kaytossa-vuoden-loppuun-24628afbd844/index.html": "725c3148f2d59f614dc5a5aedf7efb3f3aac7b78d27585723ed2b0586ba6a522",
+    "uutiset/nuorten-tyottomyysaste-nousi-25-7-prosenttiin-marraskuussa-faef16e65b7b/index.html": "b98438d0adcb86159e90390ccbe6591513766be8836eb3789895dbdb6574ac8d",
     "uutiset/nuorten-tyovoimakoulutukset-alkavat-kuopion-alueella-c30975184fe7/index.html": "2e38802672f5e3d5436e47b017bb69a8de056ae6d5864cc774b6612ab4cc9f70",
     "uutiset/nurmijarven-loviisan-poliisiasemat-kiinni-22-31-12-c5f8f6e3b5f3/index.html": "c66dbd7a07a09f6224f4ab7bfd77698324d96f2e59d3093b74d8658be140c075",
     "uutiset/oikeuslaitostyoryhman-ehdotuksista-voi-antaa-lausunnon-04887051a55c/index.html": "434ca359294a48dadbff8381093f8c9d4386beeeeafa1b1fda983be538ccd72f",
@@ -3500,177 +3295,209 @@
     "uutiset/zelenskyin-vierailu-katkaisee-liikennetta-helsingissa-6d2e6fa949b4/index.html": "5d5de56ec47cfd9af35022ab9c8d25158646c576531e6c0cff2d6f0766258faa",
     "uutiset/zelenskyin-vierailu-paattyi-liikenne-palautuu-normaaliksi-6fab564c2db2/index.html": "4a95add458185934d4acea2e5f8bc34cc524db503ba30c2c4d848ca48dea554c"
   },
-  "schema_version": 4,
-  "release_kind": "site_refresh",
-  "anchor_job_id": "bb6aa20269d38cc248f2a540c951f10cd72479255082d9c1f4fcda3cb529c004",
-  "anchor_article_file": "uutiset/teollisuuden-tuottajahinnat-nousivat-9-7-prosentilla-bb6aa20269d3/index.html",
-  "style_sha256": "d64276bdb29931cc23237d9713fbbf48dfab69af7c93fb0003b393489d8ae7b8",
+  "schema_version": 2,
   "packet": {
     "fixture": false,
     "image": {
-      "alt": "Kuvituskuva: Teollisuusalueen korkeat metalliset tornit, putkistot ja säiliöt erottuvat lämpimässä auringonvalossa.",
-      "caption": "Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.",
+      "alt": "AI-generoitu kuva: Valkoisella paperilla on kaksi sinistä pylvästä, joista oikea on korkeampi, ja paperin vieressä on lyijykynä.",
+      "attempts": 1,
+      "caption": "AI-generoitu kuva. Ei valokuva tapahtumasta.",
       "classifier_output": {
         "category": "Talous",
         "concepts": [
           {
-            "depictable_scene": "Öljynjalostamon korkeat metalliset tislauskolonnit, putkistot ja pyöreät varastosäiliöt pilvisessä päivänvalossa laajana ulkokuvana.",
+            "depictable_scene": "Vaalealla työpöydällä on paperiarkki, johon on painettu yksinkertainen pylväskaavio. Kaaviossa on kaksi leveää, yksiväristä pylvästä vierekkäin samalla perusviivalla, ja oikeanpuoleinen pylväs on noin neljänneksen korkeampi kuin vasen. Arkin vieressä on lyijykynä. Kaavio täyttää suurimman osan kuvasta, ja pehmeä päivänvalo tulee sivulta.",
             "must_avoid": [
-              "ihmiset, kasvot, kädet ja muut ruumiinosat",
-              "tulipalo, räjähdys tai onnettomuus",
-              "luettava teksti ja yhtiölogot"
+              "people, faces, hands or other body parts",
+              "readable text, numbers or logos",
+              "falling bars or downward arrow",
+              "empty chairs, backpack or waiting room"
             ],
             "must_show": [
-              "tall metal distillation columns",
-              "industrial pipes"
+              "printed bar chart with two bars",
+              "right bar clearly taller than left bar"
             ],
             "rank": 1,
             "safe_to_generate": true,
             "search_queries": [
-              "oil refinery distillation columns",
-              "öljynjalostamo Suomi",
-              "oil refinery pipes",
-              "petroleum refinery storage tanks"
+              "printed bar chart paper",
+              "pylväskaavio paperilla",
+              "bar chart desk pencil",
+              "unemployment rate bar chart"
             ],
-            "subject": "jalostetut maaöljytuotteet ja öljynjalostamo"
+            "subject": "Nuorten työttömyysaste kahden vuoden vertailuna pylväskaaviossa"
           },
           {
-            "depictable_scene": "Suurjännitelinjan teräksiset ristikkopylväät ja niiden väliin kaartuvat johdot havumetsän halki kulkevalla johtoaukealla harmaan taivaan alla.",
+            "depictable_scene": "Nuori aikuinen istuu pöydän ääressä kannettavan tietokoneen edessä ja selaa avoimia työpaikkoja. Pöydällä on muistivihko ja kynä, ja kuva on otettu sivulta arkisessa sisätilassa.",
             "must_avoid": [
-              "ihmiset, kasvot, kädet ja muut ruumiinosat",
-              "salamointi, kipinät tai vaurioituneet johdot",
-              "luettava teksti ja yhtiölogot"
+              "identifiable person presented as unemployed without basis",
+              "small children",
+              "dramatic despair pose"
             ],
             "must_show": [
-              "steel lattice power pylons",
-              "overhead power lines"
+              "young adult using a laptop",
+              "notebook on a table"
             ],
             "rank": 2,
-            "safe_to_generate": true,
+            "safe_to_generate": false,
             "search_queries": [
-              "high voltage power lines",
-              "voimajohto Suomi",
-              "steel transmission towers forest",
-              "sähkölinja metsä"
+              "nuori työnhakija tietokoneella",
+              "young job seeker laptop",
+              "youth job search",
+              "young adult laptop notebook"
             ],
-            "subject": "sähkö ja voimajohdot"
+            "subject": "Nuorten työttömyysaste: nuori aikuinen etsimässä työtä"
           },
           {
-            "depictable_scene": "Suuria kiiltäviä teräskeloja riveissä teollisuushallin betonilattialla, kelojen kierteiset päädyt ja metallipinta näkyvissä lähietäisyydeltä.",
+            "depictable_scene": "Tilastokeskuksen todellinen toimitalo kadulta kuvattuna päivänvalossa niin, että rakennuksen julkisivu ja ikkunarivit näkyvät selvästi.",
             "must_avoid": [
-              "ihmiset, kasvot, kädet ja muut ruumiinosat",
-              "luettava teksti, etiketit ja yhtiölogot"
+              "other agency's building presented as Statistics Finland",
+              "invented building appearance",
+              "people as the main subject"
             ],
             "must_show": [
-              "large rolled steel coils"
+              "office building facade with rows of windows"
             ],
             "rank": 3,
-            "safe_to_generate": true,
+            "safe_to_generate": false,
             "search_queries": [
-              "steel coils warehouse",
-              "teräskelat varasto",
-              "rolled steel coils",
-              "steel coil industrial hall"
+              "Tilastokeskus Helsinki",
+              "Tilastokeskus toimitalo",
+              "Statistics Finland building",
+              "Statistics Finland office facade Helsinki"
             ],
-            "subject": "perusmetallit ja teräskelat"
+            "subject": "Tilastokeskuksen toimitalo Helsingissä"
           }
         ],
         "version": "article-first-v1"
       },
-      "credit": "Photo by Red Shuheart on Unsplash",
-      "depicted": null,
-      "generated": false,
-      "hotlink": true,
-      "license": "Unsplash License",
-      "license_url": "https://unsplash.com/license",
+      "credit": "AI-kuvitus",
+      "depicted": "A sheet of white paper on a pale wooden desk shows two solid blue bars on a shared baseline. The right bar is taller, and a pencil lies beside the paper. No text or people are visible.",
+      "generated": true,
+      "license": "AI-generated image",
+      "license_url": "https://uutistenlukija.fi/ai-kuvat/",
+      "local_path": "media/86f8a48fb06f7132b90c9a1123dbb74860a8813f6cd50f0a0c28955eb67ed1ee.jpg",
+      "model": "codex-oauth:gpt-image-2",
       "pixel_review": {
-        "alt_fi": "Teollisuusalueen korkeat metalliset tornit, putkistot ja säiliöt erottuvat lämpimässä auringonvalossa.",
+        "alt_fi": "Valkoisella paperilla on kaksi sinistä pylvästä, joista oikea on korkeampi, ja paperin vieressä on lyijykynä.",
         "approved": true,
-        "article_text_sha256": "15bb05bbc50133aa7669850d757b7826eeaccb3a84ee45dfc70b15ee3f50c0c0",
-        "concept_sha256": "cbc75aeb5c7d510865935356a3a8d29b904787c86b18be8bce5c972062cd74e5",
-        "description": "An industrial complex with tall metal processing columns, extensive pipes, cylindrical tanks and a crane in warm low sunlight. No people are visible.",
+        "article_text_sha256": "3e022f0f985bd0463aa29ca2c0e246ec527346670f4387067bbbe3601f2f8912",
+        "concept_sha256": "38209339a0e44319d61b830f41c4603837069f562915bce9ea9043c7e7717101",
+        "description": "A sheet of white paper on a pale wooden desk shows two solid blue bars on a shared baseline. The right bar is taller, and a pencil lies beside the paper. No text or people are visible.",
         "fit_score": 9,
-        "image_sha256": "45b3de83c85ebce99ffd38c3e8c175a3f06363f14961d78684b113cea7cad56d",
+        "image_sha256": "86f8a48fb06f7132b90c9a1123dbb74860a8813f6cd50f0a0c28955eb67ed1ee",
         "model": "codex-oauth:gpt-6.1-sol",
         "must_show_visible": [
           true,
           true
         ],
         "no_people": true,
-        "reason": "The visible refinery structures and pipework concretely illustrate refined petroleum products, which the article identifies as a contributor to producer price increases. Both required elements are clearly visible. The warm sunlight differs from the concept's cloudy daylight, and small tank markings are visible.",
-        "reviewed_at": "2026-12-22T10:53:05.862198+00:00"
+        "reason": "The scene matches the selected concept and illustrates the article's year-over-year increase in youth unemployment with two rising comparison bars. The unlabeled chart does not independently establish the reported values. No visible defects or prohibited elements are present.",
+        "reviewed_at": "2026-12-22T18:07:10.191156+00:00",
+        "text_audit": {
+          "examples": [],
+          "readable_text_present": false
+        }
       },
       "pixels": {
         "height": 1024,
         "mode": "RGB",
-        "variance": 7991.4,
+        "variance": 6177.3,
         "width": 1536
       },
+      "prompt_sha256": "23e63c3279825d29326303ec7b1e96ddd95b5471e1f497a36afa91f28b41e4d5",
+      "prompt_version": "imagery-v4-article-first-exact-concept",
       "relevance_check": {
         "accepted": true,
-        "evidence": "An industrial complex with tall metal processing columns, extensive pipes, cylindrical tanks and a crane in warm low sunlight. No people are visible.",
+        "evidence": "Vaalealla työpöydällä on paperiarkki, johon on painettu yksinkertainen pylväskaavio. Kaaviossa on kaksi leveää, yksiväristä pylvästä vierekkäin samalla perusviivalla, ja oikeanpuoleinen pylväs on noin neljänneksen korkeampi kuin vasen. Arkin vieressä on lyijykynä. Kaavio täyttää suurimman osan kuvasta, ja pehmeä päivänvalo tulee sivulta.",
         "matched": [
-          "columns",
-          "industrial",
-          "metal",
-          "pipes",
-          "tall"
+          "printed bar chart with two bars",
+          "right bar clearly taller than left bar"
         ],
-        "method": "vision",
-        "reason": "Exact-pixel full-article score meets the 8/10 threshold"
+        "method": "generation",
+        "reason": "generated from the accepted scene"
       },
+      "review_note": "Tekoälyn tuottama kuva vastaa valittua konkreettista aihetta. Artikkeli kertoo selvästi, ettei kuva ole valokuva tapahtumasta. Kuva ei esitä tunnistettavaa todellista henkilöä.",
       "selection_evidence": {
-        "article_text_sha256": "15bb05bbc50133aa7669850d757b7826eeaccb3a84ee45dfc70b15ee3f50c0c0",
-        "decision_sha256": "5fe51b86fdc3ead372bb2587327e6149b337155ee9d0ca36df3ec819385efee9",
+        "article_text_sha256": "3e022f0f985bd0463aa29ca2c0e246ec527346670f4387067bbbe3601f2f8912",
+        "decision_sha256": "f7862cf4bdb36a96842f0dee1c284a935ba6d20be70b90bf72eff275f688ae7f",
         "minimum_real_fit": 8,
         "searches": [
           {
             "candidates": [],
             "concept_rank": 1,
             "outcome": "no_qualifying_candidate",
-            "provider": "archive-image",
+            "provider": "pexels",
             "queries": [
-              "already deployed rights-pinned image"
+              "printed bar chart paper",
+              "pylväskaavio paperilla",
+              "bar chart desk pencil"
+            ]
+          },
+          {
+            "candidates": [
+              {
+                "approved": false,
+                "fit_score": 4,
+                "image_sha256": "0c1b98be23eb1a2b6377b6f0e6ab497d6b77d191ebfd3f70592cd62cedb7ac2f",
+                "license": "Unsplash License",
+                "reason": "The visible financial newspaper content has only a broad economic connection to the article about youth unemployment. It shows a stock-price line chart rather than the required two-bar comparison, and contains readable text and numbers. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/financial-newspaper-with-stock-chart-XrIfY_4cK1w?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 4,
+                "image_sha256": "ba2d28096d125b744c3116d80e9cc18220538662580e027cf41d1d7adb666779",
+                "license": "Unsplash License",
+                "reason": "The image offers only a broad statistical theme for the unemployment article. It shows a pie chart rather than the required two-bar comparison, and no visible content establishes a connection to youth unemployment. Readable percentages also conflict with the selected concept. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/a-pen-sitting-on-top-of-a-piece-of-paper-E944cBacpPQ?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 1,
+                "image_sha256": "6d284a29f81dc8ef426447a58d46c8a3d955e5974a0c80d8a265c52e84c0d866",
+                "license": "Unsplash License",
+                "reason": "The papers show no recognizable printed two-bar chart or taller right bar. They do not concretely illustrate the article's unemployment statistics or the selected comparison scene. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/a-pile-of-white-paper-sitting-on-top-of-a-table-WTNs14KF64I?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 3,
+                "image_sha256": "efc49cd865d170a33de0512d20580719711e84bb75f8d3cb81df5f29ab874d94",
+                "license": "Unsplash License",
+                "reason": "The image shows drawing tools and blank graph paper, but no printed bar chart or comparison of two bars. It does not concretely illustrate the article's youth unemployment figures or the selected concept. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/white-ruler-on-paper-jWFXGclQr1M?utm_source=uutistenlukija&utm_medium=referral"
+              }
+            ],
+            "concept_rank": 1,
+            "outcome": "no_qualifying_candidate",
+            "provider": "unsplash",
+            "queries": [
+              "printed bar chart paper",
+              "pylväskaavio paperilla",
+              "bar chart desk pencil"
             ]
           },
           {
             "candidates": [],
             "concept_rank": 1,
             "outcome": "no_qualifying_candidate",
-            "provider": "pexels",
+            "provider": "wikimedia",
             "queries": [
-              "oil refinery distillation columns",
-              "öljynjalostamo Suomi",
-              "oil refinery pipes"
+              "printed bar chart paper",
+              "pylväskaavio paperilla",
+              "bar chart desk pencil"
             ]
           },
           {
-            "candidates": [
-              {
-                "approved": true,
-                "fit_score": 9,
-                "image_sha256": "45b3de83c85ebce99ffd38c3e8c175a3f06363f14961d78684b113cea7cad56d",
-                "license": "Unsplash License",
-                "reason": "The visible refinery structures and pipework concretely illustrate refined petroleum products, which the article identifies as a contributor to producer price increases. Both required elements are clearly visible. The warm sunlight differs from the concept's cloudy daylight, and small tank markings are visible.",
-                "source_url": "https://unsplash.com/photos/industrial-refinery-towers-and-crane-eXblvZg_ulc?utm_source=uutistenlukija&utm_medium=referral"
-              }
-            ],
+            "candidates": [],
             "concept_rank": 1,
-            "outcome": "accepted",
-            "provider": "unsplash",
-            "queries": [
-              "oil refinery distillation columns",
-              "öljynjalostamo Suomi",
-              "oil refinery pipes"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 2,
             "outcome": "no_qualifying_candidate",
-            "provider": "archive-image",
+            "provider": "google",
             "queries": [
-              "already deployed rights-pinned image"
+              "printed bar chart paper",
+              "pylväskaavio paperilla",
+              "bar chart desk pencil"
             ]
           },
           {
@@ -3679,38 +3506,75 @@
             "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "high voltage power lines",
-              "voimajohto Suomi",
-              "steel transmission towers forest"
+              "nuori työnhakija tietokoneella",
+              "young job seeker laptop",
+              "youth job search"
             ]
           },
           {
             "candidates": [
               {
-                "approved": true,
-                "fit_score": 8,
-                "image_sha256": "c386da767a0f48c2aded7450e6531e5c272a2f31de8d8b1baa57172d412790a2",
+                "approved": false,
+                "fit_score": 1,
+                "image_sha256": "7431f348a27cf4a26524582ac53797dfe71c9d3629576c3dc9cb3b4a2e3afb90",
                 "license": "Unsplash License",
-                "reason": "The visible pylons and overhead lines concretely illustrate electricity, which the article identifies as contributing to rising producer prices. Both required elements are clearly present, although the sunset and low tree line differ from the intended grey sky and forest corridor.",
-                "source_url": "https://unsplash.com/photos/a-couple-of-power-lines-sitting-next-to-each-other-FXw3zkbqd0w?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The visible clothing and ribbon handling do not illustrate youth unemployment or the selected job-search scene. Neither a laptop nor a notebook on a table is visible. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/hands-braiding-a-young-girls-hair-with-beaded-bracelet-C8xY3JMS0_k?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 5,
+                "image_sha256": "87772ff0f4330a7e38f2ce29190d783b7fe82d70d308c5be5b707529375de10e",
+                "license": "Unsplash License",
+                "reason": "The laptop user provides only broad context for the article about youth unemployment. Job searching is not visible, and the required notebook on a table is absent. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/smiling-man-using-laptop-computer-while-sitting-on-black-leather-sofa-LCcFI_26diA?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 5,
+                "image_sha256": "46bf03286300e5d7eb4f05144085822fd478fcca3fedf8969db3451120af0719",
+                "license": "Unsplash License",
+                "reason": "The laptop user and notebook match the visible elements of the selected concept, but the screen does not clearly show job listings or a job search. The scene provides only broad context for youth unemployment, and the person's employment status cannot be established.",
+                "source_url": "https://unsplash.com/photos/man-operating-laptop-on-top-of-table-C3V88BOoRoM?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 4,
+                "image_sha256": "04c953c9b195f3582b8f2bb9ba36d752f6d6f25bd64bcd798759f63228bf96d2",
+                "license": "Unsplash License",
+                "reason": "The job search interface relates broadly to employment, but it does not illustrate the article's youth unemployment statistics or the selected scene. No young adult using a laptop or notebook on a table is visible. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/two-mobile-app-screens-showing-job-search-interface-MLVf-Di7kuY?utm_source=uutistenlukija&utm_medium=referral"
               }
             ],
             "concept_rank": 2,
-            "outcome": "accepted",
+            "outcome": "no_qualifying_candidate",
             "provider": "unsplash",
             "queries": [
-              "high voltage power lines",
-              "voimajohto Suomi",
-              "steel transmission towers forest"
+              "nuori työnhakija tietokoneella",
+              "young job seeker laptop",
+              "youth job search"
             ]
           },
           {
             "candidates": [],
-            "concept_rank": 3,
+            "concept_rank": 2,
             "outcome": "no_qualifying_candidate",
-            "provider": "archive-image",
+            "provider": "wikimedia",
             "queries": [
-              "already deployed rights-pinned image"
+              "nuori työnhakija tietokoneella",
+              "young job seeker laptop",
+              "youth job search"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 2,
+            "outcome": "no_qualifying_candidate",
+            "provider": "google",
+            "queries": [
+              "nuori työnhakija tietokoneella",
+              "young job seeker laptop",
+              "youth job search"
             ]
           },
           {
@@ -3719,65 +3583,65 @@
             "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "steel coils warehouse",
-              "teräskelat varasto",
-              "rolled steel coils"
+              "Tilastokeskus Helsinki",
+              "Tilastokeskus toimitalo",
+              "Statistics Finland building"
             ]
           },
           {
-            "candidates": [
-              {
-                "approved": true,
-                "fit_score": 9,
-                "image_sha256": "eca30e6f643ea9f8c8b1b452e66f0521b569ca63ccc10dde5419d17d3dba9b39",
-                "license": "Unsplash License",
-                "reason": "The visible large steel coils match the selected concept and concretely illustrate the base metals explicitly mentioned as contributing to the monthly increase in producer prices. The photograph does not establish price changes itself, but has no visible defects that undermine its relevance.",
-                "source_url": "https://unsplash.com/photos/rolls-of-steel-are-lined-up-in-a-warehouse--kWkoUkFyp0?utm_source=uutistenlukija&utm_medium=referral"
-              }
-            ],
+            "candidates": [],
             "concept_rank": 3,
-            "outcome": "accepted",
+            "outcome": "no_qualifying_candidate",
             "provider": "unsplash",
             "queries": [
-              "steel coils warehouse",
-              "teräskelat varasto",
-              "rolled steel coils"
+              "Tilastokeskus Helsinki",
+              "Tilastokeskus toimitalo",
+              "Statistics Finland building"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 3,
+            "outcome": "no_qualifying_candidate",
+            "provider": "wikimedia",
+            "queries": [
+              "Tilastokeskus Helsinki",
+              "Tilastokeskus toimitalo",
+              "Statistics Finland building"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 3,
+            "outcome": "no_qualifying_candidate",
+            "provider": "google",
+            "queries": [
+              "Tilastokeskus Helsinki",
+              "Tilastokeskus toimitalo",
+              "Statistics Finland building"
             ]
           }
         ],
         "selected": {
           "concept_rank": 1,
           "fit_score": 9,
-          "image_sha256": "45b3de83c85ebce99ffd38c3e8c175a3f06363f14961d78684b113cea7cad56d",
-          "kind": "real"
+          "image_sha256": "86f8a48fb06f7132b90c9a1123dbb74860a8813f6cd50f0a0c28955eb67ed1ee",
+          "kind": "generated"
         },
         "version": "article-first-v1"
       },
-      "source_url": "https://unsplash.com/photos/industrial-refinery-towers-and-crane-eXblvZg_ulc?utm_source=uutistenlukija&utm_medium=referral",
-      "stock_provenance": {
-        "download_tracking": {
-          "successful": true,
-          "url": "https://api.unsplash.com/photos/eXblvZg_ulc/download?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxMHx8b2lsJTIwcmVmaW5lcnklMjBkaXN0aWxsYXRpb24lMjBjb2x1bW5zfGVufDB8MHx8fDE3OTc5MzY3NzZ8MA"
-        },
-        "image_url": "https://images.unsplash.com/photo-1786532852258-8305f40f9925?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxMHx8b2lsJTIwcmVmaW5lcnklMjBkaXN0aWxsYXRpb24lMjBjb2x1bW5zfGVufDB8MHx8fDE3OTc5MzY3NzZ8MA&w=1536&q=80&fm=jpg&fit=crop",
-        "photo_id": "eXblvZg_ulc",
-        "photo_url": "https://unsplash.com/photos/industrial-refinery-towers-and-crane-eXblvZg_ulc?utm_source=uutistenlukija&utm_medium=referral",
-        "photographer": "Red Shuheart",
-        "photographer_url": "https://unsplash.com/@mirrors_are_more_fun?utm_source=uutistenlukija&utm_medium=referral",
-        "provider": "unsplash",
-        "query": "oil refinery distillation columns",
-        "retrieved_at": "2026-12-22T10:52:56Z"
-      },
-      "stock_provenance_sha256": "e969ab3ad6aba54f734dff26f5fac2df061e7043f478fafc72647268e9904253",
-      "url": "https://images.unsplash.com/photo-1786532852258-8305f40f9925?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxMHx8b2lsJTIwcmVmaW5lcnklMjBkaXN0aWxsYXRpb24lMjBjb2x1bW5zfGVufDB8MHx8fDE3OTc5MzY3NzZ8MA&w=1536&q=80&fm=jpg&fit=crop"
+      "sha256": "86f8a48fb06f7132b90c9a1123dbb74860a8813f6cd50f0a0c28955eb67ed1ee",
+      "source_url": "https://uutistenlukija.fi/ai-kuvat/",
+      "subject": "Nuorten työttömyysaste kahden vuoden vertailuna pylväskaaviossa",
+      "url": "https://uutistenlukija.fi/media/86f8a48fb06f7132b90c9a1123dbb74860a8813f6cd50f0a0c28955eb67ed1ee.jpg"
     },
     "publication_basis": {
       "policy": "official-text-v1",
       "policy_sha256": "d01ef84b79a4da8fa0dfa006a670e7fcb06acd84f4a5adaa43a0536b0f4742c8",
       "provider": "stat",
       "related_sources": 0,
-      "source_fields_sha256": "728b511d08846eccdedad0059a80c3af472f856924b1aaa4babd21afa9d11377",
-      "source_sha256": "b85a426d1111a095af045b1054ad98bf77de3af8d2dcf6ef817c9bc31abd3074"
+      "source_fields_sha256": "5bfd214feaadd0eb285d352a083be2d6a92ee881160d938f190e7d2f0b1c88f1",
+      "source_sha256": "b4b1c1646e4d13d11fbbf520a6bbef4a0ceec7332fa1a2453fa2072db21c6c45"
     },
     "sources": [
       {
@@ -3790,17 +3654,17 @@
           "license_url": "https://creativecommons.org/licenses/by/4.0/",
           "url": "https://stat.fi/fi/tietoa-meista/tutustu-tilastokeskukseen/lainsaadanto/kayttoehdot"
         },
-        "text": "Tilastokeskuksen mukaan teollisuuden tuottajahinnat nousivat keskimäärin 9,7 % vuoden 2025 marraskuusta vuoden 2026 marraskuuhun. Kotimaahan myytyjen teollisuustuotteiden tuottajahinnat nousivat 10,0 %, kun taas vientituotteiden tuottajahinnat nousivat 9,4 %.\nSisältöä ladataan\nKeskeisiä poimintoja\nTeollisuuden tuottajahinnat nousivat keskimäärin 9,7 % vuoden 2025 marraskuusta vuoden 2026 marraskuuhun.\nTuottajahintojen nousuun vaikuttivat erityisesti jalostetut maaöljytuotteet sekä sähkö, jotka kallistuivat edellisen vuoden marraskuusta.\nTuottajahintojen nousua hillitsivät etenkin massa sekä maitotaloustuotteet, jotka halpenivat vuoden takaisesta.\nVientihintaindeksi nousi 9,6 % ja tuontihintaindeksi nousi 10,6 % vuodessa.\nKotimarkkinoiden perushintaindeksi nousi 8,4 % ja verollinen kotimarkkinoiden perushintaindeksi nousi 7,3 % vuoden takaisesta.\nKeskeiset tuoteryhmät indeksimuutosten taustalla\nTeollisuuden tuottajahintaindeksi nousi 9,7 % vuoden takaisesta. Tuottajahintojen nousuun vaikuttivat erityisesti jalostetut maaöljytuotteet sekä sähkö, jotka kallistuivat edellisen vuoden marraskuusta. Tuottajahintojen nousua hillitsivät etenkin massa sekä maitotaloustuotteet, jotka halpenivat vuoden takaisesta.\nVientihintaindeksi nousi 9,6 % vuoden takaisesta. Vientihintaindeksin nousuun vaikuttivat erityisesti jalostetut maaöljytuotteet sekä viestintälaitteet, jotka kallistuivat edellisen vuoden marraskuusta. Vientihintojen nousua hillitsivät etenkin elintarvikkeet sekä massa, joiden hinta oli matalampi kuin vuotta aiemmin.\nTuontihintaindeksi nousi 10,6 % vuoden takaisesta. Tuontihintaindeksin nousuun vaikuttivat erityisesti raakaöljy sekä kemikaalit ja kemialliset tuotteet, jotka kallistuivat vuoden takaisesta. Tuontihintojen nousua hillitsivät etenkin jäte ja jätteenkeruupalvelut sekä elintarvikkeet, jotka halpenivat vuoden 2025 marraskuuhun verrattuna.\nKotimarkkinoiden perushintaindeksi nousi 8,4 % ja verollinen kotimarkkinoiden perushintaindeksi nousi 7,3 % vuoden takaisesta.\nLokakuusta marraskuuhun teollisuuden tuottajahinnat nousivat 0,6 %. Tuottajahintoja nostivat erityisesti sähkö sekä perusmetallit, jotka kallistuivat edelliseen kuukauteen verrattuna. Tuottajahintojen nousua hillitsivät etenkin jalostetut maaöljytuotteet sekä jäte ja jätteenkeruupalvelut, jotka halpenivat edelliseen kuukauteen verrattuna.",
-        "title": "Teollisuuden tuottajahinnat nousivat vuoden 2026 marraskuussa 9,7 % vuoden takaisesta",
-        "url": "https://stat.fi/fi/julkaisu/cmfgjovcy8aun07vxq3d46kpa"
+        "text": "Tilastokeskuksen työvoimatutkimuksen mukaan 15–74-vuotiaita työllisiä oli vuoden 2026 marraskuussa 14 000 enemmän kuin vuosi sitten. Saman ikäisiä työttömiä oli vuoden 2026 marraskuussa lähes saman verran vuoden takaiseen verrattuna. 20–64-vuotiaiden työllisyysasteen trendiluku oli 75,4 %. 15–74-vuotiaiden työttömyysasteen trendiluku oli 10,6 %.\nSisältöä ladataan\nKeskeisiä poimintoja\nMarraskuussa 2026 työllisiä oli 2 581 000 ja työttömiä 274 000.\nTyöllisiä miehiä oli lähes saman verran ja työllisiä naisia 16 000 enemmän kuin vuoden 2025 marraskuussa.\nTyöttömiä miehiä oli 6 000 enemmän ja työttömiä naisia 8 000 vähemmän kuin vuoden 2025 marraskuussa.\n20–64-vuotiaiden työllisyysasteen trendiluku oli marraskuussa 75,4 %.\n15–74-vuotiaiden työttömyysasteen trendiluku oli marraskuussa 10,6 %.\nTyöllisten määrä kasvoi edellisvuodesta\n15–74-vuotiaita työllisiä oli vuoden 2026 marraskuussa 2 581 000 (virhemarginaali ±31 000), mikä oli 14 000 enemmän kuin vuosi sitten. Työllisiä miehiä oli lähes saman verran ja työllisiä naisia 16 000 enemmän edellisvuoden marraskuuhun verrattuna.\n20–64-vuotiaiden kausitasoittamaton työllisyysaste eli työllisten osuus 20–64-vuotiaista oli marraskuussa 75,7 %, kun se vuotta aiemmin oli tässä ikäryhmässä 75,6 %. 20–64-vuotiaiden miesten työllisyysaste pysyi edellisvuoden tasolla 76,5 %:ssa, ja naisten työllisyysaste kasvoi 0,2 prosenttiyksikköä 74,8 %:iin.\nTyöllisyysaste 20–69-vuotiaiden ikäryhmässä kasvoi viime vuoden marraskuusta 0,6 prosenttiyksikköä 70,6 %:iin.\nTyöttömien määrä lähes ennallaan edellisvuoteen verrattuna\n15–74-vuotiaita työttömiä oli vuoden 2026 marraskuussa 274 000 (virhemarginaali ±26 000), mikä oli lähes saman verran kuin vuosi sitten. Työttömiä miehiä oli 157 000 ja työttömiä naisia 117 000.\n15–74-vuotiaiden kausitasoittamaton työttömyysaste, eli työttömien osuus työvoimasta, oli marraskuussa 9,6 %, kun se vuotta aiemmin oli 9,7 %. Miesten työttömyysaste oli 10,6 %, mikä oli 0,4 prosenttiyksikköä enemmän kuin vuosi sitten. Naisten työttömyysaste oli 8,5 %, mikä oli 0,7 prosenttiyksikköä vähemmän kuin vuosi sitten.\n15–24-vuotiaiden työttömien osuus työvoimasta oli marraskuussa 25,7 %, mikä oli 5,2 prosenttiyksikköä enemmän vuoden takaiseen verrattuna. Nuorten työttömyysasteen trendiluku oli 26,5 %. 15-24-vuotiaiden nuorten työttömien osuus saman ikäisestä väestöstä oli 11,6 %.\nValikko\nTyövoimatutkimuksen keskeisimmät tunnusluvut marraskuussa 2025 ja 20262025/11, %2026/11, %Muutos, 2025/11 - 2026/11, prosenttiyksikköäTyöllisyysaste, 20-64-vuotiaat75,675,70,1Työttömyysaste, 15-74-vuotiaat9,79,6-0,1Työvoimaosuus, 15-74-vuotiaat68,168,40,3\nTyövoiman ulkopuolella olevia vähemmän kuin vuosi sitten\nTyövoiman ulkopuolella olevia 15–74-vuotiaita oli vuoden 2026 marraskuussa 1 320 000, mikä oli 11 000 vähemmän kuin vuosi sitten. Työvoiman ulkopuolella olevia miehiä oli 4 000 vähemmän ja naisia 7 000 vähemmän kuin vuotta aiemmin.\nValikko\nVäestö työmarkkina-aseman mukaan marraskuussa 2025 ja 2026, 15–74-vuotiaat2025/11, 1000 henkilöä2026/11, 1000 henkilöäMuutos, 2025/11 - 2026/11, 1000 henkilöäMuutos, 2025/11 - 2026/11, %Väestö yhteensä4 1734 17410,0Työvoima yhteensä2 8432 854120,4- työlliset2 5662 581140,5- työttömät276274-2-0,9Työvoiman ulkopuolella olevat1 3311 320-11-0,8\nKausitasoitettu trendi\nTyöllisyys ja työttömyys vaihtelevat kuukausittain varsin paljon, ja muutos edellisen kuukauden havaintoon kertoo lähinnä kausi-ilmiöstä eikä suhdannekehityksestä. Tämän takia tuoreinta tilastotietoa verrataan edellisen vuoden vastaavaan ajankohtaan.\nSen sijaan trendisarjan luvut, joista on poistettu kausi- ja satunnaisvaihtelu, ovat keskenään vertailukelpoisia, ja näin aikasarjan trendistä on helpompi havaita pitkän aikavälin kehitykseen ja suhdannevaihteluihin liittyviä ilmiöitä.\nTrendi muuttuu yleensä jonkin verran, kun seuraavan kuukauden tiedot tulevat mukaan aikasarjaan. Tämän vuoksi trendilukuja käytettäessä tulee käyttää ainoastaan viimeksi julkaistua aikasarjaa. Viimeisimpien trendilukujen ennakollinen luonne on syytä ottaa huomioon päätelmiä tehtäessä.\nVuoden 2020 keväällä tapahtunut työllisyyden pudotus on tulkittu kausitasoitusmallissa tasomuutokseksi. Tässä julkistuksessa ilmoitetut luvut ovat kausitasoittamattomia, ellei erikseen mainita, että kyse on trendistä.\nLinkit\nKausitasoitettu trendi ja sen rajoitukset (PDF)\nKEHA-keskuksen Työllisyyskatsaus",
+        "title": "Työllisiä enemmän ja työttömiä lähes saman verran marraskuussa 2026 verrattuna vuoden takaiseen",
+        "url": "https://stat.fi/fi/julkaisu/cmfp9h1qaadpx08urnvyp1yg8"
       }
     ],
-    "story_key": "url:https://stat.fi/fi/julkaisu/cmfgjovcy8aun07vxq3d46kpa",
+    "story_key": "url:https://stat.fi/fi/julkaisu/cmfp9h1qaadpx08urnvyp1yg8",
     "supporting_documents": [
       {
         "id": "RIGHTS",
         "purpose": "text reuse permission; not news or image evidence",
-        "retrieved_at": "2026-12-22T10:49:21.691374+00:00",
+        "retrieved_at": "2026-12-22T17:45:36.927270+00:00",
         "sha256": "7c3b92dd0939a9382ef6abdb4ad22ccdd00ce4bd0d1fe1b75b96f71f4c449646",
         "text": "Käyttöehdot\nMiten voit käyttää Tilastokeskuksen tietoja?\nPääperiaate: Voit käyttää Tilastokeskuksen tilastotietoja ja tekstejä, kunhan mainitset lähteeksi Tilastokeskuksen.\nTilastokeskuksen avoimen datan aineistoja ja verkkopalvelun julkisia sisältöjä koskee Creative Commons Nimeä 4.0 Kansainvälinen -käyttölupa. Luvan mukaisesti saat kopioida, muokata ja jakaa näitä aineistojamme edelleen joko alkuperäisessä tai muokatussa muodossa. Saat myös yhdistää aineistoja muihin aineistoihin ja käyttää aineistoja myös kaupallisiin tarkoituksiin. Tämä lupa koskee esimerkiksi tekstejä, taulukoita ja tilastokuvioita.\nKun käytät näitä aineistoja tai jaat niitä eteenpäin, merkitse lähteeksi vähintään Tilastokeskus (Lähde: Tilastokeskus).\nLisätietoa CC BY Nimeä 4.0 Kansainvälinen -käyttöluvasta (creativecommons.org)\nMitä lupa ei koske?\nLupa ei koske\nTilastokeskuksen sivuilla julkaistavia muiden organisaatioiden tuottamia tietoja. Ne ovat kunkin tiedontuottajan omien käyttöehtojen alaisia.\nvalokuvien ja kuvituskuvien käyttöä. Niiden tekijänoikeudet ovat joko kuvien tekijöillä tai Tilastokeskuksella. Tällaisen materiaalin käytöstä on aina sovittava erikseen.\ntoimeksiantoina ja maksullisina palveluina tuotettavia tietoja. Niiden käyttöehdot ovat sopimuskohtaisia.\nAineistojen oikeudet\nTilastokeskus on aineistojen tuottaja ja tekijänoikeuden haltija, ellei tuotteen, tiedon tai palvelun yhteydessä erikseen toisin ilmoiteta.\nMiten voit viitata aineistoon?\nLähdeviittauksen laajuus riippuu käyttöyhteydestä. Mainitse kuitenkin aina vähintään Tilastokeskus.\nKunkin tilaston sivulla on yksityiskohtainen kopioitava viittausohje kyseiseen tilastoon.\nKatso viittausohje-esimerkki väestörakennetilaston sivulta.\nEsimerkkejä viittaustavoista\nLähde: Tilastokeskus\nLähde: Tilastokeskus, väestörakenne\nSuomen virallinen tilasto (SVT): Kotimaan vesiliikenne [verkkojulkaisu]. Viiteajankohta: 2022, syyskuu. ISSN=2670-1952. Helsinki: Tilastokeskus [Viitattu: 21.5.2025]. Saantitapa: https://www.stat.fi/julkaisu/cktyfj0i028h80b50qy1up5dz\nSuomen virallinen tilasto (SVT): Väestörakenne [verkkojulkaisu]. ISSN = 1797-5379. Taulukko: 11rc -- Väestö iän (5-v.) ja sukupuolen mukaan, 1865-2024. Helsinki: Tilastokeskus [Viitattu 21.5.2025]. Saantitapa: https://pxdata.stat.fi/PxWeb/pxweb/fi/StatFin/StatFin__vaerak/statfin_vaerak_pxt_11rc.px/\nPostinumeroaluerajat, Tilastokeskus. Aineisto on ladattu Tilastokeskuksen rajapintapalvelusta 13.10.2024 lisenssillä CC BY 4.0.\nhttps://creativecommons.org/licenses/by/4.0/deed.fi",
         "url": "https://stat.fi/fi/tietoa-meista/tutustu-tilastokeskukseen/lainsaadanto/kayttoehdot"
@@ -3810,169 +3674,205 @@
   "draft": {
     "category": "Talous",
     "image": {
-      "alt": "Kuvituskuva: Teollisuusalueen korkeat metalliset tornit, putkistot ja säiliöt erottuvat lämpimässä auringonvalossa.",
-      "caption": "Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.",
+      "alt": "AI-generoitu kuva: Valkoisella paperilla on kaksi sinistä pylvästä, joista oikea on korkeampi, ja paperin vieressä on lyijykynä.",
+      "attempts": 1,
+      "caption": "AI-generoitu kuva. Ei valokuva tapahtumasta.",
       "classifier_output": {
         "category": "Talous",
         "concepts": [
           {
-            "depictable_scene": "Öljynjalostamon korkeat metalliset tislauskolonnit, putkistot ja pyöreät varastosäiliöt pilvisessä päivänvalossa laajana ulkokuvana.",
+            "depictable_scene": "Vaalealla työpöydällä on paperiarkki, johon on painettu yksinkertainen pylväskaavio. Kaaviossa on kaksi leveää, yksiväristä pylvästä vierekkäin samalla perusviivalla, ja oikeanpuoleinen pylväs on noin neljänneksen korkeampi kuin vasen. Arkin vieressä on lyijykynä. Kaavio täyttää suurimman osan kuvasta, ja pehmeä päivänvalo tulee sivulta.",
             "must_avoid": [
-              "ihmiset, kasvot, kädet ja muut ruumiinosat",
-              "tulipalo, räjähdys tai onnettomuus",
-              "luettava teksti ja yhtiölogot"
+              "people, faces, hands or other body parts",
+              "readable text, numbers or logos",
+              "falling bars or downward arrow",
+              "empty chairs, backpack or waiting room"
             ],
             "must_show": [
-              "tall metal distillation columns",
-              "industrial pipes"
+              "printed bar chart with two bars",
+              "right bar clearly taller than left bar"
             ],
             "rank": 1,
             "safe_to_generate": true,
             "search_queries": [
-              "oil refinery distillation columns",
-              "öljynjalostamo Suomi",
-              "oil refinery pipes",
-              "petroleum refinery storage tanks"
+              "printed bar chart paper",
+              "pylväskaavio paperilla",
+              "bar chart desk pencil",
+              "unemployment rate bar chart"
             ],
-            "subject": "jalostetut maaöljytuotteet ja öljynjalostamo"
+            "subject": "Nuorten työttömyysaste kahden vuoden vertailuna pylväskaaviossa"
           },
           {
-            "depictable_scene": "Suurjännitelinjan teräksiset ristikkopylväät ja niiden väliin kaartuvat johdot havumetsän halki kulkevalla johtoaukealla harmaan taivaan alla.",
+            "depictable_scene": "Nuori aikuinen istuu pöydän ääressä kannettavan tietokoneen edessä ja selaa avoimia työpaikkoja. Pöydällä on muistivihko ja kynä, ja kuva on otettu sivulta arkisessa sisätilassa.",
             "must_avoid": [
-              "ihmiset, kasvot, kädet ja muut ruumiinosat",
-              "salamointi, kipinät tai vaurioituneet johdot",
-              "luettava teksti ja yhtiölogot"
+              "identifiable person presented as unemployed without basis",
+              "small children",
+              "dramatic despair pose"
             ],
             "must_show": [
-              "steel lattice power pylons",
-              "overhead power lines"
+              "young adult using a laptop",
+              "notebook on a table"
             ],
             "rank": 2,
-            "safe_to_generate": true,
+            "safe_to_generate": false,
             "search_queries": [
-              "high voltage power lines",
-              "voimajohto Suomi",
-              "steel transmission towers forest",
-              "sähkölinja metsä"
+              "nuori työnhakija tietokoneella",
+              "young job seeker laptop",
+              "youth job search",
+              "young adult laptop notebook"
             ],
-            "subject": "sähkö ja voimajohdot"
+            "subject": "Nuorten työttömyysaste: nuori aikuinen etsimässä työtä"
           },
           {
-            "depictable_scene": "Suuria kiiltäviä teräskeloja riveissä teollisuushallin betonilattialla, kelojen kierteiset päädyt ja metallipinta näkyvissä lähietäisyydeltä.",
+            "depictable_scene": "Tilastokeskuksen todellinen toimitalo kadulta kuvattuna päivänvalossa niin, että rakennuksen julkisivu ja ikkunarivit näkyvät selvästi.",
             "must_avoid": [
-              "ihmiset, kasvot, kädet ja muut ruumiinosat",
-              "luettava teksti, etiketit ja yhtiölogot"
+              "other agency's building presented as Statistics Finland",
+              "invented building appearance",
+              "people as the main subject"
             ],
             "must_show": [
-              "large rolled steel coils"
+              "office building facade with rows of windows"
             ],
             "rank": 3,
-            "safe_to_generate": true,
+            "safe_to_generate": false,
             "search_queries": [
-              "steel coils warehouse",
-              "teräskelat varasto",
-              "rolled steel coils",
-              "steel coil industrial hall"
+              "Tilastokeskus Helsinki",
+              "Tilastokeskus toimitalo",
+              "Statistics Finland building",
+              "Statistics Finland office facade Helsinki"
             ],
-            "subject": "perusmetallit ja teräskelat"
+            "subject": "Tilastokeskuksen toimitalo Helsingissä"
           }
         ],
         "version": "article-first-v1"
       },
-      "credit": "Photo by Red Shuheart on Unsplash",
-      "depicted": null,
-      "generated": false,
-      "hotlink": true,
-      "license": "Unsplash License",
-      "license_url": "https://unsplash.com/license",
+      "credit": "AI-kuvitus",
+      "depicted": "A sheet of white paper on a pale wooden desk shows two solid blue bars on a shared baseline. The right bar is taller, and a pencil lies beside the paper. No text or people are visible.",
+      "generated": true,
+      "license": "AI-generated image",
+      "license_url": "https://uutistenlukija.fi/ai-kuvat/",
+      "local_path": "media/86f8a48fb06f7132b90c9a1123dbb74860a8813f6cd50f0a0c28955eb67ed1ee.jpg",
+      "model": "codex-oauth:gpt-image-2",
       "pixel_review": {
-        "alt_fi": "Teollisuusalueen korkeat metalliset tornit, putkistot ja säiliöt erottuvat lämpimässä auringonvalossa.",
+        "alt_fi": "Valkoisella paperilla on kaksi sinistä pylvästä, joista oikea on korkeampi, ja paperin vieressä on lyijykynä.",
         "approved": true,
-        "article_text_sha256": "15bb05bbc50133aa7669850d757b7826eeaccb3a84ee45dfc70b15ee3f50c0c0",
-        "concept_sha256": "cbc75aeb5c7d510865935356a3a8d29b904787c86b18be8bce5c972062cd74e5",
-        "description": "An industrial complex with tall metal processing columns, extensive pipes, cylindrical tanks and a crane in warm low sunlight. No people are visible.",
+        "article_text_sha256": "3e022f0f985bd0463aa29ca2c0e246ec527346670f4387067bbbe3601f2f8912",
+        "concept_sha256": "38209339a0e44319d61b830f41c4603837069f562915bce9ea9043c7e7717101",
+        "description": "A sheet of white paper on a pale wooden desk shows two solid blue bars on a shared baseline. The right bar is taller, and a pencil lies beside the paper. No text or people are visible.",
         "fit_score": 9,
-        "image_sha256": "45b3de83c85ebce99ffd38c3e8c175a3f06363f14961d78684b113cea7cad56d",
+        "image_sha256": "86f8a48fb06f7132b90c9a1123dbb74860a8813f6cd50f0a0c28955eb67ed1ee",
         "model": "codex-oauth:gpt-6.1-sol",
         "must_show_visible": [
           true,
           true
         ],
         "no_people": true,
-        "reason": "The visible refinery structures and pipework concretely illustrate refined petroleum products, which the article identifies as a contributor to producer price increases. Both required elements are clearly visible. The warm sunlight differs from the concept's cloudy daylight, and small tank markings are visible.",
-        "reviewed_at": "2026-12-22T10:53:05.862198+00:00"
+        "reason": "The scene matches the selected concept and illustrates the article's year-over-year increase in youth unemployment with two rising comparison bars. The unlabeled chart does not independently establish the reported values. No visible defects or prohibited elements are present.",
+        "reviewed_at": "2026-12-22T18:07:10.191156+00:00",
+        "text_audit": {
+          "examples": [],
+          "readable_text_present": false
+        }
       },
       "pixels": {
         "height": 1024,
         "mode": "RGB",
-        "variance": 7991.4,
+        "variance": 6177.3,
         "width": 1536
       },
+      "prompt_sha256": "23e63c3279825d29326303ec7b1e96ddd95b5471e1f497a36afa91f28b41e4d5",
+      "prompt_version": "imagery-v4-article-first-exact-concept",
       "relevance_check": {
         "accepted": true,
-        "evidence": "An industrial complex with tall metal processing columns, extensive pipes, cylindrical tanks and a crane in warm low sunlight. No people are visible.",
+        "evidence": "Vaalealla työpöydällä on paperiarkki, johon on painettu yksinkertainen pylväskaavio. Kaaviossa on kaksi leveää, yksiväristä pylvästä vierekkäin samalla perusviivalla, ja oikeanpuoleinen pylväs on noin neljänneksen korkeampi kuin vasen. Arkin vieressä on lyijykynä. Kaavio täyttää suurimman osan kuvasta, ja pehmeä päivänvalo tulee sivulta.",
         "matched": [
-          "columns",
-          "industrial",
-          "metal",
-          "pipes",
-          "tall"
+          "printed bar chart with two bars",
+          "right bar clearly taller than left bar"
         ],
-        "method": "vision",
-        "reason": "Exact-pixel full-article score meets the 8/10 threshold"
+        "method": "generation",
+        "reason": "generated from the accepted scene"
       },
+      "review_note": "Tekoälyn tuottama kuva vastaa valittua konkreettista aihetta. Artikkeli kertoo selvästi, ettei kuva ole valokuva tapahtumasta. Kuva ei esitä tunnistettavaa todellista henkilöä.",
       "selection_evidence": {
-        "article_text_sha256": "15bb05bbc50133aa7669850d757b7826eeaccb3a84ee45dfc70b15ee3f50c0c0",
-        "decision_sha256": "5fe51b86fdc3ead372bb2587327e6149b337155ee9d0ca36df3ec819385efee9",
+        "article_text_sha256": "3e022f0f985bd0463aa29ca2c0e246ec527346670f4387067bbbe3601f2f8912",
+        "decision_sha256": "f7862cf4bdb36a96842f0dee1c284a935ba6d20be70b90bf72eff275f688ae7f",
         "minimum_real_fit": 8,
         "searches": [
           {
             "candidates": [],
             "concept_rank": 1,
             "outcome": "no_qualifying_candidate",
-            "provider": "archive-image",
+            "provider": "pexels",
             "queries": [
-              "already deployed rights-pinned image"
+              "printed bar chart paper",
+              "pylväskaavio paperilla",
+              "bar chart desk pencil"
+            ]
+          },
+          {
+            "candidates": [
+              {
+                "approved": false,
+                "fit_score": 4,
+                "image_sha256": "0c1b98be23eb1a2b6377b6f0e6ab497d6b77d191ebfd3f70592cd62cedb7ac2f",
+                "license": "Unsplash License",
+                "reason": "The visible financial newspaper content has only a broad economic connection to the article about youth unemployment. It shows a stock-price line chart rather than the required two-bar comparison, and contains readable text and numbers. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/financial-newspaper-with-stock-chart-XrIfY_4cK1w?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 4,
+                "image_sha256": "ba2d28096d125b744c3116d80e9cc18220538662580e027cf41d1d7adb666779",
+                "license": "Unsplash License",
+                "reason": "The image offers only a broad statistical theme for the unemployment article. It shows a pie chart rather than the required two-bar comparison, and no visible content establishes a connection to youth unemployment. Readable percentages also conflict with the selected concept. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/a-pen-sitting-on-top-of-a-piece-of-paper-E944cBacpPQ?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 1,
+                "image_sha256": "6d284a29f81dc8ef426447a58d46c8a3d955e5974a0c80d8a265c52e84c0d866",
+                "license": "Unsplash License",
+                "reason": "The papers show no recognizable printed two-bar chart or taller right bar. They do not concretely illustrate the article's unemployment statistics or the selected comparison scene. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/a-pile-of-white-paper-sitting-on-top-of-a-table-WTNs14KF64I?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 3,
+                "image_sha256": "efc49cd865d170a33de0512d20580719711e84bb75f8d3cb81df5f29ab874d94",
+                "license": "Unsplash License",
+                "reason": "The image shows drawing tools and blank graph paper, but no printed bar chart or comparison of two bars. It does not concretely illustrate the article's youth unemployment figures or the selected concept. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/white-ruler-on-paper-jWFXGclQr1M?utm_source=uutistenlukija&utm_medium=referral"
+              }
+            ],
+            "concept_rank": 1,
+            "outcome": "no_qualifying_candidate",
+            "provider": "unsplash",
+            "queries": [
+              "printed bar chart paper",
+              "pylväskaavio paperilla",
+              "bar chart desk pencil"
             ]
           },
           {
             "candidates": [],
             "concept_rank": 1,
             "outcome": "no_qualifying_candidate",
-            "provider": "pexels",
+            "provider": "wikimedia",
             "queries": [
-              "oil refinery distillation columns",
-              "öljynjalostamo Suomi",
-              "oil refinery pipes"
+              "printed bar chart paper",
+              "pylväskaavio paperilla",
+              "bar chart desk pencil"
             ]
           },
           {
-            "candidates": [
-              {
-                "approved": true,
-                "fit_score": 9,
-                "image_sha256": "45b3de83c85ebce99ffd38c3e8c175a3f06363f14961d78684b113cea7cad56d",
-                "license": "Unsplash License",
-                "reason": "The visible refinery structures and pipework concretely illustrate refined petroleum products, which the article identifies as a contributor to producer price increases. Both required elements are clearly visible. The warm sunlight differs from the concept's cloudy daylight, and small tank markings are visible.",
-                "source_url": "https://unsplash.com/photos/industrial-refinery-towers-and-crane-eXblvZg_ulc?utm_source=uutistenlukija&utm_medium=referral"
-              }
-            ],
+            "candidates": [],
             "concept_rank": 1,
-            "outcome": "accepted",
-            "provider": "unsplash",
-            "queries": [
-              "oil refinery distillation columns",
-              "öljynjalostamo Suomi",
-              "oil refinery pipes"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 2,
             "outcome": "no_qualifying_candidate",
-            "provider": "archive-image",
+            "provider": "google",
             "queries": [
-              "already deployed rights-pinned image"
+              "printed bar chart paper",
+              "pylväskaavio paperilla",
+              "bar chart desk pencil"
             ]
           },
           {
@@ -3981,38 +3881,75 @@
             "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "high voltage power lines",
-              "voimajohto Suomi",
-              "steel transmission towers forest"
+              "nuori työnhakija tietokoneella",
+              "young job seeker laptop",
+              "youth job search"
             ]
           },
           {
             "candidates": [
               {
-                "approved": true,
-                "fit_score": 8,
-                "image_sha256": "c386da767a0f48c2aded7450e6531e5c272a2f31de8d8b1baa57172d412790a2",
+                "approved": false,
+                "fit_score": 1,
+                "image_sha256": "7431f348a27cf4a26524582ac53797dfe71c9d3629576c3dc9cb3b4a2e3afb90",
                 "license": "Unsplash License",
-                "reason": "The visible pylons and overhead lines concretely illustrate electricity, which the article identifies as contributing to rising producer prices. Both required elements are clearly present, although the sunset and low tree line differ from the intended grey sky and forest corridor.",
-                "source_url": "https://unsplash.com/photos/a-couple-of-power-lines-sitting-next-to-each-other-FXw3zkbqd0w?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The visible clothing and ribbon handling do not illustrate youth unemployment or the selected job-search scene. Neither a laptop nor a notebook on a table is visible. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/hands-braiding-a-young-girls-hair-with-beaded-bracelet-C8xY3JMS0_k?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 5,
+                "image_sha256": "87772ff0f4330a7e38f2ce29190d783b7fe82d70d308c5be5b707529375de10e",
+                "license": "Unsplash License",
+                "reason": "The laptop user provides only broad context for the article about youth unemployment. Job searching is not visible, and the required notebook on a table is absent. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/smiling-man-using-laptop-computer-while-sitting-on-black-leather-sofa-LCcFI_26diA?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 5,
+                "image_sha256": "46bf03286300e5d7eb4f05144085822fd478fcca3fedf8969db3451120af0719",
+                "license": "Unsplash License",
+                "reason": "The laptop user and notebook match the visible elements of the selected concept, but the screen does not clearly show job listings or a job search. The scene provides only broad context for youth unemployment, and the person's employment status cannot be established.",
+                "source_url": "https://unsplash.com/photos/man-operating-laptop-on-top-of-table-C3V88BOoRoM?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 4,
+                "image_sha256": "04c953c9b195f3582b8f2bb9ba36d752f6d6f25bd64bcd798759f63228bf96d2",
+                "license": "Unsplash License",
+                "reason": "The job search interface relates broadly to employment, but it does not illustrate the article's youth unemployment statistics or the selected scene. No young adult using a laptop or notebook on a table is visible. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/two-mobile-app-screens-showing-job-search-interface-MLVf-Di7kuY?utm_source=uutistenlukija&utm_medium=referral"
               }
             ],
             "concept_rank": 2,
-            "outcome": "accepted",
+            "outcome": "no_qualifying_candidate",
             "provider": "unsplash",
             "queries": [
-              "high voltage power lines",
-              "voimajohto Suomi",
-              "steel transmission towers forest"
+              "nuori työnhakija tietokoneella",
+              "young job seeker laptop",
+              "youth job search"
             ]
           },
           {
             "candidates": [],
-            "concept_rank": 3,
+            "concept_rank": 2,
             "outcome": "no_qualifying_candidate",
-            "provider": "archive-image",
+            "provider": "wikimedia",
             "queries": [
-              "already deployed rights-pinned image"
+              "nuori työnhakija tietokoneella",
+              "young job seeker laptop",
+              "youth job search"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 2,
+            "outcome": "no_qualifying_candidate",
+            "provider": "google",
+            "queries": [
+              "nuori työnhakija tietokoneella",
+              "young job seeker laptop",
+              "youth job search"
             ]
           },
           {
@@ -4021,109 +3958,117 @@
             "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "steel coils warehouse",
-              "teräskelat varasto",
-              "rolled steel coils"
+              "Tilastokeskus Helsinki",
+              "Tilastokeskus toimitalo",
+              "Statistics Finland building"
             ]
           },
           {
-            "candidates": [
-              {
-                "approved": true,
-                "fit_score": 9,
-                "image_sha256": "eca30e6f643ea9f8c8b1b452e66f0521b569ca63ccc10dde5419d17d3dba9b39",
-                "license": "Unsplash License",
-                "reason": "The visible large steel coils match the selected concept and concretely illustrate the base metals explicitly mentioned as contributing to the monthly increase in producer prices. The photograph does not establish price changes itself, but has no visible defects that undermine its relevance.",
-                "source_url": "https://unsplash.com/photos/rolls-of-steel-are-lined-up-in-a-warehouse--kWkoUkFyp0?utm_source=uutistenlukija&utm_medium=referral"
-              }
-            ],
+            "candidates": [],
             "concept_rank": 3,
-            "outcome": "accepted",
+            "outcome": "no_qualifying_candidate",
             "provider": "unsplash",
             "queries": [
-              "steel coils warehouse",
-              "teräskelat varasto",
-              "rolled steel coils"
+              "Tilastokeskus Helsinki",
+              "Tilastokeskus toimitalo",
+              "Statistics Finland building"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 3,
+            "outcome": "no_qualifying_candidate",
+            "provider": "wikimedia",
+            "queries": [
+              "Tilastokeskus Helsinki",
+              "Tilastokeskus toimitalo",
+              "Statistics Finland building"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 3,
+            "outcome": "no_qualifying_candidate",
+            "provider": "google",
+            "queries": [
+              "Tilastokeskus Helsinki",
+              "Tilastokeskus toimitalo",
+              "Statistics Finland building"
             ]
           }
         ],
         "selected": {
           "concept_rank": 1,
           "fit_score": 9,
-          "image_sha256": "45b3de83c85ebce99ffd38c3e8c175a3f06363f14961d78684b113cea7cad56d",
-          "kind": "real"
+          "image_sha256": "86f8a48fb06f7132b90c9a1123dbb74860a8813f6cd50f0a0c28955eb67ed1ee",
+          "kind": "generated"
         },
         "version": "article-first-v1"
       },
-      "source_url": "https://unsplash.com/photos/industrial-refinery-towers-and-crane-eXblvZg_ulc?utm_source=uutistenlukija&utm_medium=referral",
-      "stock_provenance": {
-        "download_tracking": {
-          "successful": true,
-          "url": "https://api.unsplash.com/photos/eXblvZg_ulc/download?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxMHx8b2lsJTIwcmVmaW5lcnklMjBkaXN0aWxsYXRpb24lMjBjb2x1bW5zfGVufDB8MHx8fDE3OTc5MzY3NzZ8MA"
-        },
-        "image_url": "https://images.unsplash.com/photo-1786532852258-8305f40f9925?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxMHx8b2lsJTIwcmVmaW5lcnklMjBkaXN0aWxsYXRpb24lMjBjb2x1bW5zfGVufDB8MHx8fDE3OTc5MzY3NzZ8MA&w=1536&q=80&fm=jpg&fit=crop",
-        "photo_id": "eXblvZg_ulc",
-        "photo_url": "https://unsplash.com/photos/industrial-refinery-towers-and-crane-eXblvZg_ulc?utm_source=uutistenlukija&utm_medium=referral",
-        "photographer": "Red Shuheart",
-        "photographer_url": "https://unsplash.com/@mirrors_are_more_fun?utm_source=uutistenlukija&utm_medium=referral",
-        "provider": "unsplash",
-        "query": "oil refinery distillation columns",
-        "retrieved_at": "2026-12-22T10:52:56Z"
-      },
-      "stock_provenance_sha256": "e969ab3ad6aba54f734dff26f5fac2df061e7043f478fafc72647268e9904253",
-      "url": "https://images.unsplash.com/photo-1786532852258-8305f40f9925?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxMHx8b2lsJTIwcmVmaW5lcnklMjBkaXN0aWxsYXRpb24lMjBjb2x1bW5zfGVufDB8MHx8fDE3OTc5MzY3NzZ8MA&w=1536&q=80&fm=jpg&fit=crop"
+      "sha256": "86f8a48fb06f7132b90c9a1123dbb74860a8813f6cd50f0a0c28955eb67ed1ee",
+      "source_url": "https://uutistenlukija.fi/ai-kuvat/",
+      "subject": "Nuorten työttömyysaste kahden vuoden vertailuna pylväskaaviossa",
+      "url": "https://uutistenlukija.fi/media/86f8a48fb06f7132b90c9a1123dbb74860a8813f6cd50f0a0c28955eb67ed1ee.jpg"
     },
     "paragraphs": [
       {
         "source_ids": [
           "A"
         ],
-        "text": "Kotimaahan myytyjen teollisuustuotteiden tuottajahinnat nousivat enemmän kuin vientiin menneiden. Kotimaahan myydyissä tuotteissa nousu oli vuodessa 10,0 prosenttia ja vientituotteissa 9,4 prosenttia."
+        "text": "Nuorten työttömyysaste kasvoi vuodessa 5,2 prosenttiyksikköä. Uutistenlukijan laskelman mukaan se oli vuoden 2025 marraskuussa siis 20,5 prosenttia."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Vuosinousuun vaikuttivat erityisesti jalostetut maaöljytuotteet ja sähkö, jotka kallistuivat edellisen vuoden marraskuusta."
+        "text": "Luku ei tarkoita, että joka neljäs nuori olisi työtön. Työttömyysaste lasketaan työvoimasta eli työllisistä ja työttömistä, joten työvoiman ulkopuolella olevat nuoret eivät ole siinä mukana. Koko ikäryhmästä työttömiä oli 11,6 prosenttia."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Kaikki tuotteet eivät kallistuneet. Massa ja maitotaloustuotteet halpenivat vuodessa, mikä hillitsi tuottajahintojen keskimääräistä nousua."
+        "text": "Kaikkiaan 15–74-vuotiaita työttömiä oli 274 000, ja luvun virhemarginaali on ±26 000. Heidän työttömyysasteensa oli 9,6 prosenttia, kun se vuotta aiemmin oli 9,7 prosenttia."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Lokakuusta marraskuuhun tuottajahinnat nousivat 0,6 prosenttia. Sähkö kallistui myös kuukaudessa, ja lisäksi hintoja nostivat perusmetallit."
+        "text": "Miesten ja naisten tilanne kehittyi eri suuntiin. Työttömiä miehiä oli 6 000 enemmän kuin vuotta aiemmin, ja miesten työttömyysaste nousi 10,6 prosenttiin. Työttömiä naisia oli 8 000 vähemmän, ja naisten työttömyysaste laski 8,5 prosenttiin."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Jalostettujen maaöljytuotteiden suunta sen sijaan vaihtelee vertailujakson mukaan. Ne olivat marraskuussa kalliimpia kuin vuotta aiemmin mutta halvempia kuin lokakuussa."
+        "text": "Työllisiä oli 2 581 000 eli 14 000 enemmän kuin vuosi sitten. Määrän virhemarginaali on ±31 000. Työllisiä naisia oli 16 000 enemmän, kun taas työllisten miesten määrä pysyi lähes samana. 20–64-vuotiaista työssä oli 75,7 prosenttia, kun osuus vuotta aiemmin oli 75,6 prosenttia."
+      },
+      {
+        "source_ids": [
+          "A"
+        ],
+        "text": "Edellä olevista luvuista ei ole poistettu kausivaihtelua, joten niitä verrataan vuoden takaiseen eikä edelliseen kuukauteen. Trendiluvuissa kausi- ja satunnaisvaihtelu on poistettu. Trendin mukaan työttömyysaste oli nuorilla 26,5 prosenttia ja 15–74-vuotiailla 10,6 prosenttia. Tuoreimmat trendiluvut ovat ennakollisia ja voivat muuttua, kun seuraavan kuukauden tiedot lisätään."
       }
     ],
-    "summary": "Teollisuuden tuottajahinnat nousivat keskimäärin 9,7 prosenttia vuoden 2025 marraskuusta vuoden 2026 marraskuuhun, kertoo Tilastokeskus. Luku kuvaa teollisuustuotteiden tuottajahintoja, ei kuluttajahintoja.",
-    "title": "Teollisuuden tuottajahinnat nousivat 9,7 prosentilla"
+    "summary": "Työttömien osuus 15–24-vuotiaasta työvoimasta oli marraskuussa 2026 selvästi suurempi kuin vuotta aiemmin, vaikka 15–74-vuotiaiden työttömien määrä pysyi Tilastokeskuksen mukaan lähes ennallaan.",
+    "title": "Nuorten työttömyysaste nousi 25,7 prosenttiin marraskuussa"
   },
   "review": {
     "approved": true,
-    "draft_sha256": "bf33a1ab2ee1a34ea0dec987b94faa6b1eea26405d1635126fa59a995855ef8d",
+    "draft_sha256": "00ba18d0aa101e8fd323304ea981fc3ff742f3594cb457a7c439a2bfeb800631",
     "fixable": false,
     "reasons": [
-      "Otsikko: lähde A tukee 9,7 prosentin nousua suoraan. Otsikko on noin 52 merkkiä eli alle 60 merkin tavoitteen, alkaa konkreettisella aiheella ja sisältää täsmällisen luvun. Vertailujakso puuttuu otsikosta, mutta ingressi kertoo sen heti. Muotoilu \"nousivat 9,7 prosentilla\" on hieman kömpelömpi kuin \"9,7 prosenttia\", mutta se ei muuta sisältöä eikä ole hylkäysperuste.",
-      "Ingressi: lähde A vahvistaa keskimäärin 9,7 prosentin nousun vuoden 2025 marraskuusta vuoden 2026 marraskuuhun, ja tieto on attribuoitu Tilastokeskukselle. Tarkennus, ettei luku kuvaa kuluttajahintoja, on mittarin määritelmään perustuva rajaus. Se auttaa lukijaa eikä väitä mitään kuluttajahintojen kehityksestä.",
-      "Kappale 1: lähde A tukee lukuja 10,0 prosenttia (kotimaahan myydyt tuotteet) ja 9,4 prosenttia (vientituotteet). Vertailu on laskennallisesti oikein. Juttu ei sekoita vientituotteiden tuottajahintoja erilliseen vientihintaindeksiin, joka nousi 9,6 prosenttia.",
-      "Kappaleet 2 ja 3: lähde A nimeää vuosinousun keskeisiksi vaikuttajiksi jalostetut maaöljytuotteet ja sähkön sekä nousua hillinneiksi massan ja maitotaloustuotteet, jotka halpenivat vuoden takaisesta. Juttu ei lisää syitä, joita lähteessä ei ole.",
-      "Kappale 4: lähde A tukee 0,6 prosentin nousua lokakuusta marraskuuhun sekä sähkön ja perusmetallien kallistumista edelliskuusta. Kuukausi- ja vuosimuutos on erotettu selvästi.",
-      "Kappale 5: jutun oma vertailu on johdettu oikein lähteestä A. Jalostetut maaöljytuotteet olivat kalliimpia kuin vuotta aiemmin mutta halvempia kuin edelliskuussa. Havainto yhdistää lähteen kaksi erillistä tietoa ja tuo lisäarvoa pelkkään tiedotteen toistoon nähden.",
-      "Uutisarvo ja ajankohtaisuus: uutta on marraskuun 2026 tilastotieto, jonka lähde A julkaisi 22.12.2026. Käytännön apua ovat rajaus kuluttajahintoihin sekä vuosi- ja kuukausimuutoksen erottelu. Lähdepaketissa ei ilmoiteta seuraavaa julkaisu- tai tarkistuspäivää, eikä juttu arvaa sellaista.",
-      "Lähteet ja tekstin oikeudet: ainoa uutislähde A on tilaston tuottaja, joten se riittää tilastotietojen kertomiseen. Riippumatonta vahvistusta ei väitetä, ja kaikkien kappaleiden source_ids-merkinnät ovat oikein. RIGHTS-asiakirja osoittaa CC BY 4.0 -luvan tekstille ja tilastotiedoille, kun lähde mainitaan. Sitä ei käytetä uutisväitteiden näyttönä.",
-      "Rajaus ja kieli: teksti on neutraalia, tiivistä ja ymmärrettävää. Se pysyy tuottajahinnoissa eikä luettele tuonti- tai perushintaindeksejä. Ingressin faktoja ei kierrätetä kappaleissa, eikä tekstissä ole teknistä metadataa, mainoskieltä tai henkilötietoja.",
-      "Kuvan relevanssi: toimitetun pikselitarkistuksen mukaan todellisessa kuvassa näkyy jalostamon torneja, putkistoja ja säiliöitä ilman ihmisiä. Tämä liittyy konkreettisesti jalostettuihin maaöljytuotteisiin, joita käsitellään kappaleissa 2 ja 5. Kuva vastaa ykköseksi asetettua konseptia, molemmat vaaditut kohteet näkyvät ja soveltuvuus on 9/10. Lämmin valo ja nosturi eivät heikennä relevanssia. Säiliöissä mainitaan pieniä merkintöjä, mutta tarkistus ei kuvaa niitä luettavaksi tekstiksi tai yhtiölogoiksi.",
-      "Kuvan oikeudet ja tiedot: aineistossa ovat Unsplash License, kuvaajan nimi Red Shuheart, kuvasivu, kuvan tunniste ja onnistunut latausseuranta. Kaikille kolmelle konseptille on kirjattu haut. Source_packetin ja luonnoksen kuvatietueet vastaavat toisiaan, ja kuvan tiiviste on sama pikselitarkistuksessa ja valintatiedoissa. Kuvateksti kertoo selvästi, ettei kuva esitä uutisen tapahtumaa. Tiivisteitä ei ole laskettu tässä arviossa uudelleen, eikä kuvaa ole katsottu erikseen."
+      "Otsikko: lähde A ilmoittaa 15–24-vuotiaiden työttömien osuudeksi työvoimasta marraskuussa 2026 25,7 % ja kasvuksi 5,2 prosenttiyksikköä vuoden takaisesta. Otsikko on noin 58 merkkiä, alkaa konkreettisella kohderyhmällä ja sisältää täsmällisen luvun. Ingressi ja 1. kappale tekevät selväksi, että nousu on vuosivertailu eikä muutos edellisestä kuukaudesta.",
+      "Ingressi: lähde A tukee sekä nuorten osuuden kasvua että sitä, että 15–74-vuotiaita työttömiä oli lähes saman verran kuin vuotta aiemmin. Väite on attribuoitu Tilastokeskukselle. Ingressi ei toistu lähes samasanaisena kappaleissa, vaan ne tuovat uusia lukuja.",
+      "Uusi vaikutus ja oma vertailu (1. kappale): 5,2 prosenttiyksikön kasvu on lähteestä A. Vuoden 2025 marraskuun taso 20,5 % on oikein laskettu (25,7 − 5,2) ja merkitty kerran Uutistenlukijan laskelmaksi.",
+      "Käytännön apu (2. kappale): juttu selittää, ettei luku tarkoita joka neljännen nuoren olevan työtön. Lähde A määrittelee työttömyysasteen työttömien osuudeksi työvoimasta, taulukko osoittaa työvoiman koostuvan työllisistä ja työttömistä, ja osuus saman ikäisestä väestöstä on 11,6 %. Eri mittarit on erotettu toisistaan.",
+      "Kappaleet 3 ja 4 vastaavat lähdettä A: työttömiä 274 000 (±26 000), työttömyysaste 9,6 % ja vuotta aiemmin 9,7 %. Työttömiä miehiä oli 6 000 enemmän ja aste 10,6 % (+0,4 prosenttiyksikköä), työttömiä naisia 8 000 vähemmän ja aste 8,5 % (−0,7 prosenttiyksikköä). Syitä ei ole päätelty.",
+      "Kappale 5 vastaa lähdettä A: työllisiä 2 581 000 (±31 000), kasvua 14 000, työllisiä naisia 16 000 enemmän ja miehiä lähes saman verran, 20–64-vuotiaiden työllisyysaste 75,7 % ja vuotta aiemmin 75,6 %. Kappale on otsikon aihetta laajempi, mutta se on yksi tiivis taustakappale julkistuksen päätuloksesta eikä kaikkien alasektorien luettelo. Kuuden kappaleen pituus on hyväksyttävä.",
+      "Kappale 6 erottaa kausitasoittamattomat luvut trendistä lähteen A mukaisesti: trendi on nuorilla 26,5 % ja 15–74-vuotiailla 10,6 %. Trendilukujen ennakollisuus ja mahdollinen muuttuminen on kerrottu oikein.",
+      "Huomio, joka ei estä hyväksyntää: 25,7 prosenttia mainitaan vain otsikossa, joten 2. kappaleen alun 'Luku' voi hetkellisesti viitata edellisen virkkeen 20,5 prosenttiin. Ilmaus 'joka neljäs' ja otsikko osoittavat kuitenkin, että kyse on marraskuun 2026 luvusta. Kyse on lievästä tyyliseikasta, ei asiavirheestä.",
+      "Lähteet ja ajankohtaisuus: ainoa uutislähde A on Tilastokeskuksen oma julkistus 22.12.2026, ja se riittää koko jutun ytimeen. Kaikki source_ids-merkinnät ovat oikein. Related-lähteitä ei ole, eikä juttu väitä saaneensa riippumatonta vahvistusta. RIGHTS-asiakirja tukee tekstin CC BY 4.0 -käyttöä, ja Tilastokeskus on nimetty.",
+      "Seuraava tarkistuspäivä: lähde A ei ilmoita seuraavan julkistuksen päivää, eikä juttu arvaa sitä. Lähde kertoo vain, että trendi yleensä muuttuu seuraavan kuukauden tietojen myötä.",
+      "Kieli ja rajaus: teksti on neutraalia ja ymmärrettävää, muotoiltu itsenäisesti ja koskee koko maan tilastoa lähteen mukaisesti. Siinä ei ole henkilötietoja, mainoskieltä, teknistä metadataa, raakoja verkko-osoitteita eikä erillistä lähderiviä. Kategoria Talous sopii aiheeseen.",
+      "Kuva: tekoälykuva toteuttaa korkeimmalle sijoitetun turvallisen konseptin, jossa kaksi pylvästä kuvaa nuorten työttömyysasteen vuosivertailua. Pikseliarvion mukaan molemmat vaaditut elementit näkyvät, sopivuus on 9/10 eikä kuvassa ole ihmisiä tai luettavaa tekstiä. Kaikille kolmelle konseptille on kirjattu haut, eikä yksikään todellinen kuva yltänyt rajaan 8/10. Krediitti on AI-kuvitus, ja kuvateksti kertoo, ettei kyse ole valokuvasta.",
+      "Kuvatietue on lähdepaketissa ja luonnoksessa sisällöltään sama. Kuvan sha256 86f8a48fb06f7132b90c9a1123dbb74860a8813f6cd50f0a0c28955eb67ed1ee täsmää tietueessa, pikseliarviossa ja valintanäytössä, ja article_text_sha256 on sama pikseliarviossa ja valintanäytössä. Tiivisteitä ei ole laskettu uudelleen, koska arvio tehtiin ilman työkaluja; kuvan sisältöä koskeva arvio nojaa toimitettuun pikseliarvioon."
     ]
   }
 }
