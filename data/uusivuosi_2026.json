@@ -2151,7 +2151,7 @@
       "town": "Savonlinna",
       "locative": "Savonlinnassa",
       "venue": "Punkaharju, Kruunupuisto",
-      "status": "fireworks-unannounced",
+      "status": "no-fireworks",
       "sessions": [
         {
           "label": "Tulishow Riimuroihu",
@@ -2159,8 +2159,8 @@
           "end": "2026-12-31T21:45+02:00"
         }
       ],
-      "programme": "Klo ${s1}–${e1} tulishow. Kaupungin ilotulitusta ei ole ilmoitettu.",
-      "detail": "– Kruunupuiston maksuton tulishow Riimuroihu klo ${s1}–${e1} Kruunupuiston sisäpihalla (Vaahersalontie 44, Punkaharju): tulitaiteilija Tommi Henttisen tulimiekkoja ja -viuhkoja keskiaikahenkisen musiikin tahdissa. Kaupungin omaa uudenvuoden ilotulitusta ei ole vielä ilmoitettu.",
+      "programme": "Klo ${s1}–${e1} tulishow",
+      "detail": "– Kruunupuiston maksuton tulishow Riimuroihu klo ${s1}–${e1} Kruunupuiston sisäpihalla (Vaahersalontie 44, Punkaharju): tulitaiteilija Tommi Henttisen tulimiekkoja ja -viuhkoja keskiaikahenkisen musiikin tahdissa. Kaupungin ilotulitus on keskustassa.",
       "issuer": "Kruunupuisto",
       "sources": [
         {
@@ -2168,13 +2168,13 @@
           "credit": "Savonlinnan tapahtumakalenteri / Kruunupuisto"
         }
       ],
-      "checked_at": "2026-12-18T08:55+02:00",
-      "revised_at": "2026-12-18T08:55+02:00",
+      "checked_at": "2026-12-22T09:02+02:00",
+      "revised_at": "2026-12-22T09:02+02:00",
       "expires_at": "2027-01-01T00:00+02:00",
       "permission_evidence": {
         "basis": "reviewed-attribution",
-        "reference": "Checked 18.12.2026 against the organiser event page (description text times; calendar header shifted 2 h).",
-        "review_sha256": "8c3e1ef0ade50059cb307e27f44bac94679bfc38b352022e5dc29f536c723a40"
+        "reference": "Checked 18.12.2026 against the organiser event page; city fireworks line updated 22.12.2026 from savonlinna.fi 17.12.",
+        "review_sha256": "fe6f1cb863a947d1b22e6a61d13971252b6b64c54e4344a24c57a9396fdd4003"
       }
     },
     {
@@ -2336,6 +2336,672 @@
         "basis": "reviewed-attribution",
         "reference": "Checked 20.12.2026 against the Nurmeksen kaupunki event in tapahtumat.pohjois-karjala.fi (ilotulitus 31.12.2026 klo 19, Nurmeksen kauppatori).",
         "review_sha256": "16bdb444e02742552070312c8b8fdade52b589b384bc43de49c77abab4f9fe39"
+      }
+    },
+    {
+      "id": "uv26-rovaniemi-kemijoki",
+      "supersedes": "uv26-rovaniemi-kaupunki",
+      "town": "Rovaniemi",
+      "locative": "Rovaniemellä",
+      "venue": "Kemijoen ranta",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Uudenvuoden vastaanotto",
+          "start": "2026-12-31T17:00+02:00",
+          "end": "2026-12-31T18:30+02:00"
+        },
+        {
+          "label": "Tulitaide-esitys",
+          "start": "2026-12-31T18:30+02:00",
+          "approximate": true
+        },
+        {
+          "label": "Ilotulitus",
+          "start": "2027-01-01T00:00+02:00"
+        }
+      ],
+      "programme": "Klo ${s1}–${e1} koko perheen juhla Aalto-keskuksessa, 1.1. klo ${s3_full} ilotulitus",
+      "detail": "– kaupungin ilotulitus keskiyöllä klo ${s3_eve}: raketit ammutaan Koskipuiston uimarannan puolelta, ja katselualue on vastarannalla Pohjanhovin rannassa. Rantatielle johtavat tiet suljetaan autoilta klo 23 – noin klo 00.30, joten paikalle kannattaa tulla kävellen. Ennen sitä koko perheen vastaanotto Lappia-talon edustalla ja Kansalaistorilla klo ${s1}–${e1}: lumenveistoa, arktinen disko klo 17.30, kaupunginjohtajan tervehdys klo 18 ja tulitaide-esitys noin klo ${s2}. Maksuton.",
+      "issuer": "Rovaniemen kaupunki",
+      "sources": [
+        {
+          "url": "https://www.rovaniemi.fi/news/Rovaniemi-juhlii-uuttavuotta---vuodenvaihde-huipentuu-keskiyon-ilotulitukseen/uaovucjd/424c12ed-7f3a-4c61-bd1b-8d299cc4bddd",
+          "credit": "Rovaniemen kaupunki 17.12.2026"
+        }
+      ],
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-22T09:02+02:00",
+      "revised_at": "2026-12-22T09:02+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 22.12.2026 against the linked organiser or municipal page (date 31.12.2026, time and place).",
+        "review_sha256": "35b8349bea51747aeb8ce81dcd6846d32c12cb76e0e96e867df87a9e107b577a"
+      }
+    },
+    {
+      "id": "uv26-savonlinna-keskusta",
+      "town": "Savonlinna",
+      "locative": "Savonlinnassa",
+      "venue": "keskusta",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Uudenvuodenvastaanotto",
+          "start": "2026-12-31T21:30+02:00",
+          "end": "2026-12-31T22:00+02:00"
+        },
+        {
+          "label": "Ilotulitus",
+          "start": "2026-12-31T22:00+02:00"
+        }
+      ],
+      "programme": "Klo ${s1}–${e1} vastaanotto Waahdon terassilla, ${s2} ilotulitus",
+      "detail": "– kaupungin ilotulitus klo ${s2_full}, näkyy torilta ja sen läheisiltä silloilta. Uudenvuodenvastaanotto Waahdon terassilla klo ${s1}–${e1}: DJ Janze ja noin klo 21.50 kaupungin uudenvuodenpuhe.",
+      "issuer": "Savonlinnan kaupunki",
+      "sources": [
+        {
+          "url": "https://www.savonlinna.fi/tervetuloa-juhlistamaan-uutta-vuotta-savonlinnan-keskustaan/",
+          "credit": "Savonlinnan kaupunki 17.12.2026"
+        }
+      ],
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-22T09:02+02:00",
+      "revised_at": "2026-12-22T09:02+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 22.12.2026 against the linked organiser or municipal page (date 31.12.2026, time and place).",
+        "review_sha256": "c48d7f5efe71ba73e868482a98604c8d96f1ce3fde9856f726050b87d88caec6"
+      }
+    },
+    {
+      "id": "uv26-paimio-jokipuisto",
+      "town": "Paimio",
+      "locative": "Paimiossa",
+      "venue": "Jokipuisto",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Ilotulitus",
+          "start": "2026-12-31T18:00+02:00",
+          "end": "2026-12-31T18:30+02:00"
+        }
+      ],
+      "programme": "Klo ${s1} ilotulitus",
+      "detail": "– kaupungin ja Paimion Yrittäjien koko perheen ilotulitus klo ${s1_full} Jokipuistossa (Sahurintie 7); yrittäjien teltasta makkaraa ja lämmintä juotavaa. Raketteja ammutaan myös vastarannalta. Alas Jokipuiston pysäköintipaikoille ei pääse autolla tapahtuman aikana, eikä omia ilotulitteita saa käyttää alueella.",
+      "issuer": "Paimion kaupunki",
+      "sources": [
+        {
+          "url": "https://www.paimio.fi/event/uuden-vuoden-tapahtuma-koko-perheelle",
+          "credit": "Paimion kaupunki"
+        }
+      ],
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-22T09:02+02:00",
+      "revised_at": "2026-12-22T09:02+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 22.12.2026 against the linked organiser or municipal page (date 31.12.2026, time and place).",
+        "review_sha256": "bbc4a661d99262d1a1f518b8d36e2c6e774d87815e2d7bb771336bd44e1a2bf0"
+      }
+    },
+    {
+      "id": "uv26-lieto-hyvattylanpuisto",
+      "town": "Lieto",
+      "locative": "Liedossa",
+      "venue": "Hyvättylänpuisto",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Ilotulitus",
+          "start": "2026-12-31T20:00+02:00"
+        }
+      ],
+      "programme": "Klo ${s1} lasten ilotulitus",
+      "detail": "– lasten ilotulitus klo ${s1_full} Keisvuoren mäeltä. Näkyy laajasti Liedon keskustaan, parhaiten Hyvättylänpuistosta kaupungintalon takaa (Kirkkotie 13). Pysäköinti tarvittaessa kaupungintalon ja kirkon paikoilla. Maksuton.",
+      "issuer": "Liedon kaupunki",
+      "sources": [
+        {
+          "url": "https://www.lieto.fi/lieto/tapahtumat/lasten-ilotulitus-31-12-klo-20/",
+          "credit": "Liedon kaupunki"
+        }
+      ],
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-22T09:02+02:00",
+      "revised_at": "2026-12-22T09:02+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 22.12.2026 against the linked organiser or municipal page (date 31.12.2026, time and place).",
+        "review_sha256": "01123c41e016d92adfd07e20fe7739d31f3a67f069419d871f3a18ad786e159f"
+      }
+    },
+    {
+      "id": "uv26-eurajoki-liikuntakeskus",
+      "town": "Eurajoki",
+      "locative": "Eurajoella",
+      "venue": "liikuntakeskus",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Ilotulitus",
+          "start": "2026-12-31T19:30+02:00"
+        }
+      ],
+      "programme": "Klo ${s1} ilotulitus",
+      "detail": "– ilotulitus klo ${s1} Eurajoen liikuntakeskuksessa (Koulutie 1), järjestäjänä Eurajoen Veikot. Paikalle kannattaa tulla ilman autoa: Kirkkotiellä liikuntakeskuksen lähellä on pysähtymiskielto.",
+      "issuer": "Eurajoen Veikot",
+      "sources": [
+        {
+          "url": "https://tapahtumakalenteri.eurajoki.fi/tapahtumat/uuden-vuoden-ilotulitus/",
+          "credit": "Eurajoen tapahtumakalenteri"
+        }
+      ],
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-22T09:02+02:00",
+      "revised_at": "2026-12-22T09:02+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 22.12.2026 against the linked organiser or municipal page (date 31.12.2026, time and place).",
+        "review_sha256": "5d6a02ea4148ee2a1757c3f4deb2011f95c622abc24e10d9bb776d77b59919c5"
+      }
+    },
+    {
+      "id": "uv26-kauhava-harma",
+      "town": "Kauhava",
+      "locative": "Kauhavalla",
+      "venue": "Härmän Kylpylä",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Perhetapahtuma",
+          "start": "2026-12-31T16:00+02:00",
+          "end": "2026-12-31T18:00+02:00"
+        },
+        {
+          "label": "Ilotulitus",
+          "start": "2026-12-31T18:00+02:00"
+        }
+      ],
+      "programme": "Klo ${s1}–${e1} perhetapahtuma, päätteeksi ilotulitus",
+      "detail": "– koko perheen uudenvuodentapahtuma Härmän Kylpylän Anssin Jussin Areenalla Ylihärmässä (Vaasantie 22) klo ${s1}–${e1}; tapahtuma päättyy ilotulitukseen. Ei pääsymaksua, saavu ajoissa pysäköinnin vuoksi.",
+      "issuer": "Härmän Kylpylä",
+      "sources": [
+        {
+          "url": "https://kauhava.fi/tapahtuma/koko-perheen-ilotulitus-harman-kylpylan-pihapiirissa/",
+          "credit": "Kauhavan tapahtumakalenteri"
+        },
+        {
+          "url": "https://harmankylpyla.fi/events/uuden-vuoden-ilotulitus",
+          "credit": "Härmän Kylpylä"
+        }
+      ],
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-22T09:02+02:00",
+      "revised_at": "2026-12-22T09:02+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 22.12.2026 against the linked organiser or municipal page (date 31.12.2026, time and place).",
+        "review_sha256": "b64745e1dee21209f1dd7a73aea1a16f8c4bf786307839b963f3f53976c85dde"
+      }
+    },
+    {
+      "id": "uv26-siilinjarvi-kunnonpaikka",
+      "town": "Siilinjärvi",
+      "locative": "Siilinjärvellä",
+      "venue": "Kunnonpaikka",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Ilotulitus",
+          "start": "2026-12-31T20:00+02:00"
+        }
+      ],
+      "programme": "Klo ${s1} ilotulitus ranta-alueella",
+      "detail": "– Kylpylähotelli Kunnonpaikan ilotulitus klo ${s1_full} ranta-alueella Vuorelassa (Jokiharjuntie 3). Rantakahvila on auki klo 15–21 ja kota klo 19–21. Rantaan ei pääse autolla ja pysäköintipaikkoja on vähän; järjestäjä suosittelee julkisia kulkuneuvoja.",
+      "issuer": "Kunnonpaikka",
+      "sources": [
+        {
+          "url": "https://kunnonpaikka.com/tiedotteet/uudenvuoden-ohjelma-2026/",
+          "credit": "Kunnonpaikka, uudenvuoden ohjelma 2026"
+        }
+      ],
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-22T09:02+02:00",
+      "revised_at": "2026-12-22T09:02+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 22.12.2026 against the linked organiser or municipal page (date 31.12.2026, time and place).",
+        "review_sha256": "9ab6407c7c893d05c528f9a4cfc6ad69e03a9e9231368e4a0769566fb853b583"
+      }
+    },
+    {
+      "id": "uv26-kuopio-bellanranta",
+      "town": "Kuopio",
+      "locative": "Kuopiossa",
+      "venue": "Bellanranta",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Ilotulitus",
+          "start": "2026-12-31T22:00+02:00"
+        }
+      ],
+      "programme": "Klo ${s1} ilotulitus",
+      "detail": "– Iso-Kallan Panimon ilotulitus klo ${s1_full} Kallaveden rannalla Bellanrannassa; panimon oluthuone on auki klo 14–23.",
+      "issuer": "Bellanranta",
+      "sources": [
+        {
+          "url": "https://www.bellanranta.com/joulun-aukioloajat-bellanranta-2026",
+          "credit": "Bellanranta 20.12.2026"
+        }
+      ],
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-22T09:02+02:00",
+      "revised_at": "2026-12-22T09:02+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 22.12.2026 against the linked organiser or municipal page (date 31.12.2026, time and place).",
+        "review_sha256": "8bb07459bd2170c6fd348029fd26bbde0f04cd4ca9e170b3de0e4a011ccebd43"
+      }
+    },
+    {
+      "id": "uv26-kiuruvesi-seurakuntatalo",
+      "town": "Kiuruvesi",
+      "locative": "Kiuruvedellä",
+      "venue": "seurakuntatalon puistoalue",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Uudenvuoden juhla",
+          "start": "2026-12-31T18:30+02:00"
+        },
+        {
+          "label": "Ilotulitus",
+          "start": "2026-12-31T19:20+02:00",
+          "approximate": true
+        }
+      ],
+      "programme": "Klo ${s1} juhla alkaa, noin klo ${s2} ilotulitus",
+      "detail": "– uudenvuoden juhla on tänä vuonna uudessa paikassa, seurakuntatalon puistoalueella (Kirkkokatu 8c): tarjoilua klo ${s1} alkaen, kaupunginjohtajan puhe klo 19 ja ilotulitus noin klo ${s2} (säävaraus). Katselualue on Erejärventien jalkakäytävällä; osa puistosta ja rantareiteistä on suljettu.",
+      "issuer": "Kiuruveden kaupunki ja paikalliset yritykset",
+      "sources": [
+        {
+          "url": "https://kiuruvesilehti.fi/mainos-yla-savon-suurin-ilotulitus-ja-uudenvuoden-juhla-kiuruvedella/",
+          "credit": "Kiuruvesi-lehti, järjestäjän ilmoitus 15.12.2026"
+        }
+      ],
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-22T09:02+02:00",
+      "revised_at": "2026-12-22T09:02+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 22.12.2026 against the linked organiser or municipal page (date 31.12.2026, time and place).",
+        "review_sha256": "296fbdf581a02c3b68d6ff40795d8309dc8642ceb7ae688ef609fa23042aa2e3"
+      }
+    },
+    {
+      "id": "uv26-joensuu-hammaslahti",
+      "town": "Joensuu",
+      "locative": "Joensuussa",
+      "venue": "Hammaslahti",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Ilotulitus",
+          "start": "2026-12-31T18:30+02:00"
+        }
+      ],
+      "programme": "Klo ${s1} ilotulitus",
+      "detail": "– ilotulitus klo ${s1} nuorisoseurantalolla (Pyhäseläntie 1), makkaratarjoilu; järjestäjänä paikallinen yhdistys.",
+      "issuer": "Joensuun kaupunki",
+      "sources": [
+        {
+          "url": "https://www.joensuu.fi/ajankohtaista/tiedotteet/joensuun-pitajissa-juhlitaan-uuttavuotta-koko-perheen-tapahtumissa/",
+          "credit": "Joensuun kaupunki 21.12.2026"
+        }
+      ],
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-22T09:02+02:00",
+      "revised_at": "2026-12-22T09:02+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 22.12.2026 against the linked organiser or municipal page (date 31.12.2026, time and place).",
+        "review_sha256": "a7be6955d8635359878892dbbfbe60885fab6a5adea0078b8a3f3946be7fd7e4"
+      }
+    },
+    {
+      "id": "uv26-joensuu-eno",
+      "town": "Joensuu",
+      "locative": "Joensuussa",
+      "venue": "Eno",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Uuden vuoden vastaanottajaiset",
+          "start": "2026-12-31T20:00+02:00",
+          "end": "2026-12-31T21:00+02:00"
+        },
+        {
+          "label": "Ilotulitus",
+          "start": "2026-12-31T21:00+02:00"
+        }
+      ],
+      "programme": "Klo ${s1}–${e1} vastaanottajaiset torilla, ${s2} ilotulitus",
+      "detail": "– uuden vuoden vastaanottajaiset Enon torilla klo ${s1}–${e1}, makkaratarjoilu ja ilotulitus klo ${s2}.",
+      "issuer": "Joensuun kaupunki",
+      "sources": [
+        {
+          "url": "https://www.joensuu.fi/ajankohtaista/tiedotteet/joensuun-pitajissa-juhlitaan-uuttavuotta-koko-perheen-tapahtumissa/",
+          "credit": "Joensuun kaupunki 21.12.2026"
+        }
+      ],
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-22T09:02+02:00",
+      "revised_at": "2026-12-22T09:02+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 22.12.2026 against the linked organiser or municipal page (date 31.12.2026, time and place).",
+        "review_sha256": "207082a7cf90db5358676d313d794ef6fbef2aaf3f2c753527fa06f85005db06"
+      }
+    },
+    {
+      "id": "uv26-lieksa-koli",
+      "town": "Lieksa",
+      "locative": "Lieksassa",
+      "venue": "Koli",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Ilotulitus",
+          "start": "2026-12-31T21:30+02:00"
+        }
+      ],
+      "programme": "Klo ${s1} ilotulitus Kolin kylällä",
+      "detail": "– koko perheen ilotulitus klo ${s1} Koli Kylällä (Break Sokos Hotel Koli Kylä). Ylhäällä Break Sokos Hotel Kolilla ilotulitusta ei ole. Hotellien välillä kulkee maksuton kuljetus klo 18–01.",
+      "issuer": "Break Sokos Hotel Koli",
+      "sources": [
+        {
+          "url": "https://raflaamo.fi/en/news/12386-vuosi-vaihtuu-kolilla-31122026",
+          "credit": "Raflaamo: Vuosi vaihtuu Kolilla 31.12.2026"
+        }
+      ],
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-22T09:02+02:00",
+      "revised_at": "2026-12-22T09:02+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 22.12.2026 against the linked organiser or municipal page (date 31.12.2026, time and place).",
+        "review_sha256": "fa173815380481c4d1007486c72292aaa8df021890e5970ffdd65aa4659e58f9"
+      }
+    },
+    {
+      "id": "uv26-kuhmo-kuhmotalo",
+      "town": "Kuhmo",
+      "locative": "Kuhmossa",
+      "venue": "Kuhmo-talo",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Koko perheen taikashow",
+          "start": "2026-12-31T18:30+02:00",
+          "end": "2026-12-31T19:15+02:00"
+        },
+        {
+          "label": "Kaupunginjohtajan tervehdys",
+          "start": "2026-12-31T19:50+02:00"
+        },
+        {
+          "label": "Ilotulitus",
+          "start": "2026-12-31T20:00+02:00"
+        }
+      ],
+      "programme": "Klo ${s1}–${e1} taikashow, ${s3} ilotulitus",
+      "detail": "– kaupungin uudenvuoden vastaanotto Kuhmo-talolla: Tapio Salomaan koko perheen taikashow klo ${s1}–${e1} (vapaa pääsy, narikka 2 €), kaupunginjohtajan tervehdys klo ${s2} ja musiikin säestämä ilotulitus klo ${s3}.",
+      "issuer": "Kuhmon kaupunki",
+      "sources": [
+        {
+          "url": "https://www.kuhmo.fi/uusivuosi-kuhmossa-nain-vuosi-2027-otetaan-vastaan/",
+          "credit": "Kuhmon kaupunki 17.12.2026"
+        }
+      ],
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-22T09:02+02:00",
+      "revised_at": "2026-12-22T09:02+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 22.12.2026 against the linked organiser or municipal page (date 31.12.2026, time and place).",
+        "review_sha256": "738999e6999ff89bca14af10e0606b34b5986c814c00f3f28d2a04bd5714b0a4"
+      }
+    },
+    {
+      "id": "uv26-pudasjarvi-keskusta",
+      "town": "Pudasjärvi",
+      "locative": "Pudasjärvellä",
+      "venue": "keskusta",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Ilotulitus",
+          "start": "2026-12-31T20:30+02:00",
+          "end": "2026-12-31T20:45+02:00"
+        }
+      ],
+      "programme": "Klo ${s1}–${e1} ilotulitus",
+      "detail": "– Pudasjärven Urheilijoiden ja paikallisten yritysten ilotulitus klo ${s1}, ajoitettu myös perheen pienimmille. Ammutaan M-Marketin takapihalta.",
+      "issuer": "Pudasjärven Urheilijat",
+      "sources": [
+        {
+          "url": "https://www.pudasjarvi.fi/tapahtumat/otetaan-vastaan-uutta-vuotta-2027-yhdessa/",
+          "credit": "Pudasjärven kaupunki"
+        }
+      ],
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-22T09:02+02:00",
+      "revised_at": "2026-12-22T09:02+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 22.12.2026 against the linked organiser or municipal page (date 31.12.2026, time and place).",
+        "review_sha256": "acea03b8cb569e2f136f2aeb5b869c5c35db5916e70e074da801001a69192b36"
+      }
+    },
+    {
+      "id": "uv26-pudasjarvi-isosyote",
+      "town": "Pudasjärvi",
+      "locative": "Pudasjärvellä",
+      "venue": "Iso-Syöte",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Yömäki",
+          "start": "2026-12-31T19:00+02:00",
+          "end": "2026-12-31T23:30+02:00"
+        },
+        {
+          "label": "Rinnedisco",
+          "start": "2026-12-31T22:15+02:00",
+          "end": "2026-12-31T22:45+02:00"
+        },
+        {
+          "label": "Lamppulasku",
+          "start": "2026-12-31T23:40+02:00"
+        }
+      ],
+      "programme": "Klo ${s1} alkaen ilmainen yömäki, ${s3} lamppulasku ja sen jälkeen ilotulitus",
+      "detail": "– hiihtokeskuksen uusivuosi eturinteillä: ilmainen yömäki klo ${s1} alkaen, rinnedisco klo ${s2}–${e2} ja yhteinen lamppulasku, johon kokoonnutaan klo ${s3} (oma lamppu mukaan). Ilotulitus heti lamppulaskun jälkeen.",
+      "issuer": "Iso-Syöte",
+      "sources": [
+        {
+          "url": "https://www.isosyote.fi/fi/uusivuosi-rinnedisco-lamppulasku-yomaki-ja-ilotulitus",
+          "credit": "Iso-Syöte"
+        }
+      ],
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-22T09:02+02:00",
+      "revised_at": "2026-12-22T09:02+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 22.12.2026 against the linked organiser or municipal page (date 31.12.2026, time and place).",
+        "review_sha256": "b9734971137ab5844a3c5c64a17fad3cca603405b8c630ec498ffb0f9ae57164"
+      }
+    },
+    {
+      "id": "uv26-taivalkoski-taivalvaara",
+      "town": "Taivalkoski",
+      "locative": "Taivalkoskella",
+      "venue": "Taivalvaaran hiihtokeskus",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Taivalvaaran uusivuosi",
+          "start": "2026-12-31T19:00+02:00",
+          "end": "2026-12-31T21:10+02:00"
+        }
+      ],
+      "programme": "Tapahtuma klo ${s1}–${e1}, ohjelmassa ilotulitus",
+      "detail": "– Taivalvaaran uusivuosi klo ${s1}–${e1}: moottorikelkkanäytöksiä, poroajelua, leikkimielistä kisailua, pulkkamäki ja ilotulitus. Ilotulituksen tarkkaa kellonaikaa ei ole ilmoitettu.",
+      "issuer": "Taivalkosken kunta",
+      "sources": [
+        {
+          "url": "https://taivalkoski.fi/tapahtumat/taivalvaaran-uusivuosi-2/",
+          "credit": "Taivalkosken kunta"
+        }
+      ],
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-22T09:02+02:00",
+      "revised_at": "2026-12-22T09:02+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 22.12.2026 against the linked organiser or municipal page (date 31.12.2026, time and place).",
+        "review_sha256": "e29484ef29c5b6e4ed344a1ac65ad54141e6a167533aa15e12e1caef52479127"
+      }
+    },
+    {
+      "id": "uv26-posio-himmerkki",
+      "town": "Posio",
+      "locative": "Posiolla",
+      "venue": "Himmerkki",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Uudenvuodenjuhla",
+          "start": "2026-12-31T17:00+02:00",
+          "end": "2026-12-31T18:00+02:00"
+        },
+        {
+          "label": "Ilotulitus",
+          "start": "2026-12-31T21:00+02:00"
+        }
+      ],
+      "programme": "Klo ${s1}–${e1} juhla, ${s2} ilotulitus",
+      "detail": "– kunnan 100-vuotisjuhlavuoden päättävä uudenvuodenjuhla klo ${s1}–${e1}: makkaranpaistoa, yhteislaulua ja tietovisa. Ilotulitus Himmerkissä klo ${s2}.",
+      "issuer": "Posion kunta",
+      "sources": [
+        {
+          "url": "https://www.posio.fi/tapahtumat/uusivuosi2027",
+          "credit": "Posion kunta 18.12.2026"
+        }
+      ],
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-22T09:02+02:00",
+      "revised_at": "2026-12-22T09:02+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 22.12.2026 against the linked organiser or municipal page (date 31.12.2026, time and place).",
+        "review_sha256": "f8e4a44b04bc2df51eb9ee0c8425e43bb9455395fa30337e72cb9ffc3b901af7"
+      }
+    },
+    {
+      "id": "uv26-posio-kirikeskus",
+      "town": "Posio",
+      "locative": "Posiolla",
+      "venue": "Kirikeskus",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Ilotulitus",
+          "start": "2027-01-01T00:00+02:00"
+        }
+      ],
+      "programme": "1.1. klo ${s1_full} ilotulitus",
+      "detail": "– keskiyön ilotulitus klo ${s1_eve} Kirikeskuksen hotellilla.",
+      "issuer": "Posion kunta",
+      "sources": [
+        {
+          "url": "https://www.posio.fi/tapahtumat/uusivuosi2027",
+          "credit": "Posion kunta 18.12.2026"
+        }
+      ],
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-22T09:02+02:00",
+      "revised_at": "2026-12-22T09:02+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 22.12.2026 against the linked organiser or municipal page (date 31.12.2026, time and place).",
+        "review_sha256": "090517ebe97d8931dc9732bbc1520be1ca3100e4ddb364a5977ad53528871f2a"
+      }
+    },
+    {
+      "id": "uv26-simo-simoniemi",
+      "town": "Simo",
+      "locative": "Simossa",
+      "venue": "Simoniemen ranta",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Uudenvuodenaatto",
+          "start": "2026-12-31T19:00+02:00"
+        }
+      ],
+      "programme": "Klo ${s1} alkaen, pienimuotoinen ilotulitus",
+      "detail": "– Simoniemi-Viantie kyläyhdistyksen uudenvuoden vastaanotto Simoniemen rannassa klo ${s1_full} alkaen: glögiä, mehua, pipareita, lapsille sädetikkuja ja pienimuotoinen ilotulitus. Säävaraus.",
+      "issuer": "Simoniemi-Viantie kyläyhdistys",
+      "sources": [
+        {
+          "url": "https://www.simo.fi/wp-content/uploads/2026/12/joulu-tammikuun-simolainen-2026-20272-1.pdf",
+          "credit": "Simolainen-kuntatiedote, joulu–tammikuu"
+        }
+      ],
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-22T09:02+02:00",
+      "revised_at": "2026-12-22T09:02+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 22.12.2026 against the linked organiser or municipal page (date 31.12.2026, time and place).",
+        "review_sha256": "d944ff379b42ed98fa0394cedb1d291105ec422d5dffc1ff5d1b453f173b7f25"
+      }
+    },
+    {
+      "id": "uv26-kuopio-lansi",
+      "town": "Kuopio",
+      "locative": "Kuopiossa",
+      "venue": "Kaislastenlahti",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Kylien uuden vuoden tapahtuma",
+          "start": "2026-12-31T18:00+02:00"
+        },
+        {
+          "label": "Ilotulitus",
+          "start": "2026-12-31T19:00+02:00"
+        }
+      ],
+      "programme": "Klo ${s1} tapahtuma alkaa, ${s2} ilotulitus",
+      "detail": "– Länsi-Kuopion kylien uuden vuoden tapahtuma klo ${s1} alkaen von Wrightin koulun pihalla (Annikki-veturin tie 3): kahvio, arpajaiset, makkaraa, paloauto ja työkoneita. Ilotulitus klo ${s2}.",
+      "issuer": "Länsi-Kuopion kylät",
+      "sources": [
+        {
+          "url": "https://www.kuopionseina.fi/tapahtumat/lansi-kuopion-kylien-uuden-vuoden-tapahtuma-ja-ilotulitus/",
+          "credit": "Kuopion Seinä -tapahtumakalenteri"
+        }
+      ],
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-22T09:02+02:00",
+      "revised_at": "2026-12-22T09:02+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 22.12.2026 against the linked organiser or municipal page (date 31.12.2026, time and place).",
+        "review_sha256": "2a21b38e1acf8b3c3e81eeb31e348b7e14b793ceca21ced9292af0debbacb445"
       }
     }
   ]
