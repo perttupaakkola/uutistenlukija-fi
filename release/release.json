@@ -4,423 +4,25 @@
   "origin": "https://uutistenlukija.fi",
   "ga4_id": "G-35XERS8V6J",
   "source_commit": "a217ad4fd4959ae97562ed139712aa6d2fc27408",
-  "job_id": "c9323addda8b2594b2eb36b363fa2cacd22599ec446c1869cfd74a6ad4c67bd5",
-  "packet_sha256": "2023792487c9201b90e1f26db827a39bcc9da6583ad3f2b964eb12370270c43a",
-  "draft_sha256": "8df4b78e7282ab62c04d9b6cb8507d085a5d067d5187ef95b2ba57c7dd00f417",
-  "image_sha256": null,
+  "job_id": "cede4ac61243c886144ae2bdcbd855246e0bdd3496b944cae904c675af10ec25",
+  "packet_sha256": "fba048c0ebed1b9c2c82fc4ba3cbc47692e3f64274965561180275cf16837aaa",
+  "draft_sha256": "2e5c095fe99167233d30f968ed6e96be97bb601f65940056d715d64bd703597d",
+  "image_sha256": "fe875e48de8d90f07c4817a3b2c0284095c2a724fcc3b9063aadf5a4e0a1943e",
   "text_only": {
     "policy": "official-text-v1",
-    "policy_sha256": "d01ef84b79a4da8fa0dfa006a670e7fcb06acd84f4a5adaa43a0536b0f4742c8",
-    "provenance_sha256": "c459c79204a698a39bcdb84a481803b4852f95213a9264ebe4e1f381393ee15f"
+    "policy_sha256": "e6deae40a5a9b26d7e85ad9fe34f4204cfd3948180e8aae1f0c39d75e519c758",
+    "provenance_sha256": "480169c7123add96c1e31fe240bebb17f2d5a2057b46ff90ef12150dd93debb3"
   },
-  "stock_image": {
-    "alt": "Kuvituskuva: Autoja on pysäköity peräkkäin asfalttikadun reunaan, ja vieressä kulkee jalkakäytävä puiden ja talojen lomassa.",
-    "caption": "Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.",
-    "classifier_output": {
-      "category": "Kotimaa",
-      "concepts": [
-        {
-          "depictable_scene": "Rivi tavallisia henkilöautoja pysäköitynä peräkkäin asfalttikadun reunakiven viereen. Taustalla näkyy tavanomaisia kerrostaloja ja jalkakäytävä pilvisen päivän tasaisessa valossa.",
-          "must_avoid": [
-            "people, faces, hands or other body parts",
-            "readable text, licence plates or logos",
-            "parking garage interior",
-            "identifiable real building in a generated image"
-          ],
-          "must_show": [
-            "row of cars parked along a street",
-            "street curb"
-          ],
-          "rank": 1,
-          "safe_to_generate": true,
-          "search_queries": [
-            "Espoo kadunvarsipysäköinti",
-            "cars parked along street",
-            "street parking Espoo Finland",
-            "parallel parked cars curb"
-          ],
-          "subject": "Kadunvarteen pysäköidyt autot, maksullista pysäköintiä Espoossa"
-        },
-        {
-          "depictable_scene": "Todellinen espoolainen metro- tai juna-asema ulkoa kuvattuna. Asemarakennus ja sen viereinen katu tai pysäköintialue autoineen näkyvät samassa kuvassa, ja ohikulkijoita voi näkyä taustalla.",
-          "must_avoid": [
-            "station outside Espoo",
-            "underground platform only",
-            "close-up of identifiable people"
-          ],
-          "must_show": [
-            "station building exterior",
-            "street or parking area beside the station"
-          ],
-          "rank": 2,
-          "safe_to_generate": false,
-          "search_queries": [
-            "Espoo metroasema",
-            "Espoo railway station exterior",
-            "Espoo metro station building",
-            "Espoon juna-asema pysäköinti"
-          ],
-          "subject": "Espoo: metro- ja juna-asemien ympäristöt, joihin maksullista pysäköintiä on laajennettu"
-        },
-        {
-          "depictable_scene": "Asfalttiin valkoisilla viivoilla maalattuja pysäköintiruutuja kadun reunassa. Yksi ruutu on vapaana kahden pysäköidyn henkilöauton välissä, ja asfaltin karkea pinta ja kuluneet maaliviivat erottuvat selvästi.",
-          "must_avoid": [
-            "people, faces, hands or other body parts",
-            "readable text, licence plates or logos",
-            "disabled parking symbol",
-            "parking garage interior"
-          ],
-          "must_show": [
-            "white painted parking lines on asphalt",
-            "empty parking space between parked cars"
-          ],
-          "rank": 3,
-          "safe_to_generate": true,
-          "search_queries": [
-            "empty parking space street",
-            "parking lines asphalt",
-            "pysäköintiruutu asfaltti",
-            "white painted parking bay markings"
-          ],
-          "subject": "Kadun pysäköintipaikkojen maalatut ruudut"
-        }
-      ],
-      "version": "article-first-v1"
-    },
-    "credit": "Photo by Linus Belanger on Unsplash",
-    "depicted": null,
-    "generated": false,
-    "hotlink": true,
-    "license": "Unsplash License",
-    "license_url": "https://unsplash.com/license",
-    "pixel_review": {
-      "alt_fi": "Autoja on pysäköity peräkkäin asfalttikadun reunaan, ja vieressä kulkee jalkakäytävä puiden ja talojen lomassa.",
-      "approved": true,
-      "article_text_sha256": "86045fd18ed52e76b77cb01134401a50720c977cf1dc5b2f03b32170d2c35ed5",
-      "concept_sha256": "93c87b61d1cc472783d8f4f9dd320396ecb11449c6d538d608000e32cb3f3a6e",
-      "description": "A row of cars is parked along a residential street beside a curb, with a sidewalk, trees and houses visible in warm sunlight. The photograph is soft-focused.",
-      "fit_score": 8,
-      "image_sha256": "f6f6b33e8ca2aa5b9b3ae6b5751bffd26b27883a5314d906902fc8ca8fa95f50",
-      "model": "codex-oauth:gpt-6.1-sol",
-      "must_show_visible": [
-        true,
-        true
-      ],
-      "no_people": true,
-      "reason": "The parked cars and visible curb concretely illustrate the article's subject of curbside parking and match both required elements. The image does not establish an Espoo location or paid parking, and its soft focus limits detail.",
-      "reviewed_at": "2026-12-22T19:02:54.260840+00:00",
-      "text_audit": {
-        "examples": [],
-        "readable_text_present": false
-      }
-    },
-    "pixels": {
-      "height": 1024,
-      "mode": "RGB",
-      "variance": 14452.7,
-      "width": 1536
-    },
-    "relevance_check": {
-      "accepted": true,
-      "evidence": "A row of cars is parked along a residential street beside a curb, with a sidewalk, trees and houses visible in warm sunlight. The photograph is soft-focused.",
-      "matched": [
-        "along",
-        "cars",
-        "curb",
-        "parked",
-        "row",
-        "street"
-      ],
-      "method": "vision",
-      "reason": "Exact-pixel full-article score meets the 8/10 threshold"
-    },
-    "selection_evidence": {
-      "article_text_sha256": "86045fd18ed52e76b77cb01134401a50720c977cf1dc5b2f03b32170d2c35ed5",
-      "decision_sha256": "1b8cd237c1a15ee05b6193420b547558b27faa1e56a9d4d2f70548961dc47947",
-      "minimum_real_fit": 8,
-      "searches": [
-        {
-          "candidates": [],
-          "concept_rank": 1,
-          "outcome": "no_qualifying_candidate",
-          "provider": "source-news",
-          "queries": [
-            "cited source image"
-          ]
-        },
-        {
-          "candidates": [
-            {
-              "approved": false,
-              "fit_score": 6,
-              "image_sha256": "a5a97c0bfd2b42341257ff152bd46f0f1ffa754d3a02d314a69f61d5a2dfbbb9",
-              "license": "CC BY-SA 3.0",
-              "reason": "The cars and curb match the selected scene, but this streetscape does not establish a concrete connection to Espoo or its parking areas. It provides only contextual street-parking imagery, and readable licence plates and signs conflict with the concept's exclusions.",
-              "source_url": "https://commons.wikimedia.org/wiki/File:Parked%20cars%20and%20houses%20along%20Catherine%20St,%20Macclesfield.jpg"
-            },
-            {
-              "approved": false,
-              "fit_score": 6,
-              "image_sha256": "f84463e2beed893245f98cbcd424a237c51a73eb25fc4ad15736615572b6513e",
-              "license": "CC BY-SA 2.0",
-              "reason": "The parked cars and curb match the selected scene, but this streetscape does not concretely illustrate Espoo's parking areas or monthly parking policy. Readable signs, licence plates and logos also conflict with the concept's exclusions.",
-              "source_url": "https://commons.wikimedia.org/wiki/File:Cars%20parked%20along%20Bridge%20Street,%20Omagh%20-%20geograph.org.uk%20-%206483060.jpg"
-            },
-            {
-              "approved": false,
-              "fit_score": 6,
-              "image_sha256": "2206c28adf7632129bb1be9133ccdd884f1a5f5d7fe4013526f36d4782b7898f",
-              "license": "CC BY-SA 2.0",
-              "reason": "The visible cars and curb match the selected street-parking scene, but the photograph does not establish a concrete connection to Espoo or its parking areas. It also contains a person and readable licence plates, contrary to the concept's exclusions.",
-              "source_url": "https://commons.wikimedia.org/wiki/File:Cars%20parked%20along%20High%20Street,%20Omagh%20-%20geograph.org.uk%20-%206514850.jpg"
-            },
-            {
-              "approved": false,
-              "fit_score": 5,
-              "image_sha256": "864ec8d7c59a3356675f43d505675bfa11d50e6f335057e2c41b6b9eb7f2416c",
-              "license": "CC BY-SA 2.0",
-              "reason": "The parked vehicles and curb match the selected scene, but this generic shopping street does not concretely illustrate Espoo's parking areas or monthly parking policy. Readable shop signs and logos also conflict with the concept's exclusions.",
-              "source_url": "https://commons.wikimedia.org/wiki/File:Cars%20parked%20along%20Main%20Street,%20Dromore%20-%20geograph.org.uk%20-%206560345.jpg"
-            }
-          ],
-          "concept_rank": 1,
-          "outcome": "unavailable",
-          "provider": "wikimedia",
-          "queries": [
-            "Espoo kadunvarsipysäköinti",
-            "cars parked along street",
-            "street parking Espoo Finland"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 1,
-          "outcome": "no_qualifying_candidate",
-          "provider": "pexels",
-          "queries": [
-            "Espoo kadunvarsipysäköinti",
-            "cars parked along street",
-            "street parking Espoo Finland"
-          ]
-        },
-        {
-          "candidates": [
-            {
-              "approved": false,
-              "fit_score": 7,
-              "image_sha256": "7d0700c9e83782b81e028248581e8d9a82af929f6211e5bc539e918418ea5767",
-              "license": "Unsplash License",
-              "reason": "The parked cars and clearly visible curb directly illustrate the article's subject of curbside parking and match both required concept elements. The pixels do not establish Espoo or paid parking. Visible licence plates and badges conflict with the concept's avoidance preferences. Readable text is visible in the pixels.",
-              "source_url": "https://unsplash.com/photos/parked-cars-along-narrow-street-hThwZhGOZ3Y?utm_source=uutistenlukija&utm_medium=referral"
-            },
-            {
-              "approved": false,
-              "fit_score": 6,
-              "image_sha256": "aaf19840961a19a5b82497ea492508822e3c4e2d3da7de57907b97c5cfa805a6",
-              "license": "Unsplash License",
-              "reason": "The parked cars and visible street curb match the selected scene, but the photograph provides no visible connection to Espoo or its paid parking areas. It offers only generic context for the article's specific municipal parking decision.",
-              "source_url": "https://unsplash.com/photos/row-of-parked-cars-on-a-street-with-houses-KF7sJt0m6D0?utm_source=uutistenlukija&utm_medium=referral"
-            },
-            {
-              "approved": false,
-              "fit_score": 7,
-              "image_sha256": "98fa37a52c87c4cfffa4bcb578ac37046b0aed3acf6384b59d0ad4b4e8d272fc",
-              "license": "Unsplash License",
-              "reason": "The parked cars and curb match the selected scene, but the image provides only contextual support for Espoo's monthly parking policy, with no visible evidence connecting this street to Espoo or its parking areas. Visible pedestrians and readable signs and vehicle markings also conflict with the concept's exclusions.",
-              "source_url": "https://unsplash.com/photos/a-street-with-cars-parked-along-it-GPRiZzoH4pw?utm_source=uutistenlukija&utm_medium=referral"
-            },
-            {
-              "approved": true,
-              "fit_score": 8,
-              "image_sha256": "f6f6b33e8ca2aa5b9b3ae6b5751bffd26b27883a5314d906902fc8ca8fa95f50",
-              "license": "Unsplash License",
-              "reason": "The parked cars and visible curb concretely illustrate the article's subject of curbside parking and match both required elements. The image does not establish an Espoo location or paid parking, and its soft focus limits detail.",
-              "source_url": "https://unsplash.com/photos/cars-parked-along-a-suburban-street-with-houses-aPVB9NVc2aI?utm_source=uutistenlukija&utm_medium=referral"
-            }
-          ],
-          "concept_rank": 1,
-          "outcome": "accepted",
-          "provider": "unsplash",
-          "queries": [
-            "Espoo kadunvarsipysäköinti",
-            "cars parked along street",
-            "street parking Espoo Finland"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 2,
-          "outcome": "no_qualifying_candidate",
-          "provider": "source-news",
-          "queries": [
-            "cited source image"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 2,
-          "outcome": "no_qualifying_candidate",
-          "provider": "wikimedia",
-          "queries": [
-            "Espoo metroasema",
-            "Espoo railway station exterior",
-            "Espoo metro station building"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 2,
-          "outcome": "no_qualifying_candidate",
-          "provider": "pexels",
-          "queries": [
-            "Espoo metroasema",
-            "Espoo railway station exterior",
-            "Espoo metro station building"
-          ]
-        },
-        {
-          "candidates": [
-            {
-              "approved": false,
-              "fit_score": 5,
-              "image_sha256": "ef218c9c6685f4a0d76afbd08063880dc4abb202f86d4ca415b74d74a2714511",
-              "license": "Unsplash License",
-              "reason": "The main subject is a tram stop, with no clearly identifiable metro or railway station exterior or visible parking area. The scene provides only broad transport context for the article about monthly street parking fees in Espoo. One or more required concept elements are not visible.",
-              "source_url": "https://unsplash.com/photos/a-train-track-going-down-the-middle-of-a-street--xc5mX3oojA?utm_source=uutistenlukija&utm_medium=referral"
-            },
-            {
-              "approved": false,
-              "fit_score": 4,
-              "image_sha256": "97b8737dec93ee39bbd54d5bf8e0dc14f5930e10dced4214eaeabefbbdf0133c",
-              "license": "Unsplash License",
-              "reason": "The visible subject is a tram stop, not the selected exterior of a metro or railway station with an adjacent street or parking area. No station building or parking area is clearly visible, and the scene does not concretely illustrate the article's monthly street-parking fee. One or more required concept elements are not visible.",
-              "source_url": "https://unsplash.com/photos/a-white-and-blue-train-traveling-down-train-tracks-hKUfGIVzShc?utm_source=uutistenlukija&utm_medium=referral"
-            },
-            {
-              "approved": false,
-              "fit_score": 4,
-              "image_sha256": "85e21b9b113b7b06bdd894d47bdd0f58cb67b536fbe9f6a6c63a89499166c93b",
-              "license": "Unsplash License",
-              "reason": "The main subject is a tram stop, not the selected metro or railway station exterior. No station building or adjacent parking area is clearly visible, and the scene does not concretely illustrate the article's street-parking fees. One or more required concept elements are not visible.",
-              "source_url": "https://unsplash.com/photos/a-silver-and-black-train-traveling-down-train-tracks-CTt6XzEZHks?utm_source=uutistenlukija&utm_medium=referral"
-            },
-            {
-              "approved": false,
-              "fit_score": 2,
-              "image_sha256": "1604776a94abc0824c23fa60925927052c7adcb937ec056d328f10abcf6f1c73",
-              "license": "Unsplash License",
-              "reason": "The image shows an interior escalator, with neither a station building exterior nor an adjacent street or parking area visible. It does not concretely illustrate the article's parking changes, and its location cannot be verified from the pixels. One or more required concept elements are not visible.",
-              "source_url": "https://unsplash.com/photos/an-escalator-in-a-building-with-a-person-sitting-on-it-GiKAFd4CC-o?utm_source=uutistenlukija&utm_medium=referral"
-            }
-          ],
-          "concept_rank": 2,
-          "outcome": "no_qualifying_candidate",
-          "provider": "unsplash",
-          "queries": [
-            "Espoo metroasema",
-            "Espoo railway station exterior",
-            "Espoo metro station building"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 2,
-          "outcome": "no_qualifying_candidate",
-          "provider": "google",
-          "queries": [
-            "Espoo metroasema",
-            "Espoo railway station exterior",
-            "Espoo metro station building"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 3,
-          "outcome": "no_qualifying_candidate",
-          "provider": "source-news",
-          "queries": [
-            "cited source image"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 3,
-          "outcome": "no_qualifying_candidate",
-          "provider": "wikimedia",
-          "queries": [
-            "empty parking space street",
-            "parking lines asphalt",
-            "pysäköintiruutu asfaltti"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 3,
-          "outcome": "no_qualifying_candidate",
-          "provider": "pexels",
-          "queries": [
-            "empty parking space street",
-            "parking lines asphalt",
-            "pysäköintiruutu asfaltti"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 3,
-          "outcome": "no_qualifying_candidate",
-          "provider": "unsplash",
-          "queries": [
-            "empty parking space street",
-            "parking lines asphalt",
-            "pysäköintiruutu asfaltti"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 3,
-          "outcome": "no_qualifying_candidate",
-          "provider": "google",
-          "queries": [
-            "empty parking space street",
-            "parking lines asphalt",
-            "pysäköintiruutu asfaltti"
-          ]
-        }
-      ],
-      "selected": {
-        "concept_rank": 1,
-        "fit_score": 8,
-        "image_sha256": "f6f6b33e8ca2aa5b9b3ae6b5751bffd26b27883a5314d906902fc8ca8fa95f50",
-        "kind": "real"
-      },
-      "version": "article-first-v1"
-    },
-    "source_url": "https://unsplash.com/photos/cars-parked-along-a-suburban-street-with-houses-aPVB9NVc2aI?utm_source=uutistenlukija&utm_medium=referral",
-    "stock_provenance": {
-      "download_tracking": {
-        "successful": true,
-        "url": "https://api.unsplash.com/photos/aPVB9NVc2aI/download?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw5fHxjYXJzJTIwcGFya2VkJTIwYWxvbmclMjBzdHJlZXR8ZW58MHwwfHx8MTc5Nzk2NjEyN3ww"
-      },
-      "image_url": "https://images.unsplash.com/photo-1778961419964-8d440523c5e3?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw5fHxjYXJzJTIwcGFya2VkJTIwYWxvbmclMjBzdHJlZXR8ZW58MHwwfHx8MTc5Nzk2NjEyN3ww&w=1536&q=80&fm=jpg&fit=crop",
-      "photo_id": "aPVB9NVc2aI",
-      "photo_url": "https://unsplash.com/photos/cars-parked-along-a-suburban-street-with-houses-aPVB9NVc2aI?utm_source=uutistenlukija&utm_medium=referral",
-      "photographer": "Linus Belanger",
-      "photographer_url": "https://unsplash.com/@linusbelanger?utm_source=uutistenlukija&utm_medium=referral",
-      "provider": "unsplash",
-      "query": "cars parked along street",
-      "retrieved_at": "2026-12-22T19:02:40Z"
-    },
-    "stock_provenance_sha256": "a3f8688ee207f0e099dc23c5d4017c9551b6d425cb252f3eeca38afab5817fab",
-    "url": "https://images.unsplash.com/photo-1778961419964-8d440523c5e3?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw5fHxjYXJzJTIwcGFya2VkJTIwYWxvbmclMjBzdHJlZXR8ZW58MHwwfHx8MTc5Nzk2NjEyN3ww&w=1536&q=80&fm=jpg&fit=crop"
-  },
-  "new_article_files": [],
+  "new_article_files": [
+    "uutiset/vanhojen-osakeasuntojen-hinnat-laskivat-2-8-prosenttia-cede4ac61243/index.html"
+  ],
   "files": {
     "0bce47347326f83e8507a46c6b0c3bdb.txt": "f1a2b584ad8690f8447736e1c18c93360e63182fd2e6fe49ec7359a97c9b40c5",
     "404.html": "ae2c15949332d50e34a587c4ab6c958f4b49f5da9a00ed64b244a5b677f19286",
     "_headers": "c65e248aebffe3b1e6da7873e604839612b4722ba24ba95c90bba8efeeadde90",
-    "_redirects": "4be8501aec4ad70c3fd6a936b27dd295e1ca23f833d1a1bd844988b8d93a1ff1",
+    "_redirects": "f02d447542b6aa5f11b9ee73eb331c071f6b5c815e7093b5931efeccbcf5a23e",
     "ai-kuvat/index.html": "46bc24ac4d4948ea880d6790648522d5feb11f497fef51a67097a424ddd05ba4",
-    "assets/search-index.json": "66a086ecd2faeff6b900035ede3f08d4f9e4313ce5eaa7b48f41b06df3737722",
+    "assets/search-index.json": "a06586eed984b58b1249319eec9899b509010d6b435f309c6ad18d600b7de702",
     "categories/kotimaa/index.html": "e21e90a9fba1822e001499dda3fb2b22ab5c4ad62300825ac6c3199eab6b1808",
     "categories/kotimaa/rss.xml": "b585b569a0961bb4e8110420d0b83ef80b790423fc6cbfaa18e980fde1e20816",
     "categories/kotimaa/sivu/10/index.html": "05646c62c0ae5bf539b1bcc3e39e8648ef4c3c8a449893bab5dfa771e365ae83",
@@ -458,8 +60,8 @@
     "categories/kulttuuri/sivu/2/index.html": "44e51cee58e1320e552d297f71c82cba71845050b0c7664d1c27e83183cd499a",
     "categories/kulttuuri/sivu/3/index.html": "c893a84e4db11a4f310f93012a9424de09bd66aa6b2a2f4d12af0c8a6665fef9",
     "categories/kulttuuri/sivu/4/index.html": "54e3e0ccb0fe548af880cfe4a35b05e96d0aa43a75c472eb1ce810f4e8894769",
-    "categories/talous/index.html": "574218c45c1ce25c71b8c1cb319ba298f0b219c40fbbab4e08c2b0f1b7bc3161",
-    "categories/talous/rss.xml": "c060ec80fc40a02deac6b1c5234debf2f3b99477f2b8a4fe6f645b356337e9a7",
+    "categories/talous/index.html": "79bcaa63c0a936791e9d9e549267f66a9d0188391f2fbac1bce75031e86ee91d",
+    "categories/talous/rss.xml": "52d8e6c33a3ba91c90b3e5bf8562b4ebdbc34cafd345f2c69b256d4bd1f54aea",
     "categories/talous/sivu/2/index.html": "85f223f60173a60b5b3e136ff96819325e680ecbf06c6e9c672ffe7119feb1b3",
     "categories/talous/sivu/3/index.html": "f3464ef2bdc327e9fca592247da8a8a4f567b6404edaf51956f9066bf3a497a3",
     "categories/talous/sivu/4/index.html": "560c0668b2f137134cb2902fdcc84869237ef2cc987bf800896b36fb489159ae",
@@ -477,11 +79,11 @@
     "categories/ulkomaat/sivu/4/index.html": "1e28983b5930035d93e9a528adcba43c49ea5f0dc7581e150082d33e111845c3",
     "categories/urheilu/index.html": "8384cb8ee64f4b58be93a9db8649fd2dbe76cfcbcaf66f585577d4a92e0875d6",
     "categories/urheilu/rss.xml": "0197d355e01b8d5f310a20daa6aebcfc9e05be67706457b7a6521004be5fc87f",
-    "data/current-facts.json": "436e3d27cb25180b2833a7e569475aa9670ec21445c8d7a2c7808ae658d5c31b",
+    "data/current-facts.json": "5bcfe6c201220d10f64473f27f8662f323f6c639faef992077d0792212a35d51",
     "data/junavahti-history.json": "355f0eadfa54632f8e4178fb27d015d60a9bf4db4b1ead5f7077415fdf62ebc0",
     "favicon.ico": "a3e9191f39ad1a254e6e26137eb27fc6d897c45aab4d70c57aa3bfd30848be9f",
     "haku/index.html": "c0389a2d05fccd67987a0acf1b638d577fa8a8bd98c2be9d78eb7024b27ca7a9",
-    "index.html": "95f56ab8a84e55e04aba6c2d37f10b5b76fe4c0864dbaee8405940c023b9008a",
+    "index.html": "2566a0d7d4d3432ace123680d8b27d80713d87a54f33ac78fec39807eb2b1924",
     "junavahti/index.html": "91186c86093ceed04b98182b2071ada7d5a239878ca9ec0060066b0f26682d5e",
     "junavahti/junavahti.csv": "2d1efc4fa3a3ea29a1a65e4c27ff4716859471835413a0bc1a70907c557ac3d6",
     "kalenteri/kelan-maksupaivat-2027.ics": "e6ab81d10f7f7d00133d138694dd8a66e3ba7d6e7a253e1d047874378d32c26e",
@@ -2049,6 +1651,7 @@
     "mvp-assets/fe271648272475e2b833781c147af3a6c7e812278c12d583b388d905525ae678.jpg": "fe271648272475e2b833781c147af3a6c7e812278c12d583b388d905525ae678",
     "mvp-assets/fe68a140211fc3e4300f6e22c7311960ea3b5e90b1bc4412649b763f2e2594b0.jpg": "fe68a140211fc3e4300f6e22c7311960ea3b5e90b1bc4412649b763f2e2594b0",
     "mvp-assets/fe7ed2f389d1001a7a16bcfaf49f1c51926b699f34c480072b6cbe9153d24807.jpg": "fe7ed2f389d1001a7a16bcfaf49f1c51926b699f34c480072b6cbe9153d24807",
+    "mvp-assets/fe875e48de8d90f07c4817a3b2c0284095c2a724fcc3b9063aadf5a4e0a1943e.jpg": "fe875e48de8d90f07c4817a3b2c0284095c2a724fcc3b9063aadf5a4e0a1943e",
     "mvp-assets/feaa5ee21cb4fa78484f853c57ab637747d2e40c9a541173053bbfa1a887c994.jpg": "feaa5ee21cb4fa78484f853c57ab637747d2e40c9a541173053bbfa1a887c994",
     "mvp-assets/feeb375b11cb725ec6d2c717c287cb0ebb1fb181c91b56e4761f33a0e802d293.jpg": "feeb375b11cb725ec6d2c717c287cb0ebb1fb181c91b56e4761f33a0e802d293",
     "mvp-assets/fef27090437d5df69bc3e391d9e78506edd1be7099c1b993da6cfd0a556ab269.jpg": "fef27090437d5df69bc3e391d9e78506edd1be7099c1b993da6cfd0a556ab269",
@@ -2059,7 +1662,7 @@
     "mvp-assets/ffe1ad8b8cdf278f466f2f1d643cd6aea5028a774b62856acac2220d502d66da.jpg": "ffe1ad8b8cdf278f466f2f1d643cd6aea5028a774b62856acac2220d502d66da",
     "mvp-assets/fff5bba226ac75008c92d270c58cb9a1aa786cb9706b34fcea217b81add872c3.jpg": "fff5bba226ac75008c92d270c58cb9a1aa786cb9706b34fcea217b81add872c3",
     "mvp-assets/frontpage.js": "89ba3b8e4e0802afd4ef49ae2e7df4c461f7941279e2cb09a593d04bd165909e",
-    "mvp-assets/header-data.json": "22cc5a6ebb13cafd1261aad8ce09e6b3aa83613ae477bce91aafb182e702158e",
+    "mvp-assets/header-data.json": "985f54e7b9d4796521b22702e1ecffee16fa8eb1890bbc02f382b1831f619d25",
     "mvp-assets/header.js": "fb06cc544a2ea64604fb921366cd4282ae9790ceccf61d3ddb61d4e31fa5981a",
     "mvp-assets/images/apple-touch-icon.png": "5fadb5f25ffc7825df52d47d65a79cba7e0d04f057a29c7e4d03262900aac2f7",
     "mvp-assets/images/categories/kotimaa.jpg": "b6c59392b7191645fe4686781c8ba119a308afba16fbae0980d9c49e5d02c623",
@@ -2084,7 +1687,7 @@
     "mvp-assets/images/og-ulkomaat.svg": "cf240120af161c2d7361c0fb6f2d8f6aaea6d59310965f345413d6a25f1f80cb",
     "mvp-assets/images/og-urheilu.svg": "797bb8b906724b791e08a0439c2cb6279a7689c69587ed249f87d5e6e9dfdb6f",
     "mvp-assets/images/publisher-logo.png": "d36ad588267df4482c916c646ea1ece5d2e29af5617660e246994dc0bdc46993",
-    "mvp-assets/latest-stories.json": "48948908f94a1ca03e56b3279df1d07bd1d1bb013e42684778882bb861571124",
+    "mvp-assets/latest-stories.json": "940b541f4f4eb42377039993d2766d80f928994bed6e41139636f00a48bd5284",
     "mvp-assets/oma-kunta.js": "2cce2e85747f77f6988c15601464fe2a7767c9acb36af5ed198c2842ef8c6115",
     "mvp-assets/oma-kunta.json": "5ed1eda9e5b011e710f3dbe22b55e50f38ff07b1968fffe5c81e7cc43a3596ad",
     "mvp-assets/portal.js": "87410e5bdcbcfdb8197168966f30dece5b24ec0dd6d4c39a267160b0e97235cc",
@@ -2102,6 +1705,8 @@
     "mvp-assets/responsive/02a3aa60e6bd0baf0d8b67df38e0388be3428e99a7f31bb9a55b93c4e8d81bbf-320-fd70fcb8d75f22d284ea8fb11ae346bb630f8e51b31fa14ae3b3ae387fc3597a.jpg": "fd70fcb8d75f22d284ea8fb11ae346bb630f8e51b31fa14ae3b3ae387fc3597a",
     "mvp-assets/responsive/02f9517173f5f4a0a65fd3f250b0872ebf94622687c02c7bd0785134b659a74d-160-9da648da8e952ff9cb6e79e3c084e572a9915133570d757a134a3f08c0ea671f.jpg": "9da648da8e952ff9cb6e79e3c084e572a9915133570d757a134a3f08c0ea671f",
     "mvp-assets/responsive/02f9517173f5f4a0a65fd3f250b0872ebf94622687c02c7bd0785134b659a74d-320-167bc4cd14e0e6813a777c0a7a06c506bd1ec5d7056ecf20cc88c81547b03987.jpg": "167bc4cd14e0e6813a777c0a7a06c506bd1ec5d7056ecf20cc88c81547b03987",
+    "mvp-assets/responsive/032b0e623b51bd7d0ac1a78ba23e1ebe7f9594b65b6827fda1a021ee2957ffc4-160-4386868d623120e9b247d81e80b78e263a557a0875984e4c98157d8e341a93a5.jpg": "4386868d623120e9b247d81e80b78e263a557a0875984e4c98157d8e341a93a5",
+    "mvp-assets/responsive/032b0e623b51bd7d0ac1a78ba23e1ebe7f9594b65b6827fda1a021ee2957ffc4-320-6b238900479c2d55967594e63a8e40fff17f1612b129aaa4147c2a7b11e25a3a.jpg": "6b238900479c2d55967594e63a8e40fff17f1612b129aaa4147c2a7b11e25a3a",
     "mvp-assets/responsive/0345634794d374a740f8b92c4db87b05032af537e9770579f545d71facc13358-160-824fba30fb3b74939d93284867ceac176b2303cf005933c3d616a1a8a556972b.jpg": "824fba30fb3b74939d93284867ceac176b2303cf005933c3d616a1a8a556972b",
     "mvp-assets/responsive/0345634794d374a740f8b92c4db87b05032af537e9770579f545d71facc13358-320-0ca3d4ee6a4d37be59b10f706cf4d7375d293eb37a6d9242b064eb99f1b75877.jpg": "0ca3d4ee6a4d37be59b10f706cf4d7375d293eb37a6d9242b064eb99f1b75877",
     "mvp-assets/responsive/03e8be17718a806771e9def4e9d61a10586d4c47c2dd691fb454241ecbfc3bec-160-a667b5787c68bd3d0cb9dd7623c761381f51436e95d347bb0a0fa162988e10f6.jpg": "a667b5787c68bd3d0cb9dd7623c761381f51436e95d347bb0a0fa162988e10f6",
@@ -2124,6 +1729,8 @@
     "mvp-assets/responsive/0516fec8e46a45fed9716c017277da0845045c9d0c18f81940a0ae32fd2cd9b2-320-40a301f77b27ccc7010320200ec774a2ce99e1340dab0917a546caf56799b15b.jpg": "40a301f77b27ccc7010320200ec774a2ce99e1340dab0917a546caf56799b15b",
     "mvp-assets/responsive/05329ef53589ef96e1786adde9fe4e63135a529a062b1aad2931bdaa323e0b29-160-bfbd3d07cb4e8225fc6df61cbd67fdab45fc1d52e1ee414990e9a520a36aa0da.jpg": "bfbd3d07cb4e8225fc6df61cbd67fdab45fc1d52e1ee414990e9a520a36aa0da",
     "mvp-assets/responsive/05329ef53589ef96e1786adde9fe4e63135a529a062b1aad2931bdaa323e0b29-320-f1a4cb8f35736f52828a41d3c5972ab6dd8d4587946b8f8c094514226a746abe.jpg": "f1a4cb8f35736f52828a41d3c5972ab6dd8d4587946b8f8c094514226a746abe",
+    "mvp-assets/responsive/05a673b7504eadace435ecc0aa4ce956243ef75934180b704dccab5e6c5a2b4c-160-b9af84774a21a0e4dc2a9522b5921f7b6aef5f9b51eda0138abf4b997040c9d7.jpg": "b9af84774a21a0e4dc2a9522b5921f7b6aef5f9b51eda0138abf4b997040c9d7",
+    "mvp-assets/responsive/05a673b7504eadace435ecc0aa4ce956243ef75934180b704dccab5e6c5a2b4c-320-1e4dc81c733fdda18888e5fb5f3b4710a036d209b4414540c70f155b0816a614.jpg": "1e4dc81c733fdda18888e5fb5f3b4710a036d209b4414540c70f155b0816a614",
     "mvp-assets/responsive/06055373c0768c440cb5e9365006d7469ae8ae8b09bcdc35bce41a1e80d35dae-160-5cc2d4c72983f256b6cd0be0bc144b80bb33581a314bac3c061c912720922238.jpg": "5cc2d4c72983f256b6cd0be0bc144b80bb33581a314bac3c061c912720922238",
     "mvp-assets/responsive/06055373c0768c440cb5e9365006d7469ae8ae8b09bcdc35bce41a1e80d35dae-320-f1603739eb0c1dcb16fd0f4eebb7cd03bc35504471412e3a6c25d71cd2f2deaf.jpg": "f1603739eb0c1dcb16fd0f4eebb7cd03bc35504471412e3a6c25d71cd2f2deaf",
     "mvp-assets/responsive/060b411ee7ca470a949774ee30a36ab8833adc09959246e42704fdec1fb00003-160-98e5ab1d7a00b8b260d9b6fa2ab12a5a5259dcd2eac5f914f4185e6d55f821b9.jpg": "98e5ab1d7a00b8b260d9b6fa2ab12a5a5259dcd2eac5f914f4185e6d55f821b9",
@@ -2246,6 +1853,8 @@
     "mvp-assets/responsive/1d235ffcda3c3d9dec87ca584d7fe40f9fb7ae476c4c85a827cbe0a01dbf2804-320-b25ee5b1b0c1fbf817d38717dc69b3480500603e4ce52136d244871344b7ba7d.jpg": "b25ee5b1b0c1fbf817d38717dc69b3480500603e4ce52136d244871344b7ba7d",
     "mvp-assets/responsive/1d30b45e427f804463b3f6c91c9e10626b6f7d9d14fe4794bce64d0be71cfa8d-160-9b5d5e5c4ec9f5dad9977aca9fdedbc9486ae69d60590097e30d6db0ce55ea4f.jpg": "9b5d5e5c4ec9f5dad9977aca9fdedbc9486ae69d60590097e30d6db0ce55ea4f",
     "mvp-assets/responsive/1d30b45e427f804463b3f6c91c9e10626b6f7d9d14fe4794bce64d0be71cfa8d-320-811fcd83157e17594e636678092a1fc0d2b6b5067bbe3748bbd986feae21b4fd.jpg": "811fcd83157e17594e636678092a1fc0d2b6b5067bbe3748bbd986feae21b4fd",
+    "mvp-assets/responsive/1d395087b801e1d993b379a9c4e9ad09f3c4c0a6555a6a69dc1b9b3428cc0a5f-160-611da1b08a675e5ec8e5155e284812c73dc0865bf422f492a6824d8ae6284ca7.jpg": "611da1b08a675e5ec8e5155e284812c73dc0865bf422f492a6824d8ae6284ca7",
+    "mvp-assets/responsive/1d395087b801e1d993b379a9c4e9ad09f3c4c0a6555a6a69dc1b9b3428cc0a5f-320-c5efeef9f4ba10effd780028475c6790cb67e7f4e683f08b2539914be520cf64.jpg": "c5efeef9f4ba10effd780028475c6790cb67e7f4e683f08b2539914be520cf64",
     "mvp-assets/responsive/1da9c0e8d58b0ef840d7b280ea1c76be3cce186a68533f16b88f98637733de15-160-62ca78466a7497bf14bd3bdc75476d46c494ead9bc78f4d0dfd4008cd7b621e1.jpg": "62ca78466a7497bf14bd3bdc75476d46c494ead9bc78f4d0dfd4008cd7b621e1",
     "mvp-assets/responsive/1da9c0e8d58b0ef840d7b280ea1c76be3cce186a68533f16b88f98637733de15-320-8de6dacbd75f9377061b482dd5d6f48311e2c0fec1b6e9dc06be8ea26acc08a7.jpg": "8de6dacbd75f9377061b482dd5d6f48311e2c0fec1b6e9dc06be8ea26acc08a7",
     "mvp-assets/responsive/1f00297c2558a5d3e0997a79d0879ab48c831d1cf475bee3cae09215b01d2d35-160-3b24deacb31aee5d8f59bb6b288fe256f95667def3671996a070fcf12ab123bd.jpg": "3b24deacb31aee5d8f59bb6b288fe256f95667def3671996a070fcf12ab123bd",
@@ -2270,8 +1879,12 @@
     "mvp-assets/responsive/23225a180c95a0e4095fb8b7ccd44d228bfee7986ed41067501d751887957e65-320-9d82be9932d8a2f4ca9aae182c01faa8f3bf0e06d9c4783d1539483b4a74935f.jpg": "9d82be9932d8a2f4ca9aae182c01faa8f3bf0e06d9c4783d1539483b4a74935f",
     "mvp-assets/responsive/235261d204b2d4d6de5a77bdf8b63a204afc6d1710ce531589d6499b8473095c-160-b67026f3bd97525f3f6d6372d67d3aca2eefd890aeb4ba42709cd3b80567e8ce.jpg": "b67026f3bd97525f3f6d6372d67d3aca2eefd890aeb4ba42709cd3b80567e8ce",
     "mvp-assets/responsive/235261d204b2d4d6de5a77bdf8b63a204afc6d1710ce531589d6499b8473095c-320-407ec0afbcf2e3c325758753e233f295b3290c9b747ce21d42b15c033db3774c.jpg": "407ec0afbcf2e3c325758753e233f295b3290c9b747ce21d42b15c033db3774c",
+    "mvp-assets/responsive/250a670ed788dc2d317b2413dcb64830384f69c7f28621c844ec326fa3a786f1-160-2ce9d3cf1d00ab9953119e1dc98c2a6875c2eb2d51bbde422e1df8f2a7fe1f82.jpg": "2ce9d3cf1d00ab9953119e1dc98c2a6875c2eb2d51bbde422e1df8f2a7fe1f82",
+    "mvp-assets/responsive/250a670ed788dc2d317b2413dcb64830384f69c7f28621c844ec326fa3a786f1-320-494bf82a9705fdfa7c46ac5e112a48e6f8a4de9c582cb590d9fe838ff2d2bc37.jpg": "494bf82a9705fdfa7c46ac5e112a48e6f8a4de9c582cb590d9fe838ff2d2bc37",
     "mvp-assets/responsive/2517d9136b12d9e56f707ac139289418320b04c93a5c45cddf9df847d198116e-160-fb5f8ba4ab735fefeae3cdce6b31c8ac961ac505da6fa92fd208b0898fa2f0ac.jpg": "fb5f8ba4ab735fefeae3cdce6b31c8ac961ac505da6fa92fd208b0898fa2f0ac",
     "mvp-assets/responsive/2517d9136b12d9e56f707ac139289418320b04c93a5c45cddf9df847d198116e-320-c52e3a5ce8da00bd586ff649c9da9aa1b881887cd71c1d537ad0c6fca7f5ed2d.jpg": "c52e3a5ce8da00bd586ff649c9da9aa1b881887cd71c1d537ad0c6fca7f5ed2d",
+    "mvp-assets/responsive/252984dda30085df4a751aefec69f0ba1e7082c7063c4c1262f7abeea587a38e-160-900e1d842e0a9538b974334be6e842df95020796e929a5da8ae38fcf33c0c421.jpg": "900e1d842e0a9538b974334be6e842df95020796e929a5da8ae38fcf33c0c421",
+    "mvp-assets/responsive/252984dda30085df4a751aefec69f0ba1e7082c7063c4c1262f7abeea587a38e-320-7bb869ff77c2e839ba2e8ce756ba324a3138b8e757256e6d50276aa12acdcd01.jpg": "7bb869ff77c2e839ba2e8ce756ba324a3138b8e757256e6d50276aa12acdcd01",
     "mvp-assets/responsive/25430bf85318ff57469f426b0d41b14167bd64f63cd17eb8053846ba6391c80a-160-2ed2d20df03a6e7ed7bf23a4318b91da0481d00b825cd51382b0125d40ff259f.jpg": "2ed2d20df03a6e7ed7bf23a4318b91da0481d00b825cd51382b0125d40ff259f",
     "mvp-assets/responsive/25430bf85318ff57469f426b0d41b14167bd64f63cd17eb8053846ba6391c80a-320-5fdae5061dd3ce7d9286cd585f13c069dc8f422174667f26b3ba4d21614e926c.jpg": "5fdae5061dd3ce7d9286cd585f13c069dc8f422174667f26b3ba4d21614e926c",
     "mvp-assets/responsive/25bb31244229ebf4b3ca66bf092913feaaf2895330ec8ce374389277d4db8203-160-8af5ef11b297942610b45b499d1eaa10f36b4f1c78a452119253f8368b548656.jpg": "8af5ef11b297942610b45b499d1eaa10f36b4f1c78a452119253f8368b548656",
@@ -2333,6 +1946,8 @@
     "mvp-assets/responsive/2da392d9665c5c4862cc54a6ce5ccd260ed050954ae9245c2080ab1111dfe4f9-320-7b41a18a0672f7f7204e5be5a445e1a56aed3ca1548f6f48064c2ef0e7c0903b.jpg": "7b41a18a0672f7f7204e5be5a445e1a56aed3ca1548f6f48064c2ef0e7c0903b",
     "mvp-assets/responsive/2eda4ec6dd21be726b9b1962556ed37b83d78fadf0fb5f36aa9a470561b81751-160-402fae62fec3784e2aef36afacc704370f32eab5c3d89cca75b0e7a3df2235ed.jpg": "402fae62fec3784e2aef36afacc704370f32eab5c3d89cca75b0e7a3df2235ed",
     "mvp-assets/responsive/2eda4ec6dd21be726b9b1962556ed37b83d78fadf0fb5f36aa9a470561b81751-320-7d2ce16b664060100ddecd4d74020858acbddfa7893b6b5f877b96d54a25de0d.jpg": "7d2ce16b664060100ddecd4d74020858acbddfa7893b6b5f877b96d54a25de0d",
+    "mvp-assets/responsive/2f0ce6891538fc313aa86d78c40477f5d77acf4113c1fec9a578cfcb07da8415-160-f8deb3a2df4ff322704bed48fa59f4b32814736b48a4f228afae38837ce64a67.jpg": "f8deb3a2df4ff322704bed48fa59f4b32814736b48a4f228afae38837ce64a67",
+    "mvp-assets/responsive/2f0ce6891538fc313aa86d78c40477f5d77acf4113c1fec9a578cfcb07da8415-320-a6d57f8bd32ba1b2ce101bfff1213da31c310eea551ae8f6803307ddadf9c747.jpg": "a6d57f8bd32ba1b2ce101bfff1213da31c310eea551ae8f6803307ddadf9c747",
     "mvp-assets/responsive/30221662e72c1397550d1837a13ed857f5d8116d97668b99aca75bf66644a2dd-160-9441ffa75b5dc7a791637e7a513c31b5757bcdb7c4e775cc594e6d8892f758fb.jpg": "9441ffa75b5dc7a791637e7a513c31b5757bcdb7c4e775cc594e6d8892f758fb",
     "mvp-assets/responsive/30221662e72c1397550d1837a13ed857f5d8116d97668b99aca75bf66644a2dd-320-d82bcddfcb530218a1d2866350651d320bf2c274e664f4919f5cd17cdb5c545c.jpg": "d82bcddfcb530218a1d2866350651d320bf2c274e664f4919f5cd17cdb5c545c",
     "mvp-assets/responsive/305b41cd82e76f5fd774d49b7a0f37698a793c98187b06744eddc7bc63253b9f-160-b28a0f018f59488d74a6ab755ac6b32f463976dee1ef9abf802b6ffc0aa11f9d.jpg": "b28a0f018f59488d74a6ab755ac6b32f463976dee1ef9abf802b6ffc0aa11f9d",
@@ -2389,6 +2004,8 @@
     "mvp-assets/responsive/3a37ba5be1e9da4cfc9c7de50651e2dc6cdc126dd4fdae9dc62cabbd073b3a80-320-d6a074b55af389a5ec0f4f7812ae755d243ca6cd2f04ad43b3c573f9fd8ddcab.jpg": "d6a074b55af389a5ec0f4f7812ae755d243ca6cd2f04ad43b3c573f9fd8ddcab",
     "mvp-assets/responsive/3a37cec705e51331f8ba8b9958a0103c37bf28467458c61e49e17ce7159e37db-160-1987cde8c341c08cf15dcb2281c730dda5a452c1eddcb29677c868acde779be1.jpg": "1987cde8c341c08cf15dcb2281c730dda5a452c1eddcb29677c868acde779be1",
     "mvp-assets/responsive/3a37cec705e51331f8ba8b9958a0103c37bf28467458c61e49e17ce7159e37db-320-179762764f0e7033ee5801caafef7b3b04b715180091cd8cdf044303e87308fe.jpg": "179762764f0e7033ee5801caafef7b3b04b715180091cd8cdf044303e87308fe",
+    "mvp-assets/responsive/3a5af7d2fe9c4c763d19d02bb013ecc3f9bc0bed658bc668fffb4392f1bf7c07-160-2ee5ee6b894b62eee79bbee9ac917b8495c1a8579b82d4b397903e06ea35f9d9.jpg": "2ee5ee6b894b62eee79bbee9ac917b8495c1a8579b82d4b397903e06ea35f9d9",
+    "mvp-assets/responsive/3a5af7d2fe9c4c763d19d02bb013ecc3f9bc0bed658bc668fffb4392f1bf7c07-320-6bf0629fbbd0f81e8077df866fca27386fd7a84e3f0bd0e389469d25f8a8a348.jpg": "6bf0629fbbd0f81e8077df866fca27386fd7a84e3f0bd0e389469d25f8a8a348",
     "mvp-assets/responsive/3a9046310d54184690db23fc8693e3ba24ed15687a8866cc873c5734d9493899-160-e346920b268f201a1e4b347321a4a9809e3d105cefd0efed15cdacbc81b2f300.jpg": "e346920b268f201a1e4b347321a4a9809e3d105cefd0efed15cdacbc81b2f300",
     "mvp-assets/responsive/3a9046310d54184690db23fc8693e3ba24ed15687a8866cc873c5734d9493899-320-355e5178cd805a5e3917821d34bfab9a2b83d2a04e200a1a60a187db902b1d53.jpg": "355e5178cd805a5e3917821d34bfab9a2b83d2a04e200a1a60a187db902b1d53",
     "mvp-assets/responsive/3bd3c8320a3f28c34723073195f2cae5a62b2c1ad00d0885be4e4622c64285e5-160-4911e06a509be8418b1a59416a4ca7eacd7f4ffc61d03bffc1b40a677a7350f7.jpg": "4911e06a509be8418b1a59416a4ca7eacd7f4ffc61d03bffc1b40a677a7350f7",
@@ -2473,6 +2090,8 @@
     "mvp-assets/responsive/497479f6cacacd6ce12b41a779b31e30fe17aec8a29d86e332130593c58192c3-320-f7b4a444c29d22781e33b8b9f409df3d05ba773380191b380752331e52ae2447.jpg": "f7b4a444c29d22781e33b8b9f409df3d05ba773380191b380752331e52ae2447",
     "mvp-assets/responsive/4acad1700600bc880b064c78524dfb1cc6bf6e351b42feaecd9ab4d0886eb4f9-160-909ff65f7f91ab94418a8f3ec170c945d5a7618ab1b753f87ac301eb62595aa0.jpg": "909ff65f7f91ab94418a8f3ec170c945d5a7618ab1b753f87ac301eb62595aa0",
     "mvp-assets/responsive/4acad1700600bc880b064c78524dfb1cc6bf6e351b42feaecd9ab4d0886eb4f9-320-143ff066c68b53f12940e054873b32d1d97f45c7411e2f6fc2e6998dd9687d61.jpg": "143ff066c68b53f12940e054873b32d1d97f45c7411e2f6fc2e6998dd9687d61",
+    "mvp-assets/responsive/4af3c85f8fdb48cf88533b1aa0c5c8adb4e13eff5c9b42fa4f887b42de263967-160-60d4efa111120db8da6f1d8636535f57a1441d0e4945f4e9e7b33e156608fa72.jpg": "60d4efa111120db8da6f1d8636535f57a1441d0e4945f4e9e7b33e156608fa72",
+    "mvp-assets/responsive/4af3c85f8fdb48cf88533b1aa0c5c8adb4e13eff5c9b42fa4f887b42de263967-320-83e785175092fb56da1cc069cfdf5b8f02e3436b19ef6f6ee2264e84213db294.jpg": "83e785175092fb56da1cc069cfdf5b8f02e3436b19ef6f6ee2264e84213db294",
     "mvp-assets/responsive/4b0db02cf25396976623ab771beda37919241150ccce1a171d1a354bd80ffb67-160-5503687f622494cefc94974d766fac8e03bc024d1b7ff1abc23c8100a34720a5.jpg": "5503687f622494cefc94974d766fac8e03bc024d1b7ff1abc23c8100a34720a5",
     "mvp-assets/responsive/4b0db02cf25396976623ab771beda37919241150ccce1a171d1a354bd80ffb67-320-140c571fa98ba2f570c7a41a6fc78eb421bbb4fc78d723a4116640d22594d747.jpg": "140c571fa98ba2f570c7a41a6fc78eb421bbb4fc78d723a4116640d22594d747",
     "mvp-assets/responsive/4b2fbe5d5497d652e8fe57587b8f1bca6a59b884e6dab6176f1c63339747a87c-160-0db7ebbc23c477dbeede3ebb1d179c3b6483bc06899a8e4663df8783000daebe.jpg": "0db7ebbc23c477dbeede3ebb1d179c3b6483bc06899a8e4663df8783000daebe",
@@ -2495,6 +2114,8 @@
     "mvp-assets/responsive/4d93533d1a6a963393a86904bcd1e7f6e9b6bd3f6c580878d0ae4a4530b8253b-320-c457e9ba4614b183fb3f43259329ca0d83b4cd12ac65ae53c76959776d637a3b.jpg": "c457e9ba4614b183fb3f43259329ca0d83b4cd12ac65ae53c76959776d637a3b",
     "mvp-assets/responsive/4dffd02c5ae036db0bb07a887a7198552be252745ab89a910f0fa0e519ec97d7-160-a625ea0da570323060fbf91f0186a57f3624a18f8ee07938ac56e7f8306b53af.jpg": "a625ea0da570323060fbf91f0186a57f3624a18f8ee07938ac56e7f8306b53af",
     "mvp-assets/responsive/4dffd02c5ae036db0bb07a887a7198552be252745ab89a910f0fa0e519ec97d7-320-6b1c7d83b890655c461651edf7869d282a11c44bc82893293e8ef7eacc0dba74.jpg": "6b1c7d83b890655c461651edf7869d282a11c44bc82893293e8ef7eacc0dba74",
+    "mvp-assets/responsive/4e6b4d60644ce95d895b83d35c5c9a97f7cdeeff194c81d3a2d2d2198cc80b4c-160-b4099e65005e9a2bac5a04fcf273424fbb0309a96b96693d1d2e2eaa8ac7dac7.jpg": "b4099e65005e9a2bac5a04fcf273424fbb0309a96b96693d1d2e2eaa8ac7dac7",
+    "mvp-assets/responsive/4e6b4d60644ce95d895b83d35c5c9a97f7cdeeff194c81d3a2d2d2198cc80b4c-320-271c451050e9ae6d30550a425efd1058b922ed759c37354fdd180e4a1ce5ef6e.jpg": "271c451050e9ae6d30550a425efd1058b922ed759c37354fdd180e4a1ce5ef6e",
     "mvp-assets/responsive/4ed27d3c8836110bee8eba088147f92ff3448a2abc99154e65b88e23cf9c8948-160-043a06cd16dbbc8c8b113744742890afb45fe723d7898a0b89060426298893af.jpg": "043a06cd16dbbc8c8b113744742890afb45fe723d7898a0b89060426298893af",
     "mvp-assets/responsive/4ed27d3c8836110bee8eba088147f92ff3448a2abc99154e65b88e23cf9c8948-320-416ade167f8ad07975f1daa4e168de136b4c07bde706686d5fb353f2c7f41250.jpg": "416ade167f8ad07975f1daa4e168de136b4c07bde706686d5fb353f2c7f41250",
     "mvp-assets/responsive/4ef80495292f04f46c3fe86b652ce54654677a3ef97a39985b4fe4842a692f6c-160-80178ebf39e1040577bce3e9abb9ecb1e84324898e104d97385ec83b5cf617b1.jpg": "80178ebf39e1040577bce3e9abb9ecb1e84324898e104d97385ec83b5cf617b1",
@@ -2543,6 +2164,8 @@
     "mvp-assets/responsive/53ef796c87ee7f67817b9f284f7879a83bc02c617deab63bb601724d747232fd-320-468288fe00e6f0c179481a0969082b55b432704f8b7f71f2c2bc43a45f6a736e.jpg": "468288fe00e6f0c179481a0969082b55b432704f8b7f71f2c2bc43a45f6a736e",
     "mvp-assets/responsive/54100b0566491b4efa76c23c6b3f6f28cc36c23a891c2dd26637abd5eb437884-160-521c72f052327443ea3086bd670d3df3426506de09ad78db231b93e78ced51da.jpg": "521c72f052327443ea3086bd670d3df3426506de09ad78db231b93e78ced51da",
     "mvp-assets/responsive/54100b0566491b4efa76c23c6b3f6f28cc36c23a891c2dd26637abd5eb437884-320-fc3067b913590bfb67424b7c84a46773535bff273b2f10b7f60da6f0709e9379.jpg": "fc3067b913590bfb67424b7c84a46773535bff273b2f10b7f60da6f0709e9379",
+    "mvp-assets/responsive/541401a6937b6b344cca77a1d50cb727844ccd629d34ee3b2db897108499f433-160-0628e6fe3c6bbdb478a87c10cec6cae0c027d498ccc648585d5c5e4a58a7c6cf.jpg": "0628e6fe3c6bbdb478a87c10cec6cae0c027d498ccc648585d5c5e4a58a7c6cf",
+    "mvp-assets/responsive/541401a6937b6b344cca77a1d50cb727844ccd629d34ee3b2db897108499f433-320-6ec53ac2b0a08055b9671aae70bb808bf0e8b480795244a50926a86d15954e92.jpg": "6ec53ac2b0a08055b9671aae70bb808bf0e8b480795244a50926a86d15954e92",
     "mvp-assets/responsive/54e0f1b2038996c81dc5f3f69322d6bdcf3fd7d55ef8d8b0651acc740f12268b-160-979433c744e70e0f25b705b1a8ac4cfe86e04f0dfafdaf71a67c2527dd76cbd2.jpg": "979433c744e70e0f25b705b1a8ac4cfe86e04f0dfafdaf71a67c2527dd76cbd2",
     "mvp-assets/responsive/54e0f1b2038996c81dc5f3f69322d6bdcf3fd7d55ef8d8b0651acc740f12268b-320-88a56c6f07611c3f52a6b783c6093578508261999ae583c909c7df53d7fd6531.jpg": "88a56c6f07611c3f52a6b783c6093578508261999ae583c909c7df53d7fd6531",
     "mvp-assets/responsive/54fe48401ee021587aefa56b8a31bbb9d32e21e18de1b77d2714e678712c2db6-160-42168f33c36e08c573b94eda87acd11dccb1562360d816d7d94673fbbdc6ad50.jpg": "42168f33c36e08c573b94eda87acd11dccb1562360d816d7d94673fbbdc6ad50",
@@ -2557,12 +2180,16 @@
     "mvp-assets/responsive/56f860a0669bb2c008212459b5007e86c40ff714215c6cc36d681cb2a981f520-320-0c3070d22d35fd846cd203b0196fb3806aff2a3ecd82a82c7b533d38f7f14f4d.jpg": "0c3070d22d35fd846cd203b0196fb3806aff2a3ecd82a82c7b533d38f7f14f4d",
     "mvp-assets/responsive/57086ee0f4a5dd75ef514ab07061c5c9ba29f915857b51208edd52f84dd8349f-160-d5ab087a0d41b33bcf6c0ec519b454847b07a25e76d133aea277b547dd4f40cb.jpg": "d5ab087a0d41b33bcf6c0ec519b454847b07a25e76d133aea277b547dd4f40cb",
     "mvp-assets/responsive/57086ee0f4a5dd75ef514ab07061c5c9ba29f915857b51208edd52f84dd8349f-320-a23df6c794827e38725debec9faec91baa581b91d79d67df22610d34d35a55b9.jpg": "a23df6c794827e38725debec9faec91baa581b91d79d67df22610d34d35a55b9",
+    "mvp-assets/responsive/583f63a55634e73b77e2b815c9d9b947bd5355e46e6c72507db71f9ff4ce391c-160-31ac2d643d03bd2c702ac138813f4d85aaa1c494e822f686b6d071248fd13d77.jpg": "31ac2d643d03bd2c702ac138813f4d85aaa1c494e822f686b6d071248fd13d77",
+    "mvp-assets/responsive/583f63a55634e73b77e2b815c9d9b947bd5355e46e6c72507db71f9ff4ce391c-320-574c6047f4b0d35987ace0ededf9c11e7c7394979b8c31731bfd3866371d74ad.jpg": "574c6047f4b0d35987ace0ededf9c11e7c7394979b8c31731bfd3866371d74ad",
     "mvp-assets/responsive/58ae055b8ef09bd19d91e2b3384fbbd853cbe5dbba68b9e60dffa975116e2086-160-053703cb280d12d21ffa1995ea40d572d0fb9ac6f0f89d363e62e3e884d044ba.jpg": "053703cb280d12d21ffa1995ea40d572d0fb9ac6f0f89d363e62e3e884d044ba",
     "mvp-assets/responsive/58ae055b8ef09bd19d91e2b3384fbbd853cbe5dbba68b9e60dffa975116e2086-320-83745de098407f51053e4fc62d6f9239b87de9cfdc9a377e5a26a6273fea399a.jpg": "83745de098407f51053e4fc62d6f9239b87de9cfdc9a377e5a26a6273fea399a",
     "mvp-assets/responsive/5979ceb9c9f36f84579d2d6b384cda1853e798bec2aa0991049208a7a6e1350c-160-223abc2b05f94393fdf4bdf2eb3e3356c44af8b024dbac6203c4b6694b93315b.jpg": "223abc2b05f94393fdf4bdf2eb3e3356c44af8b024dbac6203c4b6694b93315b",
     "mvp-assets/responsive/5979ceb9c9f36f84579d2d6b384cda1853e798bec2aa0991049208a7a6e1350c-320-963245c33220dfb0452ebc2029bfac75ae1aacf4df2983c885c4b7e7895c0d94.jpg": "963245c33220dfb0452ebc2029bfac75ae1aacf4df2983c885c4b7e7895c0d94",
     "mvp-assets/responsive/5b4966eec02cdc136353fba349a69c9133aa6bb7ec9a5c8f5ea1a991362dc987-160-d8d6ca3cf95a022ad8fbe6ed4e56334777a5966182a5afcfafae2081bba26c6f.jpg": "d8d6ca3cf95a022ad8fbe6ed4e56334777a5966182a5afcfafae2081bba26c6f",
     "mvp-assets/responsive/5b4966eec02cdc136353fba349a69c9133aa6bb7ec9a5c8f5ea1a991362dc987-320-e493167077fcb31b4d9b88bd84660369a269cd7358b9d60b41b6bd4ad978a418.jpg": "e493167077fcb31b4d9b88bd84660369a269cd7358b9d60b41b6bd4ad978a418",
+    "mvp-assets/responsive/5b62af5b55e6cda7f61396a557774903f40555570d9943bb8c4c22679acbc349-160-48d0e15640cb15550b5a0d7fc92deae2022ccf01d61748f86d3029b667281828.jpg": "48d0e15640cb15550b5a0d7fc92deae2022ccf01d61748f86d3029b667281828",
+    "mvp-assets/responsive/5b62af5b55e6cda7f61396a557774903f40555570d9943bb8c4c22679acbc349-320-1b9036ac70d61619703e0e902d6399d4239c66e448b93e27ee8715d8047e27e4.jpg": "1b9036ac70d61619703e0e902d6399d4239c66e448b93e27ee8715d8047e27e4",
     "mvp-assets/responsive/5bb7a346ea4ea035ab59066eef46e6abc501dc71456d31f64d3c30684e5b5115-160-33296f49a5dd736ddbce7a02dbf6eebcf169f151be816aa37bd78953d5f741f1.jpg": "33296f49a5dd736ddbce7a02dbf6eebcf169f151be816aa37bd78953d5f741f1",
     "mvp-assets/responsive/5bb7a346ea4ea035ab59066eef46e6abc501dc71456d31f64d3c30684e5b5115-320-c62bb7faeeec14fc0c32caa1e679578365e9dc943e738f1a9a5607a6a9ffaa07.jpg": "c62bb7faeeec14fc0c32caa1e679578365e9dc943e738f1a9a5607a6a9ffaa07",
     "mvp-assets/responsive/5c36b352b8dac6f200416a345dd3e215f875f7979ef9079d401caf26169302cb-160-a41098abcd555955434b221bc96a470615f835b9cd4a1cd1ea62a185b85d34d5.jpg": "a41098abcd555955434b221bc96a470615f835b9cd4a1cd1ea62a185b85d34d5",
@@ -2603,6 +2230,8 @@
     "mvp-assets/responsive/62e0ebf8022f33ebdec87b72f306d050a29769b4cc8ae688f0ef445b7ec650e2-320-8bcce88e706f65e9a4efab50d79e16abecfeb1c285f9a81178625f328abf714a.jpg": "8bcce88e706f65e9a4efab50d79e16abecfeb1c285f9a81178625f328abf714a",
     "mvp-assets/responsive/63b2b44d4a614b1f4b3b142f8ced0276b2913faf7824cd347d854cca8c725dc8-160-e6e92c9837689a778b4efb3bc3247c71e5fd3178e5c30c6d72cf45db9c9a98f0.jpg": "e6e92c9837689a778b4efb3bc3247c71e5fd3178e5c30c6d72cf45db9c9a98f0",
     "mvp-assets/responsive/63b2b44d4a614b1f4b3b142f8ced0276b2913faf7824cd347d854cca8c725dc8-320-367e78ac1684463aeac30ef4a3a639f8fedf213027533e624bfb82ace4de755c.jpg": "367e78ac1684463aeac30ef4a3a639f8fedf213027533e624bfb82ace4de755c",
+    "mvp-assets/responsive/6431eff7d1a3397e26295061ad43211bebc68b06f878b8e528d017a147e98772-160-0c2b99b44d61401cb5d2e5daeebfe95632cf8c1fddeda136c9618e63f743ac7e.jpg": "0c2b99b44d61401cb5d2e5daeebfe95632cf8c1fddeda136c9618e63f743ac7e",
+    "mvp-assets/responsive/6431eff7d1a3397e26295061ad43211bebc68b06f878b8e528d017a147e98772-320-60843ab08dc54e49c0d3fb99965fb4374a27ae6998270034c826043fb6b0274b.jpg": "60843ab08dc54e49c0d3fb99965fb4374a27ae6998270034c826043fb6b0274b",
     "mvp-assets/responsive/643fa3ff23d1e63a8f1e6bf84f0fb77b5ea0615b28302731c5ec178bdca00569-160-3cb1b39a598d5686cffce7e75f4815ed852cad721ce67abbc2be436603f5f491.jpg": "3cb1b39a598d5686cffce7e75f4815ed852cad721ce67abbc2be436603f5f491",
     "mvp-assets/responsive/643fa3ff23d1e63a8f1e6bf84f0fb77b5ea0615b28302731c5ec178bdca00569-320-e0d3989a0468cafb193de5c7741800cbd3d95c6e835b53e467544c8c3cbe4497.jpg": "e0d3989a0468cafb193de5c7741800cbd3d95c6e835b53e467544c8c3cbe4497",
     "mvp-assets/responsive/64a16bdae7a1d67371b801735458eba8fda043c497eb72a670fce4d09f96de73-160-b038acdd08b133519ced3a9cf9254726956e1e3bb8044b5f418586c54db4b255.jpg": "b038acdd08b133519ced3a9cf9254726956e1e3bb8044b5f418586c54db4b255",
@@ -2623,8 +2252,11 @@
     "mvp-assets/responsive/6795ab33969c68a37dbe9516817c3dbbe6eb0d77598da92efc71f96d99d58a35-320-c6939bef2e20e312ec63fe27dd3e94e4a52d2c8e5ec885eb3889a7c58566492c.jpg": "c6939bef2e20e312ec63fe27dd3e94e4a52d2c8e5ec885eb3889a7c58566492c",
     "mvp-assets/responsive/679ce17a2fca5c82b0aef7e1183dabab0c4c76d4206671ea7a582c409603340e-160-573664aa0ee4161e61f6f1376afbbbd74b25d6feee03130104d9868f0fd4206d.jpg": "573664aa0ee4161e61f6f1376afbbbd74b25d6feee03130104d9868f0fd4206d",
     "mvp-assets/responsive/679ce17a2fca5c82b0aef7e1183dabab0c4c76d4206671ea7a582c409603340e-320-507f74bbdf7b460bade2f1d8fe73fefdfed41bbc6dc98082dff20ed2b4cac976.jpg": "507f74bbdf7b460bade2f1d8fe73fefdfed41bbc6dc98082dff20ed2b4cac976",
+    "mvp-assets/responsive/67b50a62067e1d8ee8d1709e0e6e99c2b951113f4c3eb5546a2bd0daceaf951f-1280-b88acec2473607ee12d90c4d6a24a17f67486d7266123967e1a0fa25e9bf3ea7.jpg": "b88acec2473607ee12d90c4d6a24a17f67486d7266123967e1a0fa25e9bf3ea7",
     "mvp-assets/responsive/67b50a62067e1d8ee8d1709e0e6e99c2b951113f4c3eb5546a2bd0daceaf951f-160-f38b45761c414c78da8518f21c4122542d70ea9f6d38fdcc0f467d64365719f2.jpg": "f38b45761c414c78da8518f21c4122542d70ea9f6d38fdcc0f467d64365719f2",
     "mvp-assets/responsive/67b50a62067e1d8ee8d1709e0e6e99c2b951113f4c3eb5546a2bd0daceaf951f-320-db11ac67fda0d96c5bd9fa11d2651a56e0769eef645d4b05debb7dd75374267b.jpg": "db11ac67fda0d96c5bd9fa11d2651a56e0769eef645d4b05debb7dd75374267b",
+    "mvp-assets/responsive/67b50a62067e1d8ee8d1709e0e6e99c2b951113f4c3eb5546a2bd0daceaf951f-640-62f1c14b787701a03f29c34fcb4e88154a1ae7823701f7c7497626a054ce4e17.jpg": "62f1c14b787701a03f29c34fcb4e88154a1ae7823701f7c7497626a054ce4e17",
+    "mvp-assets/responsive/67b50a62067e1d8ee8d1709e0e6e99c2b951113f4c3eb5546a2bd0daceaf951f-800-3863b258987ff02318d9e316d7b1df5eadaf0eefd5662747fb4d82f6ed1401d4.jpg": "3863b258987ff02318d9e316d7b1df5eadaf0eefd5662747fb4d82f6ed1401d4",
     "mvp-assets/responsive/67db437277715c9993884d9d06fe6b5cede4e154430cae0f20a8908afcbf12f5-160-6a7f8818bed19e3c9ce219ef3f6ce7d4a2bbee399a445415e6a120753962360b.jpg": "6a7f8818bed19e3c9ce219ef3f6ce7d4a2bbee399a445415e6a120753962360b",
     "mvp-assets/responsive/67db437277715c9993884d9d06fe6b5cede4e154430cae0f20a8908afcbf12f5-320-667f0c482461079e9f6d3ca41a7dde9e87fb30c1e38b4fc515b22addee94f4f8.jpg": "667f0c482461079e9f6d3ca41a7dde9e87fb30c1e38b4fc515b22addee94f4f8",
     "mvp-assets/responsive/680481bb4c316241d5545f713dcdcd1ba8a74cda0d24d6a695aebcdace23b0d1-160-6261e71e36ca2340bffeceb5f955e1229dd9beb772e207aa63b827f6c326880a.jpg": "6261e71e36ca2340bffeceb5f955e1229dd9beb772e207aa63b827f6c326880a",
@@ -2633,6 +2265,8 @@
     "mvp-assets/responsive/68d5349c095c2ba9abc413b29d62d2a40556d2e498d81e08b84b903b94ed0eac-320-bda5d861769b4bed8d27bca7cdfc887550ffc06158f69ef6ad72c72b5351d509.jpg": "bda5d861769b4bed8d27bca7cdfc887550ffc06158f69ef6ad72c72b5351d509",
     "mvp-assets/responsive/68d5349c095c2ba9abc413b29d62d2a40556d2e498d81e08b84b903b94ed0eac-640-57697a7a6ffe5133dc2a17f1d03477e70b1c3db04d264967a54835de11e2a3cc.jpg": "57697a7a6ffe5133dc2a17f1d03477e70b1c3db04d264967a54835de11e2a3cc",
     "mvp-assets/responsive/68d5349c095c2ba9abc413b29d62d2a40556d2e498d81e08b84b903b94ed0eac-800-26ebb67d9475526d451a0d42cf75ee27f081c958b1ee5b43360604516f9f6c80.jpg": "26ebb67d9475526d451a0d42cf75ee27f081c958b1ee5b43360604516f9f6c80",
+    "mvp-assets/responsive/6956013793f1feed2cd4a01f7ab920e2d8df9f44b96e9bd4cb52accc507d2a49-160-0266db88f5321b084872e5e79d59af937a6a1a45d7e8377b671b64698f097d6f.jpg": "0266db88f5321b084872e5e79d59af937a6a1a45d7e8377b671b64698f097d6f",
+    "mvp-assets/responsive/6956013793f1feed2cd4a01f7ab920e2d8df9f44b96e9bd4cb52accc507d2a49-320-ca43a53d37eaf2098369473559b36210fff04c5bfda279a91f5b83ca2427e376.jpg": "ca43a53d37eaf2098369473559b36210fff04c5bfda279a91f5b83ca2427e376",
     "mvp-assets/responsive/6981484ecaef5366b3604086862c621a4fd2823222fdff844ee2ec48124cd53f-160-f83535bb910a2495c460f61c99d3213ba3c31e9d303e54d527e652499a38726b.jpg": "f83535bb910a2495c460f61c99d3213ba3c31e9d303e54d527e652499a38726b",
     "mvp-assets/responsive/6981484ecaef5366b3604086862c621a4fd2823222fdff844ee2ec48124cd53f-320-9aa6e0f035cf2095c699a7f3acf175941ea016486e03fac3dcb441a95b88f1f1.jpg": "9aa6e0f035cf2095c699a7f3acf175941ea016486e03fac3dcb441a95b88f1f1",
     "mvp-assets/responsive/69bdae87800935ffc0aa605c6123075003851eb5ed08993a1f7a041e188fcd81-160-abaae9093beccfa465936a7e99e4b1589bf673e866c503055b907c42f750482e.jpg": "abaae9093beccfa465936a7e99e4b1589bf673e866c503055b907c42f750482e",
@@ -2643,6 +2277,8 @@
     "mvp-assets/responsive/6af82952f77d59aa3a98e91f9915a8f65b896437a62582a9517f73b113552167-320-c892dd15d3f955f126b5c7c2c6f7d8ccaf482ba945b02562c2373b4193c40fd4.jpg": "c892dd15d3f955f126b5c7c2c6f7d8ccaf482ba945b02562c2373b4193c40fd4",
     "mvp-assets/responsive/6b67feb084b0cf11a3ffda9e8c8c23ee787a9d25d7cab16240aa4a1667af433d-160-8d6b6f58f3ae9044ca1053fd4e5c76c164577988656fc283fa8c27eb79adecb7.jpg": "8d6b6f58f3ae9044ca1053fd4e5c76c164577988656fc283fa8c27eb79adecb7",
     "mvp-assets/responsive/6b67feb084b0cf11a3ffda9e8c8c23ee787a9d25d7cab16240aa4a1667af433d-320-d05a2711d6761b3ae1bfee1c63afb8311b7ba4a2def6be72e538ce77c21bde7a.jpg": "d05a2711d6761b3ae1bfee1c63afb8311b7ba4a2def6be72e538ce77c21bde7a",
+    "mvp-assets/responsive/6b925ded44abeee2aeefb18538a7b1a4ea7142a6bdb2c3a6c2cabc7ff00e6198-160-7c4225a72dd5147093d5baa10f5ab06e98e2e1ffba33b7e509838feb75b7640d.jpg": "7c4225a72dd5147093d5baa10f5ab06e98e2e1ffba33b7e509838feb75b7640d",
+    "mvp-assets/responsive/6b925ded44abeee2aeefb18538a7b1a4ea7142a6bdb2c3a6c2cabc7ff00e6198-320-257d7f4e828c94af0d819673edb0fbb41fdc0541a57b468a8efca6e6fa9c23ab.jpg": "257d7f4e828c94af0d819673edb0fbb41fdc0541a57b468a8efca6e6fa9c23ab",
     "mvp-assets/responsive/6bbdc944696ec3a762b317d5ae9ceb22caa89b58c2ef95a44521dcef935fce84-160-0e42413928d1bb6a188d95595d5f0a45ffab047450673f753b5603dc4de072c4.jpg": "0e42413928d1bb6a188d95595d5f0a45ffab047450673f753b5603dc4de072c4",
     "mvp-assets/responsive/6bbdc944696ec3a762b317d5ae9ceb22caa89b58c2ef95a44521dcef935fce84-320-befa3f712c35176c32114172f98786a3f1e7434d6f310879ab399f3dba3b98c5.jpg": "befa3f712c35176c32114172f98786a3f1e7434d6f310879ab399f3dba3b98c5",
     "mvp-assets/responsive/6be1bdf02ea8375c423caa87b22aa73a96d9ad246fd0e1b9ceb0147d141452f6-160-3fbf3b934ccaa1d71deea73fa56cdca0518a12ea5af36856cf86234dbdcf4927.jpg": "3fbf3b934ccaa1d71deea73fa56cdca0518a12ea5af36856cf86234dbdcf4927",
@@ -2671,6 +2307,8 @@
     "mvp-assets/responsive/6e7ad173433ba2493f086055b337c0ea728132fda26deefcd5ac776a8d60926e-320-dc72b5b2e2269e4a6776d8a8f03220ba72b3631ddd6956983b0b5d068d0b040a.jpg": "dc72b5b2e2269e4a6776d8a8f03220ba72b3631ddd6956983b0b5d068d0b040a",
     "mvp-assets/responsive/6e8752ebb6ad5a9d4df9edb3750c6f68bf60e0f01c2127e3a96333209cad3160-160-5bba25f7d5d557f346e07b05291b09ebfabe2f536e88a63fe542acca22cfa6c0.jpg": "5bba25f7d5d557f346e07b05291b09ebfabe2f536e88a63fe542acca22cfa6c0",
     "mvp-assets/responsive/6e8752ebb6ad5a9d4df9edb3750c6f68bf60e0f01c2127e3a96333209cad3160-320-f4858a2346f29ce51fbffa80cc17a57d677749ef600f0702ce1d08672d32b4f5.jpg": "f4858a2346f29ce51fbffa80cc17a57d677749ef600f0702ce1d08672d32b4f5",
+    "mvp-assets/responsive/6e8ace69821241432aba50e7a9fc9b91ab62bb9ac13e101ddd78169b1f082fce-160-8d791011ab074404d12af5b7c3c2c9343ba331a3eb1d40198cb3b06f7e14c3c2.jpg": "8d791011ab074404d12af5b7c3c2c9343ba331a3eb1d40198cb3b06f7e14c3c2",
+    "mvp-assets/responsive/6e8ace69821241432aba50e7a9fc9b91ab62bb9ac13e101ddd78169b1f082fce-320-5b38dd19b9562e0f13528880c151214221eaceda4cbd59bddac9565036b5b386.jpg": "5b38dd19b9562e0f13528880c151214221eaceda4cbd59bddac9565036b5b386",
     "mvp-assets/responsive/6f5a7315df8d32d1092604a4cb9e80d7dd495f80aef590b3f44099c2793f035b-160-4754334d9e9a61b6a9d3c30ae6a9404e865685afd47a24729852c78ec7ce1623.jpg": "4754334d9e9a61b6a9d3c30ae6a9404e865685afd47a24729852c78ec7ce1623",
     "mvp-assets/responsive/6f5a7315df8d32d1092604a4cb9e80d7dd495f80aef590b3f44099c2793f035b-320-04efadecaae1b49001814ead7d4456ed58ea309ac5e105f2585ebc2f4668bdfe.jpg": "04efadecaae1b49001814ead7d4456ed58ea309ac5e105f2585ebc2f4668bdfe",
     "mvp-assets/responsive/6f76efb0cbe1a6f1e0e5a6691e09b6d5a970903d543ce37dd2967f1862e4a06c-160-e5b77205e211d7fff96a5e77c1b179538772f5ccf19d445ce426fb0d231e7f07.jpg": "e5b77205e211d7fff96a5e77c1b179538772f5ccf19d445ce426fb0d231e7f07",
@@ -2691,12 +2329,16 @@
     "mvp-assets/responsive/7118d8e1e9489b1fd462aff824557cea7b4de573238f499f6efef6482d351354-320-e23d8d4f0bfdc01eb14513be322f25653b13dc5f39c46f2c0343092b397eba77.jpg": "e23d8d4f0bfdc01eb14513be322f25653b13dc5f39c46f2c0343092b397eba77",
     "mvp-assets/responsive/71462d952141477474f8a9117e571fac4834da95641962d9648cb2c7954a4da4-160-8dd96464237a6cf0f7490058af2902691b229a6df79d4fc32c8dd6cb0243b6ea.jpg": "8dd96464237a6cf0f7490058af2902691b229a6df79d4fc32c8dd6cb0243b6ea",
     "mvp-assets/responsive/71462d952141477474f8a9117e571fac4834da95641962d9648cb2c7954a4da4-320-00062d40ebe00d1f0dac4541bfca8b45b76347c8eda81c05fd45366229df6d8a.jpg": "00062d40ebe00d1f0dac4541bfca8b45b76347c8eda81c05fd45366229df6d8a",
+    "mvp-assets/responsive/71813d386ca7cd3241f7fc689213344332abb98b57098dfae5810100859d2e24-160-f9a4c33cd53b0da1319a5337dea98721d2a3e6c2b89ca41a1ab8ecb34c376213.jpg": "f9a4c33cd53b0da1319a5337dea98721d2a3e6c2b89ca41a1ab8ecb34c376213",
+    "mvp-assets/responsive/71813d386ca7cd3241f7fc689213344332abb98b57098dfae5810100859d2e24-320-db8b64846bc14e192586d364a7b8b84e5c67452b28ec49cb2212df8e472f92f0.jpg": "db8b64846bc14e192586d364a7b8b84e5c67452b28ec49cb2212df8e472f92f0",
     "mvp-assets/responsive/71c5b208eb74538de09bfd3465c264d4041b276f7159bd1c76b9e69cbdca09ef-160-2cdf058d13a14ec0b119e324126dc243554c1a65dbe29e559000707aae9d9331.jpg": "2cdf058d13a14ec0b119e324126dc243554c1a65dbe29e559000707aae9d9331",
     "mvp-assets/responsive/71c5b208eb74538de09bfd3465c264d4041b276f7159bd1c76b9e69cbdca09ef-320-870ab2baaae75fc222a3ecc82f05a9214ceadc087ca0aac61038948cb3ae65b7.jpg": "870ab2baaae75fc222a3ecc82f05a9214ceadc087ca0aac61038948cb3ae65b7",
     "mvp-assets/responsive/71d4947534d4c89224adb9e05baeb9dc47046be86a51d5481326b436a60a36a2-160-4426bc670552fa22bdca1a8d8e9bc9ba1542a431d7a7fd376479b17a97c81437.jpg": "4426bc670552fa22bdca1a8d8e9bc9ba1542a431d7a7fd376479b17a97c81437",
     "mvp-assets/responsive/71d4947534d4c89224adb9e05baeb9dc47046be86a51d5481326b436a60a36a2-320-698cc6adf9a2f5e7e36570f1dbef32c68405d8b512eedee7a781799951d90a6c.jpg": "698cc6adf9a2f5e7e36570f1dbef32c68405d8b512eedee7a781799951d90a6c",
     "mvp-assets/responsive/71df25c773a0401faeab6843f7cfd6148bf813a95e093cb39ee669a9caa50542-160-101315361c6375af57269127e8320c079b47fd01dc5241cfb45fde2234655d68.jpg": "101315361c6375af57269127e8320c079b47fd01dc5241cfb45fde2234655d68",
     "mvp-assets/responsive/71df25c773a0401faeab6843f7cfd6148bf813a95e093cb39ee669a9caa50542-320-7786833d5dfd94480e41843dfd04c87abb9d0242d9ee4fd017ab061a15114ac2.jpg": "7786833d5dfd94480e41843dfd04c87abb9d0242d9ee4fd017ab061a15114ac2",
+    "mvp-assets/responsive/721e3fb45d4a72fcc62d1a18655052e901b1b609b902b216c879377fdd554237-160-2be64a74a8331fe1e3a64d3c7c2553f19461547917003a00e79da5da726a15bc.jpg": "2be64a74a8331fe1e3a64d3c7c2553f19461547917003a00e79da5da726a15bc",
+    "mvp-assets/responsive/721e3fb45d4a72fcc62d1a18655052e901b1b609b902b216c879377fdd554237-320-a9833ffcbe1cfcd8562b48ce03d9312fe48e5e0e6c36918c62b056fafec5d028.jpg": "a9833ffcbe1cfcd8562b48ce03d9312fe48e5e0e6c36918c62b056fafec5d028",
     "mvp-assets/responsive/7233224df7adcdcc782cf36f04febd1204d0d150960d2d60ec4728a336d47883-160-244e311ca899a49db84d3573aa7a89b48fe7c73b9f1421ab5c89d24aa3ce9e80.jpg": "244e311ca899a49db84d3573aa7a89b48fe7c73b9f1421ab5c89d24aa3ce9e80",
     "mvp-assets/responsive/7233224df7adcdcc782cf36f04febd1204d0d150960d2d60ec4728a336d47883-320-5ebba8ee3451c5a0e8b5e65283c9e140aaad88f6af9e1c953de2b67b54b3b0d1.jpg": "5ebba8ee3451c5a0e8b5e65283c9e140aaad88f6af9e1c953de2b67b54b3b0d1",
     "mvp-assets/responsive/72656c4a695e43109b51306446cca52fc4ccaf599ca41ac7cd01c7a73de0142b-160-687af94c10b3ac78185b9281859f920d649a9274c905f45328b919137ab96555.jpg": "687af94c10b3ac78185b9281859f920d649a9274c905f45328b919137ab96555",
@@ -2723,6 +2365,8 @@
     "mvp-assets/responsive/76fbefa096de2a486f019a0146fa7d2817acc8b501d741080557f4b3bc6bf6ff-320-3a637ee977ba4183c1bbcc127d8d4405c55185d6627961c6ae8653dca0617abc.jpg": "3a637ee977ba4183c1bbcc127d8d4405c55185d6627961c6ae8653dca0617abc",
     "mvp-assets/responsive/77bf5638d94821d17a771f9f2218fb041658351c65d4f7a1208a1e377416c627-160-bf9b74ea48fc99d1c581371f4381214bdd03e7c21d011b6348b634a687f245cd.jpg": "bf9b74ea48fc99d1c581371f4381214bdd03e7c21d011b6348b634a687f245cd",
     "mvp-assets/responsive/77bf5638d94821d17a771f9f2218fb041658351c65d4f7a1208a1e377416c627-320-7f1bc5144ca5f3a9a6e20358c8ed8784928b9f1f395a58af7a54b47c13396afb.jpg": "7f1bc5144ca5f3a9a6e20358c8ed8784928b9f1f395a58af7a54b47c13396afb",
+    "mvp-assets/responsive/77c8204683ce5935ce8db2c2cc3198009c42a8209b0ced72e29d92a3092e70a6-160-fb5713c6e36ea7866ea8e0d709334f2486eead84c582bebb7e32bf2705bb507e.jpg": "fb5713c6e36ea7866ea8e0d709334f2486eead84c582bebb7e32bf2705bb507e",
+    "mvp-assets/responsive/77c8204683ce5935ce8db2c2cc3198009c42a8209b0ced72e29d92a3092e70a6-320-d9482d8fc77cec8a6670be549ea4324ca3c16c9949b66ffde8539b3e200a4790.jpg": "d9482d8fc77cec8a6670be549ea4324ca3c16c9949b66ffde8539b3e200a4790",
     "mvp-assets/responsive/77dc1a22bf3c9fa759031218d6b5122c24cda12bd9cc10431b0f94ebd32ecd30-160-ad8d4851ad0c3012364f05eacb2c945b9ecd80a34cb37264c203508b35858dae.jpg": "ad8d4851ad0c3012364f05eacb2c945b9ecd80a34cb37264c203508b35858dae",
     "mvp-assets/responsive/77dc1a22bf3c9fa759031218d6b5122c24cda12bd9cc10431b0f94ebd32ecd30-320-d801deb5211be225490055cc7fc4b3789f32279ccb3d58da84ae157c719a8acd.jpg": "d801deb5211be225490055cc7fc4b3789f32279ccb3d58da84ae157c719a8acd",
     "mvp-assets/responsive/77ee6490d96f2fc790548a8b53f07d6442d7713f03c1170cac6f2fc29ae5ef33-160-7397d4013bc49de6a088c21206c5cd6b67efb62fba1d4b3d4230f9249b891a17.jpg": "7397d4013bc49de6a088c21206c5cd6b67efb62fba1d4b3d4230f9249b891a17",
@@ -2767,6 +2411,8 @@
     "mvp-assets/responsive/7bdd023d766088a17e2cb671a78788d183100338db33d38825caf5aa85785f39-320-b28888c0c6c02a3f693f90f63700f75e658aac265508fc13ea070b93082bb75e.jpg": "b28888c0c6c02a3f693f90f63700f75e658aac265508fc13ea070b93082bb75e",
     "mvp-assets/responsive/7c5501bbbe10e87ef2260c2fd56c4bcbd25212355c8250ca06588989ff64e0bb-160-63efd26d2e9db1ef13f4f6ba6da4cfb766779b080dbb26d0ba4f89cd8c480ad5.jpg": "63efd26d2e9db1ef13f4f6ba6da4cfb766779b080dbb26d0ba4f89cd8c480ad5",
     "mvp-assets/responsive/7c5501bbbe10e87ef2260c2fd56c4bcbd25212355c8250ca06588989ff64e0bb-320-3c387297f47afe4f402b16cb5179112a8458f9ad676e2d8a7c5a2ac8223bfe2f.jpg": "3c387297f47afe4f402b16cb5179112a8458f9ad676e2d8a7c5a2ac8223bfe2f",
+    "mvp-assets/responsive/7c8230cb535286c70d9fc8cf4fda9383a6eeaac3b241f3ab9c5694815e52327f-160-c95fa8b433f5001a8db8a3c9bb318698f5e2caab284627b8912d8afc1ba6d490.jpg": "c95fa8b433f5001a8db8a3c9bb318698f5e2caab284627b8912d8afc1ba6d490",
+    "mvp-assets/responsive/7c8230cb535286c70d9fc8cf4fda9383a6eeaac3b241f3ab9c5694815e52327f-320-2e44d3d6610598c234278d7b19efdd95e1b2389564bec7811a5564c3a845cac4.jpg": "2e44d3d6610598c234278d7b19efdd95e1b2389564bec7811a5564c3a845cac4",
     "mvp-assets/responsive/7c9cd66230a9bfc5dfa946786e267092f9b8c16eae6a2cbdadd9fc611dc7bc9c-160-e230d2d02572a16d3e69e593bb834fd78e30a382cddfc4827d68af91fbfdd2b9.jpg": "e230d2d02572a16d3e69e593bb834fd78e30a382cddfc4827d68af91fbfdd2b9",
     "mvp-assets/responsive/7c9cd66230a9bfc5dfa946786e267092f9b8c16eae6a2cbdadd9fc611dc7bc9c-320-9904a0741dba5b3ae71d05eaea23afe65813641b6e6c319575f6ff9f1e67b4fa.jpg": "9904a0741dba5b3ae71d05eaea23afe65813641b6e6c319575f6ff9f1e67b4fa",
     "mvp-assets/responsive/7ca794b4e02ca54e27e73db425b0aef77a75242001e56e7fbf11fd628e655420-160-b20014c1a0930d0f38a3b36ade535b8edba18a23dd0b1c94bd4938b1addae5ae.jpg": "b20014c1a0930d0f38a3b36ade535b8edba18a23dd0b1c94bd4938b1addae5ae",
@@ -2858,6 +2504,8 @@
     "mvp-assets/responsive/8809fbd36cc239c7070f7c2f292493486f26c6f74d347a70aca5bba6a12dfea9-320-598233adca95d199a04f9e870dcea0112fe9366dc5aecd00cf81c1de555faefc.jpg": "598233adca95d199a04f9e870dcea0112fe9366dc5aecd00cf81c1de555faefc",
     "mvp-assets/responsive/88c71c37b25e896f0dd7cf23e5d8c960b7458aab9d7df6daf471bd61a956db1c-160-dfff193b56696cb90a7a227f64e7fc435046a189ba5517a7cfeee40a5ff7a126.jpg": "dfff193b56696cb90a7a227f64e7fc435046a189ba5517a7cfeee40a5ff7a126",
     "mvp-assets/responsive/88c71c37b25e896f0dd7cf23e5d8c960b7458aab9d7df6daf471bd61a956db1c-320-576931e015c4dce7b4456845c988a5b8aa5ce0089e855590415b95f13cbdea68.jpg": "576931e015c4dce7b4456845c988a5b8aa5ce0089e855590415b95f13cbdea68",
+    "mvp-assets/responsive/88e1134f856080b10920404f5c0e9c8d8f877bcd08a242a6693214af388a4988-160-fb33b5d5e063983193a4340c3eba96324185598f2b4649dad89612bfb2dcab0e.jpg": "fb33b5d5e063983193a4340c3eba96324185598f2b4649dad89612bfb2dcab0e",
+    "mvp-assets/responsive/88e1134f856080b10920404f5c0e9c8d8f877bcd08a242a6693214af388a4988-320-c0af139ac22ae2290a826ca28f43979e991aff14c32536ba21eb0f1ac8cef5e4.jpg": "c0af139ac22ae2290a826ca28f43979e991aff14c32536ba21eb0f1ac8cef5e4",
     "mvp-assets/responsive/88fe2b0f036eabf345fe8abe2d8d681ae05af17fc2883ffb7e68e6f79c0395b4-160-4a17791b5301cd0cb559eaa28a9ea822372fefbbd83689eeced533b637c5199d.jpg": "4a17791b5301cd0cb559eaa28a9ea822372fefbbd83689eeced533b637c5199d",
     "mvp-assets/responsive/88fe2b0f036eabf345fe8abe2d8d681ae05af17fc2883ffb7e68e6f79c0395b4-320-dac6c924f837a2577ce70597a9081f40ca401c11bb553127082fdff50ca424a4.jpg": "dac6c924f837a2577ce70597a9081f40ca401c11bb553127082fdff50ca424a4",
     "mvp-assets/responsive/89211394eecc3e792cae782443f8979c7930faf63fc711b71869f57cd72bb08b-160-a44cfb271b0e4841bfe699de68a67fc05d3254ccffd334b97a79187efa120fde.jpg": "a44cfb271b0e4841bfe699de68a67fc05d3254ccffd334b97a79187efa120fde",
@@ -2918,6 +2566,8 @@
     "mvp-assets/responsive/9492a63f6776059c7a8a7ee12e804d00bf37ac737bd08be5e4d36bf12c6fdd18-320-0456bf92d501f1edf3493487aeda8adbbd391973ec5589f384c8d65e24d2e8cf.jpg": "0456bf92d501f1edf3493487aeda8adbbd391973ec5589f384c8d65e24d2e8cf",
     "mvp-assets/responsive/94b2417c8e23af54b31703faa477b48e846507c1e69eec27c7e8b1c710ef2ca5-160-2a9679ce4df4b25270e29450ea9678e5c8c47d477dde7a7a469f4b8bd1013624.jpg": "2a9679ce4df4b25270e29450ea9678e5c8c47d477dde7a7a469f4b8bd1013624",
     "mvp-assets/responsive/94b2417c8e23af54b31703faa477b48e846507c1e69eec27c7e8b1c710ef2ca5-320-1e94adacd8cd8f6353163fb7c8e49716905cf2974a6193df9e3c69a7cd859214.jpg": "1e94adacd8cd8f6353163fb7c8e49716905cf2974a6193df9e3c69a7cd859214",
+    "mvp-assets/responsive/94d42b63f6586f126377c8efc7ed92a0c3793643d3a0467adbd4f3449d80c2ae-160-ce06e2b3baa7d6ceb20e544d3d4a0d1438d8f8ca2795069f491ecaa5bb5c8671.jpg": "ce06e2b3baa7d6ceb20e544d3d4a0d1438d8f8ca2795069f491ecaa5bb5c8671",
+    "mvp-assets/responsive/94d42b63f6586f126377c8efc7ed92a0c3793643d3a0467adbd4f3449d80c2ae-320-237698125b07f38e32e3deab8f9a18c4225b488710dc6dfd26de70a69b78b593.jpg": "237698125b07f38e32e3deab8f9a18c4225b488710dc6dfd26de70a69b78b593",
     "mvp-assets/responsive/953e9c50a4ba7056edf1635751f47afee82c5c06cd0a17c18079a967cd1265f9-160-9aea5fbd1316cffcaaeb5d61e13ba57cc859b9d5676bec29defb5453b7963082.jpg": "9aea5fbd1316cffcaaeb5d61e13ba57cc859b9d5676bec29defb5453b7963082",
     "mvp-assets/responsive/953e9c50a4ba7056edf1635751f47afee82c5c06cd0a17c18079a967cd1265f9-320-556eb6c76a84d6e829a472314af8ccf64d4726e9dc99a68da150ed76a7f54abf.jpg": "556eb6c76a84d6e829a472314af8ccf64d4726e9dc99a68da150ed76a7f54abf",
     "mvp-assets/responsive/95ace871474e112a2a4e1441fb6c20457aaf8e212bae4ad53d8003620702fc15-160-04985ea0e874079b97e3535523c96ae12fc32fa2fd92d6899647ebca63fc5bd5.jpg": "04985ea0e874079b97e3535523c96ae12fc32fa2fd92d6899647ebca63fc5bd5",
@@ -2930,6 +2580,8 @@
     "mvp-assets/responsive/96cc630a5bfc16d570d0cd013f9e74f4e89b37f09b1742a155408a25531fc086-320-b70a6dbe03702069c282edc5b027b2418a2ad38fc55cbe3dc0dd7b7df338c910.jpg": "b70a6dbe03702069c282edc5b027b2418a2ad38fc55cbe3dc0dd7b7df338c910",
     "mvp-assets/responsive/975452eee9c027abf8f28afc863dbab9d306a239ffb2907cf946668ff00da04f-160-00c4532cc6d406d06ad89dcff17c88db0695c82b78d8122b9b914595c960ee3b.jpg": "00c4532cc6d406d06ad89dcff17c88db0695c82b78d8122b9b914595c960ee3b",
     "mvp-assets/responsive/975452eee9c027abf8f28afc863dbab9d306a239ffb2907cf946668ff00da04f-320-899d1732b07f2134a138622c22d2818b495b4eedfda699455809d5235cd2c6cb.jpg": "899d1732b07f2134a138622c22d2818b495b4eedfda699455809d5235cd2c6cb",
+    "mvp-assets/responsive/975f8f90bcfa6650431830b3ec95617706a05b390b5479f949d9fdce6f20759d-160-192430905d3bb403cacad4c03672cf405ffc7b2519410cacac3febba6b417995.jpg": "192430905d3bb403cacad4c03672cf405ffc7b2519410cacac3febba6b417995",
+    "mvp-assets/responsive/975f8f90bcfa6650431830b3ec95617706a05b390b5479f949d9fdce6f20759d-320-62eb34c356375b4cd1823ab8e4903a65748409b8a85ab106edfd54b0e25ead2d.jpg": "62eb34c356375b4cd1823ab8e4903a65748409b8a85ab106edfd54b0e25ead2d",
     "mvp-assets/responsive/976faf3e30a08a76540ab81ffe0801bda6234532a41cfa2bd06b8c237722817b-160-1ec51873d5f425fb4ff880ce371f6f54f01cc86252ae0ca67dea1843364357ea.jpg": "1ec51873d5f425fb4ff880ce371f6f54f01cc86252ae0ca67dea1843364357ea",
     "mvp-assets/responsive/976faf3e30a08a76540ab81ffe0801bda6234532a41cfa2bd06b8c237722817b-320-619db962409eb9d7ee72136ad1da134e0e31f912c32b4bce312ebec16e17808f.jpg": "619db962409eb9d7ee72136ad1da134e0e31f912c32b4bce312ebec16e17808f",
     "mvp-assets/responsive/97c077995377200796b195ed0a76c543e38e6d7312964c3626182803e7c7d8e8-160-30088ba0b0e2de37058f824f5612c7ad843cbe3175a4f0f658164bd92b420a49.jpg": "30088ba0b0e2de37058f824f5612c7ad843cbe3175a4f0f658164bd92b420a49",
@@ -2984,6 +2636,8 @@
     "mvp-assets/responsive/9e3a3df312255bb6ef114f0916f400fa05b6cab6e0405484dbfd7456bdd398d3-320-578cad7ca775ea08ebc089a23817533e0f50807501a5d65ec803c40b6c966f5e.jpg": "578cad7ca775ea08ebc089a23817533e0f50807501a5d65ec803c40b6c966f5e",
     "mvp-assets/responsive/9e547607ddbfb3f6ddc49d44793e5319f14aa6ed84457471e3dda217b33ce684-160-f14d15a04fcee2a9489c2c48f438cc0ac1379f3d87bdfcb410cf151a9590f59f.jpg": "f14d15a04fcee2a9489c2c48f438cc0ac1379f3d87bdfcb410cf151a9590f59f",
     "mvp-assets/responsive/9e547607ddbfb3f6ddc49d44793e5319f14aa6ed84457471e3dda217b33ce684-320-c08674896fb5c5b0df9350d1abef9966573f32e42efcfea2f0bf6366b461e781.jpg": "c08674896fb5c5b0df9350d1abef9966573f32e42efcfea2f0bf6366b461e781",
+    "mvp-assets/responsive/9ea0d7aff085fd31ad7e6da5f8507c86e1aa78edede7512c17cd0a4717386304-160-c5e2b08f29460ed3df225a82db5e195963b0cc366c1741f375ce9e959e8405e0.jpg": "c5e2b08f29460ed3df225a82db5e195963b0cc366c1741f375ce9e959e8405e0",
+    "mvp-assets/responsive/9ea0d7aff085fd31ad7e6da5f8507c86e1aa78edede7512c17cd0a4717386304-320-e728375796e7e0e50563f1050728b9a3a5749fa95571d088a23cb85cef7489ef.jpg": "e728375796e7e0e50563f1050728b9a3a5749fa95571d088a23cb85cef7489ef",
     "mvp-assets/responsive/9ff4573923ccab44ee56ecba1db128520ac200a8745facff8b7071508149a40a-160-afa1672cdda4b4b9f9f324cc920d84a228402d59fd3b1152e4032e1cc9782eeb.jpg": "afa1672cdda4b4b9f9f324cc920d84a228402d59fd3b1152e4032e1cc9782eeb",
     "mvp-assets/responsive/9ff4573923ccab44ee56ecba1db128520ac200a8745facff8b7071508149a40a-320-301c02430ddc572343bfaeba7f1ae24604fb74a228d91a3ce731d8746887640b.jpg": "301c02430ddc572343bfaeba7f1ae24604fb74a228d91a3ce731d8746887640b",
     "mvp-assets/responsive/a0656a82edd3548d2b058918622afa7df25e1f92144de689495f9feaab4fa972-160-c0cdff1f6d27f5356a2c2ee43df292aaabb6ba42cded021b531a08736bd5f3fe.jpg": "c0cdff1f6d27f5356a2c2ee43df292aaabb6ba42cded021b531a08736bd5f3fe",
@@ -3008,6 +2662,8 @@
     "mvp-assets/responsive/a42c5c1d106d07d86f37eeccc47ec25b98520d39cf1af69621a2b93747e87f35-320-7abbfe3abbd731ab93a8a4895b4d42d7293206aa7fbe0f4443318ecadd80301b.jpg": "7abbfe3abbd731ab93a8a4895b4d42d7293206aa7fbe0f4443318ecadd80301b",
     "mvp-assets/responsive/a48708b803c6c08906acffc209c7fc754febfda40e4e30640d50bfb323b4fc64-160-0d787de386cce00364281badb4f7a992ac4071c764ef92bb0dd9b76509035ecf.jpg": "0d787de386cce00364281badb4f7a992ac4071c764ef92bb0dd9b76509035ecf",
     "mvp-assets/responsive/a48708b803c6c08906acffc209c7fc754febfda40e4e30640d50bfb323b4fc64-320-49eac82c69e8ee8ac4962b35c4b4237c67604d9bc07bc8606fc06c6d136717e9.jpg": "49eac82c69e8ee8ac4962b35c4b4237c67604d9bc07bc8606fc06c6d136717e9",
+    "mvp-assets/responsive/a5e7260f84d41930c77d4a82c8cac91b4c96674fb63f238441f4a80f2ac21b83-160-23372569eb52c175b1b6fe4005ff2b7377c534c1f251995a7b9b065ee0b4f2b5.jpg": "23372569eb52c175b1b6fe4005ff2b7377c534c1f251995a7b9b065ee0b4f2b5",
+    "mvp-assets/responsive/a5e7260f84d41930c77d4a82c8cac91b4c96674fb63f238441f4a80f2ac21b83-320-16cbd3eee17c9714ca0d5398cc440f511ad9dfdb2024be89b4aa57bd7ac9fc03.jpg": "16cbd3eee17c9714ca0d5398cc440f511ad9dfdb2024be89b4aa57bd7ac9fc03",
     "mvp-assets/responsive/a682cad11bbe1fb2df7ad85bcc850aca0de487898c6389c7b0de6e90da5d61c4-160-d563dd905e5d2f32606b552d8b175b8be063d6b92221e3362499ca16068e2930.jpg": "d563dd905e5d2f32606b552d8b175b8be063d6b92221e3362499ca16068e2930",
     "mvp-assets/responsive/a682cad11bbe1fb2df7ad85bcc850aca0de487898c6389c7b0de6e90da5d61c4-320-d8a1ad8868d99de724ee49239924e6647b428c38486a53e562d700c60d245f04.jpg": "d8a1ad8868d99de724ee49239924e6647b428c38486a53e562d700c60d245f04",
     "mvp-assets/responsive/a6c5f48059f10a1b2ec52c1f1ba9c3f54da19dff9ca74c5375ec91100771aee3-160-9f4bd289cf5d8ea80b3682d14d05d471c2b8766c57524bbc74f721d0ae21bf0a.jpg": "9f4bd289cf5d8ea80b3682d14d05d471c2b8766c57524bbc74f721d0ae21bf0a",
@@ -3030,6 +2686,8 @@
     "mvp-assets/responsive/a9e243f4b413d21e3677bf6d88ad84ed5750f086402daff0805e3c2a35db2c9c-320-f2b8800a03e978fa409aec7bef8193e137ff39e4202948346ce28c8380a7866f.jpg": "f2b8800a03e978fa409aec7bef8193e137ff39e4202948346ce28c8380a7866f",
     "mvp-assets/responsive/a9f285a73f78f05091ffab37ab4335e1a42f727d0cf3dc0fb03c52751d41e5b6-160-2b73fb904745652127df5ba45fe6601f5291ad22c9aea5e3a83223ae2899041c.jpg": "2b73fb904745652127df5ba45fe6601f5291ad22c9aea5e3a83223ae2899041c",
     "mvp-assets/responsive/a9f285a73f78f05091ffab37ab4335e1a42f727d0cf3dc0fb03c52751d41e5b6-320-eb436e6dce8e1a220d240d21128dbba122be94b3291e4c707ae66f10653fbcbe.jpg": "eb436e6dce8e1a220d240d21128dbba122be94b3291e4c707ae66f10653fbcbe",
+    "mvp-assets/responsive/aa1b98b48c60bb42bbe8574365e0c44f17c1bd56d882f93cc1810d7677213c4a-160-55d8633363fb1fceb1fa14e337789b89d57cc0c85e6e139cc7a56f457e30effc.jpg": "55d8633363fb1fceb1fa14e337789b89d57cc0c85e6e139cc7a56f457e30effc",
+    "mvp-assets/responsive/aa1b98b48c60bb42bbe8574365e0c44f17c1bd56d882f93cc1810d7677213c4a-320-9437f30be6c23cb6068f51cd23de6a2e5282aaa66a6d58a2c43aedefc3489c50.jpg": "9437f30be6c23cb6068f51cd23de6a2e5282aaa66a6d58a2c43aedefc3489c50",
     "mvp-assets/responsive/aaaeaa9c52842ddb4d520b59422fe8bb6219bd99f4a83ca9d76aad64d1c5ebdf-160-7a790829f3d3414965ac4e5b68a6ed15750aaa348f92fe17c1cba4cfc8d48926.jpg": "7a790829f3d3414965ac4e5b68a6ed15750aaa348f92fe17c1cba4cfc8d48926",
     "mvp-assets/responsive/aaaeaa9c52842ddb4d520b59422fe8bb6219bd99f4a83ca9d76aad64d1c5ebdf-320-5ef1c72cf271e141939e9b9f9c2dc76d9bfedf5237015683687e48bee2d2a8ad.jpg": "5ef1c72cf271e141939e9b9f9c2dc76d9bfedf5237015683687e48bee2d2a8ad",
     "mvp-assets/responsive/aab0b98e4573d2ae08f067170d0a1ad1efdc9732b5b83481f1f61fb3fff3bd50-160-ac5f985f0c15abbae8fec5c29490bbad74f1bd644a63e9771bf7df43116b7dc9.jpg": "ac5f985f0c15abbae8fec5c29490bbad74f1bd644a63e9771bf7df43116b7dc9",
@@ -3042,6 +2700,8 @@
     "mvp-assets/responsive/ac039e8884066c437e3b9f093d316fd6c0357d58a5551dcbddc570fb32296dc2-320-bba10bdd518b3c6a76c41b7a14114e4cd047fe28c442b9107f3a523b4bb131c8.jpg": "bba10bdd518b3c6a76c41b7a14114e4cd047fe28c442b9107f3a523b4bb131c8",
     "mvp-assets/responsive/ac216f95c90ca7e623e9f0e35571e8c558ba8c288a0d50d5414bdc9f495a5c5d-160-cf59ddee806b87a5f8c1c39ae29bfe157cd37110d8fb1e652e2f7896dc868e1e.jpg": "cf59ddee806b87a5f8c1c39ae29bfe157cd37110d8fb1e652e2f7896dc868e1e",
     "mvp-assets/responsive/ac216f95c90ca7e623e9f0e35571e8c558ba8c288a0d50d5414bdc9f495a5c5d-320-d70d574b39a347ffde682c701b442d5c8f3c4afb707028746ad43b3ce4d72cf3.jpg": "d70d574b39a347ffde682c701b442d5c8f3c4afb707028746ad43b3ce4d72cf3",
+    "mvp-assets/responsive/ac28fe6ee7beb118df126be27fac71b76c71e90c3c6eededf529e670273b791c-160-94b6df74311d13204dcff4e1e983aa209bed0a05f3cda39cc336b4344a2f2e07.jpg": "94b6df74311d13204dcff4e1e983aa209bed0a05f3cda39cc336b4344a2f2e07",
+    "mvp-assets/responsive/ac28fe6ee7beb118df126be27fac71b76c71e90c3c6eededf529e670273b791c-320-6ef84708d9f977825fabd71b3033448c8fc59bf03987f128692604e525ea1f4b.jpg": "6ef84708d9f977825fabd71b3033448c8fc59bf03987f128692604e525ea1f4b",
     "mvp-assets/responsive/ac41d053b9e81fc8ff964c5bbae730a0c79110f780ff83e99f494eb02054c963-160-5ccce2d9deb409c11bdd6cb3c5350ebc1d28266703ab6d3fee4ede3e05277006.jpg": "5ccce2d9deb409c11bdd6cb3c5350ebc1d28266703ab6d3fee4ede3e05277006",
     "mvp-assets/responsive/ac41d053b9e81fc8ff964c5bbae730a0c79110f780ff83e99f494eb02054c963-320-07c5851f6179f7f775d82455a125054762a110b8e3348e2905a695e60a6fd707.jpg": "07c5851f6179f7f775d82455a125054762a110b8e3348e2905a695e60a6fd707",
     "mvp-assets/responsive/ac9c4da4d31f573a1f7702b849542b57f3de5c9864462c4c4ad3dfb385cc4322-160-329701487150b561dc6d9d54069d3c10c794b85e598a86f834893ab4543ff89b.jpg": "329701487150b561dc6d9d54069d3c10c794b85e598a86f834893ab4543ff89b",
@@ -3066,6 +2726,8 @@
     "mvp-assets/responsive/af9312d7ae170af5f9e86d03a5ebbc3ace8789c3a48157282611ef3ac965962e-320-c0033ed8604e3d4bc7a9fa6658cbafd5cfc911512b8eebfdeb97b23415a10181.jpg": "c0033ed8604e3d4bc7a9fa6658cbafd5cfc911512b8eebfdeb97b23415a10181",
     "mvp-assets/responsive/b01f91afc1c26198c04628db1607adacd88d2e48b4545999cbf63fb0c2d9d379-160-75a2074f961e8c16f36e5589b0910dd90ae533b0468a6dcb3f8b276f55af7e84.jpg": "75a2074f961e8c16f36e5589b0910dd90ae533b0468a6dcb3f8b276f55af7e84",
     "mvp-assets/responsive/b01f91afc1c26198c04628db1607adacd88d2e48b4545999cbf63fb0c2d9d379-320-54d28331b6216c8c7c1bdcdfcee278a042fb757852d374aa8f7f06f364db0708.jpg": "54d28331b6216c8c7c1bdcdfcee278a042fb757852d374aa8f7f06f364db0708",
+    "mvp-assets/responsive/b08421aaeb3d7c0b1b24f701e145184760507aea7f421b08eb81319fb0377693-160-f02dcdac0f479c615f71f8cc606fd313a321174113747349e1678bb1edcdcaf6.jpg": "f02dcdac0f479c615f71f8cc606fd313a321174113747349e1678bb1edcdcaf6",
+    "mvp-assets/responsive/b08421aaeb3d7c0b1b24f701e145184760507aea7f421b08eb81319fb0377693-320-85fe427f9f96dab0ee6f62b6b0c1ede1c2a52c970fe07676e8f03d5fc9266d42.jpg": "85fe427f9f96dab0ee6f62b6b0c1ede1c2a52c970fe07676e8f03d5fc9266d42",
     "mvp-assets/responsive/b09793cd557ffd566f8d6941227f81cef0dfa00a2906143df507fdeb465b344b-160-076400976fa2f486f0e48b49de7a6a8570c39c62287778eb0a5143fe53661ebf.jpg": "076400976fa2f486f0e48b49de7a6a8570c39c62287778eb0a5143fe53661ebf",
     "mvp-assets/responsive/b09793cd557ffd566f8d6941227f81cef0dfa00a2906143df507fdeb465b344b-320-c59e70b32fe1f37bc387cf371f9638cee08f5526751fcea303c9f9fd217af232.jpg": "c59e70b32fe1f37bc387cf371f9638cee08f5526751fcea303c9f9fd217af232",
     "mvp-assets/responsive/b0ae53c0b967a6310a1e7cf4ce444b7fabc0ce09bf4d90f05a9d3f618c5f5615-160-e1785f0df75bf69b338950bb764e9cb80b3f32947f123d7d3bb54e8495e246a1.jpg": "e1785f0df75bf69b338950bb764e9cb80b3f32947f123d7d3bb54e8495e246a1",
@@ -3124,6 +2786,10 @@
     "mvp-assets/responsive/b6bf6f55f251fcc18e53448f9f507b3aa30c598236a71c35048d7e7f57e1558d-320-c1961ad9f1c653dee3546ceaacc9f20d741920ef301caa9ef356e9739c40b538.jpg": "c1961ad9f1c653dee3546ceaacc9f20d741920ef301caa9ef356e9739c40b538",
     "mvp-assets/responsive/b7136dffc6a9f7fbf859f6ca7d7b6c26a41130612661973c96a7236a7b46aa28-160-ef830d7670cf37dc5f51fdafd7504f1797ebba72f8b1eb98aeb55b1db9a5d703.jpg": "ef830d7670cf37dc5f51fdafd7504f1797ebba72f8b1eb98aeb55b1db9a5d703",
     "mvp-assets/responsive/b7136dffc6a9f7fbf859f6ca7d7b6c26a41130612661973c96a7236a7b46aa28-320-264d962910a6bb9375c080d4ee0d9987546c1ac1806312966b91f8997f1ddf96.jpg": "264d962910a6bb9375c080d4ee0d9987546c1ac1806312966b91f8997f1ddf96",
+    "mvp-assets/responsive/b7f14e84c413edf9c67405b2d5182be4879905f269471de902323ff08204e073-160-d33118f5e515fc4810ec4a4cd9dfd4b6c77818279b9afd84b4b7c03c35efb3f1.jpg": "d33118f5e515fc4810ec4a4cd9dfd4b6c77818279b9afd84b4b7c03c35efb3f1",
+    "mvp-assets/responsive/b7f14e84c413edf9c67405b2d5182be4879905f269471de902323ff08204e073-320-795a84a40632bf9100d41f0700916b8989bc1593acead87ea1974c192945a7d6.jpg": "795a84a40632bf9100d41f0700916b8989bc1593acead87ea1974c192945a7d6",
+    "mvp-assets/responsive/b807c814004de093ab8731ecee3dd080f0e394700047f1d53b00f7f8aa63ae12-160-2ae043370ca29b6abb4993679a685a741bf925869ac42af59bf8c26194870b59.jpg": "2ae043370ca29b6abb4993679a685a741bf925869ac42af59bf8c26194870b59",
+    "mvp-assets/responsive/b807c814004de093ab8731ecee3dd080f0e394700047f1d53b00f7f8aa63ae12-320-2786bfc155712359ed7d92bf8d46318f74fbe0b8adad03790c46bde8fa913c33.jpg": "2786bfc155712359ed7d92bf8d46318f74fbe0b8adad03790c46bde8fa913c33",
     "mvp-assets/responsive/b864612b6e6681022a5a18fd63b0f4cfebd8c5627010c3026db3e30c9a479eb0-160-f7df51d3dd0bf0d9b157b9841114c446eaaad07160f043a1745d8f74260effec.jpg": "f7df51d3dd0bf0d9b157b9841114c446eaaad07160f043a1745d8f74260effec",
     "mvp-assets/responsive/b864612b6e6681022a5a18fd63b0f4cfebd8c5627010c3026db3e30c9a479eb0-320-e6234bbf0a232734d6c267e580c344890bc1130d06957022dcf7b7a1e52020b8.jpg": "e6234bbf0a232734d6c267e580c344890bc1130d06957022dcf7b7a1e52020b8",
     "mvp-assets/responsive/b92fc86778d03f5c173a6e4d0c0fa879441dd18b4807356c7f5e26b2e631d421-160-4cf1cf55549b4144a3e554fc06f5c55a8520a58e401952acfe1e6b92d208427a.jpg": "4cf1cf55549b4144a3e554fc06f5c55a8520a58e401952acfe1e6b92d208427a",
@@ -3152,6 +2818,8 @@
     "mvp-assets/responsive/bc4412a8f289ff31fbdf62721a0acba66e1889221334403412c2d8b973f8f434-320-8492ac411edb4b0935eae845f8e6f6ebd7d5908aed8330cd77a396ac37942ae1.jpg": "8492ac411edb4b0935eae845f8e6f6ebd7d5908aed8330cd77a396ac37942ae1",
     "mvp-assets/responsive/bca0b0c6ca3aed6836ca6861d1d4fa5d93e64aa8ab431822bc5df8ab98b80a25-160-5b6c8a2cc030d7b00d07360b2117a5100ed1f254234abf32561c6a06d4cee649.jpg": "5b6c8a2cc030d7b00d07360b2117a5100ed1f254234abf32561c6a06d4cee649",
     "mvp-assets/responsive/bca0b0c6ca3aed6836ca6861d1d4fa5d93e64aa8ab431822bc5df8ab98b80a25-320-c584d433a2559b5c9809637859aba23a3633b4efb4e66f820fc79736015b11d6.jpg": "c584d433a2559b5c9809637859aba23a3633b4efb4e66f820fc79736015b11d6",
+    "mvp-assets/responsive/bd555e34b8b3397ea7e76f62f14950ec9c7fc712549cc0f77507be1971641025-160-74d90088a9d426ae0bf33974450b115f699c70392093b52be15d0763d4e294c0.jpg": "74d90088a9d426ae0bf33974450b115f699c70392093b52be15d0763d4e294c0",
+    "mvp-assets/responsive/bd555e34b8b3397ea7e76f62f14950ec9c7fc712549cc0f77507be1971641025-320-be5a3e2d8993e96a6d6a5e08d60d15e6ea15e4ecc6fd0e5894cd55ffb84d08a8.jpg": "be5a3e2d8993e96a6d6a5e08d60d15e6ea15e4ecc6fd0e5894cd55ffb84d08a8",
     "mvp-assets/responsive/bd815992b9c48c10056c4bfcd2c2fbc46718995b2a556162cc298f66df142f6c-160-9336c662a04745e68ebc84b55680e6128f8463edb2ad5ef83ae295c8455e52a6.jpg": "9336c662a04745e68ebc84b55680e6128f8463edb2ad5ef83ae295c8455e52a6",
     "mvp-assets/responsive/bd815992b9c48c10056c4bfcd2c2fbc46718995b2a556162cc298f66df142f6c-320-d653ca80f0976eff69e5773927e1072965c0d5dfc6f1569483707496e6332f30.jpg": "d653ca80f0976eff69e5773927e1072965c0d5dfc6f1569483707496e6332f30",
     "mvp-assets/responsive/bdf52c023a77357c52ff5985abd942ba30e6142fe47b3782a8c7cdfe54bc095c-160-dccf3ed9fbe2cead3e9e704b11262c2ec016454a64a19c38d8019a4d7f56e1b0.jpg": "dccf3ed9fbe2cead3e9e704b11262c2ec016454a64a19c38d8019a4d7f56e1b0",
@@ -3200,6 +2868,8 @@
     "mvp-assets/responsive/c39b8325fda57e52156de1370f7458d430b55093d8941db5841734443ea3e2e5-320-df7c3886b363f51eadce20ae2b561a6592f81f4477ab39a0ce152303f85a9960.jpg": "df7c3886b363f51eadce20ae2b561a6592f81f4477ab39a0ce152303f85a9960",
     "mvp-assets/responsive/c3a2f50243f33e5cb3e7a881b4f7b83abd055f197632c4624e614b00a710d8d9-160-ba43be893380466ad4c1146a765a1994e369e79dc4d523dcd39252bbbcfbe8e2.jpg": "ba43be893380466ad4c1146a765a1994e369e79dc4d523dcd39252bbbcfbe8e2",
     "mvp-assets/responsive/c3a2f50243f33e5cb3e7a881b4f7b83abd055f197632c4624e614b00a710d8d9-320-a157c841124d9792c6f9e493246dff5bc29bb7bfc13bf928fe4b4b393d9a87b2.jpg": "a157c841124d9792c6f9e493246dff5bc29bb7bfc13bf928fe4b4b393d9a87b2",
+    "mvp-assets/responsive/c3aa3d9fd48040829500e1c9e114f7180305a81aa7d527c8c9aa0a5682350664-160-a648ef8bd598613cf2aff73f527d321e6f93525744dce709741c39cae29d7725.jpg": "a648ef8bd598613cf2aff73f527d321e6f93525744dce709741c39cae29d7725",
+    "mvp-assets/responsive/c3aa3d9fd48040829500e1c9e114f7180305a81aa7d527c8c9aa0a5682350664-320-5299106046d9365b87f38ac9082cd6476967d3f8f0a574fe23ecf2f18b7601eb.jpg": "5299106046d9365b87f38ac9082cd6476967d3f8f0a574fe23ecf2f18b7601eb",
     "mvp-assets/responsive/c42bb4f9cee41e1b2df25e5ce3f77f4851fa396471c688eadf956c3ac432e5a6-160-70147ea5c1bb071314e02c066c93eec293e1d9c6ea2afb49463eaa29171d7e43.jpg": "70147ea5c1bb071314e02c066c93eec293e1d9c6ea2afb49463eaa29171d7e43",
     "mvp-assets/responsive/c42bb4f9cee41e1b2df25e5ce3f77f4851fa396471c688eadf956c3ac432e5a6-320-d0b753212026d324e2a34da32e7bab7f8569b342b1909f2510d3608666aa68dd.jpg": "d0b753212026d324e2a34da32e7bab7f8569b342b1909f2510d3608666aa68dd",
     "mvp-assets/responsive/c4caffbcb81d554728535f52c21db59318dbebd98ac7bc3a0e2f8faddc1f4adf-160-61bd2eb38bc5c233f2d207f07db2491a6e628e72a3d807075837069a721ebef7.jpg": "61bd2eb38bc5c233f2d207f07db2491a6e628e72a3d807075837069a721ebef7",
@@ -3248,6 +2918,8 @@
     "mvp-assets/responsive/cc5790e46d8f9c8c4c73b54d6be89896e795b2a96f2e4ec414493584e419b008-320-9c4b1926adf9756b553cbfb0684e878bed79fa1e7045e1322385cb9817353e56.jpg": "9c4b1926adf9756b553cbfb0684e878bed79fa1e7045e1322385cb9817353e56",
     "mvp-assets/responsive/cc97459c3497720d67d441ca3040b92c76a78d4e3caf116b46087922f972de3f-160-9487aa14f1279addbc91a2ff889fab5eb31af2929830ebe9b82a10c37f04f19e.jpg": "9487aa14f1279addbc91a2ff889fab5eb31af2929830ebe9b82a10c37f04f19e",
     "mvp-assets/responsive/cc97459c3497720d67d441ca3040b92c76a78d4e3caf116b46087922f972de3f-320-3aa46472821911752ab39c1ffed0eeea516c103191852b73a67ca5e55313726b.jpg": "3aa46472821911752ab39c1ffed0eeea516c103191852b73a67ca5e55313726b",
+    "mvp-assets/responsive/ccd094dc0bc7c248ced891495973bed36d305359c6a3be019c3ab7d52c2e84bd-160-04a549273a35d8f6b3394f1fd54ab18de2e54c98b7088e7507b1c03457247897.jpg": "04a549273a35d8f6b3394f1fd54ab18de2e54c98b7088e7507b1c03457247897",
+    "mvp-assets/responsive/ccd094dc0bc7c248ced891495973bed36d305359c6a3be019c3ab7d52c2e84bd-320-c963c35e1a97d1068c7239c6acce97287746b370ada23e5aa2cfa2ca9a92a703.jpg": "c963c35e1a97d1068c7239c6acce97287746b370ada23e5aa2cfa2ca9a92a703",
     "mvp-assets/responsive/cd049da6954a30da72b5ebd92631929b29c004c9020d25d3cd8cf8be5b677204-160-4a40a3641cdd342b13d2e3ea1d7d56d682de7c9f8dea5f0cdc73ddf85ba031b4.jpg": "4a40a3641cdd342b13d2e3ea1d7d56d682de7c9f8dea5f0cdc73ddf85ba031b4",
     "mvp-assets/responsive/cd049da6954a30da72b5ebd92631929b29c004c9020d25d3cd8cf8be5b677204-320-bec63d5376223bd44a7ae5d5a1f8858349df549775d1799ceffcaf58b506da26.jpg": "bec63d5376223bd44a7ae5d5a1f8858349df549775d1799ceffcaf58b506da26",
     "mvp-assets/responsive/cd1cbf69f841883a86c934afbd9add93c998b9782734fbadc154b33c021611be-160-815a4dc33ebca62b2b8b825c2338e16be64d8c5ef815a9f100c61e9ebef63d32.jpg": "815a4dc33ebca62b2b8b825c2338e16be64d8c5ef815a9f100c61e9ebef63d32",
@@ -3301,12 +2973,16 @@
     "mvp-assets/responsive/d27418fcab2be6abfead4721cd1a43e5775ba661ecef6690380009e4051fdc31-320-161042b4d4d087a5abc47bbf7d63f801e4b9dc5330a88df0b8c8b768be51c95c.jpg": "161042b4d4d087a5abc47bbf7d63f801e4b9dc5330a88df0b8c8b768be51c95c",
     "mvp-assets/responsive/d2f29b7bf835a47585cb070b71efaacc99232ccf25c9689b7c8f61c809e4378c-160-c10422662b836779471759587cb2c16d7b570ff64e64b4ccc5001d18c0148395.jpg": "c10422662b836779471759587cb2c16d7b570ff64e64b4ccc5001d18c0148395",
     "mvp-assets/responsive/d2f29b7bf835a47585cb070b71efaacc99232ccf25c9689b7c8f61c809e4378c-320-97a685301b92cf80aaf2a0a30601c6eaea9b88bb01b7e3a528059a9b55538f74.jpg": "97a685301b92cf80aaf2a0a30601c6eaea9b88bb01b7e3a528059a9b55538f74",
+    "mvp-assets/responsive/d304549114d7de72cf192eafda94cbd764f9ec6418a75e722f0c9f00b58c63e7-160-1c692c4d3c6ab2d8c737f91fc08afb8a45417be7dac9aaedf55b7e7a8293d725.jpg": "1c692c4d3c6ab2d8c737f91fc08afb8a45417be7dac9aaedf55b7e7a8293d725",
+    "mvp-assets/responsive/d304549114d7de72cf192eafda94cbd764f9ec6418a75e722f0c9f00b58c63e7-320-0e29235880817ce8089edf9673bda975f95b5fe98db84c45d3dd74181f00788e.jpg": "0e29235880817ce8089edf9673bda975f95b5fe98db84c45d3dd74181f00788e",
     "mvp-assets/responsive/d33ce96654954c8167be7e221db06ee1feea2b2c21fda0d74a1c846029c66339-160-13192c02b5804fccdaa4650584e3b45d780a258be952e0196bcdb1871c988773.jpg": "13192c02b5804fccdaa4650584e3b45d780a258be952e0196bcdb1871c988773",
     "mvp-assets/responsive/d33ce96654954c8167be7e221db06ee1feea2b2c21fda0d74a1c846029c66339-320-80e909fd34326e415dfb019edf9de9b97403b5395b09c40d2f6ee98cceb8782e.jpg": "80e909fd34326e415dfb019edf9de9b97403b5395b09c40d2f6ee98cceb8782e",
     "mvp-assets/responsive/d3b09d626d22a495f0504b646c4fd64aac94a3ee023e670b519580fa3518467c-160-5fee36d05dec777013f2d1391fd7856d4dc2a0ea7aece24973489e75e1d99721.jpg": "5fee36d05dec777013f2d1391fd7856d4dc2a0ea7aece24973489e75e1d99721",
     "mvp-assets/responsive/d3b09d626d22a495f0504b646c4fd64aac94a3ee023e670b519580fa3518467c-320-8becc03b56c6c3c066c0efc09a2d995c798d61e5f7480384484302e40d090e98.jpg": "8becc03b56c6c3c066c0efc09a2d995c798d61e5f7480384484302e40d090e98",
     "mvp-assets/responsive/d3fa66d64c2bf7672ca9194c55d6469eb54e6d4baa039255049d2360d200917a-160-69f1c1bd270eab8314b64585825d4282323cbd9942955f0c565441a8d5f3cf7c.jpg": "69f1c1bd270eab8314b64585825d4282323cbd9942955f0c565441a8d5f3cf7c",
     "mvp-assets/responsive/d3fa66d64c2bf7672ca9194c55d6469eb54e6d4baa039255049d2360d200917a-320-6b8242f074a6d74537b4e470447647dd074d77606f87a6be9fd63582d114c6df.jpg": "6b8242f074a6d74537b4e470447647dd074d77606f87a6be9fd63582d114c6df",
+    "mvp-assets/responsive/d40648929903dc305585a854b022b1b51a5f0851f83347854627a440a320273d-160-2bd736655ca3880c437a68f835d9ace6cb98c64c1614b1edac682e302a4bbfd6.jpg": "2bd736655ca3880c437a68f835d9ace6cb98c64c1614b1edac682e302a4bbfd6",
+    "mvp-assets/responsive/d40648929903dc305585a854b022b1b51a5f0851f83347854627a440a320273d-320-a0880b1cfddcf756f114c12d39eccb43502430cea3c8f3e121fa582b7dfe28ce.jpg": "a0880b1cfddcf756f114c12d39eccb43502430cea3c8f3e121fa582b7dfe28ce",
     "mvp-assets/responsive/d40a452c3b810c0931a25b90796fe543b347cf9444e88ec450a1c875a2bc9a91-160-f2eda3f9a1a65a441df5a6bf3a267e72516d53c05b083555b9a2b5a09e644434.jpg": "f2eda3f9a1a65a441df5a6bf3a267e72516d53c05b083555b9a2b5a09e644434",
     "mvp-assets/responsive/d40a452c3b810c0931a25b90796fe543b347cf9444e88ec450a1c875a2bc9a91-320-ce6c06172023b733e934f0d73d9776e1b1c6f593c1f5a7567577916984f6c462.jpg": "ce6c06172023b733e934f0d73d9776e1b1c6f593c1f5a7567577916984f6c462",
     "mvp-assets/responsive/d511782003dd12841175a60b7efb8d95ff9a6eba37c99a1c7a12382ff06b5c23-160-419e597e124bf11239a8225ccced607b1c7eb21914ce17c5076f482a7ce47475.jpg": "419e597e124bf11239a8225ccced607b1c7eb21914ce17c5076f482a7ce47475",
@@ -3335,6 +3011,8 @@
     "mvp-assets/responsive/d7885d681c7734e46d27f00083f59bc9e5cff7f12c8178c829df2cb71846749e-320-76d853cdbed972fdfce7bf8e4cf32e1fc8497af6e36eb77c5ecac4d6cce7a41b.jpg": "76d853cdbed972fdfce7bf8e4cf32e1fc8497af6e36eb77c5ecac4d6cce7a41b",
     "mvp-assets/responsive/d7a746e65fbecdf9a0de319e2cadd9f42c03a31fbe317eeb096acfe8166095b6-160-4fe273bf0a9967d0c2ff0d6b64a992ec1b180dcca9323404f588765cf9c6add3.jpg": "4fe273bf0a9967d0c2ff0d6b64a992ec1b180dcca9323404f588765cf9c6add3",
     "mvp-assets/responsive/d7a746e65fbecdf9a0de319e2cadd9f42c03a31fbe317eeb096acfe8166095b6-320-8b092bf58da345551e112e839c0152048d557c78b0cd74429ed5ef8594753194.jpg": "8b092bf58da345551e112e839c0152048d557c78b0cd74429ed5ef8594753194",
+    "mvp-assets/responsive/d8586ee705186796e2b64eae7bbdfd263fec6252ae90312ea8ed1b5b88b7c3e2-160-f728466590a0465212c50bc087c59a8e0d12f61d2f801babb070db245e898a24.jpg": "f728466590a0465212c50bc087c59a8e0d12f61d2f801babb070db245e898a24",
+    "mvp-assets/responsive/d8586ee705186796e2b64eae7bbdfd263fec6252ae90312ea8ed1b5b88b7c3e2-320-ebc6108d490606e091f4a9910864156690aa450eba1fe47d857b8e84b349f029.jpg": "ebc6108d490606e091f4a9910864156690aa450eba1fe47d857b8e84b349f029",
     "mvp-assets/responsive/d960ab93bedb589529206603f7061cc8118437a7594862f95b37316029a78122-160-e84cf9e4405f5da8f2c44f5c42450a24cc5d58e57a01925d12885d8da0c73910.jpg": "e84cf9e4405f5da8f2c44f5c42450a24cc5d58e57a01925d12885d8da0c73910",
     "mvp-assets/responsive/d960ab93bedb589529206603f7061cc8118437a7594862f95b37316029a78122-320-ccd2f6ec3ab4c73cb882caf7121b5a8a333a3b73d0be07a38c1c123d4cfca501.jpg": "ccd2f6ec3ab4c73cb882caf7121b5a8a333a3b73d0be07a38c1c123d4cfca501",
     "mvp-assets/responsive/da4b410b3d1075ad536411e3272566f8b80f90586ab821917ff82e92edad2816-160-d821d4b87b969a314f123889d6ea5d63bbbab1439c1f8af98c058d09c5adcfdb.jpg": "d821d4b87b969a314f123889d6ea5d63bbbab1439c1f8af98c058d09c5adcfdb",
@@ -3363,6 +3041,8 @@
     "mvp-assets/responsive/deb8d2eb5390911d728f92a72b5cf38f9971f39206241d7574f405bfbfc672d7-320-8d91f254d9e44ced6eff4fbb16a77c2b7908b0ebdf8813fc2beccce0660ea996.jpg": "8d91f254d9e44ced6eff4fbb16a77c2b7908b0ebdf8813fc2beccce0660ea996",
     "mvp-assets/responsive/dedb6ab85337f052ea4e6dd2fe3778bc6b9d3c32d4946a2d9a7c23d2edc57c5f-160-01f6f261e9f12c5175dad92f2800211a73867ade5c8b5e7815bec4c5ec0e894d.jpg": "01f6f261e9f12c5175dad92f2800211a73867ade5c8b5e7815bec4c5ec0e894d",
     "mvp-assets/responsive/dedb6ab85337f052ea4e6dd2fe3778bc6b9d3c32d4946a2d9a7c23d2edc57c5f-320-fd34f32fc129f2b3e7285d0ea7dbe761d5303d40c40a779ec716eebc99934745.jpg": "fd34f32fc129f2b3e7285d0ea7dbe761d5303d40c40a779ec716eebc99934745",
+    "mvp-assets/responsive/df19f68640c7ca884ac5cea58601119ee386a83a0cfe892f05d17f7824347618-160-97706ff0503f5924679686eff1ff1efc1f454cbabad1b3750e137337ead14ca3.jpg": "97706ff0503f5924679686eff1ff1efc1f454cbabad1b3750e137337ead14ca3",
+    "mvp-assets/responsive/df19f68640c7ca884ac5cea58601119ee386a83a0cfe892f05d17f7824347618-320-8c194f4ea63494866b39fdd9a6d04ce3670bab357465027142ca616a50785717.jpg": "8c194f4ea63494866b39fdd9a6d04ce3670bab357465027142ca616a50785717",
     "mvp-assets/responsive/df2162209b162e36b3d425ed25579d7e5088df0b72445edb5384394925826f80-160-0978730d3733238e39e00f5050acbb9dcb3612596a7e33ffc670d9eef0700fab.jpg": "0978730d3733238e39e00f5050acbb9dcb3612596a7e33ffc670d9eef0700fab",
     "mvp-assets/responsive/df2162209b162e36b3d425ed25579d7e5088df0b72445edb5384394925826f80-320-97b74a9f74417f91687d3385695934965aee8c63a9e2a89d4b3b6a9192877493.jpg": "97b74a9f74417f91687d3385695934965aee8c63a9e2a89d4b3b6a9192877493",
     "mvp-assets/responsive/dfd771e595d5381343a20806d0adcdb1f942313422102ef5222bf72b5870cf71-160-cb4142dc75711aaca99b909000489788df78ccf58fe541c557c052c5170a2eee.jpg": "cb4142dc75711aaca99b909000489788df78ccf58fe541c557c052c5170a2eee",
@@ -3373,6 +3053,8 @@
     "mvp-assets/responsive/e152e771f4295fbca216770f8e6d54143921a8d5cfb930c38aa759c4fad50782-320-48afb289ecfb8f9a721f0bd1cd8397f70b3aaf3c315c12be89f3527ba0e89c3c.jpg": "48afb289ecfb8f9a721f0bd1cd8397f70b3aaf3c315c12be89f3527ba0e89c3c",
     "mvp-assets/responsive/e1999199ae65fe9ca6f7825fe83d7a866bd529cb652db57aa7a3fb48802dc22d-160-c0edfee8c75bff9f468d944b5b79433a76bf03130f247e442d6d12b24126474d.jpg": "c0edfee8c75bff9f468d944b5b79433a76bf03130f247e442d6d12b24126474d",
     "mvp-assets/responsive/e1999199ae65fe9ca6f7825fe83d7a866bd529cb652db57aa7a3fb48802dc22d-320-6781cbebbaaddde8b9edaae684f63c7a1b1863f1e7ce1099254257f77f7306ef.jpg": "6781cbebbaaddde8b9edaae684f63c7a1b1863f1e7ce1099254257f77f7306ef",
+    "mvp-assets/responsive/e1dff687b298753f69298e71abfb530c80ffdb489e982997a09e01f876bd5ad3-160-f58943e2580b9559462d7d37ba34ccec19dcfb870ac15dffceecd2350ab22b2f.jpg": "f58943e2580b9559462d7d37ba34ccec19dcfb870ac15dffceecd2350ab22b2f",
+    "mvp-assets/responsive/e1dff687b298753f69298e71abfb530c80ffdb489e982997a09e01f876bd5ad3-320-13ff78a38d96c7b538b9f7cab7f9aad06bb0ad4077c3a246c38ab828c53eb7fa.jpg": "13ff78a38d96c7b538b9f7cab7f9aad06bb0ad4077c3a246c38ab828c53eb7fa",
     "mvp-assets/responsive/e22d21df7cd5e7ba64048af6fba48da787de376c20e18651cfa177b035c10cdc-160-6a9d4772c57d3088d062f11720242efbbc8e91e2abf8e9ef5b599691a1f094df.jpg": "6a9d4772c57d3088d062f11720242efbbc8e91e2abf8e9ef5b599691a1f094df",
     "mvp-assets/responsive/e22d21df7cd5e7ba64048af6fba48da787de376c20e18651cfa177b035c10cdc-320-0ea2554e99b0ffce68019ec04443224a263ef59aff5c5fbcc3424838cd834e2c.jpg": "0ea2554e99b0ffce68019ec04443224a263ef59aff5c5fbcc3424838cd834e2c",
     "mvp-assets/responsive/e242cfa0ceba00fe43c81fc8197d68261653d6bfa22305f99aa17d20802d6062-160-81423c0b0625db121d2c491284d8ad80cd692face212d4e62021110c76e6901a.jpg": "81423c0b0625db121d2c491284d8ad80cd692face212d4e62021110c76e6901a",
@@ -3421,10 +3103,14 @@
     "mvp-assets/responsive/e8e7f3aa56e3793b249b0323c105030371ed21199fffe6e4e3bcd89062904aa0-320-55f2aef5d9b9ac60a210271ce8e3e6f3dd1934390b567d7c62881225c3f7cf59.jpg": "55f2aef5d9b9ac60a210271ce8e3e6f3dd1934390b567d7c62881225c3f7cf59",
     "mvp-assets/responsive/e90f369d6b32367eac69a2dfa87cc8f13d951439e35df2dc430783d84ec6246b-160-83c53f351509999b249673c25a2a20a7ee48b1699b1df86499470b29c1486891.jpg": "83c53f351509999b249673c25a2a20a7ee48b1699b1df86499470b29c1486891",
     "mvp-assets/responsive/e90f369d6b32367eac69a2dfa87cc8f13d951439e35df2dc430783d84ec6246b-320-da7bfdee3b01cd7a0537a346d80e8c3425226eee88a22f097b6221d023a09ea2.jpg": "da7bfdee3b01cd7a0537a346d80e8c3425226eee88a22f097b6221d023a09ea2",
+    "mvp-assets/responsive/e93c7bdabb3c168ffa4a9dcd90e4a2abe8acf91e5801386ea97dd0c5148ed38e-160-9df83725a5e68d535228c43536b3cfbbd3f1d8ded5d904623229e7ebbe362e55.jpg": "9df83725a5e68d535228c43536b3cfbbd3f1d8ded5d904623229e7ebbe362e55",
+    "mvp-assets/responsive/e93c7bdabb3c168ffa4a9dcd90e4a2abe8acf91e5801386ea97dd0c5148ed38e-320-30f10ea760d1a503b0c882e7b7c22f2de36435b5b681a878b010e69082bd0ca6.jpg": "30f10ea760d1a503b0c882e7b7c22f2de36435b5b681a878b010e69082bd0ca6",
     "mvp-assets/responsive/e997a9f4b250c741d1abe7f9c9b3586e21d2fe911d9b64494e2e3400ca150895-160-fd379513ae674099ee8b3fe7dcdaebf5a20b564412fdb4bd370ae0322ee86fc8.jpg": "fd379513ae674099ee8b3fe7dcdaebf5a20b564412fdb4bd370ae0322ee86fc8",
     "mvp-assets/responsive/e997a9f4b250c741d1abe7f9c9b3586e21d2fe911d9b64494e2e3400ca150895-320-e207d7871017353bf56ee02846b78f10d35d7556846ab572ecba06ba687cfcfe.jpg": "e207d7871017353bf56ee02846b78f10d35d7556846ab572ecba06ba687cfcfe",
     "mvp-assets/responsive/e9a8ed8df3138b81ffd461b611aa3ac111d974e9b2bf620dd3522adced608576-160-c76136b122303aac6e91c4e82946c4014ad4d5f173ae2be128546081e42d5494.jpg": "c76136b122303aac6e91c4e82946c4014ad4d5f173ae2be128546081e42d5494",
     "mvp-assets/responsive/e9a8ed8df3138b81ffd461b611aa3ac111d974e9b2bf620dd3522adced608576-320-cfce49a3e961cf4323f96ddce48e40eb811524b6dbdca681934b0dfd8fee2a20.jpg": "cfce49a3e961cf4323f96ddce48e40eb811524b6dbdca681934b0dfd8fee2a20",
+    "mvp-assets/responsive/e9d0846e3bb0232fa8e6e9d7cac668e1a900c703c7f1aa8c28d830857f7807d5-160-a613dbb841ddabb4dce9f703cf0587c4239b51fd82437f11e5d533fbd059aabf.jpg": "a613dbb841ddabb4dce9f703cf0587c4239b51fd82437f11e5d533fbd059aabf",
+    "mvp-assets/responsive/e9d0846e3bb0232fa8e6e9d7cac668e1a900c703c7f1aa8c28d830857f7807d5-320-311ceff4b1d90250ec23b61b073060aa7187b5675a50abfa78723dee5c6c2002.jpg": "311ceff4b1d90250ec23b61b073060aa7187b5675a50abfa78723dee5c6c2002",
     "mvp-assets/responsive/ea06b541fa37491410c7ce3918f532c09970ce482432b4ae352a3fb9d7246432-160-a1a2c5121799d170bb0d7cd624f7188accc6458f27eab6a9f075a2c218175e1e.jpg": "a1a2c5121799d170bb0d7cd624f7188accc6458f27eab6a9f075a2c218175e1e",
     "mvp-assets/responsive/ea06b541fa37491410c7ce3918f532c09970ce482432b4ae352a3fb9d7246432-320-249dcd7bb7f4783608527045be99a945e1904fba666a110f7c04301700f59333.jpg": "249dcd7bb7f4783608527045be99a945e1904fba666a110f7c04301700f59333",
     "mvp-assets/responsive/ea24929155d4262c58c564f4cf139160784f8ae33add062f42955d7395517a4e-160-b243c2a1ab33fbb8648d7315da6e15b8daada8260a281b750151c2ec68ad13d7.jpg": "b243c2a1ab33fbb8648d7315da6e15b8daada8260a281b750151c2ec68ad13d7",
@@ -3447,12 +3133,16 @@
     "mvp-assets/responsive/ec7e2d94ac838789d36faa896f66d2bc2e73841097c31ca89e1110e13cbbed40-320-e31fe6622867419e6a48275e17ee14809e649da7fcbdf6eb73a6fa752d73ac01.jpg": "e31fe6622867419e6a48275e17ee14809e649da7fcbdf6eb73a6fa752d73ac01",
     "mvp-assets/responsive/ec9d58c57c158fb4e013dc15df605a0077a7b262511017d24b4e00262be580ea-160-bcdd62c2365c4500de2be4b363d70daf3d72f230b3081de4bbeefd854f07667f.jpg": "bcdd62c2365c4500de2be4b363d70daf3d72f230b3081de4bbeefd854f07667f",
     "mvp-assets/responsive/ec9d58c57c158fb4e013dc15df605a0077a7b262511017d24b4e00262be580ea-320-1812dfeb18fbe8c5fef45783edc0cf1f607baed5427145f649b84db7b0876f3d.jpg": "1812dfeb18fbe8c5fef45783edc0cf1f607baed5427145f649b84db7b0876f3d",
+    "mvp-assets/responsive/ecd46ec82b63dfb51c3806945846535766809bf961b5ffd6d9bb212e9f891d52-160-0cf551e15c3cb67863d08b5ec209a127f666bd337e09fc8d7f29241eea46d115.jpg": "0cf551e15c3cb67863d08b5ec209a127f666bd337e09fc8d7f29241eea46d115",
+    "mvp-assets/responsive/ecd46ec82b63dfb51c3806945846535766809bf961b5ffd6d9bb212e9f891d52-320-25539250c3c17f9e006ff482abd1f32ecba6a789cccad062c3be740e5a48402e.jpg": "25539250c3c17f9e006ff482abd1f32ecba6a789cccad062c3be740e5a48402e",
     "mvp-assets/responsive/ecdc724fdc50305b5e9c311d92976552fb2238baa44f37c2da467137c02a8024-160-1985f4881e4f244d5321090e5ca20270e91cc4db5ca8f9d6e0714052d92ab79a.jpg": "1985f4881e4f244d5321090e5ca20270e91cc4db5ca8f9d6e0714052d92ab79a",
     "mvp-assets/responsive/ecdc724fdc50305b5e9c311d92976552fb2238baa44f37c2da467137c02a8024-320-33970263e1bec6acbbc22b2e65eb2322a9e961472bf222d57cc18d1ad1f2e04c.jpg": "33970263e1bec6acbbc22b2e65eb2322a9e961472bf222d57cc18d1ad1f2e04c",
     "mvp-assets/responsive/ed0991d4f528e5310c6f0ea0fc235726a6fa1095e089f77fdf990da611945915-160-afa88829675a9c71268841d9b6cf5b4c40d251b6a8c52434f310aa55cfb384d8.jpg": "afa88829675a9c71268841d9b6cf5b4c40d251b6a8c52434f310aa55cfb384d8",
     "mvp-assets/responsive/ed0991d4f528e5310c6f0ea0fc235726a6fa1095e089f77fdf990da611945915-320-32e1e957ff7acf68b8126139cb9271156e090be05eb26d2c909d95140782f9a5.jpg": "32e1e957ff7acf68b8126139cb9271156e090be05eb26d2c909d95140782f9a5",
     "mvp-assets/responsive/ee31e9ade0b453fdd932e9d10337e4c934495526585f6caaa485111525d42a3d-160-13ef968940b01ce5218f5f0a723155b82a7443db8e364eab9bccbc6d4f7a4600.jpg": "13ef968940b01ce5218f5f0a723155b82a7443db8e364eab9bccbc6d4f7a4600",
     "mvp-assets/responsive/ee31e9ade0b453fdd932e9d10337e4c934495526585f6caaa485111525d42a3d-320-98ebb1981b3e3997b168956b2b4069efc0be6e93e3c725fc34591a1c0005a084.jpg": "98ebb1981b3e3997b168956b2b4069efc0be6e93e3c725fc34591a1c0005a084",
+    "mvp-assets/responsive/ee444357f96882c6d0f3f2a2114533960f8f907aa71e86b68e2e1a59c5e55bd5-160-3fbe0ea6c5e3c43e19cd1e7190a8496ed5693f73df19460a43026a94bc912916.jpg": "3fbe0ea6c5e3c43e19cd1e7190a8496ed5693f73df19460a43026a94bc912916",
+    "mvp-assets/responsive/ee444357f96882c6d0f3f2a2114533960f8f907aa71e86b68e2e1a59c5e55bd5-320-efcfe93736d3d27e32265d0a2a70252ad6a3acbc49187926dff50ea7c0452b8e.jpg": "efcfe93736d3d27e32265d0a2a70252ad6a3acbc49187926dff50ea7c0452b8e",
     "mvp-assets/responsive/ee63c869d5289a0425d09c9f66ecef48553819a952b96c24db8031e6777bb807-160-d79400617bbfbab492df2b7cfd018f8e1b5fceab875fc30eb143968f0dd39845.jpg": "d79400617bbfbab492df2b7cfd018f8e1b5fceab875fc30eb143968f0dd39845",
     "mvp-assets/responsive/ee63c869d5289a0425d09c9f66ecef48553819a952b96c24db8031e6777bb807-320-b8ac9a9afafba24a488ee04b2acb3d76f96472880d879f3766d928a767fd999b.jpg": "b8ac9a9afafba24a488ee04b2acb3d76f96472880d879f3766d928a767fd999b",
     "mvp-assets/responsive/ee68187d54d988ea938f4556ad075efb126b0fba31f60570199cd5babe01e3aa-160-c909fdd4a74f83944acccbb428dfd9d0b9611673739477d8a6633b3d97f1a525.jpg": "c909fdd4a74f83944acccbb428dfd9d0b9611673739477d8a6633b3d97f1a525",
@@ -3553,6 +3243,8 @@
     "mvp-assets/responsive/fb6992cd4865d8fc00a43fc709600bd435cbecaf9c1cd6f6b2885be398be118c-320-dc081aa2ea22c88ad6c6e82a2f5b84fcde7b6e56ed6e26ea189b03e0dea21dbb.jpg": "dc081aa2ea22c88ad6c6e82a2f5b84fcde7b6e56ed6e26ea189b03e0dea21dbb",
     "mvp-assets/responsive/fb77049618ea27878a7044d31a8d375c061e9571ffc949c60797ed0c5c63ae04-160-9ad50484274d8fb60292b77b2957b730846657e6d265862445fcea4865e854a3.jpg": "9ad50484274d8fb60292b77b2957b730846657e6d265862445fcea4865e854a3",
     "mvp-assets/responsive/fb77049618ea27878a7044d31a8d375c061e9571ffc949c60797ed0c5c63ae04-320-f9376c02ef556bc5d584094aa06e6a7056f7844fee6fd4baa8f2643e226315c7.jpg": "f9376c02ef556bc5d584094aa06e6a7056f7844fee6fd4baa8f2643e226315c7",
+    "mvp-assets/responsive/fc51ee9545d3101b5068fb31a2f260014f9cba8a8d86f6e68c760c328eb8b550-160-deb4c7131a0ba820f69aa193698335c4978966e1bbb303edb54949a8d5a4c199.jpg": "deb4c7131a0ba820f69aa193698335c4978966e1bbb303edb54949a8d5a4c199",
+    "mvp-assets/responsive/fc51ee9545d3101b5068fb31a2f260014f9cba8a8d86f6e68c760c328eb8b550-320-14eadfb3ea9ea6f514843bff0f011aa0578318b56a242f25d6519f2217c5821e.jpg": "14eadfb3ea9ea6f514843bff0f011aa0578318b56a242f25d6519f2217c5821e",
     "mvp-assets/responsive/fc591b526685c8631929c498b3152c48e7200880319e4ec197e9b8fe095c1a2a-160-cc8ddbf1ebc8464f853f026e1d531ba7ebd9c2b43ac8db208e0bca45984d8b59.jpg": "cc8ddbf1ebc8464f853f026e1d531ba7ebd9c2b43ac8db208e0bca45984d8b59",
     "mvp-assets/responsive/fc591b526685c8631929c498b3152c48e7200880319e4ec197e9b8fe095c1a2a-320-3150a06c38ff902c9608eeed5c79a921988523c5dc6baa27522df98ee27babc2.jpg": "3150a06c38ff902c9608eeed5c79a921988523c5dc6baa27522df98ee27babc2",
     "mvp-assets/responsive/fca2706afd302fe585ff92f1a17a65372b482789934eaf6e6b146083a99c2e30-160-88ed38e751c2311186f084bf09574ac21f5bdbfc6e3d26b0bce5ed123c7ff7a1.jpg": "88ed38e751c2311186f084bf09574ac21f5bdbfc6e3d26b0bce5ed123c7ff7a1",
@@ -3571,15 +3263,22 @@
     "mvp-assets/responsive/fddb8deaf6cea0c55070caac783f3c2bb60c3da3e26793f82fedc4c9ab951175-320-2b5c0958bd2f493e77a2df7d3138c532c44d7e23111a01f45e1b4c9b50df7e1b.jpg": "2b5c0958bd2f493e77a2df7d3138c532c44d7e23111a01f45e1b4c9b50df7e1b",
     "mvp-assets/responsive/fe11396fd32a2a07420093f7e97d406ece752588d174bae43b4411e92f33095d-160-8ff218a23ed66de062177756f150cb7ee92d4ca5ca4fdbd6352e9ace1cc15744.jpg": "8ff218a23ed66de062177756f150cb7ee92d4ca5ca4fdbd6352e9ace1cc15744",
     "mvp-assets/responsive/fe11396fd32a2a07420093f7e97d406ece752588d174bae43b4411e92f33095d-320-b10bba164d138e089d6521e209cb14e762b67b0a7e5902252b603862d9d5a4ce.jpg": "b10bba164d138e089d6521e209cb14e762b67b0a7e5902252b603862d9d5a4ce",
+    "mvp-assets/responsive/fe875e48de8d90f07c4817a3b2c0284095c2a724fcc3b9063aadf5a4e0a1943e-1280-c97f069989055ca3efd74191bf7d5a7f5d0a9ebd6254036b8762a1e474ed3cee.jpg": "c97f069989055ca3efd74191bf7d5a7f5d0a9ebd6254036b8762a1e474ed3cee",
+    "mvp-assets/responsive/fe875e48de8d90f07c4817a3b2c0284095c2a724fcc3b9063aadf5a4e0a1943e-160-f9dab577c02f86890e2b4e5755953cae941b40904c3bd0d777875ebfaa5e8122.jpg": "f9dab577c02f86890e2b4e5755953cae941b40904c3bd0d777875ebfaa5e8122",
+    "mvp-assets/responsive/fe875e48de8d90f07c4817a3b2c0284095c2a724fcc3b9063aadf5a4e0a1943e-320-1fc122b79490677deb3eca5fa23d973ca943df5db550d8fefd16eb64d42d12a4.jpg": "1fc122b79490677deb3eca5fa23d973ca943df5db550d8fefd16eb64d42d12a4",
+    "mvp-assets/responsive/fe875e48de8d90f07c4817a3b2c0284095c2a724fcc3b9063aadf5a4e0a1943e-640-1dc1d21f1ee047c06c8dacbac2e5cfc2e8560c3843147d337f3a9336fd972bc1.jpg": "1dc1d21f1ee047c06c8dacbac2e5cfc2e8560c3843147d337f3a9336fd972bc1",
+    "mvp-assets/responsive/fe875e48de8d90f07c4817a3b2c0284095c2a724fcc3b9063aadf5a4e0a1943e-800-edbb621bb25a05a80e56f76a671e0088e4ca75dce90c633804934cc2811cc51c.jpg": "edbb621bb25a05a80e56f76a671e0088e4ca75dce90c633804934cc2811cc51c",
     "mvp-assets/responsive/feaa5ee21cb4fa78484f853c57ab637747d2e40c9a541173053bbfa1a887c994-160-06cf2bb6c404c59270aa303893b7b73b549a73b8a85d9b38b135b61ad2b2e4e6.jpg": "06cf2bb6c404c59270aa303893b7b73b549a73b8a85d9b38b135b61ad2b2e4e6",
     "mvp-assets/responsive/feaa5ee21cb4fa78484f853c57ab637747d2e40c9a541173053bbfa1a887c994-320-2eefb7e79256724faa6893b15c8df737c1cc2f480334fadc92d501f4ad0073f4.jpg": "2eefb7e79256724faa6893b15c8df737c1cc2f480334fadc92d501f4ad0073f4",
     "mvp-assets/responsive/feeb375b11cb725ec6d2c717c287cb0ebb1fb181c91b56e4761f33a0e802d293-160-77d8c95835bdb9fe8c4f9059319e799fb7424894306dec6b128c153f892865de.jpg": "77d8c95835bdb9fe8c4f9059319e799fb7424894306dec6b128c153f892865de",
     "mvp-assets/responsive/feeb375b11cb725ec6d2c717c287cb0ebb1fb181c91b56e4761f33a0e802d293-320-90071010ffb209564ee86c2d87f42191e5110a318d607274c2394ceb684bb9a8.jpg": "90071010ffb209564ee86c2d87f42191e5110a318d607274c2394ceb684bb9a8",
     "mvp-assets/responsive/ff30afc115f945afa348c7dbd7bccb0a8f9fd6857649ecef59c26f9e5dea1913-160-1a8831da7af8e087c01b0df5fdfcbf22ba6f08a6a0ba07fd179018c2d64187cd.jpg": "1a8831da7af8e087c01b0df5fdfcbf22ba6f08a6a0ba07fd179018c2d64187cd",
     "mvp-assets/responsive/ff30afc115f945afa348c7dbd7bccb0a8f9fd6857649ecef59c26f9e5dea1913-320-e5fb434e8931ccbd2f556ca37ea6e8d04f73b5bc0c1d67d4fb73038fa0fe6612.jpg": "e5fb434e8931ccbd2f556ca37ea6e8d04f73b5bc0c1d67d4fb73038fa0fe6612",
+    "mvp-assets/responsive/ff923e1058e522ce85418f5f99cb6729d45ef5f42acaf684048f6b3cf9450cd2-160-1b52475d7fb7ff316f99dc887db0901a2f7ec382fd950eda276fc696a524a3a6.jpg": "1b52475d7fb7ff316f99dc887db0901a2f7ec382fd950eda276fc696a524a3a6",
+    "mvp-assets/responsive/ff923e1058e522ce85418f5f99cb6729d45ef5f42acaf684048f6b3cf9450cd2-320-afa20ed6eefdf9270a0e318f38078edddf3a4b9dd14a68291786c4e277732066.jpg": "afa20ed6eefdf9270a0e318f38078edddf3a4b9dd14a68291786c4e277732066",
     "mvp-assets/responsive/ffe1ad8b8cdf278f466f2f1d643cd6aea5028a774b62856acac2220d502d66da-160-33d9760df7f8ecf2ded6032234c1766ce53a05d8ac789dfb155f702e4ad0a8c3.jpg": "33d9760df7f8ecf2ded6032234c1766ce53a05d8ac789dfb155f702e4ad0a8c3",
     "mvp-assets/responsive/ffe1ad8b8cdf278f466f2f1d643cd6aea5028a774b62856acac2220d502d66da-320-43a1578c826bc400338495acb6d436d434f9d1c7beb5ad9b6fa69a0bdf1b4623.jpg": "43a1578c826bc400338495acb6d436d434f9d1c7beb5ad9b6fa69a0bdf1b4623",
-    "mvp-assets/responsive-progress.json": "60ac4588731cdf20ce69afc2bbd3f144f745f14538eae36016e749382c42cb9b",
+    "mvp-assets/responsive-progress.json": "e46e0fc3b39ca1bfe210b92f4166d6936057dd848e3512e67a8f0693421cc4b1",
     "mvp-assets/search.js": "9d5f88622e55df56c233c3750f944634289e3e46ef19e79b86556624b34f99a1",
     "mvp-assets/style-readability.css": "c9c2ed02b6b3c4594549af2e7937a4611e3987c5293f75233a4ef02bac881ada",
     "mvp-assets/style.css": "33b7591ea4764f1bc2c48ed7d4e930d170d34c23aef5f03adaac22b385b6f233",
@@ -3682,16 +3381,16 @@
     "oppaat/veronpalautus-2026/index.html": "1e52bbabbd6c042b4a6b88c877e2899b20f50745d07080b654395385dd606e59",
     "oppaat/veronpalautus-2026/index.md": "891e10e6118a288ca5928a399e2731755fd0f9a225a18fd480b954121c6f46b9",
     "robots.txt": "6dc23d5568c5bc8604aa1f40cc531e4ba269d6434cad28e660c4d327f2527a13",
-    "rss.xml": "b8ee49da04d64f56701b946e369888d9d7f38fd26f81ecda46e571c3d0b6770f",
+    "rss.xml": "315befad29cfad3c790ca6059412a2c31c78b79b08467b22a844e2f222dc2433",
     "seuraa/index.html": "8a1e4c6015c16d1a09ccdc2552ad79cd26446e25a2dbf1e09fb8815e2abfb034",
     "sitemap-poistuvat.xml": "c1ba197b6d1a14df969ea73ad255bb40080c9fa122bb9afbda3ba0b6e081b121",
-    "sitemap.xml": "48e9610cf23f34d75ba18f21a02551403ad325ce361f3a6589e216a9d0479f97",
+    "sitemap.xml": "670722e07a13f4ac3f6f36d8d3376c2317dbcdc543e48248c609189ee181f8e4",
     "syysloma-2026/index.html": "0e175861b795bec8540f1becba3ef1dc336fcabc4bb1a4133dfc9484389c4d4c",
     "talous/menetelma/index.html": "eff1e4129e060c855588233bbbdbef89eba587d1a99510abc5bc0136be305979",
-    "tanaan/index.html": "0553fe881aac69784b03c0d4da76c23de1d6b831b523748f386e7e234dc7a340",
+    "tanaan/index.html": "17626e6a8a8f2be49343ece6318ea90f62b4dedb7bfb5c7ec744b7100c071a19",
     "tietoja/index.html": "1b92ea55793455018ed1c65ac4301a19bff1619517acc740c437f81be2d704c4",
     "tietosuoja/index.html": "5c26723a5d790d9b1bae932fcb779d7c1dfcccbef022d51e6e3872249230a654",
-    "tuoreimmat/index.html": "e1a93729ad5b0da13ff31d466c888e8dbbf46d3ad76cb822ed3c0d990176686f",
+    "tuoreimmat/index.html": "08897352a51cfa67ee5d762c7f3a4391d01c89cfa4a80ad01d912c2a99f32c4e",
     "tuoreimmat/sivu/10/index.html": "fc1a24c69ea15ad389505989dedbda3643b134f19e1f5d0972643107c68bccfd",
     "tuoreimmat/sivu/11/index.html": "1a70169dc4c97fde05ac0ea310a2f93395ae7c2f5daaf4713a1e612bad87c6c5",
     "tuoreimmat/sivu/12/index.html": "05e3feeab13dc6890b2b0da5656052b3a8887d838a2241147f1aec6a5194adf6",
@@ -5052,6 +4751,7 @@
     "uutiset/vanhat-omakotitalot-halpenivat-1-6-prosenttia-vuodessa-beceaf944971/index.html": "28d3428777dd28fcb03eb64a5d3d6310bd125d91c9bfdc526a8a46e4339cbedf",
     "uutiset/vanhempien-stressi-oli-yhteydessa-taaperon-tunnetaitoihin-3db7d9c3e042/index.html": "4031f871f0a038b32a67481ddc5d31ab448698661b7e3c150b311494c75758e7",
     "uutiset/vanhojen-asuntojen-hintojen-lasku-hidastui-syyskuussa-392a19f707c8/index.html": "47040252f2dce81dcd80d5f720aa0ebf96541323bdf4bbf8ad29b1e2cf846ac8",
+    "uutiset/vanhojen-osakeasuntojen-hinnat-laskivat-2-8-prosenttia-cede4ac61243/index.html": "1feaa38f5badd75e7eecad29e9ac1da3934d155ca1547bc55ebca0f2a6ba047b",
     "uutiset/vantaa-avasi-ensilumenladut-hakunilaan-petikkoon-03bdcbd22b71/index.html": "4589b2808035ebe5217d8bcb7777596870177f5fa77b58e9e676f80206739f6d",
     "uutiset/vantaa-etsii-yli-15-metrista-joulukuusta-tikkurilantorille-395b0e464845/index.html": "0454a20a27b9d6f218da46ce2af31c8cb927813c03067e22884e51fe66d2fc29",
     "uutiset/vantaa-haastaa-kunnat-luontoterveysvuoteen-2027-31c76d776a4f/index.html": "a79d60f93b809ff17797d29b9d01b9c00bf51892e9af5465dc13fa0b2e28def9",
@@ -5167,109 +4867,108 @@
     "uutiset/zelenskyin-vierailu-katkaisee-liikennetta-helsingissa-6d2e6fa949b4/index.html": "2bb0409cf15a957de6ecb06edb84a33419b71fd4962a07afe2f75ea502aa1f23",
     "uutiset/zelenskyin-vierailu-paattyi-liikenne-palautuu-normaaliksi-6fab564c2db2/index.html": "2d006a9c40765632e7c7b6838b2f0a73d3ecbd6671c2d25a91ddd0cd5a2fb462"
   },
-  "schema_version": 4,
-  "release_kind": "site_refresh",
-  "anchor_job_id": "c9323addda8b2594b2eb36b363fa2cacd22599ec446c1869cfd74a6ad4c67bd5",
-  "anchor_article_file": "uutiset/espooseen-45-euron-kuukausipysakointi-20-alueelle-c9323addda8b/index.html",
-  "style_sha256": "33b7591ea4764f1bc2c48ed7d4e930d170d34c23aef5f03adaac22b385b6f233",
+  "schema_version": 2,
   "packet": {
     "fixture": false,
     "image": {
-      "alt": "Kuvituskuva: Autoja on pysäköity peräkkäin asfalttikadun reunaan, ja vieressä kulkee jalkakäytävä puiden ja talojen lomassa.",
-      "caption": "Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.",
+      "alt": "AI-generoitu kuva: Vaalean kerrostalon julkisivussa on parvekkeita ja ikkunarivejä, ja edustalla on märkä asfalttipiha sekä lehdettömiä koivuja.",
+      "attempts": 1,
+      "caption": "AI-generoitu kuva. Ei valokuva tapahtumasta.",
       "classifier_output": {
-        "category": "Kotimaa",
+        "category": "Talous",
         "concepts": [
           {
-            "depictable_scene": "Rivi tavallisia henkilöautoja pysäköitynä peräkkäin asfalttikadun reunakiven viereen. Taustalla näkyy tavanomaisia kerrostaloja ja jalkakäytävä pilvisen päivän tasaisessa valossa.",
+            "depictable_scene": "Tavallinen suomalainen elementtikerrostalo ulkoa kuvattuna pilvisenä marraskuun päivänä: vaalea betonijulkisivu, säännölliset ikkunarivit ja parvekkeet, etualalla märkä asfalttipiha ja lehdettömiä koivuja.",
             "must_avoid": [
               "people, faces, hands or other body parts",
-              "readable text, licence plates or logos",
-              "parking garage interior",
-              "identifiable real building in a generated image"
+              "charts, graphs, bars and curves",
+              "readable text, signs or logos",
+              "identifiable real landmark building",
+              "skyscrapers or luxury new-build towers"
             ],
             "must_show": [
-              "row of cars parked along a street",
-              "street curb"
+              "concrete apartment building facade with balconies",
+              "rows of windows"
             ],
             "rank": 1,
             "safe_to_generate": true,
             "search_queries": [
-              "Espoo kadunvarsipysäköinti",
-              "cars parked along street",
-              "street parking Espoo Finland",
-              "parallel parked cars curb"
+              "suomalainen kerrostalo",
+              "kerrostalo parvekkeet julkisivu",
+              "Finnish apartment building",
+              "concrete apartment block balconies Finland"
             ],
-            "subject": "Kadunvarteen pysäköidyt autot, maksullista pysäköintiä Espoossa"
+            "subject": "vanhat osakeasunnot suomalaisessa kerrostalossa"
           },
           {
-            "depictable_scene": "Todellinen espoolainen metro- tai juna-asema ulkoa kuvattuna. Asemarakennus ja sen viereinen katu tai pysäköintialue autoineen näkyvät samassa kuvassa, ja ohikulkijoita voi näkyä taustalla.",
+            "depictable_scene": "Todellinen valokuva vantaalaisesta asuinalueesta, jossa näkyy useita asuinkerrostaloja ikkunoineen ja parvekkeineen sekä talojen välistä pihaa tai katua.",
             "must_avoid": [
-              "station outside Espoo",
-              "underground platform only",
-              "close-up of identifiable people"
+              "people as the main subject",
+              "airport or shopping centre as the main subject",
+              "buildings located in another city",
+              "charts, graphs, bars and curves"
             ],
             "must_show": [
-              "station building exterior",
-              "street or parking area beside the station"
+              "residential apartment buildings"
             ],
             "rank": 2,
             "safe_to_generate": false,
             "search_queries": [
-              "Espoo metroasema",
-              "Espoo railway station exterior",
-              "Espoo metro station building",
-              "Espoon juna-asema pysäköinti"
+              "Vantaa kerrostalo",
+              "Vantaa apartment buildings",
+              "Myyrmäki Vantaa kerrostalot",
+              "Tikkurila Vantaa asuinkerrostalo"
             ],
-            "subject": "Espoo: metro- ja juna-asemien ympäristöt, joihin maksullista pysäköintiä on laajennettu"
+            "subject": "Vantaa ja sen kerrostalot"
           },
           {
-            "depictable_scene": "Asfalttiin valkoisilla viivoilla maalattuja pysäköintiruutuja kadun reunassa. Yksi ruutu on vapaana kahden pysäköidyn henkilöauton välissä, ja asfaltin karkea pinta ja kuluneet maaliviivat erottuvat selvästi.",
+            "depictable_scene": "Matala suomalainen tiilirivitalo loppusyksyn pihalla: vierekkäiset samanlaiset ulko-ovet, punatiilinen julkisivu, loiva katto, pensasaita ja kostea nurmikko harmaassa päivänvalossa.",
             "must_avoid": [
               "people, faces, hands or other body parts",
-              "readable text, licence plates or logos",
-              "disabled parking symbol",
-              "parking garage interior"
+              "charts, graphs, bars and curves",
+              "readable text, house numbers, signs or logos",
+              "British style Victorian terraces"
             ],
             "must_show": [
-              "white painted parking lines on asphalt",
-              "empty parking space between parked cars"
+              "low brick row house",
+              "adjacent identical front doors"
             ],
             "rank": 3,
             "safe_to_generate": true,
             "search_queries": [
-              "empty parking space street",
-              "parking lines asphalt",
-              "pysäköintiruutu asfaltti",
-              "white painted parking bay markings"
+              "suomalainen rivitalo",
+              "rivitalo tiilijulkisivu piha",
+              "Finnish row house",
+              "brick terraced house Finland"
             ],
-            "subject": "Kadun pysäköintipaikkojen maalatut ruudut"
+            "subject": "rivitaloasunnot"
           }
         ],
         "version": "article-first-v1"
       },
-      "credit": "Photo by Linus Belanger on Unsplash",
-      "depicted": null,
-      "generated": false,
-      "hotlink": true,
-      "license": "Unsplash License",
-      "license_url": "https://unsplash.com/license",
+      "credit": "AI-kuvitus",
+      "depicted": "A light grey concrete apartment building with balconies, regular rows of windows and a recessed entrance. Wet asphalt, fallen leaves, grass and leafless birch trees fill the foreground. No people or readable text are visible.",
+      "generated": true,
+      "license": "AI-generated image",
+      "license_url": "https://uutistenlukija.fi/ai-kuvat/",
+      "local_path": "media/fe875e48de8d90f07c4817a3b2c0284095c2a724fcc3b9063aadf5a4e0a1943e.jpg",
+      "model": "codex-oauth:gpt-image-2",
       "pixel_review": {
-        "alt_fi": "Autoja on pysäköity peräkkäin asfalttikadun reunaan, ja vieressä kulkee jalkakäytävä puiden ja talojen lomassa.",
+        "alt_fi": "Vaalean kerrostalon julkisivussa on parvekkeita ja ikkunarivejä, ja edustalla on märkä asfalttipiha sekä lehdettömiä koivuja.",
         "approved": true,
-        "article_text_sha256": "86045fd18ed52e76b77cb01134401a50720c977cf1dc5b2f03b32170d2c35ed5",
-        "concept_sha256": "93c87b61d1cc472783d8f4f9dd320396ecb11449c6d538d608000e32cb3f3a6e",
-        "description": "A row of cars is parked along a residential street beside a curb, with a sidewalk, trees and houses visible in warm sunlight. The photograph is soft-focused.",
-        "fit_score": 8,
-        "image_sha256": "f6f6b33e8ca2aa5b9b3ae6b5751bffd26b27883a5314d906902fc8ca8fa95f50",
+        "article_text_sha256": "182c209bbc14bc78625c6bd74df988aa473365f3526a3c3e37ac83a750fb54ca",
+        "concept_sha256": "b8608deb3870c5ca1b665452ac3b5c510a4cd22c45bfb4613be3db9afdaab142",
+        "description": "A light grey concrete apartment building with balconies, regular rows of windows and a recessed entrance. Wet asphalt, fallen leaves, grass and leafless birch trees fill the foreground. No people or readable text are visible.",
+        "fit_score": 9,
+        "image_sha256": "fe875e48de8d90f07c4817a3b2c0284095c2a724fcc3b9063aadf5a4e0a1943e",
         "model": "codex-oauth:gpt-6.1-sol",
         "must_show_visible": [
           true,
           true
         ],
         "no_people": true,
-        "reason": "The parked cars and visible curb concretely illustrate the article's subject of curbside parking and match both required elements. The image does not establish an Espoo location or paid parking, and its soft focus limits detail.",
-        "reviewed_at": "2026-12-22T19:02:54.260840+00:00",
+        "reason": "The visible apartment block closely matches the selected scene and concretely illustrates the apartment housing discussed in the article. It does not establish ownership, location or price changes, but makes no such documentary claims. No visible defects conflict with the concept.",
+        "reviewed_at": "2026-12-23T06:56:10.951306+00:00",
         "text_audit": {
           "examples": [],
           "readable_text_present": false
@@ -5278,154 +4977,78 @@
       "pixels": {
         "height": 1024,
         "mode": "RGB",
-        "variance": 14452.7,
+        "variance": 5424.7,
         "width": 1536
       },
+      "prompt_sha256": "32192321e130d9d4faecf2e93488c231f7076dfbbcd178e73c9fb6b089938c26",
+      "prompt_version": "imagery-v4-article-first-exact-concept",
       "relevance_check": {
         "accepted": true,
-        "evidence": "A row of cars is parked along a residential street beside a curb, with a sidewalk, trees and houses visible in warm sunlight. The photograph is soft-focused.",
+        "evidence": "Tavallinen suomalainen elementtikerrostalo ulkoa kuvattuna pilvisenä marraskuun päivänä: vaalea betonijulkisivu, säännölliset ikkunarivit ja parvekkeet, etualalla märkä asfalttipiha ja lehdettömiä koivuja.",
         "matched": [
-          "along",
-          "cars",
-          "curb",
-          "parked",
-          "row",
-          "street"
+          "concrete apartment building facade with balconies",
+          "rows of windows"
         ],
-        "method": "vision",
-        "reason": "Exact-pixel full-article score meets the 8/10 threshold"
+        "method": "generation",
+        "reason": "generated from the accepted scene"
       },
+      "review_note": "Tekoälyn tuottama kuva vastaa valittua konkreettista aihetta. Artikkeli kertoo selvästi, ettei kuva ole valokuva tapahtumasta. Kuva ei esitä tunnistettavaa todellista henkilöä.",
       "selection_evidence": {
-        "article_text_sha256": "86045fd18ed52e76b77cb01134401a50720c977cf1dc5b2f03b32170d2c35ed5",
-        "decision_sha256": "1b8cd237c1a15ee05b6193420b547558b27faa1e56a9d4d2f70548961dc47947",
+        "article_text_sha256": "182c209bbc14bc78625c6bd74df988aa473365f3526a3c3e37ac83a750fb54ca",
+        "decision_sha256": "0e3235fb1dfd34440637233eea21d49cdba2ae7978f6ef1b36db780160a99a40",
         "minimum_real_fit": 8,
         "searches": [
           {
             "candidates": [],
             "concept_rank": 1,
             "outcome": "no_qualifying_candidate",
-            "provider": "source-news",
+            "provider": "pexels",
             "queries": [
-              "cited source image"
+              "suomalainen kerrostalo",
+              "kerrostalo parvekkeet julkisivu",
+              "Finnish apartment building"
             ]
           },
           {
             "candidates": [
-              {
-                "approved": false,
-                "fit_score": 6,
-                "image_sha256": "a5a97c0bfd2b42341257ff152bd46f0f1ffa754d3a02d314a69f61d5a2dfbbb9",
-                "license": "CC BY-SA 3.0",
-                "reason": "The cars and curb match the selected scene, but this streetscape does not establish a concrete connection to Espoo or its parking areas. It provides only contextual street-parking imagery, and readable licence plates and signs conflict with the concept's exclusions.",
-                "source_url": "https://commons.wikimedia.org/wiki/File:Parked%20cars%20and%20houses%20along%20Catherine%20St,%20Macclesfield.jpg"
-              },
-              {
-                "approved": false,
-                "fit_score": 6,
-                "image_sha256": "f84463e2beed893245f98cbcd424a237c51a73eb25fc4ad15736615572b6513e",
-                "license": "CC BY-SA 2.0",
-                "reason": "The parked cars and curb match the selected scene, but this streetscape does not concretely illustrate Espoo's parking areas or monthly parking policy. Readable signs, licence plates and logos also conflict with the concept's exclusions.",
-                "source_url": "https://commons.wikimedia.org/wiki/File:Cars%20parked%20along%20Bridge%20Street,%20Omagh%20-%20geograph.org.uk%20-%206483060.jpg"
-              },
-              {
-                "approved": false,
-                "fit_score": 6,
-                "image_sha256": "2206c28adf7632129bb1be9133ccdd884f1a5f5d7fe4013526f36d4782b7898f",
-                "license": "CC BY-SA 2.0",
-                "reason": "The visible cars and curb match the selected street-parking scene, but the photograph does not establish a concrete connection to Espoo or its parking areas. It also contains a person and readable licence plates, contrary to the concept's exclusions.",
-                "source_url": "https://commons.wikimedia.org/wiki/File:Cars%20parked%20along%20High%20Street,%20Omagh%20-%20geograph.org.uk%20-%206514850.jpg"
-              },
               {
                 "approved": false,
                 "fit_score": 5,
-                "image_sha256": "864ec8d7c59a3356675f43d505675bfa11d50e6f335057e2c41b6b9eb7f2416c",
-                "license": "CC BY-SA 2.0",
-                "reason": "The parked vehicles and curb match the selected scene, but this generic shopping street does not concretely illustrate Espoo's parking areas or monthly parking policy. Readable shop signs and logos also conflict with the concept's exclusions.",
-                "source_url": "https://commons.wikimedia.org/wiki/File:Cars%20parked%20along%20Main%20Street,%20Dromore%20-%20geograph.org.uk%20-%206560345.jpg"
+                "image_sha256": "264afd280b5dbc511211355c39fe3204be0735e8b6f89dccd710e4be4ea66d7b",
+                "license": "Unsplash License",
+                "reason": "The wooden building provides only broad housing context for the article about old apartment prices. It does not show the selected concrete apartment building facade or balconies, although rows of windows are visible. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/a-red-house-with-white-trim-and-windows-DRkYiSg9lJk?utm_source=uutistenlukija&utm_medium=referral"
               }
             ],
-            "concept_rank": 1,
-            "outcome": "unavailable",
-            "provider": "wikimedia",
-            "queries": [
-              "Espoo kadunvarsipysäköinti",
-              "cars parked along street",
-              "street parking Espoo Finland"
-            ]
-          },
-          {
-            "candidates": [],
             "concept_rank": 1,
             "outcome": "no_qualifying_candidate",
-            "provider": "pexels",
-            "queries": [
-              "Espoo kadunvarsipysäköinti",
-              "cars parked along street",
-              "street parking Espoo Finland"
-            ]
-          },
-          {
-            "candidates": [
-              {
-                "approved": false,
-                "fit_score": 7,
-                "image_sha256": "7d0700c9e83782b81e028248581e8d9a82af929f6211e5bc539e918418ea5767",
-                "license": "Unsplash License",
-                "reason": "The parked cars and clearly visible curb directly illustrate the article's subject of curbside parking and match both required concept elements. The pixels do not establish Espoo or paid parking. Visible licence plates and badges conflict with the concept's avoidance preferences. Readable text is visible in the pixels.",
-                "source_url": "https://unsplash.com/photos/parked-cars-along-narrow-street-hThwZhGOZ3Y?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 6,
-                "image_sha256": "aaf19840961a19a5b82497ea492508822e3c4e2d3da7de57907b97c5cfa805a6",
-                "license": "Unsplash License",
-                "reason": "The parked cars and visible street curb match the selected scene, but the photograph provides no visible connection to Espoo or its paid parking areas. It offers only generic context for the article's specific municipal parking decision.",
-                "source_url": "https://unsplash.com/photos/row-of-parked-cars-on-a-street-with-houses-KF7sJt0m6D0?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 7,
-                "image_sha256": "98fa37a52c87c4cfffa4bcb578ac37046b0aed3acf6384b59d0ad4b4e8d272fc",
-                "license": "Unsplash License",
-                "reason": "The parked cars and curb match the selected scene, but the image provides only contextual support for Espoo's monthly parking policy, with no visible evidence connecting this street to Espoo or its parking areas. Visible pedestrians and readable signs and vehicle markings also conflict with the concept's exclusions.",
-                "source_url": "https://unsplash.com/photos/a-street-with-cars-parked-along-it-GPRiZzoH4pw?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": true,
-                "fit_score": 8,
-                "image_sha256": "f6f6b33e8ca2aa5b9b3ae6b5751bffd26b27883a5314d906902fc8ca8fa95f50",
-                "license": "Unsplash License",
-                "reason": "The parked cars and visible curb concretely illustrate the article's subject of curbside parking and match both required elements. The image does not establish an Espoo location or paid parking, and its soft focus limits detail.",
-                "source_url": "https://unsplash.com/photos/cars-parked-along-a-suburban-street-with-houses-aPVB9NVc2aI?utm_source=uutistenlukija&utm_medium=referral"
-              }
-            ],
-            "concept_rank": 1,
-            "outcome": "accepted",
             "provider": "unsplash",
             "queries": [
-              "Espoo kadunvarsipysäköinti",
-              "cars parked along street",
-              "street parking Espoo Finland"
+              "suomalainen kerrostalo",
+              "kerrostalo parvekkeet julkisivu",
+              "Finnish apartment building"
             ]
           },
           {
             "candidates": [],
-            "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
-            "provider": "source-news",
-            "queries": [
-              "cited source image"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 2,
+            "concept_rank": 1,
             "outcome": "no_qualifying_candidate",
             "provider": "wikimedia",
             "queries": [
-              "Espoo metroasema",
-              "Espoo railway station exterior",
-              "Espoo metro station building"
+              "suomalainen kerrostalo",
+              "kerrostalo parvekkeet julkisivu",
+              "Finnish apartment building"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 1,
+            "outcome": "no_qualifying_candidate",
+            "provider": "google",
+            "queries": [
+              "suomalainen kerrostalo",
+              "kerrostalo parvekkeet julkisivu",
+              "Finnish apartment building"
             ]
           },
           {
@@ -5434,53 +5057,40 @@
             "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "Espoo metroasema",
-              "Espoo railway station exterior",
-              "Espoo metro station building"
+              "Vantaa kerrostalo",
+              "Vantaa apartment buildings",
+              "Myyrmäki Vantaa kerrostalot"
             ]
           },
           {
             "candidates": [
               {
                 "approved": false,
-                "fit_score": 5,
-                "image_sha256": "ef218c9c6685f4a0d76afbd08063880dc4abb202f86d4ca415b74d74a2714511",
+                "fit_score": 6,
+                "image_sha256": "2453c0c936598e128827effa08c023a5a40b79f974e807f90f83e3243cb30adb",
                 "license": "Unsplash License",
-                "reason": "The main subject is a tram stop, with no clearly identifiable metro or railway station exterior or visible parking area. The scene provides only broad transport context for the article about monthly street parking fees in Espoo. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/a-train-track-going-down-the-middle-of-a-street--xc5mX3oojA?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 4,
-                "image_sha256": "97b8737dec93ee39bbd54d5bf8e0dc14f5930e10dced4214eaeabefbbdf0133c",
-                "license": "Unsplash License",
-                "reason": "The visible subject is a tram stop, not the selected exterior of a metro or railway station with an adjacent street or parking area. No station building or parking area is clearly visible, and the scene does not concretely illustrate the article's monthly street-parking fee. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/a-white-and-blue-train-traveling-down-train-tracks-hKUfGIVzShc?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 4,
-                "image_sha256": "85e21b9b113b7b06bdd894d47bdd0f58cb67b536fbe9f6a6c63a89499166c93b",
-                "license": "Unsplash License",
-                "reason": "The main subject is a tram stop, not the selected metro or railway station exterior. No station building or adjacent parking area is clearly visible, and the scene does not concretely illustrate the article's street-parking fees. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/a-silver-and-black-train-traveling-down-train-tracks-CTt6XzEZHks?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 2,
-                "image_sha256": "1604776a94abc0824c23fa60925927052c7adcb937ec056d328f10abcf6f1c73",
-                "license": "Unsplash License",
-                "reason": "The image shows an interior escalator, with neither a station building exterior nor an adjacent street or parking area visible. It does not concretely illustrate the article's parking changes, and its location cannot be verified from the pixels. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/an-escalator-in-a-building-with-a-person-sitting-on-it-GiKAFd4CC-o?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The housing provides contextual relevance to the article, but the main scene does not clearly show residential apartment buildings with balconies. The pixels also do not establish the selected Vantaa setting. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/residential-neighborhood-in-green-valley-eiXUhhhIx74?utm_source=uutistenlukija&utm_medium=referral"
               }
             ],
             "concept_rank": 2,
             "outcome": "no_qualifying_candidate",
             "provider": "unsplash",
             "queries": [
-              "Espoo metroasema",
-              "Espoo railway station exterior",
-              "Espoo metro station building"
+              "Vantaa kerrostalo",
+              "Vantaa apartment buildings",
+              "Myyrmäki Vantaa kerrostalot"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 2,
+            "outcome": "no_qualifying_candidate",
+            "provider": "wikimedia",
+            "queries": [
+              "Vantaa kerrostalo",
+              "Vantaa apartment buildings",
+              "Myyrmäki Vantaa kerrostalot"
             ]
           },
           {
@@ -5489,29 +5099,9 @@
             "outcome": "no_qualifying_candidate",
             "provider": "google",
             "queries": [
-              "Espoo metroasema",
-              "Espoo railway station exterior",
-              "Espoo metro station building"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 3,
-            "outcome": "no_qualifying_candidate",
-            "provider": "source-news",
-            "queries": [
-              "cited source image"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 3,
-            "outcome": "no_qualifying_candidate",
-            "provider": "wikimedia",
-            "queries": [
-              "empty parking space street",
-              "parking lines asphalt",
-              "pysäköintiruutu asfaltti"
+              "Vantaa kerrostalo",
+              "Vantaa apartment buildings",
+              "Myyrmäki Vantaa kerrostalot"
             ]
           },
           {
@@ -5520,9 +5110,9 @@
             "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "empty parking space street",
-              "parking lines asphalt",
-              "pysäköintiruutu asfaltti"
+              "suomalainen rivitalo",
+              "rivitalo tiilijulkisivu piha",
+              "Finnish row house"
             ]
           },
           {
@@ -5531,9 +5121,20 @@
             "outcome": "no_qualifying_candidate",
             "provider": "unsplash",
             "queries": [
-              "empty parking space street",
-              "parking lines asphalt",
-              "pysäköintiruutu asfaltti"
+              "suomalainen rivitalo",
+              "rivitalo tiilijulkisivu piha",
+              "Finnish row house"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 3,
+            "outcome": "no_qualifying_candidate",
+            "provider": "wikimedia",
+            "queries": [
+              "suomalainen rivitalo",
+              "rivitalo tiilijulkisivu piha",
+              "Finnish row house"
             ]
           },
           {
@@ -5542,171 +5143,162 @@
             "outcome": "no_qualifying_candidate",
             "provider": "google",
             "queries": [
-              "empty parking space street",
-              "parking lines asphalt",
-              "pysäköintiruutu asfaltti"
+              "suomalainen rivitalo",
+              "rivitalo tiilijulkisivu piha",
+              "Finnish row house"
             ]
           }
         ],
         "selected": {
           "concept_rank": 1,
-          "fit_score": 8,
-          "image_sha256": "f6f6b33e8ca2aa5b9b3ae6b5751bffd26b27883a5314d906902fc8ca8fa95f50",
-          "kind": "real"
+          "fit_score": 9,
+          "image_sha256": "fe875e48de8d90f07c4817a3b2c0284095c2a724fcc3b9063aadf5a4e0a1943e",
+          "kind": "generated"
         },
         "version": "article-first-v1"
       },
-      "source_url": "https://unsplash.com/photos/cars-parked-along-a-suburban-street-with-houses-aPVB9NVc2aI?utm_source=uutistenlukija&utm_medium=referral",
-      "stock_provenance": {
-        "download_tracking": {
-          "successful": true,
-          "url": "https://api.unsplash.com/photos/aPVB9NVc2aI/download?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw5fHxjYXJzJTIwcGFya2VkJTIwYWxvbmclMjBzdHJlZXR8ZW58MHwwfHx8MTc5Nzk2NjEyN3ww"
-        },
-        "image_url": "https://images.unsplash.com/photo-1778961419964-8d440523c5e3?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw5fHxjYXJzJTIwcGFya2VkJTIwYWxvbmclMjBzdHJlZXR8ZW58MHwwfHx8MTc5Nzk2NjEyN3ww&w=1536&q=80&fm=jpg&fit=crop",
-        "photo_id": "aPVB9NVc2aI",
-        "photo_url": "https://unsplash.com/photos/cars-parked-along-a-suburban-street-with-houses-aPVB9NVc2aI?utm_source=uutistenlukija&utm_medium=referral",
-        "photographer": "Linus Belanger",
-        "photographer_url": "https://unsplash.com/@linusbelanger?utm_source=uutistenlukija&utm_medium=referral",
-        "provider": "unsplash",
-        "query": "cars parked along street",
-        "retrieved_at": "2026-12-22T19:02:40Z"
-      },
-      "stock_provenance_sha256": "a3f8688ee207f0e099dc23c5d4017c9551b6d425cb252f3eeca38afab5817fab",
-      "url": "https://images.unsplash.com/photo-1778961419964-8d440523c5e3?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw5fHxjYXJzJTIwcGFya2VkJTIwYWxvbmclMjBzdHJlZXR8ZW58MHwwfHx8MTc5Nzk2NjEyN3ww&w=1536&q=80&fm=jpg&fit=crop"
+      "sha256": "fe875e48de8d90f07c4817a3b2c0284095c2a724fcc3b9063aadf5a4e0a1943e",
+      "source_url": "https://uutistenlukija.fi/ai-kuvat/",
+      "subject": "vanhat osakeasunnot suomalaisessa kerrostalossa",
+      "url": "https://uutistenlukija.fi/media/fe875e48de8d90f07c4817a3b2c0284095c2a724fcc3b9063aadf5a4e0a1943e.jpg"
     },
     "publication_basis": {
       "policy": "official-text-v1",
-      "policy_sha256": "d01ef84b79a4da8fa0dfa006a670e7fcb06acd84f4a5adaa43a0536b0f4742c8",
-      "provider": "espoo",
+      "policy_sha256": "e6deae40a5a9b26d7e85ad9fe34f4204cfd3948180e8aae1f0c39d75e519c758",
+      "provider": "stat",
       "related_sources": 0,
-      "source_fields_sha256": "b93084c2720754d779f4d252a98e29ab4dfa6f698d69471ae371a4b4ba29f52c",
-      "source_sha256": "ed0b280093dd47330a176265f14dbe6dfa637d95ec71c2fda6d78b000a76ca83"
+      "source_fields_sha256": "fa1175a54739c8f708a9faf0333a970f95c385f6887c71dffba506513fd699a8",
+      "source_sha256": "012fc5151b14c51632603115296416be5fa3cc97af05fd2b4f92b36d67cc975a"
     },
     "sources": [
       {
         "id": "A",
-        "published_at": "2026-12-21T18:21:53+00:00",
-        "publisher": "Espoon kaupunki",
+        "published_at": "2026-12-23T06:00:00.000Z",
+        "publisher": "Tilastokeskus",
         "reuse": {
           "changes": "Itsenäinen suomenkielinen uutisteksti; lähteen tietoja on tiivistetty.",
-          "license": "Espoo.fi-sivuston oikeudet: lehdistötiedotteet, uutiset ja muu julkiseksi tarkoitettu materiaali on vapaata julkaistavaksi; lähde on hyvä mainita",
-          "url": "https://www.espoo.fi/fi/tietoa-espoofi-sivustosta"
+          "license": "Creative Commons Nimeä 4.0 Kansainvälinen (CC BY 4.0): kopiointi, muokkaus ja edelleenjako sallittu, myös kaupallisiin tarkoituksiin; koskee tekstejä, taulukoita ja tilastokuvioita; lähde merkittävä (Lähde: Tilastokeskus)",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "url": "https://stat.fi/fi/tietoa-meista/tutustu-tilastokeskukseen/lainsaadanto/kayttoehdot"
         },
-        "text": "Espoon kaupunginhallitus päätti ottaa käyttöön kuukausimaksullisen pysäköinnin ja hyväksyi 20 erillistä maksualuetta. Kuukausimaksu on 45 euroa yhdellä alueella.\nEspoo on laajentanut maksullista pysäköintiä vuoden 2026 aikana kaupungin viiteen kaupunkikeskukseen sekä metro- ja juna-asemien ympäristöihin. Asukkailta on tullut runsaasti palautetta muutoksesta, minkä vuoksi kaupunki alensi pysäköinnin tuntihintoja lokakuussa. Nyt käyttöön otetaan kuukausimaksullinen pysäköinti. Kaupunginhallitus päätti muuttaa hinnoittelua niin, että kuukausimaksun hinta on 45 e/kk yhdellä liitteen 1 mukaisella alueella.\nKaupunginhallituksen 21.12.2026 esityslistan liite 1: Kuukausimaksullisen pysäköinnin alueet\nKaupunginhallitus toteaa, että talousarvioneuvotteluissa päätetyn mukaisesti vuoden 2027 alussa käsitellään erillisenä asiana pienyritysten asiakaspysäköintikysymys. Lisäksi kaupunginhallitus kehottaa selvittämään, voidaanko yrityksille ottaa käyttöön pysäköintitunnus, jolla olisi mahdollista pysäköidä kaikilla liitteen 1 mukaisilla 20 alueilla.\nKaupunginhallitukselle tuodaan kesäkuussa osana seurantaa selvitys asuinpaikkaan sidotun asukaspysäköintitunnuksen tarpeesta ja mahdollisuudesta sekä kaupungin oman järjestelmän käyttöönotosta. Espoon seurakuntayhtymän hautaustoimen eteen valmistellaan yhdessä yhtymän kanssa riittävät opasteet, parkkipaikkojen lunastus tai muu parkkiratkaisu, joka on ikäihmisille helposti ymmärrettävä.\nKuukausimaksun käyttöönoton vaikutusta pysäköintiin seurataan ja arvioidaan aktiivisesti ja sen vaikutuksista raportoidaan kaupunginhallitukselle tarvittaessa ja vähintään vuoden 2027 kesäkuussa ja marraskuussa. Samalla tarkastellaan aluerajauksia ja alueiden pysäköintitarjonnassa ja -hinnoittelussa tapahtuneita muutoksia sekä seurataan vaikutusta markkinaehtoiseen pysäköintiin.\nLisäksi kaupunginhallitus kehottaa kaupunkisuunnittelukeskusta priorisoimaan kaavahankkeita, joilla on tarkoitus lisätä alueen pysäköintitarjontaa.\nMuun kuin kuukausimaksullisen kadunvarsipysäköinnin tuntihinnat pidetään toistaiseksi nykyisellä tasolla, eli vyöhykkeellä 1 tuntihinta on edelleen kaksi euroa ja vyöhykkeellä 2 yhden euron.\nPääkaupunkiseudun Kierrätyskeskus Oy:n omistajalinjaukset\nKaupunginhallitus hyväksyi Pääkaupunkiseudun Kierrätyskeskus Oy:n omistajalinjaukset. Omistajalinjaukset päivitetään ja hyväksytään valtuustokausittain. Yhteisökohtaiset omistajalinjaukset määrittelevät omistuksen tarkoituksen ja pitkän aikavälin tahtotilan. Omistajalinjausten avulla varmistetaan, että Espoon konserniyhteisöt palvelevat kaupungin ja sen asukkaiden etua myös tulevaisuudessa.\nEspoon kaupunki omistaa Pääkaupunkiseudun Kierrätyskeskus Oy:stä 7,7 prosenttia. Yhtiö järjestää kestävään elämäntapaan ja kiertotalouteen liittyviä palveluita sekä tavaran ilmaista ja maksullista uudelleenkäyttöä pääkaupunkiseudulla. Kaupunginhallitus tarkensi omistajalinjauksia siten, että linjauksista poistettiin kohta: ”Omistuksesta voidaan tarvittaessa luopua, mikäli yhtiön toiminta ei tuota kaupungille strategista lisäarvoa.”\nNuorisovaltuuston aloitteet ja kannanotot 2026\nKaupunginhallitus merkitsi omalta osaltaan tiedoksi yhteenvedon nuorisovaltuuston aloitteista ja kannanotoista vuonna 2026. Yhteenveto etenee seuraavaksi valtuuston käsittelyyn.\nNuorisovaltuusto hyväksyi vuonna 2026 kaksitoista aloitetta ja viisi kannanottoa. Aloitteet koskivat erityisesti koulutusta ja oppimisympäristöjä, nuorten osallisuutta, liikkumista sekä nuorten hyvinvointia.\n---\nLisäksi kaupunginhallitus käsitteli vastauksia valtuustokysymyksiin ja valtuustoaloitteisiin.\nJupperin uuden kirjaston yhteiskäyttötiloja koskevan valtuustokysymyksen osalta kaupunginhallitus totesi, että jatkovalmistelussa varmistetaan tilojen suunnittelussa ja toteutuksessa kirjaston ilta- ja viikonloppukäyttö, kuten valtuusto päätti.\nValtuustoaloite uudenvuoden ilotulitteiden käytön kieltämiseksi yksityishenkilöiltä palauttiin uudelleen valmisteltavaksi siten, että 1) vastaukseen sisällytetään Espoon kaupungin tahtotila rajoittaa ilotulitteiden käyttöä yksityishenkilöiltä, ja 2) valmistellaan Espoon kaupungin aloite Länsi-Uudenmaan hyvinvointialueen pelastusviranomaiselle ilotulitteiden käyttökieltoalueiden määrittämiseksi Espoossa, ensisijaisesti Espoon kaupunkikeskuksiin.\nMuut asiat päätettiin esitysten mukaan.\nKaupunginhallituksen esityslistat ja pöytäkirjat",
-        "title": "Kaupunginhallitus: Kuukausimaksullinen pysäköinti käyttöön 20 alueella",
-        "url": "https://www.espoo.fi/fi/uutiset/2026/12/kaupunginhallitus-kuukausimaksullinen-pysakointi-kayttoon-20-alueella"
+        "text": "Tilastokeskuksen ennakkotietojen mukaan vanhojen osakeasuntojen hinnat laskivat koko maassa 2,8 % marraskuussa 2026 verrattuna vuotta aiempaan. Hinnat laskivat kaikissa suurissa kaupungeissa. Eniten hinnat laskivat Vantaalla (-4,3 %) ja Turussa (-4,3 %). Edelliseen kuukauteen verrattuna hinnat laskivat koko maassa 1,1 %.\nSisältöä ladataan\nKeskeisiä poimintoja\nVanhojen osakeasuntojen hinnat laskivat marraskuussa 2026 kuudessa suurimmassa kaupungissa 1,3 % ja suurten kaupunkien ulkopuolella 5,4 % verrattuna vuotta aiempaan.\nVanhojen osakeasuntojen hinnat laskivat pääkaupunkiseudulla 0,8 % vuoden takaisesta ja 0,1 % edelliskuusta.\nKerrostaloasuntojen hinnat laskivat koko maassa 3,3 % ja rivitaloasuntojen hinnat 1,5 % vuoden takaiseen verrattuna.\nKiinteistönvälittäjien kautta tehtiin marraskuussa 6,3 % vähemmän vanhojen kerros- ja rivitaloasuntojen kauppoja kuin vuotta aikaisemmin.",
+        "title": "Vanhojen osakeasuntojen hinnat laskivat 2,8 % vuoden takaisesta marraskuussa 2026",
+        "url": "https://stat.fi/fi/julkaisu/cmetmncplkwqw07uednfd0y6d"
       }
     ],
-    "story_key": "url:https://www.espoo.fi/fi/uutiset/2026/12/kaupunginhallitus-kuukausimaksullinen-pysakointi-kayttoon-20-alueella",
+    "story_key": "url:https://stat.fi/fi/julkaisu/cmetmncplkwqw07uednfd0y6d",
     "supporting_documents": [
       {
         "id": "RIGHTS",
         "purpose": "text reuse permission; not news or image evidence",
-        "retrieved_at": "2026-12-22T19:00:46.320880+00:00",
-        "sha256": "a08dd5ee5a3db653f56048f13842eedcb33d3e460162f17f1fedda77841e8653",
-        "text": "Oikeudet\nEspoo.fi-verkkopalvelussa olevan aineiston oikeudet kuuluvat Espoon kaupungille, ellei toisin mainita. Sivuston sisältöön voi linkittää vapaasti, kun linkki avaa koko sivuston.\nLehdistötiedotteet, uutiset ja muu julkiseksi tarkoitettu materiaali on vapaata julkaistavaksi. Lähde on hyvä mainita julkaisun yhteydessä.\nEspoon kaupungin sivuilta on linkkejä myös muihin sivustoihin. Espoon kaupunki ei vastaa tällaisten ulkopuolisten palveluntarjoajien palvelujen sisällöstä, saatavuudesta, tietojen oikeellisuudesta taikka omistus- tai tekijänoikeuksista.\n",
-        "url": "https://www.espoo.fi/fi/tietoa-espoofi-sivustosta"
+        "retrieved_at": "2026-12-23T06:50:46.289843+00:00",
+        "sha256": "7c3b92dd0939a9382ef6abdb4ad22ccdd00ce4bd0d1fe1b75b96f71f4c449646",
+        "text": "Käyttöehdot\nMiten voit käyttää Tilastokeskuksen tietoja?\nPääperiaate: Voit käyttää Tilastokeskuksen tilastotietoja ja tekstejä, kunhan mainitset lähteeksi Tilastokeskuksen.\nTilastokeskuksen avoimen datan aineistoja ja verkkopalvelun julkisia sisältöjä koskee Creative Commons Nimeä 4.0 Kansainvälinen -käyttölupa. Luvan mukaisesti saat kopioida, muokata ja jakaa näitä aineistojamme edelleen joko alkuperäisessä tai muokatussa muodossa. Saat myös yhdistää aineistoja muihin aineistoihin ja käyttää aineistoja myös kaupallisiin tarkoituksiin. Tämä lupa koskee esimerkiksi tekstejä, taulukoita ja tilastokuvioita.\nKun käytät näitä aineistoja tai jaat niitä eteenpäin, merkitse lähteeksi vähintään Tilastokeskus (Lähde: Tilastokeskus).\nLisätietoa CC BY Nimeä 4.0 Kansainvälinen -käyttöluvasta (creativecommons.org)\nMitä lupa ei koske?\nLupa ei koske\nTilastokeskuksen sivuilla julkaistavia muiden organisaatioiden tuottamia tietoja. Ne ovat kunkin tiedontuottajan omien käyttöehtojen alaisia.\nvalokuvien ja kuvituskuvien käyttöä. Niiden tekijänoikeudet ovat joko kuvien tekijöillä tai Tilastokeskuksella. Tällaisen materiaalin käytöstä on aina sovittava erikseen.\ntoimeksiantoina ja maksullisina palveluina tuotettavia tietoja. Niiden käyttöehdot ovat sopimuskohtaisia.\nAineistojen oikeudet\nTilastokeskus on aineistojen tuottaja ja tekijänoikeuden haltija, ellei tuotteen, tiedon tai palvelun yhteydessä erikseen toisin ilmoiteta.\nMiten voit viitata aineistoon?\nLähdeviittauksen laajuus riippuu käyttöyhteydestä. Mainitse kuitenkin aina vähintään Tilastokeskus.\nKunkin tilaston sivulla on yksityiskohtainen kopioitava viittausohje kyseiseen tilastoon.\nKatso viittausohje-esimerkki väestörakennetilaston sivulta.\nEsimerkkejä viittaustavoista\nLähde: Tilastokeskus\nLähde: Tilastokeskus, väestörakenne\nSuomen virallinen tilasto (SVT): Kotimaan vesiliikenne [verkkojulkaisu]. Viiteajankohta: 2022, syyskuu. ISSN=2670-1952. Helsinki: Tilastokeskus [Viitattu: 21.5.2025]. Saantitapa: https://www.stat.fi/julkaisu/cktyfj0i028h80b50qy1up5dz\nSuomen virallinen tilasto (SVT): Väestörakenne [verkkojulkaisu]. ISSN = 1797-5379. Taulukko: 11rc -- Väestö iän (5-v.) ja sukupuolen mukaan, 1865-2024. Helsinki: Tilastokeskus [Viitattu 21.5.2025]. Saantitapa: https://pxdata.stat.fi/PxWeb/pxweb/fi/StatFin/StatFin__vaerak/statfin_vaerak_pxt_11rc.px/\nPostinumeroaluerajat, Tilastokeskus. Aineisto on ladattu Tilastokeskuksen rajapintapalvelusta 13.10.2024 lisenssillä CC BY 4.0.\nhttps://creativecommons.org/licenses/by/4.0/deed.fi",
+        "url": "https://stat.fi/fi/tietoa-meista/tutustu-tilastokeskukseen/lainsaadanto/kayttoehdot"
       }
     ]
   },
   "draft": {
-    "category": "Kotimaa",
+    "category": "Talous",
     "image": {
-      "alt": "Kuvituskuva: Autoja on pysäköity peräkkäin asfalttikadun reunaan, ja vieressä kulkee jalkakäytävä puiden ja talojen lomassa.",
-      "caption": "Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.",
+      "alt": "AI-generoitu kuva: Vaalean kerrostalon julkisivussa on parvekkeita ja ikkunarivejä, ja edustalla on märkä asfalttipiha sekä lehdettömiä koivuja.",
+      "attempts": 1,
+      "caption": "AI-generoitu kuva. Ei valokuva tapahtumasta.",
       "classifier_output": {
-        "category": "Kotimaa",
+        "category": "Talous",
         "concepts": [
           {
-            "depictable_scene": "Rivi tavallisia henkilöautoja pysäköitynä peräkkäin asfalttikadun reunakiven viereen. Taustalla näkyy tavanomaisia kerrostaloja ja jalkakäytävä pilvisen päivän tasaisessa valossa.",
+            "depictable_scene": "Tavallinen suomalainen elementtikerrostalo ulkoa kuvattuna pilvisenä marraskuun päivänä: vaalea betonijulkisivu, säännölliset ikkunarivit ja parvekkeet, etualalla märkä asfalttipiha ja lehdettömiä koivuja.",
             "must_avoid": [
               "people, faces, hands or other body parts",
-              "readable text, licence plates or logos",
-              "parking garage interior",
-              "identifiable real building in a generated image"
+              "charts, graphs, bars and curves",
+              "readable text, signs or logos",
+              "identifiable real landmark building",
+              "skyscrapers or luxury new-build towers"
             ],
             "must_show": [
-              "row of cars parked along a street",
-              "street curb"
+              "concrete apartment building facade with balconies",
+              "rows of windows"
             ],
             "rank": 1,
             "safe_to_generate": true,
             "search_queries": [
-              "Espoo kadunvarsipysäköinti",
-              "cars parked along street",
-              "street parking Espoo Finland",
-              "parallel parked cars curb"
+              "suomalainen kerrostalo",
+              "kerrostalo parvekkeet julkisivu",
+              "Finnish apartment building",
+              "concrete apartment block balconies Finland"
             ],
-            "subject": "Kadunvarteen pysäköidyt autot, maksullista pysäköintiä Espoossa"
+            "subject": "vanhat osakeasunnot suomalaisessa kerrostalossa"
           },
           {
-            "depictable_scene": "Todellinen espoolainen metro- tai juna-asema ulkoa kuvattuna. Asemarakennus ja sen viereinen katu tai pysäköintialue autoineen näkyvät samassa kuvassa, ja ohikulkijoita voi näkyä taustalla.",
+            "depictable_scene": "Todellinen valokuva vantaalaisesta asuinalueesta, jossa näkyy useita asuinkerrostaloja ikkunoineen ja parvekkeineen sekä talojen välistä pihaa tai katua.",
             "must_avoid": [
-              "station outside Espoo",
-              "underground platform only",
-              "close-up of identifiable people"
+              "people as the main subject",
+              "airport or shopping centre as the main subject",
+              "buildings located in another city",
+              "charts, graphs, bars and curves"
             ],
             "must_show": [
-              "station building exterior",
-              "street or parking area beside the station"
+              "residential apartment buildings"
             ],
             "rank": 2,
             "safe_to_generate": false,
             "search_queries": [
-              "Espoo metroasema",
-              "Espoo railway station exterior",
-              "Espoo metro station building",
-              "Espoon juna-asema pysäköinti"
+              "Vantaa kerrostalo",
+              "Vantaa apartment buildings",
+              "Myyrmäki Vantaa kerrostalot",
+              "Tikkurila Vantaa asuinkerrostalo"
             ],
-            "subject": "Espoo: metro- ja juna-asemien ympäristöt, joihin maksullista pysäköintiä on laajennettu"
+            "subject": "Vantaa ja sen kerrostalot"
           },
           {
-            "depictable_scene": "Asfalttiin valkoisilla viivoilla maalattuja pysäköintiruutuja kadun reunassa. Yksi ruutu on vapaana kahden pysäköidyn henkilöauton välissä, ja asfaltin karkea pinta ja kuluneet maaliviivat erottuvat selvästi.",
+            "depictable_scene": "Matala suomalainen tiilirivitalo loppusyksyn pihalla: vierekkäiset samanlaiset ulko-ovet, punatiilinen julkisivu, loiva katto, pensasaita ja kostea nurmikko harmaassa päivänvalossa.",
             "must_avoid": [
               "people, faces, hands or other body parts",
-              "readable text, licence plates or logos",
-              "disabled parking symbol",
-              "parking garage interior"
+              "charts, graphs, bars and curves",
+              "readable text, house numbers, signs or logos",
+              "British style Victorian terraces"
             ],
             "must_show": [
-              "white painted parking lines on asphalt",
-              "empty parking space between parked cars"
+              "low brick row house",
+              "adjacent identical front doors"
             ],
             "rank": 3,
             "safe_to_generate": true,
             "search_queries": [
-              "empty parking space street",
-              "parking lines asphalt",
-              "pysäköintiruutu asfaltti",
-              "white painted parking bay markings"
+              "suomalainen rivitalo",
+              "rivitalo tiilijulkisivu piha",
+              "Finnish row house",
+              "brick terraced house Finland"
             ],
-            "subject": "Kadun pysäköintipaikkojen maalatut ruudut"
+            "subject": "rivitaloasunnot"
           }
         ],
         "version": "article-first-v1"
       },
-      "credit": "Photo by Linus Belanger on Unsplash",
-      "depicted": null,
-      "generated": false,
-      "hotlink": true,
-      "license": "Unsplash License",
-      "license_url": "https://unsplash.com/license",
+      "credit": "AI-kuvitus",
+      "depicted": "A light grey concrete apartment building with balconies, regular rows of windows and a recessed entrance. Wet asphalt, fallen leaves, grass and leafless birch trees fill the foreground. No people or readable text are visible.",
+      "generated": true,
+      "license": "AI-generated image",
+      "license_url": "https://uutistenlukija.fi/ai-kuvat/",
+      "local_path": "media/fe875e48de8d90f07c4817a3b2c0284095c2a724fcc3b9063aadf5a4e0a1943e.jpg",
+      "model": "codex-oauth:gpt-image-2",
       "pixel_review": {
-        "alt_fi": "Autoja on pysäköity peräkkäin asfalttikadun reunaan, ja vieressä kulkee jalkakäytävä puiden ja talojen lomassa.",
+        "alt_fi": "Vaalean kerrostalon julkisivussa on parvekkeita ja ikkunarivejä, ja edustalla on märkä asfalttipiha sekä lehdettömiä koivuja.",
         "approved": true,
-        "article_text_sha256": "86045fd18ed52e76b77cb01134401a50720c977cf1dc5b2f03b32170d2c35ed5",
-        "concept_sha256": "93c87b61d1cc472783d8f4f9dd320396ecb11449c6d538d608000e32cb3f3a6e",
-        "description": "A row of cars is parked along a residential street beside a curb, with a sidewalk, trees and houses visible in warm sunlight. The photograph is soft-focused.",
-        "fit_score": 8,
-        "image_sha256": "f6f6b33e8ca2aa5b9b3ae6b5751bffd26b27883a5314d906902fc8ca8fa95f50",
+        "article_text_sha256": "182c209bbc14bc78625c6bd74df988aa473365f3526a3c3e37ac83a750fb54ca",
+        "concept_sha256": "b8608deb3870c5ca1b665452ac3b5c510a4cd22c45bfb4613be3db9afdaab142",
+        "description": "A light grey concrete apartment building with balconies, regular rows of windows and a recessed entrance. Wet asphalt, fallen leaves, grass and leafless birch trees fill the foreground. No people or readable text are visible.",
+        "fit_score": 9,
+        "image_sha256": "fe875e48de8d90f07c4817a3b2c0284095c2a724fcc3b9063aadf5a4e0a1943e",
         "model": "codex-oauth:gpt-6.1-sol",
         "must_show_visible": [
           true,
           true
         ],
         "no_people": true,
-        "reason": "The parked cars and visible curb concretely illustrate the article's subject of curbside parking and match both required elements. The image does not establish an Espoo location or paid parking, and its soft focus limits detail.",
-        "reviewed_at": "2026-12-22T19:02:54.260840+00:00",
+        "reason": "The visible apartment block closely matches the selected scene and concretely illustrates the apartment housing discussed in the article. It does not establish ownership, location or price changes, but makes no such documentary claims. No visible defects conflict with the concept.",
+        "reviewed_at": "2026-12-23T06:56:10.951306+00:00",
         "text_audit": {
           "examples": [],
           "readable_text_present": false
@@ -5715,154 +5307,78 @@
       "pixels": {
         "height": 1024,
         "mode": "RGB",
-        "variance": 14452.7,
+        "variance": 5424.7,
         "width": 1536
       },
+      "prompt_sha256": "32192321e130d9d4faecf2e93488c231f7076dfbbcd178e73c9fb6b089938c26",
+      "prompt_version": "imagery-v4-article-first-exact-concept",
       "relevance_check": {
         "accepted": true,
-        "evidence": "A row of cars is parked along a residential street beside a curb, with a sidewalk, trees and houses visible in warm sunlight. The photograph is soft-focused.",
+        "evidence": "Tavallinen suomalainen elementtikerrostalo ulkoa kuvattuna pilvisenä marraskuun päivänä: vaalea betonijulkisivu, säännölliset ikkunarivit ja parvekkeet, etualalla märkä asfalttipiha ja lehdettömiä koivuja.",
         "matched": [
-          "along",
-          "cars",
-          "curb",
-          "parked",
-          "row",
-          "street"
+          "concrete apartment building facade with balconies",
+          "rows of windows"
         ],
-        "method": "vision",
-        "reason": "Exact-pixel full-article score meets the 8/10 threshold"
+        "method": "generation",
+        "reason": "generated from the accepted scene"
       },
+      "review_note": "Tekoälyn tuottama kuva vastaa valittua konkreettista aihetta. Artikkeli kertoo selvästi, ettei kuva ole valokuva tapahtumasta. Kuva ei esitä tunnistettavaa todellista henkilöä.",
       "selection_evidence": {
-        "article_text_sha256": "86045fd18ed52e76b77cb01134401a50720c977cf1dc5b2f03b32170d2c35ed5",
-        "decision_sha256": "1b8cd237c1a15ee05b6193420b547558b27faa1e56a9d4d2f70548961dc47947",
+        "article_text_sha256": "182c209bbc14bc78625c6bd74df988aa473365f3526a3c3e37ac83a750fb54ca",
+        "decision_sha256": "0e3235fb1dfd34440637233eea21d49cdba2ae7978f6ef1b36db780160a99a40",
         "minimum_real_fit": 8,
         "searches": [
           {
             "candidates": [],
             "concept_rank": 1,
             "outcome": "no_qualifying_candidate",
-            "provider": "source-news",
+            "provider": "pexels",
             "queries": [
-              "cited source image"
+              "suomalainen kerrostalo",
+              "kerrostalo parvekkeet julkisivu",
+              "Finnish apartment building"
             ]
           },
           {
             "candidates": [
-              {
-                "approved": false,
-                "fit_score": 6,
-                "image_sha256": "a5a97c0bfd2b42341257ff152bd46f0f1ffa754d3a02d314a69f61d5a2dfbbb9",
-                "license": "CC BY-SA 3.0",
-                "reason": "The cars and curb match the selected scene, but this streetscape does not establish a concrete connection to Espoo or its parking areas. It provides only contextual street-parking imagery, and readable licence plates and signs conflict with the concept's exclusions.",
-                "source_url": "https://commons.wikimedia.org/wiki/File:Parked%20cars%20and%20houses%20along%20Catherine%20St,%20Macclesfield.jpg"
-              },
-              {
-                "approved": false,
-                "fit_score": 6,
-                "image_sha256": "f84463e2beed893245f98cbcd424a237c51a73eb25fc4ad15736615572b6513e",
-                "license": "CC BY-SA 2.0",
-                "reason": "The parked cars and curb match the selected scene, but this streetscape does not concretely illustrate Espoo's parking areas or monthly parking policy. Readable signs, licence plates and logos also conflict with the concept's exclusions.",
-                "source_url": "https://commons.wikimedia.org/wiki/File:Cars%20parked%20along%20Bridge%20Street,%20Omagh%20-%20geograph.org.uk%20-%206483060.jpg"
-              },
-              {
-                "approved": false,
-                "fit_score": 6,
-                "image_sha256": "2206c28adf7632129bb1be9133ccdd884f1a5f5d7fe4013526f36d4782b7898f",
-                "license": "CC BY-SA 2.0",
-                "reason": "The visible cars and curb match the selected street-parking scene, but the photograph does not establish a concrete connection to Espoo or its parking areas. It also contains a person and readable licence plates, contrary to the concept's exclusions.",
-                "source_url": "https://commons.wikimedia.org/wiki/File:Cars%20parked%20along%20High%20Street,%20Omagh%20-%20geograph.org.uk%20-%206514850.jpg"
-              },
               {
                 "approved": false,
                 "fit_score": 5,
-                "image_sha256": "864ec8d7c59a3356675f43d505675bfa11d50e6f335057e2c41b6b9eb7f2416c",
-                "license": "CC BY-SA 2.0",
-                "reason": "The parked vehicles and curb match the selected scene, but this generic shopping street does not concretely illustrate Espoo's parking areas or monthly parking policy. Readable shop signs and logos also conflict with the concept's exclusions.",
-                "source_url": "https://commons.wikimedia.org/wiki/File:Cars%20parked%20along%20Main%20Street,%20Dromore%20-%20geograph.org.uk%20-%206560345.jpg"
+                "image_sha256": "264afd280b5dbc511211355c39fe3204be0735e8b6f89dccd710e4be4ea66d7b",
+                "license": "Unsplash License",
+                "reason": "The wooden building provides only broad housing context for the article about old apartment prices. It does not show the selected concrete apartment building facade or balconies, although rows of windows are visible. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/a-red-house-with-white-trim-and-windows-DRkYiSg9lJk?utm_source=uutistenlukija&utm_medium=referral"
               }
             ],
-            "concept_rank": 1,
-            "outcome": "unavailable",
-            "provider": "wikimedia",
-            "queries": [
-              "Espoo kadunvarsipysäköinti",
-              "cars parked along street",
-              "street parking Espoo Finland"
-            ]
-          },
-          {
-            "candidates": [],
             "concept_rank": 1,
             "outcome": "no_qualifying_candidate",
-            "provider": "pexels",
-            "queries": [
-              "Espoo kadunvarsipysäköinti",
-              "cars parked along street",
-              "street parking Espoo Finland"
-            ]
-          },
-          {
-            "candidates": [
-              {
-                "approved": false,
-                "fit_score": 7,
-                "image_sha256": "7d0700c9e83782b81e028248581e8d9a82af929f6211e5bc539e918418ea5767",
-                "license": "Unsplash License",
-                "reason": "The parked cars and clearly visible curb directly illustrate the article's subject of curbside parking and match both required concept elements. The pixels do not establish Espoo or paid parking. Visible licence plates and badges conflict with the concept's avoidance preferences. Readable text is visible in the pixels.",
-                "source_url": "https://unsplash.com/photos/parked-cars-along-narrow-street-hThwZhGOZ3Y?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 6,
-                "image_sha256": "aaf19840961a19a5b82497ea492508822e3c4e2d3da7de57907b97c5cfa805a6",
-                "license": "Unsplash License",
-                "reason": "The parked cars and visible street curb match the selected scene, but the photograph provides no visible connection to Espoo or its paid parking areas. It offers only generic context for the article's specific municipal parking decision.",
-                "source_url": "https://unsplash.com/photos/row-of-parked-cars-on-a-street-with-houses-KF7sJt0m6D0?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 7,
-                "image_sha256": "98fa37a52c87c4cfffa4bcb578ac37046b0aed3acf6384b59d0ad4b4e8d272fc",
-                "license": "Unsplash License",
-                "reason": "The parked cars and curb match the selected scene, but the image provides only contextual support for Espoo's monthly parking policy, with no visible evidence connecting this street to Espoo or its parking areas. Visible pedestrians and readable signs and vehicle markings also conflict with the concept's exclusions.",
-                "source_url": "https://unsplash.com/photos/a-street-with-cars-parked-along-it-GPRiZzoH4pw?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": true,
-                "fit_score": 8,
-                "image_sha256": "f6f6b33e8ca2aa5b9b3ae6b5751bffd26b27883a5314d906902fc8ca8fa95f50",
-                "license": "Unsplash License",
-                "reason": "The parked cars and visible curb concretely illustrate the article's subject of curbside parking and match both required elements. The image does not establish an Espoo location or paid parking, and its soft focus limits detail.",
-                "source_url": "https://unsplash.com/photos/cars-parked-along-a-suburban-street-with-houses-aPVB9NVc2aI?utm_source=uutistenlukija&utm_medium=referral"
-              }
-            ],
-            "concept_rank": 1,
-            "outcome": "accepted",
             "provider": "unsplash",
             "queries": [
-              "Espoo kadunvarsipysäköinti",
-              "cars parked along street",
-              "street parking Espoo Finland"
+              "suomalainen kerrostalo",
+              "kerrostalo parvekkeet julkisivu",
+              "Finnish apartment building"
             ]
           },
           {
             "candidates": [],
-            "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
-            "provider": "source-news",
-            "queries": [
-              "cited source image"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 2,
+            "concept_rank": 1,
             "outcome": "no_qualifying_candidate",
             "provider": "wikimedia",
             "queries": [
-              "Espoo metroasema",
-              "Espoo railway station exterior",
-              "Espoo metro station building"
+              "suomalainen kerrostalo",
+              "kerrostalo parvekkeet julkisivu",
+              "Finnish apartment building"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 1,
+            "outcome": "no_qualifying_candidate",
+            "provider": "google",
+            "queries": [
+              "suomalainen kerrostalo",
+              "kerrostalo parvekkeet julkisivu",
+              "Finnish apartment building"
             ]
           },
           {
@@ -5871,53 +5387,40 @@
             "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "Espoo metroasema",
-              "Espoo railway station exterior",
-              "Espoo metro station building"
+              "Vantaa kerrostalo",
+              "Vantaa apartment buildings",
+              "Myyrmäki Vantaa kerrostalot"
             ]
           },
           {
             "candidates": [
               {
                 "approved": false,
-                "fit_score": 5,
-                "image_sha256": "ef218c9c6685f4a0d76afbd08063880dc4abb202f86d4ca415b74d74a2714511",
+                "fit_score": 6,
+                "image_sha256": "2453c0c936598e128827effa08c023a5a40b79f974e807f90f83e3243cb30adb",
                 "license": "Unsplash License",
-                "reason": "The main subject is a tram stop, with no clearly identifiable metro or railway station exterior or visible parking area. The scene provides only broad transport context for the article about monthly street parking fees in Espoo. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/a-train-track-going-down-the-middle-of-a-street--xc5mX3oojA?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 4,
-                "image_sha256": "97b8737dec93ee39bbd54d5bf8e0dc14f5930e10dced4214eaeabefbbdf0133c",
-                "license": "Unsplash License",
-                "reason": "The visible subject is a tram stop, not the selected exterior of a metro or railway station with an adjacent street or parking area. No station building or parking area is clearly visible, and the scene does not concretely illustrate the article's monthly street-parking fee. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/a-white-and-blue-train-traveling-down-train-tracks-hKUfGIVzShc?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 4,
-                "image_sha256": "85e21b9b113b7b06bdd894d47bdd0f58cb67b536fbe9f6a6c63a89499166c93b",
-                "license": "Unsplash License",
-                "reason": "The main subject is a tram stop, not the selected metro or railway station exterior. No station building or adjacent parking area is clearly visible, and the scene does not concretely illustrate the article's street-parking fees. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/a-silver-and-black-train-traveling-down-train-tracks-CTt6XzEZHks?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 2,
-                "image_sha256": "1604776a94abc0824c23fa60925927052c7adcb937ec056d328f10abcf6f1c73",
-                "license": "Unsplash License",
-                "reason": "The image shows an interior escalator, with neither a station building exterior nor an adjacent street or parking area visible. It does not concretely illustrate the article's parking changes, and its location cannot be verified from the pixels. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/an-escalator-in-a-building-with-a-person-sitting-on-it-GiKAFd4CC-o?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The housing provides contextual relevance to the article, but the main scene does not clearly show residential apartment buildings with balconies. The pixels also do not establish the selected Vantaa setting. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/residential-neighborhood-in-green-valley-eiXUhhhIx74?utm_source=uutistenlukija&utm_medium=referral"
               }
             ],
             "concept_rank": 2,
             "outcome": "no_qualifying_candidate",
             "provider": "unsplash",
             "queries": [
-              "Espoo metroasema",
-              "Espoo railway station exterior",
-              "Espoo metro station building"
+              "Vantaa kerrostalo",
+              "Vantaa apartment buildings",
+              "Myyrmäki Vantaa kerrostalot"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 2,
+            "outcome": "no_qualifying_candidate",
+            "provider": "wikimedia",
+            "queries": [
+              "Vantaa kerrostalo",
+              "Vantaa apartment buildings",
+              "Myyrmäki Vantaa kerrostalot"
             ]
           },
           {
@@ -5926,29 +5429,9 @@
             "outcome": "no_qualifying_candidate",
             "provider": "google",
             "queries": [
-              "Espoo metroasema",
-              "Espoo railway station exterior",
-              "Espoo metro station building"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 3,
-            "outcome": "no_qualifying_candidate",
-            "provider": "source-news",
-            "queries": [
-              "cited source image"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 3,
-            "outcome": "no_qualifying_candidate",
-            "provider": "wikimedia",
-            "queries": [
-              "empty parking space street",
-              "parking lines asphalt",
-              "pysäköintiruutu asfaltti"
+              "Vantaa kerrostalo",
+              "Vantaa apartment buildings",
+              "Myyrmäki Vantaa kerrostalot"
             ]
           },
           {
@@ -5957,9 +5440,9 @@
             "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "empty parking space street",
-              "parking lines asphalt",
-              "pysäköintiruutu asfaltti"
+              "suomalainen rivitalo",
+              "rivitalo tiilijulkisivu piha",
+              "Finnish row house"
             ]
           },
           {
@@ -5968,9 +5451,20 @@
             "outcome": "no_qualifying_candidate",
             "provider": "unsplash",
             "queries": [
-              "empty parking space street",
-              "parking lines asphalt",
-              "pysäköintiruutu asfaltti"
+              "suomalainen rivitalo",
+              "rivitalo tiilijulkisivu piha",
+              "Finnish row house"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 3,
+            "outcome": "no_qualifying_candidate",
+            "provider": "wikimedia",
+            "queries": [
+              "suomalainen rivitalo",
+              "rivitalo tiilijulkisivu piha",
+              "Finnish row house"
             ]
           },
           {
@@ -5979,97 +5473,83 @@
             "outcome": "no_qualifying_candidate",
             "provider": "google",
             "queries": [
-              "empty parking space street",
-              "parking lines asphalt",
-              "pysäköintiruutu asfaltti"
+              "suomalainen rivitalo",
+              "rivitalo tiilijulkisivu piha",
+              "Finnish row house"
             ]
           }
         ],
         "selected": {
           "concept_rank": 1,
-          "fit_score": 8,
-          "image_sha256": "f6f6b33e8ca2aa5b9b3ae6b5751bffd26b27883a5314d906902fc8ca8fa95f50",
-          "kind": "real"
+          "fit_score": 9,
+          "image_sha256": "fe875e48de8d90f07c4817a3b2c0284095c2a724fcc3b9063aadf5a4e0a1943e",
+          "kind": "generated"
         },
         "version": "article-first-v1"
       },
-      "source_url": "https://unsplash.com/photos/cars-parked-along-a-suburban-street-with-houses-aPVB9NVc2aI?utm_source=uutistenlukija&utm_medium=referral",
-      "stock_provenance": {
-        "download_tracking": {
-          "successful": true,
-          "url": "https://api.unsplash.com/photos/aPVB9NVc2aI/download?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw5fHxjYXJzJTIwcGFya2VkJTIwYWxvbmclMjBzdHJlZXR8ZW58MHwwfHx8MTc5Nzk2NjEyN3ww"
-        },
-        "image_url": "https://images.unsplash.com/photo-1778961419964-8d440523c5e3?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw5fHxjYXJzJTIwcGFya2VkJTIwYWxvbmclMjBzdHJlZXR8ZW58MHwwfHx8MTc5Nzk2NjEyN3ww&w=1536&q=80&fm=jpg&fit=crop",
-        "photo_id": "aPVB9NVc2aI",
-        "photo_url": "https://unsplash.com/photos/cars-parked-along-a-suburban-street-with-houses-aPVB9NVc2aI?utm_source=uutistenlukija&utm_medium=referral",
-        "photographer": "Linus Belanger",
-        "photographer_url": "https://unsplash.com/@linusbelanger?utm_source=uutistenlukija&utm_medium=referral",
-        "provider": "unsplash",
-        "query": "cars parked along street",
-        "retrieved_at": "2026-12-22T19:02:40Z"
-      },
-      "stock_provenance_sha256": "a3f8688ee207f0e099dc23c5d4017c9551b6d425cb252f3eeca38afab5817fab",
-      "url": "https://images.unsplash.com/photo-1778961419964-8d440523c5e3?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw5fHxjYXJzJTIwcGFya2VkJTIwYWxvbmclMjBzdHJlZXR8ZW58MHwwfHx8MTc5Nzk2NjEyN3ww&w=1536&q=80&fm=jpg&fit=crop"
+      "sha256": "fe875e48de8d90f07c4817a3b2c0284095c2a724fcc3b9063aadf5a4e0a1943e",
+      "source_url": "https://uutistenlukija.fi/ai-kuvat/",
+      "subject": "vanhat osakeasunnot suomalaisessa kerrostalossa",
+      "url": "https://uutistenlukija.fi/media/fe875e48de8d90f07c4817a3b2c0284095c2a724fcc3b9063aadf5a4e0a1943e.jpg"
     },
     "paragraphs": [
       {
         "source_ids": [
           "A"
         ],
-        "text": "Kaupunginhallitus päätti asiasta 21. joulukuuta. Kaupungin tiedotteessa ei kerrota, mistä päivästä alkaen kuukausimaksun voi ottaa käyttöön."
+        "text": "Hinnat laskivat myös kuukaudessa: koko maassa vanhat osakeasunnot olivat marraskuussa 2026 Tilastokeskuksen mukaan 1,1 prosenttia halvempia kuin lokakuussa. Otsikon 2,8 prosentin lasku kuvaa muutosta marraskuusta 2025."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Tuntihinnat pysyvät toistaiseksi ennallaan: vyöhykkeellä 1 tunti maksaa kaksi euroa ja vyöhykkeellä 2 yhden euron. Uutistenlukijan laskelman mukaan kuukausimaksu vastaa 22,5 tunnin pysäköintiä vyöhykkeellä 1 ja 45 tunnin pysäköintiä vyöhykkeellä 2."
+        "text": "Koko maan luvun taakse jää suuri alueellinen ero. Uutistenlukijan laskelman mukaan vuosilasku oli suurten kaupunkien ulkopuolella 4,1 prosenttiyksikköä jyrkempi kuin kuudessa suurimmassa kaupungissa."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Espoo on laajentanut maksullista pysäköintiä vuoden 2026 aikana viiteen kaupunkikeskukseen sekä metro- ja juna-asemien ympäristöihin. Kaupungin mukaan asukkailta tuli muutoksesta runsaasti palautetta, ja siksi tuntihintoja alennettiin lokakuussa."
+        "text": "Hinnat laskivat vuodessa kaikissa suurissa kaupungeissa. Niistä eniten laskivat Vantaa ja Turku, kumpikin 4,3 prosenttia."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Yrityksiä koskevat ratkaisut ovat vielä auki. Pienyritysten asiakaspysäköintiä käsitellään erikseen vuoden 2027 alussa. Lisäksi kaupunginhallitus haluaa selvittää, voisivatko yritykset saada tunnuksen, jolla pysäköinti onnistuisi kaikilla 20 alueella."
+        "text": "Koko pääkaupunkiseudulla lasku oli selvästi Vantaan lukua loivempi, 0,8 prosenttia vuodessa. Lokakuusta hinnat laskivat siellä 0,1 prosenttia."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Kesäkuussa kaupunginhallitus saa selvityksen siitä, tarvitaanko Espoossa asuinpaikkaan sidottua asukaspysäköintitunnusta ja olisiko se mahdollinen. Samalla selvitetään kaupungin oman järjestelmän käyttöönottoa."
+        "text": "Kerrostaloasunnot halpenivat enemmän kuin rivitaloasunnot. Koko maassa kerrostaloasuntojen hinnat laskivat vuodessa 3,3 prosenttia ja rivitaloasuntojen 1,5 prosenttia."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Kuukausimaksun vaikutuksista raportoidaan kaupunginhallitukselle ainakin vuoden 2027 kesäkuussa ja marraskuussa. Seurannassa tarkastellaan myös aluerajoja sekä pysäköintipaikkojen tarjonnan ja hintojen muutoksia."
+        "text": "Myös kauppoja tehtiin vähemmän. Kiinteistönvälittäjien kautta myytiin marraskuussa 6,3 prosenttia vähemmän vanhoja kerros- ja rivitaloasuntoja kuin vuotta aiemmin."
       }
     ],
-    "summary": "Espoossa voi jatkossa maksaa kadunvarsipysäköinnistä kuukausimaksun tuntihinnan sijaan. Kaupunginhallituksen hyväksymä 45 euron maksu kattaa yhden alueen kerrallaan.",
-    "title": "Espooseen 45 euron kuukausipysäköinti 20 alueelle"
+    "summary": "Suurten kaupunkien ulkopuolella vanhat osakeasunnot halpenivat marraskuussa 5,4 prosenttia vuodentakaisesta, kun kuudessa suurimmassa kaupungissa lasku oli 1,3 prosenttia. Luvut ovat Tilastokeskuksen ennakkotietoja.",
+    "title": "Vanhojen osakeasuntojen hinnat laskivat 2,8 prosenttia"
   },
   "review": {
     "approved": true,
-    "draft_sha256": "8df4b78e7282ab62c04d9b6cb8507d085a5d067d5187ef95b2ba57c7dd00f417",
+    "draft_sha256": "2e5c095fe99167233d30f968ed6e96be97bb601f65940056d715d64bd703597d",
     "fixable": false,
     "reasons": [
-      "Ydin on tuettu lähteessä A: Espoon kaupunginhallitus päätti ottaa käyttöön kuukausimaksullisen pysäköinnin, hyväksyi 20 maksualuetta ja asetti hinnaksi 45 euroa kuukaudessa yhdellä alueella. Ingressi kertoo oikein, että maksu kattaa yhden alueen kerrallaan, joten otsikon 20 aluetta ei jää harhaanjohtavaksi.",
-      "Otsikko 'Espooseen 45 euron kuukausipysäköinti 20 alueelle' on noin 49 merkkiä eli alle 60 merkin tavoitteen. Se alkaa paikalla ja sisältää täsmälliset luvut ilman jargonia.",
-      "Päätöspäivä 21. joulukuuta vastaa lähteen A mainintaa kaupunginhallituksen 21.12.2026 esityslistasta ja tiedotteen julkaisupäivää. Aihe on tuore.",
-      "Uusi vaikutus on mahdollisuus maksaa kadunvarsipysäköinnistä kuukausimaksu tuntihinnan sijaan. Käyttöönoton alkamispäivää ei ole lähteessä A, ja luonnos kertoo tämän yhtenä lukijalle olennaisena puutteena arvaamatta päivää.",
-      "Tuntihinnat ovat lähteen A mukaiset: vyöhykkeellä 1 kaksi euroa ja vyöhykkeellä 2 yksi euro, toistaiseksi ennallaan. Jutun oma vertailu on laskettu oikein: 45/2 = 22,5 tuntia ja 45/1 = 45 tuntia. Laskelma on merkitty Uutistenlukijan omaksi vain kerran.",
-      "Maksullisen pysäköinnin laajennus vuonna 2026 viiteen kaupunkikeskukseen sekä metro- ja juna-asemien ympäristöihin on lähteessä A. Myös palautteen ja lokakuun hinnanalennuksen syy-yhteys on lähteen oma, ja luonnos attribuoi sen kaupungille.",
-      "Yrityksiä koskevat tiedot vastaavat lähdettä A: pienyritysten asiakaspysäköinti käsitellään erikseen vuoden 2027 alussa, ja 20 alueen yritystunnuksen mahdollisuus selvitetään. Luonnos säilyttää epävarmuuden eikä lupaa tunnusta.",
-      "Asukaspysäköintitunnuksen tarve ja mahdollisuus sekä kaupungin oman järjestelmän käyttöönotto kuvataan oikein kesäkuussa tuotavaksi selvitykseksi. Seuraavat lähteen A ilmoittamat tarkistusajat ovat vuoden 2027 alku, kesäkuu ja marraskuu; tarkkoja päiviä ei ole tiedossa. Sana 'ainakin' säilyttää lähteen ilmauksen 'vähintään'.",
-      "Kaikkien kappaleiden source_ids-merkintä A on oikea. Paketissa on yksi virallinen ensisijainen lähde, joka riittää kaupungin omasta päätöksestä kertomiseen. Luonnos ei väitä riippumatonta vahvistusta eikä yleistä päätöstä Espoon ulkopuolelle.",
-      "Teksti on itsenäisesti muotoiltu, neutraali ja ymmärrettävä. Se rajautuu pysäköintiin ja jättää pois Kierrätyskeskuksen, nuorisovaltuuston ja ilotulitteet. Ingressiä ei toisteta kappaleissa, eikä tekstissä ole raakoja osoitteita, erillistä lähderiviä tai yksityisten henkilöiden tietoja.",
-      "Tekstin käyttöoikeutta tukee RIGHTS-asiakirja, jonka mukaan Espoon tiedotteet ja uutiset ovat vapaasti julkaistavissa. Lähde käy ilmi viittauksesta kaupungin tiedotteeseen.",
-      "Kuva sopii jutun konkreettiseen aiheeseen: siinä on kadunvarteen pysäköityjä autoja ja näkyvä reunakivi. Se vastaa ensisijaista kuvakonseptia, ja kuvatarkistus antoi pisteiksi 8/10 eikä havainnut ihmisiä tai luettavaa tekstiä. Kuva ei todista Espoota tai maksullista pysäköintiä, mutta kuvateksti ilmoittaa sen avoimesti kuvituskuvaksi.",
-      "Kuvan oikeustiedot ovat paketissa: Unsplash License, kuvaaja Linus Belanger, kuvan lähdesivu ja onnistunut latausseuranta. Luonnoksen ja lähdepaketin kuvatietueet vastaavat toisiaan, ja sama kuvan tiiviste toistuu kuvatarkistuksessa ja valintatiedoissa. Arvio kuvan sisällöstä perustuu toimitettuun kuvatarkistukseen, ei omaan pikselitarkasteluun."
+      "Otsikko: lähde A tukee 2,8 prosentin laskua (koko maa, marraskuu 2026 verrattuna vuotta aiempaan). Otsikko on noin 54 merkkiä eli alle 60 merkin tavoitteen, ja se alkaa konkreettisella aiheella ja sisältää täsmällisen luvun. Vertailuajankohta puuttuu otsikosta, mutta ensimmäinen kappale kertoo sen: muutos marraskuusta 2025.",
+      "Ingressi: lähde A tukee lukuja 5,4 % (suurten kaupunkien ulkopuolella) ja 1,3 % (kuusi suurinta kaupunkia) vuodentakaiseen verrattuna. Ennakkotiedon epävarmuus on säilytetty ja tiedot on attribuoitu Tilastokeskukselle.",
+      "Kappale 1: lähde A tukee koko maan 1,1 prosentin laskua edelliskuusta. Kuukausi- ja vuosimuutos on erotettu selvästi toisistaan.",
+      "Kappale 2: jutun oma vertailu on 4,1 prosenttiyksikön ero, joka on laskettu oikein lähteen A luvuista (5,4 - 1,3 = 4,1). Yksikkö on oikea, ja laskelma on merkitty Uutistenlukijan omaksi vain kerran. Kappale tuo ingressiin nähden uuden tiedon eikä vain toista sitä.",
+      "Kappaleet 3 ja 4: lähde A tukee hintojen laskua kaikissa suurissa kaupungeissa, Vantaan ja Turun 4,3 prosentin laskua suurimpina sekä pääkaupunkiseudun 0,8 prosentin vuosilaskua ja 0,1 prosentin kuukausilaskua. Vertailu Vantaan ja koko pääkaupunkiseudun välillä käyttää samaa vuosimuutoksen mittaria.",
+      "Kappaleet 5 ja 6: lähde A tukee kerrostaloasuntojen 3,3 prosentin ja rivitaloasuntojen 1,5 prosentin laskua sekä kiinteistönvälittäjien kautta tehtyjen kauppojen 6,3 prosentin vähennystä. Kauppamäärä on rajattu oikein välittäjien kautta myytyihin vanhoihin kerros- ja rivitaloasuntoihin, eikä sitä sekoiteta hintamuutokseen.",
+      "Uusi vaikutus ja käytännön apu: juttu kertoo tuoreen marraskuun hintakehityksen ja auttaa lukijaa erottamaan koko maan luvun alueittaisista ja talotyypeittäisistä eroista. Se ei esitä syitä, ennusteita eikä neuvoja, joita lähteessä ei ole.",
+      "Seuraava tarkistuspäivä: lähdepaketissa ei ilmoiteta seuraavaa julkaisupäivää, joten päivä ei ole tiedossa. Luonnos ei arvaa sitä.",
+      "Lähteet ja ajankohtaisuus: ainoa uutislähde A on Tilastokeskuksen oma julkaisu 23.12.2026, ja se riittää yksin tilastouutisen ytimeen. Kaikkien kappaleiden source_ids-merkinnät ovat oikein. Related-lähteitä ei ole, eikä juttu väitä riippumatonta vahvistusta. Tekstin käyttöoikeus perustuu CC BY 4.0 -lupaan, jonka RIGHTS-asiakirja osoittaa.",
+      "Kieli ja rajaus: teksti on neutraalia ja ymmärrettävää, ja se on muotoiltu itsenäisesti. Kuusi lyhyttä kappaletta pysyy vanhojen osakeasuntojen markkinassa. Tekstissä ei ole teknistä metadataa, raakoja verkko-osoitteita, erillistä lähderiviä, mainoskieltä tai henkilötietoja.",
+      "Kuva: AI-generoitu kerrostalokuva vastaa korkeimmalle sijoitettua turvallista konseptia ja liittyy suoraan jutun kerrostaloasuntoihin. Kuvateksti kertoo, ettei kyse ole valokuvasta tapahtumasta, ja krediitti on AI-kuvitus. Kaikille kolmelle konseptille on kirjattu haut, eikä yksikään todellinen kuva yltänyt vaadittuun 8 pisteeseen (tulokset 5 ja 6).",
+      "Kuvan tarkastus: erillinen pikselitarkastus on hyväksytty pistein 9, eikä siinä havaittu ihmisiä tai luettavaa tekstiä. Kuvan sha256 on sama kuvatietueessa, pikselitarkastuksessa ja valintatiedoissa, ja article_text_sha256 on sama pikselitarkastuksessa ja valintatiedoissa. Kuvatietue on yhtenevä luonnoksessa ja lähdepaketissa. Kuvaa itseään ei ollut tässä arviossa nähtävillä, joten kuva-arvio perustuu toimitettuun tarkastusnäyttöön."
     ]
   }
 }
