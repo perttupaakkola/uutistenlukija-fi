@@ -152,6 +152,13 @@ class OutsideHiccups(unittest.TestCase):
                 result, asked = self.refresh([(1, message), (1, message), (0, {'status': 'deployed'})])
                 self.assertEqual((result['status'], len(asked)), ('deployed', 3))
 
+    def test_reason_is_kept_when_the_retry_succeeds(self):
+        # 23 Dec: a refresh failed once, the retry worked, and nobody could tell what had gone wrong.
+        self.refresh([(1, 'Traceback\nValueError: HTTP 401 token ' + 'k3Y_' * 12), (0, {'status': 'deployed'})])
+        kept = (self.root / 'refresh-errors.log').read_text()
+        self.assertIn('ValueError: HTTP 401 token [long value]', kept)
+        self.assertNotIn('k3Y_', kept)
+
     def test_our_own_bug_is_refused_at_once(self):
         with self.assertRaisesRegex(RuntimeError, 'KeyError'):
             self.refresh([(1, "Traceback\nKeyError: 'x'"), (0, {'status': 'deployed'})])

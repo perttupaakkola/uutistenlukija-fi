@@ -47,6 +47,15 @@ def run_group(command, timeout):
     return subprocess.CompletedProcess(command, proc.returncode, out, err)
 
 
+def note_refresh_error(root, commit, line):
+    """Keep the reason even when the retry succeeds. Long unbroken strings may be tokens: leave them out."""
+    import re
+    path = Path(root) / 'refresh-errors.log'
+    line = re.sub(r'[A-Za-z0-9_\-+/=.]{32,}', '[long value]', line)
+    old = path.read_text().splitlines()[-199:] if path.exists() else []
+    path.write_text('\n'.join([*old, time.strftime('%Y-%m-%dT%H:%M:%SZ ', time.gmtime()) + commit[:11] + ' ' + line]) + '\n')
+
+
 def settled_pages(check, origin, pages, tries=4, pause=60):
     """Edge servers take minutes to agree and outside pictures blink. Undo only what stays broken."""
     for attempt in range(tries):
@@ -187,6 +196,7 @@ def refresh(root, commit, timeout=7200, request=None, patience=1200):
         if proc.returncode:
             lines = [line for line in proc.stderr.splitlines() if line.strip()]
             last = lines[-1][:300] if lines else 'no message'
+            note_refresh_error(root, commit, last)
             if not WAITING.search(last):
                 failing_since = failing_since or time.monotonic()
                 refused += UPLOAD_REFUSED in last
