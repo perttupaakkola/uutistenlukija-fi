@@ -122,10 +122,17 @@ class HolidayWeekGuides(unittest.TestCase):
         self.assertLess(body.index('id="aukioloajat"'), body.index('<h2>Koulujen joululoma 2026'))
         zone = utility_guides.ZoneInfo('Europe/Helsinki')
         for moment, first in ((utility_guides.datetime(2026, 12, 24, 9, tzinfo=zone), utility_guides.PEACE_TITLE),
-                              (utility_guides.datetime(2026, 12, 24, 17, tzinfo=zone), utility_guides.STORE_HOURS_TITLE)):
+                              (utility_guides.datetime(2026, 12, 24, 17, tzinfo=zone), utility_guides.boxing_day.TITLE),
+                              (utility_guides.datetime(2026, 12, 27, 9, tzinfo=zone), utility_guides.STORE_HOURS_TITLE)):
             dated = {g['path']: g for g in utility_guides.guides(moment)}[JOULU_PATH]
             self.assertEqual(dated['sections'][0][0], first)
             self.assertEqual(len(dated['sections']), len(guide['sections']))
+        boxing = utility_guides.boxing_day
+        self.assertLess(rendered.index('href="#tapaninpaiva"'), rendered.index('id="tapaninpaiva"'))
+        listed = dict(guide['sections'])[boxing.TITLE]
+        self.assertEqual(listed.count('<li>'), len(boxing.ROWS))
+        self.assertEqual(len({row[1:3] for row in boxing.ROWS}), len(boxing.ROWS))
+        self.assertTrue(all(row[4] and all(url.startswith('http') for url, _ in row[4]) for row in boxing.ROWS))
 
         sections = dict(guide['sections'])
         section_title = 'Välipäivät, uusivuosi ja loppiainen (27.12.–6.1.): apteekit, pankit, liikenne ja alennusmyynnit'

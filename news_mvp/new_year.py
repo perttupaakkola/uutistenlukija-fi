@@ -215,6 +215,31 @@ def _early_section(events, day):
             '<ul>' + ''.join(rows) + '</ul>' + untimed)
 
 
+REGION_HEADING = 'Uudenvuoden ilotulitukset maakunnittain 31.12.2026'
+REGION_FROM = '2026-12-23T13:00:00+02:00'
+
+
+def _region_section(events):
+    """The approved displays by region, so a reader can compare the nearest towns."""
+    from .kunnallisvero import REGIONS, load_data
+    region = {row['kunta']: REGIONS[row['maakuntanumero']] for row in load_data()}
+    groups = {}
+    for event in events:
+        if event['status'] in ('announced', 'decision', 'permit', 'programme-pending'):
+            groups.setdefault(region[event['town']], []).append(event)
+    parts = ['<p>Samat ilotulitukset maakunnan mukaan, jotta löydät lähimmän. Paikkakunnan nimestä pääset '
+             'tarkempiin tietoihin ja lähteeseen. Listalla ovat vain ilmoitetut ja luvan saaneet ilotulitukset '
+             'sekä tuli- ja pyroshow’t.</p>']
+    for name in sorted(groups):
+        rows = ''.join(
+            f'<li><a href="#{html.escape(event["anchor"])}">{html.escape(event["town"])}</a>'
+            + (f' ({html.escape(event["venue"])})' if event['venue'] else '')
+            + f': {html.escape(event["programme"][0].lower() + event["programme"][1:])}</li>'
+            for event in sorted(groups[name], key=lambda event: event['town']))
+        parts.append(f'<h3>{html.escape(name)}</h3><ul>{rows}</ul>')
+    return ''.join(parts)
+
+
 def _copy_at(released, revisions, now):
     """The text live at `now`. Add a revision to the list, never replace an older one: a
     render for the time in between would fall back to copy citing superseded rows."""
@@ -290,6 +315,9 @@ def guide(path, origin, anchor, now):
     if timestamp(EARLY_FROM) <= now:
         sections.append((EARLY_HEADING, _early_section(events, day)))
         updated = max(updated, timestamp(EARLY_FROM).astimezone(HELSINKI).date())
+    if timestamp(REGION_FROM) <= now:
+        sections.insert(0, (REGION_HEADING, _region_section(events)))
+        updated = max(updated, timestamp(REGION_FROM).astimezone(HELSINKI).date())
     town_notes = {}
     for note in data['notes']:
         # A note added later (with revised_at) is left out of renders for an earlier clock,

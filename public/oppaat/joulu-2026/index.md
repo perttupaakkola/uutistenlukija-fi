@@ -49,6 +49,89 @@ Oulusta, Lahdesta, Jyväskylästä, Espoosta, Rovaniemeltä, Seinäjoelta ja Vaa
 - **Merikarvia**: ke 23.12. klo 18 metsäkirkko ja joulurauhan julistus metsän eläimille metsästysseuran majalla (Korpimatintie 95). ([Merikarvian kunta](https://merikarvia.fi/tapahtuma/metsakirkko-ja-joulurauhan-julistus-metsan-elaimille/))
 - **Mikkeli, Suomenniemi**: ke 23.12. klo 18 Houtun kylätalolla (Houtunsaarentie 180); järjestäjä Suomenniemen alueseurakunta. ([Mikkelin tuomiokirkkoseurakunta](https://mikkelintuomiokirkkoseurakunta.fi/tapahtumahaku/joulurauhan-julistus-houtun-kylatalo/))
 
+## Tapaninpäivän tapahtumat 26.12.2026 paikkakunnittain
+
+Tapaninpäivä on lauantai 26.12.2026. Tähän on koottu 70 yleisölle avointa tapahtumaa 59 paikkakunnalta: hevosajeluja, tapanintansseja, luistelua, konsertteja ja kirkkoja. Tiedot on tarkistettu järjestäjien, kuntien ja tapahtumapaikkojen sivuilta 23.12.2026. Lista ei ole täydellinen, ja sää voi perua ulkotapahtuman, joten tarkista tilanne järjestäjältä ennen lähtöä.
+
+### Tapaninajelut, ravit, ulkoilu ja perhetapahtumat
+
+- **Espoo**, Vermo: klo 13–17 Tapaninajot ja koko perheen ravilauantai, ilmainen sisäänpääsy. Ravintolan brunssibuffet on maksullinen. ([Vermo Areena](https://vermo.fi/?action=getcontent&eventid=246&type=viewevent))
+- **Forssa**, jäähalli: klo 12–16 tapaninpäivän yleisöluistelut, maksuton. Mailallinen vuoro on harjoitushallissa, ja siellä on kypäräpakko. ([Forssan kaupunki](https://www.forssa.fi/tapahtumakalenteri/?eventid=13692))
+- **Haapavesi**, Kylpyläsaari: klo 11–14 kaikille avoin ja maksuton avantosauna (uimapuku päällä). ([Haapaveden Latu, Suomen Latu](https://suomenlatu.fi/tapahtumat/avantosauna-2))
+- **Helsinki**, Seurasaari: klo 12–16 tapaninpäivän rekiajelua hevosen kyydissä, kelin mukaan reellä tai kärryillä, ja poniratsastusta. Lähtö Juhlakentältä, ajelu 7 €/henkilö; ajelut perutaan, jos pakkasta on yli 15 astetta. Kioski auki klo 11–16. ([Seurasaarisäätiö](https://www.seurasaarisaatio.fi/wp/tapahtumat/tapaninpaivan-rekiajelua-5/))
+- **Huittinen**, jäähalli Telilä Areena: klo 16–18 jäädisco, 3 €. ([Huittisten kaupunki](https://www.huittinen.fi/tapahtumat/jaadisco-26-12-klo16-00-18-00/))
+- **Joensuu**, Kiihtelysvaara, Lummelampi: klo 15 perinteinen tapaninajelu ja glögitarjoilu, maksuton. Järjestäjinä Kiihtelyksen kyläyhdistys ja Vaara-Karjalan seurakunta. ([Joensuun tapahtumakalenteri](https://tapahtumat.joensuu.fi/fi-FI/page/6aed9df39dc0f300077e0c15/tapaninajelu-lummelammella))
+- **Jyväskylä**, Vanha hautausmaa: klo 16–17.30 opastettu kävelykierros kynttilöiden valossa: jouluperinteitä ja joululauluja. Lähtö Tourukadun puoleiselta portilta. ([Visit Jyväskylä Region](https://visitjyvaskyla.fi/tapahtuma/b3842453-78ef-4aae-893c-18056f3a7536))
+- **Kauhava**, jäähalli: maksuttomat koko perheen luistelut: klo 11–13 ilman mailoja ja klo 13–15 mailojen kanssa. Kypärä on pakollinen. ([Kauhavan kaupunki](https://kauhava.fi/tapahtuma/joulunajan-luistelut-2/))
+- **Kemi**, Galleria Meän Kulma: galleria auki klo 11–17, vapaa pääsy; kutistemuovityöpaja klo 12–16, materiaalit 15 € (Nahkurinkatu 9). ([Kemin kaupunki](https://www.kemi.fi/tapahtumat/galleria-mean-kulman-jouluspesiaali-tapaninpaiva/))
+- **Kerava**, Taide- ja museokeskus Sinkka: vapaa pääsy 26.–31.12. (suljettu ma 28.12.). ([Sinkka](https://sinkka.fi/uutiset/joulukuun-ja-vuodenvaihteen-aukioloajat))
+- **Kokkola**, Neristan: klo 15 opastettu kävelykierros vanhassakaupungissa, noin tunti. Lähtö Mannerheiminaukiolta, 10 € käteisellä tai MobilePaylla. ([Kokkolan tapahtumakalenteri](https://tapahtumat.kokkola.fi/fi-FI/page/6b0fe2b943e2174f5d49316b))
+- **Kolari**, Ylläs: klo 11 alkaen Tapsanpäivän ulkoilut: vapaata salibandya Ylläs Express -hissin ala-aseman vieressä (Iso-Ylläksentie 44). ([Ylläs](https://yllas.fi/tapahtumat/tapsanpaivan-ulkoilut/))
+- **Lieksa**, Kolin luontokeskus Ukko: klo 10–15 koko perheen Tapanina tapahtuu -päivä: päänäyttely ilmaiseksi, ulkotulet ja ohjelmaa pihalla klo 11 alkaen. Opastettu Huippujen kierros -perheretki klo 11–12 maksaa 25 €/perhe ja varataan ennakkoon. ([Kolin luontokeskus Ukko](https://ukko.retkipaikka.fi/fi_FI/ajankohtaista-kolilla/joulun-ajan-aktiviteetit-kolilla-2026))
+- **Mänttä-Vilppula**, Serlachius: museot auki klo 11–18, taidesaunan yleisövuorot klo 15–19 (varaa ennakkoon). ([Serlachius](https://serlachius.fi/joulu))
+- **Oulu**, Hietasaaren Ponipiha: klo 13–15 koko perheen perinteinen tapaninpäivän tapahtuma (Vaaskiventie 12): talutusratsastusta, pieniä esityksiä, yhteislaulua ja hevosenkengän heittoa. Vapaa pääsy, osa ohjelmasta maksullista. ([Oulun tapahtumakalenteri](https://tapahtumat.munoulu.fi/fi-FI/page/6b27b11fafd67504d0532ac6))
+- **Pello**, jäähalli: klo 14–17 Pellon Kiekon tapaninpäivän turnaus. ([Pellon kunta](https://www.pello.fi/ajankohtaista/tapahtumat/pekin-tapaninpaivan-turnaus-jaahallilla.html))
+- **Puolanka**, liikuntahalli: klo 10–15 tapaninpäivän sählyturnaus. ([Puolangan kunta](https://puolanka.fi/tapahtuma/tapaninpaivan-sahlyturnaus/))
+- **Pöytyä**, Yläneen kirkko: klo 14 Kauneimmat Joululaulut ja tapaninpäivän rieha, kirkon pihamaalla rekiajelua (Kirkkokuja 1, Yläne). ([Pöytyän seurakunta](https://poytyanseurakunta.fi/tapahtumahaku/kauneimmat-joululaulut-ja-tapaninpaivan-rieha-ylaneen-kirkossa-ja-pihapiirissa))
+- **Savonlinna**, Riihisaari: museo auki klo 10–17, samoin joka päivä 6.1. asti. ([Savonlinnan kaupunki](https://www.savonlinna.fi/tekemista-riihisaaressa-vuodenvaihteessa/))
+- **Tampere**, Nokia Arena: klo 17 jääkiekon Liigan ottelu Tappara–KooKoo. ([Tappara](https://www.tappara.fi/))
+- **Tampere**, Sara Hildénin taidemuseo: auki klo 10–18. ([Sara Hildénin taidemuseo](https://sarahildenintaidemuseo.fi/etusivu/info/aukioloajat))
+- **Turku**, Ruissalo: klo 10–14 Turun Ladun perinteinen tapaninkävely telakalta (Hevoskarintie 23) Honkapirtille. ([Turun Latu, Suomen Latu](https://suomenlatu.fi/tapahtumat/tapaninkavely))
+- **Ylivieska**, Toimitalo Pietari: klo 12–21 maksuton lautapelitapahtuma pääasiassa yli 16-vuotiaille (Terveystie 11, B-ovi). ([Ylivieskan tapahtumakalenteri, Pohde](https://pohde.fi/tapahtumat/tapaninpaivan-lautapelailut/))
+
+### Tapanintanssit ja keikat 26.12.2026
+
+- **Alavieska**, Viri: klo 19–23 Heikki Koskelo yhtyeineen, 22 €. ([Alavieskan Viri](https://gramofoni.fi/tanssipaikat/alavieskan-viri))
+- **Aura**, Auran Nuortentalo: klo 19–24 Komiat ja Albert Salminen Trio. Liput vain ennakkoon, 30 €. ([Auran Nuortentalo](https://aurannuortentalo.fi/tanssit), [Gramofoni](https://gramofoni.fi/tapahtumat/albert-salminen-trio-aura-26-12-2026/))
+- **Haapavesi**, Ainalin nuorisoseura: klo 16–19 Eläkeliiton kaikille avoimet tapaninpäivätanssit, Kalle Ylisirniö. ([Haapaveden kaupunki](https://www.haapavesi.fi/tapahtumat/4323))
+- **Haapavesi**, Tuhannen Taalan Paikka: klo 19–22 tapaninpäivän kansanmusiikkijamit (Urheilutie 54). ([Haapaveden kaupunki](https://www.haapavesi.fi/tapahtumat/4345))
+- **Hanko**, Milou: klo 15 Miloun tapanintanssit (Satamakatu 2), vapaa pääsy. ([Hangon kaupunki](https://hanko.fi/tapahtumat/miloun-tapanintanssit/))
+- **Harjavalta**, V2 – Viihteen Valtatie: Oskar Lehtinen & Kajo ja Törmälä Bros. Tarkista kellonaika tanssipaikalta. ([V2 – Viihteen Valtatie](https://v-2.fi))
+- **Ii**, Kuivaniemen Nuorisoseura: klo 19–23 Ässät, 20 € (Kirkonkyläntie 17). ([Kuivaniemen Seuran ilmoitus, IiSanomat](https://www.vkkmedia.fi/wp-content/uploads/2026/11/iisanomat-14-2026-ja-kuivalainen-joulu-2026-4.pdf), [Ässät](https://assat-orkesteri.net/keikka/kuivaniemi-lauantai/))
+- **Iisalmi**, Työväentalo: klo 18–21.30 Eläkeliiton tapanintanssit, Minna Äikäs Band, 15 €. ([Eläkeliiton Iisalmen yhdistys](https://iisalmi.elakeliitto.fi/tapahtumat/tapanintanssit-26-12-2026))
+- **Ikaalinen**, Ikaalinen Spa: klo 20 alkaen Tapaninpäivän Tähtitanssit, Nina Åkerman & Mantra, 18–20 €. ([Ikaalinen Spa & Resort](https://ikaalinenspa.fi/tapahtumat-keikat/heikki-koskelo-and-helmi))
+- **Joensuu**, Joku-talo: klo 19–23 Nina ja Harri Piiroinen & Virtuoosit, tanssikurssi klo 18. Liput 22 € ovelta. ([Pohjois-Karjalan tapahtumakalenteri](https://tapahtumat.pohjois-karjala.fi/fi-FI/page/6af4c69ccd4b5000074c6309))
+- **Karkkila**, Pikkupässi: klo 19 Mika Antero & Slipover. ([Karkkilalainen](https://www.karkkilalainen.fi/paikalliset/10054666))
+- **Kauhajoki**, Aronkeidas: klo 19.30–00.30 Johanna Rantsi & Mojova ja Ari Salo, 25 €. ([Aronkeidas](https://www.aronkeidas.fi/))
+- **Kauhava**, Härmän Kylpylä: klo 20.30 tapaninpäivän tanssit, 12 €. ([Härmän Kylpylä](https://harmankylpyla.fi/wp-content/uploads/2026/11/Joulun-ohjelma-2026.pdf))
+- **Kemi**, Cafe & Bar Ankkuri: klo 19 alkaen Kaikkien aikojen keikka, mm. Ville Liimatainen & Ajomiehet, 25 €. ([Kemin kaupunki](https://www.kemi.fi/tapahtumat/kaikkien-aikojen-keikka/))
+- **Kouvola**, Elimäen-Vilppulan nuorisoseura: klo 15–18.30 Essi Leppäkoski ja Orkesteri, 15 €. ([Elimäen-Vilppulan nuorisoseura](http://www.elimaenvilppulanns.com/tanssit.html))
+- **Kuopio**, Kylpylähotelli Rauhalahti: klo 20 Heidi Pakarinen, 19 € (Katiskaniementie 8). ([Hello Kuopio](https://www.hellokuopio.fi/tapahtuma/tapanintanssit-heidi-pakarinen/))
+- **Lahti**, Uudenkylän seurantalo: klo 17–21 Sari Koivikko & Kuunhopea (Sähkötie 2, Uusikylä). ([Uudenkylän seurantalo](https://www.uudenkylanseurantalo.fi/tapahtumat), [Visit Lahti](https://visitlahti.fi/etusivu/tapahtumat))
+- **Lapua**, Latosaari: klo 19 Tomi Markkola ja Joonas Erkkilä (Huhtalantie 94). ([Lapuan kaupunki](https://lapua.fi/tapahtumia/tapaninp%C3%A4iv%C3%A4n-tanssit/))
+- **Lohja**, Tanhuhovi: klo 19–23.30 Sami Rosholm ja Sävel, 20 € ovelta (Raviradankatu 64). ([Tanhuhovi](https://tanhuhovi.fi))
+- **Mäntsälä**, Seurojentalo: klo 15 päivätanssit, Saska Helmikallio & Norolan pojat, 16 € (Huvitie 3). ([Mäntsälän tapahtumakalenteri](https://tapahtumat.mantsala.fi/fi-FI/page/6ad8983111107a04a77cf94d))
+- **Nurmijärvi**, Ruusulinna: klo 19–24 Kari Hirvonen & Onnentähti ja Pirita Niemenmaa & MiSio, 23 €. ([Ruusulinna](https://ruusulinna.net/ohjelma))
+- **Pieksämäki**, Kari Tapio Paalupaikka, Veturitallit: klo 19–23 Ari Lavu & Wire. ([Pieksämäen kaupunki](https://www.pieksamaki.fi/tapahtumat/))
+- **Pielavesi**, Suojala: klo 15–19 Sami Soininen & Erkki Räsänen. ([Pielaveden kunta](https://pielavesi.fi/tapahtumat))
+- **Pori**, Punainen Kukko (PK): klo 22–04 Remix, 10 €, ikäraja 20. ([Porin tapahtumakalenteri](https://tapahtumat.pori.fi/tapahtuma/system4qkyv0eqqz/))
+- **Raahe**, Kapteenin Kulma ja Paja: klo 18 alkaen Tapsan bileet: trubaduuri Overhouse klo 19 ja 21, Pajassa Ostbass klo 23. ([Raahe Guide](https://raaheguide.fi/tapahtuma/tapsan-bileet-26-12/))
+- **Salo**, Lehmiranta: klo 19 Anitta Mattila duo. ([Lehmiranta](https://lehmiranta.fi/tapahtumat/tapaninpaivan-tanssit-26-12-2026-anitta-mattila-duo/))
+- **Sastamala**, Kiikoisten seurantalo: klo 20–23 Sjömanin pojat ja karaoketanssit klo 01 asti, 10 €, ikäraja 18. ([Pirkanmaan tapahtumakalenteri](https://tapahtumat.tampere.fi/fi-FI/page/6b2828e9ed64af0007a007a5))
+- **Seinäjoki**, Wanha Mestari: klo 19–22 Anneli Mattila (Keskuskatu 6). ([Seinäjoen kaupunki](https://www.seinajoki.fi/tapahtumat/tapaninpaivan-tanssit/))
+- **Somero**, Teeriharju: klo 13–16.45 Focus & Sakke Kotilainen, 15 € (Salontie 962). ([Teeriharju](https://teeriharju.fi/tanssit/focus-sakke-kotilainen-10))
+- **Sotkamo**, Naapurinvaaran Huvikeskus, Vuokatti: ovet klo 19: Pirttijoki, Mika Lappalainen & Onnentekijät ja karaoke, 22 €. ([Naapurinvaaran Huvikeskus](https://napis.fi/))
+- **Suomussalmi**, Ämmänsaaren työväentalo: klo 20–23.45 Kyösti Allan, baarissa karaoke. ([Suomussalmen kunta](https://suomussalmi.fi/fi/ajankohtaista/kulttuuripalvelut/kulttuurikatsaus-joulukuuhun))
+- **Ulvila**, Ulvilan Nuorisoseurantalo: Päivi Tuomi & Petri Forsman, 16 €. Tarkista kellonaika järjestäjältä. ([Ulvilan Nuorisoseura](https://www.ulvilannuorisoseura.net/tanssit-talolla))
+- **Utajärvi**, Rokua: klo 20.45 alkaen Merja Juutinen Duo, vapaa pääsy. ([Rokua Health & Spa](https://www.rokua.com/tapahtumat/merja-juutinen-duo))
+- **Vaasa**, Sky Bar & Terrace: klo 20–04 Boxing Day -tapanintanssit, kahdeksan dj:tä, 8 €. ([Vaasan kaupunki](https://www.vaasa.fi/tapahtumat/boxing-day-tapanintanssit-26-12-2026/))
+- **Vantaa**, Puistokulma: klo 16–20.30 Pekkaniskan Pojat, fuskukurssi klo 15 (Talkootie 4). ([Puistokulma](https://puistokulma.fi/sunnuntaitanssit))
+- **Vesanto**, Simolan palvelukeskus: klo 13 Mauri ja Jonna (Simolantie 16). ([Vesannon kunta](https://vesanto.fi/tapahtuma/tapanintanssit-simolassa/))
+- **Virrat**, Tarjanteen talo: klo 16–20 tapaninpäivän karaoketanssit (Virtaintie 35). ([Virtain kaupunki](https://www.virrat.fi/tapahtumakalenteri?eventid=2749))
+
+### Joululaulut, konsertit ja kirkot tapaninpäivänä
+
+- **Ikaalinen**, Luhalahden kirkko: klo 16 Waloa-kvartetin joulukonsertti, vapaa pääsy, ohjelma 10 €. ([Ikaalisten kylät, Facebook](https://www.facebook.com/1526689567558703_1576589724651972))
+- **Leppävirta**, Leppävirran kirkko: klo 18 tapaninpäivän konsertti, ohjelma 10 €. ([Leppävirran kunta](https://leppavirta.fi/tapahtuma/26-12-tapaninpaivan-konsertti/))
+- **Lumijoki**, kirkko: klo 12–14 tapaninpäivän maakirkko. ([Lumijoen kunta](https://www.lumijoki.fi/event/tapaninpaivan-maakirkko/))
+- **Mänttä-Vilppula**, Kolhon rantateatteri: klo 15 kaikenikäisten luontokirkko ja joululauluja (Postitie 5). ([Mänttä-Vilppulan seurakunta](https://mantta-vilppulanseurakunta.fi/tapahtumat/2026-12-26/tapaninpaivan-luontokirkko))
+- **Paimio**, Mikaelintalo: klo 18 Kauneimmat Joululaulut -messu. ([Paimion seurakunta](https://paimionseurakunta.fi/tapahtumat/2026-12-26/kauneimmat-joululaulut-messu-mikaelintalon-kirkkotilassa))
+- **Rovaniemi**, kirkko: klo 15 tapaninpäivän messu, jossa lauletaan Kauneimpia Joululauluja (Yliopistonkatu 2). ([Visit Rovaniemi](https://www.visitrovaniemi.fi/events-around-christmas-time))
+- **Tampere**, kirkot: joululaulumessut: Tuomiokirkko ja Viinikan kirkko klo 10, Hervannan ja Pispalan kirkko klo 11. Aleksanterin kirkossa Kauneimmat Joululaulut klo 17–18. ([Tampereen seurakunnat](https://tampereenseurakunnat.fi/tapahtumat/joulunaika/tapaninpaiva))
+- **Turku**, Luostarinmäki: klo 15 Tapaninlaulajaiset: vanhat tapaninveisut kaikuvat museokorttelin kujilla. Sisältyy pääsylippuun; museo suosittelee ostamaan lipun ennakkoon. ([Turun tapahtumakalenteri](https://kalenteri.turku.fi/fi-FI/page/6ac492f9f2e7ba04a39c3fb2))
+- **Turku**, Maarian kirkko: klo 10 tapaninpäivän joululaulukirkko. ([Turun seurakunnat](https://turunseurakunnat.fi/tapahtumahaku/tapaninpaivan-joululaulukirkko/))
+- **Valkeakoski**, Sääksmäen kirkko: klo 18–19.30 Ritvalan köörin joulukonsertti (Kirkkovainiontie 10). ([Valkeakosken kaupunki](https://www.valkeakoski.fi/tapahtumat/tapaninpaivan-konsertti/))
+
 ## Kaupat, Alko ja kauppakeskukset jouluna 2026
 
 Jouluaatto on torstai 24.12., joulupäivä perjantai 25.12. ja tapaninpäivä lauantai 26.12.2026. Liikkeen aukiolo voi poiketa kauppakeskuksen ajoista. Tarkista aika nimen linkistä. Merkintä ”ei tietoa” tarkoittaa, ettei oppaassa ole kyseisen päivän aikaa. Prismojen joulun ajat on tarkistettu myymälöiden omilta S-kaupat-sivuilta 15.–16.12.2026, K-Citymarketien ajat kauppojen omilta K-Ruoka-sivuilta 2.–17.12.2026 ja kaikkien 209 Lidlin ajat myymälöiden omilta Lidl-sivuilta 15.12.2026 (useimmat Lidlit ovat jouluaattona auki klo 7–16 tai 7–17, joulupäivänä kiinni ja tapaninpäivänä auki); 394 S-marketin ajat myymälöiden omilta S-kaupat-sivuilta 15.12.2026 (mukana ne S-marketit, joiden osuuskauppa oli jo merkinnyt joulun poikkeusajat), 360 Salen ja Alepan ajat samoin myymälöiden omilta S-kaupat-sivuilta 15.12.2026 ja 92 K-Supermarketin ajat kauppojen omilta K-Ruoka-sivuilta 11.–17.12.2026 (mukana ne, jotka olivat jo merkinneet jouluaaton ajat) sekä 207 Tokmannin ajat myymälöiden omilta Tokmanni-sivuilta 16.12.2026 (useimmat Tokmannit ovat jouluaattona auki klo 8–16, joulupäivänä kiinni ja tapaninpäivänä auki); pääkaupunkiseudun Prismat ovat HOK-Elannon kohdassa. Prismojen, S-markettien, Salejen ja Alepojen uudenvuodenaaton (to 31.12.) ja uudenvuodenpäivän (pe 1.1.2027) ajat on poimittu samoilta S-kaupat-sivuilta 17.12.2026 niille myymälöille, jotka olivat jo merkinneet ne; ne näkyvät kaupungin kohdalla taulukon alla.

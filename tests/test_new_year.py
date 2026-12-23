@@ -383,6 +383,21 @@ class NewYear(unittest.TestCase):
         self.assertIn('Myöhempi huomio', headings)
 
 class EarlyDisplays(unittest.TestCase):
+    def test_region_list_holds_each_approved_display_once(self):
+        from datetime import datetime
+        from news_mvp import new_year, utility_guides
+        path = '/oppaat/uudenvuoden-ilotulitukset-2026/'
+        def built(value):
+            return new_year.guide(path, 'https://uutistenlukija.fi', utility_guides._anchor, datetime.fromisoformat(value))
+        self.assertNotIn(new_year.REGION_HEADING, dict(built('2026-12-23T12:59:00+02:00')['sections']))
+        guide = built('2026-12-24T09:00:00+02:00')
+        body = dict(guide['sections'])[new_year.REGION_HEADING]
+        shown = [e for e in guide['events'] if e['status'] in ('announced', 'decision', 'permit', 'programme-pending')]
+        self.assertEqual(body.count('<li>'), len(shown))
+        self.assertIn('Turku', body.split('<h3>Varsinais-Suomi</h3>')[1].split('<h3>')[0])
+        self.assertIn('Ratinan suvanto', body.split('<h3>Pirkanmaa</h3>')[1].split('<h3>')[0])
+        self.assertNotIn('Vaasa', body)  # light shows only, no fireworks
+
     def test_early_list_uses_confirmed_eve_times_only_from_its_release(self):
         from datetime import datetime
         from news_mvp import new_year, utility_guides

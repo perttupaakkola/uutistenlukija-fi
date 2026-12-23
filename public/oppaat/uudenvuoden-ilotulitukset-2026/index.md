@@ -25,6 +25,7 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 | Hirvensalmi | Klo 16.30–18.30 perhejuhla, 18 ilotulitus | Lahnaniemi |
 | Huittinen | Klo 22 ilotulitus | Vampula |
 | Hämeenlinna | Noin klo 21.15 ilotulitus | Kalpalinna |
+| Hämeenlinna | Ilotulitus bileiden aikana. Tarkkaa kellonaikaa ei ole ilmoitettu. | Nummen Niilo Warehouse |
 | Iisalmi | Klo 17–18 juhla, 18 kirkonkellot ja ilotulitus | Kirkkoaukio |
 | Iitti | Klo 19 vastaanotto alkaa, päätteeksi ilotulitus | Kausalan tori |
 | Iitti | Klo 19 vastaanottajaiset, noin 20 ilotulitus | Lyöttilä |
@@ -108,6 +109,7 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 | Savonlinna | Klo 21.30–22 vastaanotto Waahdon terassilla, 22 ilotulitus | keskusta |
 | Savonlinna | 1.1. klo 00.00 ilotulitus | Wanha Kasino |
 | Seinäjoki | Klo 19 juhla alkaa, puheiden jälkeen ilotulitus. Ei keskiyön näytöstä. | Lakeudenpuisto |
+| Siikajoki | Klo 20 ilotulitus | Paavola |
 | Siikalatva | Klo 19–21 vastaanotto, noin 20 ilotulitus | Piippola |
 | Siilinjärvi | Klo 20 ilotulitus ranta-alueella | Kunnonpaikka |
 | Simo | Klo 19 alkaen, pienimuotoinen ilotulitus | Simoniemen ranta |
@@ -282,6 +284,7 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 ### Uudenvuoden ilotulitus Hämeenlinnassa 2026
 
 - **Hämeenlinna, Kalpalinna**: to 31.12.2026 – uudenvuoden ilotulitus noin klo 21.15 Kilparinteessä, kun iltalaskettelu (klo 16–21) ja ilmainen pulkkamäki ovat päättyneet; parhaat katselupaikat Ravintola Kalpalinnan edustalla. ([Kalpalinna](https://kalpalinna.fi/2026-27-uusi-vuosi-ilotulitus-ja-iltalaskettelu-2026-27-new-year-fireworks-and-night-skiing-tervetuloa-kalpalinnaan-uutta-vuotta-viettamaan/))
+- **Hämeenlinna, Nummen Niilo Warehouse**: to 31.12.2026 – maksulliset uudenvuoden bileet klo 21–03 (Sammontie 4): ilotulitus, bingo ja Semiperfeckt. Ilotulituksen kellonaikaa järjestäjä ei ole ilmoittanut. ([Hämeenlinnan tapahtumakalenteri](https://www.hameenlinna.fi/tapahtumat/uudenvuoden-bileet/))
 
 ### Uudenvuoden ilotulitus Kurikassa 2026
 
@@ -525,6 +528,166 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 
 - **Rantasalmi, Järvisydän**: to 31.12.2026 – Hotel & Spa Resort Järvisydämen (Porosalmentie 313) ilotulitus noin klo 24 Saimaan rannalla. Illalla ilmaiskeikka: JaySax DJ ja DJ Rumarasta. ([Savonlinnan tapahtumakalenteri](https://tapahtumat.savonlinna.fi/fi-FI/page/6b23c60fed64af00079f8ae2/J%C3%A4rvisyd%C3%A4men%20uusi%20vuosi%202027))
 
+### Uudenvuoden ilotulitus Siikajoella 2026
+
+- **Siikajoki, Paavola**: to 31.12.2026 – Paavolan Nuorisoseuran perinteinen, yrittäjien sponsoroima ilotulitus klo 20. Raketit ammutaan nuorisoseuran kentältä, ja nuorisoseuralla on ilmainen glögitarjoilu. ([Siikajoen kunnan tapahtumakalenteri](https://www.siikajoki.fi/tapahtumat/3863))
+
+## Uudenvuoden ilotulitukset maakunnittain 31.12.2026
+
+Samat ilotulitukset maakunnan mukaan, jotta löydät lähimmän. Paikkakunnan nimestä pääset tarkempiin tietoihin ja lähteeseen. Listalla ovat vain ilmoitetut ja luvan saaneet ilotulitukset sekä tuli- ja pyroshow’t.
+
+### Ahvenanmaa
+
+- Maarianhamina (Miramarpuisto): 1.1. klo 00.00 musiikki-ilotulitus
+
+### Etelä-Karjala
+
+- Imatra (Imatrankoski): klo 20 koskinäytös ja ilotulitus
+- Lappeenranta (Satamatori): klo 20 ja 1.1. klo 00.00 ilotulitukset
+- Luumäki (Taavetin linnoitus): tapahtuma klo 18–20, ilotulitus klo 19.45
+- Taipalsaari (kirkonkylän ranta): ilotulitus. Kellonaikaa ei ole vielä ilmoitettu.
+
+### Etelä-Pohjanmaa
+
+- Alajärvi (keskustan uimaranta): klo 18 ilotulitus
+- Isokyrö (urheilukenttä): klo 17 perhetapahtuma, 18 ilotulitus
+- Kauhava (Härmän Kylpylä): klo 16–18 perhetapahtuma, päätteeksi ilotulitus
+- Kurikka (Kiuaskallio): klo 20 alkaen ilotulitus
+- Seinäjoki (Lakeudenpuisto): klo 19 juhla alkaa, puheiden jälkeen ilotulitus. Ei keskiyön näytöstä.
+
+### Etelä-Savo
+
+- Hirvensalmi (Lahnaniemi): klo 16.30–18.30 perhejuhla, 18 ilotulitus
+- Mikkeli (Pankalampi): klo 18 lasten ilotulitus
+- Rantasalmi (Järvisydän): 1.1. noin klo 00.00 ilotulitus
+- Savonlinna (keskusta): klo 21.30–22 vastaanotto Waahdon terassilla, 22 ilotulitus
+- Savonlinna (Wanha Kasino): 1.1. klo 00.00 ilotulitus
+- Sulkava (tori): klo 18 vastaanotto ja ilotulitus
+
+### Kainuu
+
+- Kajaani (linnanrauniot): klo 18 tulitaidetta ja erikoistehosteita
+- Kuhmo (Kuhmo-talo): klo 18.30–19.15 taikashow, 20 ilotulitus
+- Sotkamo (Vuokatti): klo 21 ilotulitus
+
+### Kanta-Häme
+
+- Hämeenlinna (Kalpalinna): noin klo 21.15 ilotulitus
+- Hämeenlinna (Nummen Niilo Warehouse): ilotulitus bileiden aikana. Tarkkaa kellonaikaa ei ole ilmoitettu.
+- Loppi (Läyliäinen): klo 23.55–1.1. klo 00.00 ilotulitus
+- Tammela (Liesjärvi): klo 19 juhla alkaa, 21 ilotulitus
+
+### Keski-Suomi
+
+- Jämsä (Himos): klo 22 ilotulitus
+- Laukaa (Peurunka): klo 21 ilotulitus
+- Laukaa (satamapuisto): klo 19 ilotulitus
+- Äänekoski (Monitoimiaukio ja Rantapuisto): klo 18.00–18.40 juhla, 18.30 ilotulitus
+
+### Kymenlaakso
+
+- Kotka (Haapasaari): 1.1. klo 00.00 ilotulitus saaressa
+- Kouvola (Kauppakeskus Veturi): klo 18.15 musiikki-ilotulitus
+
+### Lappi
+
+- Inari (Saariselkä): klo 18 lasten disco, 20 soihtulasku ja ilotulitus
+- Kemi (Sisäsatama): klo 21 ilotulitus
+- Kemi (Kontionkadun asukaspuisto): klo 19 ilotulitus, tapahtuma 19–19.30
+- Kittilä (Levi): 1.1. klo 00.00 ilotulitus
+- Kittilä (kirkonkylä): klo 18.10 ilotulitus
+- Kolari (Ylläs): 1.1. noin klo 00.00 ilotulitus
+- Posio (Himmerkki): klo 17–18 juhla, 21 ilotulitus
+- Posio (Kirikeskus): 1.1. klo 00.00 ilotulitus
+- Rovaniemi (Kemijoen ranta): klo 17–18.30 koko perheen juhla Aalto-keskuksessa, 1.1. klo 00.00 ilotulitus
+- Simo (Simoniemen ranta): klo 19 alkaen, pienimuotoinen ilotulitus
+- Tornio (Victoriantori): 1.1. klo 00.00 ja 01.00 ilotulitukset Suomen aikaa
+
+### Pirkanmaa
+
+- Kangasala (Kuhmalahti): klo 20 ohjelma alkaa, 21 ilotulitus ja valoshow
+- Nokia (Siuro, Siuronkosken silta): klo 18 ja 1.1. klo 00.00 ilotulitukset
+- Tampere (Ratinan suvanto): klo 22 ilotulitus
+- Vesilahti (Narva): klo 20 ja 1.1. klo 00.00 ilotulitukset
+- Ylöjärvi (Liikuntakeskus ja jäähalli): klo 16–20 perhetapahtuma, 20 ilotulitus
+
+### Pohjois-Karjala
+
+- Joensuu (Hammaslahti): klo 18.30 ilotulitus
+- Joensuu (Eno): klo 20–21 vastaanottajaiset torilla, 21 ilotulitus
+- Joensuu (Tuupovaara): klo 20 ilotulitus
+- Lieksa (Vuonislahti): klo 19 ilotulitus
+- Lieksa (Koli): klo 21.30 ilotulitus Kolin kylällä
+- Nurmes (Nurmeksen kauppatori): ilotulitus klo 19
+- Nurmes (Bomba): klo 18 lasten ilotulitus, 1.1. klo 00.00 toinen ilotulitus
+
+### Pohjois-Pohjanmaa
+
+- Alavieska (Anttilanranta): 1.1. klo 00.00 ilotulitus
+- Kuusamo (Ruka): klo 17–18 lasten juhla ja ilotulitus, toinen ilotulitus 1.1. klo 00.00
+- Oulu (Rotuaari): klo 19–20 lasten juhla, 19.50 tuli- ja pyroshow
+- Pudasjärvi (keskusta): klo 20.30–20.45 ilotulitus
+- Pudasjärvi (Iso-Syöte): klo 19 alkaen ilmainen yömäki, 23.40 lamppulasku ja sen jälkeen ilotulitus
+- Raahe (Härkätori): juhla klo 18–20, ilotulitus klo 20.15
+- Siikajoki (Paavola): klo 20 ilotulitus
+- Siikalatva (Piippola): klo 19–21 vastaanotto, noin 20 ilotulitus
+- Taivalkoski (Taivalvaaran hiihtokeskus): tapahtuma klo 19–21.10, ohjelmassa ilotulitus
+
+### Pohjois-Savo
+
+- Iisalmi (Kirkkoaukio): klo 17–18 juhla, 18 kirkonkellot ja ilotulitus
+- Kiuruvesi (seurakuntatalon puistoalue): klo 18.30 juhla alkaa, noin klo 19.20 ilotulitus
+- Kuopio (Tahko): klo 21 ilotulitus Tahkon sillalla
+- Kuopio (Bellanranta): klo 22 ilotulitus
+- Kuopio (Kaislastenlahti): klo 18 tapahtuma alkaa, 19 ilotulitus
+- Kuopio (Kivennapa): klo 21 ilotulitus järven rannalla
+- Lapinlahti (Varpaisjärven tori): klo 19 vastaanotto, sen jälkeen ilotulitus
+- Lapinlahti (kunnantalo): klo 20.50 vastaanotto, sen jälkeen ilotulitus
+- Siilinjärvi (Kunnonpaikka): klo 20 ilotulitus ranta-alueella
+- Tuusniemi (satama): noin klo 20 ilotulitus (kunnan lupa)
+- Varkaus (Huruslahti): klo 21 ilotulitus
+
+### Päijät-Häme
+
+- Heinola (satama): klo 17–19 juhla, 18.00–18.10 ilotulitus
+- Heinola (Vierumäki): klo 21 ilotulitus
+- Iitti (Kausalan tori): klo 19 vastaanotto alkaa, päätteeksi ilotulitus
+- Iitti (Lyöttilä): klo 19 vastaanottajaiset, noin 20 ilotulitus
+
+### Satakunta
+
+- Eurajoki (liikuntakeskus): klo 19.30 ilotulitus
+- Huittinen (Vampula): klo 22 ilotulitus
+- Pomarkku (keskusta): klo 18 ilotulitus
+- Pori (Raatihuone ja Eteläranta): klo 17.50 vastaanotto Raatihuoneella, 18.30 pyroshow Etelärannassa
+- Rauma (Kaaron koulu): klo 18 koko perheen ilotulitus
+
+### Uusimaa
+
+- Askola (Korttia): klo 17 ilotulitus
+- Askola (Askola-Areena): klo 19 tarjoilu alkaa, 20 ilotulitus
+- Helsinki (Kansalaistori): klo 17–18 lasten juhla, 22.15–1.1. klo 00.15 konsertti, vuodenvaihteessa pyro- ja lasershow
+- Järvenpää (Haarajoki): klo 17 ilotulitus, tapahtuma 17–19
+- Kerava (Aurinkomäki): klo 18 ilotulitus
+- Kirkkonummi (keskustan urheilupuisto): klo 18.00–18.10 musiikki-ilotulitus
+- Nurmijärvi (Krannila): noin klo 21 ilotulitus
+- Sipoo (Nikkilä): klo 18 ilotulitus
+- Vihti (Nummela): klo 19 ilotulitus
+- Vihti (Kirkonkylä, Kyläaukio): klo 23.30 glögitarjoilu, 1.1. klo 00.00 ilotulitus
+
+### Varsinais-Suomi
+
+- Kaarina (keskusta): klo 20.00–20.10 ilotulitus
+- Laitila (Wirvoitusjuomatehdas): klo 18–20 juhla, 19.30 ilotulitus
+- Lieto (Hyvättylänpuisto): klo 20 lasten ilotulitus
+- Lieto (Liedon asema, Mannin Navetta): klo 18 alkaen ilotulitus
+- Naantali (Kylpylän edusta): 1.1. klo 00.00 ilotulitus
+- Oripää (Mahdollisuuksien aukio): klo 18.00–18.15 ilotulitus
+- Paimio (Jokipuisto): klo 18 ilotulitus
+- Rusko (Vahto): klo 18.30 alkaen ilotulitus
+- Turku (Kupittaa): klo 18 lasten ilotulitus, ohjelmaa klo 15–17.30
+- Turku (Samppalinnanmäki): 1.1. klo 00.00 kaupungin ilotulitus
+
 ## Alkuillan ilotulitukset lapsiperheille: klo 17–21 kellonajan mukaan
 
 Näillä paikkakunnilla ilotulitus alkaa jo alkuillasta torstaina 31.12.2026, joten pienetkin ehtivät mukaan. Merkintä ”noin” tarkoittaa, että järjestäjä on ilmoittanut ajan suunnilleen. Lähteet ja tarkemmat ohjeet ovat kunkin paikkakunnan kohdalla.
@@ -539,7 +702,7 @@ Näillä paikkakunnilla ilotulitus alkaa jo alkuillasta torstaina 31.12.2026, jo
 - **Klo 19.30**: Eurajoki (liikuntakeskus), Laitila (Wirvoitusjuomatehdas)
 - **Klo 19.45**: Luumäki (Taavetin linnoitus)
 - **Klo 19.50**: Oulu (Rotuaari, tuli- ja pyroshow)
-- **Klo 20.00**: Askola (Askola-Areena), Iitti (Lyöttilä) noin, Imatra (Imatrankoski), Inari (Saariselkä), Joensuu (Tuupovaara), Kaarina (keskusta), Kuhmo (Kuhmo-talo), Kurikka (Kiuaskallio), Lappeenranta (Satamatori), Lieto (Hyvättylänpuisto), Siikalatva (Piippola) noin, Siilinjärvi (Kunnonpaikka), Tuusniemi (satama) noin, Vesilahti (Narva), Ylöjärvi (Liikuntakeskus ja jäähalli)
+- **Klo 20.00**: Askola (Askola-Areena), Iitti (Lyöttilä) noin, Imatra (Imatrankoski), Inari (Saariselkä), Joensuu (Tuupovaara), Kaarina (keskusta), Kuhmo (Kuhmo-talo), Kurikka (Kiuaskallio), Lappeenranta (Satamatori), Lieto (Hyvättylänpuisto), Siikajoki (Paavola), Siikalatva (Piippola) noin, Siilinjärvi (Kunnonpaikka), Tuusniemi (satama) noin, Vesilahti (Narva), Ylöjärvi (Liikuntakeskus ja jäähalli)
 - **Klo 20.15**: Raahe (Härkätori)
 - **Klo 20.30**: Pudasjärvi (keskusta)
 - **Klo 21.00**: Heinola (Vierumäki), Joensuu (Eno), Kangasala (Kuhmalahti), Kemi (Sisäsatama), Kuopio (Kivennapa), Kuopio (Tahko), Laukaa (Peurunka), Nurmijärvi (Krannila) noin, Posio (Himmerkki), Sotkamo (Vuokatti), Tammela (Liesjärvi), Varkaus (Huruslahti)
