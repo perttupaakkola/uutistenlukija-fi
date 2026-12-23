@@ -2,7 +2,7 @@
 import json
 
 from .amendments import predecessor_snapshot, _sha
-from .imagery import _rejected_image_hashes
+from . import imagery
 
 MAX_IMAGE_OWNERS = 10000
 MAX_DRAFT_BYTES = 256 * 1024
@@ -91,7 +91,7 @@ def retained_image_identity(db, evidence, image, state_dir):
             unhashed_hotlinks += 1
     if target_seen != 1:
         raise ValueError('Ambiguous retained-image owner')
-    excluded.update(_rejected_image_hashes(state_dir))
+    excluded.update(imagery._rejected_image_hashes(state_dir))
     if sha in excluded:
         raise ValueError('Retained image belongs to another job or was rejected')
     return {'image_sha256': sha, 'predecessor_job_id': evidence.job_id,

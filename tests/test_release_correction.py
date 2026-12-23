@@ -6,6 +6,7 @@ COMMIT,REMOTE=base.COMMIT,base.REMOTE
 from news_mvp.editorial import digest
 from news_mvp.publish import public_bundle,publish
 from news_mvp.site import article_path
+from news_mvp.site import short_license_label
 from news_mvp.store import database
 from cutover.check_release import check
 class Correction(unittest.TestCase):
@@ -61,7 +62,13 @@ class Correction(unittest.TestCase):
             with database(self.state) as store:
                 store.db.execute("INSERT INTO publications(job_id,packet_sha,draft_sha,image_sha,source_commit,remote_commit,status) VALUES(?,?,?,?,?,?,'dispatched')",(job['id'],digest(packet),digest(draft),receipt['image_sha256'],COMMIT,REMOTE));store.db.commit()
             article=site/(article_path(job)+"index.html");original=article.read_text()
-            label=packet['sources'][0]['reuse']['license'] if kind=='text' else draft['image']['license']
+            # Rights prose is internal evidence. Tamper with the reader's actual
+            # licence link label (the exact public reuse block is validated).
+            if kind=='text':
+                reuse=packet['sources'][0]['reuse']
+                label=short_license_label(reuse.get('license_url')) or 'Käyttöehdot'
+            else:
+                label=draft['image']['license']
             for field,replacement in [(draft['summary'],''),(draft['summary'],'Changed summary'),(label,''),(label,'Wrong licence')]:
                 html=original.replace(field,replacement);self.assertNotEqual(html,original)
                 def response(request,**kwargs):

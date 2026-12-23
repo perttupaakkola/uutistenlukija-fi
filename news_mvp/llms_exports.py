@@ -1,5 +1,6 @@
 """Deterministic Markdown and llms.txt exports for AI assistants and search crawlers."""
 from datetime import datetime, timedelta
+from functools import lru_cache
 from html.parser import HTMLParser
 import re
 
@@ -118,8 +119,13 @@ class _PlainTextParser(HTMLParser):
 
 def html_to_plain_text(fragment):
     """Strip HTML cleanly to normalized plain text, excluding UI navigation controls."""
+    return _plain_text(str(fragment or ''))
+
+
+@lru_cache(maxsize=512)
+def _plain_text(fragment):
     parser = _PlainTextParser()
-    parser.feed(str(fragment or ''))
+    parser.feed(fragment)
     parser.close()
     return parser.text()
 
@@ -357,8 +363,14 @@ class _MarkdownConverter(HTMLParser):
 
 def html_to_markdown(fragment, *, origin=ORIGIN):
     """Convert curated HTML section content into clean Markdown preserving tables and source links."""
+    return _markdown(str(fragment or ''), origin)
+
+
+@lru_cache(maxsize=1024)
+def _markdown(fragment, origin):
+    # Share immutable projections by exact input, including link-resolution origin.
     converter = _MarkdownConverter(origin=origin)
-    converter.feed(str(fragment or ''))
+    converter.feed(fragment)
     converter.close()
     return converter.markdown()
 

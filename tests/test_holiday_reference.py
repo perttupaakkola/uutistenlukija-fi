@@ -35,7 +35,7 @@ class HolidayReference(unittest.TestCase):
             self.assertIn('<meta name="description"', text)
             for source in reference.SOURCES: self.assertIn('href="' + source + '"', text)
             for row in reference.ACTIVITIES: self.assertIn('<h2>' + row[0] + '</h2>', text)
-            self.assertEqual(text.count('<dl>'), 12)
+            self.assertEqual(text.count('<dl>'), len(reference.ACTIVITIES))
             self.assertNotIn('<table', text)
             for fact in ('13.–15.10.2026 klo 13–15', 'alle kouluikäiset aikuisen seurassa',
                          'myyjäiset klo 11–15, konsertit klo 15.30 ja 17, lyhtyopastus klo 18',
@@ -114,7 +114,7 @@ class HolidayReference(unittest.TestCase):
             self.assertIn('href="/oppaat/talvirenkaat-2026/"', text)
             self.assertIn('href="/oppaat/#oppaat-ajokeli-title"', text)
             self.assertIn('href="/oppaat/">Kaikki oppaat', text)
-            self.assertEqual(text.count('<dl>'), 12)
+            self.assertEqual(text.count('<dl>'), len(reference.ACTIVITIES))
             self.assertIn('Tiedot tarkistettu 9.10.2026', text)
 
     def test_oulu_offer_preserves_local_eligibility_and_exact_dates(self):
@@ -143,4 +143,4 @@ class HolidayWeek43(unittest.TestCase):
             self.assertIn(fact, text)
         for url, _ in reference.WEEK43_SOURCES:
             self.assertIn('href="' + url + '"', text)
-        self.assertEqual(text.count('<dl>'), 12)
+        self.assertEqual(text.count('<dl>'), len(reference.ACTIVITIES))

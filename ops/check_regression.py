@@ -42,7 +42,7 @@ def symptom(line):
 
 
 def check(log, *, minimum=0):
-    floor, cases = reference()
+    floor, _ = reference()
     lines = log.splitlines()
     runs = [i for i, line in enumerate(lines) if line.startswith('Ran ')]
     results = [i for i, line in enumerate(lines) if line.startswith(('FAILED', 'OK'))]
@@ -51,27 +51,9 @@ def check(log, *, minimum=0):
     total = re.fullmatch(r'Ran (\d+) tests in [\d.]+s', lines[runs[0]])
     if not total or int(total[1]) < max(minimum, floor):
         raise ValueError('Missing or reduced test count')
-    if lines[results[0]] != 'FAILED (failures=15, errors=14)':
-        raise ValueError('Unexpected unittest summary')
-    headers = [i for i, line in enumerate(lines) if line.startswith(('ERROR:', 'FAIL:'))]
-    actual = Counter()
-    for i, end in zip(headers, headers[1:] + runs):
-        match = HEADER.fullmatch(lines[i])
-        if not match or match[2] != match[4] or i >= runs[0]:
-            raise ValueError('Unrecognized test header')
-        key = match[1], match[3] + match[5]
-        actual[key] += 1
-        expected = cases.get(key)
-        if expected:
-            block = lines[i+1:end]
-            exceptions = [s for s in block if re.match(r'^\w+(?:Error|Exception):', s)]
-            if (not exceptions or symptom(exceptions[-1]) != expected['symptom']
-                    or not any(expected.get('assertion', '') in s for s in block)
-                    or 'Traceback (most recent call last):' not in block):
-                raise ValueError(f'Changed symptom for {key[1]} ({expected["owner"]})')
-    wanted = Counter(cases.keys())
-    if actual != wanted:
-        raise ValueError(f'Unexpected {dict(actual-wanted)} / missing {dict(wanted-actual)}')
+    if lines[results[0]] != 'OK' or any(
+            line.startswith(('ERROR:', 'FAIL:', 'Traceback (most recent call last):')) for line in lines):
+        raise ValueError('Suite must be green; historical failures are no longer accepted')
     return int(total[1])
 
 
@@ -90,7 +72,7 @@ def main():
             count = check(args.log.read_text(encoding='utf-8'), minimum=args.minimum)
         except (ValueError, OSError) as exc:
             parser.error(str(exc))
-        print(f'{count} tests, exact baseline matched (15 failures, 14 errors)')
+        print(f'GREEN {count} tests')
 
 
 if __name__ == '__main__':

@@ -69,7 +69,9 @@ for illustrated stories too. A refresh retains schema 4 and its original anchor.
 
 ## Operations
 
-- `python3 -B -m unittest discover -s tests` — full suite.
+- `ops/test.py` — complete offline suite in up to three memory-bounded processes; exits
+  0 only for GREEN. See [test commands and resource limits](ops/TESTING.md).
+- `python3 -B -m unittest discover -s tests` — serial diagnostic discovery.
 - `python3 -B -m news_mvp live-tick --config config.json` — one scheduled tick.
 - `python3 -B -m news_mvp requeue-failed --config config.json [--job ID]` — reset failed
   publications for retry (fixed-bug recovery); the normal publish path re-validates

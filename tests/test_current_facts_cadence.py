@@ -10,6 +10,8 @@ from news_mvp import current_facts, frontpage
 
 # Warnings, roads and day exactly as released at 08:28, 08:53, 09:30 and 10:05 UTC.
 RELEASES = json.loads((Path(__file__).parent / 'fixtures/current_facts/releases_20261223.json').read_text())
+# Warnings as released at 11:58, 12:52 (FMI added one for the north) and 13:59 UTC.
+NEW_WARNING = json.loads((Path(__file__).parent / 'fixtures/current_facts/new_warning_20261223.json').read_text())
 
 
 def fetched(row):
@@ -46,10 +48,36 @@ class RefreshCadence(unittest.TestCase):
             self.assertNotEqual(current_facts.content(snapshot(row), now), current_facts.content(snapshot(self.first), self.now))
             self.assertFalse(current_facts.changed(snapshot(row), self.published, now))
 
-    def test_a_real_warning_change_redeploys_at_once(self):
+    def test_same_warnings_reissued_under_new_ids_do_not_redeploy(self):
         row = RELEASES[3]
         self.assertNotEqual(row['warnings']['regions'], self.first['warnings']['regions'])
-        self.assertTrue(current_facts.changed(snapshot(row), self.published, self.now + timedelta(minutes=1)))
+        self.assertEqual(current_facts.changed(snapshot(row), self.published, self.now + timedelta(minutes=1)), '')
+
+    def test_a_real_warning_change_redeploys_at_once(self):
+        before, after, later = ({'warnings': row, 'roads': self.first['roads']} for row in NEW_WARNING)
+        published = release(self.work.name, snapshot(before), fetched(before))
+        self.assertEqual(current_facts.changed(snapshot(after), published, fetched(after)), 'warnings')
+        published = release(self.work.name, snapshot(after), fetched(after))
+        self.assertEqual(current_facts.changed(snapshot(later), published, fetched(later)), '')
+        # Withdrawn before its end: pages would go on showing it.
+        gone = snapshot(after, regions={code: [] for code in after['warnings']['regions']})
+        self.assertEqual(current_facts.changed(gone, published, fetched(after) + timedelta(minutes=1)), 'warnings')
+        # A prolonged warning may keep its title, but the reader sees another end time.
+        regions = json.loads(json.dumps(after['warnings']['regions']))
+        next(rows for rows in regions.values() if rows)[0]['valid_until'] = '2026-12-31T00:00:00+00:00'
+        self.assertEqual(current_facts.changed(snapshot(after, regions=regions), published, fetched(after)), 'warnings')
+
+    def test_an_expired_warning_does_not_redeploy(self):
+        row = {'warnings': NEW_WARNING[2], 'roads': self.first['roads']}
+        ends = datetime.fromisoformat('2026-12-24T13:00:00+00:00')
+        released = {**row, 'warnings': {**row['warnings'], 'fetched_at': (ends - timedelta(minutes=10)).isoformat()}}
+        published = release(self.work.name, snapshot(released), fetched(released))
+        now = ends + timedelta(minutes=5)
+        regions = {code: [item for item in rows if datetime.fromisoformat(item['valid_until']) > now]
+                   for code, rows in row['warnings']['regions'].items()}
+        self.assertNotEqual(regions, row['warnings']['regions'])
+        self.assertTrue(any(regions.values()))
+        self.assertEqual(current_facts.changed(snapshot(row, regions=regions, fetched_at=now.isoformat()), published, now), '')
 
     def test_ended_road_and_new_day_redeploy_at_once(self):
         soon = self.now + timedelta(minutes=5)
@@ -66,7 +94,8 @@ class RefreshCadence(unittest.TestCase):
         self.assertLessEqual(renew + 2 * 900 + 600, 7200)
         for seconds, expected in ((renew - 60, False), (renew, True)):
             now = self.now + timedelta(seconds=seconds)
-            self.assertEqual(current_facts.changed(snapshot(self.first, fetched_at=now.isoformat()), self.published, now), expected)
+            self.assertEqual(current_facts.changed(snapshot(self.first, fetched_at=now.isoformat()), self.published, now),
+                             'check time' if expected else '')
 
     def test_feed_outage_cannot_loop(self):
         now = self.now + timedelta(hours=5)
@@ -82,10 +111,11 @@ class RefreshCadence(unittest.TestCase):
     def test_refresh_tick_reports_its_source_errors(self):
         from news_mvp import live
         errors = [{'provider': 'nasa-modis', 'stage': 'discovery', 'error': 'URLError: refused'}]
-        with patch.object(current_facts, 'due', return_value=True), \
+        with patch.object(current_facts, 'due', return_value='warnings'), \
                 patch('news_mvp.publish.site_refresh', return_value={'status': 'dispatched'}):
             result = live._finish(Mock(), None, {'state_dir': '/tmp/not-used', 'illustrations': False}, 'config.json', errors)
         self.assertEqual(result['source_errors'], errors)
+        self.assertEqual(result['reason'], 'warnings')
 
 
 if __name__ == '__main__':

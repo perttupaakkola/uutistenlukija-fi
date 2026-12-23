@@ -1,0 +1,4 @@
+#!/bin/sh
+# Test-only launcher, see worker_environment() in ops/test.py.
+ulimit -S -v unlimited
+exec "$UUT_TEST_NODE" "$@"

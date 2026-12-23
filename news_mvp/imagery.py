@@ -1131,10 +1131,22 @@ def discard_generated_candidate(image, draft, state_dir):
 
 def _rejected_image_hashes(state_dir):
     """Previously refused pixels stay excluded across provider upgrades/restarts."""
+    import os
     from pathlib import Path
     result = set()
+    root = Path(state_dir) / 'image-rejections'
+
+    def entries(folder):
+        # Path.glob skips unreadable folders silently, which would read as "nothing refused".
+        with os.scandir(folder) as found:
+            return sorted(Path(entry.path) for entry in found)
+
     try:
-        for path in (Path(state_dir) / 'image-rejections').glob('*/*.json'):
+        try:
+            jobs = entries(root)
+        except FileNotFoundError:
+            return result  # no refusal has ever been stored
+        for path in (p for job in jobs if job.is_dir() for p in entries(job) if p.suffix == '.json'):
             value = json.loads(path.read_text())
             review = value['review']; image = value['draft'].get('image') or {}
             if review.get('approved') is False and review.get('image_retryable') is True and image.get('sha256'):

@@ -52,7 +52,6 @@ TAP_SELECTORS = (".portal-icon-button", ".hamburger-btn", ".theme-toggle-btn",
                  ".search-toggle-btn", ".portal-action", ".main-nav a", ".site-search__submit",
                  ".site-footer-consent-button", ".site-footer-links li a",
                  ".consent-settings", "dialog button")
-READABLE_PROPERTIES = {"scroll-margin-top", "overflow-wrap", "hyphens", "-webkit-hyphens"}
 
 
 def css_rules(text):
@@ -456,15 +455,16 @@ class PortalShell(unittest.TestCase):
     def test_readability_sheet_is_accessibility_rules_only(self):
         rules = css_rules((site.ROOT / "static/style-readability.css").read_text(encoding="utf-8"))
         self.assertTrue(rules, "readability sheet has no rules")
+        # This sheet now also owns guide/service layout and print accessibility.
+        # Guard the reader requirements rather than a historical property whitelist.
         for selector, decls, media in rules:
-            for prop in decls:
-                self.assertIn(prop, READABLE_PROPERTIES, f"{selector} {prop} is not an accessibility rule")
-            self.assertFalse(media, f"{selector} should not need a media query")
-            self.assertTrue(
-                set(decls).issubset(READABLE_PROPERTIES),
-                f"{selector} restyles the design: {decls}",
-            )
-        self.assertTrue(declarations_for(rules, "[id]"), "anchor targets do not clear the sticky header")
+            self.assertFalse(RETIRED_HEXES & set(re.findall(r"#[0-9a-fA-F]{3,8}\b", str(decls))))
+            self.assertNotIn('.main-nav', selector, "the imported theme owns navigation")
+        self.assertIn({'scroll-margin-top': '5rem'}, declarations_for(rules, "[id]"))
+        self.assertIn({'scroll-margin-top': '6rem'}, declarations_for(rules, ".sources li"))
+        prose = declarations_for(rules, '.story-body')
+        self.assertTrue(any(d.get('overflow-wrap') == 'break-word' for d in prose))
+        self.assertTrue(any(d.get('hyphens') == 'auto' for d in prose))
 
     def test_shell_scripts_use_src_and_the_right_asset_namespace(self):
         public = site.page("T", "<p>x</p>", "/")

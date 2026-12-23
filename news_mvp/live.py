@@ -441,9 +441,10 @@ def _finish(store, image_retry, config, config_path, errors):
             result['image_backfilled']=len(backfilled)
             return result
     from . import current_facts
-    if current_facts.due(config, store):
+    reason = current_facts.due(config, store)
+    if reason:
         from .publish import site_refresh
-        result = {'status': 'current_facts_refresh', 'result': site_refresh(config, config_path)}
+        result = {'status': 'current_facts_refresh', 'reason': reason, 'result': site_refresh(config, config_path)}
         # Discovery already ran in this tick; its source errors must reach the log and monitor.
         if errors:result['source_errors']=errors
         return result

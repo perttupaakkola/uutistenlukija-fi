@@ -1,10 +1,12 @@
 """Shared, progressively usable table markup for guides only."""
 from html.parser import HTMLParser
+from functools import lru_cache
 
 
 class _Tables(HTMLParser):
-    def __init__(self):
+    def __init__(self, headline):
         super().__init__(convert_charrefs=False)
+        self.headline = headline
         self.parts = []
         self.stack = []
         self.wrapped = []
@@ -41,8 +43,7 @@ class _Tables(HTMLParser):
 
     def handle_data(self, data):
         if any(tag in {'h1', 'h2', 'h3', 'th', 'td'} for tag, _ in self.stack):
-            from .site import headline_html
-            self.parts.append(headline_html(data))
+            self.parts.append(self.headline(data))
         else:
             self.parts.append(data)
 
@@ -54,6 +55,14 @@ class _Tables(HTMLParser):
 
 
 def readable_tables(body):
-    parser = _Tables()
+    from .site import headline_html
+    return _readable_tables(body, headline_html)
+
+
+@lru_cache(maxsize=64)
+def _readable_tables(body, headline):
+    # Complete input bytes and formatter identity bind this immutable result.
+    # No dates, evidence, approval decisions, files or page shells are cached.
+    parser = _Tables(headline)
     parser.feed(body)
     return ''.join(parser.parts)

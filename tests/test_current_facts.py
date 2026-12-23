@@ -236,9 +236,9 @@ class RoadsAndRelease(unittest.TestCase):
         from news_mvp import live
         store = Mock()
         config = {'state_dir': '/tmp/not-used', 'illustrations': False}
-        with patch.object(current_facts, 'due', return_value=True), patch('news_mvp.publish.site_refresh', return_value={'status':'dispatched'}) as publish:
+        with patch.object(current_facts, 'due', return_value='roads'), patch('news_mvp.publish.site_refresh', return_value={'status':'dispatched'}) as publish:
             result = live._finish(store, None, config, 'config.json', [])
-        self.assertEqual(result, {'status':'current_facts_refresh','result':{'status':'dispatched'}})
+        self.assertEqual(result, {'status':'current_facts_refresh','reason':'roads','result':{'status':'dispatched'}})
         publish.assert_called_once_with(config, 'config.json')
 
     def test_lookup_budget_rotates_failures_and_404_requires_captured_end(self):

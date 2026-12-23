@@ -1,5 +1,7 @@
 """Reviewed news exclusions and offline checks on the actual candidate pages."""
 import hashlib
+from copy import deepcopy
+from functools import lru_cache
 from html.parser import HTMLParser
 import json
 from pathlib import Path
@@ -119,8 +121,15 @@ class PageSignals(HTMLParser):
 
 
 def read_signals(file):
-    parser = PageSignals()
-    parser.feed(file.read_text(encoding="utf-8"))
+    # Re-read the current file; only the exact-byte parse is shared. Every
+    # caller gets its own parser and all policy/path decisions remain live.
+    return deepcopy(_parsed_signals(file.read_text(encoding="utf-8"), PageSignals))
+
+
+@lru_cache(maxsize=128)
+def _parsed_signals(markup, parser_type):
+    parser = parser_type()
+    parser.feed(markup)
     parser.close()
     return parser
 

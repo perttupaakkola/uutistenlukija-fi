@@ -48,7 +48,9 @@ class ReaderSearch(unittest.TestCase):
         self.assertEqual(html.count('action="https://www.google.com/search"'), 2)
         self.assertEqual(html.count('name="sitesearch" value="uutistenlukija.fi"'), 2)
         self.assertIn('data-first-party-action="/haku/"', html)
-        self.assertIn("Ilman JavaScriptiä lomake avaa sivustoon rajatun Google-haun.", html)
+        # The literal form works without JS; readers do not need a fallback notice.
+        self.assertIn('name="q"', html)
+        self.assertIn('type="submit"', html)
         self.assertEqual(rows[0]["title"], "Päiväkotien syysloma")
 
     def test_missing_page_search_uses_site_search(self):

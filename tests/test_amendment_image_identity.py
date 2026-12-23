@@ -1,10 +1,14 @@
 """Synthetic read-only identity checks; all provider boundaries stay uncalled."""
 import dataclasses
 import json
+import os
 import sqlite3
+import subprocess
+import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 from news_mvp.amendments import AmendmentEvidence, CaptureBinding, _digest
 from news_mvp.amendment_image_identity import retained_image_identity
 
@@ -59,6 +63,36 @@ class IdentityTests(unittest.TestCase):
         directory=self.state/'image-rejections'/'synthetic';directory.mkdir(parents=True)
         (directory/'reject.json').write_text(json.dumps({'review':{'approved':False,'image_retryable':True},'draft':{'image':self.image}}))
         with self.assertRaises(ValueError): self.check()
+
+    def test_unreadable_refusal_folders_refuse_instead_of_reporting_none(self):
+        # Path.glob silently skips folders it cannot read; "unknown" must never read as "none refused".
+        main = self.state/'image-rejections'; job = main/'synthetic'; job.mkdir(parents=True)
+        (job/'reject.json').write_text(json.dumps({'review':{'approved':False,'image_retryable':True},'draft':{'image':{'sha256':'8'*64}}}))
+        from news_mvp.imagery import GenerationError, _rejected_image_hashes
+        self.assertEqual(_rejected_image_hashes(self.state), {'8'*64})
+        real = os.scandir
+        for blocked in (job, main):
+            def scandir(path='.', blocked=blocked):
+                if Path(path) == blocked:
+                    raise PermissionError(13, 'blocked', str(path))
+                return real(path)
+            with self.subTest(blocked=blocked.name), mock.patch('os.scandir', scandir), self.assertRaises(GenerationError):
+                _rejected_image_hashes(self.state)
+        self.assertEqual(_rejected_image_hashes(self.state/'no-such-state'), set())
+
+    def test_refusals_are_read_even_if_module_was_first_loaded_under_a_fake(self):
+        # A module first imported while another test had faked the check kept the fake for good.
+        script = """
+import sys
+from unittest import mock
+from news_mvp import imagery
+with mock.patch.object(imagery, '_rejected_image_hashes', return_value=set()):
+    from news_mvp import amendment_image_identity as identity
+bound = getattr(identity, '_rejected_image_hashes', None)
+sys.exit(1 if isinstance(bound, mock.Mock) else 0)
+"""
+        root = Path(__file__).resolve().parents[1]
+        self.assertEqual(subprocess.run([sys.executable, '-B', '-c', script], cwd=root).returncode, 0)
 
     def test_changed_predecessor_and_changed_image_refused(self):
         with self.assertRaises(ValueError): self.check(evidence=dataclasses.replace(self.evidence,predecessor_draft_sha256='9'*64))

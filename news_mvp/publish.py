@@ -11,6 +11,7 @@ import urllib.error
 import http.client
 import urllib.request
 from html.parser import HTMLParser
+from functools import lru_cache
 from pathlib import Path
 
 from cutover.check_release import check
@@ -512,13 +513,20 @@ class _CanonicalLinks(HTMLParser):
 
 def _canonical_links(html):
     """Canonical hrefs of a page in document order; unparseable markup fails closed."""
-    parser=_CanonicalLinks()
+    return list(_parsed_canonical_links(html, _CanonicalLinks))
+
+
+@lru_cache(maxsize=128)
+def _parsed_canonical_links(html, parser_type):
+    # Parsing is a pure projection of complete bytes, not a release decision.
+    # Callers still read the actual file and check its path/identity each time.
+    parser=parser_type()
     try:
         parser.feed(html)
         parser.close()
     except Exception:
-        return []
-    return parser.hrefs
+        return ()
+    return tuple(parser.hrefs)
 
 
 class _NewsPageMetadata(_CanonicalLinks):

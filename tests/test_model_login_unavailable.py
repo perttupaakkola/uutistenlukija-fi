@@ -47,7 +47,8 @@ class ModelLoginUnavailableTest(unittest.TestCase):
         self.assertFalse(editorial.model_transport_lost("ValueError: Invalid title"))
         done = subprocess.CompletedProcess([], 1, stdout="", stderr=stderr)
         with tempfile.TemporaryDirectory() as home, mock.patch.object(editorial.Path, "home", return_value=Path(home)), \
-                mock.patch.object(editorial.subprocess, "run", return_value=done):
+                mock.patch.object(editorial.subprocess, "run", return_value=done), \
+                mock.patch.object(editorial.time, "sleep"):
             profile = Path(home) / ".hermes/profiles/news-mvp"
             profile.mkdir(parents=True)
             (profile / "config.yaml").write_text("x: 1\n")
@@ -57,7 +58,8 @@ class ModelLoginUnavailableTest(unittest.TestCase):
     def test_unknown_failure_still_counts(self):
         done = subprocess.CompletedProcess([], 1, stdout="", stderr="something else broke")
         with tempfile.TemporaryDirectory() as home, mock.patch.object(editorial.Path, "home", return_value=Path(home)), \
-                mock.patch.object(editorial.subprocess, "run", return_value=done):
+                mock.patch.object(editorial.subprocess, "run", return_value=done), \
+                mock.patch.object(editorial.time, "sleep"):
             profile = Path(home) / ".hermes/profiles/news-mvp"
             profile.mkdir(parents=True)
             (profile / "config.yaml").write_text("x: 1\n")

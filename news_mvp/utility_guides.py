@@ -6,6 +6,7 @@ import urllib.parse
 import json
 import re
 import unicodedata
+from copy import deepcopy
 from datetime import date, datetime, timedelta
 from functools import lru_cache
 from html.parser import HTMLParser
@@ -1146,18 +1147,33 @@ def _anchor(value):
     return re.sub(r'[^a-z0-9]+', '-', ascii_value.lower()).strip('-')
 
 
-@lru_cache(maxsize=4096)
+@lru_cache(maxsize=4)
+def _town_patterns(locatives):
+    # More patterns than re's shared cache can hold are used during a build.
+    # Retain the compiled objects rather than continually evicting/recompiling.
+    prefixes = tuple((town, re.compile(re.escape(town) + r'\s*[,;:(–-]', re.I))
+                     for town, _ in sorted(locatives, key=lambda pair: len(pair[0]), reverse=True))
+    mentions = tuple((town, re.compile(r'\b' + re.escape(town) + r'\b', re.I),
+                      re.compile(r'\b' + re.escape(locative) + r'\b', re.I))
+                     for town, locative in locatives)
+    return prefixes, mentions
+
+
 def _town_for_item(section_title, strong):
-    for town in sorted(_TOWN_LOCATIVES, key=len, reverse=True):
-        if re.match(re.escape(town) + r'\s*[,;:(–-]', strong, re.I):
+    return _town_for_item_cached(section_title, strong, tuple(_TOWN_LOCATIVES.items()))
+
+
+@lru_cache(maxsize=4096)
+def _town_for_item_cached(section_title, strong, locatives):
+    prefixes, mentions = _town_patterns(locatives)
+    for town, pattern in prefixes:
+        if pattern.match(strong):
             return town
-    in_item = [town for town in _TOWN_LOCATIVES
-               if re.search(r'\b' + re.escape(town) + r'\b', strong, re.I)]
+    in_item = [town for town, pattern, _ in mentions if pattern.search(strong)]
     if len(in_item) == 1:
         return in_item[0]
-    mentioned = [town for town, locative in _TOWN_LOCATIVES.items()
-                 if re.search(r'\b' + re.escape(town) + r'\b', section_title, re.I)
-                 or re.search(r'\b' + re.escape(locative) + r'\b', section_title, re.I)]
+    mentioned = [town for town, pattern, locative in mentions
+                 if pattern.search(section_title) or locative.search(section_title)]
     return mentioned[0] if len(mentioned) == 1 else None
 
 
@@ -1308,9 +1324,19 @@ def guide_events(g):
     """Prefer approved records. Only legacy guides need the list-item adapter."""
     if g['path'] == GUIDE_PATHS[31]:
         return g['events']
+    sections = tuple(tuple(g['sections'][index]) for index in g.get('event_sections', ()))
+    if not sections:
+        return ()
+    # The adapter is only a projection. Evidence validation in guides() still
+    # runs on every call, and callers receive independent mutable event records.
+    return deepcopy(_legacy_guide_events(g['path'], sections, tuple(_TOWN_LOCATIVES.items()),
+                                        EVENT_DAY.get(g['path'])))
+
+
+@lru_cache(maxsize=32)
+def _legacy_guide_events(path, sections, locatives, day):
     events = []
-    for index in g.get('event_sections', ()):
-        title, fragment = g['sections'][index]
+    for title, fragment in sections:
         # Event lists in these curated sections are flat. Keeping the original li
         # markup retains source links and editorial details in the town projection.
         for raw in re.findall(r'<li>(.*?)(?:</li>|$)', fragment, re.S | re.I):
@@ -1318,12 +1344,11 @@ def guide_events(g):
             if not strong_match:
                 continue
             strong = _plain(strong_match.group(1))
-            town = _town_for_item(title, strong)
+            town = _town_for_item_cached(title, strong, locatives)
             if not town:
                 continue
             plain = _plain(raw)
             date_label, start_date, end_date = _event_dates(plain)
-            day = EVENT_DAY.get(g.get('path'))
             if day:
                 date_label, start_date, end_date = _event_dates(strong)
                 if not start_date:
@@ -1336,7 +1361,7 @@ def guide_events(g):
                 place = re.split(r'(?i)\b(?:ma|ti|ke|to|pe|la|su)\s+\d|\s+[–-]\s+', after_town, maxsplit=1)[0].strip(' ,.–-')
             event = {'town': town, 'name': strong, 'html': raw, 'place': place or town,
                      'date_label': date_label or 'Aika järjestäjän sivulla'}
-            if g['path'] == GUIDE_PATHS[23] and end_date:
+            if path == GUIDE_PATHS[23] and end_date:
                 sessions = _market_sessions(event)
                 if sessions:
                     event['sessions'] = sessions

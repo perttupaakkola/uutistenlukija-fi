@@ -221,7 +221,9 @@ def portable_amendment():
         'original_canonical': e['public_metadata']['canonical'], 'source_relationship': e['source_relationship'],
         'actual_diff': e['actual_diff'], 'normal_activation': False, 'release_authorization': False}
     request = {'source_packet': e, 'context': context, 'draft': draft, 'draft_sha256': digest(draft)}
-    prompt = (Path(__file__).resolve().parents[1]/'prompts/reviewer.md').read_text()
+    # Replay the exact source pin, independently of today's evolving prompt.
+    prompt = (Path(__file__).parent / 'fixtures/amendment' /
+              f'reviewer-{SOURCE_REF}.md').read_bytes().decode('utf-8')
     review = {'approved': True, 'draft_sha256': digest(draft), 'reasons': ['Synthetic approval, not model execution.']}
     result = {'status': 'completed', 'combined_model_approval': True, 'final_draft_sha256': digest(draft),
         'review_envelope_sha256': digest(e), 'preparation_sha256': selection['preparation_sha256'],

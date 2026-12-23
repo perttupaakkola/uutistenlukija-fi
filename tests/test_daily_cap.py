@@ -6,6 +6,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from news_mvp.live import daily_cap_reached
+from news_mvp.controller import load_config
 from news_mvp.store import database
 
 
@@ -43,8 +44,15 @@ class DailyCapTest(unittest.TestCase):
         self.assertFalse(daily_cap_reached(self.store, {"max_new_per_day": 5}))
 
     def test_live_config_sets_cap_of_five(self):
-        cfg = json.loads((Path(__file__).resolve().parents[1] / "config.json").read_text())
+        # Local deployment config is ignored by git and is not test evidence.
+        path = Path(self.tmp.name) / 'config.json'
+        path.write_text(json.dumps({'enabled': False, 'backend': 'fixture',
+                                    'state_dir': 'state', 'output_dir': 'private',
+                                    'max_new_per_day': 5}))
+        cfg = load_config(path)
         self.assertEqual(cfg["max_new_per_day"], 5)
+        self._add(5, 1)
+        self.assertTrue(daily_cap_reached(self.store, cfg))
 
 
 if __name__ == "__main__":

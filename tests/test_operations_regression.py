@@ -16,8 +16,11 @@ def fixture():
 class OperationsRegression(unittest.TestCase):
     def test_exact_cases_order_independent_of_module_and_test_count_floor(self):
         log = fixture()
-        self.assertEqual(1314, gate.check(log))
-        self.assertEqual(1340, gate.check(log.replace('1314', '1340'), minimum=1340))
+        with self.assertRaisesRegex(ValueError, 'must be green'):
+            gate.check(log)
+        green = 'Ran 1314 tests in 152.500s\n\nOK'
+        self.assertEqual(1314, gate.check(green))
+        self.assertEqual(1340, gate.check(green.replace('1314', '1340'), minimum=1340))
         for _, name in gate.reference()[1]:
             self.assertIn('-k ' + name.split()[0], gate.reproduce(name))
         self.assertEqual(14, log.count('ERROR:'))
@@ -41,4 +44,7 @@ class OperationsRegression(unittest.TestCase):
             with self.assertRaises(ValueError):
                 gate.check(bad)
         with self.assertRaises(ValueError):
-            gate.check(log, minimum=1315)
+            gate.check('Ran 1314 tests in 1.0s\n\nOK', minimum=1315)
+        for suffix in ('OK (skipped=1)', 'OK (expected failures=1)'):
+            with self.assertRaises(ValueError):
+                gate.check('Ran 1314 tests in 1.0s\n\n' + suffix)

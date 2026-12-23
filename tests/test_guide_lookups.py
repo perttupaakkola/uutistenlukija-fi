@@ -101,7 +101,8 @@ class GuideLookups(unittest.TestCase):
         self.assertLess(body.index('id="aukioloajat"'), body.index('<h2>Koulujen joululoma 2026'))
         self.assertIn('maanantaista perjantaihin ja jouluaatto sekä pyhät ovat vapaita', body)
         # The guide is updated as stores publish hours; the shown date must match dateModified and not predate 15.12.
-        shown = re.search(r'Päivitetty <time datetime="(2026-12-\d\d)">', body).group(1)
+        shown = re.search(r'Päivitetty <time datetime="(\d{4}-\d{2}-\d{2})">', body).group(1)
+        self.assertEqual(shown, self.edition[HOURS]['updated'])
         self.assertGreaterEqual(shown, '2026-12-15')
         self.assertIn(f'"dateModified": "{shown}"', self.pages[HOURS])
         hours_section = body.split('<section id="aukioloajat">', 1)[1].split('</section><section id="ohje-2"><h2>', 1)[0]

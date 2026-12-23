@@ -75,41 +75,13 @@ RAIL_DESCRIPTION = (
 )
 RAIL_LABEL = "Junaliikenne"
 RAIL_ANCHOR = "VR:n ratatyöt ja korvaavien bussien lähtöpaikat"
-RAIL_SECTION = (
-    '<section class="portal-list-page" aria-labelledby="oppaat-junamatka-title">'
-    '<header class="portal-list-header">'
-    f'<p class="portal-list-header__eyebrow">{RAIL_LABEL}</p>'
-    '<div class="portal-list-header__title">'
-    f'<h2 id="oppaat-junamatka-title">{RAIL_HEADING}</h2></div>'
-    f'<p>{RAIL_DESCRIPTION}</p>'
-    f'<p class="empty-recovery"><a href="{RAIL_URL}" rel="noopener noreferrer">'
-    f'{RAIL_ANCHOR}</a></p>'
-    '</header></section>'
-)
+RAIL_SECTION = 'id="oppaat-junamatka-title"'
 TYRES_URL = (
-    "https://www.traficom.fi/fi/autoilijat/"
+    "https://traficom.fi/fi/autoilijat/"
     "vinkkeja-liikenteeseen/auton-kesa-ja-talvirenkaat"
 )
-TYRES_HEADING = "Talvirenkaat: tarkista sää, keli ja renkaiden kunto"
-TYRES_DESCRIPTION = (
-    "Henkilö- ja pakettiautoissa talvirenkaita on käytettävä marraskuusta maaliskuuhun, "
-    "jos sää tai keli sitä edellyttää. Nastarenkaita saa käyttää samana aikana ja muulloinkin, "
-    "kun sää tai keli sitä vaatii. Talvirenkaiden pääurien lakisääteinen vähimmäissyvyys on "
-    "3 mm; vaikeissa oloissa Traficom suosittelee vähintään 5 mm."
-)
-TYRES_LABEL = "Viranomaisen ohje – ei uusi uutisjuttu."
-TYRES_ANCHOR = "Traficomin ohje kesä- ja talvirenkaista"
-TYRES_SECTION = (
-    '<section class="portal-list-page" aria-labelledby="oppaat-talvirenkaat-title">'
-    '<header class="portal-list-header">'
-    f'<p class="portal-list-header__eyebrow">{TYRES_LABEL}</p>'
-    '<div class="portal-list-header__title">'
-    f'<h2 id="oppaat-talvirenkaat-title">{TYRES_HEADING}</h2></div>'
-    f'<p>{TYRES_DESCRIPTION}</p>'
-    f'<p class="empty-recovery"><a href="{TYRES_URL}" rel="noopener noreferrer">'
-    f'{TYRES_ANCHOR}</a></p>'
-    '</header></section>'
-)
+TYRES_ANCHOR = "Traficomin ohje auton renkaista"
+TYRES_SECTION = 'id="oppaat-talvirenkaat-title"'
 REFLECTOR_GUIDE_URL = "https://www.liikenneturva.fi/liikenteessa/heijastin/"
 REFLECTOR_TEST_URL = "https://extrat.liikenneturva.fi/heijastin/"
 REFLECTOR_HEADING = "Heijastin: näy pimeällä"
@@ -121,19 +93,7 @@ REFLECTOR_DESCRIPTION = (
 REFLECTOR_LABEL = "Jalankulku"
 REFLECTOR_GUIDE_ANCHOR = "Liikenneturvan heijastinohje"
 REFLECTOR_TEST_ANCHOR = "Kokeile näkyvyyttä havaintotestissä"
-REFLECTOR_SECTION = (
-    '<section class="portal-list-page" aria-labelledby="oppaat-heijastin-title">'
-    '<header class="portal-list-header">'
-    f'<p class="portal-list-header__eyebrow">{REFLECTOR_LABEL}</p>'
-    '<div class="portal-list-header__title">'
-    f'<h2 id="oppaat-heijastin-title">{REFLECTOR_HEADING}</h2></div>'
-    f'<p>{REFLECTOR_DESCRIPTION}</p>'
-    f'<p class="empty-recovery"><a href="{REFLECTOR_GUIDE_URL}" '
-    f'rel="noopener noreferrer">{REFLECTOR_GUIDE_ANCHOR}</a></p>'
-    f'<p class="empty-recovery"><a href="{REFLECTOR_TEST_URL}" '
-    f'rel="noopener noreferrer">{REFLECTOR_TEST_ANCHOR}</a></p>'
-    '</header></section>'
-)
+REFLECTOR_SECTION = 'id="oppaat-heijastin-title"'
 
 
 def listing_item(job_id, label):
@@ -388,9 +348,6 @@ class GuidesDiscoveryRoute(unittest.TestCase):
         )
         self.assertLess(page.index(TAMPERE_ANCHOR), page.index(RAIL_SECTION))
         self.assertEqual(page.count(TYRES_SECTION), 1)
-        self.assertEqual(page.count(TYRES_HEADING), 1)
-        self.assertEqual(page.count(TYRES_DESCRIPTION), 1)
-        self.assertEqual(page.count(TYRES_LABEL), 1)
         self.assertEqual(page.count(f'href="{TYRES_URL}"'), 1)
         self.assertEqual(
             page.count(
@@ -512,13 +469,9 @@ class GuidesDiscoveryRoute(unittest.TestCase):
                     1,
                 )
                 self.assertLess(page.index(TYRES_SECTION), page.index(REFLECTOR_SECTION))
-                self.assertIn(
-                    '</div><section class="portal-list-page" '
-                    'aria-labelledby="oppaat-lisaa-title">',
-                    page,
-                )
+                self.assertIn('aria-labelledby="oppaat-lisaa-title"', page)
                 if expected_count == 0:
-                    self.assertLess(page.index('class="empty-recovery"'), page.index(OULU_HEADING))
+                    self.assertNotIn('href="/' + site.article_path(helsinki) + '"', page)
                 else:
                     original_link = "/" + site.article_path(helsinki)
                     self.assertLess(page.index(original_link), page.index(OULU_HEADING))

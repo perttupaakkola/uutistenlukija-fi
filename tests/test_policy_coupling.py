@@ -1,78 +1,65 @@
-"""A policy-coupled field must not block RE-RENDERING an already-released article.
+"""Released articles survive policy/term updates while retaining provenance.
 
-Twice now, a change that must apply going forward bricked the whole archive, because
-re-rendering re-ran a policy-coupled check against today's policy:
-
-1. the packet's policy digest was re-checked for every article in the bundle;
-2. the source's `reuse` record (generated from the provider's declared licence) was compared
-   for every article, so declaring a provider's real licence failed every existing page.
-
-The invariant these tests pin is expressed directly against the released bundles in the real
-state directory, because that is where the failure actually appeared.
+All archive examples are synthetic captures in temporary state. Production
+SQLite contents must never decide whether this regression test runs or passes.
 """
-
-import json
+import copy
+import inspect
 import unittest
-from pathlib import Path
+from unittest.mock import patch
 
-STATE = Path('/home/pertt/.local/share/uutistenlukija')
-
-
-def released_bundles():
-    """Every released article's (packet, draft) as stored, newest first."""
-    import sqlite3
-    if not (STATE / 'jobs.sqlite').is_file():
-        return []
-    connection = sqlite3.connect(f'file:{STATE}/jobs.sqlite?mode=ro', uri=True)
-    connection.row_factory = sqlite3.Row
-    rows = connection.execute(
-        "SELECT j.packet, j.draft FROM jobs j JOIN publications p ON p.job_id = j.id "
-        "WHERE p.status = 'deployed'").fetchall()
-    return [(json.loads(r['packet']), json.loads(r['draft'])) for r in rows]
-
-
-def official_bundles():
-    """Released articles that went through the official-source (text-only) path."""
-    return [(p, d) for p, d in released_bundles() if isinstance(p.get('publication_basis'), dict)
-            and p['publication_basis'].get('provider')]
+import test_release_v2 as base
+from test_amendment_release_consumer import ordinary
+import test_generated_integrity
+from news_mvp import official
+from news_mvp.release_contract import media
 
 
 class ArchiveCanAlwaysBeReRendered(unittest.TestCase):
-    """The archive must stay renderable no matter how the policy moves on."""
+    setUp = base.ReleaseV2.setUp
+    source_fetch = base.ReleaseV2.source_fetch
+
+    def bundles(self):
+        packet, draft, _ = ordinary()
+        return [(packet, draft), (self.packet, self.draft),
+                test_generated_integrity.GeneratedIntegrity.generated(self)]
+
+    def changed_policy(self):
+        spec = copy.deepcopy(official.policy())
+        spec['providers']['helsinki']['license'] = 'Synthetic later licence terms'
+        return spec
 
     def test_every_released_article_re_renders_with_policy_gate_off(self):
-        bundles = released_bundles()
-        if not bundles:
-            self.skipTest('no released articles in this environment')
-        from news_mvp.release_contract import media
-        failures = []
-        for packet, draft in bundles:
-            try:
-                media(packet, draft, policy_gate=False)
-            except ValueError as error:
-                url = (packet.get('sources') or [{}])[0].get('url', '?')
-                failures.append(f'{url}: {error}')
-        self.assertEqual(failures, [],
-                         'a released article cannot be re-rendered; this blocks ALL publishing')
+        bundles = self.bundles()
+        changed = self.changed_policy()
+        with patch.object(official, 'policy', return_value=changed):
+            for packet, draft in bundles:
+                with self.subTest(generated=bool((draft.get('image') or {}).get('generated')),
+                                  official=bool(packet.get('publication_basis'))):
+                    media(packet, draft, policy_gate=False)
+                    if packet.get('publication_basis'):
+                        # A new release must still reject the old policy/terms.
+                        with self.assertRaises(ValueError):
+                            media(packet, draft)
 
     def test_re_rendering_still_enforces_structural_provenance(self):
-        """Turning off policy coupling must not turn off provenance."""
-        from news_mvp.release_contract import media
-        bundles = official_bundles()
-        if not bundles:
-            self.skipTest('no official-source articles in this environment')
-        packet, draft = json.loads(json.dumps(bundles[0][0])), bundles[0][1]
-        packet['sources'][0]['publisher'] = 'Impostor Publisher'
-        with self.assertRaises(ValueError):
-            media(packet, draft, policy_gate=False)
+        changed = self.changed_policy()
+        for original, draft in self.bundles()[1:]:
+            for mutation in ('publisher', 'rights', 'source'):
+                packet = copy.deepcopy(original)
+                if mutation == 'publisher':
+                    packet['sources'][0]['publisher'] = 'Impostor Publisher'
+                elif mutation == 'rights':
+                    packet['supporting_documents'] = []
+                else:
+                    packet['sources'][0]['text'] += ' Changed after review.'
+                with self.subTest(mutation=mutation), patch.object(official, 'policy', return_value=changed):
+                    with self.assertRaises(ValueError):
+                        media(packet, draft, policy_gate=False)
 
 
 class PolicyCouplingSemantics(unittest.TestCase):
-    """The gate argument decides policy coupling; nothing else may skip provenance."""
-
     def test_media_accepts_a_policy_gate_keyword(self):
-        import inspect
-        from news_mvp.release_contract import media
         params = inspect.signature(media).parameters
         self.assertIn('policy_gate', params)
         self.assertTrue(params['policy_gate'].default, 'new releases must be gated by default')
