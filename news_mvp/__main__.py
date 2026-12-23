@@ -1,5 +1,8 @@
 import argparse
 import json
+import os
+import sys
+import time
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -8,6 +11,30 @@ from .editorial import ROOT
 from .intake import collect
 from .site import atomic_write, render_site
 from .store import database
+
+
+RELEASE_COMMANDS = ("live-tick", "site-refresh")
+
+
+def clean_release_environment(argv, environ):
+    """Environment to restart a release command with, or None when it is already clean.
+
+    23 Dec 2026: a site refresh started from an agent shell inherited PYTHONPATH pointing
+    at another Python's packages. Pillow could not load, the renderer only warned, and the
+    live site went out without its phone-sized pictures. A release must not depend on the
+    shell it was started from.
+    """
+    if "PYTHONPATH" not in environ or not any(name in argv for name in RELEASE_COMMANDS):
+        return None
+    return {key: value for key, value in environ.items() if key != "PYTHONPATH"}
+
+
+def require_image_library():
+    """A manual refresh may wait; never ship a silently degraded site."""
+    try:
+        from PIL import _imaging  # noqa: F401
+    except ImportError as error:
+        raise ValueError(f"Pillow is unavailable, refusing to release without resized pictures: {error}")
 
 
 def main():
@@ -89,14 +116,22 @@ def main():
                     result = requeue_failed(config, getattr(args, "job", None))
             elif args.command == "site-refresh":
                 from .frontpage import refresh_if_enabled as refresh_frontpage
-                from .publish import site_refresh
+                from .publish import (site_refresh, set_deadline, PreparationDeferred,
+                                      SITE_REFRESH_BUDGET_SECONDS)
+                require_image_library()
                 with single_tick(config["state_dir"]) as locked:
                     if not locked:
                         raise ValueError("Another tick is running; retry shortly")
-                    refresh_frontpage(config)
-                    from .junavahti import refresh as refresh_junavahti
-                    refresh_junavahti(config["state_dir"])
-                    result = site_refresh(config, args.config)
+                    set_deadline(time.monotonic() + SITE_REFRESH_BUDGET_SECONDS)
+                    try:
+                        refresh_frontpage(config)
+                        from .junavahti import refresh as refresh_junavahti
+                        refresh_junavahti(config["state_dir"])
+                        result = site_refresh(config, args.config)
+                    except PreparationDeferred as error:
+                        result = {"status": "preparation_continues", "reason": str(error)}
+                    finally:
+                        set_deadline(None)
             elif args.command == "render":
                 with single_tick(config["state_dir"]) as locked:
                     if not locked:
@@ -122,4 +157,7 @@ def main():
 
 
 if __name__ == "__main__":
+    _clean = clean_release_environment(sys.argv[1:], os.environ)
+    if _clean is not None:
+        os.execve(sys.executable, [sys.executable, "-B", "-m", "news_mvp", *sys.argv[1:]], _clean)
     main()

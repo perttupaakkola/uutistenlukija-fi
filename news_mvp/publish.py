@@ -1207,6 +1207,77 @@ def git_blob_sha(data):
 BLOB_UPLOAD_WORKERS = 4
 
 
+# 23 Dec 2026 real case (site refresh 5e024b0d): a template change touched 1,577 files.
+# One git/blobs POST per file tripped GitHub's secondary limit after ~250 requests, the
+# pacer fell to 75/min as designed, and the upload needed 22+ min. The refresh held the
+# publisher lock all that time and was killed before its commit. GitHub also accepts file
+# text inside a git/trees request and stores each entry as an ordinary blob: 100 real
+# pages (2.3 MB) in one request took 2.3 s, every blob id exact and confirmed stored.
+# The scratch tree itself is never referenced by a commit.
+BULK_UPLOAD_MIN_FILES = 20
+BULK_UPLOAD_FILES = 100
+BULK_UPLOAD_BYTES = 2 * 1024 * 1024
+
+
+def bulk_upload_text(site, unique, force_for, reachable=frozenset()):
+    """Upload changed text files many per request. Returns how many GitHub confirmed.
+
+    Only an accelerator: a file is checkpointed solely when GitHub answers with its exact
+    blob id. Anything else (binary, refused, odd answer) is left to the per-file path.
+    """
+    folder = Path(site).parent/'uploaded-git-blobs'
+    waiting = []
+    for sha, data in unique.items():
+        if not force_for(sha):
+            if sha in reachable:
+                continue
+            try:
+                if time.time() - (folder/sha).stat().st_mtime < CHECKPOINT_TRUST_SECONDS:
+                    continue
+            except OSError:
+                pass
+        try:
+            waiting.append((sha, data.decode('utf-8'), len(data)))
+        except UnicodeDecodeError:
+            continue
+    if len(waiting) < BULK_UPLOAD_MIN_FILES:
+        return 0
+    batches, size = [[]], 0
+    for item in waiting:
+        if batches[-1] and (len(batches[-1]) >= BULK_UPLOAD_FILES or size + item[2] > BULK_UPLOAD_BYTES):
+            batches.append([])
+            size = 0
+        batches[-1].append(item)
+        size += item[2]
+    stored = 0
+    for batch in batches:
+        body = {'tree': [{'path': sha, 'mode': '100644', 'type': 'blob', 'content': text}
+                         for sha, text, _ in batch]}
+        while True:
+            check_deadline('blob upload')
+            seen = _blob_pacer.pauses
+            _blob_pacer.wait()
+            try:
+                answer = api('git/trees', body)
+                confirmed = {entry['path'] for entry in answer['tree'] if entry['path'] == entry['sha']}
+                break
+            except PreparationDeferred:
+                raise
+            except Exception as error:
+                if SECONDARY_LIMIT.search(str(error)) and _blob_pacer.limited(seen):
+                    continue
+                print(f'Bulk upload stopped after {stored} files, continuing file by file: {safe_error(error)}',
+                      file=sys.stderr, flush=True)
+                return stored
+        for sha, _, _ in batch:
+            if sha in confirmed:
+                atomic_write(folder/sha, sha+'\n')
+                stored += 1
+    print(f'Bulk upload stored {stored} of {len(waiting)} text files in {len(batches)} requests',
+          file=sys.stderr, flush=True)
+    return stored
+
+
 def upload_blobs_parallel(site, datas, force_for, reachable=frozenset(), workers=None):
     """Upload distinct blobs concurrently; returns {sha: data}. Deadline-aware."""
     import concurrent.futures
@@ -1217,11 +1288,19 @@ def upload_blobs_parallel(site, datas, force_for, reachable=frozenset(), workers
     def one(item):
         sha, data = item
         check_deadline('blob upload')
-        if upload_blob(site, data, force=force_for(sha), reachable=reachable) != sha:
+        if upload_blob(site, data, force=sha not in bulk and force_for(sha), reachable=reachable) != sha:
             raise ValueError('Uploaded Git blob identity mismatch')
         return sha
 
     _blob_pacer.reset()
+    started = time.time()
+    bulk = set()
+    if bulk_upload_text(site, unique, force_for, reachable):
+        # A forced upload is satisfied by the copy GitHub confirmed a moment ago.
+        for sha in unique:
+            checkpoint = Path(site).parent/'uploaded-git-blobs'/sha
+            if force_for(sha) and checkpoint.exists() and checkpoint.stat().st_mtime >= started - 1:
+                bulk.add(sha)
     pool = concurrent.futures.ThreadPoolExecutor(max_workers=workers or BLOB_UPLOAD_WORKERS)
     try:
         for future in concurrent.futures.as_completed([pool.submit(one, item) for item in unique.items()]):
@@ -1244,6 +1323,10 @@ class PreparationDeferred(UncommittedPreparationError):
 # wall-clock deadline; preparation stops cleanly before it and the pending
 # publication resumes from the blob checkpoints on the next tick.
 TICK_BUDGET_SECONDS = 24 * 60
+# 23 Dec: a manual site refresh had no budget at all. It held the publisher lock 25 min
+# (three ticks 'busy') until an outer `timeout` killed it. It now stops cleanly well
+# inside one tick interval; the next publisher tick or refresh call resumes it.
+SITE_REFRESH_BUDGET_SECONDS = 10 * 60
 _deadline = None
 
 
