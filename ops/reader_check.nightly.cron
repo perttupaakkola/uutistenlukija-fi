@@ -1,0 +1,4 @@
+# PREPARED ONLY. Do not install from a worker. Replace RELEASE and EVIDENCE.
+# Full nonblocking report, tomorrow's clock. Alert on severe or new components.
+# Supply yesterday's retained report; the first run omits --previous.
+# 15 2 * * * cd /ABSOLUTE/RELEASE && flock -n /ABSOLUTE/EVIDENCE/reader.lock nice -n 15 env -u PYTHONPATH /home/pertt/.hermes/hermes-agent/venv/bin/python -B ops/reader_check.py https://uutistenlukija.fi --mode nightly --previous /ABSOLUTE/EVIDENCE/yesterday/report.json --output /ABSOLUTE/EVIDENCE/nightly-$(date -u +\%Y\%m\%d) --json > /ABSOLUTE/EVIDENCE/nightly-latest.json

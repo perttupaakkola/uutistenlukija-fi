@@ -256,9 +256,47 @@ def settled_snapshot(source, target, timeout=1200):
         time.sleep(20)
 
 
+def reader_gate(snap, output, cache, accept=None, run=subprocess.run):
+    """Would readers get something worse than what is live? See ops/READER-CHECK.md.
+
+    Both sides are measured with the same clock. A fault that is already live is reported, never
+    refused. ACCEPT is a reviewed reason for lesser findings; severe ones cannot be accepted.
+    """
+    try:
+        from .reader_policy import UNMEASURED
+    except ImportError:
+        from reader_policy import UNMEASURED
+    for attempt in range(2):
+        folder = Path(output) / str(attempt)
+        shutil.rmtree(folder, ignore_errors=True)
+        proc = run([PYTHON, '-B', str(Path(__file__).with_name('reader_check.py')), str(snap / 'live-site'),
+                    '--mode', 'release', '--old', str(snap / 'recorded-live-site'),
+                    '--output', str(folder), '--cache', str(cache)], capture_output=True, text=True, timeout=900)
+        try:
+            report = json.loads((folder / 'report.json').read_text())
+        except (OSError, ValueError):
+            report = {'ok': False, 'findings': [{'rule': 'checker-failed', 'refusal': 'severe',
+                                                 'message': (proc.stderr or proc.stdout or 'no report')[-300:]}]}
+        if report['ok'] or not all(f['rule'] in UNMEASURED for f in report['findings']):
+            break
+    result = {'ok': True, 'seconds': report.get('elapsed_seconds'), 'cases': len(report.get('cases', [])),
+              'already_live': [{k: f.get(k) for k in ('rule', 'page', 'message')}
+                               for f in report.get('remaining_findings', []) if f.get('already_live')]}
+    if not report['ok']:
+        severe = [f for f in report['findings'] if f.get('refusal', 'severe') == 'severe']
+        if severe or not accept:
+            shown = '; '.join(f"{f['rule']} on {f.get('page', '?')} ({f.get('width', '?')} px): {str(f.get('message'))[:120]}"
+                              for f in (severe or report['findings'])[:5])
+            raise RehearsalFailure(f"reader check: {len(report['findings'])} worse than live, evidence {folder}: {shown}")
+        result.update(accepted=accept, accepted_findings=report['findings'])
+    for picture in Path(output).rglob('*.png'):
+        picture.unlink()
+    return result
+
+
 def rehearse(repo, commit, config, *, state=None, policy=None, receipt=None,
              chromium=None, historical_chart=False, content_only=False, scratch_parent=None,
-             delta=False, changed_pages=None, wait_timeout=1200):
+             delta=False, changed_pages=None, wait_timeout=1200, reader_accept=None):
     repo, config = Path(repo).resolve(), Path(config).resolve()
     commit = git(repo, 'rev-parse', '--verify', commit + '^{commit}')
     raw = json.loads(config.read_text())
@@ -326,6 +364,10 @@ def rehearse(repo, commit, config, *, state=None, policy=None, receipt=None,
                 phase_started = time.monotonic()
                 result['browser'] = check_pages(snap / 'live-site', pages, chromium=chromium)
                 result['browser_seconds'] = round(time.monotonic()-phase_started,3)
+                if not content_only and not historical_chart:
+                    evidence = Path(receipt).parent / 'reader' if receipt else scratch / 'reader'
+                    cache = Path(receipt).parent / 'reader-cache' if receipt else scratch / 'reader-cache'
+                    result['reader'] = reader_gate(snap, evidence, cache, accept=reader_accept)
             result['ok'] = True
     except Exception as error:
         result['reason'] = str(error) or type(error).__name__
@@ -352,12 +394,13 @@ def main():
     p.add_argument('--historical-chart', action='store_true', help='reconstruct 23 Dec batch; NEVER authorizes shipping')
     p.add_argument('--content-only', action='store_true')
     p.add_argument('--delta', action='store_true', help='authorize/in-flight/dry tick; reuse prior full evidence')
+    p.add_argument('--reader-accept', metavar='REASON', help='reviewed reason for lesser reader findings')
     p.add_argument('--wait-timeout', type=float, default=1200)
     a = p.parse_args()
     try:
         result = rehearse(a.repo, a.commit, a.config, state=a.state, policy=a.policy,
                           receipt=a.receipt, chromium=a.chromium, historical_chart=a.historical_chart,
-                          content_only=a.content_only, delta=a.delta, wait_timeout=a.wait_timeout)
+                          content_only=a.content_only, delta=a.delta, wait_timeout=a.wait_timeout, reader_accept=a.reader_accept)
     except KeyboardInterrupt:
         print('REHEARSAL FAILED: interrupted; scratch cleaned')
         return 1

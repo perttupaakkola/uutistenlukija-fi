@@ -264,7 +264,7 @@ class StateMoved(RuntimeError):
 
 def ship(repo, branch, root, config, *, main_ref='main', policy=None, execute=False,
          max_retries=5, tests=test_candidate, rehearsal=rehearse.rehearse,
-         refresh_site=refresh, observe=watch_tick, pages=None, retry=None, wait_timeout=1200, retry_pause=None):
+         refresh_site=refresh, observe=watch_tick, pages=None, retry=None, wait_timeout=1200, retry_pause=None, reader_accept=None):
     repo, root, config = Path(repo).resolve(), Path(root).resolve(), Path(config).resolve()
     branch_sha = release.git(repo, 'rev-parse', '--verify', branch + '^{commit}')
     config_bytes = config.read_bytes()
@@ -380,7 +380,8 @@ def ship(repo, branch, root, config, *, main_ref='main', policy=None, execute=Fa
                     else:
                         for snapshot_attempt in range(max_retries):
                             result = rehearsal(tree, commit, config, state=state, policy=candidate_policy,
-                                               receipt=transaction / 'rehearsal.json', content_only=short)
+                                               receipt=transaction / 'rehearsal.json', content_only=short,
+                                               **({'reader_accept': reader_accept} if reader_accept else {}))
                             if result.get('ok') or 'changed during capture; retry' not in result.get('reason', ''):
                                 break
                     require_same_config()
@@ -500,6 +501,8 @@ def main():
     p.add_argument('--main', default='main')
     p.add_argument('--policy', type=Path)
     p.add_argument('--retry', metavar='REASON')
+    p.add_argument('--reader-accept', metavar='REASON',
+                   help='release although lesser reader findings are worse than live; look at the pictures first')
     p.add_argument('--wait-timeout', type=float, default=1200)
     p.add_argument('--execute', action='store_true', help='activate, refresh and observe; requires cut-over authorization')
     a = p.parse_args()
@@ -513,7 +516,8 @@ def main():
         return 0
     try:
         result = ship(a.repo, a.branch, a.root, a.config, main_ref=a.main,
-                      policy=a.policy, execute=a.execute, retry=a.retry, wait_timeout=a.wait_timeout, retry_pause=60)
+                      policy=a.policy, execute=a.execute, retry=a.retry, wait_timeout=a.wait_timeout, retry_pause=60,
+                      reader_accept=a.reader_accept)
     except (OSError, RuntimeError, ValueError, subprocess.SubprocessError) as error:
         print('SHIP FAILED: ' + str(error))
         return 1

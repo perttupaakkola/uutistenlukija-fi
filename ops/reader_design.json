@@ -1,0 +1,67 @@
+{
+  "review": "FIXES.md accepted design, 23 December 2026. Exact components and paint only; no rule-wide exceptions.",
+  "entries": [
+    {
+      "component": "dark footer",
+      "selector": "footer.site-footer, .site-footer-copyright",
+      "rules": [
+        "nonwhite-light-surface"
+      ],
+      "colors": [
+        "rgb(16, 17, 20)",
+        "rgb(10, 11, 13)"
+      ],
+      "reason": "The reviewed footer intentionally uses the dark brand palette in both themes."
+    },
+    {
+      "component": "photo labels",
+      "selector": ".portal-lead__body *, .hero-scrim-body *",
+      "photo": true,
+      "rules": [
+        "contrast-unmeasured"
+      ],
+      "reason": "Reviewed white labels and scrim over photographs require image judgement rather than a solid-colour contrast calculation."
+    },
+    {
+      "component": "photo time label",
+      "selector": ".portal-lead__time",
+      "rules": [
+        "nonwhite-light-surface"
+      ],
+      "colors": [
+        "rgba(0, 0, 0, 0.7)"
+      ],
+      "reason": "Reviewed small dark photo label improves legibility over a photograph."
+    },
+    {
+      "component": "lead story section label",
+      "selector": ".portal-lead__category",
+      "rules": [
+        "nonwhite-light-surface"
+      ],
+      "colors": [
+        "rgb(111, 60, 143)",
+        "rgb(112, 71, 119)",
+        "rgb(139, 91, 0)",
+        "rgb(15, 107, 92)",
+        "rgb(169, 50, 38)",
+        "rgb(30, 111, 67)",
+        "rgb(31, 95, 139)"
+      ],
+      "reason": "The small label on the lead story carries its section colour (Kotimaa blue, Talous amber, ...), unchanged since September 2026; text contrast is still measured."
+    },
+    {
+      "component": "navy controls and pills",
+      "selector": "button, input[type=submit], .portal-kicker, .category-label, .category-pill, .tag-pill, .cat-quicknav__pill, .site-search__submit, .portal-action, .portal-meta-row a, .main-nav a, .guide-picker button, a.oma-kunta-btn",
+      "rules": [
+        "nonwhite-light-surface"
+      ],
+      "colors": [
+        "rgb(7, 19, 41)",
+        "rgb(7, 26, 57)",
+        "rgb(8, 40, 103)"
+      ],
+      "reason": "Reviewed navy pills and action controls; this does not approve navy page or content-box backgrounds."
+    }
+  ]
+}
