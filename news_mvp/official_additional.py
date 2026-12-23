@@ -514,6 +514,9 @@ def sttinfo_publisher_allowed(name, issuer_id=None):
 _sttinfo_restriction=press_wire_restriction
 
 
+STTINFO_RELEASE_LABELS=('Tiedote','Uutinen')
+
+
 def _sttinfo_parts(raw,url,now,*,archive=False):
  spec=policy()['providers']['sttinfo']
  if not re.fullmatch(spec['article_pattern'],url):raise ValueError('Unapproved article URL')
@@ -536,7 +539,11 @@ def _sttinfo_parts(raw,url,now,*,archive=False):
  more='Lue lisää julkaisijalta '+header[1].strip()
  if lines.count('Tietoja julkaisijasta')!=1 and lines.count(more)!=1:
   raise ValueError('Missing STT Info release or publisher block')
- if header[2]!='Tiedote':raise ValueError('non-news STT Info item type: '+header[2])
+ # Issuers choose this label themselves: Oma Häme files every release as 'Uutinen'.
+ # Title, issuer and body checks below decide what is news; an unseen label is named for review.
+ if header[2]=='Kutsu':raise ValueError('non-news STT Info item type: '+header[2])
+ if header[2] not in STTINFO_RELEASE_LABELS:
+  raise ValueError('Unreviewed STT Info item type: '+header[2])
  publisher=header[1].strip()
  meta_title=page.one('og:title')
  if title!=parse(raw,lambda t,a:t=='h1').text() or meta_title!=title+' | '+publisher:

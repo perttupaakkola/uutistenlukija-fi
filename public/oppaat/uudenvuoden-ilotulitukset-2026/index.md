@@ -342,7 +342,7 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 ### Uudenvuoden ilotulitus Porissa 2026
 
 - **Pori, Promenadisali (Yrjönkatu 17)**: to 31.12.2026 – kaupungin maksuton Valon Pori -valo- ja ääni-installaatio Promenadisalissa (Yrjönkatu 17) klo 18–21; noin 20 minuutin teos pyörii salin valkokankaalla tauotta, vapaa pääsy. ([Porin tapahtumakalenteri](https://tapahtumat.pori.fi/tapahtuma/systemmajyjm4khz/))
-- **Pori, Raatihuone ja Eteläranta**: to 31.12.2026 – kaupungin uudenvuoden vastaanotto klo 17.50 Raatihuoneen edustalla: puhe ja soittokunnan musiikkia, ja päätteeksi pyroshow Etelärannassa klo 18.30. Ajat ovat kaupungin asukaslehdestä (2/2026); tarkista mahdolliset muutokset kaupungin sivuilta ennen lähtöä. ([Porin kaupungin asukaslehti Sytyket 2/2026](https://www.pori.fi/app/uploads/sites/2/2026/11/sytyket_02-2026-saavutettava-final.pdf))
+- **Pori, Raatihuone ja Eteläranta**: to 31.12.2026 – kaupungin kaikille avoin uudenvuoden vastaanotto Raatihuoneen edustalla klo 17.50: Porin VPK:n soittokunta, Porilaisten marssi klo 18 ja Severi Koivusalon uudenvuodenpuhe. Sen jälkeen Porin palot -pyroshow Etelärannassa Taavi-sillan kohdalla klo 18.30. Raatihuoneen edusta ja Eteläranta on suljettu moottoriajoneuvoilta klo 17.15–19.15. ([Porin kaupunki 23.12.2026](https://www.pori.fi/uutinen/uutta-vuotta-juhlistetaan-porissa-alkuillasta-raatihuoneella-ja-etelarannassa-2/23/12/2026/))
 
 ### Uudenvuoden ilotulitus Loviisassa 2026
 
