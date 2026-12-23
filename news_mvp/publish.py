@@ -1224,6 +1224,15 @@ def git_blob_sha(data):
     return hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
 
 
+# 23 Dec 2026 real case (refresh 1c2c81d1a): the built site is ~930 MB, nearly all of it
+# photos GitHub already has. A release read every file into memory twice (~1.9 GB held), the
+# server pushed its other programs to disk, and the cron scheduler paused a running job because
+# the gateway could not answer. A release now keeps blob ids and file paths; bytes are read
+# one file at a time, only for what is really uploaded. Every upload still proves its blob id.
+def blob_bytes(source):
+    return source if isinstance(source, bytes) else Path(source).read_bytes()
+
+
 # 4 Dec 2026 real case (article 4b3827ed): every new article changes the
 # "Uusimmat"/"Samasta osastosta" lists on ~1,250 article pages, so one article
 # release needs ~1,400 changed blobs. Uploaded one at a time (~55-60/min) that
@@ -1255,7 +1264,7 @@ def bulk_upload_text(site, unique, force_for, reachable=frozenset()):
     """
     folder = Path(site).parent/'uploaded-git-blobs'
     waiting = []
-    for sha, data in unique.items():
+    for sha, source in unique.items():
         if not force_for(sha):
             if sha in reachable:
                 continue
@@ -1264,10 +1273,12 @@ def bulk_upload_text(site, unique, force_for, reachable=frozenset()):
                     continue
             except OSError:
                 pass
+        data = blob_bytes(source)
         try:
-            waiting.append((sha, data.decode('utf-8'), len(data)))
+            data.decode('utf-8')
         except UnicodeDecodeError:
             continue
+        waiting.append((sha, source, len(data)))
     if len(waiting) < BULK_UPLOAD_MIN_FILES:
         return 0
     batches, size = [[]], 0
@@ -1279,8 +1290,9 @@ def bulk_upload_text(site, unique, force_for, reachable=frozenset()):
         size += item[2]
     stored = 0
     for batch in batches:
-        body = {'tree': [{'path': sha, 'mode': '100644', 'type': 'blob', 'content': text}
-                         for sha, text, _ in batch]}
+        body = {'tree': [{'path': sha, 'mode': '100644', 'type': 'blob',
+                          'content': blob_bytes(source).decode('utf-8')}
+                         for sha, source, _ in batch]}
         while True:
             check_deadline('blob upload')
             seen = _blob_pacer.pauses
@@ -1307,16 +1319,25 @@ def bulk_upload_text(site, unique, force_for, reachable=frozenset()):
 
 
 def upload_blobs_parallel(site, datas, force_for, reachable=frozenset(), workers=None):
-    """Upload distinct blobs concurrently; returns {sha: data}. Deadline-aware."""
+    """Upload distinct blobs concurrently; returns {sha: source}. Deadline-aware.
+
+    ``datas`` is file contents, or {blob id: contents or path} when the ids are known.
+    """
     import concurrent.futures
     unique = {}
-    for data in datas:
-        unique.setdefault(git_blob_sha(data), data)
+    if isinstance(datas, dict):
+        unique.update(datas)
+    else:
+        for data in datas:
+            unique.setdefault(git_blob_sha(data), data)
 
     def one(item):
-        sha, data = item
+        sha, source = item
         check_deadline('blob upload')
-        if upload_blob(site, data, force=sha not in bulk and force_for(sha), reachable=reachable) != sha:
+        force = sha not in bulk and force_for(sha)
+        if sha in reachable and not force:
+            return sha  # GitHub's main already has it: do not even read the file
+        if upload_blob(site, blob_bytes(source), force=force, reachable=reachable) != sha:
             raise ValueError('Uploaded Git blob identity mismatch')
         return sha
 
@@ -1463,16 +1484,18 @@ def reachable_blobs(tree):
 def prepare_commit_tree(site,receipt,distrust_checkpoints=False):
     parent=api('git/ref/heads/main')['object']['sha'];base=api('git/commits/'+parent)['tree']['sha']
     reachable=reachable_blobs(base)
-    if not distrust_checkpoints:
-        refresh_old_checkpoints(site,[git_blob_sha((site/name).read_bytes()) for name in receipt['files']]+
-                                [git_blob_sha((ROOT/name).read_bytes()) for name in cmd('git','ls-files').splitlines()],reachable)
-    sources={}
     paths=cmd('git','ls-files').splitlines()
+    public_ids={name:git_blob_sha((site/name).read_bytes()) for name in receipt['files']}
+    source_ids={name:git_blob_sha((ROOT/name).read_bytes()) for name in paths}
+    if not distrust_checkpoints:
+        refresh_old_checkpoints(site,[*public_ids.values(),*source_ids.values()],reachable)
+    sources={}  # blob id -> path, or bytes for the few generated entries
+    sources.update((sha,site/name) for name,sha in public_ids.items())
+    sources.update((sha,ROOT/name) for name,sha in source_ids.items())
     force_for=lambda sha:distrust_checkpoints and sha not in reachable
     # Upload every changed blob up front in parallel; the tree build below then
     # only looks the ids up (no second, serial upload pass).
-    uploaded=upload_blobs_parallel(site,[(site/name).read_bytes() for name in receipt['files']]+
-                                   [(ROOT/name).read_bytes() for name in paths],force_for,reachable)
+    uploaded=upload_blobs_parallel(site,dict(sources),force_for,reachable)
     def blob(data):
         check_deadline('blob upload')
         sha=git_blob_sha(data)
@@ -1481,9 +1504,9 @@ def prepare_commit_tree(site,receipt,distrust_checkpoints=False):
         sources[sha]=data;return sha
     def reupload(sha):
         if sha not in sources:raise ValueError('GitHub rejected an unknown blob')
-        if upload_blob(site,sources[sha],force=True)!=sha:raise ValueError('Uploaded Git blob identity mismatch')
-    public_tree=incremental_tree([{'path':name,'mode':'100644','type':'blob','sha':blob((site/name).read_bytes())} for name in receipt['files']],reupload=reupload)
-    entries=[{'path':name,'mode':'100644','type':'blob','sha':blob((ROOT/name).read_bytes())} for name in paths]
+        if upload_blob(site,blob_bytes(sources[sha]),force=True)!=sha:raise ValueError('Uploaded Git blob identity mismatch')
+    public_tree=incremental_tree([{'path':name,'mode':'100644','type':'blob','sha':public_ids[name]} for name in receipt['files']],reupload=reupload)
+    entries=[{'path':name,'mode':'100644','type':'blob','sha':source_ids[name]} for name in paths]
     entries += [{'path':'public','mode':'040000','type':'tree','sha':public_tree},
         {'path':'release/release.json','mode':'100644','type':'blob','sha':blob(json.dumps(receipt,ensure_ascii=False,indent=2).encode())},
         {'path':'.github/workflows/deploy.yml','mode':'100644','type':'blob','sha':blob((ROOT/'ops/deploy.yml').read_bytes())},
