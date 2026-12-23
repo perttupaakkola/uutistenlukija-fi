@@ -120,6 +120,12 @@ class HolidayWeekGuides(unittest.TestCase):
         self.assertLess(rendered.index('href="#joulurauha"'), rendered.index('id="joulurauha"'))
         self.assertIn('https://www.pori.fi/uutinen/joulurauha-julistetaan-porissa-jouluaattona-raatihuoneella-4/18/12/2026/', peace)
         self.assertLess(body.index('id="aukioloajat"'), body.index('<h2>Koulujen joululoma 2026'))
+        zone = utility_guides.ZoneInfo('Europe/Helsinki')
+        for moment, first in ((utility_guides.datetime(2026, 12, 24, 9, tzinfo=zone), utility_guides.PEACE_TITLE),
+                              (utility_guides.datetime(2026, 12, 24, 17, tzinfo=zone), utility_guides.STORE_HOURS_TITLE)):
+            dated = {g['path']: g for g in utility_guides.guides(moment)}[JOULU_PATH]
+            self.assertEqual(dated['sections'][0][0], first)
+            self.assertEqual(len(dated['sections']), len(guide['sections']))
 
         sections = dict(guide['sections'])
         section_title = 'Välipäivät, uusivuosi ja loppiainen (27.12.–6.1.): apteekit, pankit, liikenne ja alennusmyynnit'
