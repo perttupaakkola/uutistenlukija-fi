@@ -58,4 +58,13 @@ click('/rss.xml',null);
 assert.equal(layer.length,7);
 assert.equal(layer.filter(call=>call[0]==='config').length,1);
 assert.equal(layer.filter(call=>call[1]==='page_view').length,0);
+// Both reading lists live inside .related; dynamically inserted latest rows use
+// the same delegated consent-only listener as server-rendered recommendations.
+session.ctx.window.newsAnalyticsConsent(true);
+const beforeReading = layer.length;
+click('/uutiset/earlier-story/', '.related');
+click('/uutiset/latest-story/', '.related');
+assert.equal(layer.length, beforeReading + 2);
+assert.deepStrictEqual(Array.from(layer.slice(-2), call => [call[1], call[2].surface]),
+  [['related_click', 'story'], ['related_click', 'story']]);
 console.log('PASS: consent, revocation, action allowlist and deduplication, no network');

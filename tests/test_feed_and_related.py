@@ -6,7 +6,7 @@ must connect rendered articles to each other and never to themselves.
 import json
 import tempfile
 import unittest
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from news_mvp.controller import ingest, load_config
@@ -33,7 +33,7 @@ class FeedAndRelated(unittest.TestCase):
             packet = json.loads((ROOT / "fixtures/source-packet.json").read_text())
             packet["story_key"] += "-" + suffix
             packet["sources"][0]["url"] += "-" + suffix
-            job_id = ingest(self.config, packet, self.now)["id"]
+            job_id = ingest(self.config, packet, self.now + timedelta(minutes=len(ids)))["id"]
             with database(self.config["state_dir"]) as store:
                 draft = FixtureModel().call("writer", packet)
                 draft["title"] = title
@@ -62,10 +62,11 @@ class FeedAndRelated(unittest.TestCase):
             pages = {i: (self.config["output_dir"] / article_path(store.get(i)) / "index.html").read_text()
                      for i in ids}
         first, second = ids
-        self.assertIn("Lue myös", pages[first])
-        self.assertIn(f'href="/{path_b}"', pages[first])
+        self.assertNotIn("Lue seuraavaksi", pages[first])
+        self.assertNotIn(f'href="/{path_b}"', pages[first])
         self.assertNotIn(f'href="/{path_a}"', pages[first])
         self.assertIn(f'href="/{path_a}"', pages[second])
+        self.assertIn("Lue seuraavaksi", pages[second])
 
 
 class HeadLink(unittest.TestCase):

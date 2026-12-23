@@ -3,6 +3,8 @@ from html.parser import HTMLParser
 
 
 BRANDING_SRCS = frozenset({
+    "/mvp-assets/images/logo-compact.webp",
+    "/assets/images/logo-compact.webp",
     "/mvp-assets/images/logo.png",
     "/assets/images/logo.png",
     "/mvp-assets/images/logo-light.png",

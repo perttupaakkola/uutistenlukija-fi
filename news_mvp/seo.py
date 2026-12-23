@@ -17,6 +17,7 @@ SITE = "https://uutistenlukija.fi"
 PUBLISHER = "Uutistenlukija"
 PUBLISHER_ID = SITE + "/#organization"
 PUBLISHER_LOGO = SITE + "/mvp-assets/images/publisher-logo.png"
+DEFAULT_PREVIEW_IMAGE = SITE + "/mvp-assets/images/default-preview.png"
 BLUESKY_PROFILE = "https://bsky.app/profile/uutistenlukija.bsky.social"
 ABOUT_URL = SITE + "/tietoja/"
 CORRECTIONS_URL = SITE + "/korjaukset/"
@@ -177,3 +178,40 @@ def news_article_jsonld(title, description, canonical_path, published, modified,
     # `<` escape prevents a source title from closing the script tag early.
     payload = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
     return f'<script type="application/ld+json">{payload}</script>'
+
+
+def complete_page_head(head, title, path, body):
+    """Fill missing social fields once, preserving each page's own metadata."""
+    def present(name):
+        return re.search(r'(?:name|property)=["\']' + re.escape(name) + r'["\']', head)
+
+    # Keep snippets bounded for guides whose existing description is a long
+    # event catalogue, without changing their text, structured data or dates.
+    head = re.sub(r'(<meta (?:name|property)="(?:description|og:description|twitter:description)" content=")([^"]*)(")',
+                  lambda match: match[1] + html.escape(meta_description(html.unescape(match[2])), quote=True) + match[3], head)
+    description_match = re.search(r'name="description" content="([^"]*)"', head)
+    if description_match:
+        description = html.unescape(description_match[1])
+    else:
+        paragraph = re.search(r'<p\b[^>]*>(.*?)</p>', body, re.S)
+        prose = re.sub(r'<[^>]+>', ' ', paragraph[1]) if paragraph else title
+        description = meta_description(html.unescape(prose))
+    values = {
+        'description': description,
+        'og:site_name': PUBLISHER, 'og:locale': 'fi_FI', 'og:type': 'website',
+        'og:title': meta_title(title, 59), 'og:description': description, 'og:url': SITE + path,
+        'og:image': PUBLISHER_LOGO,
+        'twitter:card': 'summary_large_image', 'twitter:title': meta_title(title, 59),
+        'twitter:description': description,
+    }
+    image = re.search(r'property="og:image" content="([^"]*)"', head)
+    values['twitter:image'] = html.unescape(image[1]) if image else PUBLISHER_LOGO
+    # A reviewed optional image-free article deliberately has no social image.
+    # Forced alerts already supply their explicit publisher preview upstream.
+    if not image and re.search(r'"@type"\s*:\s*"NewsArticle"', head):
+        values.pop('og:image')
+        values.pop('twitter:image')
+    for name, value in values.items():
+        if not present(name):
+            head += _tag(name, value, 'property' if name.startswith('og:') else 'name')
+    return head

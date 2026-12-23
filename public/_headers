@@ -1,0 +1,11 @@
+/*
+  Cache-Control: public, max-age=0, must-revalidate
+/mvp-assets/versioned/*
+  ! Cache-Control
+  Cache-Control: public, max-age=31536000, immutable
+/mvp-assets/responsive/*
+  ! Cache-Control
+  Cache-Control: public, max-age=31536000, immutable
+/mvp-assets/:digest.jpg
+  ! Cache-Control
+  Cache-Control: public, max-age=31536000, immutable

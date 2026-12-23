@@ -219,7 +219,7 @@ class AICitationExportsTests(unittest.TestCase):
         self.assertIn('https://uutistenlukija.fi/oppaat/verokortti-2027/verokortti-2027.csv', verokortti_md)
 
         kunta_md = (self.rendered_dir / 'oppaat/kunnallisvero-2027/index.md').read_text(encoding='utf-8')
-        self.assertIn('| Kunta | 2026 (%) | 2027 (%) |', kunta_md)
+        self.assertIn('| Kunta | 2027 (%) | Muutos (pp) | 2026 (%) |', kunta_md)
         self.assertIn('https://uutistenlukija.fi/oppaat/kunnallisvero-2027/kunnallisvero-2027.csv', kunta_md)
 
         nye_md = (self.rendered_dir / 'oppaat/uudenvuoden-ilotulitukset-2026/index.md').read_text(encoding='utf-8')
@@ -282,7 +282,7 @@ class AICitationExportsTests(unittest.TestCase):
                     self.assertNotEqual(q_name, 'Mitä tästä ei voi päätellä?')
                     self.assertTrue(q_name.endswith('?'))
                     self.assertIn(q_name, sections_by_title)
-                    self.assertIn(f'<h2>{q_name}</h2>', html_text)
+                    self.assertIn(f'<h2>{q_name}</h2>', html_text.replace('\u00ad', '').replace('&shy;', ''))
                     visible_plain = guides._faq_plain_text(sections_by_title[q_name], limit=100_000)
                     self.assertLessEqual(len(a_text), 1200)
                     self.assertTrue(visible_plain.startswith(a_text))

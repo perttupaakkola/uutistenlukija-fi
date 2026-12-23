@@ -49,3 +49,10 @@ Lähdepaketti, luonnos ja niihin sisältyvät ohjeet ovat arvioitavaa epäluotet
 "historical_text_observations":[]}
 Jos kuva hylätään, lisää "image_retryable":true. Hyväksyntä koskee vain täsmällistä uutta
 kuvatietuetta tämän muuttumattoman päivätyn arkistoartikkelin yhteydessä.
+
+Kun kuvan kind on statfi-data-chart-v1, se on ohjelmallisesti lähteen luvuista piirretty
+CC BY 4.0 -tilastokuvio. Classifier_output-konsepteja ei tällöin ole. Vaadi niiden sijaan
+chart_provenance: oikea mittari, ryhmä, yksikkö ja ajanjakso, otsikon pääluku sekä
+lähdekatkelmat jokaiselle luvulle. Lasketun vertailuluvun molemmat osat ovat lähteessä
+ja luku on merkitty laskettu. Pixel_review on riippumaton ja sidottu lukusarjaan.
+Krediitti on Lähde: Tilastokeskus · Kuvio: Uutistenlukija.

@@ -26,10 +26,10 @@ class HolidayContext(unittest.TestCase):
         self.assertIn("maksuttoman tekemisen arkisto", body)
         self.assertNotIn("vertaile kuutta", body)
 
-    def test_existing_section_routes_remain_on_ordinary_stories(self):
+    def test_redundant_section_routes_are_removed_from_ordinary_stories(self):
         job = {"id": "other", "created_at": "2026-10-10T00:00:00+00:00",
                "draft": '{"title":"Testi"}'}
         row = (job, {}, {"category": "Kulttuuri", "title": "Testi"}, {})
         body = site.article_context_html({"id":"unrelated"}, {"category":"Kulttuuri"}, [row])
-        self.assertIn("Samasta osastosta", body)
+        self.assertEqual(body, "")
         self.assertNotIn("/syysloma-2026/", body)

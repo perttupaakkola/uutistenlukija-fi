@@ -99,6 +99,11 @@ def parse_weather(raw):
         hours.append({'time': date(item['time']).isoformat(),
                       'temperature': number(details['air_temperature'], -70, 60),
                       'wind': number(details['wind_speed'], 0, 150)})
+        for period in ('next_1_hours', 'next_6_hours', 'next_12_hours'):
+            symbol = item['data'].get(period, {}).get('summary', {}).get('symbol_code')
+            if isinstance(symbol, str) and re.fullmatch(r'[a-z_]{1,60}', symbol):
+                hours[-1]['symbol_code'] = symbol
+                break
     if not hours:
         raise ValueError('Empty forecast')
     return {'updated_at': updated, 'hours': hours}
@@ -318,7 +323,7 @@ def weather(snapshot=None, now=None, *, assets=None):
         value = f'{hour["temperature"]:.0f} °C'
     attribution = 'Sääennuste: MET Norway, CC BY 4.0 (lämpötila pyöristetty)'
     return (f'<div {attrs} title="{attribution}" aria-label="{attribution}">'
-            '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="27" height="27" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>'
+            '<svg id="weather-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="27" height="27" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden></svg>'
             f'<span><strong id="weather-value">{value}</strong><small id="weather-city">Helsinki</small></span>'
             '</div>')
 
@@ -359,6 +364,9 @@ def _allowlist_forecast(item):
             raise ValueError('Invalid temperature')
         readings.append({'time': date(hour['time']).isoformat(),
                          'temperature': number(hour['temperature'], -70, 60)})
+        symbol = hour.get('symbol_code')
+        if isinstance(symbol, str) and re.fullmatch(r'[a-z_]{1,60}', symbol):
+            readings[-1]['symbol_code'] = symbol
     return {'updated_at': date(item['updated_at']).isoformat(), 'hours': readings}
 
 
@@ -391,4 +399,16 @@ def header_data(snapshot=None):
             regions['1'] = {'city': REGION_CITIES[1][0], **data['helsinki']}
         if regions:
             data['regions'] = regions
-    return json.dumps(data, separators=(',', ':'), allow_nan=False) + '\n'
+    def encoded():
+        return json.dumps(data, separators=(',', ':'), allow_nan=False) + '\n'
+    payload = encoded()
+    forecasts = ([data['helsinki']] if 'helsinki' in data else []) + list(data.get('regions', {}).values())
+    # Keep every current FMI warning together. Far-future forecast hours are
+    # expendable; a truncated warning list must never imply an all-clear.
+    while len(payload.encode('utf-8')) >= 80_000 and any(len(row['hours']) > 24 for row in forecasts):
+        max(forecasts, key=lambda row: len(row['hours']))['hours'].pop()
+        payload = encoded()
+    if len(payload.encode('utf-8')) >= 80_000:
+        data.pop('warnings', None)  # Clients explicitly show “not available”.
+        payload = encoded()
+    return payload

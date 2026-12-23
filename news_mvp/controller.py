@@ -229,7 +229,8 @@ def _missing_image_jobs(store):
             # Only legacy, genuinely image-null pairs can request provider work.
             if (not isinstance(packet, dict) or not isinstance(draft, dict)
                     or packet.get("image", False) is not None or draft.get("image", False) is not None
-                    or "publication_variant" in packet or "publication_variant" in draft):
+                    or "publication_variant" in packet or "publication_variant" in draft
+                    or text_only.forced(packet)):
                 continue
             review = json.loads(job["review"])
             if not validate_review(review, draft)["approved"]:
@@ -341,6 +342,10 @@ def article_first_image(draft, packet, state_dir, model, *, classifier_feedback=
     """Rank the final article before considering even an intake-supplied photograph."""
     from .imagery import (build_image, classify_draft, CONCEPT_REFUSALS,
                           concept_refusal_feedback, load_concept_refusals, save_concept_refusals)
+    from .statfi_charts import prepare as prepare_chart
+    chart = prepare_chart(packet, draft, state_dir)
+    if chart is not None:
+        return chart
     text_draft = {key: value for key, value in draft.items() if key != 'image'}
     text_packet = {key: value for key, value in packet.items() if key != 'image'}
     story_key = packet.get('story_key')
@@ -386,6 +391,10 @@ def _optional_input(store, job, config, model, packet, draft, *, previous=None):
         old_draft = draft
     else:
         original = text_only.original_packet(packet, state)
+    if text_only.forced(original):
+        draft = {**draft, 'image': None, 'publication_variant': text_only.variant(original)}
+        text_only.validate_candidate(original, draft, state)
+        return store.save_review_input(job, original, draft, model.name), original, draft
     # A resumed image-bearing input retains its validated image. A revision invalidates
     # the previous pixel decision. An already typed text-only revision stays text-only.
     if packet['image'] is not None and previous is None:
@@ -412,11 +421,13 @@ def _optional_input(store, job, config, model, packet, draft, *, previous=None):
 
 def _review_candidate(store, job, config, config_path, model, packet, draft, optional):
     """At most one image refusal and one new, independent text-only decision."""
+    from .explainers import validate_cited_sources
+    validate_cited_sources(packet, draft)
     while True:
         current = load_config(config_path)
         if not current['enabled']:
             return job, packet, draft, None
-        if optional and (not text_only.enabled(current) or current['state_dir'] != config['state_dir']
+        if optional and (not text_only.enabled(current, packet) or current['state_dir'] != config['state_dir']
                          or current['backend'] != config['backend']):
             raise ValueError('Optional publication settings changed during review')
         review = validate_review(model.call('reviewer', deepcopy(packet), deepcopy(draft)), draft)
@@ -513,7 +524,7 @@ def tick(config_path, model=None, now=None, _already_locked=False, target_job_id
                 from .source_policy import check_copy
                 if packet.get("fixture") is not True:
                     check_copy(packet, draft)
-                optional = text_only.enabled(config) and text_only.eligible(packet)
+                optional = text_only.enabled(config, packet) and text_only.eligible(packet)
                 if optional:
                     job, packet, draft = _optional_input(store, job, config, model, packet, draft)
                 else:

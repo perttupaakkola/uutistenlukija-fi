@@ -2,7 +2,7 @@
 
 RSS and search-result headlines are signals only.  They never enter the source packet as
 evidence.  An explainer is admitted only after the collector has fetched one official
-primary document and at least two independently published, readable reports.
+primary document and at least one independently published, relevant, readable report.
 """
 import hashlib
 import json
@@ -349,6 +349,16 @@ def validate_primary_relevance(topic_title, source, record):
     return record
 
 
+def validate_supplementary_relevance(topic_title, sources, records):
+    if not isinstance(records, dict) or set(records) != {source["id"] for source in sources[1:]}:
+        raise ValueError("Explainer supplementary relevance evidence is missing")
+    for source in sources[1:]:
+        try:
+            validate_primary_relevance(topic_title, source, records[source["id"]])
+        except ValueError as error:
+            raise ValueError(f'Explainer source {source["id"]} is not directly relevant') from error
+
+
 def pick_topics(headlines, search, covered_story_keys=(), *, max_topics=3,
                 min_outlets=3, max_searches=MAX_TOPIC_SEARCHES):
     """Rank current subjects by independent outlet count and ordinary-reader impact."""
@@ -484,7 +494,7 @@ def _usable_hit(hit, official=False, now=None, fetcher=None):
 
 
 def build_packet(topic, search, *, now=None, fetcher=None, relevance_checker=None):
-    """Build a packet only with a directly relevant A and two other usable reports."""
+    """Build a packet only with a directly relevant A and one other usable report."""
     now = now or datetime.now(timezone.utc)
     fetcher = fetcher or _fetch
     query = topic.get("title", "")
@@ -509,6 +519,7 @@ def build_packet(topic, search, *, now=None, fetcher=None, relevance_checker=Non
             break
 
     reports = []
+    report_relevance = {}
     seen_domains = set()
     seen_urls = set()
     for hit in report_hits:
@@ -517,7 +528,9 @@ def build_packet(topic, search, *, now=None, fetcher=None, relevance_checker=Non
         source = _usable_hit(hit, False, now, fetcher)
         if source is None:
             continue
-        if not deterministic_relevance(query, source)["passed"]:
+        relevance = _model_relevance(relevance_checker, query, source,
+                                     deterministic_relevance(query, source))
+        if relevance is None or relevance["model"]["relevant"] is not True:
             continue
         domain = _domain(source["url"])
         if domain in seen_domains or source["url"] in seen_urls:
@@ -525,6 +538,7 @@ def build_packet(topic, search, *, now=None, fetcher=None, relevance_checker=Non
         seen_domains.add(domain)
         seen_urls.add(source["url"])
         reports.append(source)
+        report_relevance[source["url"]] = relevance
 
     if primary is None:
         return None
@@ -533,7 +547,7 @@ def build_packet(topic, search, *, now=None, fetcher=None, relevance_checker=Non
     for source in reports[:5]:
         source.update(id=chr(ord("A") + len(sources)), related=True)
         sources.append(source)
-    if len(sources) < 3:
+    if len(sources) < 2:
         return None
     fresh = [source for source in sources
              if timedelta(minutes=-5) <= now - timestamp(source["published_at"])
@@ -553,6 +567,8 @@ def build_packet(topic, search, *, now=None, fetcher=None, relevance_checker=Non
             "source_sha256": captures,
             "topic_title": query,
             "primary_relevance": primary_relevance,
+            "supplementary_relevance": {source["id"]: report_relevance[source["url"]]
+                                        for source in sources[1:]},
             "topic_outlets": int(topic.get("outlet_count") or len(topic.get("coverage") or [])),
             "reader_impact_score": int(topic.get("impact_score") or 0),
             "reader_impact_reasons": list(topic.get("impact_reasons") or []),
@@ -586,14 +602,14 @@ def collect(topic, state_dir, search, *, now=None, fetcher=None, relevance_check
     packet = build_packet(topic, search, now=now, fetcher=fetcher,
                           relevance_checker=relevance_checker)
     if packet is None:
-        raise ValueError("Explainer topic lacks a directly relevant A source and two usable reports")
+        raise ValueError("Explainer topic lacks a directly relevant A source and one usable report")
     return capture_packet(packet, state_dir, now=now)
 
 
 def policy_document():
     document = json.loads(POLICY_FILE.read_text(encoding="utf-8"))
     expected = {
-        "mode": POLICY, "max_sources": 6, "min_sources": 3,
+        "mode": POLICY, "max_sources": 6, "min_sources": 2,
         "required_primary_id": "A", "headline_only_domains": ["yle.fi"],
         "blocked_text_domains": sorted(set(TEXT_BLOCKED_DOMAINS)),
         "official_domains": list(OFFICIAL_DOMAINS),
@@ -636,3 +652,24 @@ def discover_one(store, search, *, now=None, fetcher=None, feeds=RSS_FEEDS,
         if packet is not None:
             return topic, packet
     return None
+
+
+def cited_sources(packet, draft):
+    """Only sources actually used by the reviewed prose, in original order."""
+    used = {sid for paragraph in draft.get("paragraphs", [])
+            for sid in paragraph.get("source_ids", [])}
+    return [source for source in packet["sources"] if source["id"] in used]
+
+
+def validate_cited_sources(packet, draft):
+    """New explainers need two distinct relevant sources in their actual prose.
+
+    Historical render is a projection, never a rewrite of a signed draft/packet.
+    Intake checks relevance before drafting; the independent text reviewer checks
+    that each cited source supports the attributed fact.
+    """
+    if packet.get("kind") == KIND:
+        sources = cited_sources(packet, draft)
+        if len(sources) < 2 or sources[0]["id"] != "A":
+            raise ValueError("Explainer needs at least two cited, relevant sources including A")
+    return draft

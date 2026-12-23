@@ -58,18 +58,18 @@ def _anchor(name):
     return unicodedata.normalize('NFKD', name).encode('ascii', 'ignore').decode().lower()
 
 
-def _table(rows, caption, population=False):
-    headers = ('Kunta', '2026 (%)', '2027 (%)', 'Muutos (prosenttiyksikköä)')
+def _table(rows, caption, population=False, anchors=False):
+    headers = ('Kunta', '2027 (%)', 'Muutos (pp)', '2026 (%)')
     if population:
         headers += ('Asukasluku',)
     body = []
     for row in rows:
-        cells = (_fi(row['v2026']), _fi(row['v2027']), _signed(_change(row)))
+        cells = (_fi(row['v2027']), _signed(_change(row)), _fi(row['v2026']))
         if population:
             cells += (_integer(row['asukasluku']),)
-        body.append('<tr><th scope="row">' + html.escape(row['kunta']) + '</th>' +
+        body.append(('<tr id="vero-' + str(row['kuntanumero']) + '">' if anchors else '<tr>') + '<th scope="row">' + html.escape(row['kunta']) + '</th>' +
                     ''.join('<td>' + cell + '</td>' for cell in cells) + '</tr>')
-    return ('<div class="guide-summary-table"><table><caption>' + html.escape(caption) +
+    return ('<div class="guide-summary-table municipal-tax"><table><caption>' + html.escape(caption) +
             '</caption><thead><tr>' + ''.join('<th scope="col">' + title + '</th>'
                                              for title in headers) +
             '</tr></thead><tbody>' + ''.join(body) + '</tbody></table></div>')
@@ -146,9 +146,13 @@ def guide(path, origin):
                 jump += '<p><a href="#kunta-284">Koski Tl – kunnallisveron muutos</a></p>'
                 local = _koski(row, origin + path)
         regions.append(f'<section><h3 id="{_anchor(name)}">{html.escape(name)}</h3>' +
-                       _table(municipalities, f'{name}: kunnallisvero 2026 ja 2027') + local + '</section>')
+                       _table(municipalities, f'{name}: kunnallisvero 2026 ja 2027', anchors=True) + local + '</section>')
+    options = ''.join(f'<option value="vero-{row["kuntanumero"]}">{html.escape(row["kunta"])}</option>' for row in sorted(rows, key=_name_key))
+    lookup = ('<div class="guide-lookup"><div id="guide-picker" hidden><label for="guide-town">Kunta</label>'
+              f'<select id="guide-town">{options}</select><button id="guide-go" type="button">Näytä veroprosentti</button></div></div>')
+    # Only the full regional list owns each unique fragment.
     sections = (
-        ('Siirry maakuntaan', jump),
+        ('Etsi kunnan veroprosentti', lookup + jump),
         ('Kunnat, jotka nostavat veroa 2027',
          '<p>Kunnat on järjestetty suurimmasta korotuksesta pienimpään. '
          'Muutos ilmoitetaan prosenttiyksikköinä.</p>' +

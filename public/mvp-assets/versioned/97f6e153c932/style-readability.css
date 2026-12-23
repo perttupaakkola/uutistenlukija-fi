@@ -1,0 +1,110 @@
+/* Reader accessibility and approved guide/service-page fixes. The imported
+   portal theme continues to own the shared typography, cards and navigation. */
+
+/* In-page anchors (citations, section links, #sisalto) must clear the sticky header. */
+[id]{scroll-margin-top:5rem}
+.sources li{scroll-margin-top:6rem}
+
+/* Finnish compounds: break rather than force a horizontal scrollbar at 320px. */
+.story-body,.lead{overflow-wrap:break-word;hyphens:auto;-webkit-hyphens:auto}
+
+/* Guide discovery is intentionally plain: the article theme owns colours and
+   table chrome, while these rules only keep a long town index compact. */
+.guide-updated{margin:.35rem 0;color:inherit;font-size:.92rem}
+.guide-town-jump ul{display:flex;flex-wrap:wrap;gap:.35rem 1rem;padding-left:0;list-style:none}
+.guide-town-jump li{margin:0}
+.guide-summary-table table{margin:0}
+.guide-summary-table th,.guide-summary-table td{padding:.45rem .6rem;vertical-align:top}
+
+/* Private candidate only: keep visited links legible on desktop photo leads.
+   Phone, image-free leads, non-lead links and dark palette stay unchanged. */
+@media (min-width: 901px) {
+  .portal-front-grid:not(.portal-front-grid--image-free-lead) .portal-lead__body a:visited {
+    color: inherit;
+  }
+}
+
+/* Worker E: readable guide/service tables, navigation and recovery pages. */
+.guide-summary-table,.oma-kunta-table{position:relative;container-type:inline-size;max-height:none;overflow-x:auto;overflow-y:visible;max-width:100%;margin-bottom:1.5rem;isolation:isolate}
+.guide-summary-table::before,.oma-kunta-table::before{content:"Vieritä taulukkoa ↔";display:block;position:sticky;left:0;width:fit-content;max-width:100%;padding:.5rem .3rem;font-size:.85rem;font-weight:650;color:var(--portal-ink,#071329)}
+.single-article .content .guide-summary-table table,.single-article .content .guide-lookup table,.oma-kunta-table table{display:table;table-layout:auto;width:100%;min-width:42rem;overflow:visible;border-collapse:separate;border-spacing:0}
+.single-article .content .guide-summary-table :is(th,td),.single-article .content .guide-lookup :is(th,td),.oma-kunta-table :is(th,td){overflow-wrap:normal;word-break:normal;hyphens:manual;min-width:5rem;background:var(--portal-bg,#fff)}
+.single-article .content .guide-summary-table :is(th,td):first-child,.single-article .content .guide-lookup :is(th,td):first-child,.oma-kunta-table :is(th,td):first-child{position:sticky;left:0;z-index:1;min-width:8rem;width:auto;box-shadow:1px 0 0 var(--portal-line,#d8dee8);background:var(--portal-bg,#fff)}
+.single-article .content .guide-summary-table thead th,.single-article .content .guide-lookup thead th{top:auto}
+.oma-kunta-table table{min-width:62rem}
+.oma-kunta-table :is(th,td){white-space:nowrap;line-height:1.25;padding:.35rem .65rem}
+.oma-kunta-table caption{white-space:normal;max-width:22rem}
+.guide-summary-table caption{max-width:40rem;text-align:left;white-space:normal}
+.single-article .content .municipal-tax table{table-layout:fixed;min-width:22rem;width:100%}
+.single-article .content .municipal-tax :is(th,td){min-width:0;width:4rem;padding:.45rem .3rem}
+.single-article .content .municipal-tax :is(th,td):first-child{min-width:0;width:8rem}
+.guide-page :is(h1,h2,h3),.guide-page :is(th,td){overflow-wrap:normal;hyphens:manual}
+.guide-page [id],.guide-page[id],.guide-town-jump [id],.oma-kunta-card{scroll-margin-top:10rem}
+.guide-page .guide-contents a,.guide-page .content nav a,.guide-page .guide-town-jump a,.guide-page .guide-share a,.guide-page .guide-lookup summary,.guide-page .guide-shop-hours>summary{display:inline-flex;align-items:center;min-height:44px;padding-block:.4rem}
+.single-article.guide-page a,.missing a,.search-recovery a,.search-dropdown__empty a,.about-page a,.guide-index-content a,.guide-directory a{color:var(--portal-blue,#082867);text-decoration:underline;text-underline-offset:3px}
+.guide-page .guide-contents ul{display:block;list-style:disc;padding-left:1.3rem}
+.guide-shop-hours>summary{cursor:pointer;font-weight:700;text-decoration:underline}
+.guide-shop-hours:not([open])>section{display:none}
+.guide-directory ul,.guide-index-content nav ul,.missing ul,.search-recovery ul{display:block;padding-left:1.3rem}
+.guide-directory li a,.guide-index-content nav a,.missing nav a,.missing-links a,.search-recovery a{display:inline-flex;align-items:center;min-height:44px}
+.guide-index-content .portal-list-page{width:100%;padding-inline:0;margin-inline:0}
+.tanaan-page .tanaan-section{padding:1.25rem 16px 16px}
+.oma-kunta-grid{align-items:start}
+.oma-kunta-facts dd{white-space:nowrap}
+.oma-kunta-facts dt{min-width:0;overflow-wrap:normal}
+.oma-kunta-page a,.tanaan-page a{color:var(--portal-blue,#082867)}
+.oma-kunta-page .oma-kunta-section>ul a,.oma-kunta-panel__note a{display:inline-flex;align-items:center;min-height:44px}
+.seuraa-page .oma-kunta-btn{white-space:normal;overflow-wrap:anywhere;max-width:100%;box-sizing:border-box;text-align:center}
+.missing .search-box{max-width:100%}
+.missing .search-box input,.search-page .search-box input{min-height:44px;min-width:0;box-sizing:border-box;border:1px solid #6b7280}
+.missing .search-box__submit,.search-page .search-box__submit{min-height:44px;background:#082867;color:#fff;border:1px solid #082867}
+.search-page .search-box input::placeholder,.missing input::placeholder{color:#596273;opacity:1}
+#search-more[hidden]{display:none}
+:root[data-theme="dark"] :is(.guide-page,.missing,.search-recovery,.about-page,.guide-index-content,.guide-directory,.oma-kunta-page,.tanaan-page) a,:root[data-theme="dark"] .search-dropdown__empty a{color:#8ab4ff}
+:root[data-theme="dark"] .missing input::placeholder,:root[data-theme="dark"] .search-page input::placeholder{color:#b4bdcc}
+@media(max-width:520px){.guide-page [id]{scroll-margin-top:11rem}.single-article .content .municipal-tax table{width:22rem;font-size:.875rem}}
+@media print{
+ .guide-summary-table,.oma-kunta-table{max-height:none!important;height:auto!important;overflow:visible!important;display:block!important;break-inside:auto}
+ .guide-summary-table::before,.oma-kunta-table::before{display:none}
+ .single-article .content .guide-summary-table table,.single-article .content .guide-lookup table,.oma-kunta-table table{min-width:0!important;width:100%!important;table-layout:auto!important;font-size:9pt}
+ .single-article .content .guide-summary-table :is(th,td),.single-article .content .guide-lookup :is(th,td),.oma-kunta-table :is(th,td){position:static!important;min-width:0!important;width:auto!important;white-space:normal!important;overflow-wrap:anywhere;background:#fff!important;color:#000!important;box-shadow:none}
+ .guide-shop-hours:not([open])>section,.guide-shop-hours>*{display:block!important}
+ :is(.guide-page,.oma-kunta-page,.tanaan-page,.seuraa-page,.missing,.search-page) :is(h1,h2,h3,p,a,li,th,td){color:#000!important;background:#fff!important}
+}
+/* Worker E: source/method prose must survive the phone news-list abbreviation. */
+section.portal-feed-item{display:block}
+section.portal-feed-item p{display:block}
+section.portal-feed-item a{color:var(--portal-blue,#082867);text-decoration:underline;text-underline-offset:3px}
+.guide-page .content p>a,.guide-page .content li>a{display:inline-flex;align-items:center;min-height:44px}
+:root[data-theme="dark"] section.portal-feed-item a{color:#8ab4ff}
+/* Worker E: undo the imported phone-only table sections, which split column sizing. */
+.single-article .content .guide-summary-table table>thead,.oma-kunta-table table>thead{display:table-header-group;width:auto;min-width:0;max-width:none}
+.single-article .content .guide-summary-table table>tbody,.oma-kunta-table table>tbody{display:table-row-group;width:auto;min-width:0;max-width:none}
+.single-article .content .guide-summary-table table>caption{display:table-caption}
+.single-article .content .municipal-tax :is(th,td):nth-child(2){width:3.5rem}
+.single-article .content .municipal-tax :is(th,td):nth-child(3){width:4rem}
+
+/* Worker E: service and information-page links use the approved accent. */
+.junavahti-page a,.story:not(.single-article) a{color:var(--portal-blue,#082867);text-decoration:underline;text-underline-offset:3px}
+.junavahti-page .content p>a{display:inline-flex;align-items:center;min-height:44px}
+:root[data-theme="dark"] .junavahti-page a,:root[data-theme="dark"] .story:not(.single-article) a{color:#8ab4ff}
+
+/* Worker E: keep the current tax and change within the first phone viewport. */
+.single-article .content .municipal-tax :is(th,td){box-sizing:border-box;font-size:.875rem}
+.single-article .content .municipal-tax :is(th,td):nth-child(4){width:6.5rem}
+/* Worker E: captions stay within the visible scroll region, including at 320px. */
+.single-article .content .guide-summary-table caption,.oma-kunta-table caption{position:sticky;left:0;width:calc(100cqw - 1rem);max-width:calc(100cqw - 1rem);min-width:0;box-sizing:border-box;white-space:normal}
+@media print{.guide-summary-table,.oma-kunta-table{container-type:normal}.single-article .content .guide-summary-table caption,.oma-kunta-table caption{position:static;width:auto;max-width:none}}
+
+/* Worker E: the missing-page form and latest links share the search controls. */
+#missing-search-input{flex:1;width:100%;padding:.85rem 1.1rem;border-radius:6px;background:var(--portal-bg,#fff);color:inherit;font:inherit}
+.missing .search-result-item{text-decoration:none}
+.missing .search-result-item__title{text-decoration:underline;text-underline-offset:3px}
+.missing .search-result-item__summary{display:none}
+.search-page #search-input:focus,.missing input:focus{border-color:#082867;outline:2px solid #082867;outline-offset:2px;box-shadow:none}
+:root[data-theme="dark"] .search-page #search-input:focus,:root[data-theme="dark"] .missing input:focus{border-color:#8ab4ff;outline-color:#8ab4ff}
+.missing .search-result-item{display:flex;align-items:center;gap:16px}
+.missing .search-result-item__body{flex:1;min-width:0}
+.missing-story-thumb{flex:none;width:112px;height:76px;object-fit:cover;border-radius:4px}
+.missing-story-thumb--chart{object-fit:contain;background:#fff}
+@media(max-width:600px){.missing-story-thumb{width:88px;height:66px}}

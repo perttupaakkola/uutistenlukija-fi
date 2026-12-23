@@ -8,7 +8,7 @@ import json
 import re
 from zoneinfo import ZoneInfo
 
-from . import consequence, frontpage, junavahti, kunnallisvero, utility_guides
+from . import consequence, frontpage, junavahti, kunnallisvero, listing_alerts, utility_guides
 from .editorial import timestamp
 
 PATH = '/oma-kunta/'
@@ -31,8 +31,22 @@ WARNING_FALLBACK_MAX_AGE = timedelta(hours=36)
 # Aliases mapping place names used in guides/continuations to official kunta names.
 _PLACE_ALIASES = {
     'Koski': 'Koski Tl',
-    'Pedersöre': 'Pedersören kunta',
     'Haukipudas': 'Oulu',
+    'Helsingfors': 'Helsinki', 'Esbo': 'Espoo', 'Vanda': 'Vantaa',
+    'Åbo': 'Turku', 'Tammerfors': 'Tampere', 'Uleåborg': 'Oulu',
+    'Mariehamn': 'Maarianhamina', 'Borgå': 'Porvoo', 'Björneborg': 'Pori',
+    'Vasa': 'Vaasa', 'Jakobstad': 'Pietarsaari', 'Karleby': 'Kokkola',
+    'Raseborg': 'Raasepori', 'Hangö': 'Hanko', 'Lovisa': 'Loviisa',
+    'Grankulla': 'Kauniainen', 'Kyrkslätt': 'Kirkkonummi', 'Sjundeå': 'Siuntio',
+    'Ingå': 'Inkoo', 'Kimitoön': 'Kemiönsaari', 'Kimito': 'Kemiönsaari',
+    'Pargas': 'Parainen', 'Närpes': 'Närpiö', 'Korsholm': 'Mustasaari',
+    'Korsnäs': 'Korsnäs', 'Malax': 'Maalahti', 'Nykarleby': 'Uusikaarlepyy',
+    'Kristinestad': 'Kristiinankaupunki', 'Kaskö': 'Kaskinen',
+    'Kronoby': 'Kruunupyy', 'Larsmo': 'Luoto', 'Pedersöre': 'Pedersören kunta',
+    'Vörå': 'Vöyri', 'Lohjo': 'Lohja', 'Sibbo': 'Sipoo', 'Lappträsk': 'Lapinjärvi',
+    'Borgnäs': 'Pornainen', 'Mörskom': 'Myrskylä', 'Pyttis': 'Pyhtää',
+    'Lahtis': 'Lahti', 'Tavastehus': 'Hämeenlinna', 'Nyslott': 'Savonlinna',
+    'Villmanstrand': 'Lappeenranta', 'S:t Michel': 'Mikkeli', 'Idensalmi': 'Iisalmi',
 }
 
 # Station display names (after stripping ' asema') -> official kunta name.
@@ -405,7 +419,7 @@ def build_dataset(eligible, subjects, current_services, train_result, article_pa
             'path': '/' + article_path_fn(job),
             'published': published_iso,
             'date': date_only,
-            'category': category_display_fn(draft.get('category')),
+            'category': listing_alerts.label(job) or category_display_fn(draft.get('category')),
         }
         seen_places = set()
         for raw_place in sorted(subj.places):
@@ -449,6 +463,7 @@ def build_dataset(eligible, subjects, current_services, train_result, article_pa
         municipalities.append({
             'slug': slug,
             'name': kunta,
+            'aliases': [alias for alias, target in _PLACE_ALIASES.items() if target == kunta],
             'code': f'{row["kuntanumero"]:03d}',
             'region': region,
             'region_code': region_code,
@@ -511,7 +526,7 @@ def render(dataset, assets, js_url, page, public=True, snapshot=None):
         '<thead><tr>'
         '<th scope="col">Kunta</th><th scope="col">Maakunta</th><th scope="col">Asukasluku</th>'
         '<th scope="col">Vero 2026</th><th scope="col">Vero 2027</th><th scope="col">Muutos (pp)</th>'
-        '<th scope="col">Arvio 40 000 € tulolla</th><th scope="col">Uutiset</th>'
+        '<th scope="col">Veron muutos 40 000 € tulolla</th><th scope="col">Uutiset</th>'
         '</tr></thead><tbody>' + ''.join(top_rows) + '</tbody></table></div>'
     )
 
@@ -553,6 +568,7 @@ def render(dataset, assets, js_url, page, public=True, snapshot=None):
         f'tuoreimmat paikallisuutiset, ajankohtaiset oppaat ja junaliikenteen täsmällisyys. Mukana ovat kaikki {len(municipalities)} Suomen kuntaa.</p>'
         '</header>'
         f'<div id="oma-kunta-app" class="oma-kunta" data-url="{e(data_url)}" data-weather-url="{e(weather_url)}">'
+        '<noscript><p>Kunnan tietokortti tarvitsee JavaScriptin. Kuntien veroprosentit löytyvät alta maakuntalistasta ja <a href="/oppaat/kunnallisvero-2027/">kunnallisvero-oppaasta</a>.</p></noscript>'
         '<section class="oma-kunta-picker" aria-labelledby="oma-kunta-picker-title">'
         '<h2 id="oma-kunta-picker-title">Valitse oma kunta</h2>'
         '<div class="oma-kunta-controls">'
@@ -576,7 +592,7 @@ def render(dataset, assets, js_url, page, public=True, snapshot=None):
         '<section class="oma-kunta-section" aria-labelledby="oma-kunta-top20-title">'
         '<h2 id="oma-kunta-top20-title">20 suurinta kuntaa</h2>'
         '<p>Valitse kunta taulukosta tai alta maakuntalistasta. '
-        'Euromääräinen arvio on laskettu 40 000 euron verotettavalla ansiotulolla ilman vähennyksiä.</p>'
+        'Euromääräinen veron muutos on laskettu 40 000 euron verotettavalla ansiotulolla ilman vähennyksiä.</p>'
         f'{top_table}</section>'
         '<section class="oma-kunta-section" aria-labelledby="oma-kunta-all-title">'
         f'<h2 id="oma-kunta-all-title">Kaikki {len(municipalities)} kuntaa maakunnittain</h2>'

@@ -1,6 +1,7 @@
 """Offline optional imagery, real intake, controller, static renderer and release consumer."""
 from contextlib import nullcontext
 from copy import deepcopy
+from datetime import timedelta
 import hashlib
 import json
 from unittest import TestCase
@@ -379,6 +380,7 @@ class OptionalPublication(TestCase):
             image_packet['publication_basis']['source_fields_sha256'] = digest(image_packet['sources'][0])
             image_packet['story_key'] += '-other'
             other = MemoryStore(image_packet, self.c.now).row
+            other['created_at'] = (self.c.now - timedelta(minutes=1)).isoformat()
             other.update(status='rendered', draft=json.dumps(image_draft), review=json.dumps(
                 Reviewer(image_draft).call('reviewer', image_packet, image_draft)))
             rows.append(other)

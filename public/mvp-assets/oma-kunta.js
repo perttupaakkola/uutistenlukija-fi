@@ -27,8 +27,8 @@
 
   function normalize(value) {
     var text = String(value || "").trim().toLowerCase();
-    if (text.normalize) text = text.normalize("NFKD");
-    return text.replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+    if (text.normalize) text = text.normalize("NFC");
+    return text.replace(/[^a-zåäö0-9]+/g, "-").replace(/^-+|-+$/g, "");
   }
 
   function safePath(path, fallback) {
@@ -44,9 +44,9 @@
 
   function formatEuroChange(euros) {
     var num = Math.round(Number(euros) || 0);
-    if (num === 0) return "0 \u20ac/vuosi";
+    if (num === 0) return "0\u00a0\u20ac/vuosi";
     var sign = num > 0 ? "+" : "\u2212";
-    return sign + formatInt(Math.abs(num)) + " \u20ac/vuosi";
+    return sign + formatInt(Math.abs(num)) + "\u00a0\u20ac/vuosi";
   }
 
   function formatDateFi(iso) {
@@ -220,13 +220,14 @@
 
   function init(dataset, weatherData) {
     if (!dataset || !Array.isArray(dataset.municipalities)) return;
-    var bySlug = {};
-    var byName = {};
+    var bySlug = Object.create(null);
+    var byName = Object.create(null);
     var list = dataset.municipalities;
     list.forEach(function (item) {
       if (!item || typeof item.slug !== "string" || !SAFE_SLUG.test(item.slug)) return;
       bySlug[item.slug] = item;
       byName[normalize(item.name)] = item;
+      (item.aliases || []).forEach(function (name) { byName[normalize(name)] = item; });
     });
 
     function findMunicipality(query) {
@@ -234,10 +235,14 @@
       if (!key) return null;
       if (bySlug[key]) return bySlug[key];
       if (byName[key]) return byName[key];
-      for (var i = 0; i < list.length; i += 1) {
-        if (list[i].slug.indexOf(key) === 0 || normalize(list[i].name).indexOf(key) === 0) {
-          return list[i];
-        }
+      var candidates = list.filter(function (item) {
+        return normalize(item.name).indexOf(key) === 0 ||
+          (item.aliases || []).some(function (name) { return normalize(name).indexOf(key) === 0; });
+      });
+      if (candidates.length === 1) return candidates[0];
+      if (candidates.length > 1) {
+        setStatus("Tarkenna kuntaa: " + candidates.map(function (item) { return item.name; }).join(", ") + ".");
+        return false;
       }
       return null;
     }
@@ -271,6 +276,7 @@
         if (writeSaved(muni)) {
           setStatus(muni.name + " tallennettu omaksi kunnaksi.");
           renderMunicipality(muni, false);
+          document.getElementById("oma-kunta-save").focus();
         } else {
           setStatus("Tallennus selaimeen ei ole k\u00e4ytett\u00e4viss\u00e4.");
         }
@@ -298,6 +304,7 @@
           clearSaved();
           setStatus("Tallennettu kunta poistettu.");
           renderMunicipality(muni, false);
+          document.getElementById("oma-kunta-save").focus();
         });
         actions.appendChild(clearBtn);
       }
@@ -364,7 +371,7 @@
         ["Vero 2026", muni.tax_2026 + " %"],
         ["Vero 2027", muni.tax_2027 + " %"],
         ["Muutos", muni.tax_change + " prosenttiyksikk\u00f6\u00e4"],
-        ["Arvio 40 000 \u20ac verotettavalla tulolla", formatEuroChange(muni.euro_change_40k)],
+        ["Veron vuosimuutos 40 000 \u20ac verotettavalla tulolla", formatEuroChange(muni.euro_change_40k)],
       ];
       taxRows.forEach(function (pair) {
         var row = el("div", "oma-kunta-facts__row");
@@ -498,7 +505,9 @@
 
     function selectByValue(rawValue, updateHash, focusCard) {
       var muni = findMunicipality(rawValue);
+      if (muni === false) return false;
       if (!muni) {
+        resetCard();
         setStatus("Kuntaa ei l\u00f6ytynyt. Valitse kunta listasta.");
         return false;
       }
@@ -512,18 +521,19 @@
 
     if (goButton) {
       goButton.addEventListener("click", function () {
-        var raw = (searchInput && searchInput.value.trim()) || (selectInput && selectInput.value) || "";
+        var raw = (selectInput && selectInput.value) || (searchInput && searchInput.value.trim()) || "";
         selectByValue(raw, true, true);
       });
     }
 
     if (selectInput) {
       selectInput.addEventListener("change", function () {
-        if (selectInput.value) selectByValue(selectInput.value, true, true);
+        if (selectInput.value) selectByValue(selectInput.value, true, false);
       });
     }
 
     if (searchInput) {
+      searchInput.addEventListener("input", function () { if (selectInput) selectInput.value = ""; });
       searchInput.addEventListener("keydown", function (event) {
         if (event.key === "Enter") {
           event.preventDefault();
@@ -538,20 +548,27 @@
       });
     }
 
-    if (window.addEventListener) {
-      window.addEventListener("hashchange", function () {
-        var slug = hashSlug();
-        if (slug && bySlug[slug] && slug !== currentSlug) {
-          renderMunicipality(bySlug[slug], true);
-        }
-      });
+    function resetCard() {
+      currentSlug = null;
+      cardEl.hidden = true;
+      clearNode(cardEl);
+      if (searchInput) searchInput.value = "";
+      if (selectInput) selectInput.value = "";
     }
-
+    function restoreHash(focus) {
+      var slug = hashSlug();
+      if (!slug) { resetCard(); setStatus(window.location.hash && window.location.hash !== "#" ? "Kuntaa ei löytynyt. Valitse kunta listasta." : ""); return; }
+      if (!bySlug[slug]) {
+        resetCard();
+        setStatus("Kuntaa ei löytynyt. Valitse kunta listasta.");
+      } else {
+        setStatus("");
+        if (slug !== currentSlug) renderMunicipality(bySlug[slug], focus);
+      }
+    }
+    if (window.addEventListener) window.addEventListener("hashchange", function () { restoreHash(false); });
     var initial = hashSlug();
-    if (initial && bySlug[initial]) {
-      renderMunicipality(bySlug[initial], false);
-      return;
-    }
+    if (initial || (window.location.hash && window.location.hash !== "#")) { restoreHash(false); return; }
     var saved = readSaved();
     if (saved && bySlug[saved]) {
       renderMunicipality(bySlug[saved], false);

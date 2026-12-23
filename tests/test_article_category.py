@@ -102,7 +102,7 @@ class ArticleAndCategoryRendering(unittest.TestCase):
         # Sources, method disclosure and the related-article rail all survive.
         self.assertIn('id="lahde-1"',body)
         self.assertNotIn('article-production',body)
-        self.assertIn('Lue myös',body)
+        self.assertIn('Lue seuraavaksi',body)
         self.assertIn(site.article_path(jobs[1]),body)
         # The prose container is the theme's own .content, not the legacy .story-body.
         self.assertIn('<div class="content">',body)
@@ -160,7 +160,7 @@ class ArticleAndCategoryRendering(unittest.TestCase):
             '<p class="lead">', '<figure class="article-hero">', '<div class="content">',
             '<nav class="article-actions"', '<section class="sources">',
             '<a class="article-corrections"', '<a class="article-report"', '<section class="related">',
-            '<h2>Samasta osastosta</h2>',
+            '<h2>Lue seuraavaksi</h2>', '<h2>Tuoreimmat uutiset</h2>',
         )
         for marker in ordered:
             self.assertIn(marker, html)

@@ -18,6 +18,7 @@ class Window:
     priority: int
     lead_from: str = ""
     places: tuple[str, ...] = ()
+    event_day: str = ""
 
     def includes(self, local):
         return (datetime.fromisoformat(self.start).replace(tzinfo=HELSINKI) <= local
@@ -35,7 +36,7 @@ WINDOWS = {
         "2026-11-01", "2027-01-11", 10),  # Vallila through 10 January
     "/oppaat/lucian-paiva-2026/": Window(
         "lucia", "Lucian päivän tapahtumat 2026", "Lucia-tilaisuuksien paikat ja päivät kunnittain.",
-        "2026-12-01", "2026-12-14", 20),
+        "2026-12-01", "2026-12-14", 20, event_day="2026-12-13"),
     "/oppaat/joulu-2026/": Window(
         "hours", "Joulu 2026 ja kauppojen aukioloajat", "Kauppakeskusten ja myymälöiden poikkeusajat 24.–26.12.",
         "2026-12-01", "2026-12-27", 30, lead_from="2026-12-23",
@@ -75,19 +76,19 @@ WINDOWS = {
         "2026-12-01", "2028-01-01", 130),
     "/oppaat/paasiainen-2027/": Window(
         "easter", "Pääsiäinen 2027", "Pitkäperjantai ja pääsiäispyhät.",
-        "2027-02-01", "2027-03-30", 140),
+        "2027-02-01", "2027-03-30", 140, event_day="2027-03-29"),
     "/oppaat/eduskuntavaalit-2027/": Window(
         "elections", "Eduskuntavaalit 2027", "Vaalipäivä ja ennakkoäänestys.",
-        "2027-01-01", "2027-04-19", 150),
+        "2027-01-01", "2027-04-19", 150, event_day="2027-04-18"),
     "/oppaat/kellojen-siirto-2026/": Window(
         "clock", "Kellojen siirto syksyllä 2026", "Talviaikaan siirtyminen 25.10.",
-        "2026-10-08", "2026-10-26", 10),
+        "2026-10-08", "2026-10-26", 10, event_day="2026-10-25"),
     "/oppaat/halloween-tapahtumat-2026/": Window(
         "halloween", "Halloween-tapahtumat 2026", "Tapahtumien päivät ja paikat.",
-        "2026-10-15", "2026-11-02", 20),
+        "2026-10-15", "2026-11-01", 20, event_day="2026-10-31"),
     "/oppaat/isanpaiva-2026/": Window(
         "fathers-day", "Isänpäivä 2026", "Tapahtumat ja brunssit.",
-        "2026-10-25", "2026-11-09", 30),
+        "2026-10-25", "2026-11-09", 30, event_day="2026-11-08"),
     holiday_reference.PATH: Window(
         "autumn-break", "Syysloma 2026", "Maksutonta tekemistä lapsille ja perheille.",
         "2026-10-09", holiday_reference.EXPIRES.replace(tzinfo=None).isoformat(), 40),

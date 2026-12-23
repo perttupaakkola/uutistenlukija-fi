@@ -38,7 +38,8 @@ class BundleMissingPage(unittest.TestCase):
         self.assertNotIn('rel="canonical"',body)
         self.assertIn('action="'+GOOGLE+'"',body)
         self.assertIn('name="sitesearch" value="uutistenlukija.fi"',body)
-        self.assertIn('Hae Googlesta',body)
+        self.assertIn('action="/haku/"',body)
+        self.assertIn('Hae sivustolta',body)
         search_forms=re.findall(r'<form\b[^>]*role="search"[^>]*>(.*?)</form>',body,re.S)
         self.assertEqual(len(search_forms),2)
         form_ids=re.findall(r'<form\b[^>]*\bid="([^"]+)"[^>]*role="search"',body,re.S)
@@ -47,10 +48,11 @@ class BundleMissingPage(unittest.TestCase):
         self.assertEqual(input_ids,['header-search-input','missing-search-input'])
         self.assertEqual(sorted(re.findall(r'<label\b[^>]*for="([^"]+)"',body)),
                          ['header-search-input','missing-search-input'])
-        self.assertEqual(body.count('name="sitesearch" value="uutistenlukija.fi"'),2)
+        self.assertEqual(body.count('name="sitesearch" value="uutistenlukija.fi"'),1)
         self.assertNotIn('header-search-note',body)
-        self.assertIn('aria-describedby="missing-search-note"',body)
-        self.assertIn('Siirry uusimpiin uutisiin',body)
+        self.assertNotIn('missing-search-note',body)
+        self.assertIn('href="/tuoreimmat/"',body)
+        self.assertIn('href="/oppaat/"',body)
         self.assertIn('Tätä osoitetta ei löytynyt',body)
         # No archive 2 in this bundle, so the 404 falls back to the latest listing.
         self.assertNotIn('/sivu/2/',body)
@@ -58,8 +60,12 @@ class BundleMissingPage(unittest.TestCase):
         # The receipt covers the real bundle bytes, including the 404 body.
         sha=hashlib.sha256((site/'404.html').read_bytes()).hexdigest()
         self.assertEqual(receipt['files']['404.html'],sha)
+        for asset in ('mvp-assets/latest-stories.json', 'mvp-assets/article-news.js', '_headers'):
+            self.assertIn(asset, receipt['files'])
+            self.assertEqual(receipt['files'][asset], hashlib.sha256((site/asset).read_bytes()).hexdigest())
+        self.assertIn('max-age=0, must-revalidate', (site/'_headers').read_text())
         self.assertEqual(check(site,receipt),len(receipt['files']))
-        (site/'404.html').write_text(body.replace('Siirry uusimpiin uutisiin','Siirry etusivulle'))
+        (site/'404.html').write_text(body.replace('Tuoreimmat uutiset','Väärä otsikko',1))
         with self.assertRaises(ValueError):check(site,receipt)
 
     def test_archive_two_link_only_when_the_bundle_really_has_that_page(self):
@@ -91,7 +97,7 @@ class BundleMissingPage(unittest.TestCase):
         self.assertNotIn('href="/sivu/2/"',body)
         self.assertIn('href="/tuoreimmat/sivu/2/"',body)
         self.assertIn('Arkiston sivu 2',body)
-        self.assertIn('Siirry uusimpiin uutisiin',body)
+        self.assertIn('href="/tuoreimmat/"',body)
         self.assertIn('name="robots" content="noindex',body)
         self.assertNotIn('rel="canonical"',body)
         self.assertEqual(receipt['files']['404.html'],hashlib.sha256((site/'404.html').read_bytes()).hexdigest())
@@ -106,7 +112,7 @@ class BundleMissingPage(unittest.TestCase):
         body=(site/'404.html').read_text()
         self.assertNotIn('/sivu/2/',body)
         self.assertNotIn('Arkiston sivu',body)
-        self.assertIn('Siirry uusimpiin uutisiin',body)
+        self.assertIn('href="/tuoreimmat/"',body)
 
 
 if __name__=='__main__':

@@ -510,8 +510,8 @@ class HomepageModules(unittest.TestCase):
         html = (output / "index.html").read_text()
         entries = re.findall(r'<article class="([^"]+)"', html)
         self.assertEqual(sum("portal-teaser" in entry for entry in entries), site.HOMEPAGE_CENTER_ROWS)
-        self.assertIn('class="portal-topic-strip"', html)
-        self.assertEqual(html.count('class="portal-topic-card portal-topic-card--'), 6)
+        self.assertNotIn('class="portal-topic-strip"', html)
+        self.assertEqual(html.count('class="portal-news-section"'), 0)  # months-old archive stories
         self.assertIn("Kulttuuri", html)
         self.assertIn("Urheilu", html)
 

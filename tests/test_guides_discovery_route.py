@@ -306,7 +306,7 @@ class GuidesDiscoveryRoute(unittest.TestCase):
         original_links = ["/" + site.article_path(job) for job in (vantaa, helsinki)]
 
         self.assertIn(f'<p class="archive-count">Oppaita ja palveluita yhteensä {len(GUIDE_PATHS)}</p>', page)
-        self.assertLess(page.index('Muut oppaat ja arkisto'), page.index(original_links[0]))
+        self.assertLess(page.index('Arkisto ja tulevat oppaat'), page.index(original_links[0]))
         self.assertEqual(page.count('<article class="portal-feed-item'), 2)
         for job in (vantaa, helsinki):
             self.assertEqual(

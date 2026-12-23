@@ -9,15 +9,22 @@ from .editorial import digest, validate_review
 VARIANT = 'text-only-v1'
 SCHEMA = 5
 REVIEW_SHA = 'text_only_review_sha256'
+# Explicit publishing scope; Fintraffic's canonical provider id includes -traffic.
+IMAGE_FREE_PROVIDERS = ('fmi-warnings', 'fintraffic-traffic')
 
 
-def enabled(config):
+def forced(packet):
+    return (eligible(packet) and
+            packet['publication_basis'].get('provider') in IMAGE_FREE_PROVIDERS)
+
+
+def enabled(config, packet=None):
     value = config.get('allow_text_only', False)
     if type(value) is not bool:
         raise ValueError('allow_text_only must be a boolean')
     if value and type(config.get('illustrations', True)) is not bool:
         raise ValueError('illustrations must be a boolean in optional image mode')
-    return value
+    return value or (packet is not None and forced(packet))
 
 
 def eligible(packet):
@@ -194,7 +201,7 @@ def check_deployment(live, binding, job_id):
         return
     if (REVIEW_SHA not in binding or live.get('job_id') != job_id
             or any(k not in live or live[k] != v for k, v in binding.items())
-            or set(live) & {'stock_image', 'text_provenance', 'amendment', 'image_backfill_sha256'}):
+            or set(live) & {'stock_image', 'data_chart', 'text_provenance', 'amendment', 'image_backfill_sha256'}):
         raise ValueError('Deployment text-only decision mismatch')
 
 
@@ -215,16 +222,30 @@ def check_html(html, packet, draft, canonical, *, correction_route=None):
     nodes = list(_amendment_nodes(_amendment_fragment(html)))
     story = _amendment_one(nodes, 'article', 'single-article')
     children = list(_amendment_nodes(story))
+    preview = seo.DEFAULT_PREVIEW_IMAGE if forced(packet) else None
+    preview_tags = []
     for tag, attrs, _ in nodes:
+        if tag == 'meta' and (attrs.get('property') == 'og:image' or attrs.get('name') == 'twitter:image'):
+            expected_attrs = ({'property': 'og:image', 'content': preview} if
+                              attrs.get('property') == 'og:image' else
+                              {'name': 'twitter:image', 'content': preview})
+            if not preview or attrs != expected_attrs:
+                raise ValueError('Unexpected text-only social image')
+            preview_tags.append(attrs.get('property') or attrs.get('name'))
+            continue
         if (tag in ('figure', 'figcaption', 'picture', 'source', 'image', 'object', 'embed',
                     'video', 'iframe', 'style') or 'poster' in attrs or 'srcset' in attrs
                 or 'background' in attrs or 'url(' in (attrs.get('style') or '').lower()
                 or {'image-rights', 'image-note', 'article-hero', 'preview'} &
                    set((attrs.get('class') or '').split())
                 or any((attrs.get(key) or '').lower().startswith(('og:image', 'twitter:image', 'image'))
+                       and not (tag == 'meta' and attrs.get(key) in ('og:image', 'twitter:image')
+                                and attrs.get('content') == seo.PUBLISHER_LOGO)
                        for key in ('name', 'property', 'itemprop'))
                 or (tag == 'link' and attrs.get('as') == 'image')):
             raise ValueError('Unexpected media on text-only page')
+    if sorted(preview_tags) != (['og:image', 'twitter:image'] if preview else []):
+        raise ValueError('Missing or duplicated default social image')
     for node in nodes:
         if node is story or any(child is story for child in _amendment_nodes(node)):
             if (node[0] in ('template', 'head', 'noscript') or 'style' in node[1] or
@@ -237,18 +258,20 @@ def check_html(html, packet, draft, canonical, *, correction_route=None):
             raise ValueError('Text-only reviewed content mismatch: ' + (cls or tag))
         return actual
 
-    title = match('h1', None, '<h1>' + site.esc(draft['title']) + '</h1>')
+    title = match('h1', None, '<h1>' + site.headline_html(draft['title']) + '</h1>')
     lead = match('p', 'lead', '<p class="lead">' + site.esc(draft['summary']) + '</p>')
     grid = _amendment_one(children, 'div', 'article-reading-grid')
     body = match('div', 'article-reading-main',
                  '<div class="article-reading-main"><div class="content">' +
                  site.article_paragraphs_html(route, packet, draft) + '</div>' +
                  site.earnings_baseline_html(packet) + '</div>')
-    sources = packet['sources']
+    from .explainers import cited_sources
+    sources = cited_sources(packet, draft)
     count = '1 uutislähde' if len(sources) == 1 else f'{len(sources)} uutislähdettä'
     evidence = match('div', 'article-evidence',
                      '<div class="article-evidence"><section class="sources"><h2>Lähteet</h2>'
-                     f'<p class="source-count">{count}</p><ol>' + site.source_list_html(sources) +
+                     f'<p class="source-count">{count}</p><ol>' + site.source_list_html(packet['sources'], draft) +
+
                      '</ol></section>' + site.reuse_rights_html(sources, correction=bool(correction_route)) +
                      site.article_correction_html() + ' ' + site.article_report_html() + '</div>')
     after = _amendment_one(children, 'div', 'article-afterword')
@@ -278,7 +301,7 @@ def check_html(html, packet, draft, canonical, *, correction_route=None):
     links = [a.get('href') for t, a, _ in nodes if t == 'link' and 'canonical' in a.get('rel', '').split()]
     cards = [a.get('content') for t, a, _ in nodes if t == 'meta' and a.get('name') == 'twitter:card']
     scripts = [n for n in nodes if n[0] == 'script' and n[1].get('type') == 'application/ld+json']
-    if links != [url] or cards != ['summary'] or len(scripts) != 1:
+    if links != [url] or cards != ['summary_large_image' if preview else 'summary'] or len(scripts) != 1:
         raise ValueError('Text-only canonical or social metadata changed')
     payload = json.loads(''.join(scripts[0][2]))
     if not isinstance(payload, dict) or not isinstance(payload.get('datePublished'), str):

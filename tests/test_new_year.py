@@ -71,12 +71,15 @@ class NewYear(unittest.TestCase):
         self.assertEqual(digest(rows), '42888938b4a65b2856bf9ba2af64ff57a57c5dae8c90e8f8bc0dd5987ceb190a')
         body = guides.render_guide(self.guide, lambda title, body, path, **kw: body, True)
         self.assertEqual(digest(html.unescape(body)),
-                         '08c4432d37f7cf47aaebff23a728c23f79a9fbf6fdba2d04f312feab28f4e06c')
+                         'f6471e4ba0ab6e1456e945e75be0cbd619782c506c1319928248be9441eb8d08')
         links = re.findall(r'href="([^"]+)"', body)
         self.assertEqual(digest(links), 'de1efd528e6cb2994466beab5d79b668af7581de69c87d8515d4418f8f9c9c4e')
         anchors = re.findall(r'<section id="([^"]+)">', body)
-        self.assertEqual(len(set(anchors)), 52)
-        self.assertEqual(digest(anchors), '00b092f6cbd8757e4e2a7331142bfbded48a9dc5d5b9e7e93d0ebc7c3f9739d1')
+        # E adds two editorial section anchors and discretionary heading hyphens.
+        # Frozen event facts, links and the original 52 town anchors stay exact.
+        self.assertEqual(len(set(anchors)), 54)
+        self.assertEqual(anchors[52:], ['ohje-1', 'ohje-2'])
+        self.assertEqual(digest(anchors[:52]), '00b092f6cbd8757e4e2a7331142bfbded48a9dc5d5b9e7e93d0ebc7c3f9739d1')
         self.assertEqual(digest(entry(self.guide).search_row()),
                          '3686c7856c662e957f2f27f6820a54971c1a08390712139889d14bdc03677c11')
         schema = items(self.guide)

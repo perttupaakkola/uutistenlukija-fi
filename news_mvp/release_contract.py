@@ -21,6 +21,8 @@ MAX_PACKET_SOURCES = 8
 # Reader-visible chrome may carry exactly these site-local assets, and only inside an
 # outer header/footer. Anything else on a text-only page is editorial or foreign.
 BRANDING_LOGO_SRCS = frozenset({
+    '/mvp-assets/images/logo-compact.webp',
+    '/assets/images/logo-compact.webp',
     '/mvp-assets/images/logo.png',
     '/assets/images/logo.png',
     '/mvp-assets/images/logo-light.png',
@@ -659,6 +661,9 @@ def media(packet, draft, policy_gate=True):
                                      'final_review_result', 'version')):
         raise ValueError('Amendment release marker missing or unsupported')
     validate_draft(draft, packet)
+    if policy_gate:
+        from .explainers import validate_cited_sources
+        validate_cited_sources(packet, draft)
     if packet.get('fixture') is not False or packet.get('private_only') is True:
         raise ValueError('Fixture/private-only packet cannot be public')
     # An official release is a packet carrying a text publication_basis. It must satisfy the
@@ -668,7 +673,11 @@ def media(packet, draft, policy_gate=True):
     image_sha256 = None
     image = draft.get('image')
     stock = None
+    chart = None
     if image is not None:
+        if set(image) & {'kind', 'chart_provenance', 'chart_provenance_sha256'}:
+            from .statfi_charts import validate as validate_data_chart
+            chart = validate_data_chart(image, draft, packet)
         if 'stock_provenance' in image or 'stock_provenance_sha256' in image:
             stock = stock_binding(image)
             if stock['stock_provenance']['provider'] == 'helsinki':
@@ -685,7 +694,7 @@ def media(packet, draft, policy_gate=True):
         # when it carries the full generation provenance recorded by news_mvp/imagery.py, and
         # its article carries the exact generated-image credit.
         generated = image.get('generated') is True
-        if official and not generated and stock is None:
+        if official and not generated and stock is None and chart is None:
             raise ValueError('Text-only policy cannot authorize a third-party image')
         if stock is not None:
             image_sha256 = stock.get('sha256')
@@ -718,7 +727,7 @@ def media(packet, draft, policy_gate=True):
         if (packet.get('kind') != KIND or not isinstance(basis, dict) or
                 basis.get('policy') != EXPLAINER_POLICY or
                 (policy_gate and basis.get('policy_sha256') != policy_digest()) or
-                not isinstance(sources, list) or not 3 <= len(sources) <= 6 or
+                not isinstance(sources, list) or not 2 <= len(sources) <= 6 or
                 packet.get('story_key', '').startswith('explainer:') is False):
             raise ValueError('Missing exact explainer source policy')
         hashes = basis.get('source_sha256')
@@ -746,6 +755,10 @@ def media(packet, draft, policy_gate=True):
                 raise ValueError('Explainer has no marked news hook')
         validate_primary_relevance(basis.get('topic_title'), sources[0],
                                    basis.get('primary_relevance'))
+        if policy_gate:
+            from .explainers import validate_supplementary_relevance
+            validate_supplementary_relevance(basis.get('topic_title'), sources,
+                                             basis.get('supplementary_relevance'))
         result = {'image_sha256': image_sha256, 'text_only': {
             'policy': EXPLAINER_POLICY, 'policy_sha256': policy_digest(),
             'provenance_sha256': digest({'basis': basis, 'sources': sources})}}
@@ -892,6 +905,8 @@ def media(packet, draft, policy_gate=True):
             'provenance_sha256':digest({'basis':basis,'sources':sources,'rights':docs})}}
     if stock is not None:
         result['stock_image'] = stock
+    if chart is not None:
+        result['data_chart'] = chart
     return result
 
 
@@ -1025,8 +1040,13 @@ def verify_intake(packet, state, *, archive_image_only=False):
         # Validate before looking for the captured original: a malformed stock record must
         # never be able to fall through to the text-only intake projection.
         stock = stock_binding(packet['image'])
+    chart = None
+    if isinstance(packet.get('image'), dict) and set(packet['image']) & {
+            'kind', 'chart_provenance', 'chart_provenance_sha256'}:
+        from .statfi_charts import validate as validate_data_chart
+        chart = validate_data_chart(packet['image'], packet=packet)
     if (not directory.is_dir() and isinstance(packet.get('image'), dict) and
-            (packet['image'].get('generated') is True or stock is not None)):
+            (packet['image'].get('generated') is True or stock is not None or chart is not None)):
         directory, intake_packet = _original_intake(packet, Path(state)/'intake')
     if provider in policy().get('data_providers', {}):
         from .data_sources import verify_intake as verify_data_intake
@@ -1103,7 +1123,7 @@ def receipt_media(receipt):
         if 'publication_variant' in draft:
             return text_only.receipt_binding(receipt, expected, refresh=True)
         actual = {'image_sha256': receipt['image_sha256']}
-        for key in ('stock_image', 'text_only', 'text_provenance', 'amendment'):
+        for key in ('stock_image', 'data_chart', 'text_only', 'text_provenance', 'amendment'):
             if key in receipt:
                 actual[key] = receipt[key]
         if expected != actual:
@@ -1175,6 +1195,8 @@ def receipt_media(receipt):
     actual={'image_sha256':receipt['image_sha256']}
     if 'stock_image' in receipt:
         actual['stock_image']=receipt['stock_image']
+    if 'data_chart' in receipt:
+        actual['data_chart']=receipt['data_chart']
     if 'text_only' in receipt:actual['text_only']=receipt['text_only']
     if 'text_provenance' in receipt:
         if receipt['text_provenance']!='not-applicable':
@@ -1520,9 +1542,17 @@ def check_related_thumbnails(html, target_pages=None):
     seen = set()
     for item, (href, markup) in zip(related, links.images):
         if (not isinstance(href, str) or not re.fullmatch(r'/uutiset/[a-z0-9-]+/', href)
-                or href in seen or item['duplicate'] or item['alternative'] or item['srcset'] is not None
+                or href in seen or item['duplicate'] or item['alternative']
                 or not item['src'] or not item['alt'] or bool(item['width']) != bool(item['height'])):
             raise ValueError('Invalid related thumbnail identity')
+        if item['srcset'] is not None:
+            from . import responsive
+            if markup.get('sizes') != responsive.SIZES['related-story__thumb'] or markup.get('data-image-fallback') != 'thumbnail':
+                raise ValueError('Invalid related thumbnail alternatives')
+            image = ({'hotlink': True, 'stock_provenance': {'provider': 'unsplash'},
+                      'pixels': {'width': int(item['width'] or 0)}}
+                     if item['src'].startswith('https://images.unsplash.com/') else None)
+            responsive.verify_attributes(markup, image)
         seen.add(href)
         if target_pages is not None:
             target = target_pages(href)
@@ -1651,7 +1681,7 @@ def _check_reviewed_article(html, draft, sources, metadata, image_url):
     lead = _amendment_one(all_nodes, 'p', 'lead')
     if h1 not in direct or lead not in direct:
         raise ValueError('Relocated amendment headline/lead')
-    equal(h1, fragment_node('<h1>'+escape(draft['title'])+'</h1>'))
+    equal(h1, fragment_node('<h1>'+site.headline_html(draft['title'])+'</h1>'))
     equal(lead, fragment_node('<p class="lead">'+escape(draft['summary'])+'</p>'))
     main = _amendment_one(descendants, 'div', 'article-reading-main')
     content = _amendment_one(all_nodes, 'div', 'content')
@@ -1680,7 +1710,7 @@ def _check_reviewed_article(html, draft, sources, metadata, image_url):
     if source_section not in descendants:
         raise ValueError('Relocated amendment sources')
     equal(_amendment_one(list(_amendment_nodes(source_section)), 'ol'),
-          fragment_node('<ol>'+site.source_list_html(sources)+'</ol>'))
+          fragment_node('<ol>'+site.source_list_html(sources, draft)+'</ol>'))
     reuse = site.reuse_rights_html(sources, correction=metadata.get('source_correction', False))
     if reuse:
         rights = _amendment_one(all_nodes, 'section', 'source-reuse')
@@ -1778,7 +1808,8 @@ def _check_reviewed_article(html, draft, sources, metadata, image_url):
     source_children = children(source_section)
     count = optional(source_section, 'p', 'source-count')
     if count:
-        label = '1 uutislähde' if len(sources) == 1 else str(len(sources))+' uutislähdettä'
+        cited_count = len(site.cited_source_ids(draft))
+        label = '1 uutislähde' if cited_count == 1 else str(cited_count)+' uutislähdettä'
         equal(count[0], fragment_node('<p class="source-count">'+label+'</p>'))
     heading = fragment_node('<h2>Lähteet</h2>')
     if not source_children:
@@ -1818,7 +1849,7 @@ def _check_reviewed_article(html, draft, sources, metadata, image_url):
         raise ValueError('Amendment NewsArticle metadata mismatch')
 
 
-def check_article(html,packet,draft,canonical=None,*,source_correction=False):
+def check_article(html,packet,draft,canonical=None,*,source_correction=False,status_projection=None):
     """Same reviewed content contract for bundle validation and canonical readback."""
     from html import escape
     esc=lambda value:escape(str(value),quote=True)
@@ -1826,14 +1857,27 @@ def check_article(html,packet,draft,canonical=None,*,source_correction=False):
     # served markup. Compare against the de-obfuscated copy so the contract
     # checks reviewed content rather than proxy rewriting.
     html=_denormalize_cdn_email_obfuscation(html)
+    from . import responsive
+    html = responsive.canonical_article(html, draft.get("image"))
     check_related_thumbnails(html)
+    reviewed_packet = packet
+    if status_projection is not None:
+        # Only callers that already verified current-facts may supply this
+        # observed road notice. The signed packet remains the variant binding.
+        from . import listing_alerts
+        projected = dict(packet, article_status=status_projection)
+        if (not packet.get('story_key', '').startswith('fintraffic-traffic:')
+                or not listing_alerts.resolved(projected)
+                or set(status_projection) != {'kind', 'at', 'note'}):
+            raise ValueError('Invalid observed road status projection')
+        packet = projected
     if packet.get('schema') == AMENDMENT_RELEASE:
         return _check_amendment_article(html, packet, draft, canonical)
     if any(key in packet for key in ('preparation_json', 'capture_json', 'final_review_input',
                                       'final_review_result', 'version')):
         raise ValueError('Amendment article marker missing or unsupported')
     if 'publication_variant' in draft:
-        validate_draft(draft, packet)
+        validate_draft(draft, reviewed_packet)
         return text_only.check_html(html, packet, draft, canonical)
     required=[draft['title'],draft['summary']]+[p['text'] for p in draft['paragraphs']]
     from . import site
@@ -1866,16 +1910,19 @@ def check_article(html,packet,draft,canonical=None,*,source_correction=False):
             prose = site._paragraph_text_html(canonical or '', paragraph, sources)
             if f'<p>{prose} <span class="citations">{refs}</span></p>' not in html:
                 raise ValueError('Changed secondary attribution or citation link')
-        if '<ol>' + site.source_list_html(sources) + '</ol>' not in html:
+        if '<ol>' + site.source_list_html(sources, draft) + '</ol>' not in html:
+
             raise ValueError('Changed secondary evidence destination')
-    expected_reuse = site.reuse_rights_html(packet['sources'], correction=source_correction)
+    from .explainers import cited_sources
+    visible_sources = cited_sources(packet, draft)
+    expected_reuse = site.reuse_rights_html(visible_sources, correction=source_correction)
     reuse_marker = '<section class="source-reuse">'
     if expected_reuse:
         if html.count(reuse_marker) != 1 or expected_reuse not in html:
             raise ValueError('Public article differs from reviewed reuse attribution')
     elif reuse_marker in html:
         raise ValueError('Public article has unexpected reuse attribution')
-    for source in packet['sources']:
+    for source in visible_sources:
         required.append(source['url'])
     image=draft.get('image')
     if image is None:
@@ -1925,6 +1972,10 @@ def check_article(html,packet,draft,canonical=None,*,source_correction=False):
                 required += [image['caption'], GENERATED_READER_CREDIT, image['license_url']]
         elif stock is not None:
             _check_rendered_stock(html, stock)
+        elif set(image) & {'kind', 'chart_provenance', 'chart_provenance_sha256'}:
+            from .statfi_charts import validate as validate_data_chart
+            validate_data_chart(image, draft, packet)
+            _check_rendered_data_chart(html, image)
         else:
             required += [image['license']]
     if any(esc(value) not in html for value in required):
@@ -2222,3 +2273,18 @@ def legacy_redirect_lines(mappings, eligible_targets, extra_rules=()):
     if any(len(line) > REDIRECT_MAX_LINE_CHARS for line in lines):
         raise ValueError('Static redirect line exceeds the character limit')
     return lines
+
+
+def _check_rendered_data_chart(html, image):
+    from . import site
+    sources = _ImageSources(); sources.feed(html); sources.close()
+    heroes = [i for i in sources.images if not i['chrome'] and not i['related']]
+    url = f'/mvp-assets/{image["sha256"]}.jpg'
+    if (len(heroes) != 1 or heroes[0]['src'] != url or heroes[0]['alt'] != image['alt']
+            or heroes[0]['srcset'] is not None or heroes[0]['alternative'] or heroes[0]['duplicate']
+            or sources.has_alternative):
+        raise ValueError('Data-chart hero or strict text alternative changed')
+    if not any(site.article_hero_figure(image,url,prioritize=priority) in html for priority in (True,False)):
+        raise ValueError('Data-chart hero markup changed')
+    if html.count(site.image_rights_html(image)) != 1:
+        raise ValueError('Data-chart source/designer attribution changed')

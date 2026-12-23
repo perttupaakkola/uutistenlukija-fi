@@ -53,7 +53,9 @@ class HomepagePagination(unittest.TestCase):
                     page_path='/' if page_number==1 else f'/sivu/{page_number}/'
                     html=(output/('index.html' if page_number==1 else f'sivu/{page_number}/index.html')).read_text()
                     entries=[(cls,H2_RE.search(body).group(1)) for cls,body in ARTICLE_RE.findall(html)]
-                    slice_links=expected_links[(page_number-1)*30:page_number*30]
+                    slice_links=(expected_links[:30] if page_number == 1 else expected_links[count-(page_number-1)*30:count-(page_number-2)*30])
+                    if page_number == 1:
+                        slice_links = slice_links[:1 + site.HOMEPAGE_CENTER_ROWS]
                     self.assertEqual([link for _,link in entries],slice_links)
                     self.assertLessEqual(len(entries),30)
                     self.assertEqual(sum('lead-story' in cls for cls,_ in entries),1 if page_number==1 and count else 0)
@@ -64,22 +66,17 @@ class HomepagePagination(unittest.TestCase):
                         self.assertEqual(sum(cls.startswith('portal-teaser') for cls,_ in entries),
                                          min(remaining,site.HOMEPAGE_CENTER_ROWS))
                         self.assertEqual(sum(cls.startswith('portal-row-card') for cls,_ in entries),
-                                         max(0,remaining-site.HOMEPAGE_CENTER_ROWS))
+                                         0)
                         # Header keeps both themed marks; the always-dark footer uses
                         # only its light-ink mark. Stories retain native image slots.
-                        self.assertEqual(len(images_in(html)),3 + len(entries))
-                        self.assertEqual(images_in(html)[:2],[
-                            '/mvp-assets/images/logo-light.png',
-                            '/mvp-assets/images/logo-dark.png',
+                        self.assertEqual(len(images_in(html)),2 + len(entries))
+                        self.assertEqual(images_in(html)[:1],[
+                            '/mvp-assets/images/logo-compact.webp',
                         ])
                         self.assertEqual(images_in(html)[-1:], [
-                            '/mvp-assets/images/logo-dark.png',
+                            '/mvp-assets/images/logo-compact.webp',
                         ])
-                        if remaining>site.HOMEPAGE_CENTER_ROWS:
-                            self.assertIn('portal-river',html)
-                            self.assertIn('portal-river__grid',html)
-                        else:
-                            self.assertNotIn('portal-river',html)
+                        self.assertNotIn('portal-river',html)
                     self.assertNotIn('<article class="card"',html)
                     self.assertNotIn('<section class="grid"',html)
                     self.assertNotIn('<figcaption',html)
@@ -97,12 +94,13 @@ class HomepagePagination(unittest.TestCase):
                         self.assertEqual(NEXT_RE.findall(html),[])
                         self.assertNotIn('<nav class="pager"',html)
                     else:
-                        self.assertEqual(PREV_RE.findall(html),['/'] if page_number==2 else [f'/sivu/{page_number-1}/'])
-                        self.assertEqual(NEXT_RE.findall(html),[f'/sivu/{page_number+1}/'] if page_number<page_count else [])
+                        self.assertEqual(PREV_RE.findall(html),['/'])
+                        self.assertEqual(NEXT_RE.findall(html),[f'/sivu/{page_number-1}/'] if page_number>2 else [])
                         self.assertIn('<nav class="pager"',html)
                     seen+=slice_links
-                self.assertEqual(seen,expected_links)
-                self.assertEqual(len(seen),len(set(seen)))
+                self.assertEqual(seen, expected_links[:1+site.HOMEPAGE_CENTER_ROWS] + [link for n in range(2,page_count+1) for link in expected_links[count-(n-1)*30:count-(n-2)*30]])
+                # The curated front may also feature a story from the newest closed batch.
+                self.assertEqual(len(set(seen[1+site.HOMEPAGE_CENTER_ROWS:])),len(seen[1+site.HOMEPAGE_CENTER_ROWS:]))
                 if count<=30:self.assertFalse((output/'sivu/2/index.html').exists())
                 for link in expected_links:self.assertTrue((output/link.lstrip('/')/'index.html').is_file())
                 self.assertEqual((output/'rss.xml').read_text().count('<item>'),count)
@@ -129,10 +127,9 @@ class HomepagePagination(unittest.TestCase):
         story_labels=(html.count('>Ulkomaat<')
                       - html.count('<a href="/categories/ulkomaat/">Ulkomaat</a>')
                       - html.count('portal-topic-card__label'))
-        self.assertEqual(story_labels,6)
+        self.assertEqual(story_labels,5)
         self.assertIn('portal-teaser__category--ulkomaat',html)
-        if len(jobs) - 1 > site.HOMEPAGE_CENTER_ROWS:
-            self.assertIn('portal-row-card__category--ulkomaat',html)
+        self.assertNotIn('portal-row-card__category--ulkomaat',html)
         for clone in jobs:
             self.assertEqual(json.loads(clone['draft'])['category'],'Maailma')
         self.assertEqual(json.loads(job['draft'])['category'],'Maailma')

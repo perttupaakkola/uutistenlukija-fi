@@ -23,17 +23,19 @@ def story(index, category="Kotimaa"):
 
 
 class ReaderDepthContracts(unittest.TestCase):
-    def test_home_uses_approved_headline_layout_and_keeps_every_story(self):
-        items = [story(index, "Talous" if index % 2 else "Kotimaa") for index in range(12)]
-        text = site.listing_page_html(items, 1, 1, items)
-        self.assertNotIn("portal-edition", text)
-        self.assertNotIn("Uutiset nyt", text)
+    def test_home_uses_fresh_sections_and_links_to_full_archive(self):
+        items = [story(index, "Talous" if index % 2 else "Kotimaa") for index in range(14)]
+        items = [(*row[:5], {"alt": "Tarkastettu kuva", "pixels": {"width": 600, "height": 400}},
+                  "/mvp-assets/image.jpg") for row in items]
+        text = site.listing_page_html(items, 1, 1, items,
+                                      now=datetime(2026, 10, 6, 13, tzinfo=timezone.utc))
         self.assertIn("Uusimmat otsikot", text)
         self.assertEqual(text.count('<article class="portal-lead'), 1)
         self.assertEqual(text.count('<article class="portal-teaser'), site.HOMEPAGE_CENTER_ROWS)
-        self.assertEqual(text.count('<article class="portal-row-card'),
-                         len(items) - 1 - site.HOMEPAGE_CENTER_ROWS)
-        self.assertIn("Kronologinen uutisvirta", text)
+        self.assertEqual(text.count('class="portal-news-section"'), 2)
+        self.assertEqual(text.count(' portal-section-feature'), 2)
+        self.assertNotIn("Kronologinen uutisvirta", text)
+        self.assertIn('href="/tuoreimmat/">Kaikki uutiset aikajärjestyksessä', text)
         for item in items:
             self.assertIn(item[2], text)
 
@@ -58,14 +60,11 @@ class ReaderDepthContracts(unittest.TestCase):
         candidates = [(item[0], {}, item[1], {})
                       for item in [current, related, *remaining]]
         text = site.article_context_html(current[0], current[1], candidates)
-        self.assertIn("Samasta osastosta", text)
-        self.assertIn('href="/tuoreimmat/">Tuoreimmat</a>', text)
-        self.assertIn('href="/categories/talous/">Talous</a>', text)
+        self.assertNotIn("Samasta osastosta", text)
         self.assertNotIn(related[1]["title"], text)
         self.assertNotIn(current[1]["title"], text)
         self.assertNotIn('href="/uutiset/', text)
-        self.assertEqual(text.count('</ul><p class="article-context__more"><a '), 1)
-        self.assertLess(text.index('Samasta osastosta'), text.index('Tuoreimmat'))
+        self.assertEqual(text, "")  # The redundant category block was removed.
         self.assertEqual(text, site.article_context_html(current[0], current[1], candidates[1:]))
 
     def test_public_shell_and_article_exclude_removed_saved_story_controls(self):

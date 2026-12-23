@@ -25,6 +25,7 @@ HELSINKI = ZoneInfo('Europe/Helsinki')
 CATEGORIES = {'Long-distance': 'Kaukoliikenne', 'Commuter': 'Lähiliikenne'}
 TITLE = 'Junavahti: junien täsmällisyys'
 METHOD = 'scheduled-terminal-v2'
+STATION_METHOD = 'passenger-stops-v1'
 LEGACY_METHOD = 'last-observed-v1'
 MAX_DAILY_ATTEMPTS = 24
 RECHECK = timedelta(hours=1)
@@ -94,6 +95,8 @@ def compute(trains, stations, day):
     """
     date.fromisoformat(day)
     names = station_names(stations)
+    passenger_stations = {row['stationShortCode'] for row in stations
+                          if row.get('passengerTraffic') is True and row.get('type') in {'STATION', 'STOPPING_POINT'}}
     rows = []
     routes = defaultdict(list)
     departures = defaultdict(list)
@@ -125,7 +128,9 @@ def compute(trains, stations, day):
             for departure in timetable:
                 value = _delay(departure)
                 if (departure.get('type') == 'DEPARTURE' and departure.get('actualTime')
-                        and not departure.get('cancelled') and value is not None):
+                        and not departure.get('cancelled') and value is not None
+                        and departure.get('stationShortCode') in passenger_stations
+                        and departure.get('trainStopping') is True and departure.get('commercialStop') is True):
                     departures[departure['stationShortCode']].append(value)
     totals = {category: _totals([row for row in rows if row['category'] == category])
               for category in CATEGORIES}
@@ -139,7 +144,7 @@ def compute(trains, stations, day):
     worst = sorted((row for row in rows if row['category'] == 'Long-distance'
                     and row['arrival_delay_minutes'] is not None and row['arrival_delay_minutes'] > 0),
                    key=lambda row: (-row['arrival_delay_minutes'], row['train']))[:10]
-    return {'date': day, 'method': METHOD, 'totals': totals, 'trains': rows, 'worst_trains': worst,
+    return {'date': day, 'method': METHOD, 'station_method': STATION_METHOD, 'totals': totals, 'trains': rows, 'worst_trains': worst,
             'route_totals': route_totals,
             'routes': sorted(route_rows, key=lambda row: (row['on_time_pct'], row['origin'], row['destination']))[:8],
             'stations': sorted(station_rows, key=lambda row: (-row['average_delay_minutes'], row['station']))[:8]}
@@ -397,7 +402,7 @@ def render(result, history, page, public=True, snapshot=None):
                       _percent(row['on_time_pct']), _percent(row['within_15_pct'])) for row in result['routes']])
     stations = _table('Asemien suurimmat keskimääräiset lähtöviiveet (vähintään 20 lähtöä)',
                       ('Asema', 'Lähtöjä', 'Keskiviive (min)'),
-                      [(row['station'], row['departures'], _number(row['average_delay_minutes'])) for row in result['stations']])
+                      [(row['station'], row['departures'], _number(row['average_delay_minutes'])) for row in result['stations'] if result.get('station_method') == STATION_METHOD])
     history_rows = []
     for offset in range(14):
         history_day = day - timedelta(days=offset)
@@ -421,7 +426,7 @@ def render(result, history, page, public=True, snapshot=None):
     else:
         rule = (f'<p>Aineistopäivän {display} luvut perustuvat aikataulun viimeiseen havaittuun saapumiseen, '
                 'joka voi olla väliasemalta. Ajallaan tarkoittaa alle viiden minuutin viivettä. ')
-    body = (f'<article class="story single-article"><header><p>Junaliikenne</p><h1>{heading}</h1>'
+    body = (f'<article class="story single-article junavahti-page"><header><p>Junaliikenne</p><h1>{heading}</h1>'
             f'<p class="guide-updated">Aineistopäivä: <time datetime="{day.isoformat()}">{display}</time></p>'
             f'<p class="lead">{e(intro)}</p></header><div class="article-reading-grid">'
             '<div class="article-reading-main"><div class="content article-body">' + boxes +
@@ -430,7 +435,7 @@ def render(result, history, page, public=True, snapshot=None):
             '<section><h2>Eniten myöhästyneet kaukojunat</h2>' + worst + '</section>' +
             _kerava(result) +
             '<section><h2>Reittivertailu</h2>' + routes + '</section>'
-            '<section><h2>Asemien lähtöviiveet</h2>' + stations + '</section>'
+            '<section><h2>Asemien lähtöviiveet</h2>' + (stations if result.get('station_method') == STATION_METHOD else '<p>Asemakohtaisia pysähdystietoja ei ole vielä saatavilla.</p>') + '</section>'
             '<section><h2>Täsmällisyys viime päivinä</h2>' + trend + '</section>'
             '<section><h2>Näin luvut lasketaan</h2>' + rule +
             'Sama raja koskee kauko- ja lähijunia. '
@@ -444,7 +449,7 @@ def render(result, history, page, public=True, snapshot=None):
             'Perutulta pääteasemalta ei lasketa saapumista.</p>'
             '<p>Reitti määräytyy aikataulun ensimmäisen ja viimeisen aseman mukaan, ja suunnat lasketaan erikseen. '
             'Reittivertailu yhdistää kauko- ja lähijunat. Asemavertailu käyttää näiden junien toteutuneita '
-            'DEPARTURE-rivejä ja viiveiden aritmeettista keskiarvoa; negatiivinen viive tarkoittaa etuajassa lähtöä. '
+            'DEPARTURE-rivejä matkustaja-asemien kaupallisilta pysähdyksiltä ja viiveiden aritmeettista keskiarvoa; negatiivinen viive tarkoittaa etuajassa lähtöä. '
             f'Reiteiltä vaaditaan vähintään {MIN_ROUTE_ARRIVALS} saapumishavaintoa ja asemilta 20 lähtöhavaintoa. '
             'Prosentit on pyöristetty yhteen desimaaliin. Viiva tarkoittaa, ettei vertailukelpoista lukua ole.</p></section>'
             f'<p>Lähde: <a href="{SOURCE}">Fintraffic / digitraffic.fi</a>, '

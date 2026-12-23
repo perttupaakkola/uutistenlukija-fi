@@ -14,10 +14,11 @@ async function weather(body, path = '/mvp-assets/header-data.json') {
     toggle(name, on) { assert.equal(name, 'portal-weather'); slot.visible = on; }
   }};
   const value = {textContent: ''};
+  const icon = {hidden: true, children: [], replaceChildren() { this.children = []; }, appendChild(child) { this.children.push(child); }};
   const rate = {dataset: {rateFrom: iso(-15), rateUntil: iso(2)}};
   const inflation = {dataset: {cpiFrom: iso(-15), cpiUntil: iso(200)}};
   const market = {};
-  const elements = {'header-forecast': slot, 'weather-value': value, 'market-time': market};
+  const elements = {'header-forecast': slot, 'weather-value': value, 'market-time': market, 'weather-icon': icon};
   const requests = [];
   let tick, time = now;
   const window = {addEventListener() {}, fetch: async (url, opts) => {
@@ -29,11 +30,12 @@ async function weather(body, path = '/mvp-assets/header-data.json') {
     }};
   }};
   const document = {getElementById: name => elements[name],
+    createElementNS: () => ({attrs: {}, setAttribute(name, val) { this.attrs[name] = val; }}),
     querySelectorAll: selector => selector === '[data-rate-until]' ? [rate] : [inflation]};
   vm.runInNewContext(code('static/header.js'), {window, document, Date: {now: () => time, parse: Date.parse},
     setInterval(callback) { tick = callback; }});
   await new Promise(resolve => setImmediate(resolve));
-  return {slot, value, rate, inflation, market, requests, advance(minutes) {
+  return {slot, value, icon, rate, inflation, market, requests, advance(minutes) {
     time += minutes * 60000;
     tick();
   }};
@@ -104,11 +106,23 @@ function consent() {
     {mode: 'same-origin', credentials: 'omit', cache: 'no-cache', redirect: 'error', referrerPolicy: 'no-referrer'});
   assert.equal(result.value.textContent, '-3 °C');
   assert.ok(result.slot.visible && !result.slot.hidden);
+  assert.ok(result.icon.hidden);
   result.advance(2);
   assert.ok(result.slot.hidden && !result.slot.visible && result.rate.hidden);
   assert.equal(result.inflation.hidden, false);
   result.advance(200);
   assert.ok(result.inflation.hidden);
+  let dayPath;
+  for (const symbol of ['clearsky_day', 'clearsky_night', 'snow', 'heavyrain', 'fog', 'unknown', null]) {
+    const body = data(1, 0, 3);
+    body.helsinki.hours[0].symbol_code = symbol;
+    const shown = await weather(body);
+    assert.equal(shown.icon.hidden, symbol === 'unknown' || symbol === null);
+    if (symbol === 'clearsky_day') dayPath = shown.icon.children[0].attrs.d;
+    if (symbol === 'clearsky_night') assert.notEqual(shown.icon.children[0].attrs.d, dayPath);
+    shown.advance(1080);
+    assert.ok(shown.icon.hidden);
+  }
   lookup();
   consent();
 })().catch(err => { console.error(err); process.exitCode = 1; });

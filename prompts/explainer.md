@@ -35,3 +35,5 @@ Jos paketissa on image, säilytä se muuttumattomana. Muuten image on null. Äl�
 # Kieli ja tyyli
 
 Kirjoita niin kuin taitava uutistoimittaja selittää asian tavalliselle lukijalle. Käännä virkakieli arkikieleksi, selitä hallinnon termit ensimmäisellä kerralla, käytä samaa sanaa samasta asiasta ja pidä virkkeet lyhyinä. Vältä mainoskieltä, tyhjää korostusta ja tarpeetonta yhteenvetoa. Selkeys ei oikeuta muuttamaan lukuja, päivämääriä, ehtoja tai epävarmuutta.
+
+Käytä leipätekstissä vähintään kahta aiheeseen suoraan liittyvää lähdettä, mukaan lukien A. Älä lisää lähdeviitettä pelkän lukumäärän vuoksi. Jos toinen lähde ei tue yhtään tarpeellista väitettä, palauta withhold. Käyttämättömiä lähteitä ei näytetä jutun lähdeluettelossa.

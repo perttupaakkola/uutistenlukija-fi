@@ -741,7 +741,8 @@ class MorningReturnAndSeuraaTests(unittest.TestCase):
             )
             self.assertNotIn("article-context__block--guides", oulu_html)
             self.assertNotIn("Lue myös", oulu_html)
-            self.assertEqual(oulu_html.count('</ul><p class="article-context__more"><a '), 1)
+            self.assertNotIn('Samasta osastosta', oulu_html)
+            self.assertIn('data-latest-url="/assets/latest-stories.json"', oulu_html)
 
             many_html = (root / site.article_path(many_muni) / "index.html").read_text(encoding="utf-8")
             muni_block = many_html.split('article-context__block--municipality">', 1)[1].split("</section>", 1)[0]
@@ -802,7 +803,7 @@ class MorningReturnAndSeuraaTests(unittest.TestCase):
         llms = (root / "llms.txt").read_text(encoding="utf-8")
         self.assertIn("https://uutistenlukija.fi/seuraa/", llms)
         home_html = (root / "index.html").read_text(encoding="utf-8")
-        self.assertEqual(home_html.count('href="/rss.xml">RSS-syöte</a>'), 2)
+        self.assertEqual(home_html.count('href="/rss.xml">RSS-syöte</a>'), 1)
         self.assertIn('href="/seuraa/"', home_html)
         self.assertIn('href="/seuraa/"', (root / "tanaan/index.html").read_text(encoding="utf-8"))
         self.assertIn('href="/seuraa/"', (root / "oma-kunta/index.html").read_text(encoding="utf-8"))

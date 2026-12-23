@@ -3,7 +3,7 @@
 const assert = require("assert");
 const fs = require("fs");
 const vm = require("vm");
-const source = fs.readFileSync(process.argv[2] || "static/search.js", "utf8");
+const source = fs.readFileSync((require.main === module ? process.argv[2] : null) || "static/search.js", "utf8");
 
 class Element {
   constructor(tag, id) {
@@ -26,6 +26,7 @@ class Element {
   removeChild(child) { this.children.splice(this.children.indexOf(child), 1); return child; }
   get firstChild() { return this.children[0] || null; }
   querySelector(selector) {
+    if (selector === 'a') return descendants(this, 'a')[0] || null;
     if (selector !== 'input[name="q"]') return null;
     const stack = this.children.slice();
     while (stack.length) {
@@ -56,6 +57,7 @@ async function run(search, payload, options) {
   const createdTags = [];
   const assigned = [];
   const fetchCalls = [];
+  const windowHandlers = {};
   function register(tag, id) {
     const element = new Element(tag, id);
     elements[id] = element;
@@ -74,6 +76,9 @@ async function run(search, payload, options) {
   const pageForm = form("search-page-form", "search-input");
   const count = register("p", "search-count");
   const list = register("ol", "search-results");
+  const more = register("button", "search-more");
+  const missing = options.missing ? register("ol", "missing-latest") : null;
+  more.hidden = true;
   if (options.servicePaths) list.setAttribute("data-service-paths", options.servicePaths);
   const document = {
     querySelectorAll(selector) {
@@ -84,6 +89,7 @@ async function run(search, payload, options) {
     createTextNode(value) { const node = new Element("#text"); node.textContent = String(value); return node; },
   };
   const window = {
+    addEventListener(name, fn) { windowHandlers[name] = fn; },
     URL,
     URLSearchParams,
     location: {
@@ -101,13 +107,22 @@ async function run(search, payload, options) {
                                encodeURIComponent, Error });
   await new Promise((resolve) => setImmediate(resolve));
   await new Promise((resolve) => setImmediate(resolve));
-  return { elements, count, list, createdTags, assigned, fetchCalls, headerForm, pageForm };
+  return { elements, count, list, missing, createdTags, assigned, fetchCalls, headerForm, pageForm, more, window, windowHandlers };
 }
+
+module.exports = {run, descendants, textTree};
 
 (async function () {
   const empty = await run("", []);
   assert.strictEqual(empty.count.textContent, "Kirjoita hakusana.");
   assert.strictEqual(empty.fetchCalls.length, 0);
+  const recovery = await run('', [{title:'Tilastokeskuksen kuvio', url:'/uutiset/kuvio/',
+    date:'2026-12-22T19:00:47.273330+00:00', category:'Talous',
+    thumbnail:{src:'/mvp-assets/'+'a'.repeat(64)+'.jpg',alt:'Todelliset luvut',width:1200,height:630,
+      candidates:['/mvp-assets/responsive/'+'a'.repeat(64)+'-160-'+'b'.repeat(64)+'.jpg 160w'],chart:true}}], {missing:true});
+  assert.strictEqual(recovery.missing.children.length, 1, 'Real fractional publication timestamps must show in 404 recovery');
+  assert.strictEqual(descendants(recovery.missing, 'img').length, 1);
+  assert.strictEqual(descendants(recovery.missing, 'img')[0].className, 'missing-story-thumb missing-story-thumb--chart');
   empty.elements["search-input"].value = "  syys loma  ";
   let prevented = false;
   empty.pageForm.handlers.submit[0]({ preventDefault() { prevented = true; } });
@@ -128,7 +143,7 @@ async function run(search, payload, options) {
     { title: "Päiväkodin syysloma", summary: "Pois", path: "/uutiset/debug-0123456789ab/",
       published, debug: "/private" },
   ];
-  const matches = await run("?q=PAIVAKOTI%20syysloma", payload);
+  const matches = await run("?q=PÄIVÄKOTI%20syysloma", payload);
   assert.strictEqual(matches.fetchCalls.length, 1);
   assert.strictEqual(matches.fetchCalls[0].path, "/assets/search-index.json");
   assert.strictEqual(matches.fetchCalls[0].init.credentials, "same-origin");
@@ -158,10 +173,20 @@ async function run(search, payload, options) {
   }
   const bounded = await run("?q=syysloma", many);
   assert.strictEqual(bounded.list.children.length, 20);
+  assert.strictEqual(bounded.more.hidden, false);
+  bounded.more.onclick();
+  assert.strictEqual(bounded.list.children.length, 25);
+  assert.strictEqual(bounded.more.hidden, true);
+  bounded.elements["search-input"].value = "lumi";
+  bounded.windowHandlers.pageshow({persisted: true});
+  await new Promise(resolve => setImmediate(resolve));
+  assert.strictEqual(bounded.elements["search-input"].value, "syysloma");
+  assert.strictEqual(bounded.list.children.length, 25, "Back must preserve expanded batches");
 
   const failed = await run("?q=syysloma", [], { reject: true });
   assert.strictEqual(failed.count.textContent, "Haku ei ole juuri nyt käytettävissä.");
   assert.strictEqual(descendants(failed.list, "a").length, 0);
+  assert.strictEqual(bounded.count.textContent, "25 tulosta.");
   assert.strictEqual(descendants(empty.list, "a").length, 0);
 
   const service = { path: "/oppaat/joulu-2026/", title: "Joulu 2026", summary: "Aukioloajat.",
@@ -186,14 +211,14 @@ async function run(search, payload, options) {
   assert.deepStrictEqual(descendants(ranked.list, "a").map(a => a.getAttribute("href")), [service.path, archive.path]);
 
   // The Python integration test supplies real generated page and index bytes.
-  if (process.argv[3]) {
+  if (require.main === module && process.argv[3]) {
     const root = process.argv[3];
     const rows = JSON.parse(fs.readFileSync(root + "/assets/search-index.json", "utf8"));
     const html = fs.readFileSync(root + "/haku/index.html", "utf8");
     const paths = html.match(/data-service-paths="([^"]+)"/)[1];
     for (const [query, expected] of [
       ["Junavahti", "/junavahti/"], ["kunnallisvero", "/oppaat/kunnallisvero-2027/"],
-      ["joulu", "/oppaat/joulu-2026/"], ["Vihti", "/oppaat/uudenvuoden-ilotulitukset-2026/"],
+      ["joulu", "/oppaat/joulu-2026/"], ["Vihti", "/oma-kunta/#vihti"],
       ["Vihti ilotulitukset", "/oppaat/uudenvuoden-ilotulitukset-2026/"],
       ["Koski Tl kunnallisvero", "/oppaat/kunnallisvero-2027/"],
       ["Raasepori Lucia", "/oppaat/lucian-paiva-2026/"],

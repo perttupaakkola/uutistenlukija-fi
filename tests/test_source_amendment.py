@@ -508,7 +508,7 @@ class Omission(Fixture, unittest.TestCase):
         page = (root/(site.article_path(self.job)+'index.html')).read_text()
         self.assertIn('data-source-correction="1"',page)
         self.assertNotIn('article-hero',page)
-        self.assertNotIn('og:image',page)
+        self.assertIn(site.seo.PUBLISHER_LOGO, page)
         packet, draft = self.store.published_corrections(self.state)[self.identifier]
         self.assertIsNone(draft['image'])
         self.assertEqual(packet['article_status']['kind'],'corrected')

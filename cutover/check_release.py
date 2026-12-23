@@ -62,8 +62,8 @@ def check(root, receipt):
         for name in article_files:
             html = (root/name).read_text()
             projected = current_facts.article_packet(receipt['packet'], html, facts)
-            check_article(html,projected,receipt['draft'],
-                          canonical=canonical)
+            check_article(html,receipt['packet'],receipt['draft'], canonical=canonical,
+                          status_projection=projected.get('article_status') if projected != receipt['packet'] else None)
     def related_target(href):
         name = href.lstrip('/')+'index.html'
         if name not in files:
@@ -94,7 +94,7 @@ def check(root, receipt):
         validate_records(root,receipt['image_backfill'])
         reviewed.update({row["article_file"]: row["draft"].get("image")
                          for row in receipt["image_backfill"]})
-    responsive.check_home((root / "index.html").read_text(), files, related_target, reviewed)
+    responsive.check_bundle(root, files, reviewed)
     return len(files)
 
 

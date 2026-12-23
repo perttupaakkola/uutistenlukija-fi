@@ -17,7 +17,7 @@ def summary(markup):
 
 
 def rows(markup):
-    return [guides._plain(row) for row in re.findall('<tr>(.*?)</tr>', markup) if 'scope="row"' in row]
+    return [guides._plain(row).replace('\xad', '') for row in re.findall('<tr>(.*?)</tr>', markup) if 'scope="row"' in row]
 
 
 class GuideLookups(unittest.TestCase):
@@ -31,7 +31,7 @@ class GuideLookups(unittest.TestCase):
                       for n, page in cls.pages.items()}
 
     def test_fragment_fallback_keeps_all_towns_links_and_sources(self):
-        for n, min_events, min_towns in ((NEW_YEAR, 57, 52), (MARKETS, 605, 233), (LUCIA, 82, 42), (HOURS, 0, 274)):
+        for n, min_events, min_towns in ((NEW_YEAR, 57, 52), (MARKETS, 605, 233), (LUCIA, 82, 42), (HOURS, 0, 273)):
             with self.subTest(path=self.edition[n]['path']):
                 body = self.bodies[n]
                 if n == HOURS:
@@ -87,13 +87,13 @@ class GuideLookups(unittest.TestCase):
     def test_christmas_centre_hours_are_separate_from_shop_exceptions(self):
         body = self.bodies[HOURS]
         self.assertLess(body.index('href="#aukioloajat"'), body.index('class="lead"'))
-        self.assertLess(body.index('id="aukioloajat"'), body.index('Koulujen joululoma 2026'))
+        self.assertLess(body.index('id="aukioloajat"'), body.index('<h2>Koulujen joululoma 2026'))
         self.assertIn('maanantaista perjantaihin ja jouluaatto sekä pyhät ovat vapaita', body)
         # The guide is updated as stores publish hours; the shown date must match dateModified and not predate 15.12.
         shown = re.search(r'Päivitetty <time datetime="(2026-12-\d\d)">', body).group(1)
         self.assertGreaterEqual(shown, '2026-12-15')
         self.assertIn(f'"dateModified": "{shown}"', self.pages[HOURS])
-        hours_section = body.split('<section id="aukioloajat">', 1)[1].split('</section><section><h2>', 1)[0]
+        hours_section = body.split('<section id="aukioloajat">', 1)[1].split('</section><section id="ohje-2"><h2>', 1)[0]
         tables = re.findall('<table>.*?</table>', hours_section)
         self.assertGreater(len(tables), 0)
         for table in tables:

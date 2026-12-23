@@ -25,3 +25,10 @@ pääkonttoriin, toimialan konkreettiseen esineeseen tai neutraaliin talousympä
 sidottu aihe. Lisää ihmiset, kasvot, kädet ja muut ruumiinosat must_avoid-kenttään.
 Kun source_packet.kind on "weekly-economy", jokaisen konseptin on oltava ihmisetön
 talousaiheinen kuvitus, kuten valuuttasymbolit, keskuspankkirakennus tai teollinen esine.
+
+Älä koskaan ehdota generoitavaksi tilastokuviota, kaaviota, graafia, pylväitä tai käyriä,
+edes paperille painettuina tai taustalla. Tilastokuvion lukujen on tultava ohjelmallisesti
+varmennetusta lähdeaineistosta. Jos varmennettua kuviota ei ole, valitse uutiseen liittyvä
+konkreettinen esine tai paikka. Kaavion sisältävä oikean kuvan hakukonsepti on aina
+`safe_to_generate:false`. Lisää generoitavan konseptin `must_avoid`-kenttään
+"charts, graphs, bars and curves".

@@ -190,7 +190,7 @@ async function runSession(initialHash, initialStorage) {
   (s2.windowHandlers.hashchange || []).forEach((fn) => fn());
   const koskiText = textTree(s2.card);
   assert(koskiText.includes("Koski Tl"));
-  assert(koskiText.includes("+480 €/vuosi"));
+  assert(koskiText.includes("+480\u00a0€/vuosi"));
   const hrefs = findTags(s2.card, "a").map((a) => a.getAttribute("href"));
   assert(hrefs.includes("/oppaat/kunnallisvero-2027/#kunta-284"), "Koski Tl anchor missing");
 
@@ -199,6 +199,38 @@ async function runSession(initialHash, initialStorage) {
   assert(changeBtn);
   changeBtn.handlers.click[0]();
   assert.strictEqual(s2.search.focused, 1);
+
+  // Swedish aliases, ambiguous prefixes, keyboard list changes and history reset.
+  const s3 = await runSession("#olematon", s1.store);
+  assert.strictEqual(s3.card.hidden, true);
+  assert(textTree(s3.status).includes("Kuntaa ei löytynyt"));
+  s3.search.value = "Kok";
+  s3.search.handlers.keydown[0]({key: "Enter", preventDefault() {}});
+  assert.strictEqual(s3.card.hidden, true);
+  assert(textTree(s3.status).includes("Kokemäki, Kokkola"));
+  s3.search.value = "Helsingfors";
+  s3.search.handlers.keydown[0]({key: "Enter", preventDefault() {}});
+  assert(textTree(s3.card).includes("Helsinki"));
+  const focused = s3.card.focused;
+  s3.select.value = "utsjoki";
+  s3.select.handlers.change[0]();
+  assert.strictEqual(s3.card.focused, focused, "keyboard selection must keep list focus");
+  s3.win.location.hash = "";
+  (s3.windowHandlers.hashchange || []).forEach(fn => fn());
+  assert.strictEqual(s3.card.hidden, true);
+  assert.strictEqual(s3.search.value, "");
+  const unknown = await runSession("#constructor", {});
+  assert.strictEqual(unknown.card.hidden, true);
+  assert(textTree(unknown.status).includes("Kuntaa ei löytynyt"));
+  unknown.search.value = "constructor";
+  unknown.search.handlers.keydown[0]({key: "Enter", preventDefault() {}});
+  assert.strictEqual(unknown.card.hidden, true);
+  assert(textTree(unknown.status).includes("Kuntaa ei löytynyt"));
+  const s4 = await runSession("#helsinki", {});
+  findById(s4.card, "oma-kunta-save").handlers.click[0]();
+  assert.strictEqual(findById(s4.card, "oma-kunta-save").focused, 1);
+  findById(s4.card, "oma-kunta-clear").handlers.click[0]();
+  assert.strictEqual(findById(s4.card, "oma-kunta-save").focused, 1);
 
   process.stdout.write("OK\n");
 })().catch((err) => {
@@ -361,7 +393,7 @@ class OmaKuntaAndTanaanTests(unittest.TestCase):
             allowed_keys = {
                 "slug", "name", "code", "region", "region_code", "region_anchor", "population",
                 "tax_2026", "tax_2027", "tax_change", "tax_change_num",
-                "euro_change_40k", "tax_link", "news", "guides", "rail",
+                "euro_change_40k", "tax_link", "news", "guides", "rail", "aliases",
             }
             for muni in data["municipalities"]:
                 self.assertEqual(set(muni), allowed_keys)
@@ -628,18 +660,18 @@ class OmaKuntaAndTanaanTests(unittest.TestCase):
         oma_html = (root / "oma-kunta/index.html").read_text(encoding="utf-8")
         self.assertIn('<link rel="canonical" href="https://uutistenlukija.fi/oma-kunta/">', oma_html)
         self.assertIn('/mvp-assets/oma-kunta.json?v=', oma_html)
-        self.assertIn('/mvp-assets/oma-kunta.js?v=', oma_html)
+        self.assertIn(site.asset_url('mvp-assets', 'oma-kunta.js'), oma_html)
         self.assertNotIn("noindex", oma_html)
 
         tanaan_html = (root / "tanaan/index.html").read_text(encoding="utf-8")
         self.assertIn('<link rel="canonical" href="https://uutistenlukija.fi/tanaan/">', tanaan_html)
         self.assertNotIn("noindex", tanaan_html)
 
-        # Homepage right rail has quiet Oma kunta & Tänään links without breaking RSS count
+        # Homepage municipality strip replaces the RSS card; follow links remain in the shell
         home_html = (root / "index.html").read_text(encoding="utf-8")
-        self.assertIn('id="rail-oma-kunta" href="/oma-kunta/"', home_html)
+        self.assertIn('id="front-municipality-link" href="/oma-kunta/"', home_html)
         self.assertIn('href="/tanaan/"', home_html)
-        self.assertEqual(home_html.count('href="/rss.xml">RSS-syöte</a>'), 2)
+        self.assertEqual(home_html.count('href="/rss.xml">RSS-syöte</a>'), 1)
 
         # Populated category page advertises its category RSS in <head> and body
         cat_html = (root / "categories/kulttuuri/index.html").read_text(encoding="utf-8")
@@ -668,7 +700,7 @@ class OmaKuntaAndTanaanTests(unittest.TestCase):
             feed_items = "".join(f"<item><link>{index_policy.ORIGIN + s}</link></item>" for s in stories[:100])
             (root / "rss.xml").write_text(f"<rss><channel>{feed_items}</channel></rss>", encoding="utf-8")
             # Write 4 /tuoreimmat/ pages covering all 105 stories
-            pages = [stories[offset:offset + site.PAGE_SIZE] for offset in range(0, len(stories), site.PAGE_SIZE)]
+            pages = site.archive_pages(stories)
             for num, chunk in enumerate(pages, 1):
                 path = site.paginated_listing_path(site.LATEST_PATH, num)
                 items = [(None, {"title": s}, s) for s in chunk]
@@ -690,7 +722,7 @@ class OmaKuntaAndTanaanTests(unittest.TestCase):
                 self.assertNotIn(phrase, text, f"{rel} contains banned phrase: {phrase}")
         css = (site.ROOT / "static/style.css").read_text(encoding="utf-8")
         # Every new light-mode container rule must stay plain white (#fff / var(--portal-bg,#fff))
-        new_section = css.split("/* Homepage right-rail reader shortcuts", 1)[1]
+        new_section = css.split("/* Oma kunta:", 1)[1]
         light_only = new_section.split(':root[data-theme="dark"]', 1)[0]
         for prop_val in re.findall(r"background(?:-color)?\s*:\s*([^;}\n]+)", light_only):
             val = prop_val.strip().lower()

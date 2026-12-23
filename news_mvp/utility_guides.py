@@ -446,12 +446,14 @@ def _christmas_hours():
         ('Vaasa', 'K-Citymarket Vaasa Keskusta', '7–16', '9–19', '9–23', 'https://www.k-ruoka.fi/kauppa/k-citymarket-vaasa-keskusta/aukioloajat', 'uudenvuodenaattona 7–23, uudenvuodenpäivänä 7–23, tarkistettu kaupan omalta sivulta 17.12.2026'),
     )
     shops = shops + LIDL_ROWS + SMARKET_ROWS + SALE_ALEPA_ROWS + KSUPERMARKET_ROWS + TOKMANNI_ROWS
+    shops = tuple(('Kemiönsaari' if row[0] == 'Kemiö' else row[0], *row[1:]) for row in shops)
     towns = sorted({row[0] for row in centres + shops})
     parts = ['<p>Jouluaatto on torstai 24.12., joulupäivä perjantai 25.12. ja tapaninpäivä lauantai 26.12.2026. '
              'Liikkeen aukiolo voi poiketa kauppakeskuksen ajoista. Tarkista aika nimen linkistä. '
              'Merkintä ”ei tietoa” tarkoittaa, ettei oppaassa ole kyseisen päivän aikaa. '
              'Prismojen joulun ajat on tarkistettu myymälöiden omilta S-kaupat-sivuilta 15.–16.12.2026, K-Citymarketien ajat kauppojen omilta K-Ruoka-sivuilta 2.–17.12.2026 ja kaikkien ' + str(len(LIDL_ROWS)) + ' Lidlin ajat myymälöiden omilta Lidl-sivuilta ' + LIDL_CHECKED + ' (useimmat Lidlit ovat jouluaattona auki klo 7–16 tai 7–17, joulupäivänä kiinni ja tapaninpäivänä auki); ' + str(len(SMARKET_ROWS)) + ' S-marketin ajat myymälöiden omilta S-kaupat-sivuilta ' + SMARKET_CHECKED + ' (mukana ne S-marketit, joiden osuuskauppa oli jo merkinnyt joulun poikkeusajat), ' + str(len(SALE_ALEPA_ROWS)) + ' Salen ja Alepan ajat samoin myymälöiden omilta S-kaupat-sivuilta ' + SALE_ALEPA_CHECKED + ' ja ' + str(len(KSUPERMARKET_ROWS)) + ' K-Supermarketin ajat kauppojen omilta K-Ruoka-sivuilta ' + KSUPERMARKET_CHECKED + ' (mukana ne, jotka olivat jo merkinneet jouluaaton ajat) sekä ' + str(len(TOKMANNI_ROWS)) + ' Tokmannin ajat myymälöiden omilta Tokmanni-sivuilta ' + TOKMANNI_CHECKED + ' (useimmat Tokmannit ovat jouluaattona auki klo 8–16, joulupäivänä kiinni ja tapaninpäivänä auki); pääkaupunkiseudun Prismat ovat HOK-Elannon kohdassa. Prismojen, S-markettien, Salejen ja Alepojen uudenvuodenaaton (to 31.12.) ja uudenvuodenpäivän (pe 1.1.2027) ajat on poimittu samoilta S-kaupat-sivuilta 17.12.2026 niille myymälöille, jotka olivat jo merkinneet ne; ne näkyvät kaupungin kohdalla taulukon alla.</p>',
              '<p><a href="#myymalat">Alko, HOK-Elanto ja Posti</a></p>', _town_lookup(towns)]
+    parts.append('<details class="guide-shop-hours"><summary>Kaikkien paikkakuntien kauppojen aukioloajat</summary>')
     for town in towns:
         parts.append(f'<section id="{_anchor(town)}"><h3>{html.escape(town)}</h3>')
         notes = []
@@ -478,6 +480,7 @@ def _christmas_hours():
         if notes:
             parts.append('<ul>' + ''.join(notes) + '</ul>')
         parts.append(direct_link + '</section>')
+    parts.append('</details>')
     parts.append('<h3 id="myymalat">Alko, HOK-Elanto ja Posti</h3><ul><li><strong>Alko:</strong> su 20.12. sunnuntaiaukiolon mukaan, ke 23.12. perjantain aukiolon mukaan (vähintään klo 18), <strong>jouluaattona to 24.12. kaikki myymälät klo 9–13</strong>, joulupäivänä pe 25.12. kaikki kiinni, tapaninpäivänä la 26.12. ja su 27.12. myymälän sunnuntaiaukiolon mukaan. Uudenvuodenaattona to 31.12. lauantaiaukiolon mukaan, vähintään klo 18, ja uudenvuodenpäivänä pe 1.1.2027 sunnuntaiaukiolon mukaan. (<a href="https://www.alko.fi/fi/palvelut/asiointi-myymalassa/aukioloajat" rel="nofollow noopener">Alko: aukioloajat juhlapyhinä 2026</a>)</li><li><strong>Ruokakaupat pääkaupunkiseudulla (HOK-Elanto):</strong> Prismat ovat auki 18.–23.12. klo 6–24, jouluaattona 6–18, joulupäivänä 10–21 ja tapaninpäivänä 6–24; Prismat Itäkeskus, Kaari, Kerava, Olari ja Tripla palvelevat ympäri vuorokauden. S-marketit ovat aattona auki vähintään 7–16 ja tapaninpäivänä lauantain ajoin; joulupäivänä useimmat ovat auki supistetusti, osa kiinni. Alepat ovat aattona auki vähintään 9–15 ja joulupäivänä kiinni (paitsi 24 h -myymälät). Sokos Helsinki on aattona auki 8–12, joulupäivänä kiinni ja tapaninpäivänä 12–18; Sokos Kaari aattona 8–12, joulupäivänä kiinni ja tapaninpäivänä 10–18; uudenvuodenaattona molemmat 9–18. Food Market Herkku on aattona auki 9–14, joulupäivänä kiinni, tapaninpäivänä 11–18 ja uudenvuodenaattona 8–18. Ruoan verkkokaupan (S-kaupat) kotiinkuljetuksia toimitetaan aattona klo 13 asti, joulupäivälle ei nouto- eikä toimitustilauksia. (<a href="https://hok-elanto.fi/artikkeli/joulun-ja-uuden-vuoden-aukioloajat-2026" rel="nofollow noopener">HOK-Elanto</a>)</li></ul><p><strong>Posti:</strong> valtaosa Posteista on kumppaniliikkeissä (kaupat, kioskit), ja ne palvelevat joulun ajan kumppanin omien aukioloaikojen mukaan; pakettiautomaatteja on yli 2 300. Postin omat myymälät (Helsingin Postitalo Elielinaukio 2 F, Runeberginkatu 58 ja Kauniaistentie 7) ovat aatonaattona ke 23.12. ja uudenvuodenaattona to 31.12. auki: Postitalo klo 8–18, Runeberginkatu ja Kauniainen klo 11–18. Jouluna 24.–27.12. sekä uudenvuodenpäivänä 1.1. ja loppiaisena 6.1. omat myymälät ovat kiinni. Kotimaan joulupakettien viimeiset jättöpäivät ovat <a href="/oppaat/joulupaketit-2026/">joulupakettioppaassa</a> (<a href="https://www.posti.fi/ajankohtaista-postilla/postin-aukioloajat-jouluna-ja-loppuvuoden-pyhina-2026" rel="noopener noreferrer">Posti 30.11.2026</a>). Tarkista apteekin pyhäpäivien aukioloajat apteekin omalta sivulta.</p>')
     return ''.join(parts)
 
@@ -1622,12 +1625,19 @@ def render_guide(g, page, public, snapshot=None, *, events=None):
             + (' · <a href="#joulurauha">Joulurauhan julistukset kaupungeittain 24.12.</a>'
                if any(t == peace for t, _ in g['sections']) else '')
             + '</p>') if hours else ''
-    editorial_sections = ''.join(
-        ('<section id="aukioloajat">' if hours and index == 0 else
-         '<section id="joulurauha">' if hours and title == peace else '<section>') +
-        f'<h2>{e(title)}</h2>{text}</section>'
-        for index, (title, text) in enumerate(g['sections'])
-        if index not in g.get('event_sections', ()))
+    editorial_parts = []
+    contents = []
+    for index, (title, text) in enumerate(g['sections']):
+        if index in g.get('event_sections', ()):
+            continue
+        anchor = ('aukioloajat' if hours and index == 0 else
+                  'joulurauha' if hours and title == peace else 'ohje-' + str(index + 1))
+        contents.append(f'<li><a href="#{anchor}">{e(title)}</a></li>')
+        editorial_parts.append(f'<section id="{anchor}"><h2>{e(title)}</h2>{text}</section>')
+    editorial_sections = ''.join(editorial_parts)
+    if hours:
+        jump += ('<nav class="guide-contents" aria-label="Oppaan sisältö"><h2>Sisältö</h2><ul>' +
+                 ''.join(contents) + '</ul></nav>')
     updated_year, updated_month, updated_day = g['updated'].split('-')
     updated_display = f'{int(updated_day)}.{int(updated_month)}.{updated_year}'
     kela_calendar = (
@@ -1639,7 +1649,7 @@ def render_guide(g, page, public, snapshot=None, *, events=None):
         'Lapsilisä, yleinen asumistuki, opintoraha, työeläke, eläkkeensaajan asumistuki, kansaneläke, elatustuki ja takuueläke 2027.</p>'
         if g['path'] == GUIDE_PATHS[19] else ''
     )
-    body = ('<article class="story single-article"><header><p>Arjen opas</p>'
+    body = ('<article class="story single-article guide-page"><header><p>Arjen opas</p>'
             f'<h1>{e(g["title"])}</h1><div class="guide-updated">Päivitetty '
             f'<time datetime="{e(g["updated"])}">{e(updated_display)}</time></div>'
             f'{jump}' + (f'<p class="guide-expired">{e(g["past_notice"])}</p>' if g.get('past_notice') else '') +
@@ -1656,6 +1666,8 @@ def render_guide(g, page, public, snapshot=None, *, events=None):
             '<a href="/kalenteri/suomen-pyhapaivat.ics">.ics-tiedosto</a>. '
             'Arkipyhät, liputuspäivät ja veronpalautukset 2026–2027 päivittyvät automaattisesti.</p>'
             '</nav></div></div></div></article>')
+    from .guide_ui import readable_tables
+    body = readable_tables(body)
     structured = {'@context': 'https://schema.org', '@type': 'WebPage', 'name': g['title'],
                   'url': ORIGIN + g['path'], 'description': g['description'], 'inLanguage': 'fi',
                   'dateModified': g['updated'],
@@ -1669,7 +1681,7 @@ def render_guide(g, page, public, snapshot=None, *, events=None):
     faq = _faq_schema(g)
     if faq:
         schemas.append(faq)
-    meta = f'<meta name="description" content="{e(g["description"])}">' + ''.join(
+    meta = f'<meta name="description" content="{e(g["description"][:157] + "…" if len(g["description"]) > 160 else g["description"])}">' + ''.join(
         '<script type="application/ld+json">' +
         json.dumps(schema, ensure_ascii=False).replace('<', '\\u003c') + '</script>'
         for schema in schemas)

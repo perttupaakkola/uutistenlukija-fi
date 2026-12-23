@@ -95,7 +95,7 @@ class MissingPage(unittest.TestCase):
         self.assertIn("Sivua ei löytynyt", self.text)
         self.assertIn("Vanha linkki voi viitata sisältöön, jota ei enää julkaista.", self.text)
         self.assertIn("Siirry uusimpiin uutisiin", self.text)
-        self.assertIn("Hae Googlesta", self.text)
+        self.assertIn("Hae sivustolta", self.text)
         self.assertNotIn("Emme palauttaneet", self.text)
         self.assertNotRegex(self.text, r"(ohjaamme|uudelleenohjaus|korvaava|siirretty)")
 
@@ -116,7 +116,7 @@ class MissingPage(unittest.TestCase):
         document = parse(site.missing_page(path))
         self.assertEqual(elements(document, "a", scope="main", href=path), [{"href": path}])
         for attrs in elements(document, "a", scope="main"):
-            self.assertIn(attrs["href"], ("/", path))
+            self.assertIn(attrs["href"], ("/", path, "/tuoreimmat/", "/oppaat/", "/oppaat/verokortti-2027/", "/oppaat/sahkokatko/", "/oma-kunta/", "/tanaan/", *("/categories/" + slug + "/" for slug, _ in site.CATEGORY_PAGES)))
         body = text_of(document.main_visible)
         self.assertIn("Arkiston sivu 2", body)
         self.assertNotIn("uusimmat uutiset ja haku", body)
@@ -155,7 +155,7 @@ class MissingPage(unittest.TestCase):
         self.assertTrue(consent_elements(self.doc))
         self.assertEqual(elements(self.doc, "link", rel="stylesheet"),
                          elements(public, "link", rel="stylesheet"))
-        for asset in ("/mvp-assets/style.css", "/mvp-assets/consent.js", "/mvp-assets/analytics.js"):
+        for asset in (site.asset_url("mvp-assets", name) for name in ("style.css", "consent.js", "analytics.js")):
             self.assertIn(asset, self.html)
         template = (site.ROOT / "static/consent.html").read_text()
         for name in ('analytics.js', 'consent.js'):
@@ -163,11 +163,11 @@ class MissingPage(unittest.TestCase):
         self.assertIn(template, self.html)
         self.assertIn('<a href="/tietosuoja/">Tietosuoja</a>', self.html)
 
-    def test_search_form_is_labelled_google_search_scoped_to_the_site(self):
+    def test_error_search_is_first_party_and_header_retains_its_fallback(self):
         form = elements(self.doc, "form", role="search")
         self.assertEqual(len(form), 2)
         for attrs in form:
-            self.assertEqual(attrs["action"], GOOGLE)
+            self.assertEqual(attrs["action"], "/haku/" if attrs["id"] == "missing-search-form" else GOOGLE)
             self.assertEqual(attrs["method"].lower(), "get")
             self.assertEqual(attrs["role"], "search")
         query = elements(self.doc, "input", name="q")
@@ -179,11 +179,9 @@ class MissingPage(unittest.TestCase):
         labels = [attrs for attrs in elements(self.doc, "label")
                   if attrs.get("for") in {"header-search-input", "missing-search-input"}]
         self.assertEqual(len(labels), 2)
-        self.assertIn("Hae uutisia Googlesta", self.text)
-        self.assertIn("Googlen omalla sivulla", self.text)
+        self.assertIn("Hae sivustolta", self.text)
         self.assertEqual(elements(self.doc, "input", type="hidden"),
-                         [{"type": "hidden", "name": "sitesearch", "value": "uutistenlukija.fi"},
-                          {"type": "hidden", "name": "sitesearch", "value": "uutistenlukija.fi"}])
+                         [{"type": "hidden", "name": "sitesearch", "value": "uutistenlukija.fi"}])
         self.assertEqual(site.SEARCH_SITE, "uutistenlukija.fi")
         self.assertNotIn("q=", self.html)
 

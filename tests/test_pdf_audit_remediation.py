@@ -99,10 +99,15 @@ class PdfAuditRemediation(unittest.TestCase):
                      output / base / "sivu/2/index.html",
                      output / base / "sivu/3/index.html"]
             self.assertTrue(all(path.is_file() for path in pages))
-            expected = [30, 30, 5]
+            expected = [5, 30, 30]
             self.assertEqual([path.read_text().count('<article class="portal-feed-item')
                               for path in pages], expected)
-            self.assertIn(f'href="/{base}/sivu/2/"', pages[0].read_text())
+            # Batches are numbered from the oldest end: newest page -> 3 -> 2, so
+            # every page is reachable by following the "older" link.
+            older = '<a class="page-next" rel="next" href="/{}/sivu/{}/"'
+            self.assertIn(older.format(base, 3), pages[0].read_text())
+            self.assertIn(older.format(base, 2), pages[2].read_text())
+            self.assertNotIn('class="page-next"', pages[1].read_text())
             self.assertIn(f'href="/{base}/"', pages[1].read_text())
             self.assertIn(f'https://uutistenlukija.fi/{base}/sivu/3/', pages[2].read_text())
         self.render(jobs[:1], output=output)
@@ -153,7 +158,7 @@ class PdfAuditRemediation(unittest.TestCase):
         self.assertNotIn("Jakelu ja tekstin käyttöehdot", sources)
         self.assertNotIn("eivät erillistä vahvistavaa lähdettä", reuse)
 
-    def test_related_render_rejects_same_municipality_without_shared_topic(self):
+    def test_reading_list_prefers_same_municipality_even_without_shared_topic(self):
         shared = {"publisher": "Oulun kaupunki", "category": "Kotimaa"}
         anchor = self.clone(
             1,
@@ -195,12 +200,13 @@ class PdfAuditRemediation(unittest.TestCase):
             "</section>", 1
         )[0]
         self.assertIn("/" + site.article_path(related), anchor_related)
-        self.assertNotIn("/" + site.article_path(unrelated), anchor_related)
+        self.assertIn("/" + site.article_path(unrelated), anchor_related)
 
         unrelated_html = (output / site.article_path(unrelated) / "index.html").read_text()
-        self.assertNotIn('<section class="related">', unrelated_html)
+        self.assertIn('Lue seuraavaksi', unrelated_html)
+        self.assertNotIn('href="/' + site.article_path(anchor) + '"', unrelated_html)
 
-    def test_related_render_requires_topic_before_category_publisher_and_host_boosts(self):
+    def test_reading_list_prefers_topic_then_fills_the_two_link_minimum(self):
         shared = {"publisher": "Example municipality", "category": "Kotimaa"}
         anchor = self.clone(
             11,
@@ -242,10 +248,13 @@ class PdfAuditRemediation(unittest.TestCase):
             "</section>", 1
         )[0]
         self.assertIn("/" + site.article_path(related), anchor_related)
-        self.assertNotIn("/" + site.article_path(unrelated), anchor_related)
+        self.assertIn("/" + site.article_path(unrelated), anchor_related)
+        self.assertLess(anchor_related.index("/" + site.article_path(related)),
+                        anchor_related.index("/" + site.article_path(unrelated)))
 
         unrelated_html = (output / site.article_path(unrelated) / "index.html").read_text()
-        self.assertNotIn('<section class="related">', unrelated_html)
+        self.assertIn('Lue seuraavaksi', unrelated_html)
+        self.assertNotIn('href="/' + site.article_path(anchor) + '"', unrelated_html)
 
     def test_about_and_actions_do_not_publish_an_unverified_contact(self):
         output = self.render([self.template])

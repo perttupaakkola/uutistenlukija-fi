@@ -91,16 +91,16 @@ class MobileDelivery(unittest.TestCase):
         self.assertIn("86px", thumb["sizes"])
         self.assertEqual(thumb["loading"], photo["loading"])
         self.assertEqual(thumb["loading"], "lazy")
-        self.assertNotIn("srcset", photo)
-        self.assertNotIn("sizes", photo)
+        self.assertIn("srcset", photo)
+        self.assertIn("sizes", photo)
         # Reserve the original footer height even before it scrolls into view.
-        self.assertEqual(scan(self.home).imgs[1]["loading"], "eager")
+        self.assertEqual(scan(self.home).imgs[-1]["loading"], "lazy")
         for job, attrs in zip(self.jobs, self.images):
             packet, draft = (json.loads(job[field]) for field in ("packet", "draft"))
             image = draft["image"]
             article = (self.root / site.article_path(job) / "index.html").read_text()
             check_article(article, packet, draft)
-            self.assertNotIn("srcset=", article)
+            self.assertIn("srcset=", article)
             self.assertEqual(attrs["alt"], image["alt"])
             self.assertEqual((attrs["width"], attrs["height"]), ("1536", "1024"))
             self.assertEqual(editorial_images(scan(article))[0]["src"], attrs["src"])
@@ -128,7 +128,7 @@ class MobileDelivery(unittest.TestCase):
                     output.verify()
             self.assertEqual(widths, [640, 800, 1280, 1536] if attrs is lead else [160, 320])
         self.assertIn('property="og:image" content="https://uutistenlukija.fi' + lead["src"] + '"', self.home)
-        self.assertEqual(len(list((self.root / responsive.DIRECTORY).glob("*.jpg"))), 5)
+        self.assertEqual(len(list((self.root / responsive.DIRECTORY).glob("*.jpg"))), 10)
 
     def test_release_checker_without_pillow_and_rehashed_mutations(self):
         with patch.dict(sys.modules, {"PIL": None}):
@@ -219,7 +219,8 @@ class MobileDelivery(unittest.TestCase):
             links = re.findall(r'<link rel="stylesheet" href="([^"]+)">', markup)
             self.assertEqual(len(links), 3)
             for url in links:
-                path, version = url[1:].split("?v=")
+                path = url[1:]
+                version = path.split("/versioned/")[1].split("/")[0]
                 self.assertEqual(self.files[path][:12], version)
         with tempfile.TemporaryDirectory() as work:
             root = Path(work)

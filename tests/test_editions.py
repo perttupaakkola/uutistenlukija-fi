@@ -130,9 +130,9 @@ class Editions(unittest.TestCase):
             def article(index):
                 return (root / links[index].strip("/") / "index.html").read_text()
             climate = article(0)
-            self.assertNotIn("Lue myös", climate)
-            self.assertTrue(all(link not in climate for link in links[1:]))
-            self.assertIn('href="/tuoreimmat/">Tuoreimmat</a>', climate)
+            self.assertIn("Lue seuraavaksi", climate)
+            self.assertGreaterEqual(climate.count('class="related-story'), 2)
+            self.assertIn('href="/tuoreimmat/">Kaikki tuoreimmat uutiset</a>', climate)
             self.assertNotIn("ilmoittama julkaisupäivä", climate)
             inflation = article(2)
             self.assertIn(links[-1], inflation)

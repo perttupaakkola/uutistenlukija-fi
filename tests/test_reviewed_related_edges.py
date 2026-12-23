@@ -35,7 +35,8 @@ class ReviewedRelatedEdges(unittest.TestCase):
         calls=[n for n in ast.walk(render) if isinstance(n,ast.Assign) and any(isinstance(t,ast.Name) and t.id=='picks' for t in n.targets)]
         self.assertEqual(len(calls),1)
         self.assertEqual(ast.unparse(calls[0]),"picks = reviewed_related_picks(job, related_for[job['id']])")
-        # No changes to the selector; only the already-ranked top-three is filtered.
+        # Publication-anchored ranking excludes reviewed edges too; the final
+        # defensive filter still applies to the selected, bounded list.
         limits=[n for n in ast.walk(render) if isinstance(n,ast.Subscript) and isinstance(n.value,ast.Name) and n.value.id=='scored']
         self.assertTrue(any(isinstance(n.slice,ast.Slice) and isinstance(n.slice.upper,ast.Constant) and n.slice.upper.value==3 for n in limits))
 

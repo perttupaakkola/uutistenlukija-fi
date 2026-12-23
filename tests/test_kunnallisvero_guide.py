@@ -51,8 +51,8 @@ class KunnallisveroGuide(unittest.TestCase):
     def test_finnish_rates_and_change_order(self):
         for name, old, new, change in (('Kouvola', '8,9', '9,1', '+0,2'),
                                        ('Koski Tl', '7,4', '8,6', '+1,2')):
-            self.assertIn(f'<th scope="row">{name}</th><td>{old}</td>'
-                          f'<td>{new}</td><td>{change}</td>', self.rendered)
+            self.assertIn(f'<th scope="row">{name}</th><td>{new}</td>'
+                          f'<td>{change}</td><td>{old}</td>', self.rendered)
         sections = dict(self.guide['sections'])
         by_name = {r['kunta']: r for r in self.rows}
         for heading, count, reverse in (('Kunnat, jotka nostavat veroa 2027', 29, True),

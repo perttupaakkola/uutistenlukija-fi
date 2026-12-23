@@ -140,6 +140,13 @@ def _depicts_people(scene):
         r'(?=\s*(?:[,.;]|eik(?:ä|a)\b|ja\b|tai\b|$)))*',
         '', without_exclusion, flags=re.I)
     return bool(_GENERATED_PERSON_SCENE.search(without_exclusion))
+
+
+_CHART_SCENE = re.compile(
+    r'\b(?:charts?|graphs?|bars?|curves?|histograms?|infographics?|diagram\w*|'
+    r'graaf\w*|kaavio\w*|kuvaaj\w*|pylv[aä]\w*|k[aä]yr\w*|tilastokuvio\w*)\b', re.I)
+
+
 MAX_DECISION_TEXT = 500
 MAX_DECISION_ITEMS = 8
 MAX_SEARCH_QUERIES = 5
@@ -422,6 +429,10 @@ def classify_draft(draft, model=None, packet=None, *, feedback=None):
 
     def final(value):
         value = validate_image_decision(value, draft, require_concepts=True)
+        concepts = [{**c, 'safe_to_generate': c['safe_to_generate'] and not
+                     bool(_CHART_SCENE.search(' '.join([c['subject'], c['depictable_scene']] + c['must_show'])))}
+                    for c in value['concepts']]
+        value = validate_image_decision({**value, 'concepts': concepts}, draft, require_concepts=True)
         if packet.get('kind') != 'earnings':
             return value
         people = 'people, faces, hands or other body parts'
@@ -465,6 +476,8 @@ def concept_decision(decision, concept):
 
 def _prompt_for(subject, category='', depictable_scene='', must_show=(), must_avoid=()):
     """An exact safe-scene prompt for the highest-ranked article concept."""
+    if _CHART_SCENE.search(' '.join([subject, depictable_scene] + list(must_show))):
+        raise GenerationError('Generated imagery may not depict charts, graphs, bars or curves')
     category_hint = {
         'Kotimaa': 'Finnish civic and everyday setting',
         'Talous': 'neutral business and economics setting',
@@ -487,7 +500,7 @@ def _prompt_for(subject, category='', depictable_scene='', must_show=(), must_av
         f"Depictable scene: {scene[:300]}. Must show: {show}. Must avoid: {avoid}. "
         "Wide 3:2 composition with clear space and editorial restraint. "
         "Strictly no text, no lettering, no signage, no logos, no watermarks, "
-        "no charts, no captions, no borders. No recognisable faces or identifiable real people. "
+        "no charts, no graphs, no bars, no curves, no captions, no borders. No recognisable faces or identifiable real people. "
         "Do not depict violence, victims, any real named individual, or invent the appearance "
         "of an identifiable real building or event. "
         # Invented period- or context-specific props assert facts the article never stated.
@@ -765,7 +778,7 @@ def _exact_address_supported(concept, source_context):
                           + re.escape(address.group(2)) + r'\b', identity, re.I))
 
 
-def review_pixels(raw, draft, generated=False, *, source_context=None, concept=None):
+def review_pixels(raw, draft, generated=False, *, source_context=None, concept=None, chart_data=None):
     """Review actual pixels against article text; provider/prompt claims are not proof.
 
     This uses the already configured vision route and never exposes credential or
@@ -817,7 +830,8 @@ def review_pixels(raw, draft, generated=False, *, source_context=None, concept=N
         'not whether the photo recreates the artwork; arbitrary decorative textures still fail. '
         + ('This is an AI-generated image with an explicit article disclosure. Realistic or photographic '
            'rendering is allowed. Require exact scene fit, no unauthorized person likenesses, '
-           'no violence/victims, no readable invented text/logos or fabricated factual details '
+           'no violence/victims, no charts, graphs, bars or curves, '
+           'no readable invented text/logos or fabricated factual details '
            'about a real event or building. '
            'Generated pictures are forbidden to contain any text, so judge each must_show '
            'element by its shape and form: blank or blurred paper, documents, screens, '
@@ -859,6 +873,15 @@ def review_pixels(raw, draft, generated=False, *, source_context=None, concept=N
               'A filename cannot override a visible mismatch or prove a news event occurred. '
               'Reject unrelated pixels despite matching metadata. Keep description and alt_fi '
               'strictly pixel-grounded; do not invent visible signs or copy source identity into them.')
+    if chart_data is not None:
+        if generated or concept is not None:
+            raise ValueError('Data charts require their separate licensed pixel review')
+        instruction += ('\nThis is our deterministic CC BY 4.0 statistical chart. Read every label, '
+            'period, group, unit and number in the actual pixels and compare with EXPECTED DATA. '
+            'Return chart_numbers_match=true only if every plotted number, label and period '
+            'matches and the complete chart is legible; otherwise approve=false. Derived values '
+            'must say laskettu. A zero baseline is required for bars. EXPECTED DATA: '
+            + json.dumps(chart_data, ensure_ascii=False, sort_keys=True))
     body = json.dumps({'model': 'gpt-4o-mini', 'temperature': 0, 'max_tokens': 400,
         'response_format': {'type': 'json_object'}, 'messages': [{'role': 'user', 'content': [
             {'type': 'text', 'text': instruction},
@@ -997,6 +1020,9 @@ def review_pixels(raw, draft, generated=False, *, source_context=None, concept=N
             result['text_audit'] = text_audit
         if face_audit is not None:
             result['face_audit'] = face_audit
+    if chart_data is not None:
+        result['approved'] = result['approved'] and value.get('chart_numbers_match') is True
+        result['chart_data_sha256'] = _digest(chart_data)
     if source_context is not None:
         from .editorial import digest
         result.update(source_context=source_context, source_context_sha256=digest(source_context))
@@ -1038,6 +1064,9 @@ def validate_pixel_review(image, draft=None):
 def reviewed_image(image, draft, state_dir):
     """Bind an intake image to the final article using an independent pixel check."""
     from pathlib import Path
+    if image.get('kind') == 'statfi-data-chart-v1':
+        from .statfi_charts import validate
+        validate(image, draft)
     raw = ((Path(state_dir) / image['local_path']).read_bytes() if image.get('local_path')
            else _get_external_bytes(image['url']))
     actual = hashlib.sha256(raw).hexdigest()

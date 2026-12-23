@@ -991,6 +991,11 @@ def public_bundle(store,job,state,*,site_refresh=False,correction_version=None,p
     index_policy.check_article_files(site, article_urls, aliases)
     archives.consolidate(site, archive_redirects, distinct)
     archives.verify_access(site, distinct, article_urls)
+    # Stable archive exits move in one redirect file. Pages does not support
+    # host-level redirects here; the www rule is an operator zone setting.
+    for base_path, last in json.loads((site/'mvp-assets/archive-pages.json').read_text()).items():
+        if last != base_path:
+            lines.append(base_path + 'viimeinen/ ' + last + ' 302')
     if lines:
         atomic_write(site/'_redirects','\n'.join(lines)+'\n')
     else:
@@ -1244,6 +1249,9 @@ _deadline = None
 
 def set_deadline(monotonic_deadline):
     global _deadline
+    if monotonic_deadline != _deadline:
+        from . import responsive
+        responsive.tick_budget(monotonic_deadline)
     _deadline = monotonic_deadline
 
 
@@ -1834,8 +1842,8 @@ def site_refresh(config, config_path):
                 facts = current_facts.verify_live(live, _read_live)
                 html = _read_live(url).decode()
                 projected = current_facts.article_packet(json.loads(job['packet']), html, facts)
-                check_article(html, projected,
-                              json.loads(job['draft']), canonical=url)
+                check_article(html, json.loads(job['packet']), json.loads(job['draft']), canonical=url,
+                              status_projection=projected.get('article_status') if projected != json.loads(job['packet']) else None)
             home = _read_live('https://uutistenlukija.fi/')
             style = _read_live('https://uutistenlukija.fi/mvp-assets/style.css')
             if hashlib.sha256(style).hexdigest() != row['style_sha256']:
@@ -1877,10 +1885,10 @@ def check_deployment_amendment(live, binding):
         raise ValueError('Deployment amendment binding mismatch')
 
 
-def _require_text_only_config(config_path, state):
+def _require_text_only_config(config_path, state, packet=None):
     from .controller import load_config
     config = load_config(config_path)
-    if (not config['enabled'] or not text_only.enabled(config) or config['backend'] != 'hermes'
+    if (not config['enabled'] or not text_only.enabled(config, packet) or config['backend'] != 'hermes'
             or config['state_dir'] != Path(state).resolve()):
         raise ValueError('Text-only publication is disabled for this state')
 
@@ -1898,7 +1906,7 @@ def publish(store,job,state,config_path):
         existing = text_only.check_state(store, job, packet, draft)
         # Disabling new text-only work must not strand an already dispatched release.
         if existing is None or existing['status'] in ('preparing', 'prepared') or not existing['remote_commit']:
-            _require_text_only_config(config_path, state)
+            _require_text_only_config(config_path, state, packet)
         text_only.original_packet(packet, state)
     else:
         if not display_image(draft.get('image')):
@@ -1945,7 +1953,7 @@ def publish(store,job,state,config_path):
         return {'status':'publication_blocked','job_id':job['id'],'reason':'Unknown remote commit outcome'}
     def guard_text_dispatch():
         if text_only.REVIEW_SHA in binding:
-            _require_text_only_config(config_path, state)
+            _require_text_only_config(config_path, state, packet)
             text_only.check_state(store, job, packet, draft, remote_commit=row['remote_commit'])
             text_only.original_packet(packet, state)
 
@@ -2085,6 +2093,9 @@ def publish(store,job,state,config_path):
         if (('stock_image' in live) != ('stock_image' in binding) or
                 live.get('stock_image') != binding.get('stock_image')):
             raise ValueError('Deployment stock binding mismatch')
+        if (('data_chart' in live) != ('data_chart' in binding) or
+                live.get('data_chart') != binding.get('data_chart')):
+            raise ValueError('Deployment data-chart binding mismatch')
         if live.get('text_only') != binding.get('text_only'):
             raise ValueError('Deployment text policy/provenance mismatch')
         # Legacy image deployment records predate text_provenance, so only new
@@ -2209,7 +2220,7 @@ def requeue_failed(config, job_id=None):
                 packet,draft=json.loads(job['packet']),json.loads(job['draft'])
                 binding=media(packet,draft)
                 if 'publication_variant' in draft:
-                    if not text_only.enabled(config):
+                    if not text_only.enabled(config, packet):
                         raise ValueError('Text-only publication disabled')
                     text_only.reviewed_binding(binding, packet, draft, json.loads(job['review']))
                     text_only.check_state(store, job, packet, draft)

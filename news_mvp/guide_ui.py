@@ -1,0 +1,59 @@
+"""Shared, progressively usable table markup for guides only."""
+from html.parser import HTMLParser
+
+
+class _Tables(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=False)
+        self.parts = []
+        self.stack = []
+        self.wrapped = []
+
+    def handle_starttag(self, tag, attrs):
+        classes = dict(attrs).get('class', '')
+        if tag == 'table':
+            wrapped = not any('guide-summary-table' in cls or 'oma-kunta-table' in cls for _, cls in self.stack)
+            self.wrapped.append(wrapped)
+            if wrapped:
+                self.parts.append('<div class="guide-summary-table" tabindex="0" role="region" aria-label="Vieritettävä taulukko">')
+        markup = self.get_starttag_text()
+        if 'guide-summary-table' in classes:
+            existing = dict(attrs)
+            extra = ''.join(' ' + key + '="' + value + '"' for key, value in
+                            [('tabindex', '0'), ('role', 'region'), ('aria-label', 'Vieritettävä taulukko')]
+                            if key not in existing)
+            markup = markup[:-1] + extra + '>'
+        self.parts.append(markup)
+        if tag not in {'br', 'img', 'input', 'meta', 'link', 'hr', 'source', 'wbr'}:
+            self.stack.append((tag, classes))
+
+    def handle_startendtag(self, tag, attrs):
+        self.parts.append(self.get_starttag_text())
+
+    def handle_endtag(self, tag):
+        self.parts.append('</' + tag + '>')
+        if tag == 'table' and self.wrapped and self.wrapped.pop():
+            self.parts.append('</div>')
+        for i in range(len(self.stack) - 1, -1, -1):
+            if self.stack[i][0] == tag:
+                del self.stack[i:]
+                break
+
+    def handle_data(self, data):
+        if any(tag in {'h1', 'h2', 'h3', 'th', 'td'} for tag, _ in self.stack):
+            from .site import headline_html
+            self.parts.append(headline_html(data))
+        else:
+            self.parts.append(data)
+
+    def handle_entityref(self, name):
+        self.parts.append('&' + name + ';')
+
+    def handle_charref(self, name):
+        self.parts.append('&#' + name + ';')
+
+
+def readable_tables(body):
+    parser = _Tables()
+    parser.feed(body)
+    return ''.join(parser.parts)

@@ -92,6 +92,10 @@ class ServiceDiscovery(unittest.TestCase):
             "Helsingin joulumarkkinat avattiin",
         )] + [article("Inflaatio laski syyskuussa", withdrawn=True),
               article("Kunnallisvero nousi viime vuonna", created="2026-01-01T10:00:00+02:00")]
+        # Reading links now require strictly earlier publication, rather than
+        # relying on an artificial collection of simultaneous timestamps.
+        for i, job in enumerate(cls.jobs[:9]):
+            job['created_at'] = f'2026-12-13T{18-i:02d}:00:00+02:00'
         render(cls.root, cls.jobs)
 
     def test_one_registry_across_rail_hub_metadata_and_search(self):
@@ -118,7 +122,13 @@ class ServiceDiscovery(unittest.TestCase):
             self.assertEqual(set(row), {"path", "current", "title", "summary", "places"})
             self.assertLessEqual(len(row["summary"]), 320)
             self.assertNotIn("<li>", row["summary"])
-        for row in index[len(paths):]:
+        search_services = index[len(paths):len(paths) + 310]
+        self.assertEqual(len(search_services), 310)
+        self.assertEqual([row["path"] for row in search_services[:2]], ["/oma-kunta/", "/tanaan/"])
+        self.assertEqual(sum(row["path"].startswith("/oma-kunta/#") for row in search_services), 308)
+        for row in search_services:
+            self.assertEqual(set(row), {"path", "current", "title", "summary", "places"})
+        for row in index[len(paths) + 310:]:
             self.assertEqual(set(row), {"path", "published", "title", "summary"})
         self.assertNotIn("/" + site.article_path(self.jobs[9]), [row["path"] for row in index])
         self.assertNotIn("/oppaat/", (self.root / "rss.xml").read_text())
@@ -133,13 +143,13 @@ class ServiceDiscovery(unittest.TestCase):
     def test_no_filler_and_service_links_in_both_directions(self):
         routes = ["/" + site.article_path(job) for job in self.jobs]
         espoo = contents(self.root, routes[0])
-        self.assertNotIn("Lue myös", espoo)
+        self.assertIn("Lue seuraavaksi", espoo)
         self.assertNotIn("article-context__block--guides", espoo)
         self.assertIn('href="/tuoreimmat/"', espoo)
-        for unrelated in routes[1:4]:
-            self.assertNotIn(unrelated, espoo)
+        self.assertIn(routes[2], espoo)  # Same municipality has first priority.
+        self.assertIn(routes[3], espoo)
         inflation = contents(self.root, routes[4])
-        self.assertIn("Lue myös", inflation)
+        self.assertIn("Lue seuraavaksi", inflation)
         self.assertIn(routes[5], inflation)
         self.assertNotIn(routes[9], inflation)
         for index, service in ((6, TAX), (7, TRAIN), (8, MARKETS)):
@@ -169,8 +179,9 @@ class ServiceDiscovery(unittest.TestCase):
                 elif NEW_YEAR in includes:
                     self.assertEqual(paths[0], NEW_YEAR)
                 rows = json.loads((root / "assets/search-index.json").read_text())
-                self.assertEqual([r["path"] for r in rows if r["current"]][:8], paths)
-                self.assertCountEqual([row["path"] for row in rows], ALL_GUIDES)
+                self.assertEqual([r["path"] for r in rows if r["path"] in ALL_GUIDES and r["current"]][:8], paths)
+                self.assertCountEqual([row["path"] for row in rows if row["path"] in ALL_GUIDES], ALL_GUIDES)
+                self.assertEqual(len(rows), len(ALL_GUIDES) + 310)
                 self.assertNotIn(TRAIN, contents(root, "/oppaat/"))
                 self.assertNotIn(TRAIN, contents(root, "/haku/"))
                 self.assertNotIn(LUCIA, contents(root, NEW_YEAR).split("Jatka lukemista</h2>")[-1])

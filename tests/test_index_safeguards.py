@@ -124,9 +124,13 @@ class IndexSafeguards(unittest.TestCase):
             self.assertEqual(page.exists(), n == 28)
             self.assertTrue((self.root / f"tuoreimmat/sivu/{n}/index.html").is_file())
         retained = (self.root / "sivu/28/index.html").read_text()
-        for n in (27, 29):
+        # Closed batches offer only already-existing older neighbors, plus
+        # the stable newest root; later publications cannot alter this pager.
+        for n in (26, 27):
             self.assertIn(f'href="/tuoreimmat/sivu/{n}/"', retained)
             self.assertNotIn(f'href="/sivu/{n}/"', retained)
+        self.assertIn('href="/"', retained)
+        self.assertNotIn('href="/tuoreimmat/sivu/29/"', retained)
         self.assertIn('href="/sivu/28/"', (self.root / "tuoreimmat/sivu/28/index.html").read_text())
 
     def test_reject_incomplete_ambiguous_linked_or_shadowed_archive(self):

@@ -64,13 +64,13 @@ class HomepageImages(unittest.TestCase):
         home=(output/'index.html').read_text()
         entries=[(cls,body) for cls,body in ARTICLE_RE.findall(home)]
         links=[LINK_RE.search(body).group(1) for _,body in entries]
-        self.assertEqual(links,['/'+site.article_path(j) for j in jobs])
-        self.assertEqual(len(set(links)),6)
+        self.assertEqual(links,['/'+site.article_path(j) for j in jobs[:5]])
+        self.assertEqual(len(set(links)),5)
         self.assertEqual([sum('lead-story' in cls for cls,_ in entries),
                           sum(cls.startswith('portal-teaser') for cls,_ in entries),
                           sum(cls.startswith('portal-row-card') for cls,_ in entries)],
                          [1, min(len(jobs) - 1, site.HOMEPAGE_CENTER_ROWS),
-                          max(0, len(jobs) - 1 - site.HOMEPAGE_CENTER_ROWS)])
+                          0])
         lead=images(entries[0][1])[0]
         self.assertEqual((lead['src'],lead['width'],lead['height'],lead['decoding']),
                          (f'/mvp-assets/{sha}.jpg','1536','1024','async'))
@@ -85,15 +85,15 @@ class HomepageImages(unittest.TestCase):
             self.assertTrue(cls.startswith('portal-teaser') or cls.startswith('portal-row-card'),cls)
             self.assertNotIn('--no-image',cls)
         parsed=scan(home)
-        self.assertEqual(len(editorial_images(parsed)),6)
+        self.assertEqual(len(editorial_images(parsed)),5)
         self.assertEqual(parsed.captions,[])
         self.assertNotIn('<figcaption',home)
         self.assertNotIn('<article class="card"',home)
         self.assertNotIn('<section class="grid"',home)
-        self.assertEqual(home.count('<article class="'),6)
+        self.assertEqual(home.count('<article class="'),5)
         self.assertEqual(sum('AI-generoitu kuva' in text for text in parsed.text),0)
         self.assertEqual(sum('tekoälyllä luotu' in text for text in parsed.text),0)
-        self.assertIn('Seuraa uutisia',home)
+        self.assertIn('id="front-municipality"',home)
         self.assertIn('href="/rss.xml"',home)
         self.assertIn('portal-right-rail',home)
         asset=output/f'mvp-assets/{sha}.jpg'
@@ -109,7 +109,8 @@ class HomepageImages(unittest.TestCase):
             # Layout clones have the same headline and are not independent related
             # stories, so the relevance gate keeps only the article hero.
             self.assertEqual(len(editorial_images(article)),1)
-            self.assertNotIn('<section class="related">',html)
+            self.assertNotIn('<li class="related-story',html)
+            self.assertIn('data-latest-url="/mvp-assets/latest-stories.json"',html)
             self.assertEqual(article.captions,['AI-kuvitus'])
             self.assertIn(f'<a href="{stored["license_url"]}">AI-kuvitus</a>',html)
             self.assertNotIn(stored['caption'],html)
@@ -132,20 +133,18 @@ class HomepageImages(unittest.TestCase):
         self.assertEqual(site.render_site(FakeStore(jobs),output,case.state,public=False),6)
         home=(output/'index.html').read_text()
         entries=[(cls,body) for cls,body in ARTICLE_RE.findall(home)]
-        self.assertEqual(len(entries),6)
+        self.assertEqual(len(entries),5)
         self.assertIn('portal-front-grid--image-free-lead',home)
         self.assertNotIn('Kuvassa', home)
         self.assertNotIn('front-shortcuts', home)
-        self.assertEqual(home.count('<img'),3)  # two themed logos plus one reviewed teaser image
+        self.assertEqual(home.count('<img'),2)  # one adaptive logo plus one reviewed teaser image
         self.assertEqual(home.count('portal-teaser__thumb'),1)
         self.assertNotIn('portal-row-card__thumb',home)
         self.assertNotIn('portal-teaser--no-image',entries[1][0])
         links = [LINK_RE.search(body).group(1) for _, body in entries]
-        self.assertEqual(links, ['/' + site.article_path(job) for job in jobs])
-        self.assertEqual(len(set(links)), 6)
+        self.assertEqual(links, ['/' + site.article_path(job) for job in jobs[:5]])
+        self.assertEqual(len(set(links)), 5)
         self.assertIn('portal-teaser--no-image',entries[2][0])
-        self.assertIn('portal-row-card--no-image',entries[5][0])
-        self.assertNotIn('portal-teaser--no-image',entries[5][0])
         self.assertIn('portal-right-rail',home)
 
     def test_excluded_asset_is_absent_from_article_home_and_metadata(self):
@@ -197,9 +196,9 @@ class HomepageImages(unittest.TestCase):
         self.assertNotIn('<b>',home)
         self.assertNotIn('<i>',home)
         self.assertNotIn('<script>alert(1)</script>',home)
-        # The header keeps both theme assets while the always-dark footer uses its
-        # light-ink variant; four reviewed story images are the editorial images.
-        self.assertEqual(home.count('<img'),7)
+        # Header and footer each use one adaptive logo; four reviewed story images
+        # remain the editorial images.
+        self.assertEqual(home.count('<img'),6)
         parsed=scan(home)
         self.assertEqual([attrs['alt'] for attrs in editorial_images(parsed)],[alt]*4)
         self.assertEqual([attrs['src'] for attrs in editorial_images(parsed)],[f'/mvp-assets/{sha}.jpg']*4)
@@ -233,21 +232,21 @@ class HomepageImages(unittest.TestCase):
                 self.assertNotIn('application/ld+json',html)
                 self.assertEqual([attrs['src'] for attrs in editorial_images(scan(html))],[])
                 self.assertEqual([attrs['src'] for attrs in scan(html).imgs],[
-                    '/assets/images/logo-light.png', '/assets/images/logo-dark.png'])
+                    '/assets/images/logo-compact.webp'])
         first,second=listing['index.html'],listing['sivu/2/index.html']
         entries_first=[(cls,body) for cls,body in ARTICLE_RE.findall(first)]
         entries_second=[(cls,body) for cls,body in ARTICLE_RE.findall(second)]
-        self.assertEqual([sum('lead-story' in cls for cls,_ in entries_first),len(entries_first)],[1,30])
-        self.assertEqual([sum('lead-story' in cls for cls,_ in entries_second),len(entries_second)],[0,1])
+        self.assertEqual([sum('lead-story' in cls for cls,_ in entries_first),len(entries_first)],[1,5])
+        self.assertEqual([sum('lead-story' in cls for cls,_ in entries_second),len(entries_second)],[0,30])
         self.assertEqual(sum(cls.startswith('portal-teaser') for cls,_ in entries_first),
                          site.HOMEPAGE_CENTER_ROWS)
         self.assertEqual(sum(cls.startswith('portal-row-card') for cls,_ in entries_first),
-                         30 - 1 - site.HOMEPAGE_CENTER_ROWS)
+                         0)
         self.assertIn('portal-front-grid',first)
         self.assertIn('portal-right-rail',first)
         self.assertNotIn('portal-right-rail',second)
         self.assertNotIn('portal-front-grid',second)
-        self.assertIn('portal-river',first)
+        self.assertNotIn('portal-river',first)
         self.assertNotIn('portal-river',second)
         # This fixture is intentionally imageless: the newest story remains a text-only
         # lead and must not acquire an invented hash or placeholder image.
@@ -256,7 +255,12 @@ class HomepageImages(unittest.TestCase):
         self.assertNotIn('portal-row-card__thumb',first)
         expected=['/'+site.article_path(j) for j in jobs]
         self.assertEqual([LINK_RE.search(body).group(1) for _,body in entries_first]+
-                         [LINK_RE.search(body).group(1) for _,body in entries_second],expected)
+                         [LINK_RE.search(body).group(1) for _,body in entries_second],expected[:5]+expected[1:])
+        # The bounded homepage leaves every older story in the complete archive.
+        archive_links = []
+        for path in ('tuoreimmat/index.html', 'tuoreimmat/sivu/2/index.html'):
+            archive_links.extend(H2_RE.findall((output/path).read_text()))
+        self.assertEqual(archive_links, expected)
         self.assertEqual(len(set(expected)),31)
         self.assertEqual(NEXT_RE.findall(first),[])
         self.assertEqual(PREV_RE.findall(first),[])

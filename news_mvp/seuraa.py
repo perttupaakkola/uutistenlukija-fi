@@ -40,7 +40,7 @@ def render(populated_categories, page, public=True, snapshot=None):
         _rss_row(
             f'{display} (RSS)',
             f'/categories/{slug}/rss.xml',
-            '50 uusinta uutista',
+            'Enintään 50 uusinta uutista',
             f'seuraa-rss-feedback-{slug}',
         )
         for slug, display, _count in populated_categories
@@ -81,10 +81,10 @@ def render(populated_categories, page, public=True, snapshot=None):
         '</div></section>'
         '<section class="seuraa-section" aria-labelledby="seuraa-rss-title">'
         '<h2 id="seuraa-rss-title">RSS-syötteet</h2>'
-        '<p>Tilaa uutiset suoraan haluamaasi RSS-lukijaan. Pääsyöte sisältää 100 uusinta '
-        'uutista ja jokaisen osaston syöte 50 uusinta uutista.</p>'
+        '<p>Tilaa uutiset suoraan haluamaasi RSS-lukijaan. Pääsyöte sisältää enintään 100 uusinta '
+        'uutista ja jokaisen osaston syöte enintään 50 uusinta uutista.</p>'
         '<ul class="seuraa-rss-list">'
-        + _rss_row('Kaikki uutiset (RSS)', '/rss.xml', '100 uusinta uutista', 'seuraa-rss-feedback-main')
+        + _rss_row('Kaikki uutiset (RSS)', '/rss.xml', 'Enintään 100 uusinta uutista', 'seuraa-rss-feedback-main')
         + '</ul>'
         + categories_block
         + '</section>'

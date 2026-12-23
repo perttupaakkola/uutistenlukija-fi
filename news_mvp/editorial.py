@@ -105,8 +105,8 @@ def validate_packet(packet, now, max_age_hours=48):
         from .explainers import (OFFICIAL_DOMAINS, POLICY as EXPLAINER_POLICY,
                                  TEXT_BLOCKED_DOMAINS, _domain, _domain_matches,
                                  policy_digest, validate_primary_relevance)
-        if not 3 <= len(sources) <= 6:
-            raise ValueError("Explainer needs source A and 2–5 usable reports")
+        if not 2 <= len(sources) <= 6:
+            raise ValueError("Explainer needs source A and 1–5 usable reports")
         if fresh_hooks < 1:
             raise ValueError("Explainer needs a fresh news hook source")
         domains = [_domain(source["url"]) for source in sources]
@@ -132,6 +132,9 @@ def validate_packet(packet, now, max_age_hours=48):
             raise ValueError("Explainer source-policy binding is missing or changed")
         validate_primary_relevance(basis.get("topic_title"), sources[0],
                                    basis.get("primary_relevance"))
+        from .explainers import validate_supplementary_relevance
+        validate_supplementary_relevance(basis.get("topic_title"), sources,
+                                         basis.get("supplementary_relevance"))
     if packet.get("fixture") is not True:
         from .source_policy import check_sources
         check_sources(packet)
@@ -190,6 +193,9 @@ def validate_draft(draft, packet):
     if image is not None:
         if not isinstance(image, dict):
             raise ValueError("Image rights record must be an object")
+        if set(image) & {'kind', 'chart_provenance', 'chart_provenance_sha256'}:
+            from .statfi_charts import validate as validate_data_chart
+            validate_data_chart(image, draft, packet)
         for key in ("url", "source_url", "license_url"):
             web_url(image.get(key))
         for key in ("alt", "credit", "license"):

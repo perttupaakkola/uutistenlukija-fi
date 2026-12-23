@@ -12,7 +12,7 @@
   var MAX_RESULTS = 20;
   var MAX_INDEX_ITEMS = 5000;
   var ARTICLE_PATH = /^\/uutiset\/[a-z0-9][a-z0-9-]*\/$/;
-  var SERVICE_PATH = /^\/(?:oppaat\/[a-z0-9][a-z0-9-]*|syysloma-2026|junavahti)\/$/;
+  var SERVICE_PATH = /^\/(?:oppaat\/[a-z0-9][a-z0-9-]*|syysloma-2026|junavahti|tanaan|oma-kunta)\/(?:#[a-z0-9-]+)?$/;
   var PUBLISHED = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$/;
 
   function boundedQuery(value) {
@@ -21,17 +21,40 @@
 
   function normalize(value) {
     var text = String(value || "").toLowerCase();
-    if (text.normalize) text = text.normalize("NFD");
-    return text.replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
+    if (text.normalize) text = text.normalize("NFC");
+    return text.replace(/[^a-zåäö0-9]+/g, " ").trim();
   }
 
+  // Small Finnish word families keep gradation and common inflections together.
+  // Accents remain significant; matching never searches inside arbitrary words.
+  function stem(word) {
+    var families = [[/^joulupake(?:tti|ti|te)/, "joulupaket"], [/^palovaroit/, "palovaroit"], [/^verokort(?:ti|in|it|te|tia|tien)/, "verokort"],
+      [/^ilotulit(?:us|uks)/, "ilotulit"], [/^eläk(?:e|ke)/, "eläk"],
+      [/^helsin(?:ki|gi)/, "helsin"], [/^tur(?:ku|un|us|ul)/, "turku"],
+      [/^tampere(?:en|el|es|e)?/, "tampere"], [/^jun(?:a|ien)/, "juna"],
+      [/^myöhä(?:ssä|sty|ste|inen)/, "myöhä"], [/^kunnallisvero/, "kunnallisvero"]];
+    for (var i = 0; i < families.length; i++) {
+      if (families[i][0].test(word)) return families[i][1];
+    }
+    if (word.length <= 3) return word;
+    var base = word.replace(/(?:issaan|istaan|ssaan|staan|ssa|ssä|sta|stä|lla|llä|lta|ltä|lle|ksi|ineen|jen|ien|ten|n|t)$/, "");
+    return base.length >= 3 ? base : word;
+  }
+
+  function words(value) { return normalize(value).split(/\s+/).filter(Boolean); }
   function queryTerms(query) {
-    var seen = {};
-    return normalize(query).split(/\s+/).filter(function (term) {
-      if (!term || seen[term]) return false;
-      seen[term] = true;
-      return true;
+    return words(query).map(stem).filter(function (word, i, all) {
+      return all.indexOf(word) === i;
     }).slice(0, MAX_TERMS);
+  }
+  var compoundStarts = /^(?:sähkö|koulu|talvi|kesä|syys|hiihto|joulu|uudenvuoden|kunnan|kunnallis|valtion|tulo|työ|kansan|taku(u)?|rauta|lähi|kauko|palkan|maksu)/;
+  function contains(tokens, term) {
+    return tokens.some(function (word) {
+      if (stem(word).indexOf(term) === 0) return true;
+      // Only remove a known compound prefix, never an arbitrary substring.
+      var part = word.replace(compoundStarts, "");
+      return part !== word && stem(part).indexOf(term) === 0;
+    });
   }
 
   function validEntry(item, servicePaths) {
@@ -57,7 +80,7 @@
     }
     var url;
     try { url = new window.URL(item.path, window.location.origin); } catch (error) { return null; }
-    if (url.origin !== window.location.origin || url.pathname !== item.path || url.search || url.hash) return null;
+    if (url.origin !== window.location.origin || (url.pathname + url.hash) !== item.path || url.search || (!service && url.hash)) return null;
     return {
       title: item.title,
       summary: item.summary,
@@ -71,17 +94,21 @@
   }
 
   function relevance(entry, phrase, terms) {
-    var title = normalize(entry.title);
-    var haystack = title + " " + normalize(entry.summary);
-    var missing = terms.filter(function (term) { return haystack.indexOf(term) === -1; });
-    // Match a whole municipality, never words from two different towns.
-    if (missing.length && entry.places.indexOf(missing.join(" ")) === -1) return 0;
-    if (!entry.service) return title === phrase ? 60 : 20;
-    var rank = entry.current ? 40 : 1;
-    if (title === phrase) return rank + 32;
-    if (title.indexOf(phrase + " ") === 0) return rank + 16;
-    if (entry.places.indexOf(phrase) !== -1) return rank + 8;
-    return rank + (title.indexOf(phrase) !== -1 ? 4 : 0);
+    var title = words(entry.title);
+    var body = title.concat(words(entry.summary));
+    var places = entry.places.map(function (place) { return words(place).map(stem).join(" "); });
+    var missing = terms.filter(function (term) { return !contains(body, term); });
+    if (missing.length && places.indexOf(missing.join(" ")) === -1) return 0;
+    var titleTerms = terms.filter(function (term) { return contains(title, term); }).length;
+    if (entry.path.indexOf("/oma-kunta/#") === 0) {
+      return places.indexOf(terms.join(" ")) !== -1 ? 1000 : 0;
+    }
+    if (entry.service && titleTerms === terms.length) {
+      return 500 + (stem(title[0] || "") === terms[0] ? 100 : 0) + (normalize(entry.title) === phrase ? 20 : 0) + (entry.current ? 30 : 0);
+    }
+    if (entry.service && titleTerms) return 300 + titleTerms;
+    if (!entry.service) return 50 + titleTerms * 100;
+    return 40;
   }
 
   function enhanceForms() {
@@ -139,7 +166,8 @@
     title.textContent = entry.title;
     meta.className = "search-result-item__meta";
     if (entry.service) {
-      meta.textContent = entry.path === "/junavahti/" ? "Tietopalvelu" : "Opas";
+      meta.textContent = entry.path === "/junavahti/" ? "Tietopalvelu" :
+        (entry.path.indexOf("/oma-kunta/") === 0 || entry.path === "/tanaan/" ? "Palvelu" : "Opas");
     } else {
       var time = document.createElement("time");
       time.setAttribute("datetime", entry.published);
@@ -165,6 +193,8 @@
     var query = boundedQuery(new window.URLSearchParams(window.location.search).get("q"));
     input.value = query;
     clearResults(list);
+    var moreButton = document.getElementById("search-more");
+    if (moreButton) moreButton.hidden = true;
     var terms = queryTerms(query);
     if (!query || !terms.length) {
       count.textContent = "Kirjoita hakusana.";
@@ -194,7 +224,7 @@
         if (left.service && right.service) return servicePaths.indexOf(left.path) - servicePaths.indexOf(right.path);
         if (right.publishedTime !== left.publishedTime) return right.publishedTime - left.publishedTime;
         return left.path < right.path ? -1 : (left.path > right.path ? 1 : 0);
-      }).slice(0, MAX_RESULTS);
+      });
 
       clearResults(list);
       if (!matches.length) {
@@ -210,7 +240,15 @@
         return;
       }
       count.textContent = matches.length === 1 ? "1 tulos." : matches.length + " tulosta.";
-      matches.forEach(function (entry) { list.appendChild(resultNode(entry)); });
+      var shown = 0;
+      var more = document.getElementById("search-more");
+      function showMore() {
+        matches.slice(shown, shown + MAX_RESULTS).forEach(function (entry) { list.appendChild(resultNode(entry)); });
+        shown += MAX_RESULTS;
+        if (more) more.hidden = shown >= matches.length;
+      }
+      if (more) more.onclick = showMore;
+      showMore();
     }).catch(function () {
       clearResults(list);
       count.textContent = "Haku ei ole juuri nyt käytettävissä.";
@@ -218,6 +256,55 @@
     });
   }
 
+  var missingLatest = document.getElementById("missing-latest");
+  if (missingLatest && typeof window.fetch === "function") {
+    window.fetch("/mvp-assets/latest-stories.json", { credentials: "omit", cache: "no-cache", redirect: "error" }).then(function (response) {
+      if (!response.ok) throw new Error("offline");
+      return response.json();
+    }).then(function (rows) {
+      if (!Array.isArray(rows) || rows.length > 10) return;
+      rows.slice(0, 5).forEach(function (row) {
+        var date = new Date(row.date);
+        if (!Number.isFinite(date.getTime())) return;
+        var entry = validEntry({path: row.url, title: row.title, summary: "", published: date.toISOString().replace(/\.\d{3}Z$/, "Z")}, []);
+        if (!entry) return;
+        var item = resultNode(entry);
+        var thumbnail = row.thumbnail;
+        function safeImage(url) {
+          return typeof url === "string" && (/^\/mvp-assets\/(?:[a-f0-9]{64}\.jpg|responsive\/[a-f0-9]{64}-(160|320)-[a-f0-9]{64}\.jpg)$/.test(url) ||
+            /^https:\/\/images\.unsplash\.com\/photo-[a-zA-Z0-9-]+\?[^\s"<>]*$/.test(url));
+        }
+        if (thumbnail && safeImage(thumbnail.src) && typeof thumbnail.alt === "string" && thumbnail.alt.length <= 2000 &&
+            Number.isInteger(thumbnail.width) && thumbnail.width > 0 && thumbnail.width <= 4096 &&
+            Number.isInteger(thumbnail.height) && thumbnail.height > 0 && thumbnail.height <= 4096 &&
+            Array.isArray(thumbnail.candidates) && thumbnail.candidates.length <= 3 && thumbnail.candidates.every(function (part) {
+              var pieces = part.split(" ");
+              return pieces.length === 2 && safeImage(pieces[0]) && /^(?:160|320|[1-4][0-9]{2,3})w$/.test(pieces[1]);
+            })) {
+          var image = document.createElement("img");
+          image.src = thumbnail.src; image.alt = thumbnail.alt;
+          image.width = thumbnail.width; image.height = thumbnail.height;
+          image.loading = "lazy"; image.decoding = "async"; image.referrerPolicy = "no-referrer";
+          image.className = "missing-story-thumb" + (thumbnail.chart ? " missing-story-thumb--chart" : "");
+          if (thumbnail.candidates.length) {
+            image.srcset = thumbnail.candidates.join(", "); image.sizes = "(max-width: 600px) 88px, 112px";
+          }
+          image.addEventListener("error", function () {
+            if (image.hasAttribute("srcset")) { image.removeAttribute("srcset"); image.removeAttribute("sizes"); }
+            else image.hidden = true;
+          });
+          item.querySelector("a").appendChild(image);
+        }
+        missingLatest.appendChild(item);
+      });
+    }).catch(function () { /* The HTML latest-news link remains usable. */ });
+  }
   enhanceForms();
   renderSearchPage();
+  if (window.addEventListener) window.addEventListener("pageshow", function () {
+    // Keep the restored result batches and scroll position; only the browser's
+    // remembered form field can disagree with this document's original URL.
+    var input = document.getElementById("search-input");
+    if (input) input.value = boundedQuery(new window.URLSearchParams(window.location.search).get("q"));
+  });
 })();

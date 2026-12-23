@@ -16,16 +16,16 @@ from news_mvp import junavahti as j, site
 
 DAY = '2026-12-08'
 NOW = datetime(2026, 12, 9, 10, tzinfo=timezone.utc)
-STATIONS = [{'stationShortCode': 'HKI', 'stationName': 'Helsinki asema'},
-            {'stationShortCode': 'PSL', 'stationName': 'Pasila asema'},
-            {'stationShortCode': 'TPE', 'stationName': 'Tampere asema'}]
+STATIONS = [{'stationShortCode': 'HKI', 'stationName': 'Helsinki asema', 'passengerTraffic': True, 'type': 'STATION'},
+            {'stationShortCode': 'PSL', 'stationName': 'Pasila asema', 'passengerTraffic': True, 'type': 'STATION'},
+            {'stationShortCode': 'TPE', 'stationName': 'Tampere asema', 'passengerTraffic': True, 'type': 'STATION'}]
 
 
 def train(number, delay, category='Long-distance', cancelled=False):
     return {'trainNumber': number, 'trainType': 'IC' if category == 'Long-distance' else 'HL',
             'departureDate': DAY, 'trainCategory': category, 'cancelled': cancelled,
             'timeTableRows': [
-                {'stationShortCode': 'HKI', 'type': 'DEPARTURE',
+                {'stationShortCode': 'HKI', 'type': 'DEPARTURE', 'trainStopping': True, 'commercialStop': True,
                  'actualTime': DAY + 'T09:00:00Z', 'differenceInMinutes': 2},
                 {'stationShortCode': 'PSL', 'type': 'ARRIVAL',
                  'actualTime': DAY + 'T09:10:00Z', 'differenceInMinutes': 90},
@@ -125,7 +125,7 @@ class Junavahti(unittest.TestCase):
                 item = train(route * 100 + number, route)
                 item['timeTableRows'][0].update(stationShortCode=f'S{route}', differenceInMinutes=route)
                 many.append(item)
-        result = j.compute(many, STATIONS, DAY)
+        result = j.compute(many, STATIONS + [dict(stationShortCode=f'S{n}', stationName=f'S{n}', passengerTraffic=True, type='STATION') for n in range(9)], DAY)
         self.assertEqual(len(result['routes']), 8)
         self.assertEqual(len(result['stations']), 8)
         self.assertEqual(result['stations'][0]['station'], 'S8')

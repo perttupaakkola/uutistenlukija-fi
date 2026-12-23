@@ -67,6 +67,8 @@ def proposed_policy(source_commit=None):
 
 def proposed_policy_v2(source_commit=None):
     from .official import policy
+    from .text_only import IMAGE_FREE_PROVIDERS
+    from .statfi_charts import KIND, VERSION
     from .source_policy import decision_digest
     from .explainers import policy_digest as explainer_policy_digest
     from .earnings import policy_digest as earnings_policy_digest
@@ -78,6 +80,8 @@ def proposed_policy_v2(source_commit=None):
                 'poliisi-lounais-suomi','poliisi-oulu','sttinfo','epressi','fmi-warnings',
                 'fintraffic-traffic','earnings','weekly-economy','explainer'],'text_only_policy':'official-text-v1',
             'source_policy_sha256':decision_digest(),
+            'image_free_providers':list(IMAGE_FREE_PROVIDERS),
+            'statistics_chart_kind':KIND,'statistics_chart_code_version':VERSION,
             'text_only_policy_sha256':digest(policy()),'max_index_entries_per_official_source':50,
             'earnings_policy':'earnings-text-v1',
             'earnings_policy_sha256':earnings_policy_digest(),

@@ -167,3 +167,9 @@ keksittyä neuvoa, kohderyhmää tai määräaikaa. "Mitä seuraavaksi" saa sis�
 vain lähteissä ilmoitettuja päivämääriä ja vaiheita. Väärä tai puuttuva source_id on
 korjattava virhe. Hylkää koko aihe fixable:false vain, jos jutun ydin on vailla tukea;
 rajattu perusteeton väite, numero tai lähdeviite on fixable:true.
+
+Kun kuvan kind on statfi-data-chart-v1, tarkista chart_provenance.data: otsikon pääluku,
+mittari, ryhmä, yksikkö ja ajanjakso vastaavat lähteen täsmällisiä lainauksia. Laskettu
+vertailuluku on merkitty laskettu ja molemmat laskun osat ovat lähteessä. Tämä on
+Uutistenlukijan piirtämä tilastokuvio CC BY 4.0 -aineistosta. Vaadi hyväksytty lukuihin
+sidottu pixel_review sekä Lähde: Tilastokeskus ja Kuvio: Uutistenlukija.

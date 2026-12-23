@@ -25,7 +25,7 @@ class HolidayReference(unittest.TestCase):
             output = Path(directory)
             with patch.object(site, 'ClockDateTime', FixedClock):
                 site.render_site(EmptyStore(), output, public=True)
-            text = (output / 'syysloma-2026/index.html').read_text()
+            text = (output / 'syysloma-2026/index.html').read_text().replace('\u00ad', '').replace('&shy;', '')
             self.assertIn('rel="canonical" href="https://uutistenlukija.fi/syysloma-2026/"', text)
             self.assertIn('href="/syysloma-2026/"', (output / 'oppaat/index.html').read_text())
             structured = [json.loads(raw) for raw in re.findall(r'<script type="application/ld\+json">(.*?)</script>', text)]
@@ -127,7 +127,7 @@ class HolidayReference(unittest.TestCase):
 
 class HolidayCityExpansion(unittest.TestCase):
     def test_espoo_tampere_turku_offers_keep_conditions(self):
-        text = reference.render(NOW, site.page, True)
+        text = reference.render(NOW, site.page, True).replace('\u00ad', '').replace('&shy;', '')
         for fact in ('Espoo: kaupungin uimahallit 7–17-vuotiaille', 'alle 10-vuotiaalla', 'Tampere: Tallin Taideperjantai Haiharan kartanolla',
                      '16.10.2026 klo 14–17', 'K7', 'Turku: jättikasvisnäyttely', '3,50 €', 'Espoon, Tampereen ja Turun tiedot tarkistettu 11.10.2026',
                      'https://www.espoo.fi/fi/tapahtumat/espooevents:agqljabk5m'):

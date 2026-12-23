@@ -34,7 +34,7 @@
   function syncThemeControls(value) {
     themeToggles.forEach(function (button) {
       button.setAttribute("aria-pressed", value === "dark" ? "true" : "false");
-      button.setAttribute("aria-label", value === "dark" ? "Vaihda vaaleaan teemaan" : "Vaihda tummaan teemaan");
+      button.setAttribute("aria-label", "Tumma teema");
     });
   }
 
@@ -62,6 +62,10 @@
       nav.classList.toggle("nav-open", open);
       menuButton.setAttribute("aria-expanded", open ? "true" : "false");
       menuButton.setAttribute("aria-label", open ? "Sulje valikko" : "Avaa valikko");
+      root.setAttribute("data-menu-open", open ? "true" : "false");
+      if (open && nav.closest) {
+        root.style.setProperty("--menu-top", nav.closest("header").getBoundingClientRect().bottom + "px");
+      }
     };
     menuButton.addEventListener("click", function () {
       var opening = !nav.classList.contains("nav-open");
@@ -71,6 +75,28 @@
     if (menuClose) menuClose.addEventListener("click", function () {
       setOpen(false);
       menuButton.focus();
+    });
+    document.addEventListener("click", function (event) {
+      var consent = document.getElementById("consent-dialog");
+      if (consent && (consent.open || consent.contains(event.target))) return;
+      if (nav.classList.contains("nav-open") && !nav.contains(event.target) && !menuButton.contains(event.target)) setOpen(false);
+    });
+    document.addEventListener("keydown", function (event) {
+      var consent = document.getElementById("consent-dialog");
+      if (!nav.classList.contains("nav-open") || (consent && consent.open)) return;
+      if (event.key === "Escape") {
+        setOpen(false);
+        menuButton.focus();
+        event.preventDefault && event.preventDefault();
+      } else if (event.key === "Tab") {
+        var controls = Array.prototype.slice.call(nav.querySelectorAll(".menu-directory a[href], .menu-directory button"));
+        var first = controls[0], last = controls[controls.length - 1];
+        if (event.shiftKey && (document.activeElement === first || document.activeElement === menuButton)) {
+          event.preventDefault(); last.focus();
+        } else if (!event.shiftKey && (document.activeElement === last || document.activeElement === menuButton)) {
+          event.preventDefault(); first.focus();
+        }
+      }
     });
   }
 
@@ -90,28 +116,11 @@
     });
     document.addEventListener("keydown", function (event) {
       if (event.key !== "Escape") return;
+      var consent = document.getElementById("consent-dialog");
+      if (consent && consent.open) return;
       if (!search.classList.contains("site-search--collapsed")) {
         setSearchOpen(false, false);
         searchToggle.focus();
-      }
-      if (nav && nav.classList.contains("nav-open")) {
-        nav.classList.remove("nav-open");
-        if (menuButton) {
-          menuButton.setAttribute("aria-expanded", "false");
-          menuButton.setAttribute("aria-label", "Avaa valikko");
-          menuButton.focus();
-        }
-      }
-    });
-  } else {
-    document.addEventListener("keydown", function (event) {
-      if (event.key === "Escape" && nav && nav.classList.contains("nav-open")) {
-        nav.classList.remove("nav-open");
-        if (menuButton) {
-          menuButton.setAttribute("aria-expanded", "false");
-          menuButton.setAttribute("aria-label", "Avaa valikko");
-          menuButton.focus();
-        }
       }
     });
   }
@@ -189,9 +198,13 @@
       var feedback = document.getElementById(button.getAttribute("aria-describedby"));
       try {
         if (window.navigator && typeof window.navigator.share === "function") {
-          await window.navigator.share({ title: document.title, url: url });
-          if (feedback) feedback.textContent = "Jakaminen avattiin.";
-          return;
+          try {
+            await window.navigator.share({ title: document.title, url: url });
+            if (feedback) feedback.textContent = "Jakaminen avattiin.";
+            return;
+          } catch (error) {
+            if (error && error.name === "AbortError") return;
+          }
         }
         if (window.navigator && window.navigator.clipboard && window.isSecureContext) {
           await window.navigator.clipboard.writeText(url);
@@ -217,6 +230,8 @@
   go.addEventListener('click', function () {
     var target = document.getElementById(town.value);
     if (!target) return;
+    var details = target.closest ? target.closest('details') : null;
+    if (details) details.open = true;
     window.location.hash = target.id;
     target.setAttribute('tabindex', '-1');
     target.focus({preventScroll: true});
@@ -249,4 +264,20 @@
   } catch (error) {
     /* Storage unavailable: keep the static link unchanged. */
   }
+})();
+
+/* Reveal collapsed guide sections when arriving through their direct links. */
+(function () {
+  if (!window.location || !window.addEventListener) return;
+  function revealTown() {
+    var id;
+    try { id = decodeURIComponent(window.location.hash.slice(1)); } catch (_) { return; }
+    var target = document.getElementById(id);
+    if (!target || !target.closest) return;
+    if (!target.closest('.guide-page')) return;
+    var details = target.closest ? target.closest('details') : null;
+    if (details) { details.open = true; target.scrollIntoView({block: 'start'}); }
+  }
+  window.addEventListener('hashchange', revealTown);
+  revealTown();
 })();

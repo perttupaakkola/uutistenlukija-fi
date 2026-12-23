@@ -32,7 +32,7 @@ SHEETS = ("style.css", "homepage-polish.css", "article.css", "category.css",
           "category-hero.css", "empty-state.css", "search.css", "portal-overhaul.css")
 PRIMARY_NAV_HREFS = ["/", "/categories/kotimaa/", "/categories/ulkomaat/",
                      "/categories/talous/", "/categories/kulttuuri/",
-                     "/categories/tiede/", "/tuoreimmat/"]
+                     "/categories/tiede/", "/oppaat/", "/tuoreimmat/", "/tanaan/", "/oma-kunta/"]
 DIRECTORY_HREFS = ["/categories/kotimaa/", "/categories/ulkomaat/",
                    "/categories/talous/",
                    "/categories/urheilu/", "/categories/kulttuuri/",
@@ -285,7 +285,7 @@ class PortalShell(unittest.TestCase):
         version = hashlib.sha256(original).hexdigest()[:12]
         self.assertEqual(
             SHEET_RE.findall(public),
-            [f"/mvp-assets/css/portal.bundle.css?v={version}",
+            [f"/mvp-assets/versioned/{version}/css/portal.bundle.css",
              site.asset_url("mvp-assets", "style.css"),
              site.asset_url("mvp-assets", "style-readability.css")],
         )
@@ -300,14 +300,11 @@ class PortalShell(unittest.TestCase):
         self.assertIn('<header class="site-header" role="banner">', home)
         self.assertIn('class="portal-masthead"', home)
         self.assertIn(
-            '<img src="/mvp-assets/images/logo-light.png" alt="Uutistenlukija" class="portal-logo__image theme-logo theme-logo--light"'
-            ' loading="eager" decoding="async" width="977" height="191">',
+            '<img src="/mvp-assets/images/logo-compact.webp" alt="Uutistenlukija" class="portal-logo__image theme-logo"'
+            ' loading="eager" decoding="async" width="480" height="94">',
             home,
         )
-        self.assertIn(
-            '<img src="/mvp-assets/images/logo-dark.png" alt="" aria-hidden="true" class="portal-logo__image theme-logo theme-logo--dark"',
-            home,
-        )
+        self.assertNotIn("logo-dark.png", home)
         # The public form is progressively enhanced, but its literal no-JS action
         # remains an honestly described site-scoped Google search.
         self.assertIn('action="https://www.google.com/search"', home)
@@ -484,11 +481,15 @@ class PortalShell(unittest.TestCase):
                 if attrs.get('type') == 'application/json':
                     self.assertEqual(attrs.get('id'), 'frontpage-data')
                     continue
+                if attrs.get("id") == "initial-theme":
+                    self.assertNotIn("src", attrs)
+                    self.assertIn("localStorage.getItem", text.split("</head>")[0])
+                    continue
                 self.assertIn("src", attrs, f"script has no src: {tag}")
                 self.assertTrue(attrs["src"].startswith(prefix), tag)
             self.assertNotIn(forbidden, text)
-        self.assertIn('src="/mvp-assets/portal.js?v=', public)
-        self.assertIn('src="/mvp-assets/search.js?v=', public)
+        self.assertIn(site.asset_url('mvp-assets', 'portal.js'), public)
+        self.assertIn(site.asset_url('mvp-assets', 'search.js'), public)
         self.assertIn('src="/assets/portal.js?v=', private)
         self.assertNotIn('/assets/search.js', private)
 
@@ -554,12 +555,12 @@ class PortalShell(unittest.TestCase):
         self.assertNotIn("analytics.js", private)
         # The private shell still ships the ported assets, under /assets/.
         self.assertIn('/assets/css/portal-overhaul.css', private)
-        self.assertIn('/assets/images/logo-light.png', private)
-        self.assertIn('/assets/images/logo-dark.png', private)
+        self.assertIn('/assets/images/logo-compact.webp', private)
+        self.assertNotIn('/assets/images/logo-dark.png', private)
         self.assertIn('/assets/portal.js', private)
         public = site.page("T", "<p>x</p>", "/")
         self.assertIn('rel="canonical" href="https://uutistenlukija.fi/"', public)
-        self.assertIn('src="/mvp-assets/consent.js?v=', public)
+        self.assertIn(site.asset_url('mvp-assets', 'consent.js'), public)
 
     def test_private_render_copies_assets_without_public_only_files(self):
         root = self._site_root(self._render_private("portal-private"))

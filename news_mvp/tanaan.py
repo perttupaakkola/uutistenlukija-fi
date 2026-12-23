@@ -4,7 +4,7 @@ import html
 import json
 from zoneinfo import ZoneInfo
 
-from . import calendar_feed, frontpage, junavahti
+from . import calendar_feed, frontpage, junavahti, listing_alerts
 from .editorial import timestamp
 
 PATH = '/tanaan/'
@@ -207,7 +207,7 @@ def render(now, eligible, edition, snapshot, train_result, current_services, pag
         shown_ids.add(job['id'])
         lead_html = (
             '<div class="tanaan-lead">'
-            f'<p class="tanaan-highlight__label">Pääuutinen · {e(category_display_fn(draft.get("category")))} · '
+            f'<p class="tanaan-highlight__label">Pääuutinen · {e(listing_alerts.label(job) or category_display_fn(draft.get("category")))} · '
             f'Julkaistu {time_html_fn(job["created_at"])}</p>'
             f'<h3><a href="/{e(article_path_fn(job))}">{e(draft["title"])}</a></h3>'
             f'<p>{e(draft["summary"])}</p></div>'
@@ -221,7 +221,7 @@ def render(now, eligible, edition, snapshot, train_result, current_services, pag
             break
         story_rows.append(
             '<li>'
-            f'<span class="tanaan-story__meta">{e(category_display_fn(draft.get("category")))} · '
+            f'<span class="tanaan-story__meta">{e(listing_alerts.label(job) or category_display_fn(draft.get("category")))} · '
             f'Julkaistu {time_html_fn(job["created_at"])}</span>'
             f'<a class="tanaan-story__title" href="/{e(article_path_fn(job))}">{e(draft["title"])}</a>'
             '</li>'

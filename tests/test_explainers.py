@@ -52,6 +52,7 @@ class Explainers(unittest.TestCase):
             words = ["päätöksen"] + [f"asia{index}"] * 99
             paragraphs.append({"section": label, "text": " ".join(words) + ".",
                                "source_ids": ["A"]})
+        paragraphs.insert(1, {"text": "MTV:n mukaan päätös vaikuttaa tuen aikatauluun.", "source_ids": ["B"]})
         return {"kind": "explainer", "title": "Mitä Kelan päätös tarkoittaa – vaikutukset",
                 "summary": "Päätös muuttaa lähteissä kuvattuja etuuksia ja aikatauluja.",
                 "category": "Kotimaa", "paragraphs": paragraphs, "image": image}
@@ -101,6 +102,38 @@ class Explainers(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "not directly relevant"):
             validate_packet(changed, NOW, 48)
 
+    def test_two_relevant_sources_are_sufficient(self):
+        def search(query, limit):
+            return topic_search(query, limit)[:1]
+        packet = build_packet({"title": "Mitä Kelan päätös tarkoittaa"}, search,
+                              now=NOW, relevance_checker=relevant)
+        self.assertIsNotNone(packet)
+        self.assertEqual([source["id"] for source in packet["sources"]], ["A", "B"])
+        validate_packet(packet, NOW, 48)
+        self.assertEqual(media(packet, self.draft())["text_only"]["policy"], "explainer-sources-v2")
+
+    def test_model_relevance_is_required_for_supplementary_sources_too(self):
+        checked = []
+        def checker(request):
+            url = request["candidate"]["url"]
+            checked.append(url)
+            return {"relevant": "kela.fi" in url, "reason": "Only A supports this topic."}
+        packet = build_packet({"title": "Mitä Kelan päätös tarkoittaa"}, topic_search,
+                              now=NOW, relevance_checker=checker)
+        self.assertIsNone(packet)
+        self.assertTrue(any("mtv.fi" in url for url in checked))
+
+    def test_supplementary_relevance_is_bound_into_captured_packet(self):
+        packet = self.packet()
+        for missing in (True, False):
+            changed = copy.deepcopy(packet)
+            if missing:
+                del changed["publication_basis"]["supplementary_relevance"]
+            else:
+                changed["publication_basis"]["supplementary_relevance"]["B"]["model"]["relevant"] = False
+            with self.assertRaises(ValueError):
+                validate_packet(changed, NOW, 48)
+
     def test_daily_cap_uses_helsinki_day(self):
         with tempfile.TemporaryDirectory() as temp, database(temp) as store:
             for index, created in enumerate(("2026-10-12T21:30:00+00:00",
@@ -122,6 +155,28 @@ class Explainers(unittest.TestCase):
                          "prompts/explainer_source_relevance.md").is_file())
         self.assertEqual(media(packet, draft)["text_only"]["policy"],
                          "explainer-sources-v2")
+
+    def test_image_free_explainer_projects_only_cited_sources(self):
+        from unittest.mock import Mock
+        from news_mvp import site, text_only
+        packet = self.packet()
+        draft = self.draft()
+        draft["publication_variant"] = text_only.variant(packet)
+        identifier = digest(packet["story_key"])
+        job = {"id": identifier, "created_at": NOW.isoformat(),
+               "packet": json.dumps(packet), "draft": json.dumps(draft),
+               "review": json.dumps({"approved": True, "draft_sha256": digest(draft),
+                                     "publication_variant": text_only.VARIANT, "reasons": ["Fixture"]})}
+        store = Mock()
+        store.articles.return_value = [job]
+        with tempfile.TemporaryDirectory() as work:
+            root = Path(work)
+            render_site(store, root, public=True)
+            html = (root / article_path(job) / "index.html").read_text()
+            self.assertIn('2 uutislähdettä', html)
+            self.assertNotIn('id="lahde-3"', html)
+            self.assertIn(site.seo.PUBLISHER_LOGO, html)
+            check_article(html, packet, draft, canonical="https://uutistenlukija.fi/" + article_path(job))
 
     def test_irrelevant_primary_does_not_promote_a_newsroom_to_a(self):
         fixture = json.loads((Path(__file__).parent / "fixtures" / "explainers" /

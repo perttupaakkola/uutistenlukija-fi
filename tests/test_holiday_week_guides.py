@@ -119,7 +119,7 @@ class HolidayWeekGuides(unittest.TestCase):
         self.assertIn('<section id="joulurauha"><h2>Joulurauhan julistukset 2026 kaupungeittain</h2>', rendered)
         self.assertLess(rendered.index('href="#joulurauha"'), rendered.index('id="joulurauha"'))
         self.assertIn('https://www.pori.fi/uutinen/joulurauha-julistetaan-porissa-jouluaattona-raatihuoneella-4/18/12/2026/', peace)
-        self.assertLess(body.index('id="aukioloajat"'), body.index('Koulujen joululoma 2026'))
+        self.assertLess(body.index('id="aukioloajat"'), body.index('<h2>Koulujen joululoma 2026'))
 
         sections = dict(guide['sections'])
         section_title = 'Välipäivät, uusivuosi ja loppiainen (27.12.–6.1.): apteekit, pankit, liikenne ja alennusmyynnit'

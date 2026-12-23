@@ -67,7 +67,7 @@ class SharedHeader(unittest.TestCase):
             page = site.page('Testi', '', canonical, snapshot=snapshot(2))
             self.assertEqual(page, site.page('Testi', '', canonical, snapshot={}))
             self.assertIn(f'data-url="/{base}/header-data.json" hidden', page)
-            self.assertIn(f'src="/{base}/header.js?v=', page)
+            self.assertIn(site.asset_url(base, 'header.js'), page)
             self.assertNotIn('id="frontpage-data"', page)
             self.assertNotIn('°C', page)
             self.assertIn('MET Norway, CC BY 4.0', page)

@@ -160,26 +160,23 @@ def verify_access(root, distinct, articles):
     expected = [(node.text or "").removeprefix(ORIGIN)
                 for node in feed.findall("./channel/item/link")]
     seen = []
-    number = 1
-    while True:
+    numbers = sorted(int(path.parent.name) for path in (root / 'tuoreimmat/sivu').glob('*/index.html')
+                     if path.parent.name.isdigit())
+    if numbers and numbers != list(range(2, max(numbers) + 1)):
+        raise ValueError('Nonconsecutive closed archive batches')
+    order = [1] + list(reversed(numbers))
+    for position, number in enumerate(order):
         path = paginated_listing_path(LATEST_PATH, number)
         current = listing(root, path)
-        expected_prev = [paginated_listing_path(LATEST_PATH, number - 1)] if number > 1 else None
+        expected_prev = [LATEST_PATH] if position else None
         if current.pager.get("prev") != expected_prev:
             raise ValueError("Broken latest archive or pager: " + path)
         next_links = current.pager.get("next")
-        if next_links is not None:
-            if (next_links != [paginated_listing_path(LATEST_PATH, number + 1)]
-                    or not current.inventory(number)
-                    or len(current.stories) != PAGE_SIZE):
-                raise ValueError("Broken latest archive or pager: " + path)
-            seen.extend(current.stories)
-            number += 1
-            continue
-        if (expected or seen) and not current.inventory(number):
+        expected_next = [paginated_listing_path(LATEST_PATH, order[position + 1])] if position + 1 < len(order) else None
+        if (next_links != expected_next or (number > 1 and len(current.stories) != PAGE_SIZE)
+                or ((expected or seen) and not current.inventory(number))):
             raise ValueError("Broken latest archive or pager: " + path)
         seen.extend(current.stories)
-        break
     if (seen[:len(expected)] != expected
             or (len(expected) < RSS_MAIN_LIMIT and seen != expected)
             or len(set(seen)) != len(seen)

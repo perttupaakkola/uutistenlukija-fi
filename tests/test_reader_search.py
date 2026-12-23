@@ -51,11 +51,12 @@ class ReaderSearch(unittest.TestCase):
         self.assertIn("Ilman JavaScriptiä lomake avaa sivustoon rajatun Google-haun.", html)
         self.assertEqual(rows[0]["title"], "Päiväkotien syysloma")
 
-    def test_dedicated_missing_page_search_remains_google_only(self):
+    def test_missing_page_search_uses_site_search(self):
         form = site.search_form_html()
-        self.assertIn('action="https://www.google.com/search"', form)
-        self.assertIn('name="sitesearch" value="uutistenlukija.fi"', form)
-        self.assertIn("Hae uutisia Googlesta", form)
+        self.assertIn('action="/haku/"', form)
+        self.assertIn('class="search search-box"', form)
+
+        self.assertIn("Hae sivustolta", form)
         self.assertNotIn("data-first-party-action", form)
 
 

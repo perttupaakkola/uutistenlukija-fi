@@ -6,7 +6,12 @@
     .filter((element) => !element.disabled && !element.hidden);
   const open = (event) => {
     opener = event && event.currentTarget ? event.currentTarget : null;
+    const current = document.getElementById('consent-current');
+    current.hidden = !saved || saved.v !== 2;
+    current.textContent = saved && saved.v === 2 ?
+      (saved.analytics ? 'Nykyinen valinta: analytiikka sallittu.' : 'Nykyinen valinta: analytiikka pois käytöstä.') : '';
     if (!box.open) box.showModal();
+    document.documentElement.setAttribute('data-consent-open', 'true');
     box.focus({ preventScroll: true });
   };
   const close = () => box.close();
@@ -26,6 +31,7 @@
     box.close(); window.newsAnalyticsConsent(false);
   };
   box.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') event.stopPropagation();
     if (event.key !== 'Tab') return;
     const items = controls();
     if (!items.length) { event.preventDefault(); box.focus(); return; }
@@ -37,8 +43,9 @@
     }
   });
   box.addEventListener('close', () => {
+    document.documentElement.setAttribute('data-consent-open', 'false');
     if (opener && opener.isConnected) opener.focus();
     opener = null;
   });
-  if (!saved || saved.v !== 2) open();
+  if ((!saved || saved.v !== 2) && window.location.pathname !== '/tietosuoja/') open();
 })();

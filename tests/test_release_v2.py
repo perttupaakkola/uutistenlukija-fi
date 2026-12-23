@@ -109,7 +109,8 @@ class ReleaseV2(unittest.TestCase):
             # The unrelated NASA item is not quota-filled into a Helsinki story's
             # related rail; the reviewed hero remains the sole editorial image.
             self.assertEqual(len(editorial_images(scan(text))),1)
-            self.assertNotIn('<section class="related">',text)
+            self.assertNotIn('<li class="related-story',text)
+            self.assertIn('data-latest-url="/mvp-assets/latest-stories.json"',text)
             self.assertIn('CC BY 4.0',text);self.assertNotIn('Tämä uutinen julkaistaan ilman kuvaa.',text);self.assertTrue((site/f'mvp-assets/{sha}.jpg').exists())
     def test_wrong_missing_policy_rights_private_fixture_packet_refused(self):
         for mutation in ['policy','rights','private','fixture','source','image-required']:

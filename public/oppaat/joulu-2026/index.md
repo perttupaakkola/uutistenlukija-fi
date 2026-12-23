@@ -12,6 +12,8 @@ Jouluaatto on torstai 24.12., joulupäivä perjantai 25.12. ja tapaninpäivä la
 
 Alko, HOK-Elanto ja Posti
 
+### Kaikkien paikkakuntien kauppojen aukioloajat
+
 ### Akaa
 
 | Myymälä | 24.12. | 25.12. | 26.12. |
@@ -1351,23 +1353,17 @@ Alko, HOK-Elanto ja Posti
 - **Sale Keminmaa** – uudenvuodenaattona 7–22, uudenvuodenpäivänä 10–22 (S-kaupat 17.12.2026)
 - **Tokmanni Centtilä** – tarkistettu myymälän omalta sivulta 16.12.2026
 
-### Kemiö
-
-| Myymälä | 24.12. | 25.12. | 26.12. |
-| --- | --- | --- | --- |
-| [Tokmanni Kemiönsaari](https://www.tokmanni.fi/store/tokmanni-kemionsaari) | 8–16 | suljettu | 10–16 |
-
-- **Tokmanni Kemiönsaari** – tarkistettu myymälän omalta sivulta 16.12.2026
-
 ### Kemiönsaari
 
 | Myymälä | 24.12. | 25.12. | 26.12. |
 | --- | --- | --- | --- |
 | [S-market Kemiö](https://www.s-kaupat.fi/myymala/s-market-kemio/500988563) | 7–15 | 9–22 | 9–22 |
 | [Sale Taalintehdas](https://www.s-kaupat.fi/myymala/sale-taalintehdas/542857479) | 7–15 | 9–21 | 9–21 |
+| [Tokmanni Kemiönsaari](https://www.tokmanni.fi/store/tokmanni-kemionsaari) | 8–16 | suljettu | 10–16 |
 
 - **S-market Kemiö** – uudenvuodenaattona 7–22, uudenvuodenpäivänä 9–22 (S-kaupat 17.12.2026)
 - **Sale Taalintehdas** – uudenvuodenaattona 7–21, uudenvuodenpäivänä 9–21 (S-kaupat 17.12.2026)
+- **Tokmanni Kemiönsaari** – tarkistettu myymälän omalta sivulta 16.12.2026
 
 ### Kempele
 

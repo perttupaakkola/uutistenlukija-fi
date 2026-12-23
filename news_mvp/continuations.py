@@ -38,7 +38,7 @@ _PLACES.update({form.casefold(): town for town, form in utility_guides._TOWN_LOC
 _PLACES.update({town.casefold() + "n": town for town in utility_guides._TOWN_LOCATIVES})
 _PLACES.update({"helsingin": "Helsinki", "turun": "Turku", "vihdin": "Vihti",
                 "tampereen": "Tampere", "lahden": "Lahti", "joensuun": "Joensuu",
-                "jyväskylän": "Jyväskylä", "vantaan": "Vantaa"})
+                "jyväskylän": "Jyväskylä", "vantaan": "Vantaa", "liedon": "Lieto"})
 
 
 @dataclass(frozen=True)

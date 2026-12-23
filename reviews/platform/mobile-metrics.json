@@ -1,0 +1,70 @@
+{
+  "environment": {
+    "width": 390,
+    "height": 844,
+    "dpr": 3,
+    "download_bits_per_second": 1600000,
+    "latency_ms": 150,
+    "cpu_slowdown": 4,
+    "cache": "cold",
+    "analytics": "declined",
+    "text_encoding": "gzip for CSS/JS/JSON; uncompressed directory index HTML",
+    "scroll": false
+  },
+  "runs": [
+    {
+      "lcp": 1852,
+      "fcp": 1424,
+      "version": "after",
+      "page": "/",
+      "run": 1,
+      "bytes": 339372,
+      "image_bytes": 169095
+    },
+    {
+      "lcp": 1932,
+      "fcp": 1112,
+      "version": "after",
+      "page": "/",
+      "run": 2,
+      "bytes": 339008,
+      "image_bytes": 169095
+    },
+    {
+      "lcp": 2032,
+      "fcp": 1152,
+      "version": "after",
+      "page": "/",
+      "run": 3,
+      "bytes": 339008,
+      "image_bytes": 169095
+    },
+    {
+      "lcp": 904,
+      "fcp": 904,
+      "version": "after",
+      "page": "/categories/kotimaa/",
+      "run": 1,
+      "bytes": 379034,
+      "image_bytes": 212872
+    },
+    {
+      "lcp": 852,
+      "fcp": 852,
+      "version": "after",
+      "page": "/categories/kotimaa/",
+      "run": 2,
+      "bytes": 378903,
+      "image_bytes": 212872
+    },
+    {
+      "lcp": 860,
+      "fcp": 860,
+      "version": "after",
+      "page": "/categories/kotimaa/",
+      "run": 3,
+      "bytes": 378922,
+      "image_bytes": 212872
+    }
+  ]
+}
