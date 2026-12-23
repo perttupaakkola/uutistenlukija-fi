@@ -126,9 +126,9 @@ class MobileDelivery(unittest.TestCase):
                 with Image.open(path) as output:
                     self.assertEqual(output.size, (widths[-1], round(widths[-1] * 2 / 3)))
                     output.verify()
-            self.assertEqual(widths, [640, 800, 1280, 1536] if attrs is lead else [160, 320])
+            self.assertEqual(widths, [800, 1280, 1536] if attrs is lead else [320])
         self.assertIn('property="og:image" content="https://uutistenlukija.fi' + lead["src"] + '"', self.home)
-        self.assertEqual(len(list((self.root / responsive.DIRECTORY).glob("*.jpg"))), 10)
+        self.assertEqual(len(list((self.root / responsive.DIRECTORY).glob("*.jpg"))), 6)
 
     def test_release_checker_without_pillow_and_rehashed_mutations(self):
         with patch.dict(sys.modules, {"PIL": None}):
@@ -143,7 +143,7 @@ class MobileDelivery(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "not eligible"):
             check(self.root, legacy)
         lead, thumb, _ = self.images
-        for old, new in ((" 640w", " 641w"), (" 800w", " 800w, https://unexpected.invalid/p 900w"),
+        for old, new in ((" 800w", " 801w"), (" 800w", " 800w, https://unexpected.invalid/p 900w"),
                          (lead["sizes"], "1px"), ('srcset="', 'srcset="x" srcset="'),
                          (lead["srcset"], thumb["srcset"]),
                          ("/" + site.article_path(self.jobs[0]), "/" + site.article_path(self.jobs[1])),

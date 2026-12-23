@@ -158,7 +158,8 @@ def receipt_binding(receipt, binding, *, refresh=False):
                 'draft_sha256', 'new_article_files', 'files'} | set(expected)
     if refresh:
         required |= {'release_kind', 'anchor_job_id', 'anchor_article_file', 'style_sha256'}
-    path = article_file(packet, draft)
+    from .slugs import receipt_article_file
+    path = receipt_article_file(receipt)
     if (REVIEW_SHA not in expected or set(receipt) != required
             or receipt['public_release_authorized'] is not True or receipt['hermes_step'] != 5
             or receipt['origin'] != 'https://uutistenlukija.fi' or receipt['ga4_id'] != 'G-35XERS8V6J'
@@ -210,7 +211,10 @@ def check_html(html, packet, draft, canonical, *, correction_route=None):
     from . import site, seo
     from .release_contract import (_amendment_fragment, _amendment_nodes, _amendment_one,
                                    _only_branding_images)
-    route = correction_route or '/' + article_file(packet, draft).removesuffix('index.html')
+    route = correction_route or (canonical.removeprefix('https://uutistenlukija.fi') if canonical else
+                                 '/' + article_file(packet, draft).removesuffix('index.html'))
+    from .addresses import validate
+    validate(digest(packet['story_key']), route.lstrip('/'))
     url = seo.SITE + route
     if (canonical is not None and canonical != url) or len(html) > 2_000_000:
         raise ValueError('Text-only canonical or article size mismatch')

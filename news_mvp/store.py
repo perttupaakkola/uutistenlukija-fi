@@ -67,7 +67,7 @@ def database(state_dir):
     )""")
     db.commit()
     try:
-        yield Store(db)
+        yield Store(db, state_dir)
     finally:
         db.close()
 
@@ -83,8 +83,18 @@ class ReviewInputChanged(ValueError):
 
 
 class Store:
-    def __init__(self, db):
+    def __init__(self, db, state=None):
         self.db = db
+        from . import addresses
+        addresses.initialize(self, state)
+
+    def bind_address(self, job):
+        from .addresses import bind
+        return bind(self, job)
+
+    def record_address(self, job):
+        from .addresses import record
+        return record(self, job)
 
     def admit(self, packet, created_at):
         identity = digest(packet["story_key"])
@@ -314,7 +324,7 @@ class Store:
 
     def get(self, job_id):
         row = self.db.execute("SELECT * FROM jobs WHERE id=?", (job_id,)).fetchone()
-        return dict(row) if row else None
+        return self.bind_address(row) if row else None
 
     def published_corrections(self, state):
         from . import source_amendment
@@ -323,7 +333,7 @@ class Store:
                 for key, record in source_amendment.projections(self, state).items()}
 
     def articles(self):
-        return [dict(r) for r in self.db.execute(
+        return [self.bind_address(r) for r in self.db.execute(
             "SELECT * FROM jobs WHERE status IN ('approved','rendered') ORDER BY created_at DESC, id")]
 
     def mark_rendered(self, ids):

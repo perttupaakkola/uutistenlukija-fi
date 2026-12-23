@@ -41,6 +41,11 @@ class PrimaryData(unittest.TestCase):
     def setUp(self):
         self.tmp=tempfile.TemporaryDirectory();self.state=Path(self.tmp.name)
         self.transport=patch.object(official,'response',side_effect=response);self.transport.start()
+        # This real source URL has a production alias, but the technical fixture
+        # deliberately uses a synthetic headline. Its temporary site has no
+        # reviewed historical addresses; production targets must stay frozen.
+        frozen=patch('news_mvp.slugs.load_frozen_aliases',return_value={})
+        frozen.start();self.addCleanup(frozen.stop)
     def tearDown(self):self.transport.stop();self.tmp.cleanup()
     def collect(self,b=BUNDLE):
         return official.collect({'provider':'stat','url':SOURCE['url']},self.state,now=NOW,primary_data=b)

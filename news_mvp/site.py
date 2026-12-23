@@ -1,4 +1,5 @@
 """Escaped static HTML from reviewed SQLite records. Private preview only."""
+from news_mvp import bundle_io
 import html
 import hashlib
 import json
@@ -602,10 +603,10 @@ def atomic_write(path, value):
     temporary.replace(path)
 
 
-def write_page(path, markup, preserve_candidates=False):
+def write_page(path, markup, preserve_candidates=False, retired=()):
     path = Path(path)
     if preserve_candidates and path.is_file() and not path.is_symlink():
-        markup = responsive.keep_existing_candidates(markup, path.read_text())
+        markup = responsive.keep_existing_candidates(markup, bundle_io.read_text(path), retired)
     atomic_write(path, markup)
 
 
@@ -757,7 +758,7 @@ def resolved_image_url(image, state_dir, output_dir, assets):
         sha = image.get('sha256', '')
         if state_dir is None or not re.fullmatch(r'[0-9a-f]{64}', sha) or image['local_path'] != f'media/{sha}.jpg':
             raise ValueError('Invalid local image identity')
-        data = (Path(state_dir) / image['local_path']).read_bytes()
+        data = bundle_io.read_bytes(Path(state_dir) / image['local_path'])
         if hashlib.sha256(data).hexdigest() != sha:
             raise ValueError('Local image does not match reviewed rights record')
         image_url = f'/{assets}/{sha}.jpg'
@@ -1530,7 +1531,14 @@ def listing_page_html(page_items, page_number, page_count, archive_items=None, s
 
 
 def article_path(job):
-    """Readable slug URL; the job id remains the stable suffix identity."""
+    """Use the first published address even after headline/kind corrections."""
+    frozen = slugs.load_frozen_aliases().get('/uutiset/' + job['id'] + '/')
+    if frozen:
+        return frozen.lstrip('/')
+    recorded = getattr(job, 'published_path', None)
+    if recorded:
+        from .addresses import validate
+        return validate(job['id'], recorded)
     prefix = "selittaja-" if _job_kind(job) == "explainer" else ""
     return "uutiset/" + prefix + slugs.article_slug(job["id"], _job_title(job)) + "/"
 
@@ -1572,7 +1580,7 @@ THEME_BUNDLE = "css/portal.bundle.css"
 
 def theme_bundle(static_root):
     """Join only sibling sheets. Relative URLs keep the same CSS base directory."""
-    parts = [(static_root / name).read_bytes() for name in THEME_SHEETS]
+    parts = [bundle_io.read_bytes(static_root / name) for name in THEME_SHEETS]
     # File-scoped directives could become invalid or affect neighbouring rules.
     if any(part.startswith(b"\xef\xbb\xbf") or re.search(
             rb"@(?:import|charset|namespace)\b", part, re.I) for part in parts):
@@ -1583,7 +1591,7 @@ def theme_bundle(static_root):
 def asset_url(assets, name):
     """Stable content version: returning browsers must not mix release assets."""
     source = ROOT / ('cutover' if name == 'analytics.js' else 'static') / name
-    version = hashlib.sha256(source.read_bytes()).hexdigest()[:12]
+    version = hashlib.sha256(bundle_io.read_bytes(source)).hexdigest()[:12]
     return f'/{assets}/versioned/{version}/{name}' if assets == "mvp-assets" else f'/{assets}/{name}?v={version}'
 
 
@@ -1645,7 +1653,7 @@ def page(title, body, canonical_path=None, head_meta="", readability_present=Tru
     if readability_present:
         style_links += f'<link rel="stylesheet" href="{asset_url(assets, "style-readability.css")}">'
     banner = "" if public else '<div class="preview">Yksityinen esikatselu · ei julkaistu</div>'
-    consent = ((ROOT / "static/consent.html").read_text() if public else "")
+    consent = (bundle_io.read_text(ROOT / "static/consent.html") if public else "")
     if public:
         for name in ('analytics.js', 'consent.js'):
             consent = consent.replace(f'/{assets}/{name}', asset_url(assets, name))
@@ -1965,7 +1973,7 @@ def render_paginated_archive(output_dir, base_path, items, heading, page_title, 
     prune_stale_paginated_children(archive_root / "sivu", page_count)
     if public:
         aliases = output_dir / "mvp-assets/archive-pages.json"
-        counts = json.loads(aliases.read_text()) if aliases.exists() else {}
+        counts = json.loads(bundle_io.read_text(aliases)) if aliases.exists() else {}
         counts[base_path] = paginated_listing_path(base_path, 2 if page_count > 1 else 1)
         atomic_write(aliases, json.dumps(counts, ensure_ascii=False, sort_keys=True) + "\n")
     rss_alt = (f'<link rel="alternate" type="application/rss+xml" title="{esc(rss_title)}" '
@@ -2058,10 +2066,19 @@ def guide_directory_html(catalogue, note):
     return body + "</div>"
 
 
+@bundle_io.cached_reads
 def render_site(store, output_dir, state_dir=None, public=False, include_ids=None, verify_policy_ids=None, snapshot=None, correction_version=None):
     if public:
         index_policy.verify_policy()
     jobs = [j for j in store.articles() if include_ids is None or j["id"] in include_ids]
+    from .store import Store
+    import sqlite3
+    if public and isinstance(getattr(store, "db", None), sqlite3.Connection):
+        address_store = store if isinstance(store, Store) else Store(store.db, state_dir)
+        with store.db:
+            for job in jobs:
+                address_store.record_address(job)
+        jobs = [address_store.bind_address(job) for job in jobs]
     assets = "mvp-assets" if public else "assets"
     # Re-check stored decisions before writing any page; source-derived HTML is always escaped.
     articles = []
@@ -2226,7 +2243,7 @@ def render_site(store, output_dir, state_dir=None, public=False, include_ids=Non
         front_slice = edition_preview.order(visible[:PAGE_SIZE])
         front_lead, front_latest, _, front_sections = homepage_inventory(front_slice, visible, edition_preview, guide_now)
         features = [items[0] for _, items in front_sections]
-        for item in features:
+        for item in features + front_latest + front_slice:
             item[0]["_responsive_feature"] = True
         priority = ([front_lead] if front_lead else [])
         priority += [item for item in visible if item[0]["_responsive_new"]]
@@ -2346,7 +2363,8 @@ def render_site(store, output_dir, state_dir=None, public=False, include_ids=Non
             original_packet, canonical = amendment
             check_article(rendered_page, original_packet, draft, canonical=canonical)
         write_page(output_dir / article_path(job) / "index.html", rendered_page,
-                   public and bool(verify_policy_ids) and job['id'] not in verify_policy_ids)
+                   retired=renditions.retired if renditions else (),
+                   preserve_candidates=public and bool(verify_policy_ids) and job['id'] not in verify_policy_ids)
         if job["id"] not in duplicate_ids | resolved_roads and not withdrawn:
             listing_items.append((job, draft, link, date, fixture,
                                   None if alert_label(job) else image, None if alert_label(job) else image_url))
@@ -2567,8 +2585,8 @@ def render_site(store, output_dir, state_dir=None, public=False, include_ids=Non
     kunta_data_url = f'/{assets}/{oma_kunta.JSON_FILE}?v={hashlib.sha256(kunta_bytes).hexdigest()[:12]}'
     weather_data_url = f'/{assets}/{frontpage.HEADER_FILE}'
     atomic_write(output_dir / assets / oma_kunta.JSON_FILE, kunta_bytes)
-    atomic_write(output_dir / assets / oma_kunta.JS_FILE, (ROOT / "static" / oma_kunta.JS_FILE).read_bytes())
-    atomic_write(output_dir / assets / tanaan.JS_FILE, (ROOT / "static" / tanaan.JS_FILE).read_bytes())
+    atomic_write(output_dir / assets / oma_kunta.JS_FILE, bundle_io.read_bytes(ROOT / "static" / oma_kunta.JS_FILE))
+    atomic_write(output_dir / assets / tanaan.JS_FILE, bundle_io.read_bytes(ROOT / "static" / tanaan.JS_FILE))
     atomic_write(
         output_dir / "oma-kunta/index.html",
         oma_kunta.render(kunta_dataset, assets, asset_url(assets, oma_kunta.JS_FILE),
@@ -2614,9 +2632,9 @@ def render_site(store, output_dir, state_dir=None, public=False, include_ids=Non
     # byte-for-byte into the current assets namespace, so the CSS keeps resolving its
     # own nested images and the built site ships the exact audited bytes.
     static_root = ROOT / "static"
-    atomic_write(output_dir / "favicon.ico", (static_root / "favicon.ico").read_bytes())
+    atomic_write(output_dir / "favicon.ico", bundle_io.read_bytes(static_root / "favicon.ico"))
     for sheet in sorted((static_root / "css").glob("*.css")):
-        atomic_write(output_dir / assets / "css" / sheet.name, sheet.read_bytes())
+        atomic_write(output_dir / assets / "css" / sheet.name, bundle_io.read_bytes(sheet))
     if public:
         bundle = theme_bundle(static_root)
         if bundle is not None:
@@ -2624,7 +2642,7 @@ def render_site(store, output_dir, state_dir=None, public=False, include_ids=Non
     for source_image in sorted((static_root / "images").rglob("*")):
         if source_image.is_file():
             relative = source_image.relative_to(static_root / "images")
-            atomic_write(output_dir / assets / "images" / relative, source_image.read_bytes())
+            atomic_write(output_dir / assets / "images" / relative, bundle_io.read_bytes(source_image))
     atomic_write(output_dir / assets / frontpage.HEADER_FILE, frontpage.header_data(snapshot))
     # Normal publication and site refresh both call this renderer, then bind every
     # generated asset in the release manifest. No per-article freshness token.
@@ -2640,40 +2658,54 @@ def render_site(store, output_dir, state_dir=None, public=False, include_ids=Non
                  story_recommendations.latest_data(articles, article_path, category_display,
                                                    story_title_key, guide_now, thumbnails))
     atomic_write(output_dir / assets / story_recommendations.SCRIPT_FILE,
-                 (static_root / story_recommendations.SCRIPT_FILE).read_bytes())
+                 bundle_io.read_bytes(static_root / story_recommendations.SCRIPT_FILE))
     atomic_write(output_dir / "_headers", (
         f'/{assets}/{story_recommendations.LATEST_FILE}\n'
         '  Content-Type: application/json; charset=utf-8\n'
         '  Cache-Control: public, max-age=0, must-revalidate\n'
         '  X-Content-Type-Options: nosniff\n'))
-    atomic_write(output_dir / assets / "header.js", (static_root / "header.js").read_bytes())
-    atomic_write(output_dir / assets / "portal.js", (static_root / "portal.js").read_bytes())
-    atomic_write(output_dir / assets / "frontpage.js", (static_root / "frontpage.js").read_bytes())
+    atomic_write(output_dir / assets / "header.js", bundle_io.read_bytes(static_root / "header.js"))
+    atomic_write(output_dir / assets / "portal.js", bundle_io.read_bytes(static_root / "portal.js"))
+    atomic_write(output_dir / assets / "frontpage.js", bundle_io.read_bytes(static_root / "frontpage.js"))
     if public:
-        atomic_write(output_dir / assets / "search.js", (static_root / "search.js").read_bytes())
+        atomic_write(output_dir / assets / "search.js", bundle_io.read_bytes(static_root / "search.js"))
     # Root /assets/style.css is the small compatibility layer (consent, skip/focus,
     # 44px controls) that loads after the imported theme sheets.
-    atomic_write(output_dir / assets / "style.css", (static_root / "style.css").read_bytes())
+    atomic_write(output_dir / assets / "style.css", bundle_io.read_bytes(static_root / "style.css"))
     # Reading-quality layer, kept separate so the base design stays untouched.
     readability = static_root / "style-readability.css"
     if readability.exists():
-        atomic_write(output_dir / assets / "style-readability.css", readability.read_bytes())
+        atomic_write(output_dir / assets / "style-readability.css", bundle_io.read_bytes(readability))
     if public:
-        atomic_write(output_dir / assets / "analytics.js", (ROOT / "cutover/analytics.js").read_text())
-        atomic_write(output_dir / assets / "consent.js", (ROOT / "static/consent.js").read_text())
+        atomic_write(output_dir / assets / "analytics.js", bundle_io.read_text(ROOT / "cutover/analytics.js"))
+        atomic_write(output_dir / assets / "consent.js", bundle_io.read_text(ROOT / "static/consent.js"))
         # IndexNow key file: proves site ownership to participating search engines.
         atomic_write(output_dir / indexing.key_name(), indexing.INDEXNOW_KEY)
     if public:
         # Immutable caching is restricted to URLs that actually include their
         # content version. Unversioned JSON/feed/HTML stays short and revalidates.
+        from .hosting import ASSET
+        requested = set()
+        for rendered in output_dir.rglob('*.html'):
+            if rendered.is_file() and not rendered.is_symlink():
+                requested.update(ASSET.findall(bundle_io.read_text(rendered)))
         for path in list((output_dir / assets).rglob("*")):
             if not path.is_file() or "versioned" in path.relative_to(output_dir / assets).parts:
                 continue
             name = path.relative_to(output_dir / assets).as_posix()
             if name.endswith((".css", ".js")):
-                data = path.read_bytes()
+                data = bundle_io.read_bytes(path)
                 version = hashlib.sha256(data).hexdigest()[:12]
-                atomic_write(output_dir / assets / "versioned" / version / name, data)
+                destination = output_dir / assets / "versioned" / version / name
+                if destination.relative_to(output_dir).as_posix() not in requested:
+                    continue
+                if destination.is_symlink():
+                    raise ValueError('Linked versioned asset')
+                if destination.exists():
+                    if bundle_io.read_bytes(destination) != data:
+                        raise ValueError('Versioned asset bytes changed')
+                else:
+                    atomic_write(destination, data)
         atomic_write(output_dir / "_headers", """/*
   Cache-Control: public, max-age=0, must-revalidate
 /mvp-assets/versioned/*

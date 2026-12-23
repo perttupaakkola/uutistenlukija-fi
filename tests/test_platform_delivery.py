@@ -32,16 +32,16 @@ class PlatformDelivery(unittest.TestCase):
             site.atomic_write(root / url[1:], raw)
             queue = responsive.Renditions(root, site.atomic_write)
             self.assertEqual(queue.candidates(image, url, 'hero'), [])
-            with patch.object(responsive, 'MAX_NEW_FILES', 2):
+            with patch.object(responsive, 'MAX_NEW_FILES', 1):
                 queue.prepare([item])
-            self.assertEqual(queue.files, 2)
+            self.assertEqual(queue.files, 1)
             self.assertLessEqual(queue.bytes, responsive.MAX_NEW_BYTES)
             # Until hero renditions exist, an article still uses the original.
             self.assertEqual(queue.candidates(image, url, 'hero'), [])
-            self.assertEqual(len(queue.candidates(image, url, 'portal-feed-item__thumb')), 2)
+            self.assertEqual(len(queue.candidates(image, url, 'portal-feed-item__thumb')), 1)
             second = responsive.Renditions(root, site.atomic_write)
             second.prepare([item])
-            self.assertEqual(second.files, 3)
+            self.assertEqual(second.files, 2)
             candidates = second.candidates(image, url, 'hero')
             self.assertEqual(candidates[-1], url + ' 1536w')
             third = responsive.Renditions(root, site.atomic_write)
@@ -54,7 +54,7 @@ class PlatformDelivery(unittest.TestCase):
         raw, image = self.image()
         url = '/mvp-assets/' + image['sha256'] + '.jpg'
         item = ({'status': 'approved'}, {}, '/uutiset/test/', '', '', image, url)
-        with tempfile.TemporaryDirectory() as work, patch.object(responsive, 'MAX_NEW_FILES', 2):
+        with tempfile.TemporaryDirectory() as work, patch.object(responsive, 'MAX_NEW_FILES', 1):
             root = Path(work)
             site.atomic_write(root / url[1:], raw)
             responsive.tick_budget(123)
@@ -63,11 +63,11 @@ class PlatformDelivery(unittest.TestCase):
                 first.prepare([item])
                 second = responsive.Renditions(root, site.atomic_write)
                 second.prepare([item])
-                self.assertEqual((first.files, second.files), (2, 0))
+                self.assertEqual((first.files, second.files), (1, 0))
                 responsive.tick_budget(456)
                 third = responsive.Renditions(root, site.atomic_write)
                 third.prepare([item])
-                self.assertEqual(third.files, 2)
+                self.assertEqual(third.files, 1)
             finally:
                 responsive.tick_budget(None)
 
@@ -75,7 +75,7 @@ class PlatformDelivery(unittest.TestCase):
         raw, image = self.image()
         url = '/mvp-assets/' + image['sha256'] + '.jpg'
         item = ({'status': 'approved'}, {}, '/uutiset/test/', '', '', image, url)
-        with tempfile.TemporaryDirectory() as work, patch.object(responsive, 'MAX_NEW_FILES', 2):
+        with tempfile.TemporaryDirectory() as work, patch.object(responsive, 'MAX_NEW_FILES', 1):
             root = Path(work)
             site.atomic_write(root / url[1:], raw)
             first = responsive.Renditions(root, site.atomic_write, 'deployment-a')
@@ -83,14 +83,14 @@ class PlatformDelivery(unittest.TestCase):
             # Another tick, but the prior batch has not deployed yet.
             second = responsive.Renditions(root, site.atomic_write, 'deployment-a')
             second.prepare([item])
-            self.assertEqual((first.files, second.files), (2, 0))
+            self.assertEqual((first.files, second.files), (1, 0))
             # A confirmed next deployment permits the next bounded batch.
             third = responsive.Renditions(root, site.atomic_write, 'deployment-b')
             third.prepare([item])
-            self.assertEqual(third.files, 2)
+            self.assertEqual(third.files, 1)
 
     def test_new_already_rendered_story_precedes_archive_backfill(self):
-        with tempfile.TemporaryDirectory() as work, patch.object(responsive, 'MAX_NEW_FILES', 10):
+        with tempfile.TemporaryDirectory() as work, patch.object(responsive, 'MAX_NEW_FILES', 6):
             root = Path(work)
             items = []
             for name, color in [('lead', '#082867'), ('old', '#888888'), ('new', '#ffffff')]:
@@ -102,9 +102,9 @@ class PlatformDelivery(unittest.TestCase):
             queue = responsive.Renditions(root, site.atomic_write)
             queue.prepare(items)
             new, old = items[2], items[1]
-            self.assertEqual(len(queue.candidates(new[5], new[6], 'hero')), 4)
+            self.assertEqual(len(queue.candidates(new[5], new[6], 'hero')), 3)
             self.assertEqual(queue.candidates(old[5], old[6], 'portal-feed-item__thumb'), [])
-            self.assertEqual(queue.files, 10)
+            self.assertEqual(queue.files, 6)
 
     def test_legacy_dimensions_are_measured_without_changing_the_rights_record(self):
         raw, image = self.image()

@@ -4,12 +4,14 @@ The article, social metadata, full-size fallback and historical image identity
 all keep the same original. Only the renderer needs Pillow. The release checker
 can verify both content addresses and the story link with the standard library.
 """
+from news_mvp import bundle_io
 import hashlib
 import html
 import io
 import json
 import re
 import sqlite3
+import time
 
 from .image_wording import AI_TERMS_URL, generated_credit_html
 
@@ -96,12 +98,12 @@ def home_candidates(items, output_dir, write, *, lead_link=None):
         if not _eligible(image, url):
             continue
         sha = image["sha256"]
-        raw = (output_dir / url.lstrip("/")).read_bytes()
+        raw = bundle_io.read_bytes(output_dir / url.lstrip("/"))
         if hashlib.sha256(raw).hexdigest() != sha:
             raise ValueError("Responsive original differs from reviewed image")
         pixels = image["pixels"]
         lead = link == lead_link if lead_link is not None else position == 0
-        widths = LEAD_WIDTHS if lead else THUMB_WIDTHS
+        widths = (800, 1280) if lead else (320,)
         parts = _renditions(raw, (pixels["width"], pixels["height"]), widths)
         if not parts:
             continue
@@ -236,6 +238,15 @@ MAX_NEW_FILES = 96
 MAX_NEW_BYTES = 4 * 1024 * 1024
 MAX_CHANGED_ARTICLES = 64
 ALL_WIDTHS = (160, 320, 640, 800, 1280)
+# Three derived files: 320px thumbnails and 800/1280px heroes. Offer existing
+# 160/640px files until retired, without generating new ones. Originals cover
+# larger displays without upscaling or changing reviewed pixels.
+PICTURE_WIDTHS = (320, 800, 1280)
+# Leaves room for a year of article originals, pages, archives and retained
+# script/style versions below 15,000 total files, including retiring renditions.
+# Begin retiring archive extras 320 slots early: over 14 days of five stories/day
+# (210 files), plus a complete 96-file batch, while cached pages keep working.
+MAX_RENDITION_FILES = 7300
 _tick_budget = None
 
 
@@ -311,7 +322,7 @@ class Renditions:
         if self.progress_path.parent.is_symlink() or self.progress_path.is_symlink():
             raise ValueError("Linked responsive progress file")
         if base_token is not None and self.progress_path.exists():
-            saved = json.loads(self.progress_path.read_text())
+            saved = json.loads(bundle_io.read_text(self.progress_path))
             if not isinstance(saved, dict):
                 raise ValueError("Invalid responsive progress record")
             if saved.get("base") == base_token:
@@ -328,7 +339,15 @@ class Renditions:
                        {"files": 0, "bytes": 0, "articles": set()})
         self.files, self.bytes = 0, 0
         self.changed_articles = self.budget["articles"]
+        self.retired_path = output / 'mvp-assets/responsive-retired.json'
+        if self.retired_path.is_symlink():
+            raise ValueError('Linked responsive retirement record')
+        self.retired = json.loads(bundle_io.read_text(self.retired_path)) if self.retired_path.exists() else {}
+        if not isinstance(self.retired, dict) or any(not FILENAME.fullmatch(name) or type(stamp) is not int
+                                                   for name, stamp in self.retired.items()):
+            raise ValueError('Invalid responsive retirement record')
         self.available = {}
+        self.inventory_count = 0
         directory = output / DIRECTORY
         if directory.is_symlink() or directory.parent.is_symlink():
             raise ValueError("Unexpected linked responsive image directory")
@@ -337,9 +356,10 @@ class Renditions:
                 match = FILENAME.fullmatch(path.name)
                 if path.is_symlink() or not path.is_file() or not match:
                     raise ValueError("Unexpected responsive image file")
-                if hashlib.sha256(path.read_bytes()).hexdigest() != match[3]:
+                if hashlib.sha256(bundle_io.read_bytes(path)).hexdigest() != match[3]:
                     raise ValueError("Responsive bytes differ from content address")
                 self.available.setdefault(match[1], {})[int(match[2])] = path
+                self.inventory_count += 1
 
     def prepare(self, items):
         # New stories, then front page / first category slices (caller order),
@@ -350,7 +370,49 @@ class Renditions:
         ordered = list(unique.values())
         urgent = [item for index, item in enumerate(ordered)
                   if index == 0 or item[0].get("_responsive_new") or item[0].get("_responsive_feature") or item[0].get("status") == "approved"]
-        batches = [(ALL_WIDTHS, urgent), (THUMB_WIDTHS, ordered), (LEAD_WIDTHS, ordered)]
+        urgent_shas = {item[5].get('sha256') for item in urgent if item[5]}
+        # Extras with no current/previous/cached dependency can be reclaimed oldest
+        # first. Referenced bytes survive the cache window; never delete originals.
+        from . import hosting
+        retained = hosting.capture_assets(self.output)
+        now = int(time.time() // 86400) * 86400
+        protected = set(retained['previous']) | {name for name, stamp in retained['last_seen'].items()
+                                                if stamp >= now - hosting.RETENTION_SECONDS}
+        from .editorial import timestamp
+        ages = {item[5].get('sha256'): timestamp(item[0]['created_at']).timestamp()
+                for item in ordered if item[5] and item[0].get('created_at')}
+        extras = sorted((ages.get(sha, path.stat().st_mtime), sha, width, path)
+                        for sha, sizes in self.available.items() if sha not in urgent_shas
+                        for width, path in sizes.items()
+                        if (width == 160 and 320 in sizes) or (width == 640 and 800 in sizes))
+        needed = sum(sum(w not in self.available.get(item[5].get('sha256'), {})
+                         for w in PICTURE_WIDTHS) for item in urgent if item[5])
+        retirement_target = max(0, self.inventory_count + needed - max(0, MAX_RENDITION_FILES - 320))
+        for _, sha, width, path in extras:
+            if len(self.retired) >= retirement_target:
+                break
+            self.retired.setdefault(path.name, int(now // 86400) * 86400)
+        # A newly featured old picture can reuse its existing larger resources.
+        for sha in urgent_shas:
+            for path in self.available.get(sha, {}).values():
+                self.retired.pop(path.name, None)
+        disposable = sorted((ages.get(sha, path.stat().st_mtime), sha, width, path)
+                            for sha, sizes in self.available.items() if sha not in urgent_shas
+                            for width, path in sizes.items() if ((width == 160 and 320 in sizes) or (width == 640 and 800 in sizes))
+                            and path.relative_to(self.output).as_posix() not in protected)
+        def room():
+            while self.inventory_count >= MAX_RENDITION_FILES and disposable:
+                _, sha, width, path = disposable.pop(0)
+                path.unlink()
+                del self.available[sha][width]
+                self.retired.pop(path.name, None)
+                self.inventory_count -= 1
+            return self.inventory_count < MAX_RENDITION_FILES
+        self.retired = {name: stamp for name, stamp in self.retired.items()
+                        if (self.output / DIRECTORY / name).is_file()}
+        if self.retired or self.retired_path.exists():
+            self.write(self.retired_path, json.dumps(self.retired, sort_keys=True) + '\n')
+        batches = [(PICTURE_WIDTHS, urgent), ((320,), ordered)]
         for widths, batch in batches:
             for job, draft, link, date, fixture, image, url in batch:
                 if (not image or not image.get("local_path") or not image.get("sha256")
@@ -372,7 +434,7 @@ class Renditions:
                         (link not in self.progress["articles"] and
                          len(self.progress["articles"]) >= MAX_CHANGED_ARTICLES)):
                     continue
-                raw = (self.output / url[1:]).read_bytes()
+                raw = bundle_io.read_bytes(self.output / url[1:])
                 if hashlib.sha256(raw).hexdigest() != sha:
                     raise ValueError("Responsive original differs from reviewed image")
                 from .site import image_dimensions
@@ -380,7 +442,8 @@ class Renditions:
                 if not size or max(size) > 4096:
                     continue
                 for width, data in _renditions(raw, size, missing).items():
-                    if (self.budget["files"] >= MAX_NEW_FILES or self.budget["bytes"] + len(data) > MAX_NEW_BYTES or
+                    if (not room() or
+                            self.budget["files"] >= MAX_NEW_FILES or self.budget["bytes"] + len(data) > MAX_NEW_BYTES or
                             self.progress["files"] >= MAX_NEW_FILES or self.progress["bytes"] + len(data) > MAX_NEW_BYTES):
                         break
                     path = self.output / DIRECTORY / f"{sha}-{width}-{hashlib.sha256(data).hexdigest()}.jpg"
@@ -395,6 +458,7 @@ class Renditions:
                     self.write(path, data)
                     have[width] = path
                     self.files += 1
+                    self.inventory_count += 1
                     self.bytes += len(data)
                     self.budget["files"] += 1
                     self.budget["bytes"] += len(data)
@@ -414,6 +478,7 @@ class Renditions:
             return []
         widths = LEAD_WIDTHS if slot in ("lead", "hero", "section-feature") else THUMB_WIDTHS
         have = self.available.get(image.get("sha256"), {})
+        have = {width: path for width, path in have.items() if path.name not in self.retired}
         parts = [f"/{have[w].relative_to(self.output).as_posix()} {w}w" for w in widths if w in have]
         if parts:
             from .site import image_dimensions
@@ -502,7 +567,7 @@ def canonical_article(markup, image, files=None):
     return re.sub(r'<img\b[^>]*>', lambda m: re.sub(r' (?:srcset|sizes)="[^"]*"', "", m[0]), markup)
 
 
-def keep_existing_candidates(markup, previous):
+def keep_existing_candidates(markup, previous, retired=()):
     """Ordinary news must not rewrite older pages just to advance media backfill.
 
     Keep the old alternatives only when every other byte is identical. The
@@ -511,6 +576,8 @@ def keep_existing_candidates(markup, previous):
     """
     def original(value):
         return re.sub(r'<img\b[^>]*>', lambda m: re.sub(r' (?:srcset|sizes)="[^"]*"', '', m[0]), value)
+    if any(name in previous for name in retired):
+        return markup
     return previous if previous and original(markup) == original(previous) else markup
 
 
@@ -520,7 +587,7 @@ def check_bundle(root, files, reviewed=None):
     for name in files:
         if not name.endswith(".html"):
             continue
-        markup = (root / name).read_text()
+        markup = bundle_io.read_text(root / name)
         if not re.search(r"\bsrcset\b|<(?:picture|source)\b", markup, re.I):
             continue
         nodes = list(_amendment_nodes(_amendment_fragment(markup)))
@@ -540,7 +607,7 @@ def check_bundle(root, files, reviewed=None):
                 raise ValueError("Missing responsive destination")
             from .release_contract import _ImageSources
             parser = _ImageSources()
-            parser.feed((root / name).read_text())
+            parser.feed(bundle_io.read_text(root / name))
             heroes = [item for item in parser.images if item["hero"]]
             attrs = images[0]
             slots = {name for tag, a, _ in children if tag == "div"

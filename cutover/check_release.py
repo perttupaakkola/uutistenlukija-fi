@@ -5,12 +5,14 @@ from pathlib import Path
 import sys
 # The actual script invocation starts with cutover/ on sys.path.
 sys.path.insert(0,str(Path(__file__).resolve().parent.parent))
-from news_mvp import responsive, text_only
+from news_mvp import bundle_io, hosting, responsive, slugs, text_only
 from news_mvp.release_contract import deployment_media, check_article, check_related_thumbnails
 
 
+@bundle_io.cached_reads
 def check(root, receipt):
     root = Path(root).resolve()
+    capacity = hosting.check_hosting(root)
     if receipt.get('public_release_authorized') is not True or receipt.get('hermes_step') != 5:
         raise ValueError('Public release has not been authorized')
     if receipt.get('origin') != 'https://uutistenlukija.fi' or receipt.get('ga4_id') != 'G-35XERS8V6J':
@@ -24,17 +26,19 @@ def check(root, receipt):
         if receipt.get('new_article_files') != [article_file] or article_file not in receipt.get('files', {}):
             raise ValueError('Amendment requires exact nonempty canonical article list')
     if text_only.REVIEW_SHA in binding:
-        canonical = receipt['origin'] + '/' + text_only.article_file(
-            receipt['packet'], receipt['draft']).removesuffix('index.html')
+        canonical = receipt['origin'] + '/' + slugs.receipt_article_file(receipt).removesuffix('index.html')
+    if canonical is None and site_refresh:
+        canonical = receipt['origin'] + '/' + slugs.receipt_article_file(receipt).removesuffix('index.html')
     files=receipt['files']
     if not files or 'index.html' not in files:
         raise ValueError('Missing release files')
     actual={str(p.relative_to(root)) for p in root.rglob('*') if p.is_file()}
     if actual != set(files):
         raise ValueError('Release file set changed')
+    slugs.check_frozen_aliases(root)
     for name,sha in files.items():
         file=root/name
-        if not file.resolve().is_relative_to(root) or hashlib.sha256(file.read_bytes()).hexdigest()!=sha:
+        if not file.resolve().is_relative_to(root) or hashlib.sha256(bundle_io.read_bytes(file)).hexdigest()!=sha:
             raise ValueError('Release bytes changed: '+name)
     article_files = receipt['new_article_files']
     if site_refresh:
@@ -47,7 +51,7 @@ def check(root, receipt):
         if 'amendment' in binding:
             canonical = binding['amendment']['public_metadata']['canonical']
     for name in ['index.html']+article_files:
-        data=(root/name).read_text()
+        data=bundle_io.read_text(root/name)
         if any(s in data for s in ('noindex,nofollow','Yksityinen esikatselu','keksitty uutinen','example.invalid')):
             raise ValueError('Private or fixture page in public release')
     if binding['image_sha256'] is not None:
@@ -56,11 +60,11 @@ def check(root, receipt):
             raise ValueError('Required reviewed image missing from bundle')
     if receipt.get('schema_version') in (2, 3, 4, text_only.SCHEMA):
         from news_mvp import current_facts
-        facts = json.loads((root / current_facts.FILE).read_text()) if current_facts.FILE in files else None
+        facts = json.loads(bundle_io.read_text(root / current_facts.FILE)) if current_facts.FILE in files else None
         if facts and facts['header_sha256'] != files.get('mvp-assets/header-data.json'):
             raise ValueError('Current facts/header manifest mismatch')
         for name in article_files:
-            html = (root/name).read_text()
+            html = bundle_io.read_text(root/name)
             projected = current_facts.article_packet(receipt['packet'], html, facts)
             check_article(html,receipt['packet'],receipt['draft'], canonical=canonical,
                           status_projection=projected.get('article_status') if projected != receipt['packet'] else None)
@@ -68,7 +72,7 @@ def check(root, receipt):
         name = href.lstrip('/')+'index.html'
         if name not in files:
             raise ValueError('Related story is absent from release')
-        return (root/name).read_text()
+        return bundle_io.read_text(root/name)
     reviewed = {}
     if "draft" in receipt:
         reviewed = {name: receipt["draft"].get("image") for name in article_files}
@@ -82,7 +86,7 @@ def check(root, receipt):
             reviewed[view['route'][1:] + 'index.html'] = view['draft']['image']
     for name in files:
         if name.startswith('uutiset/') and name.endswith('/index.html'):
-            article = (root/name).read_text()
+            article = bundle_io.read_text(root/name)
             if ('data-source-correction="1"' in article) != (name in corrected_files):
                 raise ValueError('Missing or unexpected reviewed source correction')
             check_related_thumbnails(article,related_target)
@@ -95,9 +99,11 @@ def check(root, receipt):
         reviewed.update({row["article_file"]: row["draft"].get("image")
                          for row in receipt["image_backfill"]})
     responsive.check_bundle(root, files, reviewed)
+    if 'hosting' in receipt and receipt['hosting'].get('capacity') != capacity:
+        raise ValueError('Hosting receipt usage differs from final bundle')
     return len(files)
 
 
 if __name__=='__main__':
     import sys
-    print(check(sys.argv[1],json.loads(Path(sys.argv[2]).read_text())))
+    print(check(sys.argv[1],json.loads(bundle_io.read_text(Path(sys.argv[2])))))

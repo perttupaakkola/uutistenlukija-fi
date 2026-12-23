@@ -48,6 +48,10 @@ class BundleLegacyRedirects(unittest.TestCase):
         self.state=case.state
         self.root=case.root
         self.site=Path(self.state)/'live-site'
+        # A reviewed historic address, rather than a newly generated alias.
+        frozen=patch('news_mvp.slugs.load_frozen_aliases',return_value={
+            '/uutiset/'+self.current['id']+'/': self.canonical()})
+        frozen.start();self.addCleanup(frozen.stop)
 
     def bundle(self):
         with database(self.state) as store,patch('news_mvp.publish.cmd',return_value=base.COMMIT):
@@ -315,11 +319,12 @@ class BundleLegacyRedirects(unittest.TestCase):
         stale=self.site/'_redirects'
         stale.parent.mkdir(parents=True,exist_ok=True)
         stale.write_text('/mainosta/* / 301\n/perustajakumppanuus/* / 301\n')
-        with patch('news_mvp.publish.slugs.is_legacy_hash_path',return_value=False):
+        with patch('news_mvp.slugs.load_frozen_aliases',return_value={}):
             site,receipt=self.bundle()
         self.assertFalse(stale.exists(),'stale wildcard rules survived an empty rule set')
         self.assertNotIn('_redirects',receipt['files'])
-        self.assertEqual(check(site,receipt),len(receipt['files']))
+        with patch('news_mvp.slugs.load_frozen_aliases',return_value={}):
+            self.assertEqual(check(site,receipt),len(receipt['files']))
 
     def test_alias_union_refuses_duplicate_chain_and_loop(self):
         slug=self.canonical()

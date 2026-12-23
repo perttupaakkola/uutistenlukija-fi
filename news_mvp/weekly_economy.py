@@ -435,6 +435,12 @@ def stored_results(state_dir, start, end):
             "SELECT j.id,j.created_at,j.packet,j.draft FROM jobs j JOIN publications p "
             "ON p.job_id=j.id WHERE p.status='deployed' AND j.created_at>=? AND j.created_at<? "
             "ORDER BY j.created_at", (start.isoformat(), (end + timedelta(days=1)).isoformat())).fetchall()
+        from .addresses import AddressedJob
+        paths = (dict(db.execute('SELECT job_id,path FROM article_addresses')) if
+                 db.execute("SELECT 1 FROM sqlite_master WHERE name='article_addresses'").fetchone() else {})
+        rows = [AddressedJob(row) for row in rows]
+        for row in rows:
+            row.published_path = paths.get(row['id'])
     finally:
         db.close()
     result = []
@@ -446,7 +452,8 @@ def stored_results(state_dir, start, end):
             from .source_policy import check_copy
             check_copy(packet, draft)
             text = "\n".join([draft["summary"], *[p["text"] for p in draft["paragraphs"]]])
-            url = "https://uutistenlukija.fi/uutiset/" + article_slug(row["id"], draft["title"]) + "/"
+            from .site import article_path
+            url = "https://uutistenlukija.fi/" + article_path(row)
             result.append(result_summary(packet["earnings"], packet.get("earnings_baseline"),
                                          draft["title"], url, text, row["created_at"]))
         except (TypeError, ValueError, KeyError):

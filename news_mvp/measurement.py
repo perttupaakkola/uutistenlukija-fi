@@ -1380,6 +1380,12 @@ def _load_deployed_rows(state_dir):
                      FROM jobs AS j JOIN publications AS p ON p.job_id = j.id
                     WHERE p.status = 'deployed' ORDER BY j.id"""
             ).fetchall()
+        from .addresses import AddressedJob
+        paths = (dict(connection.execute('SELECT job_id,path FROM article_addresses')) if
+                 connection.execute("SELECT 1 FROM sqlite_master WHERE name='article_addresses'").fetchone() else {})
+        rows = [AddressedJob(row) for row in rows]
+        for row in rows:
+            row.published_path = paths.get(row['id'])
     except sqlite3.Error as error:
         raise _LiveEvidenceError("deployment catalog schema unavailable") from error
     finally:
@@ -1419,7 +1425,7 @@ def _catalog(state_dir, timeout):
             if not isinstance(draft, dict):
                 raise ValueError
             from .site import article_path
-            candidate_path = normalize_url(SITE_ORIGIN + "/" + article_path({"id": identifier, "draft": draft}))
+            candidate_path = normalize_url(SITE_ORIGIN + "/" + article_path(source))
             if candidate_path is None or not candidate_path.startswith("/uutiset/"):
                 raise ValueError
         except (ValueError, TypeError, KeyError, json.JSONDecodeError):

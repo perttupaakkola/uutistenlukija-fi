@@ -31,6 +31,12 @@ class BundleAliases(unittest.TestCase):
         self.current=case.ready();case.packet=json.loads(self.current["packet"]);case.draft=json.loads(self.current["draft"])
         self.state=case.state
         self.site=Path(self.state)/'live-site'
+        # These tests exercise historical aliases. New IDs have no implicit
+        # alias; declare the two historical addresses explicitly in the fixture.
+        historical={f'/uutiset/{identifier}/': '/'+article_path(dict(self.current,id=identifier))
+                    for identifier in (self.current['id'], RETIRED)}
+        frozen=patch('news_mvp.slugs.load_frozen_aliases',return_value=historical)
+        frozen.start();self.addCleanup(frozen.stop)
 
     def bundle(self):
         with database(self.state) as store,patch('news_mvp.publish.cmd',return_value=base.COMMIT):
@@ -120,7 +126,7 @@ class BundleAliases(unittest.TestCase):
         # Every real job id is a digest, so today this release always owns at least the
         # current article's alias; the empty branch keeps a future id scheme (or a release
         # with no alias at all) from inheriting another release's wildcards.
-        with patch('news_mvp.publish.slugs.is_legacy_hash_path',return_value=False):
+        with patch('news_mvp.slugs.load_frozen_aliases',return_value={}):
             # A previous release left blanket rules behind; this release owns no rule.
             stale=self.site/'_redirects'
             stale.parent.mkdir(parents=True,exist_ok=True)
@@ -128,7 +134,8 @@ class BundleAliases(unittest.TestCase):
             site,receipt=self.bundle()
         self.assertFalse(stale.exists(),'stale _redirects rules survived an empty rule set')
         self.assertNotIn('_redirects',receipt['files'])
-        self.assertEqual(check(site,receipt),len(receipt['files']))
+        with patch('news_mvp.slugs.load_frozen_aliases',return_value={}):
+            self.assertEqual(check(site,receipt),len(receipt['files']))
 
 
 if __name__=='__main__':

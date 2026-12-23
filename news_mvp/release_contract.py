@@ -1112,6 +1112,10 @@ def _reconstruct_official(packet, directory, intake_packet):
 
 
 def receipt_media(receipt):
+    if 'hosting' in receipt:
+        if not isinstance(receipt['hosting'], dict) or not isinstance(receipt['hosting'].get('capacity'), dict):
+            raise ValueError('Invalid hosting receipt report')
+        receipt = {key: value for key, value in receipt.items() if key != 'hosting'}
     if 'source_corrections' in receipt:
         from .source_amendment import receipt_binding
         return receipt_binding(receipt)

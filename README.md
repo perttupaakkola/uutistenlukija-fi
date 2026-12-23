@@ -72,6 +72,35 @@ for illustrated stories too. A refresh retains schema 4 and its original anchor.
 - `ops/test.py` — complete offline suite in up to three memory-bounded processes; exits
   0 only for GREEN. See [test commands and resource limits](ops/TESTING.md).
 - `python3 -B -m unittest discover -s tests` — serial diagnostic discovery.
+- `python3 -B -m news_mvp.hosting SITE --project` — offline final-bundle capacity
+  check and one-year file projection. The same guard runs in the release consumer,
+  after archive redirects are added: warnings start at 80% of Pages limits and
+  builds stop at 95% (1,900 redirects, 19,000 files, 23.75 MiB per file, 95 header
+  rules). Total bytes are reported; Pages documents no aggregate byte ceiling.
+  Limits: [Pages platform](https://developers.cloudflare.com/pages/platform/limits/),
+  [redirects](https://developers.cloudflare.com/pages/configuration/redirects/),
+  [headers](https://developers.cloudflare.com/pages/configuration/headers/).
+- `python3 -B ops/hosting_audit.py SITE` — read-only destination check for all
+  1,409 frozen hash aliases, five new-article replays, rendition references and
+  the file projection. New articles use their readable canonical address only.
+  Historical alias changes require explicit review of `frozen_hash_aliases.json`
+  and its inventory pin; they are never inferred from new jobs.
+- Public builds retain versioned scripts/styles and old image renditions used by
+  current or previous pages, plus dependencies seen within 14 days. Cleanup only
+  removes renderer-owned derived assets. New local pictures have 320px thumbnails
+  and 800/1280px lead/hero renditions; existing 160/640px files remain offered.
+  New and front-page pictures precede archive thumbnail backfill. The total
+  rendition ceiling is 7,300, including cached retirement dependencies. At 320
+  slots of headroom, oldest archive extra sizes stop being offered; their bytes
+  remain through the previous release and 14-day cache window before deletion.
+- Article routes are write-once in `jobs.sqlite.article_addresses`, in the same
+  transaction as publication admission. Historical frozen targets take precedence.
+  Migration uses deployed publication identities and exact live canonicals for
+  stories published after the freeze. Address metadata does not change reviewed
+  job bytes or existing correction evidence.
+- Release receipts expose capacity usage/warnings, omitted historical aliases and
+  missing previous assets under the stable `hosting` key. The consumer verifies
+  capacity against the final bundle; missing current dependencies still fail.
 - `python3 -B -m news_mvp live-tick --config config.json` — one scheduled tick.
 - `python3 -B -m news_mvp requeue-failed --config config.json [--job ID]` — reset failed
   publications for retry (fixed-bug recovery); the normal publish path re-validates

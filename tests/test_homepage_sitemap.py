@@ -80,11 +80,18 @@ class HomepageSitemap(unittest.TestCase):
             self.assertEqual(archives, [], 'equivalent archives leave the sitemap')
             targets = ['/tuoreimmat' + path for path in expected_archives]
             self.assertEqual([p for p in relative if p.startswith('/tuoreimmat/sivu/')], targets)
-            rules = (site/'_redirects').read_text().splitlines()
+            redirect_file = site/'_redirects'
+            rules = redirect_file.read_text().splitlines() if redirect_file.exists() else []
             self.assertEqual([line for line in rules if line.startswith('/sivu/')],
                              [f'{src} {dst} 301' for src,dst in zip(expected_archives,targets)])
             self.assertFalse(set(line.split()[0] for line in rules) & set(relative))
             for filename in ['_redirects','sitemap.xml']:
+                if filename == '_redirects' and not rules:
+                    # A new article adds no hash alias. After archive shrink,
+                    # an empty rule set has neither a file nor a receipt entry.
+                    self.assertFalse(redirect_file.exists())
+                    self.assertNotIn(filename,receipt['files'])
+                    continue
                 self.assertEqual(receipt['files'][filename],hashlib.sha256((site/filename).read_bytes()).hexdigest())
             self.assertNotIn('/sivu/1/',relative,'page 1 is the homepage, never an archive')
             self.assertFalse((site/'sivu/1').exists())

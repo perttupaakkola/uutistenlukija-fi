@@ -1,4 +1,5 @@
 """One existing GitHub/Pages executor; SQLite remembers the exact release identity."""
+from news_mvp import bundle_io
 import base64
 import hashlib
 import json
@@ -353,12 +354,12 @@ def is_github_resubmit_400(code, text):
 
 
 def guard(config_path):
-    if json.loads(Path(config_path).read_text())['enabled'] is not True:
+    if json.loads(bundle_io.read_text(Path(config_path)))['enabled'] is not True:
         raise ValueError('Controller stopped')
-    authorize(json.loads(Path(config_path).read_text()))
+    authorize(json.loads(bundle_io.read_text(Path(config_path))))
     if cmd('git','status','--porcelain','--untracked-files=no'):
         raise ValueError('Commit source changes before publishing')
-    drain=json.loads((Path(json.loads(Path(config_path).read_text())['state_dir'])/'cutover/drain-verified.json').read_text())
+    drain=json.loads(bundle_io.read_text(Path(json.loads(Path(config_path).read_text())['state_dir'])/'cutover/drain-verified.json'))
     if drain['legacy_processes_active'] or drain['legacy_actions_active']:
         raise ValueError('Legacy writers have not drained')
 
@@ -410,7 +411,7 @@ def guide_content_hashes(site):
     for path in (*GUIDE_PATHS, *INDEXNOW_HUB_PATHS):
         page_path = Path(site) / path.strip('/') / 'index.html'
         if page_path.is_file():
-            result['https://uutistenlukija.fi' + path] = hashlib.sha256(page_path.read_bytes()).hexdigest()
+            result['https://uutistenlukija.fi' + path] = hashlib.sha256(bundle_io.read_bytes(page_path)).hexdigest()
     return result
 
 
@@ -566,7 +567,7 @@ def _published_news_metadata(site,path,title,published):
     if index is None:
         return None
     try:
-        html=index.read_text(encoding='utf-8')
+        html=bundle_io.read_text(index, encoding='utf-8')
     except (OSError,UnicodeDecodeError):
         return None
     parser=_NewsPageMetadata()
@@ -646,7 +647,7 @@ def _published_page(site,path):
     if index is None:
         return False
     try:
-        html=index.read_text(encoding='utf-8')
+        html=bundle_io.read_text(index, encoding='utf-8')
     except (OSError,UnicodeDecodeError):
         return False
     return _canonical_links(html)==['https://uutistenlukija.fi/'+path]
@@ -673,7 +674,7 @@ def _recent_news_metadata(site,eligible_ids,rows,now):
             raw_draft=row['draft']
             draft=json.loads(raw_draft) if isinstance(raw_draft,(str,bytes)) else raw_draft
             title=draft['title']
-            path=article_path({'id':identifier,'draft':raw_draft})
+            path=article_path(row)
             if (published < cutoff or published > now or not _valid_xml_text(title)
                     or not title.strip() or len(title)>160):
                 continue
@@ -724,7 +725,7 @@ def _write_recrawl_sitemap(site, now):
     submitted in Search Console, never linked from robots.txt, and disappears after its end date.
     """
     target = site/'sitemap-poistuvat.xml'
-    data = json.loads((Path(__file__).parent.parent/'data/recrawl_noindex.json').read_text(encoding='utf-8'))
+    data = json.loads(bundle_io.read_text(Path(__file__).parent.parent/'data/recrawl_noindex.json', encoding='utf-8'))
     if now.date().isoformat() > data['until']:
         target.unlink(missing_ok=True)
         return
@@ -788,8 +789,12 @@ def _serves_public_content(source,files,pages):
     return any(path.startswith(source_path+'/') for path in files)
 
 
+@bundle_io.cached_reads
 def public_bundle(store,job,state,*,site_refresh=False,correction_version=None,prior_files=None):
     index_policy.verify_policy()
+    from .store import Store
+    address_store = store if isinstance(store, Store) else Store(store.db, state)
+    job = address_store.bind_address(job)
     if correction_version is None:
         source_amendment.require_idle(store)
     source_amendment.check_predecessors(store, [job])
@@ -846,6 +851,10 @@ def public_bundle(store,job,state,*,site_refresh=False,correction_version=None,p
     if (not current and 'amendment' not in binding and packet.get('publication_basis') is not None
             and (site_refresh or text_only.REVIEW_SHA not in binding)):
         verify_intake(packet,state,archive_image_only=bool(corrections))
+    with store.db:
+        address_store.record_address(job)
+    job = address_store.bind_address(job)
+    amendment_rows[job['id']] = job
     site=Path(state)/'live-site'  # Never reads or overlays the abandoned public-history tree.
     if current:
         site = Path(state) / 'source-corrections' / correction_version / 'site'
@@ -855,6 +864,11 @@ def public_bundle(store,job,state,*,site_refresh=False,correction_version=None,p
     # redirects silently lost the reviewed mappings. Eligibility of each mapping is judged
     # later, against the pages this render actually wrote.
     mappings=load_legacy_redirects()['mappings']
+    from . import hosting
+    previous_assets_root = Path(state)/'live-site' if current else site
+    previous_assets = hosting.capture_assets(previous_assets_root)
+    if current:
+        hosting.seed_assets(site, previous_assets, previous_assets_root, atomic_write)
     # Only the article being published now must satisfy today's policy digest; the archive
     # was released under the policy in force then and is bound to its captured bytes.
     from .frontpage import load
@@ -995,21 +1009,9 @@ def public_bundle(store,job,state,*,site_refresh=False,correction_version=None,p
             source=mapping['source']
             if _serves_public_content(source,files,pages):
                 raise ValueError('Legacy mapping source already serves public content: '+source)
-    # Bare hash URLs for the eligible articles get an additive 301 to their readable slug.
-    # These are generated, not editorial: the source is the article's own legacy hash
-    # identity and the target is the canonical path this same render wrote for that same id.
-    # They deliberately skip the public-content check - the bundle may hold content at the
-    # legacy path (an alias page or a leftover) and the rule is still that article's old URL
-    # resolving to its new one - but the union below still refuses duplicates, chains and
-    # loops, and no rule may ever target the homepage or a wildcard.
-    aliases=[]
-    for identifier,path in written.items():
-        if not slugs.is_legacy_hash_path(identifier):
-            continue
-        source='/uutiset/'+identifier+'/'
-        if source=='/'+path:
-            continue  # a self-alias is not a redirect
-        aliases.append((source,'/'+path))
+    # Preserve only reviewed historical addresses, bound to their exact original
+    # canonical destination. New articles consume no redirect rule.
+    aliases=slugs.frozen_aliases(written)
     lines=archives.redirect_lines(legacy_redirect_lines(mappings,eligible,aliases), archive_redirects)
     index_policy.quarantine_old_renders(site, (
         (row['id'], '/' + article_path(row)) for row in store.articles() if row['id'] not in ids
@@ -1021,7 +1023,7 @@ def public_bundle(store,job,state,*,site_refresh=False,correction_version=None,p
     archives.verify_access(site, distinct, article_urls)
     # Stable archive exits move in one redirect file. Pages does not support
     # host-level redirects here; the www rule is an operator zone setting.
-    for base_path, last in json.loads((site/'mvp-assets/archive-pages.json').read_text()).items():
+    for base_path, last in json.loads(bundle_io.read_text(site/'mvp-assets/archive-pages.json')).items():
         if last != base_path:
             lines.append(base_path + 'viimeinen/ ' + last + ' 302')
     if lines:
@@ -1036,7 +1038,9 @@ def public_bundle(store,job,state,*,site_refresh=False,correction_version=None,p
     # Check every deployed exclusion even if it is ineligible for a hash alias.
     index_policy.check_bundle(site, set(eligible) | (article_urls & index_policy.NOINDEX_PATHS),
                               archive_redirects, technology_populated)
-    files = {str(p.relative_to(site)): hashlib.sha256(p.read_bytes()).hexdigest()
+    hosting.retain_assets(site, previous_assets, atomic_write,
+                          previous_root=previous_assets_root)
+    files = {str(p.relative_to(site)): hashlib.sha256(bundle_io.read_bytes(p)).hexdigest()
              for p in sorted(site.rglob('*')) if p.is_file()}
     source_commit = cmd('git','rev-parse','HEAD')
     if current:
@@ -1046,6 +1050,9 @@ def public_bundle(store,job,state,*,site_refresh=False,correction_version=None,p
                                  site_refresh=site_refresh, corrections=corrections)
         if versions:
             receipt['source_corrections'] = versions
+    receipt['hosting'] = {'capacity': hosting.check_hosting(site),
+                          'omitted_aliases': slugs.omitted_aliases(written),
+                          'missing_previous_assets': sorted(set(previous_assets.get('missing', [])))}
     train_files = junavahti_release.receipt_files(receipt['files'])
     if junavahti_release.product_digest(train_files) != junavahti_release.snapshot_digest(state):
         raise ValueError('Junavahti exports differ from the selected snapshot')
@@ -1093,7 +1100,7 @@ def upload_blob(site,data,force=False,reachable=frozenset()):
         return expected
     checkpoint=Path(site).parent/'uploaded-git-blobs'/expected
     if checkpoint.exists() and not force and time.time()-checkpoint.stat().st_mtime<CHECKPOINT_TRUST_SECONDS:
-        if checkpoint.read_text()!=expected+'\n':raise ValueError('Uploaded Git blob checkpoint changed')
+        if bundle_io.read_text(checkpoint)!=expected+'\n':raise ValueError('Uploaded Git blob checkpoint changed')
         return expected
     actual=paced_blob_post(data)
     if actual!=expected:raise ValueError('Uploaded Git blob identity mismatch')
@@ -1210,7 +1217,7 @@ def refresh_old_checkpoints(site, shas, reachable=frozenset()):
     for sha in set(shas) - set(reachable):
         checkpoint = folder/sha
         try:
-            if now - checkpoint.stat().st_mtime >= CHECKPOINT_TRUST_SECONDS and checkpoint.read_text() == sha+'\n':
+            if now - checkpoint.stat().st_mtime >= CHECKPOINT_TRUST_SECONDS and bundle_io.read_text(checkpoint) == sha+'\n':
                 old.append(sha)
         except OSError:
             continue
@@ -1509,8 +1516,8 @@ def prepare_commit_tree(site,receipt,distrust_checkpoints=False):
     entries=[{'path':name,'mode':'100644','type':'blob','sha':source_ids[name]} for name in paths]
     entries += [{'path':'public','mode':'040000','type':'tree','sha':public_tree},
         {'path':'release/release.json','mode':'100644','type':'blob','sha':blob(json.dumps(receipt,ensure_ascii=False,indent=2).encode())},
-        {'path':'.github/workflows/deploy.yml','mode':'100644','type':'blob','sha':blob((ROOT/'ops/deploy.yml').read_bytes())},
-        {'path':'.github/workflows/source-validation.yml','mode':'100644','type':'blob','sha':blob((ROOT/'ops/source-validation.yml').read_bytes())}]
+        {'path':'.github/workflows/deploy.yml','mode':'100644','type':'blob','sha':blob(bundle_io.read_bytes(ROOT/'ops/deploy.yml'))},
+        {'path':'.github/workflows/source-validation.yml','mode':'100644','type':'blob','sha':blob(bundle_io.read_bytes(ROOT/'ops/source-validation.yml'))}]
     tree=incremental_tree(entries,base,reupload=reupload)
     return parent,tree
 
@@ -1680,6 +1687,21 @@ def _read_live(url):
         if status != 200:
             raise ValueError('Live readback did not return HTTP 200')
         return response.read()
+
+
+def _read_article(job, binding, read):
+    """New articles have one address. Only frozen history may use old readback."""
+    path = '/' + article_path(job)
+    url = 'https://uutistenlukija.fi' + path
+    try:
+        return url, read(url)
+    except urllib.error.HTTPError as error:
+        source = '/uutiset/' + job['id'] + '/'
+        if (error.code != 404 or text_only.REVIEW_SHA in binding or
+                slugs.load_frozen_aliases().get(source) != path):
+            raise
+        legacy = 'https://uutistenlukija.fi' + source
+        return legacy, read(legacy)
 
 
 def _superseded_preparation(row, refresh_id):
@@ -1959,7 +1981,7 @@ def site_refresh(config, config_path):
             if not artifact.exists():
                 cmd('gh','run','download',str(run['databaseId']),'--repo',REPO,
                     '--name','live-deployment','--dir',str(receipt_dir))
-            live = json.loads(artifact.read_text())
+            live = json.loads(bundle_io.read_text(artifact))
             expected = {'release_kind':'site_refresh','remote_commit':row['remote_commit'],
                         'source_commit':row['source_commit'],'anchor_job_id':row['anchor_job_id'],
                         'job_id':row['anchor_job_id'],'packet_sha256':publication['packet_sha'],
@@ -2109,9 +2131,13 @@ def publish(store,job,state,config_path):
     if packet.get('publication_basis') is not None and text_only.REVIEW_SHA not in binding:
         from .backfill import active
         verify_intake(packet,state,archive_image_only=active(store,job['id']) is not None)
+    from .store import Store
+    address_store = store if isinstance(store, Store) else Store(store.db, state)
     with store.db:
+        address_store.record_address(job)
         store.db.execute('INSERT OR IGNORE INTO publications(job_id,packet_sha,draft_sha,image_sha,source_commit,status) VALUES(?,?,?,?,?,?)',
             (job['id'],digest(packet),digest(draft),binding['image_sha256'],cmd('git','rev-parse','HEAD'),'preparing'))
+    job = address_store.bind_address(job)
     row=dict(store.db.execute('SELECT * FROM publications WHERE job_id=?',(job['id'],)).fetchone())
     if row['packet_sha']!=digest(packet) or row['draft_sha']!=digest(draft) or row['image_sha']!=binding['image_sha256']:raise ValueError('Publication packet changed')
     if row['status']=='deployed':return {'status':'idle','job_id':job['id'],'remote_commit':row['remote_commit']}
@@ -2253,7 +2279,7 @@ def publish(store,job,state,config_path):
         receipt_dir.mkdir(parents=True,exist_ok=True)
         if not (receipt_dir/'live-deployment.json').exists():
             cmd('gh','run','download',str(run['databaseId']),'--repo',REPO,'--name','live-deployment','--dir',str(receipt_dir))
-        live=json.loads((receipt_dir/'live-deployment.json').read_text())
+        live=json.loads(bundle_io.read_text(receipt_dir/'live-deployment.json'))
         if (live['remote_commit'] != row['remote_commit'] or live['packet_sha256'] != row['packet_sha']
                 or live['draft_sha256'] != row['draft_sha'] or live['image_sha256'] != row['image_sha']):
             raise ValueError('Deployment article identity mismatch')
@@ -2276,7 +2302,6 @@ def publish(store,job,state,config_path):
         corrections=release_records(store,job['id'])
         if corrections and live.get('image_backfill_sha256')!=digest(corrections):
             raise ValueError('Deployment archive correction binding mismatch')
-        url='https://uutistenlukija.fi/'+article_path(job)
         def read(url):
             with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0'}),timeout=25) as r:return r.read()
         # URL-scheme migration: a deployment dispatched before slugs shipped published the
@@ -2284,14 +2309,7 @@ def publish(store,job,state,config_path):
         # Read whichever form this exact deployment actually produced, and record which one,
         # so reconciliation is not wedged by the scheme change. The canonical URL written to
         # the receipt is still the slug, which is what the site will serve going forward.
-        legacy_url='https://uutistenlukija.fi/uutiset/'+job['id']+'/'
-        try:
-            html=read(url)
-        except urllib.error.HTTPError as error:
-            if error.code!=404 or url==legacy_url or text_only.REVIEW_SHA in binding:
-                raise
-            html=read(legacy_url)
-            url=legacy_url
+        url,html=_read_article(job, binding, read)
         image_sha=None
         if row['image_sha'] is not None:
             image=read('https://uutistenlukija.fi/mvp-assets/'+row['image_sha']+'.jpg')

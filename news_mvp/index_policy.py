@@ -1,4 +1,5 @@
 """Reviewed news exclusions and offline checks on the actual candidate pages."""
+from news_mvp import bundle_io
 import hashlib
 from copy import deepcopy
 from functools import lru_cache
@@ -22,7 +23,7 @@ def _load():
     try:
         if _FILE.is_symlink():
             raise ValueError("Unexpected linked policy")
-        rows = json.loads(_FILE.read_text(encoding="utf-8"))
+        rows = json.loads(bundle_io.read_text(_FILE, encoding="utf-8"))
     except (OSError, ValueError) as error:
         raise ValueError("Unreadable search_noindex.json") from error
     if not isinstance(rows, list) or not rows:
@@ -123,7 +124,7 @@ class PageSignals(HTMLParser):
 def read_signals(file):
     # Re-read the current file; only the exact-byte parse is shared. Every
     # caller gets its own parser and all policy/path decisions remain live.
-    return deepcopy(_parsed_signals(file.read_text(encoding="utf-8"), PageSignals))
+    return deepcopy(_parsed_signals(bundle_io.read_text(file, encoding="utf-8"), PageSignals))
 
 
 @lru_cache(maxsize=128)
@@ -167,9 +168,9 @@ def quarantine_old_renders(root, inactive):
         if storage.is_symlink():
             raise ValueError("Invalid archive of unreleased renders")
         storage.mkdir(mode=0o700, exist_ok=True)
-        sha = hashlib.sha256(page.read_bytes()).hexdigest()
+        sha = hashlib.sha256(bundle_io.read_bytes(page)).hexdigest()
         dest = storage / (identifier[:12] + "-" + sha + ".html")
-        if dest.is_symlink() or (dest.exists() and dest.read_bytes() != page.read_bytes()):
+        if dest.is_symlink() or (dest.exists() and bundle_io.read_bytes(dest) != bundle_io.read_bytes(page)):
             raise ValueError("Unreleased article evidence conflict")
         page.replace(dest)
 
@@ -190,7 +191,7 @@ def preserve_reviewed_holds(previous, staging, prior_files, articles):
         page = page_file(previous, path)
         if prior_files[name] != approved or page is None:
             raise ValueError("Reconcile unlisted article before correction: " + name)
-        data = page.read_bytes()
+        data = bundle_io.read_bytes(page)
         if hashlib.sha256(data).hexdigest() != approved:
             raise ValueError("Local hold differs from prior release")
         # A held page may have unique local images absent from the job set.
@@ -200,7 +201,7 @@ def preserve_reviewed_holds(previous, staging, prior_files, articles):
             if (prior_files.get(asset) != sha or original.parent.is_symlink() or
                     original.is_symlink() or not original.is_file()):
                 raise ValueError("Held article image is missing or unverified")
-            pixels = original.read_bytes()
+            pixels = bundle_io.read_bytes(original)
             if hashlib.sha256(pixels).hexdigest() != sha:
                 raise ValueError("Held article image changed")
             atomic_write(staging / asset, pixels)
@@ -225,7 +226,7 @@ def check_article_files(root, articles, aliases):
     for name, sha in HOLD_PROPOSALS.items():
         path = "/" + name.removesuffix("index.html")
         page = page_file(root, path)
-        if name in allowed or page is None or hashlib.sha256(page.read_bytes()).hexdigest() != sha:
+        if name in allowed or page is None or hashlib.sha256(bundle_io.read_bytes(page)).hexdigest() != sha:
             continue
         signals = read_signals(page)
         if (signals.canonicals != [ORIGIN + path] or not signals.excluded or

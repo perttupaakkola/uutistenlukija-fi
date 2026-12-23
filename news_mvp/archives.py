@@ -1,4 +1,5 @@
 """Consolidate only equivalent, freshly rendered archive pages before hashing."""
+from news_mvp import bundle_io
 import json
 import re
 from xml.etree import ElementTree
@@ -85,7 +86,7 @@ def listing(root, path):
     if not file:
         raise ValueError("Missing or linked listing: " + path)
     parsed = Listing()
-    parsed.feed(file.read_text(encoding="utf-8"))
+    parsed.feed(bundle_io.read_text(file, encoding="utf-8"))
     parsed.close()
     if parsed.canonicals != [ORIGIN + path] or parsed.excluded:
         raise ValueError("Listing must be self-canonical and indexable: " + path)
@@ -136,12 +137,12 @@ def consolidate(root, redirects, distinct):
     """Keep distinct archives reachable even between two consolidated neighbours."""
     for source, target in distinct.items():
         file = page_file(root, source)
-        body = file.read_text(encoding="utf-8")
+        body = bundle_io.read_text(file, encoding="utf-8")
         for old, new in redirects.items():
             body = body.replace(f'href="{old}"', f'href="{new}"')
         atomic_write(file, body)
         latest = page_file(root, target)
-        body = latest.read_text(encoding="utf-8")
+        body = bundle_io.read_text(latest, encoding="utf-8")
         if body.count("</main>") != 1:
             raise ValueError("Cannot link to distinct archive")
         link = f'<p class="empty-recovery"><a href="{source}">Etusivun arkisto</a></p>'
@@ -183,5 +184,5 @@ def verify_access(root, distinct, articles):
             or not articles.issuperset(seen)):
         raise ValueError("Latest archive differs from the published story feed")
     for source, target in distinct.items():
-        if f'href="{source}"' not in page_file(root, target).read_text(encoding="utf-8"):
+        if f'href="{source}"' not in bundle_io.read_text(page_file(root, target), encoding="utf-8"):
             raise ValueError("Unlinked distinct archive")
