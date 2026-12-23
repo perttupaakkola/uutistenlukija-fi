@@ -187,5 +187,22 @@ class NewsSitemapBundleCallsite(unittest.TestCase):
         self.assertIsNone(home.find('news:news',NS))
 
 
+class RecrawlSitemap(unittest.TestCase):
+    def test_lists_only_hidden_pages_and_expires(self):
+        import tempfile
+        from datetime import datetime, timezone
+        from pathlib import Path
+        from news_mvp import index_policy, publish
+        with tempfile.TemporaryDirectory() as folder:
+            site = Path(folder)
+            publish._write_recrawl_sitemap(site, datetime(2026, 12, 23, tzinfo=timezone.utc))
+            text = (site/'sitemap-poistuvat.xml').read_text(encoding='utf-8')
+            paths = [part.split('</loc>')[0] for part in text.split('<loc>https://uutistenlukija.fi')[1:]]
+            self.assertTrue(paths)
+            self.assertLessEqual(set(paths), index_policy.NOINDEX_PATHS)
+            publish._write_recrawl_sitemap(site, datetime(2027, 4, 2, tzinfo=timezone.utc))
+            self.assertFalse((site/'sitemap-poistuvat.xml').exists())
+
+
 if __name__=='__main__':
     unittest.main()

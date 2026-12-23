@@ -709,6 +709,25 @@ def _article_sitemap_entries(identifiers,title_by_id,article_mod,news_by_id,*,pa
     return entries
 
 
+def _write_recrawl_sitemap(site, now):
+    """Pages hidden from search that Google still listed when checked, with the day their noindex was added.
+
+    Google drops a page only after reading it again, and these have left the main sitemap. The file is
+    submitted in Search Console, never linked from robots.txt, and disappears after its end date.
+    """
+    target = site/'sitemap-poistuvat.xml'
+    data = json.loads((Path(__file__).parent.parent/'data/recrawl_noindex.json').read_text(encoding='utf-8'))
+    if now.date().isoformat() > data['until']:
+        target.unlink(missing_ok=True)
+        return
+    if any(index_policy.indexable(path) for path, _ in data['pages']):
+        raise ValueError('Recrawl sitemap may list only pages hidden from search')
+    atomic_write(target, '<?xml version="1.0" encoding="UTF-8"?>'
+                 '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
+                 ''.join(_sitemap_url_entry('https://uutistenlukija.fi' + path, day)
+                         for path, day in data['pages']) + '</urlset>')
+
+
 def _bundle_content(site):
     """Every public name in the bundle: real file paths and the directories serving a page.
 
@@ -942,6 +961,7 @@ def public_bundle(store,job,state,*,site_refresh=False,correction_version=None,p
                  technology_populated=technology_populated))
     atomic_write(site/'404.html',missing_page(archive_exit, technology_populated=technology_populated))
     atomic_write(site/'robots.txt','User-agent: *\nAllow: /\nSitemap: https://uutistenlukija.fi/sitemap.xml\n')
+    _write_recrawl_sitemap(site, news_now)
     from . import llms_exports
     _guides_list, _services_cat = llms_exports._build_guides_and_catalogue(news_now)
     atomic_write(site/'llms.txt', _llms_txt(
