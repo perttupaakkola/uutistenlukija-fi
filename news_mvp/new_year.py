@@ -176,6 +176,9 @@ EARLY_UNTIMED = (
     ('uv26-helsinki-kansalaistori', 'Helsinki (Kansalaistori): pyroshow hieman ennen klo 18'),
     ('uv26-seinajoki-lakeudenpuisto', 'Seinäjoki (Lakeudenpuisto): tilaisuus klo 19 alkaen, ilotulitus tervehdysten jälkeen'),
     ('uv26-iitti-kausala', 'Iitti (Kausalan tori): vastaanotto klo 19 alkaen, päätteeksi ilotulitus'),
+    ('uv26-sulkava-tori', 'Sulkava (tori): vastaanotto klo 18, ohjelmassa ilotulitus'),
+    ('uv26-lapinlahti-varpaisjarvi', 'Lapinlahti (Varpaisjärven tori): puhe klo 19, sen jälkeen ilotulitus'),
+    ('uv26-lapinlahti-kunnantalo', 'Lapinlahti (kunnantalo): puhe klo 20.50, sen jälkeen ilotulitus'),
     ('uv26-taivalkoski-taivalvaara', 'Taivalkoski (Taivalvaara): ohjelmaa klo 19–21.10, mukana ilotulitus'),
     ('uv26-simo-simoniemi', 'Simo (Simoniemen ranta): klo 19 alkaen, pienimuotoinen ilotulitus'),
 )
