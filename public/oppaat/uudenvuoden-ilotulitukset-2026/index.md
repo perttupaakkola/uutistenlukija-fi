@@ -456,6 +456,33 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 
 - **Kirkkonummi, keskustan urheilupuisto**: to 31.12.2026 – musiikin tahtiin ajoitettu ilotulitus klo 18.00–18.10 keskustan urheilupuistossa (Vanha Rantatie 8), maksuton ja kaikille avoin. Järjestäjinä kunta, Kirkkonummen Ilotulitustaideyhdistys ja paikalliset toimijat. Lähialueella voi olla ajoneuvojen siirtokehotuksia. ([Kirkkonummen kunta 22.12.2026](https://kirkkonummi.fi/kirkkonummella-jarjestetaan-jalleen-perinteinen-uudenvuoden-ilotulitus/))
 
+## Alkuillan ilotulitukset lapsiperheille: klo 17–21 kellonajan mukaan
+
+Näillä paikkakunnilla ilotulitus alkaa jo alkuillasta torstaina 31.12.2026, joten pienetkin ehtivät mukaan. Merkintä ”noin” tarkoittaa, että järjestäjä on ilmoittanut ajan suunnilleen. Lähteet ja tarkemmat ohjeet ovat kunkin paikkakunnan kohdalla.
+
+- **Klo 17.00**: Askola (Korttia), Järvenpää (Haarajoki), Kuusamo (Ruka)
+- **Klo 18.00**: Heinola (satama), Hirvensalmi (Lahnaniemi), Iisalmi (Kirkkoaukio), Kauhava (Härmän Kylpylä), Kerava (Aurinkomäki), Kirkkonummi (keskustan urheilupuisto), Mikkeli (Pankalampi), Oripää (Mahdollisuuksien aukio), Paimio (Jokipuisto), Pomarkku (keskusta), Rauma (Kaaron koulu), Sipoo (Nikkilä), Turku (Kupittaa)
+- **Klo 18.10**: Kittilä (kirkonkylä)
+- **Klo 18.15**: Kouvola (Kauppakeskus Veturi)
+- **Klo 18.30**: Joensuu (Hammaslahti), Pori (Raatihuone ja Eteläranta, pyroshow), Rusko (Vahto), Äänekoski (Monitoimiaukio ja Rantapuisto)
+- **Klo 19.00**: Kemi (Kontionkadun asukaspuisto), Kuopio (Kaislastenlahti), Lieksa (Vuonislahti), Nurmes (Nurmeksen kauppatori), Vihti (Nummela)
+- **Klo 19.20**: Kiuruvesi (seurakuntatalon puistoalue) noin
+- **Klo 19.30**: Eurajoki (liikuntakeskus), Laitila (Wirvoitusjuomatehdas)
+- **Klo 19.45**: Luumäki (Taavetin linnoitus)
+- **Klo 19.50**: Oulu (Rotuaari, tuli- ja pyroshow)
+- **Klo 20.00**: Askola (Askola-Areena), Imatra (Imatrankoski), Inari (Saariselkä), Kaarina (keskusta), Kuhmo (Kuhmo-talo), Kurikka (Kiuaskallio), Lappeenranta (Satamatori), Lieto (Hyvättylänpuisto), Siikalatva (Piippola) noin, Siilinjärvi (Kunnonpaikka), Ylöjärvi (Liikuntakeskus ja jäähalli)
+- **Klo 20.15**: Raahe (Härkätori)
+- **Klo 20.30**: Pudasjärvi (keskusta)
+- **Klo 21.00**: Heinola (Vierumäki), Joensuu (Eno), Kangasala (Kuhmalahti), Kemi (Sisäsatama), Kuopio (Kivennapa), Kuopio (Tahko), Laukaa (Peurunka), Nurmijärvi (Krannila) noin, Posio (Himmerkki), Sotkamo (Vuokatti), Tammela (Liesjärvi), Varkaus (Huruslahti)
+
+Tarkkaa kellonaikaa ei ole ilmoitettu:
+
+- Helsinki (Kansalaistori): pyroshow hieman ennen klo 18
+- Seinäjoki (Lakeudenpuisto): tilaisuus klo 19 alkaen, ilotulitus tervehdysten jälkeen
+- Iitti (Kausalan tori): vastaanotto klo 19 alkaen, päätteeksi ilotulitus
+- Taivalkoski (Taivalvaara): ohjelmaa klo 19–21.10, mukana ilotulitus
+- Simo (Simoniemen ranta): klo 19 alkaen, pienimuotoinen ilotulitus
+
 ## Jyväskylä: ei kaupungin ilotulitusta 2026
 
 Jyväskylän kaupunki ei järjestä uudenvuoden ilotulitusta tänäkään vuonna. Uudenvuodenaattona on kaksi maksutonta tapahtumaa: lapsiperheille Mäki-Matin perhepuistossa klo 14–17 ja 13–20-vuotiaille Veturitalleilla klo 18–23. [Jyväskylän kaupunki 18.12.2026](https://www.jyvaskyla.fi/uutiset/2026-12-18_uutta-vuotta-juhlitaan-jyvaskylassa-nuorten-ja-lapsiperheiden-tapahtumissa-kaupunki-ei-jarjesta).
