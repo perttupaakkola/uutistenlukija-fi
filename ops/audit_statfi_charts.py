@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Read-only inventory of published StatFi charts; renders only to explicit scratch."""
 import argparse
+import gzip
 import json
 from pathlib import Path
 import sqlite3
@@ -21,13 +22,13 @@ def published(state):
             "ORDER BY j.created_at")]
 
 
-def audit(state, scratch):
+def audit(state, scratch, *, cohort=None):
     scratch = Path(scratch).resolve(); state = Path(state).resolve()
     if scratch.is_relative_to(state):
         raise ValueError('Audit output must be outside production state')
     scratch.mkdir(parents=True, exist_ok=True)
     results = []
-    for i, row in enumerate(published(state)):
+    for i, row in enumerate(published(state) if cohort is None else cohort):
         packet, draft = json.loads(row['packet']), json.loads(row['draft'])
         result = dict(index=i, job_id=row['id'], title=draft['title'], source_url=row['source_url'],
                       chart=False, reason='', previous_ai=packet.get('image',{}).get('generated') is True)
@@ -52,7 +53,7 @@ def report(results):
     lines = ['# Tilastokeskuksen kuvioauditointi', '',
         f'Koodi: `{VERSION}`. Julkaistuja juttuja {len(results)}. Kuvio {count}/{len(results)} '
         f'({count/len(results):.1%}); ei kuviota {len(results)-count}.', '',
-        'Tietokanta avattiin SQLite mode=ro -tilassa. Alkuperäiset lähde- ja oikeuskaappaukset '
+        'Elävä inventaario käyttää SQLite mode=ro -tilaa; jäädytetty kohortti luetaan erillisestä auditointitiedostosta. Alkuperäiset lähde- ja oikeuskaappaukset '
         'tarkistettiin verify_intake(archive_image_only=True) -reitillä. Kuvia piirrettiin vain '
         'scratch-hakemistoon. Ei mallikutsuja, julkaisua tai tuotantotilan muutoksia.', '',
         '| # | Juttu ja lähde | Tulos ja syy / luvut |', '|---|---|---|']
@@ -70,11 +71,18 @@ def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--state',required=True); parser.add_argument('--scratch',required=True)
     parser.add_argument('--report',required=True)
+    parser.add_argument('--cohort',type=Path,help='Frozen read-only JSON/gzip job rows for a stable before/after cohort')
     args=parser.parse_args()
     output=Path(args.report).resolve()
     if output.is_relative_to(Path(args.state).resolve()):
         parser.error('Report must be outside production state')
-    results=audit(args.state,args.scratch); output.write_text(report(results))
+    cohort=None
+    if args.cohort:
+        raw=args.cohort.read_bytes()
+        cohort=json.loads(gzip.decompress(raw) if args.cohort.suffix=='.gz' else raw)
+        if not isinstance(cohort,list) or any(not isinstance(row,dict) or not {'id','source_url','packet','draft'}<=row.keys() for row in cohort):
+            parser.error('Invalid frozen cohort rows')
+    results=audit(args.state,args.scratch,cohort=cohort); output.write_text(report(results))
     print(f"{sum(r['chart'] for r in results)}/{len(results)} charts; {output}")
 
 

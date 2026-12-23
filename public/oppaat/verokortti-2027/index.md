@@ -122,7 +122,7 @@ Uuden verokortin eli muutosverokortin voi tilata OmaVerossa heti kun vuoden 2027
 3. **Sivutulot, etuudet tai uusi eläke:** Tarkista OmaVeron ennakkoperinnän päätökseltä, että kaikki tulot ovat mukana. Jos sait ensimmäisen eläkepäätöksen marras–joulukuussa 2026 eikä eläke näy vuoden 2027 päätöksellä, tilaa eläketulon verokortti itse.
 4. **Matkakulut yli 900 € tai kotitalousvähennys:** Jos haluat hyödyntää yli 900 euron työmatkakulut tai kotitalousvähennyksen (omavastuu 150 €, enintään 2 100 €) jo vuoden 2027 veroprosentissa, ilmoita ne muutosverokortilla.
 5. **Työttömyyskassan jäsenmaksu:** Maksua ei ole valmiina vuoden 2027 perusverokortilla. Pelkästään sen takia ei tarvitse tilata muutosverokorttia (kassa ilmoittaa tiedon veroilmoitukselle), mutta voit lisätä sen samalla, jos muutat verokorttia muusta syystä.
-6. **Vieläkö muutat vuoden 2026 verokorttia?** Loppuvuoden 2026 muutosverokortin voi tilata OmaVerossa viimeistään 18.12.2026.
+6. **Vuoden 2026 verokortti:** Loppuvuoden 2026 muutosverokortin tilausaika OmaVerossa päättyi 18.12.2026.
 
 ## Mitä tästä ei voi päätellä?
 

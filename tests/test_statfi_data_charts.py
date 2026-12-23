@@ -19,6 +19,12 @@ class StatfiDataCharts(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.fixtures=json.loads(FIXTURE.read_text())
+        # These tests simulate new admissions under the current candidate policy.
+        # The ePressi-only sports change moves that digest; historical source/rights
+        # captures and legacy rasters on disk stay untouched.
+        from news_mvp.official import policy
+        for item in cls.fixtures:
+            item['packet']['publication_basis']['policy_sha256']=digest(policy())
 
     def prepared(self):
         item=deepcopy(self.fixtures[-1]); packet,draft=item['packet'],item['draft']

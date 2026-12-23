@@ -31,7 +31,7 @@ class GuideLookups(unittest.TestCase):
                       for n, page in cls.pages.items()}
 
     def test_fragment_fallback_keeps_all_towns_links_and_sources(self):
-        for n, min_events, min_towns in ((NEW_YEAR, 57, 52), (MARKETS, 605, 233), (LUCIA, 82, 42), (HOURS, 0, 273)):
+        for n, min_events, min_towns in ((NEW_YEAR, 57, 52), (MARKETS, 605, 233), (LUCIA, 82, 42), (HOURS, 0, 271)):
             with self.subTest(path=self.edition[n]['path']):
                 body = self.bodies[n]
                 if n == HOURS:
@@ -45,6 +45,17 @@ class GuideLookups(unittest.TestCase):
                 options = re.findall(r'<option value="([^"]+)">', body)
                 self.assertGreaterEqual(len(options), min_towns)
                 self.assertEqual(len(set(options)), len(options))
+                if n == HOURS:
+                    # Task J merges two locality splits into their municipalities.
+                    # Preserve every shop/source while removing the duplicate town groups.
+                    self.assertNotIn('haukipudas', options)
+                    self.assertNotIn('nilsia', options)
+                    oulu = body.split('<section id="oulu">', 1)[1].split('</section>', 1)[0]
+                    kuopio = body.split('<section id="kuopio">', 1)[1].split('</section>', 1)[0]
+                    self.assertIn('K-Supermarket Revontori', oulu)
+                    self.assertIn('k-supermarket-revontori/aukioloajat', oulu)
+                    self.assertIn('K-Supermarket Artomarket', kuopio)
+                    self.assertIn('k-supermarket-artomarket/aukioloajat', kuopio)
                 if self.events[n]:
                     self.assertEqual(len(options), len({e['town'] for e in self.events[n]}))
                 index = body.split('<details><summary>Kaikki paikkakunnat', 1)[1].split('</details>', 1)[0]

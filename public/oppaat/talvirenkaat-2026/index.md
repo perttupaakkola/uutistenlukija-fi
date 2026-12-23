@@ -18,7 +18,7 @@ Ohje on henkilö- ja pakettiautoilijan tarkistuslista, ei keliennuste. Muiden aj
 
 Laki ei määrää tarkkaa vaihtopäivää: talvirenkaiden on oltava alla **1.11.2026–31.3.2027**, jos sää tai keli sitä edellyttää, ja nastarenkaat saa vaihtaa jo aiemmin, jos olosuhteet ovat liukkaat. Käytännössä vaihto kannattaa ajoittaa ensimmäisten pakkasöiden ja ensilumen ennusteiden mukaan, ei kalenterin. Pohjois-Suomessa liukkaat aamut alkavat usein jo syys–lokakuussa, rannikolla monesti vasta marraskuussa.
 
-- **Varaa aika ajoissa**: rengasliikkeiden ja huoltamoiden vaihtoajat täyttyvät tavallisesti ensilumen ennusteen jälkeen, joten aika kannattaa varata lokakuun aikana.
+- **Varaa aika ajoissa**: rengasliikkeiden ja huoltamoiden vaihtoajat täyttyvät tavallisesti ensilumen ennusteen jälkeen, joten varaa aika ennen ennustettua liukasta keliä.
 - **Vaihda itse**: kiristä pyöränpultit auton ohjekirjan momenttiin ja tarkista kireys uudelleen noin 50–100 kilometrin ajon jälkeen.
 - **Kesärenkaat säilöön**: merkitse renkaiden paikat (esim. VE = vasen etu) ja säilytä renkaat viileässä ja pimeässä.
 

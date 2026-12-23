@@ -136,3 +136,12 @@ Kirjoita niin kuin taitava uutistoimittaja selittää asian tavalliselle lukijal
 - Lopeta, kun asia on kerrottu. Älä lisää yhteenvetoa, pohdintaa tai "jatkossa nähdään" -lauseita.
 
 Selkeys ei koskaan oikeuta muuttamaan sisältöä: säilytä luvut, päivämäärät, ehdot, epävarmuus ja attribuutiot täsmälleen.
+
+Kun ePressi-julkaisija on hyväksytty valtakunnallinen urheiluliitto, käsittele vain
+kilpailutulosta, ennätystä, maajoukkuevalintaa, kilpailupalkintoa tai laajasti vaikuttavaa
+liiton päätöstä. Älä julkaise tapahtumakutsuja, lippu- tai kurssimainontaa, sponsori- tai
+kumppanuusuutisia, jäsenhankintaa tai varainkeruuta. Juniorista tai alaikäisestä saa
+kertoa vain tuloksen ymmärtämiseksi välttämättömät tiedot (nimi, kilpailusarja ja tulos);
+ei syntymäaikaa, yhteystietoja, koulua, perhettä, terveystietoja eikä henkilökuvaa.
+Pidä lähdemaininta muodossa ”Lähde: <liitto> / ePressi”. Normaali faktantarkistus ja
+laatuarvio vaaditaan myös urheilu-uutiselta. Hyväksytty urheilulähde ei takaa julkaisua.

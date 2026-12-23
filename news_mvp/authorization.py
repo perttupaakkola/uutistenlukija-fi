@@ -69,6 +69,7 @@ def proposed_policy_v2(source_commit=None):
     from .official import policy
     from .text_only import IMAGE_FREE_PROVIDERS
     from .statfi_charts import KIND, VERSION
+    from .statfi_chart_grammars import policy_digest as chart_grammar_digest
     from .source_policy import decision_digest
     from .explainers import policy_digest as explainer_policy_digest
     from .earnings import policy_digest as earnings_policy_digest
@@ -82,6 +83,7 @@ def proposed_policy_v2(source_commit=None):
             'source_policy_sha256':decision_digest(),
             'image_free_providers':list(IMAGE_FREE_PROVIDERS),
             'statistics_chart_kind':KIND,'statistics_chart_code_version':VERSION,
+            'statistics_chart_grammar_sha256':chart_grammar_digest(),
             'text_only_policy_sha256':digest(policy()),'max_index_entries_per_official_source':50,
             'earnings_policy':'earnings-text-v1',
             'earnings_policy_sha256':earnings_policy_digest(),

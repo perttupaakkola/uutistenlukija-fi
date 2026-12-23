@@ -109,7 +109,32 @@ def headline_hold(recipe):
     return consequence.hold(title)
 
 
+def sports_packet(packet):
+    from .official_additional import sports_federation
+    basis = packet.get('publication_basis') or {}
+    sources = packet.get('sources') or [{}]
+    return (basis.get('provider') == 'epressi' and
+            sports_federation(sources[0].get('publisher', '').removesuffix(' / ePressi')))
+
+
+def sports_available(store, packet, now):
+    """Reserve at most one sports admission in 24 h, counting failed/retried slots."""
+    if not sports_packet(packet):
+        return True
+    current = datetime.fromtimestamp(now, timezone.utc)
+    since = current - timedelta(hours=24)
+    for created_at, raw in store.db.execute(
+            'SELECT created_at,packet FROM jobs WHERE created_at>=?',
+            ((since.date() - timedelta(days=1)).isoformat(),)):
+        prior = json.loads(raw)
+        if (prior.get('fixture') is not True and since < timestamp(created_at) <= current
+                and sports_packet(prior)):
+            return False
+    return True
+
+
 def rank(candidates):
     # Stable ties preserve reviewed source rotation. An explainer has no priority
     # over a stronger ordinary packet and can never bypass the same threshold.
-    return sorted(candidates, key=lambda row: -row[0].total if row[0] else 0)
+    return sorted(candidates, key=lambda row: (-(row[0].total if row[0] else 0),
+                                                sports_packet(row[1])))

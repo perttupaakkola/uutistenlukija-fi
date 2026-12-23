@@ -654,6 +654,23 @@ def _amendment_media(packet, draft, policy_gate):
                 'version': deepcopy(version), **content}}
 
 
+class PolicyChanged(ValueError):
+    """The story was captured under a source policy that is no longer the current one."""
+
+
+def _release_policy(basis):
+    """The policy a release is bound to: the one named by its own capture.
+
+    With the gate on this equals today's policy (checked above every use). With it off the
+    article was already released, and stamping TODAY'S digest on it made the evidence of a
+    release in flight change whenever a source was added (23 Dec 2026).
+    """
+    value = basis.get('policy_sha256')
+    if not isinstance(value, str) or not re.fullmatch(SHA, value):
+        raise ValueError('Missing release policy identity')
+    return value
+
+
 def media(packet, draft, policy_gate=True):
     if packet.get('schema') == AMENDMENT_RELEASE:
         return _amendment_media(packet, draft, policy_gate)
@@ -760,7 +777,7 @@ def media(packet, draft, policy_gate=True):
             validate_supplementary_relevance(basis.get('topic_title'), sources,
                                              basis.get('supplementary_relevance'))
         result = {'image_sha256': image_sha256, 'text_only': {
-            'policy': EXPLAINER_POLICY, 'policy_sha256': policy_digest(),
+            'policy': EXPLAINER_POLICY, 'policy_sha256': _release_policy(basis),
             'provenance_sha256': digest({'basis': basis, 'sources': sources})}}
         if stock is not None:
             result['stock_image'] = stock
@@ -790,7 +807,7 @@ def media(packet, draft, policy_gate=True):
             raise ValueError('Earnings source provenance mismatch')
         figure_check(draft, packet)
         result = {'image_sha256': image_sha256, 'text_only': {
-            'policy': spec['mode'], 'policy_sha256': earnings_digest(),
+            'policy': spec['mode'], 'policy_sha256': _release_policy(basis),
             'provenance_sha256': digest({'basis': basis, 'source': source,
                                          'earnings': report,
                                          'baseline': packet.get('earnings_baseline'),
@@ -826,7 +843,7 @@ def media(packet, draft, policy_gate=True):
                 raise ValueError('Weekly economy source provenance mismatch')
         figure_check(draft, packet)
         result = {'image_sha256': image_sha256, 'text_only': {
-            'policy': spec['mode'], 'policy_sha256': weekly_digest(),
+            'policy': spec['mode'], 'policy_sha256': _release_policy(basis),
             'provenance_sha256': digest({'basis': basis, 'sources': sources,
                                          'weekly_economy': packet.get('weekly_economy')})}}
         if stock is not None:
@@ -840,10 +857,10 @@ def media(packet, draft, policy_gate=True):
     # policy to yesterday's approved article fails every historical page. The structural
     # checks below (provider, article pattern, publisher, reuse terms, rights evidence,
     # source byte hashes) still run in full, so provenance is still enforced.
-    if policy_gate and (basis.get('policy') != TEXT_POLICY or basis.get('policy_sha256') != digest(spec)):
-        raise ValueError('Missing exact text-only policy')
     if basis.get('policy') != TEXT_POLICY:
         raise ValueError('Missing exact text-only policy')
+    if policy_gate and basis.get('policy_sha256') != digest(spec):
+        raise PolicyChanged('Missing exact text-only policy')
     provider_key = basis.get('provider')
     provider = spec['providers'].get(provider_key) or spec.get('data_providers',{}).get(provider_key)
     structured = provider_key in spec.get('data_providers',{})
@@ -901,7 +918,7 @@ def media(packet, draft, policy_gate=True):
         not re.fullmatch(SHA, basis.get('source_sha256','')) or
         basis.get('source_fields_sha256') != digest(source)):
         raise ValueError('Rights/source provenance mismatch')
-    result = {'image_sha256': image_sha256, 'text_only': {'policy':TEXT_POLICY,'policy_sha256':digest(spec),
+    result = {'image_sha256': image_sha256, 'text_only': {'policy':TEXT_POLICY,'policy_sha256':_release_policy(basis),
             'provenance_sha256':digest({'basis':basis,'sources':sources,'rights':docs})}}
     if stock is not None:
         result['stock_image'] = stock
@@ -1191,7 +1208,9 @@ def receipt_media(receipt):
         raise ValueError('Receipt packet/draft mismatch')
     if not validate_review(review,draft)['approved']:
         raise ValueError('Unapproved receipt')
-    expected=media(packet,draft)
+    # An archive picture correction re-ships an article that was released under an earlier
+    # source policy, so only a new story must match the current one.
+    expected=media(packet,draft,policy_gate=not _is_archive_correction(receipt))
     actual={'image_sha256':receipt['image_sha256']}
     if 'stock_image' in receipt:
         actual['stock_image']=receipt['stock_image']
@@ -1214,6 +1233,16 @@ def receipt_media(receipt):
     if expected!=actual:
         raise ValueError('Receipt media/provenance mismatch')
     return expected
+
+
+def _is_archive_correction(receipt):
+    """True only when the release's own article is an exact member of its bound batch."""
+    records = receipt.get('image_backfill')
+    if not isinstance(records, list) or digest(records) != receipt.get('image_backfill_sha256'):
+        return False
+    return any(isinstance(record, dict) and all(
+        record.get(key) == receipt.get(key) and receipt.get(key)
+        for key in ('job_id', 'packet_sha256', 'draft_sha256')) for record in records)
 
 
 def _denormalize_cdn_email_obfuscation(html):

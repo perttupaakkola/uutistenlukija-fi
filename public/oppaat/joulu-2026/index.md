@@ -341,14 +341,6 @@ Alko, HOK-Elanto ja Posti
 
 - **S-market Parola** – uudenvuodenaattona 7–22, uudenvuodenpäivänä 9–21 (S-kaupat 17.12.2026)
 
-### Haukipudas
-
-| Myymälä | 24.12. | 25.12. | 26.12. |
-| --- | --- | --- | --- |
-| [K-Supermarket Revontori](https://www.k-ruoka.fi/kauppa/k-supermarket-revontori/aukioloajat) | 7–18 | 9–21 | 9–21 |
-
-- **K-Supermarket Revontori** – uudenvuodenaattona 7–22, tarkistettu kaupan omalta sivulta 16.12.2026
-
 ### Hausjärvi
 
 | Myymälä | 24.12. | 25.12. | 26.12. |
@@ -1736,6 +1728,7 @@ Alko, HOK-Elanto ja Posti
 | [Sale Särkiniemi](https://www.s-kaupat.fi/myymala/sale-sarkiniemi/511695785) | 7–16 | 10–18 | 7–22 |
 | [Sale Tahko](https://www.s-kaupat.fi/myymala/sale-tahko/639123868) | 9–16 | 9–21 | 9–21 |
 | [Sale Vehmersalmi](https://www.s-kaupat.fi/myymala/sale-vehmersalmi/726144819) | 7–16 | 10–18 | 7–21 |
+| [K-Supermarket Artomarket](https://www.k-ruoka.fi/kauppa/k-supermarket-artomarket/aukioloajat) | 7–16 | suljettu | 9–22 |
 | [K-Supermarket Matkus](https://www.k-ruoka.fi/kauppa/k-supermarket-matkus/aukioloajat) | suljettu | suljettu | 10–19 |
 | [Tokmanni Kuopio Keskusta](https://www.tokmanni.fi/store/kuopio-keskusta) | 8–14 | suljettu | 11–18 |
 | [Tokmanni Kuopio Kolmisoppi](https://www.tokmanni.fi/store/kuopio-kolmisoppi) | 8–16 | suljettu | 10–18 |
@@ -1747,6 +1740,7 @@ Alko, HOK-Elanto ja Posti
 - **IKEA** – 23.12. klo 10–18, uudenvuodenaattona 10–18, uudenvuodenpäivänä suljettu, tarkistettu 8.12.2026
 - **K-Citymarket Kuopio Haapaniemi** – uudenvuodenaattona 6–23, uudenvuodenpäivänä 6–23, tarkistettu kaupan omalta sivulta 3.12.2026
 - **K-Citymarket Kuopio Päiväranta** – uudenvuodenaattona 7–22, uudenvuodenpäivänä 7–22, tarkistettu kaupan omalta sivulta 10.12.2026
+- **K-Supermarket Artomarket** – uudenvuodenaattona 7–22, tarkistettu kaupan omalta sivulta 16.12.2026
 - **K-Supermarket Matkus** – uudenvuodenaattona 9–19, tarkistettu kaupan omalta sivulta 17.12.2026
 - **Tokmanni Kuopio Keskusta** – tarkistettu myymälän omalta sivulta 16.12.2026
 - **Tokmanni Kuopio Kolmisoppi** – tarkistettu myymälän omalta sivulta 16.12.2026
@@ -2376,14 +2370,6 @@ Alko, HOK-Elanto ja Posti
 - **Sale Rymättylä** – uudenvuodenaattona 6–21, uudenvuodenpäivänä 10–21 (S-kaupat 17.12.2026)
 - **Tokmanni Naantali** – tarkistettu myymälän omalta sivulta 16.12.2026
 
-### Nilsiä
-
-| Myymälä | 24.12. | 25.12. | 26.12. |
-| --- | --- | --- | --- |
-| [K-Supermarket Artomarket](https://www.k-ruoka.fi/kauppa/k-supermarket-artomarket/aukioloajat) | 7–16 | suljettu | 9–22 |
-
-- **K-Supermarket Artomarket** – uudenvuodenaattona 7–22, tarkistettu kaupan omalta sivulta 16.12.2026
-
 ### Nivala
 
 | Myymälä | 24.12. | 25.12. | 26.12. |
@@ -2557,6 +2543,7 @@ Alko, HOK-Elanto ja Posti
 | [Sale Tuira Oulu](https://www.s-kaupat.fi/myymala/sale-tuira-oulu/542860507) | 7–18 | 11–19 | 9–22 |
 | [Sale Yli-Ii](https://www.s-kaupat.fi/myymala/sale-yli-ii/502124530) | 8–16 | 12–18 | 10–20 |
 | [K-Supermarket Knuutilankangas](https://www.k-ruoka.fi/kauppa/k-supermarket-knuutilankangas/aukioloajat) | 6–18 | 9–23 | 9–23 |
+| [K-Supermarket Revontori](https://www.k-ruoka.fi/kauppa/k-supermarket-revontori/aukioloajat) | 7–18 | 9–21 | 9–21 |
 | [K-Supermarket Ritaharju](https://www.k-ruoka.fi/kauppa/k-supermarket-ritaharju/aukioloajat) | 8–15 | 10–22 | 10–22 |
 | [K-Supermarket Toppila](https://www.k-ruoka.fi/kauppa/k-supermarket-toppila/aukioloajat) | 8–18 | 10–18 | 10–23 |
 | [K-Supermarket Hiukkavaara](https://www.k-ruoka.fi/kauppa/k-supermarket-hiukkavaara/aukioloajat) | 8–18 | 9–21 | 9–21 |
@@ -2605,6 +2592,7 @@ Alko, HOK-Elanto ja Posti
 - **Sale Tuira Oulu** – uudenvuodenaattona 7–21, uudenvuodenpäivänä 9–22 (S-kaupat 17.12.2026)
 - **Sale Yli-Ii** – uudenvuodenaattona 8–21, uudenvuodenpäivänä 10–20 (S-kaupat 17.12.2026)
 - **K-Supermarket Knuutilankangas** – uudenvuodenaattona 6–23, tarkistettu kaupan omalta sivulta 16.12.2026
+- **K-Supermarket Revontori** – uudenvuodenaattona 7–22, tarkistettu kaupan omalta sivulta 16.12.2026
 - **K-Supermarket Ritaharju** – tarkistettu kaupan omalta sivulta 16.12.2026
 - **K-Supermarket Toppila** – tarkistettu kaupan omalta sivulta 16.12.2026
 - **K-Supermarket Hiukkavaara** – tarkistettu kaupan omalta sivulta 17.12.2026

@@ -784,7 +784,7 @@ def public_bundle(store,job,state,*,site_refresh=False,correction_version=None,p
         raise ValueError('Image backfill cannot own a source correction')
     ids.update(r['job_id'] for r in corrections)
     packet,draft=json.loads(job['packet']),json.loads(job['draft'])
-    binding=media(packet,draft,policy_gate=not site_refresh and not current)
+    binding=media(packet,draft,policy_gate=not site_refresh and not current and not corrections)
     if 'publication_variant' in draft:
         binding = text_only.reviewed_binding(binding, packet, draft, json.loads(job['review']))
         text_only.check_state(store, job, packet, draft, deployed=site_refresh)
@@ -833,7 +833,7 @@ def public_bundle(store,job,state,*,site_refresh=False,correction_version=None,p
     from .frontpage import load
     snapshot = load(state)
     render_site(store,site,state,public=True,include_ids=ids,
-                verify_policy_ids=set() if site_refresh else {job['id']},snapshot=snapshot,
+                verify_policy_ids=set() if site_refresh or corrections else {job['id']},snapshot=snapshot,
                 **({'correction_version': correction_version} if current else {}))
     # A reused build directory must not re-publish the superseded generated
     # terms page. Remove only that known derived page after verifying its own
@@ -1976,6 +1976,32 @@ def _require_text_only_config(config_path, state, packet=None):
         raise ValueError('Text-only publication is disabled for this state')
 
 
+def _release_committed(store, job_id):
+    row = store.db.execute('SELECT remote_commit FROM publications WHERE job_id=?', (job_id,)).fetchone()
+    return row is not None and bool(row['remote_commit'])
+
+
+def _archive_correction(store, job_id):
+    from .backfill import active
+    return active(store, job_id) is not None
+
+
+def _retire_outdated_policy(store, job, error):
+    """A never-released story bound to a replaced policy can never pass: retire it once.
+
+    source_write_guard.py keeps a policy change waiting while such stories exist, so this
+    is the backstop that turns an endless crash into one recorded failure.
+    """
+    reason = 'Source policy changed before publication: ' + str(error)
+    if store.db.execute('SELECT 1 FROM publications WHERE job_id=?', (job['id'],)).fetchone():
+        with release_state.record(store.db, {'job_id': job['id']}):
+            store.db.execute("UPDATE publications SET status='failed',error=? WHERE job_id=? "
+                             "AND remote_commit IS NULL", (reason, job['id']))
+    with store.db:
+        store.db.execute("UPDATE jobs SET status='failed',error=? WHERE id=?", (reason, job['id']))
+    return {'status': 'policy_changed_before_publication', 'job_id': job['id']}
+
+
 def publish(store,job,state,config_path):
     ensure_table(store);guard(config_path)
     source_amendment.require_idle(store)
@@ -1984,17 +2010,27 @@ def publish(store,job,state,config_path):
                 'reason':'An unresolved site refresh requires operator reconciliation'}
     packet,draft=json.loads(job['packet']),json.loads(job['draft'])
     from .site import display_image
-    if 'publication_variant' in draft:
-        binding = text_only.reviewed_binding(media(packet, draft), packet, draft, json.loads(job['review']))
-        existing = text_only.check_state(store, job, packet, draft)
-        # Disabling new text-only work must not strand an already dispatched release.
-        if existing is None or existing['status'] in ('preparing', 'prepared') or not existing['remote_commit']:
-            _require_text_only_config(config_path, state, packet)
-        text_only.original_packet(packet, state)
-    else:
-        if not display_image(draft.get('image')):
-            return {'status': 'image_pending', 'job_id': job['id'], 'retryable': True}
-        binding=media(packet,draft)
+    from .release_contract import PolicyChanged
+    # Today's source policy decides what may be released, not what already was. On 23 Dec
+    # 2026 a new source was approved ten minutes after a chart correction batch had been
+    # deployed; this check then refused the finished release on every tick and blocked all
+    # new articles. A recorded remote commit was built under the policy of its day, and an
+    # archive correction re-ships an already released article: neither is gated again.
+    policy_gate = not (_release_committed(store, job['id']) or _archive_correction(store, job['id']))
+    try:
+        if 'publication_variant' in draft:
+            binding = text_only.reviewed_binding(media(packet, draft, policy_gate=policy_gate), packet, draft, json.loads(job['review']))
+            existing = text_only.check_state(store, job, packet, draft)
+            # Disabling new text-only work must not strand an already dispatched release.
+            if existing is None or existing['status'] in ('preparing', 'prepared') or not existing['remote_commit']:
+                _require_text_only_config(config_path, state, packet)
+            text_only.original_packet(packet, state)
+        else:
+            if not display_image(draft.get('image')):
+                return {'status': 'image_pending', 'job_id': job['id'], 'retryable': True}
+            binding=media(packet,draft,policy_gate=policy_gate)
+    except PolicyChanged as error:
+        return _retire_outdated_policy(store, job, error)
     if not validate_review(json.loads(job['review']),draft)['approved']:raise ValueError('Unapproved publication')
     from .release_contract import AMENDMENT_RELEASE
     if packet.get('schema') == AMENDMENT_RELEASE:

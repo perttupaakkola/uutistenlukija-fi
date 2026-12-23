@@ -173,3 +173,12 @@ mittari, ryhmä, yksikkö ja ajanjakso vastaavat lähteen täsmällisiä lainauk
 vertailuluku on merkitty laskettu ja molemmat laskun osat ovat lähteessä. Tämä on
 Uutistenlukijan piirtämä tilastokuvio CC BY 4.0 -aineistosta. Vaadi hyväksytty lukuihin
 sidottu pixel_review sekä Lähde: Tilastokeskus ja Kuvio: Uutistenlukija.
+
+Kun ePressi-julkaisija on hyväksytty valtakunnallinen urheiluliitto, käsittele vain
+kilpailutulosta, ennätystä, maajoukkuevalintaa, kilpailupalkintoa tai laajasti vaikuttavaa
+liiton päätöstä. Älä julkaise tapahtumakutsuja, lippu- tai kurssimainontaa, sponsori- tai
+kumppanuusuutisia, jäsenhankintaa tai varainkeruuta. Juniorista tai alaikäisestä saa
+kertoa vain tuloksen ymmärtämiseksi välttämättömät tiedot (nimi, kilpailusarja ja tulos);
+ei syntymäaikaa, yhteystietoja, koulua, perhettä, terveystietoja eikä henkilökuvaa.
+Pidä lähdemaininta muodossa ”Lähde: <liitto> / ePressi”. Normaali faktantarkistus ja
+laatuarvio vaaditaan myös urheilu-uutiselta. Hyväksytty urheilulähde ei takaa julkaisua.

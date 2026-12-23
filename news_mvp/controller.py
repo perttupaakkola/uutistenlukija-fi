@@ -137,6 +137,9 @@ def ingest(config, packet, now=None):
     if config["backend"] == "fixture" and packet.get("fixture") is not True:
         raise ValueError("Fixture configuration requires explicitly labelled fixture data")
     with database(config["state_dir"]) as store:
+        from .selection import sports_available
+        if not store.get(digest(packet['story_key'])) and not sports_available(store, packet, now.timestamp()):
+            raise ValueError('Sports daily admission limit reached')
         job_id, added = store.admit(packet, now.isoformat())
     return {"id": job_id, "admitted": added}
 

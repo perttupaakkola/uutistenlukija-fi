@@ -458,7 +458,18 @@ def assess(packet, now, events=()):
             r"\d+[,.]?\d*\s*(?:%|prosentt|euro|milj|mrd\b)", text, re.I)) >= 2
         deadlines = [] if deadline else _future_deadlines(primary, now)
         deadline_delay = delay if deadline else ((deadlines[0] - local_day).days if deadlines else None)
-        if structured:
+        from .selection import sports_packet
+        from .official_additional import sports_news_rejection
+        sports = sports_packet(packet)
+        sports_rejection = sports_news_rejection(title, body) if sports else None
+        if sports_rejection:
+            danger = sports_rejection
+        elif sports:
+            audience = (2, 'National competitive sports audience')
+            pressure = (1, 'New completed result or federation decision')
+            addition = (2, 'Attribute the verified result, selection or decision and its scope')
+            consequence = 'A national competitive result or federation decision changes'
+        elif structured:
             if provider == "fmi-warnings" and is_severe_fmi(primary, packet):
                 audience = (2, "Travellers and residents in the warned areas")
                 pressure = (2, "Active or approaching severe weather warning")

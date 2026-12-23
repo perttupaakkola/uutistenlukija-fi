@@ -14,7 +14,9 @@
       "Geologian tutkimuskeskus (GTK)",
       "Ruokavirasto",
       "Väylävirasto",
-      "Eduskunta"
+      "Eduskunta",
+      "Tampereen seudun joukkoliikenne - Nysse",
+      "Suomen metsäkeskus – Finlands skogscentral"
     ],
     "regional_councils": [
       "Etelä-Karjalan liitto",
@@ -179,7 +181,9 @@
       "publisher": "Poliisi / Helsingin poliisilaitos",
       "index": "https://poliisi.fi/helsingin-poliisilaitos/-/asset_publisher/ZtAEeHB39Lxr/rss",
       "rights_url": "https://poliisi.fi/tietoa-sivustosta",
-      "hosts": ["poliisi.fi"],
+      "hosts": [
+        "poliisi.fi"
+      ],
       "timezone": "Europe/Helsinki",
       "article_pattern": "https://poliisi\\.fi/-/[a-z0-9-]+",
       "notice": "Lähde: Poliisi. Vain tekstiaineistoa; poliisin kuvia ei käytetä.",
@@ -194,7 +198,9 @@
       "publisher": "Poliisi / Itä-Uudenmaan poliisilaitos",
       "index": "https://poliisi.fi/ita-uudenmaan-poliisilaitos/-/asset_publisher/ZtAEeHB39Lxr/rss",
       "rights_url": "https://poliisi.fi/tietoa-sivustosta",
-      "hosts": ["poliisi.fi"],
+      "hosts": [
+        "poliisi.fi"
+      ],
       "timezone": "Europe/Helsinki",
       "article_pattern": "https://poliisi\\.fi/-/[a-z0-9-]+",
       "notice": "Lähde: Poliisi. Vain tekstiaineistoa; poliisin kuvia ei käytetä.",
@@ -209,7 +215,9 @@
       "publisher": "Poliisi / Länsi-Uudenmaan poliisilaitos",
       "index": "https://poliisi.fi/lansi-uudenmaan-poliisilaitos/-/asset_publisher/NbhxOTjN3wK9/rss",
       "rights_url": "https://poliisi.fi/tietoa-sivustosta",
-      "hosts": ["poliisi.fi"],
+      "hosts": [
+        "poliisi.fi"
+      ],
       "timezone": "Europe/Helsinki",
       "article_pattern": "https://poliisi\\.fi/-/[a-z0-9-]+",
       "notice": "Lähde: Poliisi. Vain tekstiaineistoa; poliisin kuvia ei käytetä.",
@@ -224,7 +232,9 @@
       "publisher": "Poliisi / Sisä-Suomen poliisilaitos",
       "index": "https://poliisi.fi/sisa-suomen-poliisilaitos/-/asset_publisher/ZtAEeHB39Lxr/rss",
       "rights_url": "https://poliisi.fi/tietoa-sivustosta",
-      "hosts": ["poliisi.fi"],
+      "hosts": [
+        "poliisi.fi"
+      ],
       "timezone": "Europe/Helsinki",
       "article_pattern": "https://poliisi\\.fi/-/[a-z0-9-]+",
       "notice": "Lähde: Poliisi. Vain tekstiaineistoa; poliisin kuvia ei käytetä.",
@@ -239,7 +249,9 @@
       "publisher": "Poliisi / Lounais-Suomen poliisilaitos",
       "index": "https://poliisi.fi/lounais-suomen-poliisilaitos/-/asset_publisher/ZtAEeHB39Lxr/rss",
       "rights_url": "https://poliisi.fi/tietoa-sivustosta",
-      "hosts": ["poliisi.fi"],
+      "hosts": [
+        "poliisi.fi"
+      ],
       "timezone": "Europe/Helsinki",
       "article_pattern": "https://poliisi\\.fi/-/[a-z0-9-]+",
       "notice": "Lähde: Poliisi. Vain tekstiaineistoa; poliisin kuvia ei käytetä.",
@@ -254,7 +266,9 @@
       "publisher": "Poliisi / Oulun poliisilaitos",
       "index": "https://poliisi.fi/oulun-poliisilaitos/-/asset_publisher/ZtAEeHB39Lxr/rss",
       "rights_url": "https://poliisi.fi/tietoa-sivustosta",
-      "hosts": ["poliisi.fi"],
+      "hosts": [
+        "poliisi.fi"
+      ],
       "timezone": "Europe/Helsinki",
       "article_pattern": "https://poliisi\\.fi/-/[a-z0-9-]+",
       "notice": "Lähde: Poliisi. Vain tekstiaineistoa; poliisin kuvia ei käytetä.",
@@ -269,7 +283,9 @@
       "publisher": "STT Info",
       "index": "https://www.sttinfo.fi/rss/releases/latest",
       "rights_url": "https://www.sttinfo.fi/tiedote/48745333/tilaa-tiedotteita-stt-infosta?publisherId=42020162",
-      "hosts": ["www.sttinfo.fi"],
+      "hosts": [
+        "www.sttinfo.fi"
+      ],
       "timezone": "Europe/Helsinki",
       "article_pattern": "https://www\\.sttinfo\\.fi/tiedote/\\d+/[a-z0-9-]+\\?(?:publisherId=\\d+&)?lang=fi",
       "max_fetches_per_tick": 2,
@@ -284,10 +300,13 @@
       "index": "https://www.epressi.com/tiedotteet/kaupungit-ja-kunnat.rss",
       "indexes": [
         "https://www.epressi.com/tiedotteet/kaupungit-ja-kunnat.rss",
-        "https://www.epressi.com/tiedotteet.rss"
+        "https://www.epressi.com/tiedotteet.rss",
+        "https://www.epressi.com/tiedotteet/urheilu.rss"
       ],
       "rights_url": "https://www.epressi.com/",
-      "hosts": ["www.epressi.com"],
+      "hosts": [
+        "www.epressi.com"
+      ],
       "timezone": "Europe/Helsinki",
       "article_pattern": "https://www\\.epressi\\.com/tiedotteet/(?!porssitiedot)[a-z0-9-]+/[a-z0-9.-]+\\.html",
       "max_fetches_per_tick": 2,
@@ -296,7 +315,23 @@
       "rights_text_sha256": "f5c20062b1050660bba049efe747512fec54b77ceb24ecf019619388f1934bbf",
       "license": "Owner-approved 2026-10-22 publication basis: press releases distributed via ePressi to media for publication; ePressi states no explicit reuse grant; release-specific restrictions are checked and images are excluded",
       "notice": "Lähde: <julkaisija> / ePressi",
-      "text_only": true
+      "text_only": true,
+      "sports_federations": [
+        "Suomen Uimaliitto",
+        "Ski Sport Finland ry",
+        "Suomen Ampumaurheiluliitto",
+        "Suomen Painiliitto",
+        "Suomen Nyrkkeilyliitto",
+        "Suomen Suunnistusliitto",
+        "Suomen frisbeegolfliitto"
+      ],
+      "sports_policy": {
+        "max_new_per_24_hours": 1,
+        "news_only": true,
+        "junior_result_data_only": true,
+        "marketing": false,
+        "priority": "normal-score-domestic-ties-first"
+      }
     }
   },
   "data_providers": {

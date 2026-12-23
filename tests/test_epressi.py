@@ -122,7 +122,8 @@ class EPressiTests(unittest.TestCase):
             self.assertLessEqual(len(calls), self.spec['max_fetches_per_tick'])
         selected = [epressi_feed_index(self.spec, NOW + timedelta(minutes=15*i))
                     for i in range(4)]
-        self.assertEqual(selected.count(self.spec['index']), 3)
+        self.assertEqual(selected.count(self.spec['index']), 2)
+        self.assertEqual(selected.count(self.spec['indexes'][2]), 1)
         self.assertEqual(selected.count(self.spec['indexes'][1]), 1)
 
     def test_combined_discovery_stays_within_twenty_fetches(self):

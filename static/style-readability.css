@@ -108,3 +108,15 @@ section.portal-feed-item a{color:var(--portal-blue,#082867);text-decoration:unde
 .missing-story-thumb{flex:none;width:112px;height:76px;object-fit:cover;border-radius:4px}
 .missing-story-thumb--chart{object-fit:contain;background:#fff}
 @media(max-width:600px){.missing-story-thumb{width:88px;height:66px}}
+
+/* Worker J: remaining standalone phone targets (Q14), with existing text styling. */
+@media screen and (max-width:680px){
+ .single-article .citations{display:inline-flex;vertical-align:middle;flex-wrap:wrap}
+ .single-article .citations a{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;box-sizing:border-box}
+ .tanaan-cal-list a,.tanaan-guide-list a,.tanaan-tools li>a,.tanaan-card__note a{display:inline-flex;align-items:center;min-height:44px}
+}
+
+/* Worker J: print article prose without screen navigation and share controls (Q25). */
+@media print{
+ .single-article .article-breadcrumb,.single-article .article-actions,.single-article .article-context{display:none!important}
+}

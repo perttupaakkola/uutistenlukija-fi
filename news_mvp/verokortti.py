@@ -696,8 +696,8 @@ def guide(path, origin):
         '<li><strong>Työttömyyskassan jäsenmaksu:</strong> Maksua ei ole valmiina vuoden 2027 perusverokortilla. '
         'Pelkästään sen takia ei tarvitse tilata muutosverokorttia (kassa ilmoittaa tiedon veroilmoitukselle), '
         'mutta voit lisätä sen samalla, jos muutat verokorttia muusta syystä.</li>'
-        '<li><strong>Vieläkö muutat vuoden 2026 verokorttia?</strong> Loppuvuoden 2026 muutosverokortin '
-        'voi tilata OmaVerossa viimeistään 18.12.2026.</li>'
+        '<li><strong>Vuoden 2026 verokortti:</strong> Loppuvuoden 2026 muutosverokortin '
+        'tilausaika OmaVerossa päättyi 18.12.2026.</li>'
         '</ol>'
     )
 

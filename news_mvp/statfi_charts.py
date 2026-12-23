@@ -18,7 +18,8 @@ from .editorial import digest
 from .source_charts import GRANT, RIGHTS_URL, LICENSE_URL, SOURCE, SHA
 
 KIND = 'statfi-data-chart-v1'
-VERSION = 'statfi-text-grammars-v1-render-v1'
+LEGACY_VERSION = 'statfi-text-grammars-v1-render-v1'
+VERSION = 'statfi-text-grammars-v2-render-v2'
 CREDIT = 'Lähde: Tilastokeskus · Kuvio: Uutistenlukija'
 FONT = '/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf'
 FONT_BOLD = '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
@@ -197,11 +198,16 @@ def extract(source, title):
                                 current=value, percentage_points=change)),
             _point(_period(year, month), value, m.group())])
     if result is None:
+        from .statfi_chart_grammars import extract_new
+        result = extract_new(source, title)
+    if result is None:
         raise NoChart('Ei tuettua yksiselitteistä otsikon mittarin, ryhmän ja ajanjakson lukusarjaa')
     for p in result['points']:
         if p['quote'] not in source:
             raise NoChart('Luvun lähdekatkelma puuttuu')
-        if not p['derived'] and fi(p['value']) not in p['quote']:
+        quoted = (re.sub(r'(?<=\d) (?=\d)', '', p['quote'])
+                  if result.get('grammar') else p['quote'])
+        if not p['derived'] and fi(p['value']) not in quoted:
             raise NoChart('Piirrettävää lukua ei ole lähdekatkelmassa')
         if result['style'] == 'bars' and decimal(p['value']) < 0:
             raise NoChart('Negatiivisia pylväitä ei tueta')
@@ -209,11 +215,17 @@ def extract(source, title):
 
 
 def alt(data):
+    if data.get('grammar'):
+        from .statfi_chart_grammars import shown
+    else:
+        shown = fi
     return (f"{data['measure']}, {data['period']}, {data['group']} ({data['unit']}): " + '; '.join(
-        f"{p['label']}: {fi(p['value'])} {data['unit']}" for p in data['points']) + '.')
+        f"{p['label']}: {shown(p['value'])} {data['unit']}" for p in data['points']) + '.')
 
 
-def evidence(packet, draft):
+def evidence(packet, draft, *, version=VERSION):
+    if version not in (LEGACY_VERSION, VERSION):
+        raise NoChart('Tuntematon kuvioversio')
     basis = packet.get('publication_basis') or {}
     if basis.get('provider') != 'stat' or basis.get('policy') != 'official-text-v1':
         raise NoChart('Lähde ei ole Tilastokeskuksen julkistus')
@@ -228,7 +240,9 @@ def evidence(packet, draft):
             or not SHA.fullmatch(str(rights.get('sha256')))):
         raise NoChart('Täsmällinen lähde- tai käyttöoikeusnäyttö puuttuu')
     data = extract(source['text'], draft['title'])
-    return dict(version=VERSION, source_url=source['url'], source_html_sha256=basis['source_sha256'],
+    if version == LEGACY_VERSION and data.get('grammar'):
+        raise NoChart('Uusi kielioppi vaatii uuden kuvioversion')
+    return dict(version=version, source_url=source['url'], source_html_sha256=basis['source_sha256'],
         source_text=source['text'], source_text_sha256=sha(source['text'].encode()),
         rights_url=RIGHTS_URL, rights_html_sha256=rights['sha256'],
         rights_text_sha256=sha(rights['text'].encode()), rights_grant=GRANT,
@@ -239,6 +253,9 @@ def evidence(packet, draft):
 def _render(encoded):
     from PIL import Image, ImageDraw, ImageFont
     data = json.loads(encoded)
+    if data.get('grammar'):
+        from .statfi_chart_grammars import render_new
+        return render_new(data)
     im = Image.new('RGB', (1200, 630), '#ffffff'); draw = ImageDraw.Draw(im)
     navy = (8, 40, 103)
     def font(n, bold=False):
@@ -306,7 +323,17 @@ def _render(encoded):
     return buf.getvalue()
 
 
-def render(data):
+def render(data, *, version=VERSION):
+    if version not in (LEGACY_VERSION, VERSION):
+        raise NoChart('Tuntematon kuvioversio')
+    if version == LEGACY_VERSION:
+        if data.get('grammar'):
+            raise NoChart('Uusi kielioppi vaatii uuden kuvioversion')
+        # v1 did not draw the nationwide population in its subtitle. Only the
+        # private raster input suppresses it; immutable provenance keeps Suomi.
+        # New charts continue through the shared population-visible subtitle.
+        if data['group'] == 'Suomi':
+            data = {**data, 'group': ''}
     return _render(json.dumps(data, ensure_ascii=False, sort_keys=True))
 
 
@@ -324,17 +351,18 @@ def validate(image, draft=None, packet=None):
     keys = {'version','source_url','source_html_sha256','source_text','source_text_sha256',
             'rights_url','rights_html_sha256','rights_text_sha256','rights_grant','headline','data',
             'rendered_sha256'}
-    if (not isinstance(e,dict) or set(e) != keys or e['version'] != VERSION
+    if (not isinstance(e,dict) or set(e) != keys or e['version'] not in (LEGACY_VERSION, VERSION)
             or not SOURCE.fullmatch(str(e['source_url'])) or e['rights_url'] != RIGHTS_URL
             or e['rights_grant'] != GRANT or not isinstance(e['source_text'], str)
             or not isinstance(e['headline'], str) or not isinstance(e['data'], dict)
             or e['source_text_sha256'] != sha(e['source_text'].encode())
             or any(not SHA.fullmatch(str(v)) for k,v in e.items() if k.endswith('_sha256'))
+            or (e['version'] == LEGACY_VERSION and e['data'].get('grammar'))
             or e['data'] != extract(e['source_text'], e['headline'])
             or image['chart_provenance_sha256'] != digest(e)):
         raise ValueError('Data-chart source/extraction evidence changed')
     source_evidence = {k:v for k,v in e.items() if k != 'rendered_sha256'}
-    if packet is not None and source_evidence != evidence(packet, draft or {'title': e['headline']}):
+    if packet is not None and source_evidence != evidence(packet, draft or {'title': e['headline']}, version=e['version']):
         raise ValueError('Data chart differs from captured article source')
     if draft is not None and e['headline'] != draft['title']:
         raise ValueError('Data chart differs from final headline')
@@ -364,7 +392,14 @@ def validate_rendered(image, raw):
     """Local preparation/activation check; raster libraries stay off the CI consumer."""
     from .imagery import verify
     validate(image)
-    if (sha(raw) != image['sha256'] or raw != render(image['chart_provenance']['data'])
+    provenance = image['chart_provenance']
+    expected = render(provenance['data'], version=provenance['version'])
+    if provenance['version'] == LEGACY_VERSION and raw != expected:
+        # The population subtitle landed on main before the version was changed.
+        # Those already reviewed v1 rasters also retain their exact bytes. Accept
+        # only that second deterministic legacy variant, never arbitrary pixels.
+        expected = render(provenance['data'], version=VERSION)
+    if (sha(raw) != image['sha256'] or raw != expected
             or image['pixels'] != verify(raw)):
         raise ValueError('Prepared data-chart raster differs from its deterministic rendering')
 

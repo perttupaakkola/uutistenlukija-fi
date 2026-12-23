@@ -880,7 +880,9 @@ def review_pixels(raw, draft, generated=False, *, source_context=None, concept=N
             'period, group, unit and number in the actual pixels and compare with EXPECTED DATA. '
             'Return chart_numbers_match=true only if every plotted number, label and period '
             'matches and the complete chart is legible; otherwise approve=false. Derived values '
-            'must say laskettu. A zero baseline is required for bars. EXPECTED DATA: '
+            'must say laskettu, except operation negate: that is a decrease the source states '
+            'in words, drawn with a minus sign, and needs no such label. '
+            'A zero baseline is required for bars. EXPECTED DATA: '
             + json.dumps(chart_data, ensure_ascii=False, sort_keys=True))
     body = json.dumps({'model': 'gpt-4o-mini', 'temperature': 0, 'max_tokens': 400,
         'response_format': {'type': 'json_object'}, 'messages': [{'role': 'user', 'content': [

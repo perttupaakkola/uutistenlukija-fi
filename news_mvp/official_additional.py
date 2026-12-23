@@ -369,13 +369,52 @@ def _is_elinvoimakeskus(folded):
          _ELINVOIMAKESKUS_SWEDISH.get(second)==first)
 
 
-def press_wire_publisher_allowed(name,spec=None):
+def sports_federation(name):
+ """Only exact observed names, only when the caller identifies ePressi."""
+ names=policy()['providers']['epressi'].get('sports_federations',[])
+ return ' '.join(name.casefold().split()) in {n.casefold() for n in names}
+
+
+def sports_news_rejection(title,body):
+ """Conservative sports news gate; a national publisher alone is insufficient."""
+ text=title+'\n'+body
+ if (re.search(r'tavoitteena|jahtaa|tavoitellaan|edessä|\b(?:alkaa|jatkuu|uidaan)\b',title,re.I)
+     and not re.search(r'valitt\w*|valin(?:nat|ta)|nimennyt joukkueen',body,re.I)):
+  return 'sports: competition preview'
+ for pattern,reason in (
+     (r'uutiskirje|seuratiedote', 'club newsletter'),
+     (r'mediakutsu|lehdistökutsu|tapahtumakutsu|tervetuloa|osta\w* lip\w*|lipunmyyn\w*|'
+      r'ilmoittaudu|ilmoittautuminen|kurssi\w*|koulutustarjon\w*', 'invitation or sales'),
+     (r'sponsor\w*|kumppan\w*|yhteistyösopimu\w*|yhteistyökumppan\w*', 'sponsor or partner announcement'),
+     (r'varainhankin\w*|lahjoit\w*|rahankerä\w*|jäsenhankin\w*|liity jäseneksi', 'membership or fundraising'),
+     (r'syntymäaika|kotiosoite|puhelinnumero|sairau\w*|diagnoos\w*|koulunkäyn\w*|'
+      r'vanhempien nimet|perhe-elämä', 'athlete personal data beyond results')):
+  if re.search(pattern,text,re.I):return 'sports: '+reason
+ # Require an accomplished result, national-team selection, competition award or
+ # adopted federation decision. Previews and small local meetings fail closed.
+ scope=re.search(r'Suomen ennäty\w*|suomenennäty\w*|\bSE-aika|\bSM[- ]|'
+                 r'maailman\w*|Euroop\w*|\b[ME]M[- ]|olympia\w*|universiad\w*|maajoukkue\w*',text,re.I)
+ decision=(re.search(r'hyväksyi|päätti|vahvisti',title,re.I) and
+           re.search(r'kaikkia.{0,30}kilpail|kansallisi|valinta(?:peruste|kriteeri)',body,re.I))
+ scope=scope or decision
+ outcome=re.search(r'ennäty\w*|voittoon|voitti|palkintokorok\w*|sijoittui|'
+                   r'valin(?:nat|ta)|valitt\w*|palkitt\w*|palkinnon|hyväksyi|päätti|vahvisti|'
+                   r'neljänneksi|kymmenenneksi|\bneljäs\b|(?:super)?finaaliin',title,re.I)
+ if not outcome and re.search(r'kisoihin|joukkue',title,re.I):
+  outcome=re.search(r'valitt\w*|valin(?:nat|ta)|nimennyt joukkueen',body,re.I)
+ if not scope or not outcome:return 'sports: no completed result or broad federation decision'
+ return None
+
+
+def press_wire_publisher_allowed(name,spec=None,*,provider=None):
  """Return the deterministic public-body decision before any permissive rule."""
  folded=' '.join(name.casefold().split())
  party=(r'puolue|\bsdp\b|kokoomu|perussuomalai|\bkeskusta\b|vihreät|'
         r'vasemmistoliitto|\brkp\b|\bsfp\b|\bkd\b|liike nyt')
  if re.search(party,folded):return False,'political party or politician feed'
  if re.search(r'\b(?:oyj?|ab)\b',folded):return False,'company'
+ if provider=='epressi' and sports_federation(name):
+  return True,'verified national sports federation'
  shared=policy().get('press_wire_public_bodies',{})
  explicit={value.casefold() for value in shared.get('allowed_publishers',[])}
  explicit.update(value.casefold() for value in (spec or {}).get('allowed_publishers',[]))
@@ -586,13 +625,14 @@ def sttinfo_candidates(raw,spec,now,excluded,response):
 
 
 def epressi_feed_index(spec,now):
- """Prefer the municipal feed 3:1 while sampling all releases within the two-fetch cap."""
+ """Rotate two municipal, one general and one sports feed within the two-fetch cap."""
  indexes=spec.get('indexes',[spec['index']])
  expected=['https://www.epressi.com/tiedotteet/kaupungit-ja-kunnat.rss',
-           'https://www.epressi.com/tiedotteet.rss']
+           'https://www.epressi.com/tiedotteet.rss',
+           'https://www.epressi.com/tiedotteet/urheilu.rss']
  if indexes!=expected or spec['index']!=expected[0]:
   raise ValueError('Invalid ePressi feed configuration')
- return indexes[1] if int(now.timestamp()//900)%4==3 else indexes[0]
+ return indexes[(0,0,1,2)[int(now.timestamp()//900)%4]]
 
 
 def _epressi_parts(raw,url,now):
@@ -609,15 +649,19 @@ def _epressi_parts(raw,url,now):
  publisher=parse(raw,lambda t,a:t=='a' and 'js-customer-name' in a.get('class','').split()).text()
  if not publisher or '\n' in publisher:raise ValueError('Missing exact ePressi publisher')
  body=parse(raw,lambda t,a:t=='div' and 'news-body' in a.get('class','').split()).text()
- if len(body)<200 or len(body)>MAX_ARTICLE_CHARS:
-  raise ValueError('Missing substantive ePressi release text')
+ if len(body)<200:raise ValueError('Missing substantive ePressi release text')
+ if len(body)>MAX_ARTICLE_CHARS:
+  raise ValueError('ePressi release text exceeds '+str(MAX_ARTICLE_CHARS)+' characters ('+str(len(body))+')')
  try:published=datetime.fromisoformat(page.one('article:published_time'))
  except (TypeError,ValueError) as error:raise ValueError('Missing ePressi publication time') from error
  if published.tzinfo is None:raise ValueError('Missing ePressi publication timezone')
  rejection=press_wire_non_news(title)
  if rejection:raise ValueError(rejection)
- allowed,reason=press_wire_publisher_allowed(publisher,spec)
+ allowed,reason=press_wire_publisher_allowed(publisher,spec,provider='epressi')
  if not allowed:raise ValueError(reason+': '+publisher)
+ if sports_federation(publisher):
+  rejection=sports_news_rejection(title,body)
+  if rejection:raise ValueError(rejection)
  restriction=press_wire_restriction('\n'.join((title,body)),now,published)
  if restriction:raise ValueError('Restricted ePressi release: '+restriction)
  return {'id':'A','title':title,'published_at':published.isoformat(),'text':body,
