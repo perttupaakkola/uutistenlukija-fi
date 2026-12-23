@@ -126,6 +126,16 @@ class DifferentialGate(unittest.TestCase):
         self.assertGreaterEqual(len(used),7)
         self.assertEqual(set(entry['colors']),used)
 
+    def test_release_nightly_and_development_do_not_share_a_browser_slot(self):
+        from unittest.mock import patch
+        paths=set()
+        for name in ('release','nightly',None):
+            with patch.dict('os.environ',{'UUTIS_READER_SLOT':name} if name else {},clear=False):
+                if not name:reader.os.environ.pop('UUTIS_READER_SLOT',None)
+                paths.add(reader.slot_path())
+        self.assertEqual(len(paths),3)
+        with patch.dict('os.environ',{'UUTIS_READER_SLOT':'../etc/x'}),self.assertRaises(ValueError):reader.slot_path()
+
     def test_nightly_never_blocks_even_checker_failure(self):
         with tempfile.TemporaryDirectory() as tmp:
             report=reader.check_site('/unavailable',Path(tmp)/'out',mode='nightly')

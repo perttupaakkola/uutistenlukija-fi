@@ -271,7 +271,8 @@ def reader_gate(snap, output, cache, accept=None, run=subprocess.run):
         shutil.rmtree(folder, ignore_errors=True)
         proc = run([PYTHON, '-B', str(Path(__file__).with_name('reader_check.py')), str(snap / 'live-site'),
                     '--mode', 'release', '--old', str(snap / 'recorded-live-site'),
-                    '--output', str(folder), '--cache', str(cache)], capture_output=True, text=True, timeout=900)
+                    '--output', str(folder), '--cache', str(cache)], capture_output=True, text=True, timeout=900,
+                   env=dict(os.environ, UUTIS_READER_SLOT='release'))
         try:
             report = json.loads((folder / 'report.json').read_text())
         except (OSError, ValueError):

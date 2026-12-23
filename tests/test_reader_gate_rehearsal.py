@@ -22,6 +22,7 @@ class ReaderGate(unittest.TestCase):
 
             def run(command, **kwargs):
                 calls.append(command)
+                self.slot = kwargs['env']['UUTIS_READER_SLOT']
                 output = Path(command[command.index('--output') + 1])
                 output.mkdir(parents=True, exist_ok=True)
                 (output / 'crop.png').write_bytes(b'x')
@@ -43,6 +44,8 @@ class ReaderGate(unittest.TestCase):
         self.assertEqual(result['already_live'][0]['rule'], 'expired-promise')
         self.assertTrue(calls[0][calls[0].index('--old') + 1].endswith('recorded-live-site'))
         self.assertEqual(self.crops, [])
+        # 23 Dec: a coding agent held the only browser slot; that must never refuse a release.
+        self.assertEqual(self.slot, 'release')
 
     def test_worse_page_refuses_with_a_readable_reason_and_keeps_its_picture(self):
         with self.assertRaisesRegex(rehearse.RehearsalFailure, 'reader check: .*contrast.*/oppaat/'):

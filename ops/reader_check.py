@@ -14,6 +14,7 @@ import hashlib
 from html.parser import HTMLParser
 import io
 import json
+import os
 from pathlib import Path
 import re
 import subprocess
@@ -411,11 +412,18 @@ def discover(base, root=None):
     return pages
 
 
+def slot_path():
+    """One browser per purpose: development work may not keep a release or the nightly run waiting."""
+    name=os.environ.get('UUTIS_READER_SLOT','work')
+    if not re.fullmatch('[a-z]+',name):raise ValueError('Invalid reader slot name')
+    return '/tmp/uutistenlukija-reader-chromium'+('' if name=='work' else '-'+name)+'.lock'
+
+
 @contextmanager
-def browser_slot(path='/tmp/uutistenlukija-reader-chromium.lock', seconds=25):
-    """Share the one-browser budget between release, proof and nightly jobs."""
+def browser_slot(path=None, seconds=25):
+    """Serialize browsers within one purpose (work, release or nightly)."""
     import fcntl
-    with open(path,'a') as lock:
+    with open(path or slot_path(),'a') as lock:
         deadline=time.monotonic()+seconds
         while True:
             try:
