@@ -93,6 +93,10 @@ _FINNISH_DIPHTHONGS = frozenset((
     "ie", "uo", "yö",
 ))
 _HEADLINE_WORD = re.compile(r"[^\W\d_]+", re.UNICODE)
+# Loan stems whose opening consonants stay together inside a compound:
+# tulovero|prosentti, never tulovep-rosentti.
+_LOAN_ONSET = re.compile(r"(?:prosent|prosess|projekt|president|professor|strateg|struktuur|"
+                         r"kriis|kriter|kredit|klinik|trakt|traum|plan|grafi)")
 
 
 def _finnish_syllable_breaks(word):
@@ -123,6 +127,12 @@ def _finnish_syllable_breaks(word):
             index = max(index + 1, end)
             continue
         index += 1
+    for stem in _LOAN_ONSET.finditer(lowered):
+        if stem.start() < 2:
+            continue
+        first_vowel = next(i for i in range(stem.start(), stem.end()) if lowered[i] in _FINNISH_VOWELS)
+        breaks.difference_update(range(stem.start(), first_vowel + 1))
+        breaks.add(stem.start())
     return breaks
 
 

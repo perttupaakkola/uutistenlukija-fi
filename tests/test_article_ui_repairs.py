@@ -15,6 +15,19 @@ class ArticleUIRepairs(unittest.TestCase):
         self.assertIn('&shy;', rendered)
         self.assertEqual(html.unescape(rendered).replace('\u00ad', ''), title)
 
+    def test_loan_words_inside_compounds_break_before_their_opening_consonants(self):
+        for word, expected in (
+                ('tuloveroprosentit', 'tu|lo|ve|ro|pro|sen|tit'),
+                ('tasavallanpresidentti', 'ta|sa|val|lan|pre|si|dent|ti'),
+                ('kaupunkistrategiasta', 'kau|pun|ki|stra|te|gi|as|ta')):
+            self.assertEqual(html.unescape(site.headline_html(word)).replace('\u00ad', '|'), expected)
+
+    def test_chart_lead_date_label_has_no_dark_box(self):
+        from pathlib import Path
+        css = (Path(site.__file__).parents[1] / 'static/style.css').read_text()
+        rule = '.portal-lead.portal-lead--data-chart .portal-lead__time{background:none;padding-inline:0}'
+        self.assertGreater(css.index(rule), css.index('.portal-lead__time{display:inline-block'))
+
     def test_only_cited_sources_are_listed_without_renumbering_citations(self):
         sources = [{"id": key, "publisher": "Lähde", "title": key,
                     "url": "https://example.invalid/" + key,
