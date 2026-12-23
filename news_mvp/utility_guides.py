@@ -12,7 +12,7 @@ from functools import lru_cache
 from html.parser import HTMLParser
 from zoneinfo import ZoneInfo
 
-from . import boxing_day, calendar_feed, hiihtoloma, kunnallisvero, new_year, verokortti
+from . import boxing_day, calendar_feed, firework_bans, hiihtoloma, joulukuusi, kunnallisvero, new_year, new_year_events, verokortti
 from .christmas_lidl import LIDL_CHECKED, LIDL_ROWS
 from .christmas_smarket import SMARKET_CHECKED, SMARKET_ROWS
 from .christmas_sale_alepa import SALE_ALEPA_CHECKED, SALE_ALEPA_ROWS
@@ -56,7 +56,7 @@ XMAS_POST_SOURCE = 'https://www.matkahuolto.fi/joulu/paketit'
 LUCIA_SOURCE = 'https://www.folkhalsan.fi/fi/uutisia/2026/november/suomen-lucia-2026'
 CAROLS_SOURCE = 'https://www.helsinginseurakunnat.fi/artikkelit/kauneimmatjoululaulutkutsuukirkkoihin-katsotaaltatapahtumienajatjapaikat'
 TAX_SOURCE = 'https://www.vero.fi/henkiloasiakkaat/maksaminen/veronpalautukset/veronpalautuksen-maara-ja-maksupaivat/'
-GUIDE_PATHS = ('/oppaat/kellojen-siirto-2026/', '/oppaat/talvirenkaat-2026/', '/oppaat/palovaroittimen-tarkistus/', '/oppaat/liputuspaivat-2026/', '/oppaat/influenssarokotus-2026/', '/oppaat/koronarokotus-2026/', '/oppaat/sahkokatko/', '/oppaat/pyhainpaiva-halloween-2026/', '/oppaat/isanpaiva-2026/', '/oppaat/pikkujoulut-2026/', '/oppaat/koulujen-loma-ajat-2026-2027/', '/oppaat/veronpalautus-2026/', '/oppaat/eduskuntavaalit-2027/', '/oppaat/pyhapaivat-2027/', '/oppaat/adventti-2026/', '/oppaat/black-friday-2026/', '/oppaat/elakkeet-2027/', '/oppaat/kaamos-2026/', '/oppaat/taysikuu-2026-2027/', '/oppaat/kelan-maksupaivat-2026-2027/', '/oppaat/paasiainen-2027/', '/oppaat/joulu-2026/', '/oppaat/itsenaisyyspaiva-2026/', '/oppaat/joulumarkkinat-2026/', '/oppaat/halloween-tapahtumat-2026/', '/oppaat/laskettelukausi-2026-2027/', '/oppaat/joulupaketit-2026/', '/oppaat/kauneimmat-joululaulut-2026/', '/oppaat/isanpaiva-tervehdykset-2026/', '/oppaat/lucian-paiva-2026/', '/oppaat/valityspalkkiot-2026/', '/oppaat/uudenvuoden-ilotulitukset-2026/', '/oppaat/kunnallisvero-2027/', '/oppaat/verokortti-2027/')
+GUIDE_PATHS = ('/oppaat/kellojen-siirto-2026/', '/oppaat/talvirenkaat-2026/', '/oppaat/palovaroittimen-tarkistus/', '/oppaat/liputuspaivat-2026/', '/oppaat/influenssarokotus-2026/', '/oppaat/koronarokotus-2026/', '/oppaat/sahkokatko/', '/oppaat/pyhainpaiva-halloween-2026/', '/oppaat/isanpaiva-2026/', '/oppaat/pikkujoulut-2026/', '/oppaat/koulujen-loma-ajat-2026-2027/', '/oppaat/veronpalautus-2026/', '/oppaat/eduskuntavaalit-2027/', '/oppaat/pyhapaivat-2027/', '/oppaat/adventti-2026/', '/oppaat/black-friday-2026/', '/oppaat/elakkeet-2027/', '/oppaat/kaamos-2026/', '/oppaat/taysikuu-2026-2027/', '/oppaat/kelan-maksupaivat-2026-2027/', '/oppaat/paasiainen-2027/', '/oppaat/joulu-2026/', '/oppaat/itsenaisyyspaiva-2026/', '/oppaat/joulumarkkinat-2026/', '/oppaat/halloween-tapahtumat-2026/', '/oppaat/laskettelukausi-2026-2027/', '/oppaat/joulupaketit-2026/', '/oppaat/kauneimmat-joululaulut-2026/', '/oppaat/isanpaiva-tervehdykset-2026/', '/oppaat/lucian-paiva-2026/', '/oppaat/valityspalkkiot-2026/', '/oppaat/uudenvuoden-ilotulitukset-2026/', '/oppaat/kunnallisvero-2027/', '/oppaat/verokortti-2027/', '/oppaat/joulukuusen-kerays-2027/')
 
 # These dates are the latest authored changes in each guide's data block, taken
 # from repository history.  They are deliberately data, not datetime.now(): a
@@ -68,7 +68,7 @@ GUIDE_UPDATED = (
     '2026-10-14', '2026-12-17', '2026-10-15', '2026-12-22', KELA_UPDATED,
     '2026-12-22', '2026-12-23', '2026-11-19', '2026-12-11', '2026-11-01',
     '2026-12-18', '2026-12-22', '2026-11-17', '2026-11-02', '2026-12-14', '2026-11-18',
-    None, kunnallisvero.UPDATED, verokortti.UPDATED,  # New Year carries its own reviewed revision.
+    None, kunnallisvero.UPDATED, verokortti.UPDATED, joulukuusi.UPDATED,  # New Year carries its own reviewed revision.
 )
 
 
@@ -1035,7 +1035,8 @@ def guides(now) -> tuple[dict, ...]:
              related=(('/categories/talous/', 'Talousuutiset'), ('/oppaat/veronpalautus-2026/', 'Veronpalautus 2026: maksupäivät'), ('/oppaat/elakkeet-2027/', 'Eläkkeet 2027'))),
         new_year.guide(GUIDE_PATHS[31], ORIGIN, _anchor, now),
         kunnallisvero.guide(GUIDE_PATHS[32], ORIGIN),
-        verokortti.guide(GUIDE_PATHS[-1], ORIGIN),
+        verokortti.guide(GUIDE_PATHS[33], ORIGIN),
+        joulukuusi.guide(GUIDE_PATHS[34], ORIGIN),
     )
     if len(result) != len(GUIDE_UPDATED):
         raise ValueError('Every utility guide needs a real editorial update date')
@@ -1482,6 +1483,7 @@ def _event_guide_html(g, events):
     e = html.escape
     towns = list(dict.fromkeys([event['town'] for event in events] + list(g.get('town_notes', {}))))
     remaining = None
+    extra = ''
     if g['path'] in (GUIDE_PATHS[23], GUIDE_PATHS[29], GUIDE_PATHS[31]):
         jump = _town_lookup(towns)
         if g['path'] == GUIDE_PATHS[31]:
@@ -1489,6 +1491,17 @@ def _event_guide_html(g, events):
                     for event in sorted(events, key=lambda event: event['town'])]
             by_region = ('<p><a href="#maakunnittain">Katso ilotulitukset maakunnittain</a></p>'
                          if any(title == new_year.REGION_HEADING for title, _ in g['sections']) else '')
+            # Before the town details: search engines did not find lists deep in a long guide.
+            bans = dict(g['sections']).get(firework_bans.TITLE)
+            if bans:
+                by_region += f'<p><a href="#{firework_bans.ANCHOR}">Kieltoalueet: missä omia ilotulitteita ei saa ampua</a></p>'
+                extra = f'<section id="{firework_bans.ANCHOR}"><h2>{e(firework_bans.TITLE)}</h2>{bans}</section>'
+            listed = dict(g['sections']).get(new_year_events.TITLE)
+            if listed:
+                by_region += (f'<p><a href="#{new_year_events.ANCHOR}">Tanssit, konsertit ja lasten juhlat '
+                              'paikkakunnittain</a></p>')
+                extra += (f'<section id="{new_year_events.ANCHOR}"><h2>{e(new_year_events.TITLE)}</h2>'
+                          + listed + '</section>')
             table = ('<p>' + e(g['calendar_note']) + '</p>' + by_region +
                      _lookup_table('Uudenvuoden ohjelma', ('Kunta', 'Aika ja ohjelma', 'Paikka'), rows))
         else:
@@ -1526,7 +1539,7 @@ def _event_guide_html(g, events):
             body += '<h3>Aiemmat ajankohdat</h3><ul>' + ''.join(earlier) + '</ul>'
         town_sections.append(f'<section id="{_anchor(town)}"><h2>{e(heading)}</h2>{body}'
                              f'{_town_share_html(g, town, heading)}</section>')
-    return jump + summary + ''.join(town_sections)
+    return jump + summary + extra + ''.join(town_sections)
 
 
 def _town_share_html(g, town, heading):
@@ -1673,7 +1686,7 @@ def render_guide(g, page, public, snapshot=None, *, events=None):
     editorial_parts = []
     contents = []
     for index, (title, text) in enumerate(g['sections']):
-        if index in g.get('event_sections', ()):
+        if index in g.get('event_sections', ()) or title in (new_year_events.TITLE, firework_bans.TITLE):
             continue
         anchor = ('aukioloajat' if hours and title == STORE_HOURS_TITLE else
                   'joulurauha' if hours and title == peace else

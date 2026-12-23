@@ -392,6 +392,52 @@ class EarlyDisplays(unittest.TestCase):
         self.assertIn('Ratinan suvanto', body.split('<h3>Pirkanmaa</h3>')[1].split('<h3>')[0])
         self.assertNotIn('Vaasa', body)  # light shows only, no fireworks
 
+    def test_other_events_come_before_the_town_details_and_name_their_sources(self):
+        from datetime import datetime
+        from news_mvp import new_year, new_year_events, utility_guides
+        path = '/oppaat/uudenvuoden-ilotulitukset-2026/'
+        def built(value):
+            return new_year.guide(path, 'https://uutistenlukija.fi', utility_guides._anchor, datetime.fromisoformat(value))
+        self.assertNotIn(new_year_events.TITLE, dict(built('2026-12-24T00:29:00+02:00')['sections']))
+        guide = built('2026-12-24T09:00:00+02:00')
+        listed = dict(guide['sections'])[new_year_events.TITLE]
+        self.assertEqual(listed.count('<li>'), len(new_year_events.ROWS))
+        self.assertTrue(all(row[4] and all(url.startswith('http') and credit for url, credit in row[4])
+                            for row in new_year_events.ROWS))
+        self.assertTrue(all('klo' in row[3] or 'arkista kellonaika' in row[3] or 'koko perheen ulkoilupäivä' in row[3]
+                            for row in new_year_events.ROWS), 'a row without a clock must say so')
+        full = next(g for g in utility_guides.guides(datetime.fromisoformat('2026-12-24T09:00:00+02:00')) if g['path'] == path)
+        rendered = utility_guides.render_guide(full, lambda _title, body, *_args, **_kw: body, False)
+        self.assertEqual(rendered.count(f'id="{new_year_events.ANCHOR}"'), 1)
+        self.assertLess(rendered.index(f'href="#{new_year_events.ANCHOR}"'), rendered.index(f'id="{new_year_events.ANCHOR}"'))
+        self.assertLess(rendered.index(f'id="{new_year_events.ANCHOR}"'), rendered.index('<section id="helsinki">'))
+
+    def test_firework_bans_are_one_table_near_the_top_with_an_authority_behind_each(self):
+        from datetime import datetime
+        from news_mvp import firework_bans, new_year, new_year_events, utility_guides
+        path = '/oppaat/uudenvuoden-ilotulitukset-2026/'
+        def built(value):
+            return new_year.guide(path, 'https://uutistenlukija.fi', utility_guides._anchor, datetime.fromisoformat(value))
+        before = dict(built('2026-12-24T00:59:00+02:00')['sections'])
+        self.assertNotIn(firework_bans.TITLE, before)
+        self.assertIn('Kieltoalue Helsingissä', before)
+        after = dict(built('2026-12-24T09:00:00+02:00')['sections'])
+        # The separate notes are gone, and every town they named is in the table.
+        self.assertFalse([title for title in after if title.startswith('Kieltoalue')])
+        table = after[firework_bans.TITLE].split('</table>')[0].replace('&shy;', '')
+        for town in ('Helsinki', 'Vantaa', 'Tampere', 'Hämeenlinna', 'Lappeenranta', 'Kuopio', 'Varkaus', 'Turku', 'Naantali',
+                     'Raisio', 'Parainen', 'Salo', 'Uusikaupunki', 'Kajaani', 'Kittilä, Levi', 'Kemi', 'Tornio', 'Lahti', 'Porvoo',
+                     'Loviisa', 'Uusikaarlepyy', 'Vaasa', 'Närpiö', 'Kaskinen', 'Kristiinankaupunki', 'Pori', 'Rauma'):
+            self.assertIn(f'<th scope="row">{town}</th>', table)
+        towns = [row[0] for row in firework_bans.ROWS]
+        self.assertEqual(len(set(towns)), len(towns))
+        self.assertEqual(table.count('<tr>'), len(towns) + 1)
+        self.assertFalse(set(towns) & {row[0] for row in firework_bans.LAST_YEAR})
+        full = next(g for g in utility_guides.guides(datetime.fromisoformat('2026-12-24T09:00:00+02:00')) if g['path'] == path)
+        rendered = utility_guides.render_guide(full, lambda _title, body, *_args, **_kw: body, False)
+        self.assertEqual(rendered.count(f'id="{firework_bans.ANCHOR}"'), 1)
+        self.assertLess(rendered.index(f'id="{firework_bans.ANCHOR}"'), rendered.index(f'id="{new_year_events.ANCHOR}"'))
+
     def test_early_list_uses_confirmed_eve_times_only_from_its_release(self):
         from datetime import datetime
         from news_mvp import new_year, utility_guides

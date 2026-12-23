@@ -1,10 +1,10 @@
 # Uudenvuoden ilotulitukset 2026 kaupungeittain: ajat ja paikat to 31.12.
 
 - Kanoninen sivu: https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/
-- Päivitetty: 2026-12-23
+- Päivitetty: 2026-12-24
 - Ensisijainen lähde: [Kaupunkien ja järjestäjien ilmoitukset; lähde jokaisen kohdan lopussa](https://tapahtumat.hel.fi/fi/tapahtumat/helsinki:agqnqjjfku)
 
-Tampereen ilotulitus on Ratinan suvannossa klo 22 ja Turun kaupungin ilotulitus Samppalinnanmäellä keskiyöllä. Helsingin Kansalaistorilla nähdään pyro- ja lasershow keskiyöllä. Lahden ja Jyväskylän kaupungit eivät järjestä ilotulitusta. Taulukossa ovat muiden paikkakuntien ajat ja paikat. Tarkista mahdolliset muutokset järjestäjän sivulta.
+Tampereen ilotulitus on Ratinan suvannossa klo 22 ja Turun kaupungin ilotulitus Samppalinnanmäellä keskiyöllä. Helsingin Kansalaistorilla nähdään pyro- ja lasershow keskiyöllä. Lahden ja Jyväskylän kaupungit eivät järjestä ilotulitusta. Omia ilotulitteita saa ampua klo 18–02, mutta monen kaupungin keskusta on kieltoaluetta. Taulukossa ovat muiden paikkakuntien ajat ja paikat. Tarkista mahdolliset muutokset järjestäjän sivulta.
 
 ## Tapahtumat lyhyesti
 
@@ -532,6 +532,185 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 
 - **Siikajoki, Paavola**: to 31.12.2026 – Paavolan Nuorisoseuran perinteinen, yrittäjien sponsoroima ilotulitus klo 20. Raketit ammutaan nuorisoseuran kentältä, ja nuorisoseuralla on ilmainen glögitarjoilu. ([Siikajoen kunnan tapahtumakalenteri](https://www.siikajoki.fi/tapahtumat/3863))
 
+## Saako ilotulitteita ampua uutenavuotena 2026? Kieltoalueet kunnittain
+
+Omia ilotulitteita saa ampua ilman ilmoitusta torstaina 31.12.2026 klo 18.00 – perjantaina 1.1.2027 klo 02.00, mutta ei kieltoalueilla. Muuna aikana käyttöön tarvitaan pelastuslaitoksen lupa. Ampujan on oltava 18-vuotias, eikä ilotulitteita saa antaa alaikäisille tai päihtyneille, ei myöskään tähtisädetikkuja. Ampuminen on kielletty kovalla tuulella ja maastopalovaroituksen aikana ([Pelastustoimi](https://pelastustoimi.fi/koti-ja-arki/tulen-kasittely/ilotulitus)).
+
+Taulukossa ovat kieltoalueet, jotka löytyivät pelastuslaitosten, hyvinvointialueiden, kaupunkien ja matkailukeskusten sivuilta 24.12.2026 mennessä. Tarkat rajat näkyvät lähteen kartasta. Kiellot eivät yleensä koske poliisille ilmoitettuja ilotulitusnäytöksiä. Jos kuntaasi ei ole listalla, tarkista asia vielä omalta pelastuslaitokselta, sillä uusia kieltoja annetaan vuoden viimeisiin päiviin asti.
+
+**Ilotulitteiden kieltoalueet uutenavuotena 2026–2027**
+
+| Kunta | Missä omia ilotulitteita ei saa ampua |
+| --- | --- |
+| Helsinki | Ydinkeskusta: muun muassa Rautatientori, Asema-aukio, Kansalaistori, Musiikkitalon ja eduskuntatalon edusta, Narinkkatori, Esplanadin puisto, Kauppatori ja Senaatintori. ([Helsingin pelastuslaitoksen päätös, voimassa toistaiseksi](https://paatokset.hel.fi/fi/asia/hel-2025-019382)) |
+| Helsinki, Suomenlinna | Koko Suomenlinna: kielto koskee kaikkea pyrotekniikkaa, myös sädetikkuja. ([Suomenlinnan hoitokunta](https://suomenlinna.fi/tutustu/tapahtumatilat/hinnat-ehdot-ja-luvat/)) |
+| Hämeenlinna | Keskusta ja linnan alue. Kaupunki ei järjestä omaa ilotulitusta. ([Hämeenlinnan kaupunki 9.12.2026](https://www.hameenlinna.fi/tiedotteet/joulun-ja-uudenvuoden-ajan-aukioloajat/)) |
+| Kajaani | Keskusta-alue ja Kajaaninjoen ympäristö. ([Kajaanin kaupunki 21.12.2026](https://kajaani.fi/tiedotteet/vuodenvaihteen-ilotulituskielto-kaupungin-keskusta-alueella-ja-kajaaninjoen-ymparistossa/)) |
+| Kaskinen | Kartalla rajattu alue kaupungissa. ([Pohjanmaan pelastuslaitos](https://pohjanmaanhyvinvointi.fi/palvelumme/pelastuslaitos/onnettomuuksien-ehkaisy/vaaralliset-kemikaalit/ilotulitteet-ja-rajahteet/)) |
+| Kemi | Sauvosaari. ([Lapin pelastuslaitos 21.12.2026](https://pelastustoimi.fi/-/uudenvuoden-ilotulituskiellot-lapissa)) |
+| Kittilä, Levi | Levikeskuksen eturinteiden alue. ([Lapin pelastuslaitos ja Kittilän kunta 21.12.2026](https://kittila.fi/2026/lapin-pelastuslaitos-tiedottaa-ilotulituskielto-kittilan-levikeskuksessa)) |
+| Kris­tii­nan­kau­pun­ki | Kartalla rajattu alue kaupungissa. ([Pohjanmaan pelastuslaitos](https://pohjanmaanhyvinvointi.fi/palvelumme/pelastuslaitos/onnettomuuksien-ehkaisy/vaaralliset-kemikaalit/ilotulitteet-ja-rajahteet/)) |
+| Kuopio | Ydinkeskusta, Petosen keskusta ja Nilsiän Tahko. ([Pohjois-Savon pelastuslaitos](https://pelastustoimi.fi/pohjois-savo/lomakkeet-ja-ohjeet/ilotulitteet)) |
+| Kuusamo, Ruka | Rukan kylä 300 metrin säteellä ja rinnealue. Omia ilotulitteita saa ampua vain Kaltiolammen eteläpään aidatulla alueella. ([Ruka](https://www.ruka.fi/fi/tapahtumat/uusivuosi)) |
+| Lahti | Kieltoalue keskustassa. Kielto on pysyvä. ([Päijät-Hämeen pelastuslaitos](https://pelastustoimi.fi/paijat-hame/palvelut/neuvonta-ja-valvonta/ilotulitteet)) |
+| Lappeenranta | Päätöksen karttaan rajattu alue: vain tähtisädetikut on sallittu, eikä ilotulitteita saa suunnata aluetta kohti. ([Etelä-Karjalan pelastuslaitoksen päätös 20.11.2026](https://lappeenranta.fi/MFiles/MFFiles/Open?fileId=173824&objectId=126269&objectTypeId=0)) |
+| Loviisa | Voimalaitoksen alue. ([Itä-Uudenmaan pelastuslaitos](https://pelastustoimi.fi/ita-uusimaa/lomakkeet-ja-ohjeet/ilotulitteet-tehosteet-tulenteko)) |
+| Naantali | Kartalla rajattu alue kaupungissa. ([Varsinais-Suomen pelastuslaitos 21.12.2026](https://pelastustoimi.fi/-/rajoitusalueet-ilotulitteille-varsinais-suomessa)) |
+| Närpiö | Kartalla rajattu alue kaupungissa. ([Pohjanmaan pelastuslaitos](https://pohjanmaanhyvinvointi.fi/palvelumme/pelastuslaitos/onnettomuuksien-ehkaisy/vaaralliset-kemikaalit/ilotulitteet-ja-rajahteet/)) |
+| Parainen | Kartalla rajattu alue kaupungissa. ([Varsinais-Suomen pelastuslaitos 21.12.2026](https://pelastustoimi.fi/-/rajoitusalueet-ilotulitteille-varsinais-suomessa)) |
+| Pori | Kaupunginosat 1–6, Uudenkoiviston alue ja satamat. Hyvinvointialueen mukaan käyttö on niissä aina kielletty. ([Satakunnan hyvinvointialue 31.12.2024](https://satakunnanhyvinvointialue.fi/2024/12/31/ilotulitteilla-iloa-ei-harmia-toimi-vastuullisesti/)) |
+| Porvoo | Keskustassa Vanha Porvoo, Linnamäki, empirekaupunginosa ja tori ympäri vuoden, lisäksi Kilpilahden yritysalue. ([Itä-Uudenmaan pelastuslaitos](https://pelastustoimi.fi/ita-uusimaa/lomakkeet-ja-ohjeet/ilotulitteet-tehosteet-tulenteko)) |
+| Raisio | Kartalla rajattu alue kaupungissa. ([Varsinais-Suomen pelastuslaitos 21.12.2026](https://pelastustoimi.fi/-/rajoitusalueet-ilotulitteille-varsinais-suomessa)) |
+| Rauma | Vanha Rauma ja satama. Hyvinvointialueen mukaan käyttö on niissä aina kielletty. ([Satakunnan hyvinvointialue 31.12.2024](https://satakunnanhyvinvointialue.fi/2024/12/31/ilotulitteilla-iloa-ei-harmia-toimi-vastuullisesti/)) |
+| Salo | Kartalla rajattu alue kaupungissa. ([Varsinais-Suomen pelastuslaitos 21.12.2026](https://pelastustoimi.fi/-/rajoitusalueet-ilotulitteille-varsinais-suomessa)) |
+| Tampere | Ydinkeskusta, Messukylän vanhan kirkon alue (Kivikirkontie 2) ja Haiharan kartanon alue (Haiharankatu 30). ([Tampereen kaupunki 18.12.2026](https://www.tampere.fi/ajankohtaista/joulumuistio-2026)) |
+| Tornio | Suensaari. ([Lapin pelastuslaitos 21.12.2026](https://pelastustoimi.fi/-/uudenvuoden-ilotulituskiellot-lapissa)) |
+| Turku | Kartalla rajattu alue kaupungissa ja Turun lentokentän ympäristö. ([Varsinais-Suomen pelastuslaitos 21.12.2026](https://pelastustoimi.fi/-/rajoitusalueet-ilotulitteille-varsinais-suomessa)) |
+| Uusikaarlepyy | Kartalla rajattu alue kaupungissa. ([Pohjanmaan pelastuslaitos](https://pohjanmaanhyvinvointi.fi/palvelumme/pelastuslaitos/onnettomuuksien-ehkaisy/vaaralliset-kemikaalit/ilotulitteet-ja-rajahteet/)) |
+| Uusikaupunki | Kartalla rajattu alue kaupungissa. ([Varsinais-Suomen pelastuslaitos 21.12.2026](https://pelastustoimi.fi/-/rajoitusalueet-ilotulitteille-varsinais-suomessa)) |
+| Vaasa | Kartalla rajattu alue kaupungissa. ([Pohjanmaan pelastuslaitos](https://pohjanmaanhyvinvointi.fi/palvelumme/pelastuslaitos/onnettomuuksien-ehkaisy/vaaralliset-kemikaalit/ilotulitteet-ja-rajahteet/)) |
+| Vantaa | Kuninkaala Tikkurilan maalitehtaan ympäristössä: Keravanjoen, Jokiniementien, Heidehofintien, kevyen liikenteen väylän ja radan rajaama alue. Myös lentoaseman lähellä ampumista on rajoitettu. ([Keski-Uudenmaan pelastuslaitos, voimassa toistaiseksi](https://pelastustoimi.fi/keski-uusimaa/ohjeet-ja-lomakkeet)) |
+| Varkaus | Päiviönsaari. ([Pohjois-Savon pelastuslaitos](https://pelastustoimi.fi/pohjois-savo/lomakkeet-ja-ohjeet/ilotulitteet)) |
+
+### Kielto viime vuonna, vuoden 2026 päätöstä ei löytynyt 24.12.
+
+- **Joensuu**: keskusta
+- **Jyväskylä**: katujen rajaama alue ydinkeskustassa ([Keski-Suomen pelastuslaitos 29.12.2025](https://pelastustoimi.fi/-/ilotulitteiden-kayttokielto-jyvaskylan-keskusta-alueella-2))
+- **Seinäjoki**: keskusta, sairaalanmäki ja teollisuusalue ([Etelä-Pohjanmaan hyvinvointialue 23.12.2025](https://hyvaep.fi/tiedote/ilotulitteiden-kayttokielto-seinajoella-31-12-2025-1-1-2026-rajatulla-alueella))
+
+### Espoossa kieltoalueita vasta valmistellaan
+
+Espoon kaupunginhallitus päätti 21.12.2026 valmistella aloitteen, jossa pelastusviranomaista pyydetään määrittämään kieltoalueet ensisijaisesti kaupunkikeskuksiin ([Espoon kaupunginhallitus 21.12.2026](https://espoo.oncloudos.com/cgi/DREQUEST.PHP?id=20261775-19&page=meetingitem)). Länsi-Uudenmaan pelastuslaitoksen ohjeessa ei ollut kieltoalueita 24.12.2026.
+
+## Uudenvuoden tanssit, konsertit ja lasten juhlat paikkakunnittain 2026–2027
+
+Tähän on koottu 113 yleisölle avointa uudenvuoden tapahtumaa 68 paikkakunnalta: lasten juhlia, tansseja, konsertteja ja hartauksia. Tapahtumat ovat torstaina 31.12.2026, ellei kohdassa ole muuta päivää. Tiedot on tarkistettu järjestäjien, kuntien, tapahtumapaikkojen ja esiintyjien sivuilta 23.12.2026. Lista ei ole täydellinen, ja liput voivat loppua, joten tarkista tilanne järjestäjältä ennen lähtöä. Ilotulitusten ajat ovat yllä olevassa taulukossa.
+
+### Lasten uusivuosi ja koko perheen tapahtumat 31.12.2026
+
+- **Espoo**, Museo Leikki, Tapiola: klo 10–17 koko perheen ysäribileet: disco, työpajoja, tietovisa ja glittertatuointeja. Sisältyy museon pääsylippuun. ([Espoon kaupunki](https://www.espoo.fi/fi/tapahtumat/espooevents:agrjf4pf7u))
+- **Espoo**, Tapiola: klo 17–20 lastenohjelmaa Espoon kulttuurikeskuksessa ja klo 18–22 valoteoksia kävelykeskuksessa. Lavalla klo 18 Windows95Man. Vapaa pääsy. ([Espoon kaupunki](https://www.espoo.fi/uusivuosi))
+- **Helsinki**, Kanneltalo: klo 17–19 uudenvuoden disco päiväkoti- ja alakouluikäisille perheineen (Klaneettitie 5), osa Lux Helsinkiä. ([Helsingin tapahtumakalenteri](https://tapahtumat.hel.fi/en/events/kulke%3A70233))
+- **Helsinki**, Kansalaistori: klo 17–18 koko perheen konsertti, esiintyjänä Hevisaurus. Maksuton. ([Helsingin uusivuosi](https://helsinginuusivuosi.fi/lasten_uusivuosi))
+- **Helsinki**, Tapanilan nuorisotalo: klo 18–00.30 maksuton juhla 13–17-vuotiaille: karaoke, disco ja tietovisa. Mukaan tarvitaan nuorisotalojen jäsenkortti. ([Helsingin tapahtumakalenteri](https://tapahtumat.hel.fi/fi/events/helsinki:agrb2jld6m))
+- **Imatra**, Koskenparras: klo 19 kaupungin uudenvuoden vastaanotto kävelykadulla, klo 20 koskinäytös ja ilotulitus. Maksuton. ([Imatran kaupunki](https://tapahtumat.ekarjala.fi/fi-FI/page/6af45d429dc0f300077ed467/Uudenvuoden%20vastaanotto%20Imatralla))
+- **Jyväskylä**, Mäki-Matin perhepuisto: klo 14–17 lapsiperheiden uusivuosi: Mimi ja Kuku, Lastenteatteri Loihun hahmoja ja uudenvuoden ennustuksia (Oikokatu 7). Maksuton ulkotapahtuma. ([Jyväskylän kaupunki](https://jyvaskyla.fi/uutinen/2026-11-12_joulukyla-jyvaskyla-tarjoaa-monenlaista-ohjelmaa-eri-puolilla-keskustaa-joulunavausta-juhlitaan))
+- **Jyväskylä**, Veturitallit: klo 18–23 maksuton ja päihteetön ilta 13–20-vuotiaille: pakopelejä, työpajoja, dj ja nuorten bändejä. ([Jyväskylän kaupunki](https://www.jyvaskyla.fi/uutiset/2026-12-18_nuorille-toimintaa-joulun-ja-uudenvuoden-valipaivina-jyvaskylassa))
+- **Kajaani**, rauniolinnan ympäristö: klo 18 koko kaupungin uusivuosi: tulitaidetta noin puoli tuntia, katsottavissa Kajaaninjoen rannoilta. ([Kajaani375](https://www.kajaani375.fi/koko-kaupungin-uusivuosi))
+- **Kemijärvi**, VPK:n talo: klo 13–15 uudenvuoden disco lapsiperheille (Luusuantie 10). Vapaa pääsy. ([Kemijärven kaupunki](https://kemijarvi.fi/tapahtumat/uudenvuoden-disco-lapsiperheille/))
+- **Kokkola**, kauppatori: klo 19–19.30 lasten ja perheiden uuden vuoden vastaanotto: tervehdykset, musiikkia ja pieni valoesitys. Vapaa pääsy. ([Kokkolan kaupunki](https://www.kokkola.fi/tiedotteet/lasten-ja-perheiden-uuden-vuoden-vastaanotto/))
+- **Kouvola**, kauppakeskus Veturi: klo 15 alkaen Lastentaikuri JiiPee ja Sakke Saukkosen disko, klo 18.15 ilotulitus. Maksuton. ([KymenlaaksoNyt, Veturi](https://www.kymenlaaksonyt.fi/fi-FI/page/6b1807f443e2174f5d58cda9))
+- **Kuhmo**, Kuhmo-talo: klo 18.30–19.15 Tapio Salomaan koko perheen taikashow, klo 19.50 kaupungin tervehdys ja klo 20 ilotulitus. Vapaa pääsy, narikka 2 €. ([Kuhmon kaupunki](https://www.kuhmo.fi/uusivuosi-kuhmossa-nain-vuosi-2027-otetaan-vastaan/))
+- **Kuusamo**, Käylän kylä: klo 15–23 perinteiset jäälyhdyt palavat Käylänkosken varrella (Sallantie 53). ([Ruka](https://ruka.fi/fi/tapahtumat/kaylan-jaalyhdyt-uudenvuoden-aattona))
+- **Lohja**, tori: klo 16–20 uudenvuoden karkelot: Kristian Meurman klo 16.15–18, lasten Tenavat Torilla klo 18–20 (Mölyapinat, Taikuri Jari ja disko). Maksuton. ([Lohjan kaupunki](https://www.lohja.fi/muut-uutiset/uudenvuoden-karkelot-lohjan-torilla-to-31-12-2026/))
+- **Mikkeli**, Konserttitalo Mikaeli: klo 16.30 Lasten uusi vuosi, esiintyjänä lastenorkesteri Orffit. Kesto noin 45 minuuttia, liput ennakkoon tai ovelta. ([Mikaeli](https://mikaeli.fi/event/lasten-uusi-vuosi-lastenmusiikkiyhtye-orffit))
+- **Muonio**, Kilpisjärventie 137: klo 17–19 maksuton uudenvuoden tapahtuma koko perheelle. ([Muonion kunta](https://www.muonio.fi/tapahtumat/uudenvuoden-tapahtuma-muoniossa.html))
+- **Oulu**, OuluZone: klo 12 alkaen rakettivapaa uusivuosi lemmikeille ja omistajille (Kuusamontie 3250): grilli klo 15–23 ja bingo klo 22. Majoittuminen ja pysäköinti 15 €/vrk. ([Oulun tapahtumakalenteri](https://tapahtumat.munoulu.fi/fi-FI/page/6b12653e7867264c6ca5315d))
+- **Oulu**, Rotuaari: klo 19–20 Lasten uusivuosi: sirkusta, vatsastapuhuja, klovneja ja lopuksi tuli- ja pyroshow klo 19.50. Musiikkia klo 18.30 alkaen. ([Oulun kaupunki](https://www.ouka.fi/uusivuosi))
+- **Paimio**, OP-Areena: klo 11–15 jäädisco, jäällä klo 12–14 (Vistantie 55b). Liput 2 € tai perhe 5 €; lapsilla pitää olla kypärä. ([Paimion kaupunki](https://www.paimio.fi/event/jaadisco-uudenvuodenaattona/))
+- **Parikkala**, Kummunkorkea koulu, Uukuniemi: klo 20–01 kylän uudenvuodenvastaanotto: kuivan kuusen heittokisa ja buffetruokailu (Kummun koulutie 19). ([Etelä-Karjalan tapahtumakalenteri](https://tapahtumat.ekarjala.fi/fi-FI/page/69fcb363a98da1000780236c/Uudenvuodenvastaanotto%20Uukuniemell%C3%A4%20%22Kuusenkaristajaiset%22))
+- **Pori**, Asema44: klo 16–21 koko perheen juhla: Bollywoodia, latinomusiikkia ja salsaa (Itsenäisyydenkatu 44). Aikuiset 2 €, lapset ilmaiseksi. ([Porin tapahtumakalenteri](https://tapahtumat.pori.fi/tapahtuma/systemhazfgtagk9))
+- **Pudasjärvi**, Siuruan kylätalo: klo 18–22 kylän uudenvuodenilta: kahvit, raketteja klo 19 ja karaokea (Konttilantie 332). ([Pudasjärven kaupunki](https://www.pudasjarvi.fi/tapahtumat/uuden-vuoden-tapahtuma-siurualla/))
+- **Puumala**, Sahanlahti Resort: koko perheen ulkoilupäivä rakettivapaalla alueella, pizzaa ja lohikeittoa klo 13–18. Saunapäivä klo 14–19 vaatii lipun. ([Sahanlahti Resort](https://www.sahanlahtiresort.fi/tapahtumakalenteri-/tapahtumakalenteri/sahanlahden-uusivuosi))
+- **Raisio**, Playa del Raisio, Hahdenniemi: klo 19 alkaen mehua sadalle ensimmäiselle, klo 19.30 tulishow Kuumotus. Maksuton bussi kaupungintalolta klo 18.30, paluu klo 20.15. ([Turun seudun tapahtumakalenteri](https://kalenteri.turku.fi/fi-FI/page/6b05793e200dfc4d42e6fdf2))
+- **Rautalampi**, seurakuntatalo: klo 15–16.30 uudenvuodenaaton olohuone: tarjoilua ja yhdessäoloa, sen jälkeen hartaus. ([Rautalammin kunta](https://www.rautalampi.fi/tapahtumat/uuden-vuoden-aaton-olohuone-seurakuntatalolla/))
+- **Rovaniemi**, Lappia-talon edusta: klo 17–18.30 koko perheen uudenvuoden vastaanotto, isäntinä lumiukot. ([Visit Rovaniemi](https://www.visitrovaniemi.fi/fi/tapahtuma/uudenvuoden-vastaanotto))
+- **Savitaipale**, Olkkolan Hovi: klo 20 ja 22 laser- ja valoshow perinteisen ilotulituksen sijaan (Olkkolantie 2). Maksullinen buffet klo 16–20. ([Etelä-Karjalan tapahtumakalenteri](https://tapahtumat.ekarjala.fi/fi-FI/page/6b19f7ca704f80000776f21e/Uuden%20vuoden%20laser-%20ja%20valoshow))
+- **Taivalkoski**, Taivalvaaran hiihtokeskus: klo 19–21.10 moottorikelkkanäytöksiä, poroajelua, pulkkamäki ja ilotulitus. ([Taivalkosken kunta](https://taivalkoski.fi/tapahtumat/taivalvaaran-uusivuosi-2/))
+- **Turku**, Kupittaa: klo 15–17.30 Lasten liikunnan ihmemaa 1–9-vuotiaille aikuisen kanssa (Tahkonkuja 5), sisään klo 17 asti. Vapaa pääsy. ([Turun tapahtumakalenteri](https://kalenteri.turku.fi/fi-FI/page/6af4063487d68b5342e758e7))
+- **Uurainen**, nuorisotalo: klo 16–22 uudenvuodenilta 6.-luokkalaisille ja sitä vanhemmille nuorille. ([Uuraisten kunta](https://uurainen.fi/ajankohtaiset/nuokkarin-vuodenvaihde/))
+- **Virrat**, jäähalli: **ke 30.12.** klo 18.15–20 jäädisco koko perheelle. Maksuton. ([Virtain kaupunki](https://www.virrat.fi/tapahtumakalenteri?eventid=2748))
+- **Ylöjärvi**, liikuntakeskus ja jäähalli: klo 16–20 liikuntaa ja musiikkia, lavalla lastenyhtye Sähköankerias. Klo 20 ilotulitus. ([Ylöjärven kaupunki](https://www.ylojarvi.fi/uudenvuodenaattona-liikuntaa-musiikkia-ja-ilotulitus-ylojarvella/))
+
+### Uudenvuoden tanssit ja bileet 31.12.2026
+
+- **Asikkala**, Hotelli Tallukka, Vääksy: iltapäivällä Harri Nuutinen duo ja illalla Kari Hirvonen & Onnentähti. Tarkista kellonaika tanssipaikalta. ([Hotelli Tallukka](https://tallukka.fi/paivatanssit))
+- **Hankasalmi**, Revontuli Resort: klo 20–23.30 Hannu Pietiläinen ja Oldfarts sekä karaokea. ([Keski-Suomi](https://keskisuomi.fi/tapahtuma/uudenvuoden-aaton-livemusiikki-ja-karaokeilta))
+- **Harjavalta**, V2 – Viihteen Valtatie: Pekkaniskan Pojat, 23 €. Tarkista kellonaika tanssipaikalta. ([V2 – Viihteen Valtatie](https://v-2.fi))
+- **Helsinki**, Kulttuuritalo: klo 21–04 Kultsan uudenvuoden disko, ennakkoliput 25 € ja toimitusmaksut. Ikäraja 18. ([Kulttuuritalo](https://kulttuuritalo.fi/tapahtuma/2026-12-31/kultsan-uudenvuoden-disko-3/))
+- **Helsinki**, Kulttuuritehdas Korjaamo: We Love Helsingin uudenvuodentanssit: neljä tanssilattiaa ja yhteislaulukaraoke (Töölönkatu 51). Tarkista kellonaika lipunmyynnistä. ([Helsingin tapahtumakalenteri](https://tapahtumat.hel.fi/fi/tapahtumat/helsinki%3Aagq3dfxnmq))
+- **Helsinki**, Musiikkitalo: aulatanssit klo 15–17 Kyösti Mäkimattila ja klo 21–24 Sonja Lumme. Vapaa pääsy. ([Musiikkitalo](https://musiikkitalo.fi/konsertit-ja-tapahtumat/vuodenvaihteen-aulatanssit-31-12-2026))
+- **Hyvinkää**, Järjestötalo: Helminauha. Tarkista kellonaika tanssipaikalta. ([MagnumLive, keikkakalenteri](https://magnumlive.fi/keikkakalenteri/))
+- **Imatra**, Imatran Kylpylä: klo 21–02 Keijo Hietikko & LAKIA, 10 €. ([Imatran Kylpylä](https://imatrankylpyla.fi/kaikki-tapahtumat/uudenvuodenaaton-tanssit-))
+- **Imatra**, Imatran Valtionhotelli: klo 21–02 uudenvuoden disco kellarissa, DJ Marco, 15 € ovelta. Ikäraja 18. ([Etelä-Karjalan tapahtumakalenteri](https://tapahtumat.ekarjala.fi/fi-FI/page/6b23cbe9d10cb90007102a84/Uudenvuoden%20disco%20%7C%20DJ%20Marco))
+- **Joensuu**, Joku-talo: klo 19–23 Jaska Mäkynen & Nelostie, tanssikurssi klo 18. Liput ovelta 22 €, 16–21-vuotiaat ja opiskelijat 15 €. ([Pohjois-Karjalan tapahtumakalenteri](https://tapahtumat.pohjois-karjala.fi/fi-FI/page/6afec04f9a8d5900070bf0b3))
+- **Joensuu**, Kerubin Kellari: klo 23–04 Uudenvuoden Superdisko, DJ Fykth. Liput 4 € ennakkoon, 6 € ovelta. ([Joensuun tapahtumakalenteri](https://tapahtumat.joensuu.fi/fi-FI/page/6b2a4a70ed64af0007a03619))
+- **Joensuu**, Sokos Hotel Kimmel: klo 18 alkaen uuden vuoden vastaanotto: cocktailpöytä, stand upia ja Juliana & Dancing Monkeys, 38 €. Ikäraja 18. ([Raflaamo](https://www.raflaamo.fi/en/news/12232-uudenvuoden-vastaanotto-kimmelissa))
+- **Juuka**, Työppäri, Puu-Juuka: klo 18–22 Anna-Liisa Räsänen & Onnenkulkijat, 12 € (vain käteinen). ([Pohjoiskarjala.com](https://www.pohjoiskarjala.com/kunnat/juuka/tapahtumat/1002417-uuden-vuoden-tanssit-juuan-tyopparilla), [Pohjois-Karjalan tapahtumakalenteri](https://tapahtumat.pohjois-karjala.fi/fi-FI/page/6a87a6f1a2959eeb6bdd0455))
+- **Kauhajoki**, Aronkeidas: tangokuningatar Raija Mäntyniemi. Tarkista kellonaika tanssipaikalta. ([Gramofoni](https://gramofoni.fi/artistit/raija-mantyniemi/))
+- **Kauhajoki**, Aronkeidas: **pe 1.1.** Saija Tuupanen & eXmiehet. Tarkista kellonaika tanssipaikalta. ([MagnumLive, keikkakalenteri](https://magnumlive.fi/keikkakalenteri/))
+- **Kemi**, Sataman Krouwi: buffet klo 16–20 (17 €) ja A-Crew Acoustic klo 21.30 (15 €). ([Kemin kaupunki](https://www.kemi.fi/tapahtumat/new-year-party-a-crew-krouwissa-31-12-2026))
+- **Kemijärvi**, VPK:n talo: klo 18–21 Duuriseiska, kaupungin uudenvuodenpuhe klo 18.30. Vapaa pääsy, ikäraja 18. ([Kemijärven kaupunki](https://kemijarvi.fi/tapahtumat/uudenvuoden-tanssit/))
+- **Keuruu**, Keurusselkä Resort: klo 20–24 Oskar Lehtinen & Kajo. Ennakkoon 19 € ja toimitusmaksu, ovelta 22 €. ([Keuruun kaupunki](https://keuruu.fi/tapahtumat/keurusselka-resortin-uusi-vuosi/))
+- **Kitee**, Pajarinhovi: klo 20–00.30 Pasi Kivimäki & N.Y.T., ravintolan puolella karaoke. ([Pajarinhovi](https://pajarinhovi.fi/tanssiohjelma))
+- **Kouvola**, Hotelli Sommelo: ovet klo 21, DJ Vesku klo 21.30–01.30, 10–12 €. ([KymenlaaksoNyt](https://www.kymenlaaksonyt.fi/fi-FI/page/6b056140831a864c59332019))
+- **Kristiinankaupunki**, Hans-Inn, Lapväärtti: klo 18.30 alkaen, noutopöytä klo 18.30–21 (15 €, lapset 10 €), baari auki klo 01.30 asti. ([Vaasan tapahtumakalenteri](https://www.vaasa.fi/tapahtumat/uudenvuoden-ilta-hans-innissa))
+- **Kuopio**, Kylpylähotelli Rauhalahti: Mikko Mäkeläinen & Myrskylyhty, 19 €. Lipunmyynti ilmoittaa alkamisajaksi klo 20 ja Hello Kuopio klo 21, joten tarkista aika. ([Rauhalahden lipunmyynti](https://rauhalahti.seat4.me/), [Hello Kuopio](https://hellokuopio.fi/tapahtuma/uudenvuodenaatto-bilebandi-jupiter))
+- **Kuopio**, Sokos Hotel Puijonsarvi: klo 20–24 Puikkarin uuden vuoden bileet. ([Hello Kuopio](https://hellokuopio.fi/tapahtuma/legendaariset-uuden-vuoden-bileet))
+- **Laukaa**, Peurunka: ilotulitus rannassa klo 21, bilebändi Gepardi ravintolassa klo 22, 15 €. Ikäraja 18. ([Keski-Suomi](https://keskisuomi.fi/tapahtuma/uusi-vuosi-peurungassa))
+- **Lieksa**, Grill it! Koli: klo 22.30 bilebändi Turusen Pyssy, vapaa pääsy. ([Raflaamo](https://raflaamo.fi/fi/tapahtuma/2469/vuosi-vaihtuu-kolilla-bilebandi-turusen-pyssy-31122026))
+- **Liperi**, Yhteisötalo: klo 18–22 perinteiset uuden vuoden tanssit (Opintie 2), enintään 10 €, vain käteinen. ([Pohjois-Karjalan tapahtumakalenteri](https://tapahtumat.pohjois-karjala.fi/fi-FI/page/6af181051732c1000749980a))
+- **Lohja**, Lohja Spa, Karjalohja: dj klo 21, Turmion Kätilöt ja Ruoska noin klo 22.30 alkaen, 49 €. ([Lohja Spa & Resort](https://lohjaspa.fi/tapahtumat/keikkakalenteri))
+- **Lohja**, Tanhuhovi: klo 19–00.30 Hanna Hirvonen ja Norolan Pojat sekä J. Eskelinen ja Legenda, 23 € ovelta. ([Tanhuhovi](https://www.tanhuhovi.fi/))
+- **Mikkeli**, Kulttuuritalo Tempo: Weranta. Tarkista kellonaika tanssipaikalta. ([MagnumLive, keikkakalenteri](https://magnumlive.fi/keikkakalenteri/))
+- **Nakkila**, Nakkilan Verstas: klo 19–02 kieltolakiteemaiset bileet, 10-henkinen SlowGang. ([Nakkilan kunta](https://nakkila.fi/tapahtuma/uudenvuodenbileet-teemana-kieltolaki/))
+- **Nokia**, Kerhola: **pe 1.1.** klo 17–22 uudenvuodenpäivän juhlapäivätanssit, Weranta. ([Tanssiin.fi](https://www.tanssiin.fi/tanssilavat/kerhola), [MagnumLive, keikkakalenteri](https://magnumlive.fi/keikkakalenteri/))
+- **Nurmijärvi**, Ruusulinna: klo 19–01 Saija Tuupanen & eXmiehet, Tiuku & SuomiBros ja MiSiO, 25 €. ([Ruusulinna](https://ruusulinna.net/ohjelma))
+- **Orivesi**, Taiston talo: klo 15 Kalle Jussila. ([Viihdeohjelmat](https://www.viihdeohjelmat.fi/kalle-jussila))
+- **Pieksämäki**, Kari Tapio Paalupaikka: **la 2.1.** klo 19–23 Saija Tuupanen & eXmiehet, 25 €. ([Pieksämäen kaupunki](https://www.pieksamaki.fi/tapahtumat/uusi-vuosi-kera-saija-tuupanen-exmiehet-kari-tapio-paalupaikalla/))
+- **Pieksämäki**, Kari Tapio Paalupaikka, Veturitallit: klo 20–24 Keiski & ENO, 25 €. ([Pieksämäen kaupunki](https://www.pieksamaki.fi/tapahtumat/keiski-eno-kari-tapio-paalupaikalla/))
+- **Pori**, Punainen Kukko (PK): klo 22–04 Pauliina Puurila Band, 15 €. Ikäraja 20. ([Porin tapahtumakalenteri](https://tapahtumat.pori.fi/tapahtuma/systemtal7xhyqdc))
+- **Rantasalmi**, Rinssi-Eversti: Kopernikus soittaa suomirokkia, 15 €. Tarkista kellonaika ravintolasta. ([Savonlinnan tapahtumakalenteri](https://tapahtumat.savonlinna.fi/fi-FI/page/6af6ab80d866e9000719710e))
+- **Rovaniemi**, Saarenkylän nuorisoseura: klo 19–23 uudenvuoden tanssit (Napapiirintie 10), 20 €, alle 25-vuotiaat puoleen hintaan. ([Rovaniemen matkailuneuvonta](https://www.visitrovaniemi.fi/wp-content/uploads/thisweek_suomi53_26.pdf))
+- **Salo**, Halikon nuorisoseura: **pe 1.1.** klo 18–20.45 Taina Laiho, Katriina Rainio ja Timo Rautala, 15 €. ([Tanssiin.fi](https://www.tanssiin.fi/tanssilavat/halikon-nuorisoseura/))
+- **Sastamala**, Häijään Krouvi: **pe 1.1.** klo 20–24 Keiski & ENO, 25 €. ([Gramofoni](https://gramofoni.fi/tanssipaikat/haijaan-krouvi))
+- **Sievi**, Urjanlinna: Marita Taavitsainen, 22 €. Tarkista kellonaika tanssipaikalta. ([Urjanlinna](https://urjanlinna.net/tanssikalenteri))
+- **Siilinjärvi**, Kunnonpaikka: klo 21–00.30 Anitta Mattila & Bonita, 19 €. Ilotulitus rannassa klo 20. ([Kunnonpaikka](https://kunnonpaikka.com/tiedotteet/uudenvuoden-ohjelma-2026))
+- **Somero**, Teeriharju: **pe 1.1.** klo 19 Energia, 20 €. ([Teeriharju](https://teeriharju.fi/))
+- **Tampere**, Hepokatti: Pirttijoki. Tarkista kellonaika tanssipaikalta. ([MagnumLive, keikkakalenteri](https://magnumlive.fi/keikkakalenteri/))
+- **Tampere**, Keinupuistokeskus: klo 13 uuden vuoden tanssit, Jari Grek (Orivedenkatu 28). ([Sointu Senioripalvelut](https://sointusenioripalvelut.fi/tapahtumat/tapahtuma/uuden-vuoden-tanssit-2))
+- **Turku**, Radisson Blu Marina Palace: ovet klo 18: Heartbeat, Show DJ Miika & Sax ja klo 22 Kakkupojat. Ennakkoon 22 € ja kulut, ovelta 30 €. Ikäraja 20. ([Raflaamo](https://www.raflaamo.fi/fi/tapahtuma/6244/marinan-saihkyvat-uudenvuodenjuhlat-31122026))
+- **Turku**, VPK:n talo (Brankulla): klo 19–23.45 Jarkko Salmi & Sunset ja Tsuubiduu, 25 € (Eskelinkatu 5). ([Turun tapahtumakalenteri](https://kalenteri.turku.fi/fi-FI/page/6b182652831a864c59576923))
+- **Utajärvi**, Rokua: klo 20.45 alkaen Aallonharja, 17 €. ([Rokua Health & Spa](https://www.rokua.com/tapahtumat/rokuan-uusivuosi/))
+- **Vaala**, Pirates Bay, Happy Beach: Ässät. Tarkista kellonaika ravintolasta. ([Ässät](https://assat-orkesteri.net/keikka/camping-happy-beach-torstai))
+- **Vaasa**, Ravintola Waskia: klo 21–01 Carisma, 25 €. ([Scandic Waskia](https://scandichotels.com/fi/hotellit/scandic-waskia/tapahtumat-ja-esiintyjat-ravintola-waskia))
+
+### Uudenvuoden konsertit
+
+- **Helsinki**, Kulttuuritalo: **la 9.1.** klo 19 Uudenvuoden Wieniläiskonsertti, Schönbrunnin Linnanorkesteri, alkaen 74,50 €. ([Kulttuuritalo](https://kulttuuritalo.fi/tapahtuma/uudenvuoden-wienilaiskonsertti))
+- **Helsinki**, Musiikkitalo: klo 19 Helsingin Barokkiorkesterin uudenvuoden juhlakonsertti, 15–65 €. ([Musiikkitalo](https://musiikkitalo.fi/konsertit-ja-tapahtumat/hebo-uudenvuoden-juhlakonsertti-31-12-2026))
+- **Helsinki**, Temppeliaukion kirkko: **pe 1.1.** klo 18–19.30 Uuden Vuoden Konsertti 2027. Maksuton, käsiohjelma 10 €. ([Kansan Sivistysrahasto](https://sivistysrahasto.fi/uuden-vuoden-konsertti-2027))
+- **Helsinki**, Tuomiokirkko: klo 19 Helsingin filharmonisen kuoron uudenvuoden konsertti, 38 €, kesto puolitoista tuntia. ([NetTicket](https://www.netticket.fi/uudenvuoden-konsertti))
+- **Hyvinkää**, Hyvinkääsali: klo 18 Hyvinkään Orkesterin uudenvuoden konsertti, viulusolistina Lilja Haatainen. Liput 40, 35 ja 20 €. ([Hyvinkään Orkesteri](https://www.hyvinkaanorkesteri.fi/konsertit))
+- **Imatra**, Kulttuuritalo Virta: **pe 1.1.** klo 18 Imatran Uudenvuoden Gaala: Angelika Klas, Maria Lund ja Tero Harjunniemi, alkaen 45,50 €. Toinen esitys la 2.1. ([Kulttuuritalo Virta](https://kulttuuritalovirta.fi/event/imatra-uudenvuoden-gaala-3))
+- **Imatra**, Valtionhotellin puisto: klo 17 SounDome-jääsoitinkonsertti, myös pe 1.1. ja la 2.1. klo 17. ([Imatran Valtionhotelli](https://imatranvaltionhotelli.fi/soundome))
+- **Joensuu**, Carelia-sali: klo 18 Joensuun kaupunginorkesterin uudenvuoden konsertti Johann Straussin sävelin, 40, 37 ja 28 €. ([Joensuun kaupunginorkesteri](https://joensuunkaupunginorkesteri.fi/events/uudenvuoden-konsertti-2026))
+- **Kajaani**, kirkko: uudenvuodenaaton Urkufanfaari: urku- ja torvimusiikkia (Kirkkokatu 19). Maksuton. Tarkista kellonaika seurakunnasta. ([Kainuun tapahtumakalenteri](https://www.tapahtumienkainuu.fi/fi-FI/page/6af55cec1732c100074a052f))
+- **Kittilä**, kirkko: **su 3.1.** klo 17 Särestön Kamarikonserttien uudenvuoden konsertti Joy to the World! ([Kittilän kunta](https://www.kittila.fi/tapahtumat/uudenvuoden-konsertti-joy-world-kittilan-kirkko-su-312027-klo-17))
+- **Kuhmo**, Kuhmo-talo: **pe 1.1.** klo 18–19.30 Carvalacciduon uudenvuodenpäivän konsertti, 15 €. ([Kuhmon kaupunki](https://www.kuhmo.fi/uusivuosi-kuhmossa-nain-vuosi-2027-otetaan-vastaan/), [Kainuun tapahtumakalenteri](https://www.tapahtumienkainuu.fi/fi-FI/page/6b06dfd0661ad3000734f9d0))
+- **Naantali**, Kristoffer-sali: klo 18 Sunny Side Swing Bandin Sävelten ilotulitus, noin kaksi tuntia, 25 €. ([Visit Naantali](https://visitnaantali.com/tapahtumakalenteri/savelten-ilotulitus-saihkyva-paatos-vuodelle-2026))
+- **Pori**, Fiini: **pe 1.1.** klo 12.15 Wienin filharmonikkojen konsertti suorana salin isolta näytöltä. Maksuton, ei ennakkoilmoittautumista. ([Porin tapahtumakalenteri](https://tapahtumat.pori.fi/tapahtuma/systemsmqk3s7kfk))
+- **Rovaniemi**, kirkko: klo 23 uuden vuoden ja urkujen juhlavuoden aattokonsertti. Vapaa pääsy. ([Rovaniemen matkailuneuvonta](https://www.visitrovaniemi.fi/wp-content/uploads/thisweek_suomi53_26.pdf))
+- **Savonlinna**, Savonlinnasali: klo 19 Big Bang Big Band 80’s. Ennakkoon 40 €, ovelta 42,50 €, alle 18-vuotiaat ja opiskelijat 20 €. ([Savonlinnan Orkesteri](https://www.savonlinnanorkesteri.fi/2026))
+- **Tampere**, Kaukaharjukeskus: klo 13.30 uuden vuoden konsertti, haitaristi Tauno Honkala (Keskisenkatu 13–15). ([Sointu Senioripalvelut](https://sointusenioripalvelut.fi/tapahtumat/tapahtuma/uuden-vuoden-konsertti-haitaristi-tauno-honkala))
+- **Tampere**, Tampere-talo: **pe 8.1.** klo 19 Uudenvuoden Wieniläiskonsertti, 59,50–79,50 €. **La 9.1.** klo 15 Tampere Filharmonian uudenvuodenkonsertti: Beethoven 5. ([Tampere-talo](https://www.tampere-talo.fi/tapahtuma/uudenvuoden-wienilaiskonsertti-schonnbrunnin-linnanorkesteri), [Tampere Filharmonia](https://tamperefilharmonia.fi/tapahtuma?date=09.01.2027&event-id=6abbaaa49633540007497f05&time=15.00+-+16.45))
+- **Turku**, Musiikkitalo Fuuga: klo 18 uudenvuoden konsertti: Laura Voutilainen, Maria Lund, Mikael Saari ja Teemu Roivainen, 60–70 €. Jatkot klo 20–23.30, pelkkä jatkolippu 20 €, ikäraja 18. ([Musiikkitalo Fuuga](https://www.musiikkitalofuuga.fi/tapahtumat/uuden-vuoden-afterglow))
+- **Vaasa**, kaupungintalon edusta: klo 18–21.45 valo- ja musiikkishow, musiikista vastaa Janne Hyöty. Maksuton. ([Vaasan kaupunki](https://www.vaasa.fi/tapahtumat/uudenvuoden-valo-ja-musiikkishow))
+
+### Uudenvuodenaaton hartauksia ja kirkkoja
+
+- **Helsinki**, Kallion kirkko: klo 18 iltamessu. ([Kallion seurakunta](https://helsinginseurakunnat.fi/artikkelit/joulukallionseurakunnassa))
+- **Hämeenlinna**, Rengon kirkko: klo 23 uudenvuoden aattohartaus. ([Hämeenlinna-Vanajan seurakunta](https://hameenlinna-vanajanseurakunta.fi/tapahtumat/))
+- **Juuka**, kirkko: klo 23.30–24 yöhartaus, lopuksi kirkonkellot ja virsi kirkon portailla. ([Pohjoiskarjala.com](https://www.pohjoiskarjala.com/kunnat/juuka/tapahtumat/1002418-uudenvuodenaaton-yohartaus-juuan-kirkossa))
+- **Kitee**, kirkko: klo 18 uuden vuoden aaton hartaus. ([Keski-Karjalan seurakunta](https://keskikarjalanseurakunta.fi/tapahtumahaku/uuden-vuoden-aaton-hartaus))
+- **Kivijärvi**, Museoriihi: klo 15–15.20 vanhan vuoden kiitoshartaus. ([Kivijärven kunta](https://www.kivijarvi.fi/tapahtumat/hartaus-museoriihessa))
+- **Mäntsälä**, kirkko: klo 18 uudenvuodenaaton musiikkihartaus. ([Mäntsälän seurakunta](https://mantsalanseurakunta.fi/joulu))
+- **Orimattila**, kirkko: klo 18 rukoushetki. ([Orimattilan seurakunta](https://orimattilanseurakunta.fi/osallistu/joulun-aika))
+- **Oulu**, Tuomiokirkko: klo 19 uudenvuodenaaton hartaus. ([Oulun seurakunnat](https://oulunseurakunnat.fi/tapahtumahaku/uudenvuodenaaton-hartaus))
+- **Pöytyä**, Yläneen kirkko: klo 18 uudenvuoden aaton hartaus. ([Pöytyän seurakunta](https://poytyanseurakunta.fi/tapahtumahaku/uudenvuodenaaton-kynttilahartaus-ylaneen-kirkossa))
+- **Rauma**, Kodisjoen kirkko: klo 18 uudenvuodenaaton hartaus. ([Rauman seurakunta](https://raumanseurakunta.fi/tapahtumahaku/hartaushetki))
+- **Uusikaupunki**, Uusi kirkko: klo 18 uudenvuodenaaton hartaus. ([Visit Uusikaupunki](https://visituusikaupunki.fi/fi/ajankohtaista/joulukuun-tapahtumavinkkeja-15122026-612027))
+
 ## Uudenvuoden ilotulitukset maakunnittain 31.12.2026
 
 Samat ilotulitukset maakunnan mukaan, jotta löydät lähimmän. Paikkakunnan nimestä pääset tarkempiin tietoihin ja lähteeseen. Listalla ovat vain ilmoitetut ja luvan saaneet ilotulitukset sekä tuli- ja pyroshow’t.
@@ -721,66 +900,6 @@ Tarkkaa kellonaikaa ei ole ilmoitettu:
 ## Jyväskylä: ei kaupungin ilotulitusta 2026
 
 Jyväskylän kaupunki ei järjestä uudenvuoden ilotulitusta tänäkään vuonna. Uudenvuodenaattona on kaksi maksutonta tapahtumaa: lapsiperheille Mäki-Matin perhepuistossa klo 14–17 ja 13–20-vuotiaille Veturitalleilla klo 18–23. [Jyväskylän kaupunki 18.12.2026](https://www.jyvaskyla.fi/uutiset/2026-12-18_uutta-vuotta-juhlitaan-jyvaskylassa-nuorten-ja-lapsiperheiden-tapahtumissa-kaupunki-ei-jarjesta).
-
-## Milloin ilotulitteita saa ampua?
-
-Kuluttajille myytäviä ilotulitteita saa käyttää ilman ilmoitusta torstaina 31.12.2026 klo 18.00 – perjantaina 1.1.2027 klo 02.00. Muuna aikana käyttöön tarvitaan pelastuslaitoksen lupa. Ilotulitus on kielletty kovalla tuulella ja maastopalovaroituksen aikana, ja ilotulitteet on kielletty alle 18-vuotiailta ja päihtyneiltä, myös tähtisädetikut. [Pelastustoimi: Ilotulitus](https://pelastustoimi.fi/koti-ja-arki/tulen-kasittely/ilotulitus).
-
-## Kieltoalue Helsingissä
-
-Helsingin ydinkeskustassa ilotulitteiden käyttö on kielletty uudenvuodenyönä klo 18–02. Alue kattaa muun muassa Rautatientorin, Asema-aukion, Kansalaistorin, Musiikkitalon ja eduskuntatalon edustan, Narinkkatorin, Esplanadin puiston, Kauppatorin ja Senaatintorin. Pelastuslaitoksen päätös on voimassa toistaiseksi. [Helsingin pelastuslaitos: päätös ilotulitteiden käytön kiellosta](https://paatokset.hel.fi/fi/asia/hel-2025-019382).
-
-## Kieltoalueet Vantaalla
-
-Vantaalla ilotulitteiden käyttö on kielletty Kuninkaalassa Tikkurilan maalitehtaan ympäristössä: Keravanjoen, Jokiniementien, Heidehofintien, maalitehtaan lounaispuolen kevyen liikenteen väylän ja radan rajaamalla alueella. Pelastuslaitoksen kielto on voimassa toistaiseksi. Myös lentoaseman välittömässä läheisyydessä ampuminen on kielletty tai sitä on vältettävä; rajat näkyvät Traficomin ilmatilakartassa. Vantaan kaupunki ei ole ilmoittanut omasta uudenvuoden ilotulituksesta (tarkistettu 22.12.2026). [Keski-Uudenmaan pelastuslaitos: päätös Kuninkaalan kieltoalueesta](https://pelastustoimi.fi/keski-uusimaa/ohjeet-ja-lomakkeet).
-
-## Kieltoalueet Tampereella
-
-Pirkanmaan pelastuslaitos on kieltänyt omien ilotulitteiden käytön 31.12.2026 klo 18.00 – 1.1.2027 klo 02.00 Tampereen ydinkeskustassa, Messukylän vanhan kirkon alueella (Kivikirkontie 2) ja Haiharan kartanon alueella (Haiharankatu 30). Muualla Tampereella käyttö on sallittu samana aikana. [Tampereen kaupunki: Joulumuistio 2026](https://www.tampere.fi/ajankohtaista/joulumuistio-2026).
-
-## Kieltoalue Hämeenlinnassa
-
-Kuluttajien ilotulitteiden ampuminen on kielletty Hämeenlinnan keskustassa ja linnan alueella. Kaupunki ei järjestä omaa ilotulitusta. [Hämeenlinnan kaupunki 9.12.2026](https://www.hameenlinna.fi/tiedotteet/joulun-ja-uudenvuoden-ajan-aukioloajat/).
-
-## Kieltoalue Lappeenrannassa
-
-Etelä-Karjalan pelastuslaitos kielsi 20.11.2026 kaikkien ilotulitteiden käytön päätöksen liitekartassa rajatulla Lappeenrannan alueella 31.12.2026 klo 18.00 – 1.1.2027 klo 02.00. Alueen sisällä saa käyttää vain tähtisädetikkuja, eikä ilotulitteita saa suunnata aluetta kohti. [Etelä-Karjalan pelastuslaitos: päätös ja kartta](https://lappeenranta.fi/MFiles/MFFiles/Open?fileId=173824&objectId=126269&objectTypeId=0).
-
-## Kieltoalueet Kuopiossa ja Varkaudessa
-
-Pohjois-Savon pelastuslaitoksen julkaisemien rajoitusten mukaan omien ilotulitteiden käyttö on kielletty Kuopion ydinkeskustassa, Petosen keskustassa, Nilsiän Tahkolla ja Varkauden Päiviönsaaressa. Tarkista rajat pelastuslaitoksen kartasta ennen käyttöä. [Pohjois-Savon hyvinvointialue: ilotulitteiden käyttörajoitukset](https://pshyvinvointialue.fi/w/turvallinen-ilotulitus-huomioi-ihmiset-el%C3%A4imet-ja-ymp%C3%A4rist%C3%B6).
-
-## Kieltoalueet Varsinais-Suomessa
-
-Varsinais-Suomen pelastuslaitoksen mukaan Turussa, Naantalissa, Raisiossa, Paraisilla, Salossa ja Uudessakaupungissa sekä Turun lentokentän ympäristössä on rajoitusalueet, joilla omien ilotulitteiden käyttö ei ole sallittu uutenavuotena. Alueet näkyvät pelastuslaitoksen kartoista (julkaistu 21.12.2026). Muualla maakunnassa ilotulitteita saa käyttää 31.12. klo 18.00 – 1.1. klo 02.00. [Varsinais-Suomen pelastuslaitos: Rajoitusalueet ilotulitteille](https://pelastustoimi.fi/-/rajoitusalueet-ilotulitteille-varsinais-suomessa).
-
-## Kieltoalue Kajaanissa
-
-Kainuun pelastuslaitos on kieltänyt omien ilotulitteiden ampumisen Kajaanin keskusta-alueella ja Kajaaninjoen ympäristössä 31.12.2026 klo 18 – 1.1.2027 klo 02. Kieltoalue on merkitty kaupungin tiedotteen karttaan (21.12.2026). [Kajaanin kaupunki: Vuodenvaihteen ilotulituskielto](https://kajaani.fi/tiedotteet/vuodenvaihteen-ilotulituskielto-kaupungin-keskusta-alueella-ja-kajaaninjoen-ymparistossa/).
-
-## Kieltoalueet Levillä, Kemissä ja Torniossa
-
-Lapin pelastuslaitos on kieltänyt omien ilotulitteiden käytön 31.12.2026 klo 18 – 1.1.2027 klo 02 Kittilän Levikeskuksen eturinteiden alueella, Kemin Sauvosaaressa ja Tornion Suensaaressa. Kielto ei koske järjestettyjä ilotulitusnäytöksiä. Tarkat rajat näkyvät pelastuslaitoksen kartoista (21.12.2026). [Lapin pelastuslaitos: Uudenvuoden ilotulituskiellot Lapissa](https://pelastustoimi.fi/-/uudenvuoden-ilotulituskiellot-lapissa).
-
-## Kieltoalue Lahden keskustassa
-
-Päijät-Hämeen pelastuslaitoksen asettamalla käyttökieltoalueella Lahden keskustassa omien ilotulitteiden käyttö on kiellettyä myös uudenvuoden sallittuna aikana 31.12. klo 18 – 1.1. klo 02. Kielto on pysyvä; tarkistettu pelastuslaitoksen sivulta 21.12.2026. [Päijät-Hämeen pelastuslaitos: Ilotulitteet](https://pelastustoimi.fi/paijat-hame/palvelut/neuvonta-ja-valvonta/ilotulitteet).
-
-## Kieltoalueet Porvoossa ja Loviisassa
-
-Porvoon keskustassa ilotulitteiden käyttö on kielletty ympäri vuoden: kieltoalueeseen kuuluvat Vanha Porvoo, Linnamäki, empirekaupunginosa ja tori. Kielto koskee myös Kilpilahden yritysaluetta ja Loviisan voimalaitoksen aluetta. Itä-Uudenmaan pelastuslaitoksen päätös on ollut voimassa 8.12.2025 lähtien; tarkistettu 22.12.2026. [Itä-Uudenmaan pelastuslaitos: Ilotulitteet, tehosteet ja tulenteko](https://pelastustoimi.fi/ita-uusimaa/lomakkeet-ja-ohjeet/ilotulitteet-tehosteet-tulenteko).
-
-## Kieltoalueet Pohjanmaalla
-
-Pohjanmaan pelastuslaitoksen kieltoalueilla omien ilotulitteiden käyttö on kiellettyä myös uudenvuoden sallittuna aikana: rajatut alueet Uudessakaarlepyyssä, Vaasassa, Närpiössä, Kaskisissa ja Kristiinankaupungissa (kartat pelastuslaitoksen sivulla). Kielto ei koske ilmoitettuja ilotulitusnäytöksiä; tarkistettu 21.12.2026. [Pohjanmaan hyvinvointialue, pelastuslaitos: Ilotulitteet ja räjähteet](https://pohjanmaanhyvinvointi.fi/palvelumme/pelastuslaitos/onnettomuuksien-ehkaisy/vaaralliset-kemikaalit/ilotulitteet-ja-rajahteet/).
-
-## Muut kaupungit
-
-Muiden pelastuslaitosten vuoden 2026 kieltoalueita (esimerkiksi Jyväskylän ja Joensuun keskustat, joissa käyttö oli kielletty viime vuonna) ei ollut vielä julkaistu 23.12.2026. Tarkista oman alueesi rajoitukset pelastuslaitokselta ennen aattoa.
-
-## Paikalliset rajoitukset
-
-Tarkista oman alueesi ajantasaiset rajoitukset pelastuslaitokselta. [Poliisi: Juhli uutta vuotta turvallisesti](https://poliisi.fi/-/juhli-uutta-vuotta-turvallisesti-ilotulitteita-vain-taysi-ikaisen-kayttoon).
 
 ## Mitä tästä ei voi päätellä?
 

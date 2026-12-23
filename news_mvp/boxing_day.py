@@ -93,16 +93,22 @@ def _key(row):
     return row[1].lower().translate(_ORDER), row[2].lower().translate(_ORDER)
 
 
-def section():
-    towns = len({row[1] for row in ROWS})
-    parts = [f'<p>Tapaninpäivä on lauantai 26.12.2026. Tähän on koottu {len(ROWS)} yleisölle avointa tapahtumaa '
-             f'{towns} paikkakunnalta: hevosajeluja, tapanintansseja, luistelua, konsertteja ja kirkkoja. Tiedot on '
-             'tarkistettu järjestäjien, kuntien ja tapahtumapaikkojen sivuilta 23.12.2026. Lista ei ole täydellinen, '
-             'ja sää voi perua ulkotapahtuman, joten tarkista tilanne järjestäjältä ennen lähtöä.</p>']
-    for group, heading in GROUPS:
+def town_lists(rows, groups):
+    """One heading and one alphabetical town list for each group of events."""
+    parts = []
+    for group, heading in groups:
         items = []
-        for _, town, venue, text, sources in sorted((r for r in ROWS if r[0] == group), key=_key):
+        for _, town, venue, text, sources in sorted((r for r in rows if r[0] == group), key=_key):
             links = ', '.join(f'<a href="{url}" rel="noopener noreferrer">{credit}</a>' for url, credit in sources)
             items.append(f'<li><strong>{html.escape(town)}</strong>, {venue}: {text} ({links})</li>')
         parts.append(f'<h3>{heading}</h3><ul>' + ''.join(items) + '</ul>')
     return ''.join(parts)
+
+
+def section():
+    towns = len({row[1] for row in ROWS})
+    return (f'<p>Tapaninpäivä on lauantai 26.12.2026. Tähän on koottu {len(ROWS)} yleisölle avointa tapahtumaa '
+            f'{towns} paikkakunnalta: hevosajeluja, tapanintansseja, luistelua, konsertteja ja kirkkoja. Tiedot on '
+            'tarkistettu järjestäjien, kuntien ja tapahtumapaikkojen sivuilta 23.12.2026. Lista ei ole täydellinen, '
+            'ja sää voi perua ulkotapahtuman, joten tarkista tilanne järjestäjältä ennen lähtöä.</p>'
+            + town_lists(ROWS, GROUPS))

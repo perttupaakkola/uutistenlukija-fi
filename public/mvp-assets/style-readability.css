@@ -92,6 +92,25 @@ section.portal-feed-item a{color:var(--portal-blue,#082867);text-decoration:unde
 /* Worker E: keep the current tax and change within the first phone viewport. */
 .single-article .content .municipal-tax :is(th,td){box-sizing:border-box;font-size:.875rem}
 .single-article .content .municipal-tax :is(th,td):nth-child(4){width:6.5rem}
+/* Christmas tree guide: three short columns fit a phone without sideways scrolling. */
+.tree-table::before{display:none}
+.single-article .content .tree-table table{table-layout:fixed;min-width:0;width:100%}
+.single-article .content .tree-table :is(th,td){box-sizing:border-box;min-width:0;width:auto;text-align:left;font-size:.9375rem;padding:.5rem .35rem;overflow-wrap:break-word;hyphens:auto}
+.single-article .content .tree-table :is(th,td):first-child{min-width:0;width:32%}
+.single-article .content .tree-table :is(th,td):nth-child(3){width:30%}
+/* A town name of up to 15 letters stays whole; longer ones ("Kristiinankaupunki") break at their soft hyphens. */
+.single-article.guide-page .content .tree-table :is(th[scope=row],th[scope=row] a){overflow-wrap:break-word;hyphens:manual}
+@media(max-width:520px){
+.single-article.guide-page .content .tree-table :is(th,td),.single-article.guide-page .content .tree-table th a{font-size:.875rem}
+.single-article.guide-page .content .tree-table tr>:first-child{width:8.2rem}
+.single-article.guide-page .content .tree-table :is(th,td):nth-child(3){width:26%}
+}
+@media(max-width:350px){
+.single-article.guide-page .content .tree-table :is(th,td){padding-inline:.25rem}
+.single-article.guide-page .content .tree-table :is(th,td),.single-article.guide-page .content .tree-table th a{font-size:.8125rem}
+.single-article.guide-page .content .tree-table tr>:first-child{width:7.4rem}
+.single-article.guide-page .content .tree-table :is(th,td):nth-child(3){width:29%}
+}
 /* Worker E: captions stay within the visible scroll region, including at 320px. */
 .single-article .content .guide-summary-table caption,.oma-kunta-table caption{position:sticky;left:0;width:calc(100cqw - 1rem);max-width:calc(100cqw - 1rem);min-width:0;box-sizing:border-box;white-space:normal}
 @media print{.guide-summary-table,.oma-kunta-table{container-type:normal}.single-article .content .guide-summary-table caption,.oma-kunta-table caption{position:static;width:auto;max-width:none}}

@@ -162,5 +162,21 @@ class Shipping(unittest.TestCase):
         self.assertEqual((self.root/'current').resolve(),self.old)
 
 
+    def test_another_jobs_browser_cannot_fail_the_release_tests(self):
+        from unittest import mock
+        from ops import reader_check
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(ship.subprocess, 'run') as run:
+            run.return_value.returncode = 0
+            for short in (True, False):
+                ship.test_candidate(Path(tmp), short, Path(tmp) / 'tests.log')
+                with mock.patch.dict('os.environ', run.call_args.kwargs['env'], clear=True):
+                    tests = reader_check.slot_path()
+                paths = {tests}
+                for name in ('work', 'release', 'nightly'):
+                    with mock.patch.dict('os.environ', {'UUTIS_READER_SLOT': name}):
+                        paths.add(reader_check.slot_path())
+                self.assertEqual(len(paths), 4)
+
+
 if __name__ == '__main__':
     unittest.main()

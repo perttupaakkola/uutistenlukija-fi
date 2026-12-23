@@ -11,7 +11,13 @@ class DatedGuides(unittest.TestCase):
     def test_every_guide_at_offsets_and_all_near_expiries(self):
         now = datetime.now(guide_dates.FI)
         originals = utility_guides.guides(now)
-        stamps = {g['path']: g['updated'] for g in originals}
+        # A list whose newest rows were checked today may show today's date from the hour they appear.
+        # What may never happen: a date that follows the reader's clock.
+        latest = datetime(2028, 1, 10, 12, tzinfo=guide_dates.FI)
+        reviewed = {g['path']: {g['updated'], *(n['updated'] for n in utility_guides.guides(latest) if n['path'] == g['path'])}
+                    for g in originals}
+        for path, days in reviewed.items():
+            self.assertLessEqual(max(days)[:10], (now + timedelta(days=1)).date().isoformat(), path)
         # A fixed horizon: the passing of time alone must never turn the suite red and stop an unrelated release.
         # Every day up to it was swept on 23 Dec 2026. Move it when the 2028 editions are written.
         horizon = datetime(2028, 1, 10, 12, tzinfo=guide_dates.FI)
@@ -28,7 +34,7 @@ class DatedGuides(unittest.TestCase):
                 with self.subTest(path=guide['path'], clock=moment.isoformat()):
                     markup = utility_guides.render_guide(guide, site.page, True)
                     self.assertEqual(check(markup, guide, moment), [])
-                    self.assertEqual(guide['updated'], stamps[guide['path']])
+                    self.assertIn(guide['updated'], reviewed[guide['path']])
                     # Text exports derive their copy from the projected guide.
                     markdown = llms_exports.guide_markdown(guide)
                     self.assertIn(guide['answer'].strip(), markdown)

@@ -112,6 +112,8 @@ def candidate_tree(repo, branch, main, parent):
 def test_candidate(tree, short, log):
     env = dict(__import__('os').environ)
     env.pop('PYTHONPATH', None)
+    # 24 Dec 2026 real case: another job held the work browser for 20 min and three layout tests failed the release.
+    env['UUTIS_READER_SLOT'] = 'releasetests'
     if short:
         # Discovery retains sibling imports and includes fact/lookup regressions.
         patterns = ('test_*guide*.py', 'test_current_facts.py', 'test_guide_lookups.py',

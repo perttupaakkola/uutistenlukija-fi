@@ -77,6 +77,13 @@ def project(value, facts, now):
 
 
 FACTS = {
+    'joulukuusen-kerays-2027': (
+        until('Vaasan puutarhajäteasema on auki vain 31.12.2026 asti', '2027-01-01T00:00',
+              'Vaasan puutarhajäteasema oli auki vain 31.12.2026 asti'),
+        until('Maksuton, jos kuusi on keräyspaikalla viimeistään loppiaisena 6.1.2027; keräys alkaa torstaina 7.1.',
+              '2027-01-07T00:00',
+              'Maksuton, jos kuusi oli keräyspaikalla viimeistään loppiaisena 6.1.2027; keräys alkoi torstaina 7.1.'),
+    ),
     'black-friday-2026': (
         until('Cyber Monday on maanantaina 30.11.2026.', '2026-12-01T00:00',
               'Cyber Monday oli maanantaina 30.11.2026.'),

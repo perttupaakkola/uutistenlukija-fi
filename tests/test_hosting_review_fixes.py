@@ -140,9 +140,12 @@ class HostingReviewFixes(unittest.TestCase):
         case.setUp()
         try:
             job = case.ready()
-            with database(case.state) as store, patch('news_mvp.publish.cmd', return_value=base.COMMIT), \
-                    patch.dict(hosting.LIMITS, files=180):
-                with self.assertWarns(RuntimeWarning):
+            with database(case.state) as store, patch('news_mvp.publish.cmd', return_value=base.COMMIT):
+                # The site grows by a page with every guide: size the limit from the real count, so
+                # the bundle always lands between the warning (80 %) and the refusal (95 %).
+                _, plain = public_bundle(store, job, case.state)
+                with patch.dict(hosting.LIMITS, files=round(len(plain['files']) / .87)), \
+                        self.assertWarns(RuntimeWarning):
                     site, receipt = public_bundle(store, job, case.state)
                 report = receipt['hosting']
                 self.assertTrue(report['capacity']['warnings'])
