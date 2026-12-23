@@ -54,3 +54,18 @@ omitting files. Use `--workers 1 --shuffle SEED` to reproduce a precise serial f
 order. The regular unittest discovery command remains available for diagnosis.
 `ops/check_regression.py` now accepts only complete green discovery logs; its
 historical 29-case inventory remains available with `--list` for provenance.
+
+The release lane adds `ops/test_runtime/sitecustomize.py` before the existing runtime.
+It executes the original clock/filesystem/network guard unchanged and permits Python
+connections only to registered, live loopback fixture servers or the private Chromium
+process's recorded debugging port. Chromium permits fixture GET/HEAD only; browser POSTs
+and external images remain blocked. Its native process alone lifts the address-space
+limit (like the Node launcher); Python keeps its 384 MiB cap. Private browser groups
+have cancellation markers and a parent-death signal. Chromium's native socket TMPDIR
+is short to fit UNIX socket limits; HOME/profile and all test data stay disposable.
+Shipping uses one test worker on this busy server.
+
+The rehearsal denial class also subclasses `PermissionError`. When the outer offline
+hook refuses first, the adapter preserves that denial as the installed rehearsal's
+`Blocked` type. Both hooks still refuse; no permission is added. Real rehearsal workers
+run with a scrubbed environment and retain their own blocked-operation accounting.

@@ -38,13 +38,17 @@ def snapshot_digest(state, expected=None):
                            for name, text in junavahti.exports(result, history).items()})
 
 
-def refresh_id(source_commit, anchor_job_id, product, current_facts=None):
+def refresh_id(source_commit, anchor_job_id, product, current_facts=None, request=None):
     identity = {'release_kind': 'site_refresh', 'source_commit': source_commit,
                 'anchor_job_id': anchor_job_id}
     if product:
         identity['junavahti_sha256'] = product
     if current_facts:
         identity['current_facts_sha256'] = current_facts
+    if request:
+        if not re.fullmatch('[0-9a-f]{64}', request):
+            raise ValueError('Invalid refresh request identity')
+        identity['refresh_request'] = request
     return digest(identity)
 
 
@@ -83,7 +87,8 @@ def verify_live(live, read, refresh=None, *, confirmed=None):
     from . import current_facts
     current_facts.verify_live(live, read)
     if refresh is not None and refresh['id'] != refresh_id(
-            refresh['source_commit'], refresh['anchor_job_id'], product, live.get('current_facts_sha256')):
+            refresh['source_commit'], refresh['anchor_job_id'], product, live.get('current_facts_sha256'),
+            live.get('refresh_request')):
         raise ValueError('Junavahti deployment identity mismatch')
     # An article that carries yesterday's already-verified export need not
     # fetch the same history and CSV again on every ordinary publication.

@@ -2050,6 +2050,10 @@ def _deployment_fields(receipt, binding, commit):
     if receipt.get('release_kind') == 'site_refresh':
         record.update(release_kind='site_refresh', anchor_job_id=receipt['anchor_job_id'],
                       style_sha256=receipt['style_sha256'])
+        if receipt.get('refresh_request'):
+            if not re.fullmatch(SHA, receipt['refresh_request']):
+                raise ValueError('Invalid refresh request identity')
+            record['refresh_request'] = receipt['refresh_request']
     if receipt.get('image_backfill'):
         if digest(receipt['image_backfill']) != receipt.get('image_backfill_sha256'):
             raise ValueError('Archive correction deployment binding mismatch')

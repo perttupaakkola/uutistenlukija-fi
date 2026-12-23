@@ -23,7 +23,8 @@ def authorize(config,source_commit=None):
         if not released(control,review,ROOT):raise ValueError('Public migration gate closed')
         return
     if mode!='steady_state':raise ValueError('Unknown publication authorization mode')
-    policy=json.loads((Path(config['state_dir'])/'steady-state-policy.json').read_text())
+    policy=json.loads(Path(config.get('policy_file') or
+                           Path(config['state_dir'])/'steady-state-policy.json').read_text())
     family=config.get('discovery',{}).get('family')
     if family=='news-reviewed-v2':
         expected=proposed_policy_v2()

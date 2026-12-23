@@ -71,13 +71,19 @@ def _renditions(raw, size, widths):
             if (original.size != size or original.mode != "RGB" or
                     original.getexif().get(274, 1) != 1 or original.info.get("icc_profile")):
                 return {}
+            if not any(width < original.width for width in widths):
+                return {}
             original.load()
             for width in widths:
                 if width >= original.width:
                     continue
                 height = round(original.height * width / original.width)
                 encoded = io.BytesIO()
-                with original.resize((width, height), Resampling.LANCZOS) as scaled:
+                # Pillow's integer pre-reduction avoids a full-resolution
+                # Lanczos convolution for tiny thumbs. It preserves the entire
+                # reviewed frame, ratio and quality; the new bytes are freshly
+                # content-addressed and validated like every other rendition.
+                with original.resize((width, height), Resampling.LANCZOS, reducing_gap=3.0) as scaled:
                     scaled.save(encoded, format="JPEG", quality=84, optimize=True)
                 if encoded.tell() < len(raw):
                     result[width] = encoded.getvalue()

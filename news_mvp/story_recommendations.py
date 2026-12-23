@@ -1,5 +1,6 @@
 """Publication-anchored reading links and a small shared latest-news feed."""
 import json
+from functools import lru_cache
 import re
 from datetime import timedelta
 
@@ -41,12 +42,19 @@ def expired_alert(job, packet, draft, anchor):
 
 
 def terms(draft):
+    # A full archive compares each headline with every other headline. Cache only
+    # its immutable token projection, keyed by complete title and matching rules.
+    return _title_terms(draft.get("title", ""), _STOP, _GENERIC)
+
+
+@lru_cache(maxsize=4096)
+def _title_terms(title, stop, generic):
     # Reviewed headlines only: generic newsroom words and numbers are not topics.
-    words = re.findall(r"[^\W\d_]+", draft.get("title", ""))
+    words = re.findall(r"[^\W\d_]+", title)
     return frozenset(word.casefold() for word in words
                      if (len(word) >= 5 or (len(word) >= 2 and word.isupper())
                          or word.casefold() in {"kela", "nato"})
-                     and word.casefold() not in _STOP and not _GENERIC.fullmatch(word.casefold()))
+                     and word.casefold() not in stop and not generic.fullmatch(word.casefold()))
 
 
 def rank(job, packet, draft, articles, subjects, title_key, excluded=()):

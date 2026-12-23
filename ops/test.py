@@ -82,7 +82,7 @@ def worker_environment(work, offset_days):
     env.update(HOME=str(work), XDG_CONFIG_HOME=str(work / 'config'),
                XDG_DATA_HOME=str(work / 'data'), XDG_CACHE_HOME=str(work / 'cache'),
                TMPDIR=str(work), PYTHONDONTWRITEBYTECODE='1', MALLOC_ARENA_MAX='1',
-               PYTHONPATH=os.pathsep.join((str(ROOT / 'tests/runtime'), str(ROOT), str(ROOT / 'tests'))),
+               PYTHONPATH=os.pathsep.join((str(ROOT / 'ops/test_runtime'), str(ROOT / 'tests/runtime'), str(ROOT), str(ROOT / 'tests'))),
                UUT_TEST_RUNTIME='1', UUT_TEST_CLOCK_DAYS=str(offset_days))
     # Node versions reserve very different amounts of ADDRESS space at start (real use is
     # bounded by the heap flag below). A launcher lifts the soft limit for node alone, so
@@ -141,7 +141,18 @@ def pooled_file(path, scratch):
         return result
 
 
+def stop_auxiliary_groups(scratch):
+    for file in Path(scratch).rglob('.uut-test-process-group'):
+        try:
+            pid = int(file.read_text())
+            if pid > 1 and pid != os.getpgrp():
+                os.killpg(pid, signal.SIGKILL)
+        except (OSError, ValueError):
+            pass
+
+
 def stop_workers(scratch):
+    stop_auxiliary_groups(scratch)
     for file in Path(scratch).glob('*/pid'):
         try:
             os.killpg(int(file.read_text()), signal.SIGKILL)
@@ -182,6 +193,7 @@ def run_file(path, offset_days, cancelled):
                 if process.poll() is None:
                     os.killpg(process.pid, signal.SIGKILL)
                 process.wait()
+                stop_auxiliary_groups(work)
             output.seek(0)
             log = output.read()
         try:

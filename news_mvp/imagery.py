@@ -13,6 +13,7 @@ description is never evidence that the raster is usable.
 import base64
 import hashlib
 import inspect
+from functools import lru_cache
 import io
 import json
 import math
@@ -2170,23 +2171,42 @@ def google_credentials(credential_root=None):
     return (key, cx) if key and cx else (None, None)
 
 
-def _english_term(token):
-    """The English search term for one Finnish token, or None when nothing usable is there."""
-    if token in _KEEP_TOKENS:
+@lru_cache(maxsize=8)
+def _ordered_vocabulary(items):
+    # Capture complete vocabulary contents, including in-place review changes.
+    return tuple(sorted(items, key=lambda item: len(item[0]), reverse=True))
+
+
+@lru_cache(maxsize=8192)
+def _english_projection(token, keep, stop, vocabulary):
+    if token in keep:
         return token
-    if token in _STOPWORDS or len(token) < 4 or token.isdigit():
+    if token in stop or len(token) < 4 or token.isdigit():
         return None
-    for stem in sorted(_FI_EN, key=len, reverse=True):
+    for stem, english in vocabulary:
         if token == stem or (len(stem) >= 5 and token.startswith(stem)):
-            return _FI_EN[stem]
+            return english
     return None
 
 
-def _semantic_english_term(token):
-    for stem in sorted(_GROUNDING_FI_EN, key=len, reverse=True):
+def _english_term(token):
+    """The English search term for one Finnish token, or None when nothing usable is there."""
+    return _english_projection(token, _KEEP_TOKENS, _STOPWORDS,
+                               _ordered_vocabulary(tuple(_FI_EN.items())))
+
+
+@lru_cache(maxsize=8192)
+def _grounded_projection(token, keep, stop, vocabulary, grounding):
+    for stem, english in grounding:
         if token == stem or (len(stem) >= 5 and token.startswith(stem)):
-            return _GROUNDING_FI_EN[stem]
-    return _english_term(token)
+            return english
+    return _english_projection(token, keep, stop, vocabulary)
+
+
+def _semantic_english_term(token):
+    return _grounded_projection(token, _KEEP_TOKENS, _STOPWORDS,
+                                _ordered_vocabulary(tuple(_FI_EN.items())),
+                                _ordered_vocabulary(tuple(_GROUNDING_FI_EN.items())))
 
 
 def stock_query(draft):
@@ -2218,15 +2238,27 @@ def stock_query(draft):
 
 
 def _semantic_tokens(text, *, preserve_people=False):
-    """Tokens for the relevance gate, including the small Finnish/English vocabulary."""
+    """Fresh token sets from a bounded exact-input projection; never cache a decision."""
     if not isinstance(text, str):
         return set()
-    tokens = set(_TOKEN.findall(text.lower()))
+    return set(_semantic_projection(text, preserve_people, _KEEP_TOKENS, _STOPWORDS,
+                                    _GENERIC_QUERY_WORDS,
+                                    _ordered_vocabulary(tuple(_FI_EN.items())),
+                                    _ordered_vocabulary(tuple(_GROUNDING_FI_EN.items())),
+                                    _TOKEN, _ENGLISH_WORD))
+
+
+@lru_cache(maxsize=512)
+def _semantic_projection(text, preserve_people, keep, stop, generic_words,
+                         vocabulary, grounding, token_pattern, english_pattern):
+    # Every lexical input/rule is in the key. Image grounding, prohibited people,
+    # provenance, pixel review and the final admission decision still run each time.
+    tokens = set(token_pattern.findall(text.lower()))
     for token in tuple(tokens):
-        english = _semantic_english_term(token)
+        english = _grounded_projection(token, keep, stop, vocabulary, grounding)
         if english:
-            tokens.update(_TOKEN.findall(english.lower()))
-    tokens.update(_ENGLISH_WORD.findall(text.lower()))
+            tokens.update(token_pattern.findall(english.lower()))
+    tokens.update(english_pattern.findall(text.lower()))
     # Preserve exact object identity across the observed singular/plural pair.
     # Do not strip arbitrary suffixes: e.g. glass/gas and brass/bras are distinct.
     equivalents = {'harmonicas': 'harmonica', 'bikes': 'bicycle',
@@ -2241,12 +2273,12 @@ def _semantic_tokens(text, *, preserve_people=False):
     # A skyscraper is a building; a generic building need not be a skyscraper.
     if tokens & {'skyscraper', 'skyscrapers'}:
         tokens.add('building')
-    generic = _GENERIC_QUERY_WORDS
+    generic = generic_words
     if preserve_people:
         # Too broad for a positive search subject, but essential in a prohibition.
         generic = generic - {'person', 'people', 'ihminen', 'ihmiset'}
-    return {token for token in tokens
-            if token not in _STOPWORDS and token not in generic and len(token) >= 3}
+    return frozenset(token for token in tokens
+                     if token not in stop and token not in generic and len(token) >= 3)
 
 
 def _decision_queries(decision, draft):

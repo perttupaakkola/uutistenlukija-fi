@@ -35,7 +35,13 @@ NEWS_SITEMAP_LIMIT=1000
 
 
 def cmd(*args):
-    return subprocess.check_output(args,cwd=ROOT,text=True,stderr=subprocess.PIPE).strip()
+    from .released import git_answer, public_source_paths
+    answer = git_answer(ROOT, args)
+    if answer is None:
+        answer = subprocess.check_output(args,cwd=ROOT,text=True,stderr=subprocess.PIPE).strip()
+    if args == ('git', 'ls-files'):
+        return '\n'.join(public_source_paths(answer.splitlines()))
+    return answer
 
 
 class DispatchRefused(RuntimeError):
@@ -385,6 +391,8 @@ def ensure_site_refresh_table(store):
         PRIMARY KEY(refresh_id,url))''')
     store.db.execute('''CREATE TABLE IF NOT EXISTS guide_indexnow_submissions (
         url TEXT PRIMARY KEY, content_hash TEXT NOT NULL, submitted_at TEXT NOT NULL)''')
+    store.db.execute('''CREATE TABLE IF NOT EXISTS site_refresh_requests (
+        refresh_id TEXT PRIMARY KEY, request TEXT NOT NULL)''')
     store.db.commit()
 
 
@@ -1518,11 +1526,22 @@ def prepare_commit_tree(site,receipt,distrust_checkpoints=False):
         {'path':'release/release.json','mode':'100644','type':'blob','sha':blob(json.dumps(receipt,ensure_ascii=False,indent=2).encode())},
         {'path':'.github/workflows/deploy.yml','mode':'100644','type':'blob','sha':blob(bundle_io.read_bytes(ROOT/'ops/deploy.yml'))},
         {'path':'.github/workflows/source-validation.yml','mode':'100644','type':'blob','sha':blob(bundle_io.read_bytes(ROOT/'ops/source-validation.yml'))}]
+    if (ROOT/'ops/preview.yml').is_file():
+        entries.append({'path':'.github/workflows/preview.yml','mode':'100644','type':'blob',
+                        'sha':blob(bundle_io.read_bytes(ROOT/'ops/preview.yml'))})
     tree=incremental_tree(entries,base,reupload=reupload)
     return parent,tree
 
 
 def make_commit(site,receipt,distrust_checkpoints=False):
+    transport = os.environ.get('UUTIS_DELIVERY_TRANSPORT', 'github-api')
+    if transport == 'git-pack':
+        from ops.delivery import prepare_pack_commit
+        return prepare_pack_commit(site, receipt, ROOT, cmd('git', 'ls-files').splitlines(),
+                                   repo_url='https://github.com/' + REPO + '.git',
+                                   cache=Path(site).parent / 'delivery-git')
+    if transport != 'github-api':
+        raise ValueError('Unsupported publisher delivery transport: ' + transport)
     try:
         parent,tree=prepare_commit_tree(site,receipt,distrust_checkpoints)
     except PreparationDeferred:
@@ -1756,9 +1775,12 @@ def site_refresh_ref_failure(store, row, error, created_now):
             'remote_commit':row['remote_commit'],'reason':safe_error(error)}
 
 
-def _refresh_bundle(store, job, publication, state, source_commit, refresh_id):
+def _refresh_bundle(store, job, publication, state, source_commit, refresh_id, request=None):
     """Validate both initial and resumed preparations before any remote write."""
     site, receipt = public_bundle(store, job, state, site_refresh=True)
+    if request:
+        receipt['refresh_request'] = request
+        atomic_write(site.parent/'release.json',json.dumps(receipt,ensure_ascii=False,indent=2)+'\n')
     if (receipt['source_commit'] != source_commit or
             receipt['packet_sha256'] != publication['packet_sha'] or
             receipt['draft_sha256'] != publication['draft_sha'] or
@@ -1768,7 +1790,7 @@ def _refresh_bundle(store, job, publication, state, source_commit, refresh_id):
     product = junavahti_release.product_digest(files)
     from . import current_facts
     facts = current_facts.manifest_digest(receipt['files'])
-    if refresh_id != junavahti_release.refresh_id(source_commit, job['id'], product, facts):
+    if refresh_id != junavahti_release.refresh_id(source_commit, job['id'], product, facts, request):
         raise ValueError('Junavahti changed during site refresh preparation')
     return site, receipt
 
@@ -1791,6 +1813,13 @@ def site_refresh(config, config_path):
         active = unresolved_site_refreshes(store)
         if len(active) > 1:
             raise ValueError('Multiple unresolved site refreshes require operator reconciliation')
+        request = os.environ.get('UUTIS_REFRESH_REQUEST') or None
+        if request and not re.fullmatch('[0-9a-f]{64}', request):
+            raise ValueError('Invalid refresh request identity')
+        if active:
+            saved_request = store.db.execute('SELECT request FROM site_refresh_requests WHERE refresh_id=?',
+                                             (active[0]['id'],)).fetchone()
+            request = saved_request[0] if saved_request else None
 
         job, publication, binding = _site_refresh_anchor(store)
         if not active or not active[0]['remote_commit']:
@@ -1804,7 +1833,7 @@ def site_refresh(config, config_path):
         else:
             from . import current_facts
             refresh_id = junavahti_release.refresh_id(
-                source_commit, job['id'], junavahti_release.snapshot_digest(state), current_facts.snapshot_digest(state))
+                source_commit, job['id'], junavahti_release.snapshot_digest(state), current_facts.snapshot_digest(state), request)
         if active and _superseded_preparation(dict(active[0]), refresh_id):
             # 3 Nov: refresh d433e567 was left in 'preparing' (no remote commit) when its
             # run was interrupted; the next guide commit moved HEAD and every refresh and
@@ -1834,7 +1863,7 @@ def site_refresh(config, config_path):
                 return {'status':status,'site_refresh_id':row['id'],
                         'anchor_job_id':row['anchor_job_id'],
                         'remote_commit':row['remote_commit'],'run_id':row['run_id']}
-            site, receipt = _refresh_bundle(store, job, publication, state, source_commit, refresh_id)
+            site, receipt = _refresh_bundle(store, job, publication, state, source_commit, refresh_id, request)
             with release_state.record(store.db, {'id': refresh_id}):
                 store.db.execute(
                     "INSERT INTO site_refreshes VALUES(?,?,?,NULL,NULL,'preparing',NULL,?,?)",
@@ -1844,6 +1873,8 @@ def site_refresh(config, config_path):
                     'INSERT INTO site_refresh_guide_hashes(refresh_id,url,content_hash) VALUES(?,?,?)',
                     [(refresh_id,url,content_hash)
                      for url,content_hash in guide_content_hashes(site).items()])
+                if request:
+                    store.db.execute('INSERT INTO site_refresh_requests VALUES(?,?)', (refresh_id, request))
             row = dict(store.db.execute('SELECT * FROM site_refreshes WHERE id=?',
                                         (refresh_id,)).fetchone())
 
@@ -1869,7 +1900,7 @@ def site_refresh(config, config_path):
                 if source_commit != row['source_commit']:
                     raise ValueError('Site refresh source changed during preparation')
                 if receipt is None:
-                    site, receipt = _refresh_bundle(store, job, publication, state, source_commit, refresh_id)
+                    site, receipt = _refresh_bundle(store, job, publication, state, source_commit, refresh_id, request)
                 if receipt['style_sha256'] != row['style_sha256']:
                     raise ValueError('Site refresh stylesheet changed during preparation')
                 guard(config_path)

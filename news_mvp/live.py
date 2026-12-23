@@ -1,5 +1,6 @@
 """One scheduled controller: explicit source recipes -> draft/review -> one publisher."""
 import json
+import os
 import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -138,11 +139,18 @@ def schedule_prompt_resume(result, config_path, runner=None):
 
 
 def live_tick(config_path):
+    from .discovery import SOURCE_HEALTH
+    SOURCE_HEALTH.clear()
     set_deadline(time.monotonic() + TICK_BUDGET_SECONDS)
     try:
         result = _live_tick(config_path)
     finally:
         set_deadline(None)
+    observation = os.environ.get('UUTIS_SOURCE_HEALTH_RECEIPT')
+    if observation and SOURCE_HEALTH:
+        # Private runner telemetry must not alter the publisher's public JSON.
+        from .site import atomic_write
+        atomic_write(Path(observation), json.dumps(SOURCE_HEALTH, sort_keys=True))
     resume = schedule_prompt_resume(result, config_path)
     if resume is not None and isinstance(result, dict):
         result = dict(result, prompt_resume=resume)

@@ -766,7 +766,7 @@ def resolved_image_url(image, state_dir, output_dir, assets):
     return image_url
 
 
-def related_story_html(job, draft, state_dir, output_dir, assets, renditions=None):
+def related_story_html(job, draft, state_dir, output_dir, assets, renditions=None, resolved_image=None):
     """One quiet image-backed story link; its article contains the image rights."""
     href = '/' + article_path(job)
     badge = alert_label(job)
@@ -777,8 +777,14 @@ def related_story_html(job, draft, state_dir, output_dir, assets, renditions=Non
     image = None if badge else display_image(draft.get('image'))
     if not image:
         return f'<li class="related-story related-story--text"><a href="{href}">{label}</a></li>'
-    image_url = resolved_image_url(image, state_dir, output_dir, assets)
-    image = rendered_image_dimensions(image, image_url, output_dir)
+    if resolved_image is None:
+        image_url = resolved_image_url(image, state_dir, output_dir, assets)
+        image = rendered_image_dimensions(image, image_url, output_dir)
+    else:
+        # render_site validated/materialized every article's original before
+        # placing cards. Reuse that local result only for this render; a later
+        # render reads and checks the source bytes again.
+        image, image_url = resolved_image
     alternatives = responsive.attributes(renditions.candidates(image, image_url, "related-story__thumb"),
                                         "related-story__thumb", image_dimensions(image)) if renditions else ""
     chart = ' data-chart-thumb' if image.get('kind') == 'statfi-data-chart-v1' else ''
@@ -2277,7 +2283,8 @@ def render_site(store, output_dir, state_dir=None, public=False, include_ids=Non
         if picks:
             related_items = "".join(related_story_html(
                 j, {**d, "image": None} if "publication_variant" in draft else d,
-                state_dir, output_dir, assets, renditions=renditions) for j, d in picks)
+                state_dir, output_dir, assets, renditions=renditions,
+                resolved_image=originals.get("/" + article_path(j))) for j, d in picks)
         related_html = ('<section class="related">'
                         + (f'<h2>Lue seuraavaksi</h2><ul>{related_items}</ul>' if picks else "")
                         + latest_stories_html(assets) + '</section>')

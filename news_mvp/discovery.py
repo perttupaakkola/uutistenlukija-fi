@@ -142,6 +142,9 @@ def verify_modis_intake(packet, state_dir):
     return True
 
 
+SOURCE_HEALTH = {}
+
+
 def discover_mixed(config,now=None,excluded=(),errors=None,after_provider=None,recent_categories=()):
     from .official import (discover as official_discover, PROVIDER_ORDER,
                            POLICE_PROVIDERS, active_police_providers)
@@ -189,6 +192,7 @@ def discover_mixed(config,now=None,excluded=(),errors=None,after_provider=None,r
         except (ValueError,OSError) as error:
             errors.append({'provider':provider,'stage':'discovery','error':safe_error(error)})
             pools[provider]=[]
+        SOURCE_HEALTH[provider] = not any(e.get('stage') == 'discovery' for e in errors[logged:])
         source_outage.record(config.get('state_dir'),provider,now,
                              [e['error'] for e in errors[logged:] if e.get('stage')=='discovery']
                              if not pools[provider] else [])

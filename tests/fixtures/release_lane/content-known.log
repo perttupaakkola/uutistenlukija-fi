@@ -1,0 +1,29 @@
+....................................FFF........................................................................................................
+======================================================================
+FAIL: test_rendered_reference_stays_separate_with_zero_or_one_selected_article (test_guides_discovery_route.GuidesDiscoveryRoute.test_rendered_reference_stays_separate_with_zero_or_one_selected_article) (selected=0)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/pertt/.hermes/worker-worktrees/shift-release/tests/test_guides_discovery_route.py", line 492, in test_rendered_reference_stays_separate_with_zero_or_one_selected_article
+    self.assertEqual(page.count(TYRES_SECTION), 1)
+AssertionError: 0 != 1
+
+======================================================================
+FAIL: test_rendered_reference_stays_separate_with_zero_or_one_selected_article (test_guides_discovery_route.GuidesDiscoveryRoute.test_rendered_reference_stays_separate_with_zero_or_one_selected_article) (selected=1)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/pertt/.hermes/worker-worktrees/shift-release/tests/test_guides_discovery_route.py", line 492, in test_rendered_reference_stays_separate_with_zero_or_one_selected_article
+    self.assertEqual(page.count(TYRES_SECTION), 1)
+AssertionError: 0 != 1
+
+======================================================================
+FAIL: test_rendered_route_keeps_curated_references_outside_two_article_inventory (test_guides_discovery_route.GuidesDiscoveryRoute.test_rendered_route_keeps_curated_references_outside_two_article_inventory)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/pertt/.hermes/worker-worktrees/shift-release/tests/test_guides_discovery_route.py", line 390, in test_rendered_route_keeps_curated_references_outside_two_article_inventory
+    self.assertEqual(page.count(TYRES_SECTION), 1)
+AssertionError: 0 != 1
+
+----------------------------------------------------------------------
+Ran 142 tests in 56.177s
+
+FAILED (failures=3)
