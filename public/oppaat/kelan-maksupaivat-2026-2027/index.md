@@ -4,7 +4,7 @@
 - Päivitetty: 2026-12-22
 - Ensisijainen lähde: [Kela: maksupäivät (tukien maksusäännöt)](https://www.kela.fi/maksupaivat)
 
-Joulukuun 2026 lopun maksupäivät: takuueläke maksetaan tiistaina 22.12. ja lapsilisä pyhien vuoksi etukäteen keskiviikkona 23.12. Tammikuussa 2027 uudenvuodenpäivä (pe 1.1.) siirtää kuukauden alun maksut maanantaille 4.1.2027, jolloin maksetaan yleinen asumistuki, opintoraha, toimeentulotuki, useimmat työeläkkeet sekä eläkkeensaajan asumistuki. Kelan kansaneläke tulee loppiaisen (ke 6.1.) jälkeen torstaina 7.1., elatustuki etukäteen perjantaina 8.1. (10.1. on sunnuntai), takuueläke perjantaina 22.1. ja lapsilisä tiistaina 26.1.2027. Jos maksupäivä osuu viikonloppuun tai pyhään, Kela maksaa asumistuen ja opintorahan seuraavana pankkipäivänä, mutta eläkkeet, elatustuen ja lapsilisän edeltävänä pankkipäivänä.
+Joulukuun 2026 lopun maksupäivät: takuueläke maksettiin tiistaina 22.12. ja lapsilisä pyhien vuoksi etukäteen keskiviikkona 23.12. Tammikuussa 2027 uudenvuodenpäivä (pe 1.1.) siirtää kuukauden alun maksut maanantaille 4.1.2027, jolloin maksetaan yleinen asumistuki, opintoraha, toimeentulotuki, useimmat työeläkkeet sekä eläkkeensaajan asumistuki. Kelan kansaneläke tulee loppiaisen (ke 6.1.) jälkeen torstaina 7.1., elatustuki etukäteen perjantaina 8.1. (10.1. on sunnuntai), takuueläke perjantaina 22.1. ja lapsilisä tiistaina 26.1.2027. Jos maksupäivä osuu viikonloppuun tai pyhään, Kela maksaa asumistuen ja opintorahan seuraavana pankkipäivänä, mutta eläkkeet, elatustuen ja lapsilisän edeltävänä pankkipäivänä.
 
 ## Tammikuu 2027: mitkä maksut muuttuvat pyhien ja indeksien vuoksi?
 
