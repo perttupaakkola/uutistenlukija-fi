@@ -443,7 +443,10 @@ def _finish(store, image_retry, config, config_path, errors):
     from . import current_facts
     if current_facts.due(config, store):
         from .publish import site_refresh
-        return {'status': 'current_facts_refresh', 'result': site_refresh(config, config_path)}
+        result = {'status': 'current_facts_refresh', 'result': site_refresh(config, config_path)}
+        # Discovery already ran in this tick; its source errors must reach the log and monitor.
+        if errors:result['source_errors']=errors
+        return result
     result={'status':'idle','publications':store.db.execute("SELECT count(*) FROM publications WHERE status='deployed'").fetchone()[0]}
     if errors:result['source_errors']=errors
     return result
