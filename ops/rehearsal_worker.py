@@ -3,6 +3,7 @@
 from contextlib import ExitStack
 import hashlib
 import io
+import urllib.error
 import json
 import os
 from pathlib import Path
@@ -118,6 +119,17 @@ def historical_batch(store, state):
     return row['batch_id']
 
 
+class OfflineResponse(io.BytesIO):
+    """Same surface as http.client.HTTPResponse for the publisher's readers."""
+    status = code = 200
+
+    def getcode(self):
+        return self.status
+
+    def geturl(self):
+        return self.url
+
+
 class OfflineTransport:
     """Replay external boundaries while retaining real bundle and live-readback validators."""
     def __init__(self, state, commit):
@@ -201,7 +213,11 @@ class OfflineTransport:
             path = path / 'index.html'
         if '..' in Path(parsed.path).parts:
             self.refuse('invalid readback path')
-        return io.BytesIO(path.read_bytes())
+        if not path.is_file():
+            raise urllib.error.HTTPError(url, 404, 'Not Found', {}, io.BytesIO(b''))
+        response = OfflineResponse(path.read_bytes())
+        response.url = url
+        return response
 
 
 def run(candidate, config_path, commit, scratch, budget, historical=False, content_only=False, delta=False):
@@ -286,10 +302,19 @@ def run(candidate, config_path, commit, scratch, budget, historical=False, conte
                     report['phase'] = 'in-flight'
                     # Match scheduler ownership: an unresolved refresh reconciles
                     # before an admitted story may enter publication.
-                    for row in store.db.execute("SELECT * FROM site_refreshes WHERE status NOT IN ('deployed','failed')").fetchall():
+                    # Every scheduled round does one step and touches no story until it is
+                    # done, so replay the steps (prepare, dispatch, readback) to the end.
+                    for step in range(6):
+                        active = publish.unresolved_site_refreshes(store)
+                        if not active:
+                            break
+                        row = active[0]
                         report['coverage'].append('refresh:' + row['status'] + ':' + row['id'])
-                        transport.ref = row['remote_commit']
+                        if row['remote_commit'] and row['remote_commit'] not in transport.pending:
+                            transport.ref = row['remote_commit']
                         failure(publish.site_refresh(config, config_path), 'in-flight refresh ' + row['id'])
+                    else:
+                        raise Blocked('in-flight refresh did not finish: ' + row['id'])
                     jobs = list(store.db.execute(
                         "SELECT j.* FROM jobs j LEFT JOIN publications p ON p.job_id=j.id "
                         "WHERE (j.status IN ('ready','running','approved','rendered') AND "
@@ -346,6 +371,12 @@ def run(candidate, config_path, commit, scratch, budget, historical=False, conte
                         # without repeating the identical full public render.
                         site = state / 'live-site'
                         receipt = json.loads((state / 'release.json').read_text())
+                    # A real release carries its request identity. On 23 Dec only the hosted check
+                    # saw that field, and refused every upload. Validate the receipt as it is sent.
+                    from news_mvp.release_contract import deployment_media
+                    deployment_media(dict(receipt, refresh_request='0' * 64))
+                    if not content_only:
+                        receipt = dict(receipt, refresh_request='0' * 64)
                     # public_bundle already checked this exact bundle. The content
                     # lane makes no subsequent state/output mutations; retain that
                     # validation instead of parsing thousands of pages twice.

@@ -423,6 +423,7 @@ class OptionalPublication(TestCase):
                                  site_refresh=True)
         self.assertEqual(refresh['schema_version'], 4)
         self.assertEqual(check(root, refresh), len(receipt['files']))
+        self.assertEqual(check(root, {**refresh, 'refresh_request': 'c'*64}), len(receipt['files']))
         with self.assertRaises(ValueError):
             check(root, {**refresh, 'anchor_article_file': 'index.html'})
 

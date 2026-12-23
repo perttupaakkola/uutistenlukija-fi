@@ -1116,6 +1116,12 @@ def receipt_media(receipt):
         if not isinstance(receipt['hosting'], dict) or not isinstance(receipt['hosting'].get('capacity'), dict):
             raise ValueError('Invalid hosting receipt report')
         receipt = {key: value for key, value in receipt.items() if key != 'hosting'}
+    if 'refresh_request' in receipt:
+        # Release lane: which release asked for this refresh. Only a site refresh carries it.
+        tag = receipt['refresh_request']
+        if receipt.get('release_kind') != 'site_refresh' or not isinstance(tag, str) or not re.fullmatch(SHA, tag):
+            raise ValueError('Invalid refresh request identity')
+        receipt = {key: value for key, value in receipt.items() if key != 'refresh_request'}
     if 'source_corrections' in receipt:
         from .source_amendment import receipt_binding
         return receipt_binding(receipt)

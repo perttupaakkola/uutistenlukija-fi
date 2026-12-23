@@ -1780,6 +1780,8 @@ def _refresh_bundle(store, job, publication, state, source_commit, refresh_id, r
     site, receipt = public_bundle(store, job, state, site_refresh=True)
     if request:
         receipt['refresh_request'] = request
+        from .release_contract import deployment_media
+        deployment_media(receipt)  # The hosted check refuses what this refuses; fail before uploading.
         atomic_write(site.parent/'release.json',json.dumps(receipt,ensure_ascii=False,indent=2)+'\n')
     if (receipt['source_commit'] != source_commit or
             receipt['packet_sha256'] != publication['packet_sha'] or

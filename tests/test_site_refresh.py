@@ -59,11 +59,17 @@ class SiteRefreshTests(unittest.TestCase):
             raise AssertionError(('unfaked command',args))
         return run
 
+    @staticmethod
+    def hosted_validation(site, receipt, *args, **kwargs):
+        """GitHub runs this same check on every uploaded bundle before Cloudflare sees it."""
+        check(site, json.loads(json.dumps(receipt)))
+        return REMOTE
+
     def dispatch(self, calls):
         with patch('news_mvp.publish.guard'), \
                 patch('news_mvp.publish.cmd',side_effect=self.shell(calls)), \
                 patch('news_mvp.publish.api',side_effect=self.api), \
-                patch('news_mvp.publish.make_commit',return_value=REMOTE), \
+                patch('news_mvp.publish.make_commit',side_effect=self.hosted_validation), \
                 patch('news_mvp.publish.matching_runs',return_value=[]):
             return site_refresh(self.case.config,self.case.cfg)
 
@@ -156,6 +162,25 @@ class SiteRefreshTests(unittest.TestCase):
                              'deployed')
         readback=json.loads((artifact.parent/'live-readback.json').read_text())
         self.assertEqual(readback['live_style_sha256'],receipt['style_sha256'])
+
+    def test_release_with_its_request_tag_passes_the_hosted_check_and_reconciles(self):
+        # 23 Dec: the first release-lane refresh carried its request identity. The hosted check
+        # refused all eight uploads as 'Unexpected site-refresh receipt fields'.
+        with patch.dict('os.environ', {'UUTIS_REFRESH_REQUEST': 'c' * 64}):
+            self.test_completed_run_artifact_and_live_stylesheet_are_reconciled()
+        receipt = json.loads((self.case.state/'release.json').read_text())
+        self.assertEqual(receipt['refresh_request'], 'c' * 64)
+        site = self.case.state/'live-site'
+        for change in ({'refresh_request': 'main'}, {'refresh_request': None}, {'refresh_request': ''},
+                       {'refresh_requests': 'c' * 64}):
+            with self.subTest(change=change), self.assertRaises(ValueError):
+                check(site, {**receipt, **change})
+
+    def test_article_release_may_not_carry_a_refresh_request(self):
+        with database(self.case.state) as store, patch('news_mvp.publish.cmd', return_value=COMMIT):
+            site, receipt = public_bundle(store, self.job, self.case.state)
+            with self.assertRaises(ValueError):
+                check(site, {**receipt, 'refresh_request': 'c' * 64})
 
     def test_earlier_dispatched_refresh_reconciles_after_head_moved(self):
         # 31 Oct: refresh da1efc6ee was dispatched, then left; a later guide commit must

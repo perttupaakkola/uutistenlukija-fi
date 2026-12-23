@@ -9,6 +9,7 @@ import ast
 from contextlib import contextmanager
 import hashlib
 import json
+import re
 from pathlib import Path
 import shutil
 import subprocess
@@ -127,9 +128,9 @@ def test_candidate(tree, short, log):
 
 
 try:
-    from .health import tick_ok, working_sources
+    from .health import BUG, POLICY, tick_ok, working_sources
 except ImportError:
-    from health import tick_ok, working_sources
+    from health import BUG, POLICY, tick_ok, working_sources
 
 
 def watch_tick(root, commit, after, timeout=5400):
@@ -142,10 +143,14 @@ def watch_tick(root, commit, after, timeout=5400):
                 baseline.setdefault(provider, healthy)
     deadline = time.monotonic() + timeout
     while time.monotonic() < deadline:
+        failed = 0
         for path in sorted((Path(root) / 'ticks').glob('*.json')):
             receipt = json.loads(path.read_text())
             if (receipt.get('source_commit') == commit and receipt.get('command') == 'live-tick'
                     and receipt.get('started', 0) >= after):
+                if receipt.get('exit_code') and not receipt.get('code_error') and not failed:
+                    failed += 1  # One round can fail on an outside hiccup; the next one decides.
+                    continue
                 verdict = tick_ok(receipt, baseline=baseline)
                 if verdict['decision'] == 'wait':
                     continue
@@ -154,9 +159,23 @@ def watch_tick(root, commit, after, timeout=5400):
     raise RuntimeError('no complete publisher tick from the activated release before deadline')
 
 
-def refresh(root, commit, timeout=7200, request=None):
-    """Resume the existing refresh checkpoint; never force another remote writer."""
+# Another round or a story mid-publication: waiting is all there is to do.
+WAITING = re.compile('Another tick is running|Unresolved publications must be reconciled|'
+                     'An earlier site refresh must be reconciled first')
+# Nothing reached the site: safe to prepare again under a new identity.
+# GitHub or Cloudflare refused the finished upload. Once can be their trouble, twice is ours.
+UPLOAD_REFUSED = 'deployment failed; no automatic redispatch'
+UNSENT = re.compile('^(SupersededBeforeRemoteCommit|UncommittedPreparationError: .*GitHub )')
+
+
+def refresh(root, commit, timeout=7200, request=None, patience=1200):
+    """Resume the existing refresh checkpoint; never force another remote writer.
+
+    Edge servers, GitHub and in-flight stories cause errors that pass by themselves. Our own
+    bugs and policy refusals fail at once; any other error only if it lasts PATIENCE seconds.
+    """
     deadline = time.monotonic() + timeout
+    failing_since, first_request, renewals, refused = None, request, 0, 0
     while time.monotonic() < deadline:
         command = [release.PYTHON, '-B', str(Path(__file__).with_name('run_released.py')), '--root', str(root)]
         if request:
@@ -166,11 +185,22 @@ def refresh(root, commit, timeout=7200, request=None):
         except subprocess.TimeoutExpired:
             continue  # Checkpointed: the next call resumes this same refresh.
         if proc.returncode:
-            # A busy controller is a bounded retry, every other refusal is fatal.
-            if 'Another tick is running' not in proc.stderr:
-                raise RuntimeError('site refresh failed (exit ' + str(proc.returncode) + ')')
+            lines = [line for line in proc.stderr.splitlines() if line.strip()]
+            last = lines[-1][:300] if lines else 'no message'
+            if not WAITING.search(last):
+                failing_since = failing_since or time.monotonic()
+                refused += UPLOAD_REFUSED in last
+                if refused >= 2 or BUG.search(last) or POLICY.search(last) or time.monotonic() - failing_since >= patience:
+                    raise RuntimeError('site refresh failed (exit ' + str(proc.returncode) + '): ' + last)
+                time.sleep(20)
         else:
-            result = json.loads(proc.stdout)
+            result = json.loads(proc.stdout)  # Progress between errors never resets the patience.
+            if (first_request and renewals < 3 and result.get('status') == 'failed'
+                    and UNSENT.match(str(result.get('error')))):
+                renewals += 1
+                request = hashlib.sha256((first_request + ':' + str(renewals)).encode()).hexdigest()
+                time.sleep(30)
+                continue
             if result.get('status') in ('idle', 'deployed'):
                 import sqlite3
                 target = (Path(root) / 'current').resolve(strict=True)
@@ -189,6 +219,17 @@ def refresh(root, commit, timeout=7200, request=None):
                 raise RuntimeError('site refresh refused: ' + json.dumps(result))
         time.sleep(10)
     raise RuntimeError('site refresh did not complete before deadline')
+
+
+def reached_site(state, commit):
+    """False only when every upload built from COMMIT is confirmed failed: readers never saw it."""
+    import sqlite3
+    try:
+        with sqlite3.connect(f'file:{Path(state) / "jobs.sqlite"}?mode=ro', uri=True) as db:
+            return any(db.execute(f"SELECT 1 FROM {table} WHERE source_commit=? AND status!='failed' LIMIT 1",
+                                  (commit,)).fetchone() for table in ('site_refreshes', 'publications'))
+    except sqlite3.Error:
+        return True  # Unsure: put the old pages back.
 
 
 def activate(root, target, state, expected_fingerprint, repo=None, main_ref=None, expected_main=None,
@@ -274,7 +315,8 @@ def ship(repo, branch, root, config, *, main_ref='main', policy=None, execute=Fa
                 reverted = ship_source.undo(repo, root, main_ref, journal.get('rollback_base', journal['main']), journal['commit'])
             save('rolling_back', source_revert=reverted)
             request = hashlib.sha256((str(transaction) + ':rollback').encode()).hexdigest()
-            undo = refresh_site(root, release.verify(previous)['source_commit'], request=request)
+            undo = (refresh_site(root, release.verify(previous)['source_commit'], request=request)
+                    if reached_site(state, journal['commit']) else {'status': 'no reader page had changed'})
             save('rolled_back', rollback_refresh=undo)
         if journal['phase'] == 'complete':
             return journal

@@ -3,7 +3,7 @@
   "hermes_step": 5,
   "origin": "https://uutistenlukija.fi",
   "ga4_id": "G-35XERS8V6J",
-  "source_commit": "a3ecb8b5d10c47c18c1b0dda3b946d0f40587bc8",
+  "source_commit": "8f89c506e5823ea14302f3b7f6d43026f78b1f20",
   "job_id": "1de6867fba5556aaaa1dec220dda9b146130133685bb5cb9886ce37c8aa09342",
   "packet_sha256": "2f440908426ca8066e5ad3f066d158387de98eeb6511a5c36258b348fd1e2a2f",
   "draft_sha256": "f4c65741708980644a2800b661d93ba9226371fda5a0042c6eeb21f6653110ea",
@@ -14,9 +14,7 @@
     "provenance_sha256": "957835f779241423f9c8ce81587b848158168f5982edb8c8a802c79ba1e5633f"
   },
   "text_only_review_sha256": "387fd2cf6e9f6dae4bfd0a9c43df763ecd6a3241fcc80c3fd0794fabd3f77774",
-  "new_article_files": [
-    "uutiset/pohjois-itamerelle-aallokkovaroitus-sunnuntaiksi-27-12-1de6867fba55/index.html"
-  ],
+  "new_article_files": [],
   "files": {
     "0bce47347326f83e8507a46c6b0c3bdb.txt": "f1a2b584ad8690f8447736e1c18c93360e63182fd2e6fe49ec7359a97c9b40c5",
     "404.html": "ae2c15949332d50e34a587c4ab6c958f4b49f5da9a00ed64b244a5b677f19286",
@@ -80,7 +78,7 @@
     "categories/ulkomaat/sivu/4/index.html": "1e28983b5930035d93e9a528adcba43c49ea5f0dc7581e150082d33e111845c3",
     "categories/urheilu/index.html": "8384cb8ee64f4b58be93a9db8649fd2dbe76cfcbcaf66f585577d4a92e0875d6",
     "categories/urheilu/rss.xml": "0197d355e01b8d5f310a20daa6aebcfc9e05be67706457b7a6521004be5fc87f",
-    "data/current-facts.json": "e782f3340cf26a9e9522e3574eb17923cd3458b40e1c3e071a3e836811dc0561",
+    "data/current-facts.json": "4bb42cc0e4733a41ffc6cf987cd10de6880139af4a69ec15473a9c39767a9903",
     "data/junavahti-history.json": "5fbf40b2e855c4522fa14fa96cfbee67bd8e09616bfef52f4b426956f749ea09",
     "favicon.ico": "a3e9191f39ad1a254e6e26137eb27fc6d897c45aab4d70c57aa3bfd30848be9f",
     "haku/index.html": "e5db6dbdaff34008f31f702ddebb6b7b09b288df4cbce9aed0c8030be77a98aa",
@@ -1665,7 +1663,7 @@
     "mvp-assets/ffe1ad8b8cdf278f466f2f1d643cd6aea5028a774b62856acac2220d502d66da.jpg": "ffe1ad8b8cdf278f466f2f1d643cd6aea5028a774b62856acac2220d502d66da",
     "mvp-assets/fff5bba226ac75008c92d270c58cb9a1aa786cb9706b34fcea217b81add872c3.jpg": "fff5bba226ac75008c92d270c58cb9a1aa786cb9706b34fcea217b81add872c3",
     "mvp-assets/frontpage.js": "89ba3b8e4e0802afd4ef49ae2e7df4c461f7941279e2cb09a593d04bd165909e",
-    "mvp-assets/header-data.json": "b0cffba8222ac32f2246696fa92d1d0856030eea7877fd530e33146bb101ef59",
+    "mvp-assets/header-data.json": "d2531605f61c7dde0b50fe4c5f5475408907f0cc66f0fc11e28fdf7ede06ca49",
     "mvp-assets/header.js": "fb06cc544a2ea64604fb921366cd4282ae9790ceccf61d3ddb61d4e31fa5981a",
     "mvp-assets/images/apple-touch-icon.png": "5fadb5f25ffc7825df52d47d65a79cba7e0d04f057a29c7e4d03262900aac2f7",
     "mvp-assets/images/categories/kotimaa.jpg": "b6c59392b7191645fe4686781c8ba119a308afba16fbae0980d9c49e5d02c623",
@@ -6040,7 +6038,11 @@
     "uutiset/zelenskyin-vierailu-katkaisee-liikennetta-helsingissa-6d2e6fa949b4/index.html": "2bb0409cf15a957de6ecb06edb84a33419b71fd4962a07afe2f75ea502aa1f23",
     "uutiset/zelenskyin-vierailu-paattyi-liikenne-palautuu-normaaliksi-6fab564c2db2/index.html": "2d006a9c40765632e7c7b6838b2f0a73d3ecbd6671c2d25a91ddd0cd5a2fb462"
   },
-  "schema_version": 5,
+  "schema_version": 4,
+  "release_kind": "site_refresh",
+  "anchor_job_id": "1de6867fba5556aaaa1dec220dda9b146130133685bb5cb9886ce37c8aa09342",
+  "anchor_article_file": "uutiset/pohjois-itamerelle-aallokkovaroitus-sunnuntaiksi-27-12-1de6867fba55/index.html",
+  "style_sha256": "33b7591ea4764f1bc2c48ed7d4e930d170d34c23aef5f03adaac22b385b6f233",
   "packet": {
     "fixture": false,
     "image": null,
@@ -6142,7 +6144,7 @@
         "header_rules": 4,
         "redirect_line_chars": 170,
         "header_line_chars": 52,
-        "total_size": 966111298
+        "total_size": 966111260
       },
       "limits": {
         "redirects": 2000,
@@ -6162,5 +6164,6 @@
     },
     "omitted_aliases": [],
     "missing_previous_assets": []
-  }
+  },
+  "refresh_request": "ce4f5b6f62552ade6acd9ae02236c80c33253eb0b6ece9ada66241721bf7312f"
 }
