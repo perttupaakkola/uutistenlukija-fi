@@ -169,6 +169,49 @@ def _changes(url, title, events):
     return ET.tostring(root, encoding='unicode', xml_declaration=True)
 
 
+EARLY_HEADING = 'Alkuillan ilotulitukset lapsiperheille: klo 17–21 kellonajan mukaan'
+EARLY_FROM = '2026-12-23T06:00:00+02:00'
+# Early-evening programmes whose organiser gives no exact minute for the fireworks.
+EARLY_UNTIMED = (
+    ('uv26-helsinki-kansalaistori', 'Helsinki (Kansalaistori): pyroshow hieman ennen klo 18'),
+    ('uv26-seinajoki-lakeudenpuisto', 'Seinäjoki (Lakeudenpuisto): tilaisuus klo 19 alkaen, ilotulitus tervehdysten jälkeen'),
+    ('uv26-iitti-kausala', 'Iitti (Kausalan tori): vastaanotto klo 19 alkaen, päätteeksi ilotulitus'),
+    ('uv26-taivalkoski-taivalvaara', 'Taivalkoski (Taivalvaara): ohjelmaa klo 19–21.10, mukana ilotulitus'),
+    ('uv26-simo-simoniemi', 'Simo (Simoniemen ranta): klo 19 alkaen, pienimuotoinen ilotulitus'),
+)
+
+
+def _early_section(events, day):
+    """Confirmed displays that start by 21 on the eve, by clock. Same approved rows as the table."""
+    slots = {}
+    for event in events:
+        if event['status'] not in ('announced', 'decision'):
+            continue
+        for session in event['sessions']:
+            start = _local(session['start'])
+            if (not re.search(r'ilotulitu|pyro', session['label'], re.I) or start.date() != day
+                    or start.hour * 60 + start.minute > 21 * 60):
+                continue
+            # A pyro show is not a fireworks display: say which one it is.
+            kind = '' if 'ilotulitu' in session['label'].lower() else session['label'].lower()
+            place = ', '.join(part for part in (event['venue'], kind) if part)
+            entry = (event['town'], place, bool(session.get('approximate')))
+            slots.setdefault(start.strftime('%H.%M'), set()).add(entry)
+    rows = []
+    for clock, entries in sorted(slots.items()):
+        places = ', '.join((f'{town} ({venue})' if venue else town) + (' noin' if approximate else '')
+                           for town, venue, approximate in sorted(entries))
+        rows.append(f'<li><strong>Klo {html.escape(clock)}</strong>: {html.escape(places)}</li>')
+    live = {event['id'] for event in events if event['status'] == 'announced'}
+    untimed = [html.escape(line) for ident, line in EARLY_UNTIMED if ident in live]
+    untimed = ('<p>Tarkkaa kellonaikaa ei ole ilmoitettu:</p><ul><li>' + '</li><li>'.join(untimed) + '</li></ul>'
+               if untimed else '')
+    return ('<p>Näillä paikkakunnilla ilotulitus alkaa jo alkuillasta torstaina '
+            f'{day.day}.{day.month}.{day.year}, joten pienetkin ehtivät mukaan. Merkintä ”noin” tarkoittaa, että järjestäjä '
+            'on ilmoittanut ajan suunnilleen. Lähteet ja tarkemmat ohjeet ovat kunkin paikkakunnan kohdalla.</p>'
+            '<ul>' + ''.join(rows) + '</ul>' + untimed)
+
+
 def _copy_at(released, revisions, now):
     """The text live at `now`. Add a revision to the list, never replace an older one: a
     render for the time in between would fall back to copy citing superseded rows."""
@@ -241,6 +284,9 @@ def guide(path, origin, anchor, now):
         raise ValueError('Released events must be accounted for, including cancellations')
 
     sections = []
+    if timestamp(EARLY_FROM) <= now:
+        sections.append((EARLY_HEADING, _early_section(events, day)))
+        updated = max(updated, timestamp(EARLY_FROM).astimezone(HELSINKI).date())
     town_notes = {}
     for note in data['notes']:
         # A note added later (with revised_at) is left out of renders for an earlier clock,

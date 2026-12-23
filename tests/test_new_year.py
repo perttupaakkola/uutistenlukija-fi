@@ -381,3 +381,22 @@ class NewYear(unittest.TestCase):
         self.data['notes'][0]['revised_at'] = '2026-12-01T00:00:00+02:00'
         headings = [h for h, _ in self.build()['sections']]
         self.assertIn('Myöhempi huomio', headings)
+
+class EarlyDisplays(unittest.TestCase):
+    def test_early_list_uses_confirmed_eve_times_only_from_its_release(self):
+        from datetime import datetime
+        from news_mvp import new_year, utility_guides
+        path = '/oppaat/uudenvuoden-ilotulitukset-2026/'
+        def sections(value):
+            now = datetime.fromisoformat(value)
+            return dict(new_year.guide(path, 'https://uutistenlukija.fi', utility_guides._anchor, now)['sections'])
+        self.assertNotIn(new_year.EARLY_HEADING, sections('2026-12-23T05:00:00+02:00'))
+        body = sections('2026-12-24T09:00:00+02:00')[new_year.EARLY_HEADING]
+        self.assertIn('Kerava (Aurinkomäki)', body.split('Klo 18.00')[1].split('</li>')[0])
+        self.assertNotIn('Tampere (Ratinan suvanto)', body)  # klo 22
+        self.assertIn('Oulu (Rotuaari, tuli- ja pyroshow)', body)
+        self.assertEqual(body.split('Tarkkaa kellonaikaa')[1].count('<li>'), len(new_year.EARLY_UNTIMED))
+        clocks = [part[:5] for part in body.split('<strong>Klo ')[1:]]
+        self.assertEqual(clocks, sorted(clocks))
+        self.assertTrue(all('17.00' <= clock <= '21.00' for clock in clocks))
+
