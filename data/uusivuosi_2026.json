@@ -226,7 +226,13 @@
     {
       "heading": "Mitä tästä ei voi päätellä?",
       "text": "Tiedot on koottu kaupunkien, kuntien ja tapahtumajärjestäjien julkaisuista ja lupapäätöksistä 28.11.–22.12.2026. Kaikki kunnat eivät ole vielä julkaisseet uudenvuoden ohjelmaa, ja osa kaupungeista on luopunut ilotulituksesta. Järjestäjä voi siirtää tai perua ilotulituksen esimerkiksi kovan tuulen takia, joten tarkista tilanne järjestäjän sivulta vielä aattona. Lemmikit kannattaa ulkoiluttaa hyvissä ajoin ennen klo 18.",
-      "revised_at": "2026-12-22T17:15:24+02:00"
+      "revised_at": "2026-12-22T17:15:24+02:00",
+      "superseded_at": "2026-12-23T09:01:00+02:00"
+    },
+    {
+      "heading": "Mitä tästä ei voi päätellä?",
+      "text": "Tiedot on koottu kaupunkien, kuntien ja tapahtumajärjestäjien julkaisuista ja lupapäätöksistä 28.11.–23.12.2026. Kaikki kunnat eivät ole vielä julkaisseet uudenvuoden ohjelmaa, ja osa kaupungeista on luopunut ilotulituksesta. Järjestäjä voi siirtää tai perua ilotulituksen esimerkiksi kovan tuulen takia, joten tarkista tilanne järjestäjän sivulta vielä aattona. Lemmikit kannattaa ulkoiluttaa hyvissä ajoin ennen klo 18.",
+      "revised_at": "2026-12-23T09:01:00+02:00"
     }
   ],
   "events": [
@@ -3925,6 +3931,292 @@
         "basis": "reviewed-attribution",
         "reference": "Checked 23.12.2026 against the municipality's own page of 22.12.2026 (date, time and place).",
         "review_sha256": "3f97ff11148d54b4f917e2d94b897153bcb0c09b8e383980691881b62afee192"
+      }
+    },
+    {
+      "id": "uv26-alajarvi-uimaranta",
+      "town": "Alajärvi",
+      "locative": "Alajärvellä",
+      "venue": "keskustan uimaranta",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Ilotulitus",
+          "start": "2026-12-31T18:00+02:00"
+        }
+      ],
+      "programme": "Klo ${s1} ilotulitus",
+      "detail": "– kaupungin 40-vuotisjuhlavuoden päättävä suuri ilotulitus klo ${s1_full} keskustan uimarannalla (Alapihantie 7). Suoja-alue rajaa suuren osan rannasta, joten tilaa on rajallisesti; kaupungin mukaan näytös näkyy hyvin myös kauempaa.",
+      "issuer": "Alajärven kaupunki",
+      "sources": [
+        {
+          "url": "https://alajarvi.fi/juhlavuosi/",
+          "credit": "Alajärven kaupunki, juhlavuosi"
+        }
+      ],
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-23T09:01+02:00",
+      "revised_at": "2026-12-23T09:01+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 23.12.2026 against the organiser's own linked page (date 31.12.2026, time and place).",
+        "review_sha256": "645fb9229682f642091f8bf8e8711ba6a877a52298e7c71c63ade1b29b99edff"
+      }
+    },
+    {
+      "id": "uv26-laukaa-satamapuisto",
+      "town": "Laukaa",
+      "locative": "Laukaassa",
+      "venue": "satamapuisto",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Ilotulitus",
+          "start": "2026-12-31T19:00+02:00"
+        }
+      ],
+      "programme": "Klo ${s1} ilotulitus",
+      "detail": "– kunnan uuden vuoden ilotulitus klo ${s1} Laukaan satamapuistossa.",
+      "issuer": "Laukaan kunta",
+      "sources": [
+        {
+          "url": "https://www.laukaa.fi/asukkaat/hyvaa-joulua-ja-onnellista-uutta-vuotta-2027/",
+          "credit": "Laukaan kunta 21.12.2026"
+        }
+      ],
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-23T09:01+02:00",
+      "revised_at": "2026-12-23T09:01+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 23.12.2026 against the organiser's own linked page (date 31.12.2026, time and place).",
+        "review_sha256": "1dbf0f57edd1022f9b0da286cae1f7cee22e9857d8753c6b26dbc631bfccda9f"
+      }
+    },
+    {
+      "id": "uv26-nurmes-bomba",
+      "town": "Nurmes",
+      "locative": "Nurmeksessa",
+      "venue": "Bomba",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Lasten ilotulitus",
+          "start": "2026-12-31T18:00+02:00"
+        },
+        {
+          "label": "Ilotulitus",
+          "start": "2027-01-01T00:00+02:00"
+        }
+      ],
+      "programme": "Klo ${s1} lasten ilotulitus, 1.1. klo ${s2} toinen ilotulitus",
+      "detail": "– Break Sokos Hotel Bomban kaksi ilotulitusta: lasten ilotulitus klo ${s1}, jonka näkee parhaiten Kalevanhovin edustalta, ja toinen klo ${s2_eve}, joka näkyy myös Aurinkoterassilta. Bomba Safaris tarjoaa aattona pulkat mäenlaskuun.",
+      "issuer": "Break Sokos Hotel Bomba",
+      "sources": [
+        {
+          "url": "https://www.raflaamo.fi/fi/tapahtuma/6357/vastaanota-uusi-vuosi-bomballa",
+          "credit": "Raflaamo: Vastaanota uusi vuosi Bomballa"
+        }
+      ],
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-23T09:01+02:00",
+      "revised_at": "2026-12-23T09:01+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 23.12.2026 against the organiser's own linked page (date 31.12.2026, time and place).",
+        "review_sha256": "4211b7c302c6b93c0ad09b9bb9873d5ba63f3e5eb92d58530d6f3aae667586a9"
+      }
+    },
+    {
+      "id": "uv26-isokyro-urheilukentta",
+      "town": "Isokyrö",
+      "locative": "Isossakyrössä",
+      "venue": "urheilukenttä",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Perhetapahtuma",
+          "start": "2026-12-31T17:00+02:00"
+        },
+        {
+          "label": "Ilotulitus",
+          "start": "2026-12-31T18:00+02:00"
+        }
+      ],
+      "programme": "Klo ${s1} perhetapahtuma, ${s2} ilotulitus",
+      "detail": "– perinteinen koko perheen ilotulitus klo ${s2}. Tapahtuma alkaa klo ${s1}: makkaraa ja nokipannukahvia, traktori, paloauto ja eläinbingo, johon tarvitaan oma taskulamppu. Kunta antoi MLL:n Isonkyrön yhdistykselle luvan kentän käyttöön.",
+      "issuer": "MLL:n Isonkyrön yhdistys",
+      "sources": [
+        {
+          "url": "https://www.instagram.com/p/Dg-oBbujc0j/",
+          "credit": "järjestäjän ohjelma Instagramissa"
+        },
+        {
+          "url": "https://www.viranhaltija.fi/paatos/54563/",
+          "credit": "Isonkyrön kunta, päätös 5.11.2026"
+        }
+      ],
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-23T09:01+02:00",
+      "revised_at": "2026-12-23T09:01+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 23.12.2026: organiser's post of December 2026 (sports field, start 17, fireworks 18); the municipal decision of 5.11.2026 names the date, field and organiser.",
+        "review_sha256": "fb60f0a420404e006467c030a38cfb39b83127435322049cb6eacd9c73886cc9"
+      }
+    },
+    {
+      "id": "uv26-vesilahti-narva",
+      "town": "Vesilahti",
+      "locative": "Vesilahdella",
+      "venue": "Narva",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Ilotulitus",
+          "start": "2026-12-31T20:00+02:00"
+        },
+        {
+          "label": "Ilotulitus",
+          "start": "2027-01-01T00:00+02:00"
+        }
+      ],
+      "programme": "Klo ${s1} ja 1.1. klo ${s2} ilotulitukset",
+      "detail": "– Narvan Kyläpanimon uusivuosi: kaksi ilotulitusta klo ${s1} ja klo ${s2_eve}. Kyläbistro (Karholantie 1) on auki klo 14–24.",
+      "issuer": "Narvan Kyläpanimo",
+      "sources": [
+        {
+          "url": "https://narvankylapanimo.com/tapahtumakalenteri",
+          "credit": "Narvan Kyläpanimo, tapahtumakalenteri"
+        }
+      ],
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-23T09:01+02:00",
+      "revised_at": "2026-12-23T09:01+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 23.12.2026 against the organiser's own linked page (date 31.12.2026, time and place).",
+        "review_sha256": "b5597971849c0b618dba2bdb1c398d598f900f9c85a19f1e1bdb1e1572912d4d"
+      }
+    },
+    {
+      "id": "uv26-iitti-lyottila",
+      "town": "Iitti",
+      "locative": "Iitissä",
+      "venue": "Lyöttilä",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Uudenvuoden vastaanottajaiset",
+          "start": "2026-12-31T19:00+02:00"
+        },
+        {
+          "label": "Ilotulitus",
+          "start": "2026-12-31T20:00+02:00",
+          "approximate": true
+        }
+      ],
+      "programme": "Klo ${s1} vastaanottajaiset, noin ${s2} ilotulitus",
+      "detail": "– koko kylän uudenvuoden vastaanottajaiset Lyöttilän Maamiesseurantalon pihalla nuotion äärellä klo ${s1}, ilotulitus noin klo ${s2}. Tarjolla tikkupullaa ja lämmintä juotavaa, omat nuotioeväät mukaan. Vapaaehtoinen osallistumismaksu.",
+      "issuer": "Lyöttilän kylä",
+      "sources": [
+        {
+          "url": "https://iitinseutu.fi/seuratoiminta/lyottilan-kyla-2/",
+          "credit": "Lyöttilän kylän ilmoitus, Iitinseutu"
+        }
+      ],
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-23T09:01+02:00",
+      "revised_at": "2026-12-23T09:01+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 23.12.2026 against the organiser's own linked page (date 31.12.2026, time and place).",
+        "review_sha256": "63684f357f867ae55c3a0c90a2fc90be539ad667aa45555f403b07c9dde7ecff"
+      }
+    },
+    {
+      "id": "uv26-lieto-asema",
+      "town": "Lieto",
+      "locative": "Liedossa",
+      "venue": "Liedon asema, Mannin Navetta",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Ilotulitus",
+          "start": "2026-12-31T18:00+02:00"
+        }
+      ],
+      "programme": "Klo ${s1} alkaen ilotulitus",
+      "detail": "– Rokmanni ry:n ja Liedon asemanseudun kyläyhdistyksen yhteinen ilotulitus klo ${s1} alkaen Mannin Navetan takapihalla (Mannintie 4).",
+      "issuer": "Rokmanni ry ja Liedon asemanseudun kyläyhdistys",
+      "sources": [
+        {
+          "url": "https://manninnavetta.fi/tapahtumat/tulevat-tapahtumat/",
+          "credit": "Mannin Navetta, tulevat tapahtumat"
+        }
+      ],
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-23T09:01+02:00",
+      "revised_at": "2026-12-23T09:01+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 23.12.2026 against the organiser's own linked page (date 31.12.2026, time and place).",
+        "review_sha256": "c6147351a846679efc81989a240bad8ad630a90318a228b8a91a3e2c733b0e00"
+      }
+    },
+    {
+      "id": "uv26-alavieska-anttilanranta",
+      "town": "Alavieska",
+      "locative": "Alavieskassa",
+      "venue": "Anttilanranta",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Ilotulitus",
+          "start": "2027-01-01T00:00+02:00"
+        }
+      ],
+      "programme": "1.1. klo ${s1} ilotulitus",
+      "detail": "– keskustan ilotulitus klo ${s1_eve}, raketit ammutaan Anttilanrannasta. Järjestäjinä Lissun Bar, Alavieskan kunta ja paikalliset yrittäjät.",
+      "issuer": "Lissun Bar",
+      "sources": [
+        {
+          "url": "https://www.facebook.com/events/1686394999792569/",
+          "credit": "järjestäjän tapahtumasivu"
+        }
+      ],
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-23T09:01+02:00",
+      "revised_at": "2026-12-23T09:01+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 23.12.2026 against the organiser's own linked page (date 31.12.2026, time and place).",
+        "review_sha256": "33b7a0b5b690a342e3fb665fe377eacb5f762b920535391a616e45cdc6c7d9d0"
+      }
+    },
+    {
+      "id": "uv26-taipalsaari-kirkonkyla",
+      "town": "Taipalsaari",
+      "locative": "Taipalsaarella",
+      "venue": "kirkonkylän ranta",
+      "status": "programme-pending",
+      "sessions": [],
+      "programme": "Ilotulitus. Kellonaikaa ei ole vielä ilmoitettu.",
+      "detail": "– ilotulitus kirkonkylän rannassa. Kunta myönsi käyttöluvan 16.12.2026, mutta kellonaikaa päätöksessä ei kerrota. Pappilanniemen ulkoilualueelle ei pääse kahteen tuntiin ennen ilotulitusta.",
+      "issuer": "Taipalsaaren kunta",
+      "sources": [
+        {
+          "url": "https://dynastyjulkaisu.taipalsaari.fi/vhp/202616928.PDF",
+          "credit": "Taipalsaaren kunta, päätös 16.12.2026"
+        }
+      ],
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-23T09:01+02:00",
+      "revised_at": "2026-12-23T09:01+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 23.12.2026 against the linked municipal decision of 16.12.2026 (date and place; no time).",
+        "review_sha256": "7b988e73b4880176512c08a0d45cbe66b3091d742da2aee2b011b557bbbd0ed8"
       }
     }
   ],
