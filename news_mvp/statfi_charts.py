@@ -12,6 +12,7 @@ import json
 import math
 from pathlib import Path
 import re
+import sys
 
 from .editorial import digest
 from .source_charts import GRANT, RIGHTS_URL, LICENSE_URL, SOURCE, SHA
@@ -258,7 +259,10 @@ def _render(encoded):
         raise NoChart('Kuvion otsikko ei mahdu luettavasti')
     for i, line in enumerate(title):
         write(50, 20+i*58, line, 48, True)
-    subtitle = data['period'] + (' (saldoluku)' if data['unit'] == 'saldoluku' else '')
+    # The pixel reviewer requires the population to be visible. Only the nationwide series
+    # lacked it; other groups are named in their title or labels and keep their exact raster.
+    subtitle = ('Suomi, ' if data['group'] == 'Suomi' else '') + data['period'] + (
+        ' (saldoluku)' if data['unit'] == 'saldoluku' else '')
     if draw.textlength(subtitle, font=font(40)) > 1100:
         raise NoChart('Kuvion ajanjakso ei mahdu luettavasti')
     write(50, 145, subtitle, 40)
@@ -376,8 +380,10 @@ def prepare(packet, draft, state):
     try:
         review = review_pixels(raw, draft, generated=False, chart_data=e['data'])
         if review.get('approved') is not True:
+            print('statistics chart refused by pixel review: ' + str(review.get('reason'))[:300], file=sys.stderr)
             return None
-    except GenerationError:
+    except GenerationError as error:
+        print('statistics chart review unavailable: ' + str(error)[:200], file=sys.stderr)
         return None
     actual = sha(raw)
     image = dict(kind=KIND, chart_provenance=e, chart_provenance_sha256=digest(e),
