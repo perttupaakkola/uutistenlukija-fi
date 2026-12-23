@@ -239,6 +239,9 @@
   const tables=[];
   for(const table of document.querySelectorAll('main table')) {
     if(!shown(table)){
+      // Shop hours print for the chosen town only (all of them take over 200 pages), and the paper says how.
+      const omitted=table.closest('.guide-shop-hours>.guide-print-omit'),how=document.querySelector('.guide-shop-hours>.guide-print-note');
+      if(media==='print'&&omitted&&how&&shown(how))continue;
       if(table.rows.length){if(media==='print')add('print-hidden-table',table,'Printing hides an entire data table');else if(!collapsed(table))add('inaccessible-table',table,'Data table is hidden on screen');}
       continue;
     }

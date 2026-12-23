@@ -138,6 +138,49 @@ def home_candidates(items, output_dir, write, *, lead_link=None):
     return candidates
 
 
+def guide_candidates(items, output, write, renditions):
+    """The two fixed directory cards cannot wait behind the news archive queue.
+
+    Reuse existing candidates and the exact same content-addressed encoder.
+    This tiny separate slot is bounded to two 320px files (512 KiB each), after
+    article rendering, so it never changes the article queue or article bytes.
+    """
+    if len(items) > 2:
+        raise ValueError('Guide directory thumbnail bound exceeded')
+    result = {}
+    for _job, _draft, link, _day, _fixture, image, url in items:
+        parts = renditions.candidates(image, url, 'portal-feed-item__thumb')
+        if parts or not image or not image.get('local_path'):
+            result[link] = parts
+            continue
+        sha = image.get('sha256', '')
+        if (not re.fullmatch(SHA, sha) or url != f'/mvp-assets/{sha}.jpg'
+                or (image.get('generated') is True and not _eligible(image, url))):
+            continue
+        from .site import image_dimensions
+        size = image_dimensions(image)
+        if not size or max(size) > 4096:
+            continue
+        raw = bundle_io.read_bytes(output / url[1:])
+        if hashlib.sha256(raw).hexdigest() != sha:
+            raise ValueError('Guide thumbnail original differs from reviewed image')
+        for width, data in _renditions(raw, size, (320,)).items():
+            if len(data) > 512 * 1024:
+                raise ValueError('Guide thumbnail byte bound exceeded')
+            name = f'{sha}-{width}-{hashlib.sha256(data).hexdigest()}.jpg'
+            target = output / DIRECTORY / name
+            if target.is_symlink() or target.with_name(name + '.tmp').is_symlink():
+                raise ValueError('Linked guide thumbnail')
+            if not target.exists():
+                if sum(1 for _ in (output / DIRECTORY).glob('*.jpg')) >= MAX_RENDITION_FILES:
+                    continue
+                write(target, data)
+            elif bundle_io.read_bytes(target) != data:
+                raise ValueError('Changed content-addressed guide thumbnail')
+            result[link] = [f'/{DIRECTORY}/{name} {width}w']
+    return result
+
+
 def attributes(candidates, slot, dimensions):
     if not candidates:
         return ""

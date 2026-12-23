@@ -1658,6 +1658,14 @@ def page(title, body, canonical_path=None, head_meta="", readability_present=Tru
     style_links += f'<link rel="stylesheet" href="{asset_url(assets, "style.css")}">'
     if readability_present:
         style_links += f'<link rel="stylesheet" href="{asset_url(assets, "style-readability.css")}">'
+    guide_surface = ((canonical_path or '').startswith('/oppaat/')
+                     or canonical_path == OMA_KUNTA_PATH
+                     or 'class="story single-article guide-page"' in body)
+    guide_script = ''
+    if guide_surface:
+        # Keep the three shared stylesheets and article asset hashes intact.
+        style_links += '<style data-reader-module="guide-layout">' + bundle_io.read_text(ROOT / 'static/guide-dates.css') + '</style>'
+        guide_script = '<script data-reader-module="guide-print">' + bundle_io.read_text(ROOT / 'static/guide-print.js') + '</script>'
     banner = "" if public else '<div class="preview">Yksityinen esikatselu · ei julkaistu</div>'
     consent = (bundle_io.read_text(ROOT / "static/consent.html") if public else "")
     if public:
@@ -1805,7 +1813,7 @@ def page(title, body, canonical_path=None, head_meta="", readability_present=Tru
 {consent}
 <script src="{asset_url(assets, 'header.js')}" defer></script>
 <script src="{asset_url(assets, 'portal.js')}" defer></script>
-{search_script}{extra_scripts}
+{search_script}{extra_scripts}{guide_script}
 </body></html>'''
 
 
@@ -2466,7 +2474,8 @@ def render_site(store, output_dir, state_dir=None, public=False, include_ids=Non
     archive.sort(key=lambda item: guide_order[item[0]["id"]])
     guides_body = '<div class="portal-list-page"><h2>Syysloma 2026 – arkisto</h2>'
     if archive:
-        guides_body += listing_feed_html(archive, "")
+        guides_body += listing_feed_html(archive, "", candidates=responsive.guide_candidates(
+            archive, output_dir, atomic_write, renditions) if renditions else None)
     guides_body += '</div>'
     if guide_now < holiday_reference.EXPIRES:
         guides_body += (

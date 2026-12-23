@@ -932,7 +932,7 @@ def guides(now) -> tuple[dict, ...]:
                   '<li><strong>Iso-Syöte (Pudasjärvi)</strong>: syksyllä ilmoitettu rinteiden avaustavoite oli 14.11.2026 (<a href="https://www.isosyote.fi/fi/avoimet-rinteet-ja-hissit" rel="noopener noreferrer">Iso-Syöte</a>).</li>'
                   '<li><strong>Kiilopää (Inari)</strong>: syksyllä ilmoitettu talvikauden avaus oli 14.11.2026 (<a href="https://www.kiilopaa.fi/kiilopaan-alkutalvi" rel="noopener noreferrer">Kiilopää</a>).</li>'
                   '<li><strong>Pyhä (Pelkosenniemi) ja Luosto</strong>: syksyn alustavat avaustavoitteet olivat 20.11.2026 ja marraskuun loppu (<a href="https://www.pyha.fi/en/skiresort/summer" rel="noopener noreferrer">Pyhä</a>, <a href="https://www.luosto.fi/en/discover-early-winter" rel="noopener noreferrer">Luosto</a>).</li>'
-                  '<li><strong>Ylläs (Kolari)</strong>: syksyn avaustavoite oli 21.11.2026; rinteitä avataan lumitilanteen mukaan (<a href="https://ski.yllas.fi/rinteet-ja-hissit/aukioloajat" rel="noopener noreferrer">Ylläs Ski</a>).</li>'
+                  '<li><strong>Ylläs (Kolari)</strong>: syksyn avaustavoite oli 21.11.2026. Rinteitä avataan lumitilanteen mukaan (<a href="https://ski.yllas.fi/rinteet-ja-hissit/aukioloajat" rel="noopener noreferrer">Ylläs Ski</a>).</li>'
                   '<li><strong>Saariselkä (Inari)</strong>: syksyn avaustavoite oli 21.11.2026; joulun ajan 21.12.–3.1. aukioloajaksi ilmoitettiin klo 10–18 (<a href="https://skisaariselka.com/fi" rel="noopener noreferrer">Saariselkä Ski &amp; Sport Resort</a>).</li>'
                   '<li><strong>Vuokatti (Sotkamo)</strong>: syksyn alustava avaustavoite oli 4.12.2026 sää- ja lumiolosuhteiden mukaan (<a href="https://vuokatti.fi/vuokatinrinteet/rinteiden-aukioloajat" rel="noopener noreferrer">Vuokatti</a>).</li>'
                   '<li><strong>Himos (Jämsä)</strong>: rinteiden avaaminen ja aukiolo määräytyvät pakkas- ja lumitilanteen mukaan (<a href="https://himos.fi/en/openings" rel="noopener noreferrer">Himos</a>).</li>'
@@ -1068,12 +1068,12 @@ def guides(now) -> tuple[dict, ...]:
             guide['sections'] = (fathers_next,) + tuple(guide['sections'])
             if 'event_sections' in guide:
                 guide['event_sections'] = tuple(i + 1 for i in guide['event_sections'])
+    from .guide_evidence import validate_guide
     from .guide_dates import apply_dates
     for guide in result:
-        apply_dates(guide, now)
-    from .guide_evidence import validate_guide
-    for guide in result:
+        # Validate attributed editorial input before the shared tense projection.
         validate_guide(guide)
+        apply_dates(guide, now)
     return result
 
 

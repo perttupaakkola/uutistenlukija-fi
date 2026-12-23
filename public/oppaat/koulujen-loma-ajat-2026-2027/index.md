@@ -4,7 +4,7 @@
 - Päivitetty: 2026-12-18
 - Ensisijainen lähde: [Opetushallitus ja 70 kuntaa: koulujen työ- ja loma-ajat 2026–2027](https://www.oph.fi/fi/uutiset/2026/koulujen-tyo-ja-loma-ajat-lukuvuonna-2026-2027)
 
-Hiihtoloma 2027 jakautuu viikoille 8, 9 ja 10. Aineistossa on 70 virallisista lähteistä tarkistettua kuntaa, joissa asuu 4 405 281 suomalaista (77,9 % Suomen 5 652 881 asukkaasta). Yli puolet aineiston väestöstä (2 259 712 asukasta, 51,3 %) lomailee jo viikolla 8 (22.–26.2.2027): muun muassa Helsinki, Espoo, Vantaa, Turku, Pori ja Riihimäki. Viikolla 9 (1.–5.3.2027) lomailee 31 kuntaa ja 1 479 927 asukasta (33,6 %), mukaan lukien Tampere, Jyväskylä, Lahti, Hämeenlinna, Vaasa ja Mikkeli. Viikolla 10 (8.–12.3.2027) lomailee 13 kuntaa ja 665 642 asukasta (15,1 %), muun muassa Oulu, Kuopio, Joensuu, Kajaani ja Rovaniemi. Kevätlukukausi alkaa useimmissa kunnissa torstaina 7.1.2027 ja lukuvuosi päättyy lauantaina 5.6.2027.
+Hiihtoloma 2027 jakautuu viikoille 8, 9 ja 10. Aineistossa on 70 virallisista lähteistä tarkistettua kuntaa, joissa asuu 4 405 281 suomalaista (77,9 % Suomen 5 652 881 asukkaasta). Yli puolet aineiston väestöstä (2 259 712 asukasta, 51,3 %) lomailee jo viikolla 8 (22.–26.2.2027): muun muassa Helsinki, Espoo, Vantaa, Turku, Pori ja Riihimäki. Viikolla 9 (1.–5.3.2027) lomailee 31 kuntaa ja 1 479 927 asukasta (33,6 %), mukaan lukien Tampere, Jyväskylä, Lahti, Hämeenlinna, Vaasa ja Mikkeli. Viikolla 10 (8.–12.3.2027) lomailee 13 kuntaa ja 665 642 asukasta (15,1 %), muun muassa Oulu, Kuopio, Joensuu, Kajaani ja Rovaniemi. Kevätlukukauden alku useimmissa kunnissa: torstai 7.1.2027. Lukuvuoden viimeinen koulupäivä: lauantai 5.6.2027.
 
 ## Hae oma kunta
 

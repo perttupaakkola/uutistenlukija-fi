@@ -4,7 +4,7 @@
 - Päivitetty: 2026-12-17
 - Ensisijainen lähde: [Verohallinto: Verokortti vuodenvaihteessa 2027](https://www.vero.fi/henkiloasiakkaat/verokortti-ja-veroilmoitus/verokortti/verokortti-vuodenvaihteessa/)
 
-Vuoden 2027 verokortti tulee voimaan 1.1.2027 koko 12 kuukauden (tammi–joulukuu) tulorajalla, johon sisältyy myös mahdollinen lomaraha. Verokortti saapuu OmaVeroon 24.11.–8.12.2026 ja paperipostina joulukuun 2026 puolivälissä. Vuonna 2027 valtion tuloveroasteikon tulorajat nousevat 700–1 700 euroa, palkansaajan työttömyysvakuutusmaksu laskee 0,89 % → 0,74 % ja päivärahamaksu 0,88 % → 0,82 % (tuloraja 17 870 €), kun TyEL pysyy 7,30 %:ssa. Pelkästään valtion veroasteikon ja palkan sivumaksujen muutokset keventävät maksuja 35 000 € tulolla 230,52 €/v (19,21 €/kk) ja 45 000 € tulolla 290,52 €/v (24,21 €/kk) ennen henkilökohtaisia vähennyksiä ja kunnallisveroa.
+Vuoden 2027 verokortti tulee voimaan 1.1.2027 koko 12 kuukauden (tammi–joulukuu) tulorajalla, johon sisältyy myös mahdollinen lomaraha. Verokortti toimitettiin OmaVeroon 24.11.–8.12.2026 ja paperipostina joulukuun 2026 puolivälissä. Vuonna 2027 valtion tuloveroasteikon tulorajat nousevat 700–1 700 euroa, palkansaajan työttömyysvakuutusmaksu laskee 0,89 % → 0,74 % ja päivärahamaksu 0,88 % → 0,82 % (tuloraja 17 870 €), kun TyEL pysyy 7,30 %:ssa. Pelkästään valtion veroasteikon ja palkan sivumaksujen muutokset keventävät maksuja 35 000 € tulolla 230,52 €/v (19,21 €/kk) ja 45 000 € tulolla 290,52 €/v (24,21 €/kk) ennen henkilökohtaisia vähennyksiä ja kunnallisveroa.
 
 ## Sisällys ja ladattava aineisto
 
@@ -12,13 +12,13 @@ Vuoden 2027 verokortti tulee voimaan 1.1.2027 koko 12 kuukauden (tammi–jouluku
 
 ## Milloin vuoden 2027 verokortti tulee voimaan ja miten tuloraja lasketaan?
 
-- **OmaVero:** Vuoden 2027 verokortti tulee sähköisesti OmaVeroon **24.11.–8.12.2026**. Kun kortti on valmis, Verohallinto ilmoittaa siitä sähköpostilla, tekstiviestillä tai Suomi.fi-viestien kautta yhteystietojesi mukaan.
+- **OmaVero:** Vuoden 2027 verokortti tuli sähköisesti OmaVeroon **24.11.–8.12.2026**. Kun kortti on valmis, Verohallinto ilmoittaa siitä sähköpostilla, tekstiviestillä tai Suomi.fi-viestien kautta yhteystietojesi mukaan.
 - **Paperiposti:** Jos saat edelleen veroasiat paperipostina (esimerkiksi et ole tunnistautunut Suomi.fi-tunnistuksella julkishallinnon asiointipalveluihin tai olet valinnut paperisen veropostin), verokortti tulee postitse **joulukuun 2026 puolivälissä**.
 - **Voimaantulo ja 12 kuukauden tuloraja:** Vuoden 2027 verokortti tulee voimaan **1.1.2027**. Tuloraja on laskettu koko kalenterivuodelle eli **12 kuukaudelle** (tammi–joulukuu), ja palkan verokortin tulorajaan sisältyy myös mahdollinen **lomaraha**. Tammikuussa 2027 maksettava joulukuun 2026 palkka on vuoden 2027 tuloa.
 - **Toimitus työnantajalle ja tammikuun palkanmaksu:** Useimmat suomalaiset työnantajat hakevat tai saavat voimassa olevan verokortin tiedot suoraan Verohallinnolta; varmista käytäntö tarvittaessa omalta palkanlaskennaltasi, varsinkin jos aloitat uudella työnantajalla tai saat sivutuloja. Jos tulon maksaja ei pysty vielä tammikuussa käyttämään vuoden 2027 verokorttia, se voi käyttää tammikuussa vuoden 2026 päättyessä voimassa ollutta verokorttia ja kertoo, kumman vuoden korttia käytetään.
 - **Eläkkeet ja etuudet:** Eläkkeen tai etuuden saaja saa verokortin sijaan ennakkoperinnän päätöksen, ja Verohallinto toimittaa veroprosentin useimmiten suoraan maksajalle, kuten Kelaan tai eläkelaitokselle. Jos sait ensimmäisen eläkepäätöksen marras–joulukuussa 2026 eikä vuoden 2027 ennakkoperinnän päätöksellä näy eläkettä, eläketulon verokortti on tilattava itse.
 - **Työttömyyskassojen jäsenmaksut 2027:** Vuodenvaihteessa saapuvissa vuoden 2027 verokorteissa **ei ole mukana työttömyyskassamaksua**. Työttömyyskassat ilmoittavat maksun Verohallinnolle, jolloin se tulee valmiiksi vuoden 2027 esitäytetylle veroilmoitukselle. Pelkästään työttömyyskassan maksun takia ei tarvitse tilata uutta verokorttia, mutta jos tilaat muutosverokortin muusta syystä, voit ilmoittaa maksun samalla kun päivität muut tulot ja vähennykset.
-- **Loppuvuoden 2026 muutosverokortti:** Vuoden 2026 verokortin voi tilata OmaVerossa viimeistään **18.12.2026** (arvioi vain joulukuun puolella maksettavat tulot).
+- **Loppuvuoden 2026 muutosverokortti:** Vuoden 2026 verokortin saattoi tilata OmaVerossa viimeistään **18.12.2026** (arvioi vain joulukuun puolella maksettavat tulot).
 
 Verohallinto laskee verokortin viimeksi päättyneen verotuksen tulo- ja vähennystietojen tai edellisen vuoden aikana tehtyjen verokorttimuutosten perusteella ilman satunnaisia tuloja. Omat laskentatiedot näkyvät OmaVerossa ennakkoperinnän päätökseltä.
 

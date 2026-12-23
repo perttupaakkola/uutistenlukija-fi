@@ -38,7 +38,7 @@ Kauden 2026–2027 avauspäivät ja syksyllä ilmoitetut alustavat avaustavoitte
 - **Iso-Syöte (Pudasjärvi)**: syksyllä ilmoitettu rinteiden avaustavoite oli 14.11.2026 ([Iso-Syöte](https://www.isosyote.fi/fi/avoimet-rinteet-ja-hissit)).
 - **Kiilopää (Inari)**: syksyllä ilmoitettu talvikauden avaus oli 14.11.2026 ([Kiilopää](https://www.kiilopaa.fi/kiilopaan-alkutalvi)).
 - **Pyhä (Pelkosenniemi) ja Luosto**: syksyn alustavat avaustavoitteet olivat 20.11.2026 ja marraskuun loppu ([Pyhä](https://www.pyha.fi/en/skiresort/summer), [Luosto](https://www.luosto.fi/en/discover-early-winter)).
-- **Ylläs (Kolari)**: syksyn avaustavoite oli 21.11.2026; rinteitä avataan lumitilanteen mukaan ([Ylläs Ski](https://ski.yllas.fi/rinteet-ja-hissit/aukioloajat)).
+- **Ylläs (Kolari)**: syksyn avaustavoite oli 21.11.2026. Rinteitä avataan lumitilanteen mukaan ([Ylläs Ski](https://ski.yllas.fi/rinteet-ja-hissit/aukioloajat)).
 - **Saariselkä (Inari)**: syksyn avaustavoite oli 21.11.2026; joulun ajan 21.12.–3.1. aukioloajaksi ilmoitettiin klo 10–18 ([Saariselkä Ski & Sport Resort](https://skisaariselka.com/fi)).
 - **Vuokatti (Sotkamo)**: syksyn alustava avaustavoite oli 4.12.2026 sää- ja lumiolosuhteiden mukaan ([Vuokatti](https://vuokatti.fi/vuokatinrinteet/rinteiden-aukioloajat)).
 - **Himos (Jämsä)**: rinteiden avaaminen ja aukiolo määräytyvät pakkas- ja lumitilanteen mukaan ([Himos](https://himos.fi/en/openings)).

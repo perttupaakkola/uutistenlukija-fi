@@ -4,7 +4,7 @@
 - Päivitetty: 2026-10-15
 - Ensisijainen lähde: [Ilmatieteen laitos: tähtitieteelliset vuodenajat ja kaamos](https://www.ilmatieteenlaitos.fi/tahtitieteelliset-vuodenajat)
 
-Kaamos alkaa vuonna 2026 ensimmäisenä Suomen pohjoisimmissa kylissä: Nuorgamissa aurinko ei laskelmamme mukaan nouse 25.11.2026–16.1.2027 ja Utsjoella 26.11.2026–16.1.2027. Ivalossa kaamos on noin 4.12.2026–8.1.2027, Kittilässä 14.–29.12. ja Sodankylässä vain talvipäivänseisauksen ympärillä 19.–23.12. Rovaniemellä aurinko nousee lyhyesti joka päivä, ja Helsingissä lyhin päivä 21.12.2026 on noin 5 tuntia 49 minuuttia.
+Kaamos alkaa vuonna 2026 ensimmäisenä Suomen pohjoisimmissa kylissä: Nuorgamissa aurinko ei laskelmamme mukaan nouse 25.11.2026–16.1.2027 ja Utsjoella 26.11.2026–16.1.2027. Ivalossa kaamos on noin 4.12.2026–8.1.2027, Kittilässä 14.–29.12. ja Sodankylässä vain talvipäivänseisauksen ympärillä 19.–23.12. Rovaniemellä aurinko nousee lyhyesti joka päivä, ja Helsingissä lyhin päivä 21.12.2026 oli noin 5 tuntia 49 minuuttia.
 
 ## Kaamos 2026–2027 paikkakunnittain
 

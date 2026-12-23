@@ -4,7 +4,7 @@
 - Päivitetty: 2026-11-17
 - Ensisijainen lähde: [Helsingin seurakunnat: Kauneimmat joululaulut 2026; muiden kaupunkien lähteet kunkin kohdan lopussa](https://www.helsinginseurakunnat.fi/artikkelit/kauneimmatjoululaulutkutsuukirkkoihin-katsotaaltatapahtumienajatjapaikat)
 
-Kauneimpia Joululauluja lauletaan vuonna 2026 marraskuun lopulta loppiaiseen ke 6.1.2027 asti. Vilkkain päivä on 3. adventti sunnuntaina 13.12.2026, jolloin esimerkiksi Tampereella on ainakin kymmenen tilaisuutta ja Hyvinkään kirkossa lauletaan tauotta klo 14–20. Helsingissä tilaisuuksia on yli 150. Sisäänpääsy on maksuton, ja kolehti menee Suomen Lähetysseuran lastentyöhön.
+Kauneimpia Joululauluja lauletaan vuonna 2026 marraskuun lopulta loppiaiseen ke 6.1.2027 asti. Vilkkain päivä oli 3. adventti sunnuntaina 13.12.2026, jolloin esimerkiksi Tampereella oli ainakin kymmenen tilaisuutta ja Hyvinkään kirkossa laulettiin tauotta klo 14–20. Helsingissä tilaisuuksia on yli 150. Sisäänpääsy on maksuton, ja kolehti menee Suomen Lähetysseuran lastentyöhön.
 
 ## Mitä Kauneimmat Joululaulut ovat?
 

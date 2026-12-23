@@ -177,6 +177,13 @@ class RenderedFixtures(unittest.TestCase):
         closed='<details><summary>Lisärivit</summary>'+body+'</details>'
         self.assertNotIn('inaccessible-table',self.rules(closed))
         self.assertIn('print-hidden-table',self.rules(closed,media='print'))
+        # Shop hours may be left off paper only while the paper says how to print one town.
+        towns='<section class="guide-shop-hours">%s<div class="guide-print-omit">'+body+'</div></section>'
+        omit='@media print{.guide-print-omit{display:none}}'
+        note='<p class="guide-print-note">Valitse sivulla paikkakunta ennen tulostamista.</p>'
+        self.assertNotIn('print-hidden-table',self.rules(towns%note,omit,media='print'))
+        self.assertIn('print-hidden-table',self.rules(towns%'',omit,media='print'))
+        self.assertIn('print-hidden-table',self.rules(towns%note+body,omit+'@media print{section+*{display:none}}',media='print'))
         self.assertIn('print-hidden-row',self.rules(body,'@media print{tr:last-child{display:none}}',media='print'))
         self.assertIn('print-hidden-cell',self.rules(body,'@media print{td:last-child{display:none}}',media='print'))
         self.assertIn('inaccessible-table',self.rules(body,'td:last-child{display:none}'))

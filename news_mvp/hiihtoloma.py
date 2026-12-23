@@ -229,8 +229,8 @@ def guide(path, origin):
         f'{_integer(w9["population"])} asukasta ({w9["share"]} %), mukaan lukien Tampere, Jyväskylä, '
         f'Lahti, Hämeenlinna, Vaasa ja Mikkeli. Viikolla 10 (8.–12.3.2027) lomailee {w10["count"]} '
         f'kuntaa ja {_integer(w10["population"])} asukasta ({w10["share"]} %), muun muassa Oulu, '
-        'Kuopio, Joensuu, Kajaani ja Rovaniemi. Kevätlukukausi alkaa useimmissa kunnissa torstaina '
-        '7.1.2027 ja lukuvuosi päättyy lauantaina 5.6.2027.'
+        'Kuopio, Joensuu, Kajaani ja Rovaniemi. Kevätlukukauden alku useimmissa kunnissa: torstai '
+        '7.1.2027. Lukuvuoden viimeinen koulupäivä: lauantai 5.6.2027.'
     )
 
     distribution_html = (

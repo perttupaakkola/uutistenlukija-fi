@@ -14,8 +14,8 @@ Loppuvuoden 2026 veronpalautukset maksettiin tiistaina 3.11.2026, jos verotukses
 - Verotus päättyi kesäkuussa: **ma 3.8.2026**
 - Verotus päättyi heinäkuussa: **to 3.9.2026**
 - Verotus päättyi elokuussa: **ma 5.10.2026**
-- Verotus päättyy syyskuussa: **ti 3.11.2026**
-- Verotus päättyy lokakuussa: **to 3.12.2026**
+- Verotus päättyi syyskuussa: **ti 3.11.2026**
+- Verotus päättyi lokakuussa: **to 3.12.2026**
 
 Maksupäivä riippuu siitä, milloin Verohallinto saa verotuksesi valmiiksi. Suurin osa palkansaajista sai palautuksensa jo elokuussa tai syyskuussa. Marras- ja joulukuun maksupäivät koskevat yleensä niitä, jotka korjasivat esitäytettyä veroilmoitusta tai joiden verotus muuten valmistui myöhemmin.
 
@@ -38,8 +38,8 @@ Kyllä. Verohallinto maksaa veronpalautukselle hyvityskorkoa 1.2.2026 alkaen mak
 
 ## Jäännösvero eli mätkyt loppuvuonna
 
-- Verotus päättyy syyskuussa: jäännösveron 1. erä **ma 2.11.2026**, 2. erä ma 4.1.2027
-- Verotus päättyy lokakuussa: 1. erä **ti 1.12.2026**, 2. erä ma 1.2.2027
+- Verotus päättyi syyskuussa: jäännösveron 1. erä **ma 2.11.2026**, 2. erä ma 4.1.2027
+- Verotus päättyi lokakuussa: 1. erä **ti 1.12.2026**, 2. erä ma 1.2.2027
 - Verotus päättyi elokuussa: 2. erä ti 1.12.2026
 
 Eräpäivät näkyvät myös verotuspäätöksessä ja OmaVerossa.

@@ -4,7 +4,7 @@
 - Päivitetty: 2026-12-11
 - Ensisijainen lähde: [MyHelsinki (Helsingin kaupunki): Tuomaan Markkinat 2026; muiden kaupunkien lähteet kunkin tapahtuman kohdalla](https://www.myhelsinki.fi/fi/events/tuomaan-markkinat-2026)
 
-Helsingin suurin joulutori, Tuomaan Markkinat, on Senaatintorilla perjantaista 27.11. tiistaihin 22.12.2026 (ma–to ja su klo 11–19, pe–la klo 11–20). Tampereen Joulutori Keskustorilla on auki 21.11.–22.12.2026, Turun Vanhan Suurtorin joulu neljänä adventtiviikonloppuna 28.11.–20.12. ja Kuopion Joulutori kauppatorilla 11.–23.12.2026. Helsingin ja Tampereen joulunavaukset ovat lauantaina 21.11.2026.
+Helsingin suurin joulutori, Tuomaan Markkinat, oli Senaatintorilla perjantaista 27.11. tiistaihin 22.12.2026 (ma–to ja su klo 11–19, pe–la klo 11–20). Tampereen Joulutorin päivät Keskustorilla olivat 21.11.–22.12.2026, Turun Vanhan Suurtorin joulu neljänä adventtiviikonloppuna 28.11.–20.12. ja Kuopion Joulutori kauppatorilla 11.–23.12.2026. Helsingin ja Tampereen joulunavaukset olivat lauantaina 21.11.2026.
 
 ## Joulumarkkinat 2026 kaupungeittain
 

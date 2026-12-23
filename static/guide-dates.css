@@ -1,0 +1,18 @@
+/* Table labels remain whole words; long town names can scroll with the table. */
+.single-article.guide-page .content .guide-lookup :is(th,td){overflow-wrap:normal;word-break:normal;hyphens:manual}
+.single-article.guide-page .content th a{overflow-wrap:normal;word-break:normal;hyphens:none}
+#oma-kunta-search::placeholder{color:var(--portal-muted,#596273);opacity:1}
+:root[data-theme="dark"] #oma-kunta-search::placeholder{color:#b4bdcc}
+/* These classes exist only while printing. Chromium ignores a class added in beforeprint when its rule sits inside @media print. */
+.guide-page .guide-shop-hours>section.guide-print-omit{display:none!important}
+.guide-page.guide-print-selected .content>:not(#aukioloajat){display:none!important}
+.guide-page.guide-print-selected #aukioloajat>:not(h2):not(.guide-shop-hours){display:none!important}
+.guide-page.guide-print-selected>header .guide-contents,.guide-page.guide-print-selected>header>p:not(.lead){display:none!important}
+@media print{
+ .guide-page details::details-content{content-visibility:visible!important;display:block!important}
+ .single-article.guide-page .content :is(th,td){overflow-wrap:normal!important;word-break:normal!important;hyphens:manual!important}
+ .single-article.guide-page .content th{hyphens:none!important}
+ .guide-page .guide-town-jump,.guide-page .guide-share{display:none!important}
+ .guide-page .guide-shop-hours>section{break-before:auto}
+ .guide-page .guide-shop-hours h3{break-after:avoid}
+}

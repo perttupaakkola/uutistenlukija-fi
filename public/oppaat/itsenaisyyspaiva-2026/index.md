@@ -15,7 +15,7 @@ Itsenäisyyspäivää vietettiin sunnuntaina 6. joulukuuta 2026, ja Suomi täytt
 - **Ikä**: Suomi julistautui itsenäiseksi 6.12.1917, joten vuonna 2026 vietetään 109. itsenäisyyspäivää
 - **Liputus**: virallinen liputuspäivä, lippu salkoon klo 8 ja alas klo 20
 - **Valtakunnallinen paraati**: Pori
-- **Seuraava arkipäivä**: maanantai 7.12.2026 on tavallinen työpäivä
+- **Itsenäisyyspäivän jälkeinen arkipäivä**: maanantai 7.12.2026 oli tavallinen työpäivä
 
 ## Onko itsenäisyyspäivä vapaapäivä 2026?
 

@@ -19,18 +19,33 @@ class Shell(HTMLParser):
     any changed shell gets an additional page, including a one-off guide edit.
     """
     def __init__(self, html):
-        super().__init__();self.shapes=set();self.parents=[];self.inline=False;self.code=[];self.feed(html)
+        super().__init__();self.shapes=set();self.parents=[];self.inline=False;self.code=[]
+        self.shared=None;self.chunks=[];self.modules={};self.feed(html)
     def handle_starttag(self, tag, attrs):
         a=dict(attrs)
+        module=a.get('data-reader-module','')
+        if tag in ('style','script') and re.fullmatch(r'[a-z][a-z0-9-]{0,63}',module):
+            self.shared=(tag,module);self.chunks=[]
+            return
         stable=tuple(sorted((k,v) for k,v in attrs if k in ('class','style','role','type','hidden','tabindex','aria-controls','sizes')))
         presence=tuple(k for k in ('srcset',) if k in a)
         self.shapes.add((tuple(self.parents[-3:]),tag,stable,presence))
         if tag in ('style','script'):self.inline=True
         if tag not in ('img','input','meta','link','br','hr','source','wbr'):self.parents.append(tag)
     def handle_endtag(self,tag):
+        if self.shared and tag==self.shared[0]:
+            key='inline:'+':'.join(self.shared)
+            value=hashlib.sha256(''.join(self.chunks).encode()).hexdigest()
+            if key in self.modules and self.modules[key]!=value:
+                raise ValueError('Conflicting shared inline module')
+            self.modules[key]=value;self.shared=None;self.chunks=[]
+            return
         if tag in self.parents:self.parents=self.parents[:len(self.parents)-1-self.parents[::-1].index(tag)]
         if tag in ('script','style'):self.inline=False
     def handle_data(self,text):
+        if self.shared:
+            self.chunks.append(text)
+            return
         if self.inline and not text.lstrip().startswith(('{','[')):self.code.append(text)
     def fingerprint(self):
         return hashlib.sha256(repr((sorted(self.shapes),self.code)).encode()).hexdigest()
@@ -46,7 +61,11 @@ def implementation(html, read):
             if tag=='script' and a.get('src'):self.files.append(a['src'])
             if tag=='link' and 'stylesheet' in a.get('rel','').split():self.files.append(a.get('href',''))
     doc=Dependencies();doc.feed(html)
-    files={};pending=doc.files[:]
+    shell=Shell(html)
+    # Explicit shared inline code is an executable dependency, just like a
+    # stylesheet URL. Hash actual bytes: a one-page mutation still gets its own
+    # measurement. Unmarked inline code keeps conservative per-page coverage.
+    files=dict(shell.modules);pending=doc.files[:]
     while pending:
         name=pending.pop();uri=urlsplit(name)
         if uri.scheme or uri.netloc:
@@ -58,7 +77,7 @@ def implementation(html, read):
         if path.endswith('.css'):
             for imported in re.findall(r'@import\s+(?:url\()?["]?([^\s";)]+)',raw.decode()):
                 pending.append(urljoin('/'+path,imported.strip("'")))
-    return (Shell(html).fingerprint(),files)
+    return (shell.fingerprint(),files)
 
 
 def module_states(implementation_pair):

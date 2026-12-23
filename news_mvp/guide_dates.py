@@ -1,5 +1,6 @@
 """Dated guide facts and build-time Helsinki projections, never freshness stamps."""
-from datetime import date, datetime
+from dataclasses import dataclass
+from datetime import date, datetime, time, timedelta
 import json
 from pathlib import Path
 import re
@@ -33,6 +34,226 @@ EVENT_ENDS = {
 }
 
 
+
+@dataclass(frozen=True)
+class DatedFact:
+    """An exact piece of copy, its exclusive Helsinki expiry, and its successor.
+
+    Use a dated fact for relative promises. Calendar tables explicitly naming an
+    edition remain historical reference data. Do not roll unpublished dates into
+    another year. The same projection feeds prose, metadata, FAQ and exports.
+    """
+    value: str
+    expires: datetime
+    afterwards: str = ''
+
+    def __post_init__(self):
+        if self.expires.tzinfo is None or self.expires.utcoffset() is None:
+            raise ValueError('Dated facts require an aware Helsinki expiry')
+        if not self.value:
+            raise ValueError('Dated facts require nonempty copy')
+
+    def at(self, now):
+        if now.tzinfo is None or now.utcoffset() is None:
+            raise ValueError('Aware current time required')
+        return self.value if now < self.expires else self.afterwards
+
+
+def until(value, expiry, afterwards=''):
+    return DatedFact(value, datetime.fromisoformat(expiry).replace(tzinfo=FI), afterwards)
+
+
+def project(value, facts, now):
+    """Project copy once, before consumers derive their own representation."""
+    if isinstance(value, str):
+        for fact in facts:
+            value = value.replace(fact.value, fact.at(now))
+        return value
+    if isinstance(value, dict):
+        return {key: project(item, facts, now) for key, item in value.items()}
+    if isinstance(value, (tuple, list)):
+        return type(value)(project(item, facts, now) for item in value)
+    return value
+
+
+FACTS = {
+    'black-friday-2026': (
+        until('Cyber Monday on maanantaina 30.11.2026.', '2026-12-01T00:00',
+              'Cyber Monday oli maanantaina 30.11.2026.'),
+        until('Black Friday on perjantaina 27.11.2026 ja Cyber Monday', '2026-12-01T00:00',
+              'Black Friday oli perjantaina 27.11.2026 ja Cyber Monday'),
+    ),
+    'joulumarkkinat-2026': (
+        until('on Senaatintorilla perjantaista 27.11. tiistaihin 22.12.2026', '2026-12-22T19:00',
+              'oli Senaatintorilla perjantaista 27.11. tiistaihin 22.12.2026'),
+        until('Tampereen Joulutori Keskustorilla on auki', '2026-12-23T00:00',
+              'Tampereen Joulutorin päivät Keskustorilla olivat'),
+        until('Helsingin ja Tampereen joulunavaukset ovat', '2026-11-22T00:00',
+              'Helsingin ja Tampereen joulunavaukset olivat'),
+    ),
+    'paasiainen-2027': (
+        until('Pääsiäinen 2027 on', '2027-03-30T00:00', 'Pääsiäinen 2027 oli'),
+        until('pääsiäisestä tulee neljän päivän vapaa', '2027-03-30T00:00',
+              'pääsiäisestä tuli neljän päivän vapaa'),
+    ),
+    'kaamos-2026': (
+        until('Kaamos alkaa vuonna 2026', '2027-01-17T00:00', 'Kaamos alkoi vuonna 2026'),
+        until('aurinko ei laskelmamme mukaan nouse', '2027-01-17T00:00', 'aurinko ei laskelmamme mukaan noussut'),
+        until('kaamos on noin', '2027-01-09T00:00', 'kaamos oli noin'),
+        until('Helsingissä lyhin päivä 21.12.2026 on noin', '2026-12-22T00:00',
+              'Helsingissä lyhin päivä 21.12.2026 oli noin'),
+    ),
+    'elakkeet-2027': (
+        until('työeläkkeet nousevat 1.1.2027', '2027-01-01T00:00', 'työeläkkeet nousivat 1.1.2027'),
+        until('työeläkkeet nousevat 2,58 %', '2027-01-01T00:00', 'työeläkkeet nousivat 2,58 %'),
+        until('prosentin korotus tehdään 1.1.2027', '2027-01-01T00:00',
+              'prosentin korotus tehtiin 1.1.2027'),
+    ),
+    'itsenaisyyspaiva-2026': (
+        until('Seuraava arkipäivä</strong>: maanantai 7.12.2026 on tavallinen työpäivä',
+              '2026-12-07T00:00',
+              'Itsenäisyyspäivän jälkeinen arkipäivä</strong>: maanantai 7.12.2026 oli tavallinen työpäivä'),
+        until('Seuraavina vuosina tilanne on parempi:', '2027-01-01T00:00', ''),
+    ),
+    'laskettelukausi-2026-2027': (
+        # No official closing day is known. Expire this opening-season claim
+        # after its stated December/January window, never invent a season end.
+        until('Laskettelukausi 2026–2027 on käynnissä:', '2027-02-01T00:00',
+              'Laskettelukausi 2026–2027:'),
+        until('ovat jo talvikaudessa, ja Etelä- sekä Keski-Suomen keskukset avaavat rinteitä pakkastilanteen mukaan joulun ja tammikuun aikana.',
+              '2027-02-01T00:00',
+              'avasivat kauden syksyllä 2026. Avoimet rinteet ja hissit tarkistat keskusten omilta sivuilta.'),
+    ),
+    'kauneimmat-joululaulut-2026': (
+        until('Vilkkain päivä on 3. adventti', '2026-12-14T00:00', 'Vilkkain päivä oli 3. adventti'),
+        until('Kauneimpia Joululauluja lauletaan vuonna 2026', '2027-01-07T00:00',
+              'Kauneimpia Joululauluja laulettiin vuonna 2026'),
+        until('Helsingissä tilaisuuksia on yli 150.', '2027-01-07T00:00',
+              'Helsingissä tilaisuuksia oli yli 150.'),
+        until('jolloin esimerkiksi Tampereella on ainakin kymmenen tilaisuutta ja Hyvinkään kirkossa lauletaan tauotta', '2026-12-14T00:00',
+              'jolloin esimerkiksi Tampereella oli ainakin kymmenen tilaisuutta ja Hyvinkään kirkossa laulettiin tauotta'),
+    ),
+    'joulupaketit-2026': (
+        until('Tarkista kuljetusyhtiöltä, onko jouluksi ehtivää toimitusta enää saatavilla.',
+              '2026-12-25T00:00'),
+    ),
+    'eduskuntavaalit-2027': (
+        until('vaalipäivä on sunnuntai 18.4.2027', '2027-04-18T20:00',
+              'vaalipäivä oli sunnuntai 18.4.2027'),
+        until('Vaalipäivänä äänestyspaikat ovat auki kello 9–20.', '2027-04-18T20:00',
+              'Vaalipäivän äänestys päättyi 18.4.2027 kello 20.'),
+        until('Ennakkoon voi äänestää kotimaassa keskiviikosta 7.4. tiistaihin 13.4.2027 ja ulkomailla 7.–10.4.2027.',
+              '2027-04-11T00:00',
+              'Ennakkoäänestys kotimaassa: 7.–13.4.2027. Ulkomaan ennakkoäänestys päättyi 10.4.2027.'),
+        until('Ennakkoäänestys kotimaassa: 7.–13.4.2027.', '2027-04-14T00:00',
+              'Kotimaan ennakkoäänestys päättyi 13.4.2027.'),
+    ),
+    'veronpalautus-2026': (
+        until('Verotus päättyy syyskuussa:', '2026-10-01T00:00', 'Verotus päättyi syyskuussa:'),
+        until('Verotus päättyy lokakuussa:', '2026-11-01T00:00', 'Verotus päättyi lokakuussa:'),
+    ),
+    'pyhapaivat-2027': (
+        until('viikko 52 päättyy sunnuntaina 2.1.2028', '2028-01-03T00:00',
+              'viikko 52 päättyi sunnuntaina 2.1.2028'),
+        until('viikko 1 alkaa ma 4.1.2027', '2027-01-05T00:00',
+              'viikko 1 alkoi ma 4.1.2027'),
+        until('ensimmäinen viikko alkaa maanantaina 4.1.2027', '2027-01-05T00:00',
+              'ensimmäinen viikko alkoi maanantaina 4.1.2027'),
+    ),
+    'joulu-2026': (
+        until('Joulu 2026 osuu', '2026-12-27T00:00', 'Joulu 2026 osui'),
+        until('Peruskoulujen joululoma alkaa useimmissa kaupungeissa maanantaina 21.12. tai keskiviikkona 23.12.2026 ja päättyy loppiaisena 6.1.2027.',
+              '2027-01-07T00:00',
+              'Peruskoulujen joululoma alkoi useimmissa kaupungeissa 21.12. tai 23.12.2026 ja päättyi loppiaisena 6.1.2027.'),
+        until('Mikkelissä se päättyy jo 3.1.2027', '2027-01-04T00:00', 'Mikkelissä se päättyi jo 3.1.2027'),
+        until('lauantaihin: jouluaatto on torstaina 24.12.', '2026-12-27T00:00',
+              'lauantaihin: jouluaatto oli torstaina 24.12.'),
+        until('Välipäivät ovat ma 28.–to 31.12., uudenvuodenpäivä on perjantaina', '2027-01-07T00:00',
+              'Välipäivät olivat ma 28.–to 31.12., uudenvuodenpäivä oli perjantaina'),
+        until(' Jos työskentelet maanantaista perjantaihin ja jouluaatto sekä pyhät ovat vapaita, neljä vapaata välipäivää riittää yhtenäiseen lomaan jouluaatosta sunnuntaihin 3.1.2027.', '2027-01-04T00:00',
+              ''),
+    ),
+    'verokortti-2027': (
+        until('tulee voimaan 1.1.2027', '2027-01-01T00:00', 'tuli voimaan 1.1.2027'),
+        until('Verokortti saapuu OmaVeroon', '2026-12-16T00:00', 'Verokortti toimitettiin OmaVeroon'),
+        until('Vuoden 2027 verokortti tulee sähköisesti OmaVeroon', '2026-12-09T00:00',
+              'Vuoden 2027 verokortti tuli sähköisesti OmaVeroon'),
+        until('verokortti tulee postitse <strong>joulukuun 2026', '2027-01-01T00:00',
+              'verokortti tuli postitse <strong>joulukuun 2026'),
+        until('tulee voimaan <strong>1.1.2027</strong>', '2027-01-01T00:00',
+              'tuli voimaan <strong>1.1.2027</strong>'),
+        until('Vuoden 2026 verokortin voi tilata OmaVerossa', '2026-12-19T00:00',
+              'Vuoden 2026 verokortin saattoi tilata OmaVerossa'),
+    ),
+    'pyhainpaiva-halloween-2026': (
+        until('Halloween on lauantaina 31.10.2026', '2026-11-01T00:00',
+              'Halloween oli lauantaina 31.10.2026'),
+    ),
+    'adventti-2026': (
+        until('Ensimmäinen adventtisunnuntai on 29.11.2026', '2026-12-21T00:00',
+              'Ensimmäinen adventtisunnuntai oli 29.11.2026'),
+        until('Jouluaatto on torstaina 24.12.2026.', '2026-12-25T00:00',
+              'Jouluaatto oli torstaina 24.12.2026.'),
+    ),
+    'isanpaiva-tervehdykset-2026': (
+        until('Isänpäivä on su 8.11.2026', '2026-11-09T00:00',
+              'Isänpäivä oli su 8.11.2026'),
+    ),
+    'kelan-maksupaivat-2026-2027': (
+        until('takuueläke maksetaan tiistaina 22.12.', '2026-12-24T00:00',
+              'takuueläke maksettiin tiistaina 22.12.'),
+        until('siirtää kuukauden alun maksut maanantaille 4.1.2027, jolloin maksetaan', '2027-01-05T00:00',
+              'siirsi kuukauden alun maksut maanantaille 4.1.2027, jolloin maksettiin'),
+        until('Tammikuun maksu tulee maanantaina 4.1.2027, koska 1.1. on uudenvuodenpäivä', '2027-01-05T00:00',
+              'Tammikuun maksu tuli maanantaina 4.1.2027, koska 1.1. oli uudenvuodenpäivä'),
+        until('Kelan kansaneläke tulee loppiaisen (ke 6.1.) jälkeen torstaina 7.1., elatustuki etukäteen perjantaina 8.1. (10.1. on sunnuntai), takuueläke perjantaina 22.1. ja lapsilisä tiistaina 26.1.2027.', '2027-01-27T00:00',
+              'Kelan kansaneläke tuli loppiaisen (ke 6.1.) jälkeen torstaina 7.1., elatustuki etukäteen perjantaina 8.1. (10.1. oli sunnuntai), takuueläke perjantaina 22.1. ja lapsilisä tiistaina 26.1.2027. Kaikki vuoden 2027 maksupäivät ovat tämän sivun taulukossa.'),
+    ),
+}
+
+
+def declared_facts(guide):
+    slug = guide['path'].strip('/').split('/')[-1]
+    facts = FACTS.get(slug, ()) + tuple(guide.get('dated_facts', ()))
+    # Relative year references in an edition refer to its named year, including
+    # attributed event copy. Greetings quoted for reuse are not date promises.
+    if '2026' in slug:
+        facts += tuple(until(value, '2027-01-01T00:00', 'vuonna 2026')
+                       for value in ('tänä vuonna', 'tänäkään vuonna'))
+    if slug == 'uudenvuoden-ilotulitukset-2026':
+        end = max(event['expires_at'] for event in guide['events'])
+        for field in ('answer', 'description'):
+            value = guide[field]
+            # Keep reviewed programmes/dates below, without advertising a show
+            # that already ended. No unannounced following year is generated.
+            if not value.startswith('Uudenvuoden 2026–2027 tapahtumat ovat päättyneet.'):
+                facts += (DatedFact(value, end,
+                    'Uudenvuoden 2026–2027 tapahtumat ovat päättyneet.'),)
+    if slug == 'taysikuu-2026-2027':
+        # Declare the existing USNO projection; its selection algorithm stays put.
+        facts += tuple(DatedFact(
+            f'Seuraava täysikuu on {label(dt)} klo {dt:%H.%M} Suomen aikaa.', dt)
+            for dt, phase in phase_rows() if phase == 'Full Moon')
+    return facts
+
+
+def expiries(guides):
+    """Every declared boundary, including the existing data-driven projections."""
+    result = {fact.expires for guide in guides for fact in declared_facts(guide)}
+    result.update(datetime.combine(date.fromisoformat(end) + timedelta(days=1), time(), FI)
+                  for end, _ in EVENT_ENDS.values())
+    result.update(dt for dt, phase in phase_rows() if phase == 'Full Moon')
+    result.update(datetime.fromisoformat(value).replace(tzinfo=FI) for value in (
+        '2026-10-26T00:00', '2026-11-02T00:00', '2026-11-09T00:00',
+        '2026-12-13T19:00', '2026-12-19T00:00', '2026-12-23T00:00',
+        '2026-12-24T16:30', '2026-12-26T23:00'))
+    for guide in guides:
+        for event in guide.get('events', ()):
+            if event.get('expires_at'):
+                result.add(event['expires_at'])
+    return sorted(result)
+
+
 def label(day):
     return f'{day.day}.{day.month}.{day.year}'
 
@@ -60,7 +281,7 @@ def apply_dates(guide, now):
         'pikkujoulut-2026': (('sopivia perjantaita ovat', 'sopivia perjantaita olivat'),
                              ('6.12. on', '6.12. oli'), ('on osalle', 'oli osalle')),
         'adventti-2026': (('on vuonna 2026', 'oli vuonna 2026'), ('Toinen adventti on', 'Toinen adventti oli')),
-        'black-friday-2026': (('on vuonna 2026', 'oli vuonna 2026'), ('Cyber Monday on', 'Cyber Monday oli')),
+        'black-friday-2026': (('on vuonna 2026', 'oli vuonna 2026'),),
         'itsenaisyyspaiva-2026': (('vietetään', 'vietettiin'), ('täyttää', 'täytti'),
             ('on tänä vuonna', 'oli vuonna 2026'), ('osuu sunnuntaille', 'osui sunnuntaille'), ('ei tuo', 'ei tuonut')),
         'halloween-tapahtumat-2026': (('Halloween on', 'Halloween oli'), ('tapahtumat ovat', 'tapahtumat olivat'),
@@ -78,7 +299,7 @@ def apply_dates(guide, now):
     if slug == 'taysikuu-2026-2027':
         rows = phase_rows()
         full = [dt for dt, phase in rows if phase == 'Full Moon']
-        upcoming = next((dt for dt in full if dt >= local), None)
+        upcoming = next((dt for dt in full if dt > local), None)
         if upcoming:
             sentence = f'Seuraava täysikuu on {label(upcoming)} klo {upcoming:%H.%M} Suomen aikaa.'
         else:
@@ -115,3 +336,7 @@ def apply_dates(guide, now):
                            'Tarkista nykyiset rokotusajat ja rokotusoikeus omalta hyvinvointialueeltasi.')
     if slug == 'veronpalautus-2026' and guide.get('past_notice'):
         guide['answer'] = guide['answer'].replace('maksetaan', 'maksettiin').replace('päättyy', 'päättyi')
+
+    facts = declared_facts(guide)
+    projected = project({key: value for key, value in guide.items() if key != 'dated_facts'}, facts, now)
+    guide.update(projected)
