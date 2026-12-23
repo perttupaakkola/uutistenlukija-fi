@@ -29,6 +29,18 @@ def clean_release_environment(argv, environ):
     return {key: value for key, value in environ.items() if key != "PYTHONPATH"}
 
 
+def refuse_edit_folder_release(state_dir, root=ROOT):
+    """After the release-lane switch only the released copy may publish.
+
+    The old documented command, run from the edit folder, would put untested code on the live
+    site and hold every article behind it. The marker sits beside the real state folder, so
+    tests and rehearsals with their own state are unaffected.
+    """
+    marker = Path(state_dir).resolve().parent / "uutistenlukija-releases" / "lane-on"
+    if marker.exists() and not (Path(root) / ".release.json").is_file():
+        raise ValueError("Releases go through ship_change.sh; the edit folder no longer publishes")
+
+
 def require_image_library():
     """A manual refresh may wait; never ship a silently degraded site."""
     try:
@@ -84,6 +96,8 @@ def main():
             result = {"status": "stopped"}
         else:
             config = load_config(args.config)
+            if args.command in RELEASE_COMMANDS:
+                refuse_edit_folder_release(config["state_dir"])
             if args.command == "discover":
                 from .discovery import discover
                 result = {"recipes": discover(config), "publication_authorized": False}
