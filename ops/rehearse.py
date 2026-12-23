@@ -243,19 +243,6 @@ def workspace(parent=None):
         yield Path(temporary)
 
 
-def settled_snapshot(source, target, timeout=1200):
-    """A publisher round crossing the copy is normal. Start the copy over until it stands still."""
-    deadline = time.monotonic() + timeout
-    while True:
-        try:
-            return snapshot(source, target)
-        except RehearsalFailure as error:
-            if 'changed during capture' not in str(error) or time.monotonic() >= deadline:
-                raise
-        shutil.rmtree(target)
-        time.sleep(20)
-
-
 def rehearse(repo, commit, config, *, state=None, policy=None, receipt=None,
              chromium=None, historical_chart=False, content_only=False, scratch_parent=None,
              delta=False, changed_pages=None, wait_timeout=1200):
@@ -278,7 +265,7 @@ def rehearse(repo, commit, config, *, state=None, policy=None, receipt=None,
             candidate, snap = scratch / 'candidate', scratch / 'snapshot'
             archive(repo, commit, candidate)
             phase_started = time.monotonic()
-            fence, size = settled_snapshot(state, snap, wait_timeout)
+            fence, size = snapshot(state, snap)
             result['snapshot_seconds'] = round(time.monotonic()-phase_started,3)
             result.update(state_fingerprint=fence, snapshot_bytes=size)
             if effective_policy.resolve() != (state / 'steady-state-policy.json').resolve():
