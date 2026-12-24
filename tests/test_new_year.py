@@ -438,6 +438,45 @@ class EarlyDisplays(unittest.TestCase):
         self.assertEqual(rendered.count(f'id="{firework_bans.ANCHOR}"'), 1)
         self.assertLess(rendered.index(f'id="{firework_bans.ANCHOR}"'), rendered.index(f'id="{new_year_events.ANCHOR}"'))
 
+    def test_english_and_swedish_lists_hold_every_display_and_follow_the_approved_clocks(self):
+        import copy
+        from datetime import datetime
+        from news_mvp import new_year, new_year_events, new_year_languages as languages, utility_guides
+        path = '/oppaat/uudenvuoden-ilotulitukset-2026/'
+        def built(value):
+            return new_year.guide(path, 'https://uutistenlukija.fi', utility_guides._anchor, datetime.fromisoformat(value))
+        self.assertFalse(set(languages.TITLES.values()) & set(dict(built('2026-12-24T23:59:00+02:00')['sections'])))
+        guide = built('2026-12-25T09:00:00+02:00')
+        live = {event['id'].removeprefix('uv26-'): event for event in guide['events']}
+        named = [ident for row in languages.MAIN for ident in row[0]]
+        self.assertEqual(len(named), len(set(named)))
+        self.assertFalse(set(named) - set(live), 'a translated row names an event that is no longer listed')
+        for code in ('en', 'sv'):
+            body = languages.section(guide['events'], code)
+            self.assertEqual(body.count('<tr>'), len(languages.MAIN) + 1)
+            self.assertNotIn('$', body)
+            for ident, event in live.items():
+                if event['status'] in ('announced', 'decision', 'permit', 'programme-pending'):
+                    self.assertIn(f'href="#{event["anchor"]}"', body, ident)
+        # A corrected clock changes the sentence; a cancelled display leaves the list at once.
+        events = copy.deepcopy(list(guide['events']))
+        tampere = next(event for event in events if event['id'] == 'uv26-tampere-ratina')
+        tampere['sessions'][0]['start'] = '2026-12-31T21:30+02:00'
+        self.assertIn('Fireworks at 21:30 over the Ratina', languages.section(events, 'en'))
+        tampere['status'] = 'cancelled'
+        self.assertNotIn('Ratina', languages.section(events, 'en'))
+        self.assertNotIn('Tammerfors</a>', languages.section(events, 'sv'))
+        # A replacement under a new ID still appears without any translation work.
+        tampere.update(id='uv26-tampere-uusi', status='announced')
+        self.assertIn('Tampere</a>: 21:30 (Ratinan suvanto)', languages.section(events, 'en'))
+        full = next(g for g in utility_guides.guides(datetime.fromisoformat('2026-12-25T09:00:00+02:00')) if g['path'] == path)
+        rendered = utility_guides.render_guide(full, lambda _title, body, *_args, **_kw: body, False)
+        for code, anchor in languages.ANCHORS.items():
+            self.assertEqual(rendered.count(f'<section id="{anchor}" lang="{code}">'), 1)
+            self.assertLess(rendered.index(f'href="#{anchor}"'), rendered.index(f'id="{anchor}"'))
+            self.assertLess(rendered.index(f'id="{new_year_events.ANCHOR}"'), rendered.index(f'id="{anchor}"'))
+            self.assertLess(rendered.index(f'id="{anchor}"'), rendered.index('<section id="helsinki">'))
+
     def test_early_list_uses_confirmed_eve_times_only_from_its_release(self):
         from datetime import datetime
         from news_mvp import new_year, utility_guides

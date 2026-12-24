@@ -125,10 +125,14 @@ class HolidayWeekGuides(unittest.TestCase):
         zone = utility_guides.ZoneInfo('Europe/Helsinki')
         for moment, first in ((utility_guides.datetime(2026, 12, 24, 9, tzinfo=zone), utility_guides.PEACE_TITLE),
                               (utility_guides.datetime(2026, 12, 24, 17, tzinfo=zone), utility_guides.boxing_day.TITLE),
-                              (utility_guides.datetime(2026, 12, 27, 9, tzinfo=zone), utility_guides.STORE_HOURS_TITLE)):
+                              (utility_guides.datetime(2026, 12, 27, 9, tzinfo=zone), utility_guides.new_year_hours.TITLE)):
             dated = {g['path']: g for g in utility_guides.guides(moment)}[JOULU_PATH]
             self.assertEqual(dated['sections'][0][0], first)
-            self.assertEqual(len(dated['sections']), len(guide['sections']))
+            # The New Year tables replace the expired Christmas ones; nothing else may disappear.
+            names = {title for title, _ in dated['sections']}
+            replaced = {utility_guides.STORE_HOURS_TITLE} if first == utility_guides.new_year_hours.TITLE else set()
+            self.assertEqual({title for title, _ in guide['sections']} - names - {
+                utility_guides.christmas_english.TITLE, utility_guides.new_year_hours.TITLE}, replaced)
         boxing = utility_guides.boxing_day
         self.assertLess(rendered.index('href="#tapaninpaiva"'), rendered.index('id="tapaninpaiva"'))
         listed = dict(guide['sections'])[boxing.TITLE]

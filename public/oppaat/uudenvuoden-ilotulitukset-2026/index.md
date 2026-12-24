@@ -1,7 +1,7 @@
 # Uudenvuoden ilotulitukset 2026 kaupungeittain: ajat ja paikat to 31.12.
 
 - Kanoninen sivu: https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/
-- Päivitetty: 2026-12-24
+- Päivitetty: 2026-12-25
 - Ensisijainen lähde: [Kaupunkien ja järjestäjien ilmoitukset; lähde jokaisen kohdan lopussa](https://tapahtumat.hel.fi/fi/tapahtumat/helsinki:agqnqjjfku)
 
 Tampereen ilotulitus on Ratinan suvannossa klo 22 ja Turun kaupungin ilotulitus Samppalinnanmäellä keskiyöllä. Helsingin Kansalaistorilla nähdään pyro- ja lasershow keskiyöllä. Lahden ja Jyväskylän kaupungit eivät järjestä ilotulitusta. Omia ilotulitteita saa ampua klo 18–02, mutta monen kaupungin keskusta on kieltoaluetta. Taulukossa ovat muiden paikkakuntien ajat ja paikat. Tarkista mahdolliset muutokset järjestäjän sivulta.
@@ -584,7 +584,7 @@ Espoon kaupunginhallitus päätti 21.12.2026 valmistella aloitteen, jossa pelast
 
 ## Uudenvuoden tanssit, konsertit ja lasten juhlat paikkakunnittain 2026–2027
 
-Tähän on koottu 132 yleisölle avointa uudenvuoden tapahtumaa 77 paikkakunnalta: lasten juhlia, tansseja, konsertteja ja hartauksia. Tapahtumat ovat torstaina 31.12.2026, ellei kohdassa ole muuta päivää. Tiedot on tarkistettu järjestäjien, kuntien, tapahtumapaikkojen ja esiintyjien sivuilta 23.–24.12.2026. Lista ei ole täydellinen, ja liput voivat loppua, joten tarkista tilanne järjestäjältä ennen lähtöä. Ilotulitusten ajat ovat yllä olevassa taulukossa.
+Tähän on koottu 147 yleisölle avointa uudenvuoden tapahtumaa 81 paikkakunnalta: lasten juhlia, tansseja, konsertteja ja hartauksia. Tapahtumat ovat torstaina 31.12.2026, ellei kohdassa ole muuta päivää. Tiedot on tarkistettu järjestäjien, kuntien, tapahtumapaikkojen ja esiintyjien sivuilta 23.–24.12.2026. Lista ei ole täydellinen, ja liput voivat loppua, joten tarkista tilanne järjestäjältä ennen lähtöä. Ilotulitusten ajat ovat yllä olevassa taulukossa.
 
 ### Lasten uusivuosi ja koko perheen tapahtumat 31.12.2026
 
@@ -612,6 +612,7 @@ Tähän on koottu 132 yleisölle avointa uudenvuoden tapahtumaa 77 paikkakunnalt
 - **Oulu**, OuluZone: klo 12 alkaen rakettivapaa uusivuosi lemmikeille ja omistajille (Kuusamontie 3250): grilli klo 15–23 ja bingo klo 22. Majoittuminen ja pysäköinti 15 €/vrk. ([Oulun tapahtumakalenteri](https://tapahtumat.munoulu.fi/fi-FI/page/6b12653e7867264c6ca5315d))
 - **Oulu**, Rotuaari: klo 19–20 Lasten uusivuosi: sirkusta, vatsastapuhuja, klovneja ja lopuksi tuli- ja pyroshow klo 19.50. Musiikkia klo 18.30 alkaen. ([Oulun kaupunki](https://www.ouka.fi/uusivuosi))
 - **Paimio**, OP-Areena: klo 11–15 jäädisco, jäällä klo 12–14 (Vistantie 55b). Liput 2 € tai perhe 5 €; lapsilla pitää olla kypärä. ([Paimion kaupunki](https://www.paimio.fi/event/jaadisco-uudenvuodenaattona/))
+- **Parainen**, Nauvo, Strandstigen: klo 17–18 lasten uusivuosi Barnens Nyår: valotikkuja, kasvomaalausta ja kuplivaa juotavaa. Maksuton, lapset aikuisen seurassa. Järjestäjä ei ammu raketteja. ([Folkhälsan i Nagu](https://tapahtumat.visitparainen.fi/sv-FI/page/6964ebdb2131e429755d8cd1))
 - **Parikkala**, Kummunkorkea koulu, Uukuniemi: klo 20–01 kylän uudenvuodenvastaanotto: kuivan kuusen heittokisa ja buffetruokailu (Kummun koulutie 19). ([Etelä-Karjalan tapahtumakalenteri](https://tapahtumat.ekarjala.fi/fi-FI/page/69fcb363a98da1000780236c/Uudenvuodenvastaanotto%20Uukuniemell%C3%A4%20%22Kuusenkaristajaiset%22))
 - **Pori**, Asema44: klo 16–21 koko perheen juhla: Bollywoodia, latinomusiikkia ja salsaa (Itsenäisyydenkatu 44). Aikuiset 2 €, lapset ilmaiseksi. ([Porin tapahtumakalenteri](https://tapahtumat.pori.fi/tapahtuma/systemhazfgtagk9))
 - **Pudasjärvi**, Siuruan kylätalo: klo 18–22 kylän uudenvuodenilta: kahvit, raketteja klo 19 ja karaokea (Konttilantie 332). ([Pudasjärven kaupunki](https://www.pudasjarvi.fi/tapahtumat/uuden-vuoden-tapahtuma-siurualla/))
@@ -637,6 +638,9 @@ Tähän on koottu 132 yleisölle avointa uudenvuoden tapahtumaa 77 paikkakunnalt
 - **Helsinki**, Kulttuuritalo: klo 21–04 Kultsan uudenvuoden disko, ennakkoliput 25 € ja toimitusmaksut. Ikäraja 18. ([Kulttuuritalo](https://kulttuuritalo.fi/tapahtuma/2026-12-31/kultsan-uudenvuoden-disko-3/))
 - **Helsinki**, Kulttuuritehdas Korjaamo: We Love Helsingin uudenvuodentanssit: neljä tanssilattiaa ja yhteislaulukaraoke (Töölönkatu 51). Tarkista kellonaika lipunmyynnistä. ([Helsingin tapahtumakalenteri](https://tapahtumat.hel.fi/fi/tapahtumat/helsinki%3Aagq3dfxnmq))
 - **Helsinki**, Musiikkitalo: aulatanssit klo 15–17 Kyösti Mäkimattila ja klo 21–24 Sonja Lumme. Vapaa pääsy. ([Musiikkitalo](https://musiikkitalo.fi/konsertit-ja-tapahtumat/vuodenvaihteen-aulatanssit-31-12-2026))
+- **Helsinki**, On the Rocks: ovet klo 21, Kormus klo 21.30 ja Shiraz Lane klo 22.45 (Mikonkatu 15). Ennakkoon 25 €, ovelta 28 €. Ikäraja 18. ([On the Rocks](https://www.rocks.fi/tapahtumat/new-years-eve-with-shiraz-lane-special-guest-kormus/))
+- **Helsinki**, Storyville: klo 21 The Great Gatsby Celebration: Hymy Orkesteri sekä Vallu Lukka & Groove President (Museokatu 8). Ikäraja 18. ([Tiketti](https://www.tiketti.fi/the-great-gatsby-celebration-hymy-orkesteri-ja-vallu-lukka-lippuja/120864))
+- **Helsinki**, Tavastia: ovet klo 20, Erika Vikman klo 21.30 (Urho Kekkosen katu 4–6). Ovelta 45 €. Ikäraja 18. ([Tavastia](https://tavastiaklubi.fi/events/120581))
 - **Hollola**, Messilä Camping: uudenvuodenaaton tanssit Vesijärven rannassa (Rantatie 5), ravintola avataan klo 14 ja kokko syttyy klo 22. ([Messilä Camping](https://campingmessila.fi/))
 - **Hyrynsalmi**, Ukkohalla: klo 21–04 Domiviio klo 23.15 ja 00.30 sekä DJ Tiiro. Vapaa pääsy, ikäraja 18. ([Ukkohalla](https://ukkohalla.fi/tapahtumat/uusivuosi-ukkohallassa/))
 - **Hyvinkää**, Järjestötalo: Helminauha. Tarkista kellonaika tanssipaikalta. ([MagnumLive, keikkakalenteri](https://magnumlive.fi/keikkakalenteri/))
@@ -661,9 +665,11 @@ Tähän on koottu 132 yleisölle avointa uudenvuoden tapahtumaa 77 paikkakunnalt
 - **Kristiinankaupunki**, Hans-Inn, Lapväärtti: klo 18.30 alkaen, noutopöytä klo 18.30–21 (15 €, lapset 10 €), baari auki klo 01.30 asti. ([Vaasan tapahtumakalenteri](https://www.vaasa.fi/tapahtumat/uudenvuoden-ilta-hans-innissa))
 - **Kuhmo**, Hotelli Kalevala: klo 18–21 gaalaillallinen, 54 € (varaa ennakkoon), ja klo 21.30–00.30 karaoke. ([Hotelli Kalevala](https://hotellikalevala.fi/uudenvuoden-juhlaillallinen/))
 - **Kuopio**, Kylpylähotelli Rauhalahti: Mikko Mäkeläinen & Myrskylyhty, 19 €. Lipunmyynti ilmoittaa alkamisajaksi klo 20 ja Hello Kuopio klo 21, joten tarkista aika. ([Rauhalahden lipunmyynti](https://rauhalahti.seat4.me/), [Hello Kuopio](https://hellokuopio.fi/tapahtuma/uudenvuodenaatto-bilebandi-jupiter))
+- **Kuopio**, Piazza, Tahko: klo 22–04 uudenvuoden bileet, esiintyjänä Cledos (Tahkonrinteenkatu 9). ([Piazza Tahko](https://events.liveto.io/events/cledos-3112))
 - **Kuopio**, Sokos Hotel Puijonsarvi: klo 20–24 Puikkarin uuden vuoden bileet. ([Hello Kuopio](https://hellokuopio.fi/tapahtuma/legendaariset-uuden-vuoden-bileet))
 - **Kuusamo**, Ravintola Piste, Ruka: klo 22–04 Dog Hustlers ja Titi’s Magic Dancers, show klo 00. Ennakkoon 20 €. ([Ruka](https://www.ruka.fi/fi/tapahtumat/new-year-31122026-piste))
 - **Kuusamo**, Ravintola Zone, Ruka: klo 23 alkaen, Faija klo 00.15. Ennakkoon 15 €, ovelta 17 €. ([Ruka](https://www.ruka.fi/fi/tapahtumat/faija-zonessa))
+- **Lahti**, Torvi ja Tirra: klo 19.30–03 Uuden vuoden Täpinät kahdessa kerroksessa (Loviisankatu 8): Pietarin Spektaakkeli, Amuri, Hellänelli, Anis Kiitu ja Miika Leivo & Band. Ennakkoon 14 €, ovelta 17 €. Ikäraja 18. ([Ravintola Torvi](https://ravintolatorvi.fi/tapahtumat/uuden-vuoden-tapinat-2026/))
 - **Laukaa**, Peurunka: ilotulitus rannassa klo 21, bilebändi Gepardi ravintolassa klo 22, 15 €. Ikäraja 18. ([Keski-Suomi](https://keskisuomi.fi/tapahtuma/uusi-vuosi-peurungassa))
 - **Lieksa**, Grill it! Koli: klo 22.30 bilebändi Turusen Pyssy, vapaa pääsy. ([Raflaamo](https://raflaamo.fi/fi/tapahtuma/2469/vuosi-vaihtuu-kolilla-bilebandi-turusen-pyssy-31122026))
 - **Liperi**, Yhteisötalo: klo 18–22 perinteiset uuden vuoden tanssit (Opintie 2), enintään 10 €, vain käteinen. ([Pohjois-Karjalan tapahtumakalenteri](https://tapahtumat.pohjois-karjala.fi/fi-FI/page/6af181051732c1000749980a))
@@ -674,10 +680,14 @@ Tähän on koottu 132 yleisölle avointa uudenvuoden tapahtumaa 77 paikkakunnalt
 - **Nokia**, Kerhola: **pe 1.1.** klo 17–22 uudenvuodenpäivän juhlapäivätanssit, Weranta. ([Tanssiin.fi](https://www.tanssiin.fi/tanssilavat/kerhola), [MagnumLive, keikkakalenteri](https://magnumlive.fi/keikkakalenteri/))
 - **Nurmijärvi**, Ruusulinna: klo 19–01 Saija Tuupanen & eXmiehet, Tiuku & SuomiBros ja MiSiO, 25 €. ([Ruusulinna](https://ruusulinna.net/ohjelma))
 - **Orivesi**, Taiston talo: klo 15 Kalle Jussila. ([Viihdeohjelmat](https://www.viihdeohjelmat.fi/kalle-jussila))
+- **Pieksämäki**, Blancco Night Club: Juno klo 23.55 (Keskuskatu 16). Ikäraja 18. ([Lippu.fi](https://www.lippu.fi/event/juno-blancco-night-club-k-18-blancco-night-club-21962700/))
 - **Pieksämäki**, Kari Tapio Paalupaikka: **la 2.1.** klo 19–23 Saija Tuupanen & eXmiehet, 25 €. ([Pieksämäen kaupunki](https://www.pieksamaki.fi/tapahtumat/uusi-vuosi-kera-saija-tuupanen-exmiehet-kari-tapio-paalupaikalla/))
 - **Pieksämäki**, Kari Tapio Paalupaikka, Veturitallit: klo 20–24 Keiski & ENO, 25 €. ([Pieksämäen kaupunki](https://www.pieksamaki.fi/tapahtumat/keiski-eno-kari-tapio-paalupaikalla/))
+- **Pori**, Kehräämö: ovet klo 19, esiintyjänä EVE (Pohjoisranta 11). Ennakkoon 43,50 €, ovelta 45 €. Ikäraja 18. ([Tiketti](https://www.tiketti.fi/eve-uudenvuoden-etkot-kehraamo-pori-lippuja/120028))
 - **Pori**, Punainen Kukko (PK): klo 22–04 Pauliina Puurila Band, 15 €. Ikäraja 20. ([Porin tapahtumakalenteri](https://tapahtumat.pori.fi/tapahtuma/systemtal7xhyqdc))
+- **Porvoo**, Runo Hotel: illallinen ja livemusiikkia, kattaukset klo 18 ja 20.30, 55 €. Baarissa dj koko illan. ([Runo Hotel](https://www.runohotel.com/tapahtumat))
 - **Rantasalmi**, Rinssi-Eversti: Kopernikus soittaa suomirokkia, 15 €. Tarkista kellonaika ravintolasta. ([Savonlinnan tapahtumakalenteri](https://tapahtumat.savonlinna.fi/fi-FI/page/6af6ab80d866e9000719710e))
+- **Rautalampi**, Ravintola Nuapuri: Bilerumpali klo 24 (Rautalammintie 4). Liput 10–15 €. ([Rautalammin kunta](https://www.rautalampi.fi/tapahtumat/bilerumpali/))
 - **Rovaniemi**, Saarenkylän nuorisoseura: klo 19–23 uudenvuoden tanssit (Napapiirintie 10), 20 €, alle 25-vuotiaat puoleen hintaan. ([Rovaniemen matkailuneuvonta](https://www.visitrovaniemi.fi/wp-content/uploads/thisweek_suomi53_26.pdf))
 - **Salla**, Papana Pupi, Sallatunturi: klo 22.30–03 Gimme ABBA! -show, esitys klo 23. Liput ovelta (Hangasjärventie 1). ([Visit Salla](https://www.visitsalla.fi/tapahtumat/gimme-abba-show-papana-pupi/))
 - **Salo**, Halikon nuorisoseura: **pe 1.1.** klo 18–20.45 Taina Laiho, Katriina Rainio ja Timo Rautala, 15 €. ([Tanssiin.fi](https://www.tanssiin.fi/tanssilavat/halikon-nuorisoseura/))
@@ -687,16 +697,20 @@ Tähän on koottu 132 yleisölle avointa uudenvuoden tapahtumaa 77 paikkakunnalt
 - **Somero**, Teeriharju: **pe 1.1.** klo 19 Energia, 20 €. ([Teeriharju](https://teeriharju.fi/))
 - **Tampere**, Hepokatti: Pirttijoki. Tarkista kellonaika tanssipaikalta. ([MagnumLive, keikkakalenteri](https://magnumlive.fi/keikkakalenteri/))
 - **Tampere**, Keinupuistokeskus: klo 13 uuden vuoden tanssit, Jari Grek (Orivedenkatu 28). ([Sointu Senioripalvelut](https://sointusenioripalvelut.fi/tapahtumat/tapahtuma/uuden-vuoden-tanssit-2))
+- **Tampere**, Paja Bar: klo 21 trubaduuri Mika Peltonen. Vapaa pääsy. ([Paja Bar](https://www.raflaamo.fi/fi/tapahtuma/12/paja-bar-livemusaa-viikonloppuisin))
 - **Turku**, Radisson Blu Marina Palace: ovet klo 18: Heartbeat, Show DJ Miika & Sax ja klo 22 Kakkupojat. Ennakkoon 22 € ja kulut, ovelta 30 €. Ikäraja 20. ([Raflaamo](https://www.raflaamo.fi/fi/tapahtuma/6244/marinan-saihkyvat-uudenvuodenjuhlat-31122026))
 - **Turku**, VPK:n talo (Brankulla): klo 19–23.45 Jarkko Salmi & Sunset ja Tsuubiduu, 25 € (Eskelinkatu 5). ([Turun tapahtumakalenteri](https://kalenteri.turku.fi/fi-FI/page/6b182652831a864c59576923))
 - **Utajärvi**, Rokua: klo 20.45 alkaen Aallonharja, 17 €. ([Rokua Health & Spa](https://www.rokua.com/tapahtumat/rokuan-uusivuosi/))
 - **Vaala**, Pirates Bay, Happy Beach: Ässät. Tarkista kellonaika ravintolasta. ([Ässät](https://assat-orkesteri.net/keikka/camping-happy-beach-torstai))
 - **Vaasa**, Ravintola Waskia: klo 21–01 Carisma, 25 €. ([Scandic Waskia](https://scandichotels.com/fi/hotellit/scandic-waskia/tapahtumat-ja-esiintyjat-ravintola-waskia))
+- **Vantaa**, Shamrock, Tikkurila: klo 21–04, Nättinassut klo 22 ja sen jälkeen Millenium Disco (Peltolantie 2). Liput alkaen 16,50 €. ([Shamrock](https://app.cluby.com/shamrock-tikkurila/events/uuden-vuoden-bileet/89zvp6w))
+- **Vantaa**, Tulisuudelma, Tikkurila: Pasi & Anssi, liput alkaen 14 €. Tarkista kellonaika tanssipaikalta. ([Tulisuudelma](https://tulisuudelma.fi/tapahtumat))
 
 ### Uudenvuoden konsertit
 
 - **Helsinki**, Kulttuuritalo: **la 9.1.** klo 19 Uudenvuoden Wieniläiskonsertti, Schönbrunnin Linnanorkesteri, alkaen 74,50 €. ([Kulttuuritalo](https://kulttuuritalo.fi/tapahtuma/uudenvuoden-wienilaiskonsertti))
 - **Helsinki**, Musiikkitalo: klo 19 Helsingin Barokkiorkesterin uudenvuoden juhlakonsertti, 15–65 €. ([Musiikkitalo](https://musiikkitalo.fi/konsertit-ja-tapahtumat/hebo-uudenvuoden-juhlakonsertti-31-12-2026))
+- **Helsinki**, Savoy-teatteri: klo 19 Savoyn uusivuosi, esiintyjänä Vilma Jää (Kasarmikatu 46–48). ([MyHelsinki](https://myhelsinki.fi/fi/events/savoyn-uusi-vuosi-vilma-jaa-lipunmyynti-alkaa-viikolla-42-lippu-fi))
 - **Helsinki**, Temppeliaukion kirkko: **pe 1.1.** klo 18–19.30 Uuden Vuoden Konsertti 2027. Maksuton, käsiohjelma 10 €. ([Kansan Sivistysrahasto](https://sivistysrahasto.fi/uuden-vuoden-konsertti-2027))
 - **Helsinki**, Tuomiokirkko: klo 19 Helsingin filharmonisen kuoron uudenvuoden konsertti, 38 €, kesto puolitoista tuntia. ([NetTicket](https://www.netticket.fi/uudenvuoden-konsertti))
 - **Hyvinkää**, Hyvinkääsali: klo 18 Hyvinkään Orkesterin uudenvuoden konsertti, viulusolistina Lilja Haatainen. Liput 40, 35 ja 20 €. ([Hyvinkään Orkesteri](https://www.hyvinkaanorkesteri.fi/konsertit))
@@ -726,9 +740,218 @@ Tähän on koottu 132 yleisölle avointa uudenvuoden tapahtumaa 77 paikkakunnalt
 - **Mäntsälä**, kirkko: klo 18 uudenvuodenaaton musiikkihartaus. ([Mäntsälän seurakunta](https://mantsalanseurakunta.fi/joulu))
 - **Orimattila**, kirkko: klo 18 rukoushetki. ([Orimattilan seurakunta](https://orimattilanseurakunta.fi/osallistu/joulun-aika))
 - **Oulu**, Tuomiokirkko: klo 19 uudenvuodenaaton hartaus. ([Oulun seurakunnat](https://oulunseurakunnat.fi/tapahtumahaku/uudenvuodenaaton-hartaus))
+- **Parainen**, kellotapuli kirkon vieressä: klo 18.15 uudenvuodenhartaus ulkona. Kirkkoesplanadi on suljettu autoilta klo 18–19. ([Paraisten kaupunki](https://parainen.oncloudos.com/vhp/202676704.PDF))
 - **Pöytyä**, Yläneen kirkko: klo 18 uudenvuoden aaton hartaus. ([Pöytyän seurakunta](https://poytyanseurakunta.fi/tapahtumahaku/uudenvuodenaaton-kynttilahartaus-ylaneen-kirkossa))
 - **Rauma**, Kodisjoen kirkko: klo 18 uudenvuodenaaton hartaus. ([Rauman seurakunta](https://raumanseurakunta.fi/tapahtumahaku/hartaushetki))
 - **Uusikaupunki**, Uusi kirkko: klo 18 uudenvuodenaaton hartaus. ([Visit Uusikaupunki](https://visituusikaupunki.fi/fi/ajankohtaista/joulukuun-tapahtumavinkkeja-15122026-612027))
+
+## New Year’s Eve fireworks in Finland 2026: times and places by town
+
+Thursday 31 December 2026. All times are Finnish time (UTC+2) and come from the cities and organisers. The town links lead to details in Finnish and to the organiser’s own page. The cities of Lahti and Jyväskylä do not hold fireworks this year. Displays can be moved or cancelled because of strong wind, so check the organiser’s page on the day.
+
+**Cities and ski resorts, New Year’s Eve 2026**
+
+| Place | Fireworks and programme |
+| --- | --- |
+| Helsinki | Kansalaistori square: free family concert 17:00–18:00 with a pyrotechnics and laser show just before 18:00. Main concert from 22:15, pyrotechnics and laser show at midnight. |
+| Espoo | Lights of Tapiola 18:00–22:00, children’s programme from 17:00. No fireworks announced. |
+| Tampere | Fireworks at 22:00 over the Ratina basin in the city centre. Good views from the Ratina, Laukontori, Koskikeskus and Hatanpää shores. |
+| Turku | Children’s fireworks at 18:00 in Kupittaa park. City fireworks at midnight on Samppalinnanmäki hill, best seen from the riverside. |
+| Oulu | Rotuaari: children’s party 19:00–20:00, fire and pyrotechnics show at 19:50. |
+| Vaasa | Light and music show on the City Hall every half hour 18:00–21:30. No fireworks. |
+| Mustasaari | Light show on the Replot Bridge at 18:00, 20:00, 22:00 and midnight. No fireworks. |
+| Mariehamn (Åland) | Fireworks with music at midnight in Miramar park. |
+| Kirkkonummi | Fireworks with music at 18:00 in the sports park in the centre. |
+| Sipoo | Fireworks at 18:00 in Nikkilä. |
+| Loviisa | Light and dance show 17:45–20:15 at Bastion Ungern. No fireworks announced. |
+| Kokkola | New Year reception for families 19:00–19:30 in the market square. No fireworks announced. |
+| Naantali | Fireworks at midnight in front of Naantali Spa. |
+| Lappeenranta | Fireworks at 20:00 and midnight at the harbour square (Satamatori). |
+| Imatra | Imatrankoski rapids show and fireworks at 20:00. |
+| Rovaniemi | City fireworks at midnight on the Kemijoki river, seen from the Pohjanhovi shore. Family reception 17:00–18:30. |
+| Levi (Kittilä) | Fireworks at midnight on the Front Slopes. In Kittilä village at 18:10. |
+| Ylläs (Kolari) | Fireworks at about midnight. |
+| Saariselkä (Inari) | Torchlight descent and fireworks at 20:00, children’s disco at 18:00. |
+| Ruka (Kuusamo) | Rukan Salonki hotel: children’s party with fireworks 17:00–18:00 and fireworks at midnight, open to all. In Ruka village a torch ski show at 19:30 and midnight, no fireworks. |
+| Pyhä (Pelkosenniemi) | Fire performance at 18:30, torchlight descent at 23:55. No fireworks. |
+| Tornio–Haparanda | Victoria square on the border: fireworks at midnight Finnish time and again at midnight Swedish time (01:00 in Finland). |
+| Vuokatti (Sotkamo) | Fireworks at 21:00 at the ski resort. |
+| Koli (Lieksa) | Fireworks at 21:30 in Koli village, not at the hotel on the hill. |
+| Kuopio and Tahko | Tahko ski resort: fireworks at 21:00 on the Tahko bridge. Kuopio, Bellanranta shore: fireworks at 22:00. |
+| Himos (Jämsä) | Fireworks at 22:00. |
+
+### Fireworks in other towns
+
+- Alajärvi: 18:00 (beach in the centre)
+- Alavieska: midnight (Anttilanranta)
+- Askola: 17:00 (Korttia); 20:00 (Askola-Areena)
+- Eurajoki: 19:30 (sports centre)
+- Heinola: 18:00 (harbour); 21:00 (Vierumäki)
+- Hirvensalmi: 18:00 (Lahnaniemi)
+- Huittinen: 22:00 (Vampula)
+- Hämeenlinna: about 21:15 (Kalpalinna); fireworks during the evening, no exact time given (Nummen Niilo Warehouse)
+- Iisalmi: 18:00 (church square)
+- Iitti: fireworks during the evening, no exact time given (Kausala market square); about 20:00 (Lyöttilä)
+- Isokyrö: 18:00 (sports field)
+- Joensuu: 18:30 (Hammaslahti); 21:00 (Eno); 20:00 (Tuupovaara)
+- Järvenpää: 17:00 (Haarajoki)
+- Kaarina: 20:00 (town centre)
+- Kajaani: 18:00 (pyrotechnics or fire show) (castle ruins)
+- Kangasala: 21:00 (Kuhmalahti)
+- Kauhava: 18:00 (Härmän Kylpylä)
+- Kemi: 21:00 (inner harbour); 19:00 (Kontionkatu park)
+- Kerava: 18:00 (Aurinkomäki)
+- Kiuruvesi: about 19:20 (park by the parish hall)
+- Kotka: midnight (Haapasaari island)
+- Kouvola: 18:15 (Veturi shopping centre)
+- Kuhmo: 20:00 (Kuhmo-talo)
+- Kuopio: 19:00 (Kaislastenlahti); 21:00 (Kivennapa)
+- Kurikka: 20:00 (Kiuaskallio)
+- Laitila: 19:30 (Laitila brewery)
+- Lapinlahti: fireworks during the evening, no exact time given (Varpaisjärvi market square); fireworks during the evening, no exact time given (municipal hall)
+- Laukaa: 21:00 (Peurunka); 19:00 (harbour park)
+- Lieksa: 19:00 (Vuonislahti)
+- Lieto: 20:00 (Hyvättylänpuisto); 18:00 (Liedon asema, Mannin Navetta)
+- Loppi: 23:55 (Läyliäinen)
+- Luumäki: 19:45 (Taavetti fortress)
+- Mikkeli: 18:00 (Pankalampi)
+- Nokia: 18:00 and midnight (Siuro bridge)
+- Nurmes: 19:00 (market square); 18:00 and midnight (Bomba)
+- Nurmijärvi: about 21:00 (Krannila)
+- Oripää: 18:00 (Mahdollisuuksien aukio)
+- Paimio: 18:00 (Jokipuisto)
+- Pomarkku: 18:00 (town centre)
+- Pori: 18:30 (pyrotechnics or fire show) (Eteläranta riverside)
+- Posio: 21:00 (Himmerkki); midnight (Kirikeskus)
+- Pudasjärvi: 20:30 (town centre); fireworks during the evening, no exact time given (Iso-Syöte)
+- Raahe: 20:15 (Härkätori)
+- Rantasalmi: about midnight (Järvisydän)
+- Rauma: 18:00 (Kaaro school)
+- Rusko: 18:30 (Vahto)
+- Savonlinna: 22:00 (town centre); midnight (Wanha Kasino)
+- Seinäjoki: fireworks during the evening, no exact time given (Lakeudenpuisto)
+- Siikajoki: 20:00 (Paavola)
+- Siikalatva: about 20:00 (Piippola)
+- Siilinjärvi: 20:00 (Kunnonpaikka)
+- Simo: fireworks during the evening, no exact time given (Simoniemi shore)
+- Sulkava: fireworks during the evening, no exact time given (market square)
+- Taipalsaari: fireworks during the evening, no exact time given (village shore)
+- Taivalkoski: fireworks during the evening, no exact time given (Taivalvaara ski centre)
+- Tammela: 21:00 (Liesjärvi)
+- Tuusniemi: about 20:00 (harbour)
+- Varkaus: 21:00 (Huruslahti)
+- Vesilahti: 20:00 and midnight (Narva)
+- Vihti: 19:00 (Nummela); midnight (Kirkonkylä village square)
+- Ylöjärvi: 20:00 (sports centre)
+- Äänekoski: 18:30 (Rantapuisto park)
+
+### Can you set off your own fireworks?
+
+Yes, from 18:00 on 31 December to 02:00 on 1 January, if you are at least 18 years old. Many city centres and ski resorts ban private fireworks, among them the centres of Helsinki, Tampere and Turku, Levi’s Front Slopes and Ruka village: list of banned areas (in Finnish).
+
+## Nyårsfyrverkerier i Finland 2026: tider och platser ort för ort
+
+Torsdagen den 31 december 2026. Alla tider är finsk tid och kommer från städerna och arrangörerna. Länkarna leder till uppgifter på finska och till arrangörens egen sida. Städerna Lahtis och Jyväskylä ordnar inget fyrverkeri i år. Hård vind kan flytta eller stoppa ett fyrverkeri, så kontrollera arrangörens sida samma dag.
+
+**Städer och skidorter på nyårsafton 2026**
+
+| Ort | Fyrverkeri och program |
+| --- | --- |
+| Helsingfors | Medborgartorget: gratis familjekonsert kl. 17.00–18.00 med pyro- och lasershow strax före kl. 18. Huvudkonsert från kl. 22.15, pyro- och lasershow vid midnatt. |
+| Esbo | Ljusfest i Hagalund kl. 18.00–22.00, barnprogram från kl. 17.00. Inget fyrverkeri har meddelats. |
+| Tammerfors | Fyrverkeri kl. 22.00 vid Ratina i centrum. |
+| Åbo | Barnens fyrverkeri kl. 18.00 i Kuppisparken. Stadens fyrverkeri vid midnatt på Samppalinnaberget, syns bäst från åstranden. |
+| Uleåborg | Rotuaari: barnfest kl. 19.00–20.00, eld- och pyroshow kl. 19.50. |
+| Vasa | Ljus- och musikshow på stadshuset varje halvtimme kl. 18.00–21.30. Inget fyrverkeri. |
+| Korsholm | Ljusshow på Replotbron kl. 18.00, 20.00, 22.00 och vid midnatt. Inget fyrverkeri. |
+| Mariehamn | Musikfyrverkeri vid midnatt i Miramarparken. |
+| Kyrkslätt | Musikfyrverkeri kl. 18.00 i idrottsparken i centrum. |
+| Sibbo | Fyrverkeri kl. 18.00 i Nickby. |
+| Lovisa | Ljus- och dansföreställning kl. 17.45–20.15 vid Bastion Ungern. Inget fyrverkeri har meddelats. |
+| Karleby | Nyårsmottagning för barnfamiljer kl. 19.00–19.30 på salutorget. Inget fyrverkeri har meddelats. |
+| Nådendal | Fyrverkeri vid midnatt utanför Nådendals spa. |
+| Villmanstrand | Fyrverkeri kl. 20.00 och vid midnatt på hamntorget (Satamatori). |
+| Imatra | Forsföreställning och fyrverkeri vid Imatrankoski kl. 20.00. |
+| Rovaniemi | Stadens fyrverkeri vid midnatt vid Kemi älv, syns från stranden vid Pohjanhovi. Mottagning för familjer kl. 17.00–18.30. |
+| Levi (Kittilä) | Fyrverkeri vid midnatt i skidbackarna mitt i byn. I Kittilä kyrkby kl. 18.10. |
+| Ylläs (Kolari) | Fyrverkeri omkring midnatt. |
+| Saariselkä (Enare) | Fackelåkning och fyrverkeri kl. 20.00, barndisko kl. 18.00. |
+| Ruka (Kuusamo) | Hotellet Rukan Salonki: barnfest med fyrverkeri kl. 17.00–18.00 och fyrverkeri vid midnatt, öppet för alla. I Ruka by fackelåkning kl. 19.30 och vid midnatt, inget fyrverkeri. |
+| Pyhä (Pelkosenniemi) | Eldshow kl. 18.30, fackelåkning kl. 23.55. Inget fyrverkeri. |
+| Torneå–Haparanda | Victoriatorget vid gränsen: fyrverkeri vid midnatt finsk tid och igen vid midnatt svensk tid (kl. 01.00 i Finland). |
+| Vuokatti (Sotkamo) | Fyrverkeri kl. 21.00 vid skidcentret. |
+| Koli (Lieksa) | Fyrverkeri kl. 21.30 i Koli by, inte vid hotellet uppe på berget. |
+| Kuopio och Tahko | Skidcentret Tahko: fyrverkeri kl. 21.00 vid Tahkobron. Kuopio, Bellanranta: fyrverkeri kl. 22.00. |
+| Himos (Jämsä) | Fyrverkeri kl. 22.00. |
+
+### Fyrverkerier på andra orter
+
+- Alajärvi: kl. 18.00 (badstranden i centrum)
+- Alavieska: midnatt (Anttilanranta)
+- Askola: kl. 17.00 (Korttia); kl. 20.00 (Askola-Areena)
+- Björneborg: kl. 18.30 (pyro- eller eldshow) (Eteläranta vid ån)
+- Brahestad: kl. 20.15 (Härkätori)
+- Euraåminne: kl. 19.30 (idrottscentret)
+- Heinola: kl. 18.00 (hamnen); kl. 21.00 (Vierumäki)
+- Hirvensalmi: kl. 18.00 (Lahnaniemi)
+- Huittinen: kl. 22.00 (Vampula)
+- Idensalmi: kl. 18.00 (kyrkplatsen)
+- Itis: fyrverkeri under kvällen, exakt tid har inte meddelats (torget i Kausala); omkring kl. 20.00 (Lyöttilä)
+- Joensuu: kl. 18.30 (Hammaslahti); kl. 21.00 (Eno); kl. 20.00 (Tuupovaara)
+- Kajana: kl. 18.00 (pyro- eller eldshow) (slottsruinen)
+- Kangasala: kl. 21.00 (Kuhmalahti)
+- Kauhava: kl. 18.00 (Härmän Kylpylä)
+- Kemi: kl. 21.00 (inre hamnen); kl. 19.00 (parken på Kontionkatu)
+- Kervo: kl. 18.00 (Aurinkomäki)
+- Kiuruvesi: omkring kl. 19.20 (parken vid församlingshemmet)
+- Kotka: midnatt (ön Haapasaari)
+- Kouvola: kl. 18.15 (köpcentret Veturi)
+- Kuhmo: kl. 20.00 (Kuhmo-talo)
+- Kuopio: kl. 19.00 (Kaislastenlahti); kl. 21.00 (Kivennapa)
+- Kurikka: kl. 20.00 (Kiuaskallio)
+- Laitila: kl. 19.30 (bryggeriet i Laitila)
+- Lapinlahti: fyrverkeri under kvällen, exakt tid har inte meddelats (torget i Varpaisjärvi); fyrverkeri under kvällen, exakt tid har inte meddelats (kommunhuset)
+- Laukaa: kl. 21.00 (Peurunka); kl. 19.00 (hamnparken)
+- Lieksa: kl. 19.00 (Vuonislahti)
+- Loppi: kl. 23.55 (Läyliäinen)
+- Lundo: kl. 20.00 (Hyvättylänpuisto); kl. 18.00 (Lundo station, Mannin Navetta)
+- Luumäki: kl. 19.45 (fästningen i Taavetti)
+- Nokia: kl. 18.00 och midnatt (bron i Siuro)
+- Nurmes: kl. 19.00 (salutorget); kl. 18.00 och midnatt (Bomba)
+- Nurmijärvi: omkring kl. 21.00 (Krannila)
+- Nyslott: kl. 22.00 (centrum); midnatt (Wanha Kasino)
+- Oripää: kl. 18.00 (Mahdollisuuksien aukio)
+- Pemar: kl. 18.00 (Jokipuisto)
+- Posio: kl. 21.00 (Himmerkki); midnatt (Kirikeskus)
+- Pudasjärvi: kl. 20.30 (centrum); fyrverkeri under kvällen, exakt tid har inte meddelats (Iso-Syöte)
+- Påmark: kl. 18.00 (centrum)
+- Rantasalmi: omkring midnatt (Järvisydän)
+- Raumo: kl. 18.00 (skolan i Kaaro)
+- Rusko: kl. 18.30 (Vahto)
+- S:t Karins: kl. 20.00 (centrum)
+- S:t Michel: kl. 18.00 (Pankalampi)
+- Seinäjoki: fyrverkeri under kvällen, exakt tid har inte meddelats (Lakeudenpuisto)
+- Siikajoki: kl. 20.00 (Paavola)
+- Siikalatva: omkring kl. 20.00 (Piippola)
+- Siilinjärvi: kl. 20.00 (Kunnonpaikka)
+- Simo: fyrverkeri under kvällen, exakt tid har inte meddelats (stranden i Simoniemi)
+- Storkyro: kl. 18.00 (idrottsplanen)
+- Sulkava: fyrverkeri under kvällen, exakt tid har inte meddelats (torget)
+- Taipalsaari: fyrverkeri under kvällen, exakt tid har inte meddelats (stranden i kyrkbyn)
+- Taivalkoski: fyrverkeri under kvällen, exakt tid har inte meddelats (skidcentret Taivalvaara)
+- Tammela: kl. 21.00 (Liesjärvi)
+- Tavastehus: omkring kl. 21.15 (Kalpalinna); fyrverkeri under kvällen, exakt tid har inte meddelats (Nummen Niilo Warehouse)
+- Träskända: kl. 17.00 (Haarajoki)
+- Tuusniemi: omkring kl. 20.00 (hamnen)
+- Varkaus: kl. 21.00 (Huruslahti)
+- Vesilahti: kl. 20.00 och midnatt (Narva)
+- Vichtis: kl. 19.00 (Nummela); midnatt (byatorget i kyrkbyn)
+- Ylöjärvi: kl. 20.00 (idrottscentret)
+- Äänekoski: kl. 18.30 (Rantapuisto)
+
+### Får man skjuta egna raketer?
+
+Ja, från kl. 18 på nyårsafton till kl. 02 på nyårsdagen, om man har fyllt 18 år. I många stadskärnor och på skidorter är det förbjudet, bland annat i centrum av Helsingfors, Tammerfors och Åbo samt i delar av Vasa: lista över förbudsområden (på finska).
 
 ## Uudenvuoden ilotulitukset maakunnittain 31.12.2026
 

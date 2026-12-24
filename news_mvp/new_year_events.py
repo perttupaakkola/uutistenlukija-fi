@@ -141,6 +141,21 @@ ROWS = [
 (D,'Kuusamo','Ravintola Zone, Ruka','klo 23 alkaen, Faija klo 00.15. Ennakkoon 15 €, ovelta 17 €.',[('https://www.ruka.fi/fi/tapahtumat/faija-zonessa', 'Ruka')]),
 (D,'Salla','Papana Pupi, Sallatunturi','klo 22.30–03 Gimme ABBA! -show, esitys klo 23. Liput ovelta (Hangasjärventie 1).',[('https://www.visitsalla.fi/tapahtumat/gimme-abba-show-papana-pupi/', 'Visit Salla')]),
 (C,'Kittilä','Marian kappeli, Levi','<strong>pe 1.1.</strong> klo 19 Hyvää uuttavuotta! -konsertti. Vapaa pääsy.',[('https://www.levi.fi/tapahtumat/hyvaa-uuttavuotta-konsertti/', 'Visit Levi')]),
+(P,'Parainen','Nauvo, Strandstigen','klo 17–18 lasten uusivuosi Barnens Nyår: valotikkuja, kasvomaalausta ja kuplivaa juotavaa. Maksuton, lapset aikuisen seurassa. Järjestäjä ei ammu raketteja.',[('https://tapahtumat.visitparainen.fi/sv-FI/page/6964ebdb2131e429755d8cd1', 'Folkhälsan i Nagu')]),
+(D,'Helsinki','Tavastia','ovet klo 20, Erika Vikman klo 21.30 (Urho Kekkosen katu 4–6). Ovelta 45 €. Ikäraja 18.',[('https://tavastiaklubi.fi/events/120581', 'Tavastia')]),
+(D,'Helsinki','On the Rocks','ovet klo 21, Kormus klo 21.30 ja Shiraz Lane klo 22.45 (Mikonkatu 15). Ennakkoon 25 €, ovelta 28 €. Ikäraja 18.',[('https://www.rocks.fi/tapahtumat/new-years-eve-with-shiraz-lane-special-guest-kormus/', 'On the Rocks')]),
+(D,'Helsinki','Storyville','klo 21 The Great Gatsby Celebration: Hymy Orkesteri sekä Vallu Lukka &amp; Groove President (Museokatu 8). Ikäraja 18.',[('https://www.tiketti.fi/the-great-gatsby-celebration-hymy-orkesteri-ja-vallu-lukka-lippuja/120864', 'Tiketti')]),
+(D,'Kuopio','Piazza, Tahko','klo 22–04 uudenvuoden bileet, esiintyjänä Cledos (Tahkonrinteenkatu 9).',[('https://events.liveto.io/events/cledos-3112', 'Piazza Tahko')]),
+(D,'Lahti','Torvi ja Tirra','klo 19.30–03 Uuden vuoden Täpinät kahdessa kerroksessa (Loviisankatu 8): Pietarin Spektaakkeli, Amuri, Hellänelli, Anis Kiitu ja Miika Leivo &amp; Band. Ennakkoon 14 €, ovelta 17 €. Ikäraja 18.',[('https://ravintolatorvi.fi/tapahtumat/uuden-vuoden-tapinat-2026/', 'Ravintola Torvi')]),
+(D,'Pieksämäki','Blancco Night Club','Juno klo 23.55 (Keskuskatu 16). Ikäraja 18.',[('https://www.lippu.fi/event/juno-blancco-night-club-k-18-blancco-night-club-21962700/', 'Lippu.fi')]),
+(D,'Pori','Kehräämö','ovet klo 19, esiintyjänä EVE (Pohjoisranta 11). Ennakkoon 43,50 €, ovelta 45 €. Ikäraja 18.',[('https://www.tiketti.fi/eve-uudenvuoden-etkot-kehraamo-pori-lippuja/120028', 'Tiketti')]),
+(D,'Porvoo','Runo Hotel','illallinen ja livemusiikkia, kattaukset klo 18 ja 20.30, 55 €. Baarissa dj koko illan.',[('https://www.runohotel.com/tapahtumat', 'Runo Hotel')]),
+(D,'Rautalampi','Ravintola Nuapuri','Bilerumpali klo 24 (Rautalammintie 4). Liput 10–15 €.',[('https://www.rautalampi.fi/tapahtumat/bilerumpali/', 'Rautalammin kunta')]),
+(D,'Tampere','Paja Bar','klo 21 trubaduuri Mika Peltonen. Vapaa pääsy.',[('https://www.raflaamo.fi/fi/tapahtuma/12/paja-bar-livemusaa-viikonloppuisin', 'Paja Bar')]),
+(D,'Vantaa','Shamrock, Tikkurila','klo 21–04, Nättinassut klo 22 ja sen jälkeen Millenium Disco (Peltolantie 2). Liput alkaen 16,50 €.',[('https://app.cluby.com/shamrock-tikkurila/events/uuden-vuoden-bileet/89zvp6w', 'Shamrock')]),
+(D,'Vantaa','Tulisuudelma, Tikkurila','Pasi &amp; Anssi, liput alkaen 14 €. Tarkista kellonaika tanssipaikalta.',[('https://tulisuudelma.fi/tapahtumat', 'Tulisuudelma')]),
+(C,'Helsinki','Savoy-teatteri','klo 19 Savoyn uusivuosi, esiintyjänä Vilma Jää (Kasarmikatu 46–48).',[('https://myhelsinki.fi/fi/events/savoyn-uusi-vuosi-vilma-jaa-lipunmyynti-alkaa-viikolla-42-lippu-fi', 'MyHelsinki')]),
+(K,'Parainen','kellotapuli kirkon vieressä','klo 18.15 uudenvuodenhartaus ulkona. Kirkkoesplanadi on suljettu autoilta klo 18–19.',[('https://parainen.oncloudos.com/vhp/202676704.PDF', 'Paraisten kaupunki')]),
 ]
 
 TITLE = 'Uudenvuoden tanssit, konsertit ja lasten juhlat paikkakunnittain 2026–2027'

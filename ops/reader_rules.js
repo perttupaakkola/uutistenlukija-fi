@@ -176,7 +176,8 @@
     if((s.wordBreak==='break-all'||s.overflowWrap==='anywhere'||s.overflowWrap==='break-word')&&text.length>=5){
       const re=/[A-Za-zÅÄÖåäö]{6,}/g;let match;
       while((match=re.exec(node.textContent))!==null){range.setStart(node,match.index);range.setEnd(node,match.index+match[0].length);
-        const lines=[...range.getClientRects()].filter(r=>r.width>0);
+        // A hyphen the browser adds is a box of its own on the same line: count lines, not boxes.
+        const lines=[...range.getClientRects()].filter(r=>r.width>0).map(r=>r.top).sort((x,y)=>x-y).filter((top,i,all)=>!i||top-all[i-1]>2);
         if(lines.length>=3&&match[0].length/lines.length<=3){
           add('fragmented-words',e,'A word breaks every three letters or fewer',{word:match[0],lines:lines.length});break;}}
     }

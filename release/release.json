@@ -3,7 +3,7 @@
   "hermes_step": 5,
   "origin": "https://uutistenlukija.fi",
   "ga4_id": "G-35XERS8V6J",
-  "source_commit": "059b05ef69ba06acb02c16a1b30f4c52bd113c5a",
+  "source_commit": "a831be4ea7b76276eaa83cf89b0fe76504de007f",
   "job_id": "d979f0a4b08ae04df446eb7138664f0f818e8431b4132784e75db864b674c581",
   "packet_sha256": "dcbfb2fba30079693a7cd31b4e069495bb68240b8f7f0148aad40c32b769d570",
   "draft_sha256": "24055591d61375e81c3d54b435250e4e737d9c676b806015a0fd5f5c5a85b3b8",
@@ -77,7 +77,7 @@
     "categories/ulkomaat/sivu/4/index.html": "b48c544d636a8fb120164a61662d8e312fa7ec299d1e7a8f1623b584c7724ae2",
     "categories/urheilu/index.html": "a27948cf3017fc80f720581cba59d136fd5e76e5f4c2ab92da8283bd1d5c558f",
     "categories/urheilu/rss.xml": "0197d355e01b8d5f310a20daa6aebcfc9e05be67706457b7a6521004be5fc87f",
-    "data/current-facts.json": "afab77012a0d3a27a908b1d2b465b326f84bafd10baed9b37132ef19f030fcfa",
+    "data/current-facts.json": "67c126cab552e7673a9ad3d28bb221fb0b3d07f7a74d04fff1d102ac37c5fd32",
     "data/junavahti-history.json": "71bb1127f3ad9009bfebbab6a01e78c8c22a9994fca29c08abe7a22715155178",
     "favicon.ico": "a3e9191f39ad1a254e6e26137eb27fc6d897c45aab4d70c57aa3bfd30848be9f",
     "haku/index.html": "73a302feef850393609a221552053b8f717dfe5671ddafedcb75ef81eb3ab67c",
@@ -88,8 +88,8 @@
     "kalenteri/suomen-pyhapaivat.ics": "66512d81d8c14b9f70c010bccc40f14859f73f6f5919ab1f89797ca2f2650f25",
     "korjaukset/index.html": "14299f9295ea828bba40a2fb3a69e7c49800d163dcfbbf8ceee56aa756a5f0cc",
     "lahteet/index.html": "7700f38397a2b01c65694fd6706285415281a85c1d697ac5ec828bcf83da4dcc",
-    "llms-full.txt": "526f2c0419944b4b8f28e2fd96008ea5a1dd0e0b0d93cec7898b5b68931d1db4",
-    "llms.txt": "5e6a703513a659f191252983da1d28bc33cb2a64be5e84adb6da32052dbd2f74",
+    "llms-full.txt": "420042e07cd2062c69d5f5d6fde6567911cb72576c8fa9fc71e3319cbee6a9d4",
+    "llms.txt": "5a8f314381d767238c8885ff1453be648d256dede1e07431d1916a9ba66ee56a",
     "mvp-assets/00152da767d8b40862efa61a96ca94d9efb92a39b03261711e2314863bfc31ee.jpg": "00152da767d8b40862efa61a96ca94d9efb92a39b03261711e2314863bfc31ee",
     "mvp-assets/0056f6edce98b04ee98f3ea449a874d0604c847ecf782d63d2bbdcbc5711bedd.jpg": "0056f6edce98b04ee98f3ea449a874d0604c847ecf782d63d2bbdcbc5711bedd",
     "mvp-assets/0057c940188b0c6269301b7b4a7b19e9d486f6659ea0d0c4e9291f430675f2af.jpg": "0057c940188b0c6269301b7b4a7b19e9d486f6659ea0d0c4e9291f430675f2af",
@@ -1666,7 +1666,7 @@
     "mvp-assets/ffe1ad8b8cdf278f466f2f1d643cd6aea5028a774b62856acac2220d502d66da.jpg": "ffe1ad8b8cdf278f466f2f1d643cd6aea5028a774b62856acac2220d502d66da",
     "mvp-assets/fff5bba226ac75008c92d270c58cb9a1aa786cb9706b34fcea217b81add872c3.jpg": "fff5bba226ac75008c92d270c58cb9a1aa786cb9706b34fcea217b81add872c3",
     "mvp-assets/frontpage.js": "89ba3b8e4e0802afd4ef49ae2e7df4c461f7941279e2cb09a593d04bd165909e",
-    "mvp-assets/header-data.json": "5232e86b514fc50fa14a287d725fe05ef26b10a58f33ec683e7ba528b5bc5823",
+    "mvp-assets/header-data.json": "0616e9e2d38ab80476d6dac9759a2d4c831df5b972eadbfc96cc15659b35d1ee",
     "mvp-assets/header.js": "fb06cc544a2ea64604fb921366cd4282ae9790ceccf61d3ddb61d4e31fa5981a",
     "mvp-assets/images/apple-touch-icon.png": "5fadb5f25ffc7825df52d47d65a79cba7e0d04f057a29c7e4d03262900aac2f7",
     "mvp-assets/images/categories/kotimaa.jpg": "b6c59392b7191645fe4686781c8ba119a308afba16fbae0980d9c49e5d02c623",
@@ -4509,8 +4509,8 @@
     "oppaat/isanpaiva-tervehdykset-2026/index.md": "57a1df21489f0b0025b8b1442edeea5a68b14e5186c0754a85aa17c5145f0f73",
     "oppaat/itsenaisyyspaiva-2026/index.html": "df8bb1dcab4b16a48fc315705fa6222a4dfb96e726e58a5a07f826be113d1fec",
     "oppaat/itsenaisyyspaiva-2026/index.md": "23920421235b03cdfcfd4337ba1b1c045b652d5ae67da7eebac9d0587c456d26",
-    "oppaat/joulu-2026/index.html": "fa96a759722161258510f109259ee521b2bc5d04ac59b2ac4153635d68d1465e",
-    "oppaat/joulu-2026/index.md": "e34c2628c66b8e59f4d2f4153dbdf72a6608d40b19f724f926b329c495617cf2",
+    "oppaat/joulu-2026/index.html": "4f0c7ead425f327ccb834e939c9fabf7a32c8a675cd265e69e019c3272ad93b9",
+    "oppaat/joulu-2026/index.md": "8547d76e862e06195eac9a017e028e33c6d087a988db06d5ebbc4a8b59481801",
     "oppaat/joulukuusen-kerays-2027/index.html": "0bb75f35a3b378cbc76b08969897a7b900542f8a9e9a21ef55a4a9ac16c36b0f",
     "oppaat/joulukuusen-kerays-2027/index.md": "566b5bc3ae06e8d3722cf46923b110f4154409e17959105d23add0aa81f99ccc",
     "oppaat/joulukuusen-kerays-2027/joulukuusen-kerays-2027.csv": "d0cc2b3d60e00c1b9dc757f7689a3ad5743be69319c21a2d4afdedbc9bd38c0a",
@@ -4557,8 +4557,8 @@
     "oppaat/talvirenkaat-2026/index.md": "be2566d35e5c3896af859097544debafbe47bc24dfc1852ea8b9a5120eb0733d",
     "oppaat/taysikuu-2026-2027/index.html": "96b9229fca660064c590438bcabb2f3623152569bebba11d7147e80178153056",
     "oppaat/taysikuu-2026-2027/index.md": "16f37ad5baf261c329df4036f3ed672f650c10e8500e6bb11241c2494f1edc8c",
-    "oppaat/uudenvuoden-ilotulitukset-2026/index.html": "4257bba5b9ae8a37e1fc1f768aacd01a0c8cbf7eb90e46c7a725544a201823fb",
-    "oppaat/uudenvuoden-ilotulitukset-2026/index.md": "f0c4f1e2136d9229356d6f647afeb64ad3a799443d2e520634413f5c87357d75",
+    "oppaat/uudenvuoden-ilotulitukset-2026/index.html": "4f9d661d3d4ef90c795b06396d93f44a37249de264d2dff550af9a3e376763c7",
+    "oppaat/uudenvuoden-ilotulitukset-2026/index.md": "8578ff9e56b4bc8ccc42ef1dcc19bcd73dedcf75ffd1d1ed016221f907013dc1",
     "oppaat/uudenvuoden-ilotulitukset-2026/muutokset.xml": "10406c192e1a1d1a53b5d95f0880b178b2746c4617d751e5a845c1d57438c582",
     "oppaat/valityspalkkiot-2026/index.html": "72521ebc4574a76ac8bf6b423f339cc8f9d3b4263651b375619ecea2fd70c04b",
     "oppaat/valityspalkkiot-2026/index.md": "a8a8ae8b87e5d0268a6f3cb68da45cbaaf52d59996e95c38038790d685cae1b3",
@@ -6857,7 +6857,7 @@
         "header_rules": 4,
         "redirect_line_chars": 170,
         "header_line_chars": 52,
-        "total_size": 968911841
+        "total_size": 968977787
       },
       "limits": {
         "redirects": 2000,
@@ -6877,5 +6877,6 @@
     },
     "omitted_aliases": [],
     "missing_previous_assets": []
-  }
+  },
+  "refresh_request": "c6a13fff43aca88daa434c64cde4a08f44d9cb781b28dcf38a5a57f379700175"
 }

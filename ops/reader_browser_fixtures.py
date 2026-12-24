@@ -136,6 +136,14 @@ class RenderedFixtures(unittest.TestCase):
             'main>div{height:5px;overflow:hidden}'))
         self.assertIn('fragmented-words', self.rules('<p>Asukasluku Helsinki</p>', 'p{width:18px;overflow-wrap:anywhere}'))
 
+    def test_a_word_hyphenated_once_is_not_fragmented(self):
+        # 25.12.2026: "nor-mally" on two lines has three boxes (the hyphen is one) and stopped a release.
+        css='p{overflow-wrap:break-word;hyphens:auto;line-height:1.8}'
+        body=''.join(f'<p lang="en" style="width:{width}px">Boxing Day: most supermarkets are open. Alko opens only the '
+                     'stores that are normally open on Sundays.</p>' for width in range(180,320,6))
+        self.assertNotIn('fragmented-words', self.rules(body, css))
+        self.assertIn('fragmented-words', self.rules('<p lang="en" style="width:18px">normally</p>', css))
+
     def test_contrast_surfaces_and_links(self):
         self.assertIn('contrast', self.rules('<p>Harmaa teksti</p>', 'p{color:#aaa}'))
         self.assertIn('contrast',self.rules('<div><p>Häivytetty teksti</p></div>','main>div{opacity:.2}'))

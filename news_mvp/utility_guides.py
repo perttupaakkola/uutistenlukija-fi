@@ -12,7 +12,7 @@ from functools import lru_cache
 from html.parser import HTMLParser
 from zoneinfo import ZoneInfo
 
-from . import boxing_day, calendar_feed, firework_bans, hiihtoloma, joulukuusi, kunnallisvero, new_year, new_year_events, verokortti
+from . import boxing_day, calendar_feed, christmas_english, firework_bans, hiihtoloma, joulukuusi, kunnallisvero, new_year, new_year_events, new_year_hours, new_year_languages, verokortti
 from .christmas_lidl import LIDL_CHECKED, LIDL_ROWS
 from .christmas_smarket import SMARKET_CHECKED, SMARKET_ROWS
 from .christmas_sale_alepa import SALE_ALEPA_CHECKED, SALE_ALEPA_ROWS
@@ -66,7 +66,7 @@ GUIDE_UPDATED = (
     '2026-10-14', '2026-10-12', '2026-10-27', '2026-11-06', '2026-10-13',
     hiihtoloma.UPDATED, '2026-10-15', '2026-10-15', '2026-10-20', '2026-10-15',
     '2026-10-14', '2026-12-17', '2026-10-15', '2026-12-22', KELA_UPDATED,
-    '2026-12-22', '2026-12-24', '2026-11-19', '2026-12-11', '2026-11-01',
+    '2026-12-22', '2026-12-25', '2026-11-19', '2026-12-11', '2026-11-01',
     '2026-12-18', '2026-12-22', '2026-11-17', '2026-11-02', '2026-12-14', '2026-11-18',
     None, kunnallisvero.UPDATED, verokortti.UPDATED, joulukuusi.UPDATED,  # New Year carries its own reviewed revision.
 )
@@ -264,10 +264,10 @@ def _christmas_hours():
         ('Helsinki', 'Kamppi', 'suljettu, osa liikkeistä palvelee', 'suljettu, osa liikkeistä palvelee', 'tavallinen lauantaiaukiolo, liikkeet 10–19', 'https://www.kamppihelsinki.fi/aukioloajat', ''),
         ('Helsinki', 'Hertsi (Herttoniemi)', '6–18', '10–21', '6–24', 'https://hertsi.fi/poikkeavat-aukioloajat-2026', 'liikkeiden omat ajat voivat poiketa'),
         ('Helsinki', 'Kaari', '7–16, osa liikkeistä palvelee', 'suljettu', 'sunnuntaiaukiolon mukaan', 'https://kauppakeskuskaari.fi/info/aukioloajat/', ''),
-        ('Helsinki', 'Columbus (Vuosaari)', '7–21', '9–20', '9–23', 'https://columbus.fi/aukioloajat/', 'yksittäisten liikkeiden ajat omilla sivuillaan'),
+        ('Helsinki', 'Columbus (Vuosaari)', '7–21', '9–20', '7–23', 'https://columbus.fi/aukioloajat/', 'yksittäisten liikkeiden ajat omilla sivuillaan'),
         ('Helsinki', 'Redi (Kalasatama)', '9–13, osa liikkeistä', 'suljettu, osa liikkeistä palvelee', '12–18', 'https://www.redi.fi/aukioloajat/', 'uudenvuodenaattona 10–18, tarkistettu 12.12.2026'),
         ('Helsinki', 'Malmin Nova', '7–20', '10–20', '9–21', 'https://malminnova.fi/info', 'uudenvuodenaattona 7–21, uudenvuodenpäivänä ja loppiaisena 9–21; liikkeiden omat ajat voivat poiketa, tarkistettu 13.12.2026'),
-        ('Kerava', 'Pasaati', 'kauppakäytävät 7–12', 'suljettu', '12–18', 'https://pasaati.fi/aukioloajat', 'uudenvuodenaattona 7–18; liikkeiden omat ajat voivat poiketa, tarkistettu 13.12.2026'),
+        ('Kotka', 'Pasaati', 'kauppakäytävät 7–12', 'suljettu', '12–18', 'https://pasaati.fi/aukioloajat', 'uudenvuodenaattona 7–18; liikkeiden omat ajat voivat poiketa, tarkistettu 13.12.2026'),
         ('Porvoo', 'Lundi', 'kauppakeskus 7–13', 'suljettu', '10–18', 'https://lundi.fi/aukioloajat', 'uudenvuodenaattona 7–20 ja uudenvuodenpäivänä 10–18; liikkeiden omat ajat voivat poiketa, tarkistettu 14.12.2026'),
         ('Espoo', 'Sello', 'erikoisliikkeet 9–13, osa liikkeistä', 'suljettu', '12–18', 'https://www.sello.fi/info/aukioloajat', 'joulua edeltävänä viikonloppuna la 19.12. 10–21 ja su 20.12. 12–19'),
         ('Vantaa', 'Jumbo', '9–14', 'suljettu', '11–18', 'https://jumbo.fi/info/aukioloajat', ''),
@@ -1063,6 +1063,18 @@ def guides(now) -> tuple[dict, ...]:
             local = now.astimezone(ZoneInfo('Europe/Helsinki'))
             first = ([PEACE_TITLE] if local < datetime(2026, 12, 24, 16, 30, tzinfo=local.tzinfo) else []) + (
                 [boxing_day.TITLE] if local < datetime(2026, 12, 26, 23, tzinfo=local.tzinfo) else [])
+            if (datetime.fromisoformat(christmas_english.SHOWN_FROM) <= local
+                    < datetime.fromisoformat(christmas_english.SHOWN_UNTIL)):
+                # Below the store tables it would sit 500,000 characters down, where search does not find it.
+                guide['sections'] += ((christmas_english.TITLE, christmas_english.section()),)
+                first.append(christmas_english.TITLE)
+            if datetime.fromisoformat(new_year_hours.SHOWN_FROM) <= local:
+                full = datetime.fromisoformat(new_year_hours.FULL_FROM) <= local
+                if full:  # The 24.-26.12. tables have expired; their place and town links go to the New Year tables.
+                    guide['sections'] = tuple(part for part in guide['sections'] if part[0] != STORE_HOURS_TITLE)
+                guide['sections'] += ((new_year_hours.TITLE,
+                                       new_year_hours.section(_town_lookup, _anchor, full)),)
+                first.insert(0 if full else len(first), new_year_hours.TITLE)
             guide['sections'] = tuple(sorted(
                 guide['sections'], key=lambda part: first.index(part[0]) if part[0] in first else len(first)))
         if fathers_over and guide['path'] in (GUIDE_PATHS[8], GUIDE_PATHS[28]):
@@ -1502,6 +1514,12 @@ def _event_guide_html(g, events):
                               'paikkakunnittain</a></p>')
                 extra += (f'<section id="{new_year_events.ANCHOR}"><h2>{e(new_year_events.TITLE)}</h2>'
                           + listed + '</section>')
+            for code, title in new_year_languages.TITLES.items():
+                translated = dict(g['sections']).get(title)
+                if translated:
+                    anchor = new_year_languages.ANCHORS[code]
+                    by_region += f'<p><a href="#{anchor}" lang="{code}">{e(new_year_languages.JUMPS[code])}</a></p>'
+                    extra += f'<section id="{anchor}" lang="{code}"><h2>{e(title)}</h2>{translated}</section>'
             table = ('<p>' + e(g['calendar_note']) + '</p>' + by_region +
                      _lookup_table('Uudenvuoden ohjelma', ('Kunta', 'Aika ja ohjelma', 'Paikka'), rows))
         else:
@@ -1677,23 +1695,34 @@ def render_guide(g, page, public, snapshot=None, *, events=None):
     event_html = _event_guide_html(g, events)
     hours = g['path'] == GUIDE_PATHS[21]
     peace = PEACE_TITLE
-    jump = ('<p><a href="#aukioloajat">Kauppojen aukioloajat 24.–26.12.</a>'
+    christmas_hours = any(t == STORE_HOURS_TITLE for t, _ in g['sections'])
+    new_year_anchor = new_year_hours.ANCHOR if christmas_hours else 'aukioloajat'
+    jump = ('<p>' + ' · '.join(
+                (['<a href="#aukioloajat">Kauppojen aukioloajat 24.–26.12.</a>'] if christmas_hours else [])
+                + ([f'<a href="#{new_year_anchor}">Kauppojen aukioloajat 31.12. ja 1.1.</a>']
+                   if any(t == new_year_hours.TITLE for t, _ in g['sections']) else []))
             + (' · <a href="#joulurauha">Joulurauhan julistukset kaupungeittain 24.12.</a>'
                if any(t == peace for t, _ in g['sections']) else '')
             + (' · <a href="#tapaninpaiva">Tapaninpäivän tapahtumat 26.12.</a>'
                if any(t == boxing_day.TITLE for t, _ in g['sections']) else '')
+            + (f' · <a href="#{christmas_english.ANCHOR}" lang="en">{christmas_english.JUMP}</a>'
+               if any(t == christmas_english.TITLE for t, _ in g['sections']) else '')
             + '</p>') if hours else ''
     editorial_parts = []
     contents = []
     for index, (title, text) in enumerate(g['sections']):
-        if index in g.get('event_sections', ()) or title in (new_year_events.TITLE, firework_bans.TITLE):
+        if index in g.get('event_sections', ()) or title in (
+                new_year_events.TITLE, firework_bans.TITLE, *new_year_languages.TITLES.values()):
             continue
         anchor = ('aukioloajat' if hours and title == STORE_HOURS_TITLE else
+                  new_year_anchor if title == new_year_hours.TITLE else
                   'joulurauha' if hours and title == peace else
                   'tapaninpaiva' if hours and title == boxing_day.TITLE else
+                  christmas_english.ANCHOR if title == christmas_english.TITLE else
                   'maakunnittain' if title == new_year.REGION_HEADING else 'ohje-' + str(index + 1))
-        contents.append(f'<li><a href="#{anchor}">{e(title)}</a></li>')
-        editorial_parts.append(f'<section id="{anchor}"><h2>{e(title)}</h2>{text}</section>')
+        lang = ' lang="en"' if title == christmas_english.TITLE else ''
+        contents.append(f'<li><a href="#{anchor}"{lang}>{e(title)}</a></li>')
+        editorial_parts.append(f'<section id="{anchor}"{lang}><h2>{e(title)}</h2>{text}</section>')
     editorial_sections = ''.join(editorial_parts)
     if hours:
         jump += ('<nav class="guide-contents" aria-label="Oppaan sisältö"><h2>Sisältö</h2><ul>' +

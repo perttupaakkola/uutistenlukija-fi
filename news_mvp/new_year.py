@@ -9,7 +9,7 @@ from xml.etree import ElementTree as ET
 from zoneinfo import ZoneInfo
 
 from .editorial import digest, text, timestamp
-from . import firework_bans, new_year_events
+from . import firework_bans, new_year_events, new_year_languages
 from .source_policy import OUTLETS, check_search_url, domain_of, reject_wire
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -319,6 +319,9 @@ def guide(path, origin, anchor, now):
     if timestamp(REGION_FROM) <= now:
         sections.insert(0, (REGION_HEADING, _region_section(events)))
         updated = max(updated, timestamp(REGION_FROM).astimezone(HELSINKI).date())
+    if timestamp(new_year_languages.SHOWN_FROM) <= now:
+        sections[:0] = [(new_year_languages.TITLES[code], new_year_languages.section(events, code)) for code in ('en', 'sv')]
+        updated = max(updated, timestamp(new_year_languages.SHOWN_FROM).astimezone(HELSINKI).date())
     if timestamp(new_year_events.SHOWN_FROM) <= now:
         sections.insert(0, (new_year_events.TITLE, new_year_events.section()))
         updated = max(updated, timestamp(new_year_events.SHOWN_FROM).astimezone(HELSINKI).date())
