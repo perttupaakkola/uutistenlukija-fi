@@ -178,12 +178,18 @@ class RenderedFixtures(unittest.TestCase):
         self.assertNotIn('inaccessible-table',self.rules(closed))
         self.assertIn('print-hidden-table',self.rules(closed,media='print'))
         # Shop hours may be left off paper only while the paper says how to print one town.
-        towns='<section class="guide-shop-hours">%s<div class="guide-print-omit">'+body+'</div></section>'
+        towns=lambda how:'<section class="guide-shop-hours">'+how+'<div class="guide-print-omit">'+body+'</div></section>'
         omit='@media print{.guide-print-omit{display:none}}'
         note='<p class="guide-print-note">Valitse sivulla paikkakunta ennen tulostamista.</p>'
-        self.assertNotIn('print-hidden-table',self.rules(towns%note,omit,media='print'))
-        self.assertIn('print-hidden-table',self.rules(towns%'',omit,media='print'))
-        self.assertIn('print-hidden-table',self.rules(towns%note+body,omit+'@media print{section+*{display:none}}',media='print'))
+        self.assertNotIn('print-hidden-table',self.rules(towns(note),omit,media='print'))
+        self.assertIn('print-hidden-table',self.rules(towns(''),omit,media='print'))
+        self.assertIn('print-hidden-table',self.rules(towns(note)+body,omit+'@media print{section+*{display:none}}',media='print'))
+        # The same omission is not an unreadable page; hiding it silently, or hiding anything else, still is.
+        long=lambda how:'<section class="guide-shop-hours">'+how+'<div class="guide-print-omit"><p>'+('Kaupan aukioloajat. '*40)+'</p></div></section><p>Muu teksti luetaan paperilta.</p>'
+        self.assertNotIn('unreadable-page',self.rules(long(note),omit,media='print'))
+        self.assertIn('unreadable-page',self.rules(long(''),omit,media='print'))
+        self.assertIn('unreadable-page',self.rules(long(note),omit.replace('print{','screen{')))
+        self.assertIn('unreadable-page',self.rules(long(note)+'<p class="gone">'+('Jouluaaton ohjelma. '*40)+'</p>',omit+'@media print{.gone{display:none}}',media='print'))
         self.assertIn('print-hidden-row',self.rules(body,'@media print{tr:last-child{display:none}}',media='print'))
         self.assertIn('print-hidden-cell',self.rules(body,'@media print{td:last-child{display:none}}',media='print'))
         self.assertIn('inaccessible-table',self.rules(body,'td:last-child{display:none}'))

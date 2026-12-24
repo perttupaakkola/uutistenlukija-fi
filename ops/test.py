@@ -83,7 +83,8 @@ def worker_environment(work, offset_days):
                XDG_DATA_HOME=str(work / 'data'), XDG_CACHE_HOME=str(work / 'cache'),
                TMPDIR=str(work), PYTHONDONTWRITEBYTECODE='1', MALLOC_ARENA_MAX='1',
                PYTHONPATH=os.pathsep.join((str(ROOT / 'ops/test_runtime'), str(ROOT / 'tests/runtime'), str(ROOT), str(ROOT / 'tests'))),
-               UUT_TEST_RUNTIME='1', UUT_TEST_CLOCK_DAYS=str(offset_days))
+               UUT_TEST_RUNTIME='1', UUT_TEST_CLOCK_DAYS=str(offset_days),
+               UUTIS_READER_SLOT_SECONDS='120')
     # Node versions reserve very different amounts of ADDRESS space at start (real use is
     # bounded by the heap flag below). A launcher lifts the soft limit for node alone, so
     # the result does not depend on whose PATH started the suite.

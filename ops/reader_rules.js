@@ -62,6 +62,13 @@
     }
     return false;
   }
+  function leftOffPaper(e) {
+    // Shop hours print for the chosen town only (all of them take over 200 pages), and the paper says how.
+    // Without that visible note the same omission is a fault.
+    if(media!=='print'||!e.closest('.guide-shop-hours>.guide-print-omit'))return false;
+    const how=document.querySelector('.guide-shop-hours>.guide-print-note');
+    return !!how&&shown(how);
+  }
   function srOnly(e) {
     if(!e)return false;
     if(srCache.has(e))return srCache.get(e);
@@ -137,7 +144,7 @@
     // readable story links is not an unreadable page. If the card or its
     // headline is hidden too, its text contributes to the severe threshold.
     const supportingDeck=!!(visibleStoryTarget&&e.closest('p')&&!e.closest('.single-article'));
-    const token=main?.contains(e)?{selector:selector(e),component:component(e),text,visible,collapsed:collapsed(e)||repeated,supportingDeck}:null;
+    const token=main?.contains(e)?{selector:selector(e),component:component(e),text,visible,collapsed:collapsed(e)||repeated||leftOffPaper(e),supportingDeck}:null;
     if(token)tokens.push(token);
     if(!visible){if(main?.contains(e)&&media!=='print'&&!collapsed(e)&&!repeated)add('hidden-text',e,'Main text is hidden without a visible disclosure control',{text:text.slice(0,200)});continue;}
     const range=document.createRange();range.selectNodeContents(node);
@@ -239,9 +246,7 @@
   const tables=[];
   for(const table of document.querySelectorAll('main table')) {
     if(!shown(table)){
-      // Shop hours print for the chosen town only (all of them take over 200 pages), and the paper says how.
-      const omitted=table.closest('.guide-shop-hours>.guide-print-omit'),how=document.querySelector('.guide-shop-hours>.guide-print-note');
-      if(media==='print'&&omitted&&how&&shown(how))continue;
+      if(leftOffPaper(table))continue;
       if(table.rows.length){if(media==='print')add('print-hidden-table',table,'Printing hides an entire data table');else if(!collapsed(table))add('inaccessible-table',table,'Data table is hidden on screen');}
       continue;
     }

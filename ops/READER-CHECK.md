@@ -45,7 +45,9 @@ wrong explicit today/tomorrow or weekday/calendar promises,
 unsupported all-clear warning claims, unreachable tables (including lost print
 data in modes that check print), or unreadable main
 content. Unreadable means at least 30% and 80 characters of essential main text
-hidden. Optional card decks with readable story targets remain hidden-text
+hidden. Town shop hours that a guide leaves off paper do not count while the printed page
+says how to print one town. A picture is unsettled only if it is still loading after the
+page's own requests have finished and eight seconds have passed. Optional card decks with readable story targets remain hidden-text
 findings, but are not evidence that the whole index is unreadable. Hidden cards
 and hidden article bodies still count. Route, coverage and checker failures
 always refuse. `ops/rehearse.py` runs this check in every full rehearsal and retries checker trouble once.
@@ -132,8 +134,9 @@ separate from release regression decisions and is not run on content-only pairs.
 
 ## Validation and evidence
 
-Run the complete offline application gate with `ops/test.py`. It forbids network
-access and bounds address space, so rendered tests live in a separate serial suite:
+Run the complete offline application gate with `ops/test.py`. It includes the rendered
+rule tests in `ops/reader_browser_fixtures.py` (through `tests/test_reader_rules_in_browser.py`),
+but not the hook tests that compare two sites. Those and the two proofs run separately:
 
 ```sh
 nice -n 15 env -u PYTHONPATH /home/pertt/.hermes/hermes-agent/venv/bin/python -B \

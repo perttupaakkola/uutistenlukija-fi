@@ -4,7 +4,7 @@
 - Päivitetty: 2026-12-22
 - Ensisijainen lähde: [USNO: kuun vaiheet 2026–2027 (UTC, muunnettu Suomen aikaan)](https://aa.usno.navy.mil/data/MoonPhases)
 
-Seuraava täysikuu on 24.12.2026 klo 03.28 Suomen aikaa. Kuu näyttää täydeltä noin vuorokauden ennen ja jälkeen tarkan hetken.
+Seuraava täysikuu on 22.1.2027 klo 14.17 Suomen aikaa. Kuu näyttää täydeltä noin vuorokauden ennen ja jälkeen tarkan hetken.
 
 ## Täysikuu 2026–2027: kaikki päivät
 

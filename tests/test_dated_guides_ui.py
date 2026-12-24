@@ -80,6 +80,13 @@ class GuidePrinting(unittest.TestCase):
                 self.assertLessEqual(pages['town'], 6, pages)
                 self.assertLessEqual(pages['none'], 60, pages)
                 self.assertGreater(pages['none'], pages['town'], pages)
+                # The nightly check called this deliberate omission an unreadable page (24 Dec 2026).
+                reader.navigate(cdp, base+'/oppaat/joulu-2026/', 1366, 'light', 'print')
+                self.assertGreater(cdp.evaluate("document.querySelectorAll('.guide-print-omit').length"), 100)
+                severe = lambda: {f['rule'] for f in cdp.evaluate(reader.RULES)['findings']} & {'unreadable-page', 'print-hidden-table'}
+                self.assertEqual(severe(), set())
+                cdp.evaluate("document.querySelector('.guide-print-note').remove()")
+                self.assertEqual(severe(), {'unreadable-page', 'print-hidden-table'})
 
     def test_town_link_never_leaves_a_single_letter_at_320(self):
         # Use the real bundle, fonts, article link rules and complete event table.

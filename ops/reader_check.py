@@ -420,9 +420,12 @@ def slot_path():
 
 
 @contextmanager
-def browser_slot(path=None, seconds=25):
+def browser_slot(path=None, seconds=None):
     """Serialize browsers within one purpose (work, release or nightly)."""
     import fcntl
+    if seconds is None:
+        # The test suite has several browser files; each waits for its turn instead of failing.
+        seconds=float(os.environ.get('UUTIS_READER_SLOT_SECONDS','25'))
     with open(path or slot_path(),'a') as lock:
         deadline=time.monotonic()+seconds
         while True:
@@ -549,11 +552,24 @@ def pointer(cdp, selector):
                                             'clickCount': 1 if action != 'mouseMoved' else 0})
 
 
-def settle_page(cdp):
-    """Use the same bounded font/image wait after navigation and consent reload."""
-    cdp.evaluate("(async()=>{await document.fonts.ready;document.querySelectorAll('img').forEach(i=>i.loading='eager');"
-                 "await Promise.race([Promise.all([...document.images].map(i=>i.complete?0:new Promise(r=>{i.addEventListener('load',r,{once:true});i.addEventListener('error',r,{once:true})}))),"
-                 "new Promise(r=>setTimeout(r,2000))]);await new Promise(r=>setTimeout(r,80));})()")
+SETTLE_SECONDS = 8
+# Scripts add story rows and pictures after the load event. Count their requests until the body has arrived,
+# so the wait below cannot finish before those pictures exist. The page gets its own response unchanged.
+COUNT_REQUESTS = ("{window.__readerPending=0;const send=window.fetch;"
+                  "window.fetch=function(...a){window.__readerPending++;const done=()=>{window.__readerPending--;};"
+                  "return send.apply(this,a).then(r=>{r.clone().arrayBuffer().then(done,done);return r;},e=>{done();throw e;});};}")
+
+
+def settle_page(cdp, seconds=None):
+    """Bounded wait for fonts, script requests and every picture, including pictures added while waiting.
+
+    Ends when nothing is outstanding on three looks in a row; a picture that never arrives is still reported."""
+    limit = int((SETTLE_SECONDS if seconds is None else seconds)*1000)
+    cdp.evaluate("(async()=>{const end=performance.now()+"+str(limit)+",pause=ms=>new Promise(r=>setTimeout(r,ms));"
+                 "await Promise.race([document.fonts.ready,pause("+str(limit)+")]);"
+                 "for(let quiet=0;quiet<3&&performance.now()<end;){"
+                 "document.querySelectorAll('img').forEach(i=>{if(i.loading!=='eager')i.loading='eager';});"
+                 "quiet=!window.__readerPending&&[...document.images].every(i=>i.complete)?quiet+1:0;await pause(40);}})()")
 
 
 def navigate(cdp, url, width, theme, media='screen', now=None):
@@ -565,7 +581,7 @@ def navigate(cdp, url, width, theme, media='screen', now=None):
     source = "try{localStorage.setItem('uutistenlukija-theme'," + json.dumps(theme) + ");" \
              "localStorage.setItem('cookie_consent_v2',JSON.stringify({v:2,analytics:false}));" \
              "localStorage.removeItem('uutistenlukija_oma_kunta');}catch(_){}" \
-             "window.__readerTheme=" + json.dumps(theme) + ";window.__readerMedia=" + json.dumps(media) + ';'
+             "window.__readerTheme=" + json.dumps(theme) + ";window.__readerMedia=" + json.dumps(media) + ';' + COUNT_REQUESTS
     if now:
         source += "{const RealDate=Date;const fixed=" + str(int(now.timestamp() * 1000)) + ";" \
                   "window.Date=class extends RealDate{constructor(...a){super(...(a.length?a:[fixed]));}static now(){return fixed;}};}"
@@ -914,6 +930,8 @@ def inspect(cdp, base, pages, output, now, *, widths=(1366, 390), themes=('light
                     extra, actions = interaction(cdp,page,width,output/label if evidence else None,representative=True)
                     cdp.evaluate('window.__readerFacts='+json.dumps(facts))
                     cdp.evaluate('window.__readerSemantics='+json.dumps(semantics or {}))
+                if actions:
+                    settle_page(cdp)  # Controls can add rows with pictures.
                 measured = cdp.evaluate(RULES)
                 problems = measured['findings'] + date_findings(measured['dates'], now) + extra
                 if route_error:
@@ -923,6 +941,7 @@ def inspect(cdp, base, pages, output, now, *, widths=(1366, 390), themes=('light
                 if interactions and media == 'screen' and profile!='release':
                     after, actions = interaction(cdp, page, width, output / label if evidence else None,representative=profile=='release')
                     problems += after
+                    settle_page(cdp)
                     post = cdp.evaluate(RULES)
                     # Re-evaluate content after pickers and controls; deduplicate exact rows.
                     problems += post['findings']
