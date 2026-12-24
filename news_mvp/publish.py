@@ -1,6 +1,7 @@
 """One existing GitHub/Pages executor; SQLite remembers the exact release identity."""
 from news_mvp import bundle_io
 import base64
+import functools
 import hashlib
 import json
 import os
@@ -135,6 +136,59 @@ def ref_update_retry_count(previous_error, error):
     match=_REF_RETRY.match(previous_error or '')
     count=(int(match.group(1)) if match else 0)+1
     return count if count<=REF_UPDATE_RETRY_LIMIT else None
+
+
+# 24 Dec 2026 real case: site refresh 57a79351, commit 7608074721f7. GitHub answered the commit
+# POST with its id and the REST API kept serving the commit, its trees and its blobs, yet the
+# git storage behind it never had it (`git fetch <sha>`: 'not our ref') and every PATCH of main
+# answered 422 'Object does not exist' for 37 minutes. commit_objects_missing asks the REST API,
+# so it saw nothing wrong; the rebuild waited for two more 15-minute ticks and every article
+# waited behind it. That 422 is the git storage's own definite answer: main has not moved.
+# Give it about a minute to catch up, then drop the commit and rebuild it in the same tick.
+_COMMIT_NOT_STORED = re.compile(r'PATCH git/refs/heads/main: HTTP 422 .*Object does not exist', re.S)
+STORAGE_LAG_WAITS = (5, 10, 20, 40)
+
+
+def commit_not_stored(error):
+    return bool(_COMMIT_NOT_STORED.search(error if isinstance(error,str) else safe_error(error)))
+
+
+def fast_forward_main(commit):
+    """Move main to our commit, waiting out a short lag in GitHub's git storage.
+
+    Repeating this one PATCH is safe: it is not forced, names one fixed commit, and only the
+    definite 'Object does not exist' refusal (main not moved) is asked again.
+    """
+    refused = False
+    for wait in (*STORAGE_LAG_WAITS, None):
+        try:
+            answer = api('git/refs/heads/main',{'sha':commit,'force':False},method='PATCH')
+        except Exception as error:
+            late = _deadline is not None and time.monotonic() >= _deadline
+            if wait is None or late or not commit_not_stored(error):raise
+            refused = True
+            time.sleep(wait)
+            continue
+        if refused:
+            print('Upload retry recovered: git/refs after HTTP 422 object lag',file=sys.stderr,flush=True)
+        return answer
+
+
+def rebuild_unstored_commit(step):
+    """Run a release step once more when it dropped a commit GitHub never stored.
+
+    Once per tick only: during the 24 Nov disruption rebuilt commits were lost as well, so
+    further rebuilds keep the distance between ticks and stay within ORPHAN_REBUILD_LIMIT.
+    """
+    @functools.wraps(step)
+    def run(*args, **kwargs):
+        result = step(*args, **kwargs)
+        if isinstance(result,dict) and result.pop('rebuild_now',False):
+            print('Unstored commit dropped; rebuilding it in the same tick',file=sys.stderr,flush=True)
+            result = step(*args, **kwargs)
+            if isinstance(result,dict):result.pop('rebuild_now',None)
+        return result
+    return run
 
 
 ORPHAN_REBUILD_LIMIT = 3
@@ -1743,9 +1797,10 @@ def site_refresh_ref_failure(store, row, error, created_now):
     """
     previous = _REF_RETRY.match(row.get('error') or '')
     rebuilds = orphan_rebuild_count(row.get('error'))
-    if (not created_now and rebuilds is not None and
+    unstored = commit_not_stored(error)  # already asked again for about a minute
+    if rebuilds is not None and (unstored or (not created_now and
             ((previous and int(previous.group(1)) >= 2) or
-             commit_objects_missing(row['remote_commit']))):
+             commit_objects_missing(row['remote_commit'])))):
         try:
             moved = api('git/ref/heads/main')['object']['sha'] == row['remote_commit']
         except Exception:
@@ -1759,6 +1814,7 @@ def site_refresh_ref_failure(store, row, error, created_now):
                      f'{row["remote_commit"][:12]} (lost objects); rebuilding',
                      row['id'], row['remote_commit']))
             return {'status':'preparation_continues','site_refresh_id':row['id'],
+                    'rebuild_now':unstored,
                     'reason':'Commit objects missing on GitHub; rebuilding commit'}
     count = ref_update_retry_count(row.get('error'), error)
     if count is None:
@@ -1797,6 +1853,7 @@ def _refresh_bundle(store, job, publication, state, source_commit, refresh_id, r
     return site, receipt
 
 
+@rebuild_unstored_commit
 def site_refresh(config, config_path):
     """Ship the committed renderer/assets with a deployed article as immutable anchor."""
     state = config['state_dir']
@@ -1925,7 +1982,7 @@ def site_refresh(config, config_path):
                             'remote_commit':row['remote_commit']}
                 external_started = True
                 try:
-                    api('git/refs/heads/main',{'sha':row['remote_commit'],'force':False},method='PATCH')
+                    fast_forward_main(row['remote_commit'])
                 except Exception as error:
                     handled = site_refresh_ref_failure(store, row, error, created_now)
                     if handled is not None:
@@ -2108,6 +2165,7 @@ def _retire_outdated_policy(store, job, error):
     return {'status': 'policy_changed_before_publication', 'job_id': job['id']}
 
 
+@rebuild_unstored_commit
 def publish(store,job,state,config_path):
     ensure_table(store);guard(config_path)
     source_amendment.require_idle(store)
@@ -2205,7 +2263,7 @@ def publish(store,job,state,config_path):
             try:
                 current=api('git/ref/heads/main')['object']['sha']
                 if current!=row['remote_commit']:
-                    api('git/refs/heads/main',{'sha':row['remote_commit'],'force':False},method='PATCH')
+                    fast_forward_main(row['remote_commit'])
             except Exception as error:
                 # 24 Nov 2026 real case: article f8bf45e1's commit ac6bf17b was
                 # created, then GitHub answered the fast-forward PATCH of main
@@ -2225,16 +2283,20 @@ def publish(store,job,state,config_path):
                 # commit references objects GitHub lost: rebuild it as well.
                 # 24 Nov 06:32: a commit created seconds earlier in this same
                 # tick was judged lost (GitHub not yet serving its tree) and
-                # dropped. A fresh commit only gets the bounded ref retry; the
-                # lost-object rebuild is decided on a later tick.
+                # dropped. A fresh commit is only dropped on the git storage's own
+                # answer, repeated for about a minute (commit_not_stored).
                 previous=_REF_RETRY.match(row.get('error') or '')
                 rebuilds=orphan_rebuild_count(row.get('error'))
-                if not external_started and rebuilds is not None and ((previous and int(previous.group(1))>=2)
-                                             or commit_objects_missing(row['remote_commit'])):
+                unstored=commit_not_stored(error)
+                if rebuilds is not None and (unstored or (not external_started and ((previous and int(previous.group(1))>=2)
+                                             or commit_objects_missing(row['remote_commit'])))):
+                    # A commit GitHub lost is not a failed attempt of the article: the three
+                    # attempts stopped f8bf45e1 for good on 24 Nov. Rebuilds have their own limit.
                     with release_state.record(store.db, row):store.db.execute(
-                        "UPDATE publications SET remote_commit=NULL,status='preparing',error=? WHERE job_id=? AND remote_commit=?",
+                        "UPDATE publications SET remote_commit=NULL,status='preparing',attempts=max(attempts-1,0),error=? WHERE job_id=? AND remote_commit=?",
                         (f'OrphanCommit {rebuilds}: GitHub cannot fast-forward to {row["remote_commit"][:12]} (lost objects); rebuilding',job['id'],row['remote_commit']))
-                    return {'status':'preparation_continues','job_id':job['id'],'reason':'Commit tree missing on GitHub; rebuilding commit'}
+                    return {'status':'preparation_continues','job_id':job['id'],'rebuild_now':unstored,
+                            'reason':'Commit tree missing on GitHub; rebuilding commit'}
                 count=ref_update_retry_count(row.get('error'),error)
                 if count is None:raise
                 # Carry the rebuild count forward so rebuilds stay bounded.
@@ -2373,6 +2435,8 @@ def publish(store,job,state,config_path):
         if isinstance(error,UncommittedPreparationError) and not saved['remote_commit']:
             outcome='preparing'
         transient=upstream_outage_count(error,store,job['id'])
+        lost=_ORPHAN.search(row.get('error') or '')
+        lost=f'OrphanCommit {lost.group(1)}: ' if lost else ''
         if transient is not None and not saved['remote_commit']:
             # 30 Oct: GitHub had a service disruption and answered blob uploads
             # with HTTP 500 even after the in-call retries. An upstream outage
@@ -2383,14 +2447,14 @@ def publish(store,job,state,config_path):
             # count applies again so a persistent fault still stops.
             with release_state.record(store.db, row):store.db.execute(
                 "UPDATE publications SET status='preparing',error=?,attempts=CASE WHEN ? THEN max(attempts-1,0) ELSE attempts END WHERE job_id=?",
-                (f'Transient {transient}: '+safe_error(error),1 if external_started else 0,job['id']))
+                (f'Transient {transient}: '+lost+safe_error(error),1 if external_started else 0,job['id']))
             return {'status':'preparation_continues','job_id':job['id'],'reason':'Upstream outage: '+safe_error(error)}
         if isinstance(error,PreparationDeferred) and not saved['remote_commit']:
             # A budget stop is not a failed attempt: blob checkpoints keep the
             # progress, so refund the attempt and let the next tick resume.
             with release_state.record(store.db, row):store.db.execute(
                 "UPDATE publications SET status='preparing',error=?,attempts=CASE WHEN ? THEN max(attempts-1,0) ELSE attempts END WHERE job_id=?",
-                ('Deferred: '+safe_error(error),1 if external_started else 0,job['id']))
+                ('Deferred: '+lost+safe_error(error),1 if external_started else 0,job['id']))
             return {'status':'preparation_continues','job_id':job['id'],'reason':str(error)}
         with release_state.record(store.db, row):store.db.execute("UPDATE publications SET status=?,error=? WHERE job_id=?",(outcome,safe_error(error),job['id']))
         raise

@@ -107,7 +107,7 @@ class FreshCommitAndBound(unittest.TestCase):
     def test_fresh_commit_not_rebuilt_and_rebuild_count_carried(self):
         import inspect, news_mvp.publish as p
         src=inspect.getsource(p.publish)
-        self.assertIn('if not external_started and rebuilds is not None', src)
+        self.assertIn('if rebuilds is not None and (unstored or (not external_started and', src)
         self.assertIn("carried=f'OrphanCommit {orphan.group(1)}: '", src)
         carried='RefUpdateRetry 1: OrphanCommit 2: RuntimeError: GitHub PATCH git/refs/heads/main: HTTP 500'
         self.assertEqual(p.orphan_rebuild_count(carried),3)
