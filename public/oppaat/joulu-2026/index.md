@@ -1,7 +1,7 @@
 # Joulu 2026: jouluaatto to 24.12. – välipäivät, arkipyhät ja uusivuosi pe 1.1.2027
 
 - Kanoninen sivu: https://uutistenlukija.fi/oppaat/joulu-2026/
-- Päivitetty: 2026-12-23
+- Päivitetty: 2026-12-24
 - Ensisijainen lähde: [Helsingin yliopiston almanakkatoimisto: almanakka, pyhä- ja liputuspäivät](https://almanakka.helsinki.fi/)
 
 Joulu 2026 osuu torstaista lauantaihin: jouluaatto on torstaina 24.12., joulupäivä perjantaina 25.12. ja tapaninpäivä lauantaina 26.12.2026 (viikko 52). Välipäivät ovat ma 28.–to 31.12., uudenvuodenpäivä on perjantaina 1.1.2027 ja loppiainen keskiviikkona 6.1.2027. Jos työskentelet maanantaista perjantaihin ja jouluaatto sekä pyhät ovat vapaita, neljä vapaata välipäivää riittää yhtenäiseen lomaan jouluaatosta sunnuntaihin 3.1.2027.
@@ -91,7 +91,7 @@ Tapaninpäivä on lauantai 26.12.2026. Tähän on koottu 70 yleisölle avointa t
 
 ## Kaupat, Alko ja kauppakeskukset jouluna 2026
 
-Jouluaatto on torstai 24.12., joulupäivä perjantai 25.12. ja tapaninpäivä lauantai 26.12.2026. Liikkeen aukiolo voi poiketa kauppakeskuksen ajoista. Tarkista aika nimen linkistä. Merkintä ”ei tietoa” tarkoittaa, ettei oppaassa ole kyseisen päivän aikaa. Prismojen joulun ajat on tarkistettu myymälöiden omilta S-kaupat-sivuilta 15.–16.12.2026, K-Citymarketien ajat kauppojen omilta K-Ruoka-sivuilta 2.–17.12.2026 ja kaikkien 209 Lidlin ajat myymälöiden omilta Lidl-sivuilta 15.12.2026 (useimmat Lidlit ovat jouluaattona auki klo 7–16 tai 7–17, joulupäivänä kiinni ja tapaninpäivänä auki); 394 S-marketin ajat myymälöiden omilta S-kaupat-sivuilta 15.12.2026 (mukana ne S-marketit, joiden osuuskauppa oli jo merkinnyt joulun poikkeusajat), 360 Salen ja Alepan ajat samoin myymälöiden omilta S-kaupat-sivuilta 15.12.2026 ja 92 K-Supermarketin ajat kauppojen omilta K-Ruoka-sivuilta 11.–17.12.2026 (mukana ne, jotka olivat jo merkinneet jouluaaton ajat) sekä 207 Tokmannin ajat myymälöiden omilta Tokmanni-sivuilta 16.12.2026 (useimmat Tokmannit ovat jouluaattona auki klo 8–16, joulupäivänä kiinni ja tapaninpäivänä auki); pääkaupunkiseudun Prismat ovat HOK-Elannon kohdassa. Prismojen, S-markettien, Salejen ja Alepojen uudenvuodenaaton (to 31.12.) ja uudenvuodenpäivän (pe 1.1.2027) ajat on poimittu samoilta S-kaupat-sivuilta 17.12.2026 niille myymälöille, jotka olivat jo merkinneet ne; ne näkyvät kaupungin kohdalla taulukon alla.
+Jouluaatto on torstai 24.12., joulupäivä perjantai 25.12. ja tapaninpäivä lauantai 26.12.2026. Liikkeen aukiolo voi poiketa kauppakeskuksen ajoista. Tarkista aika nimen linkistä. Merkintä ”ei tietoa” tarkoittaa, ettei oppaassa ole kyseisen päivän aikaa. Prismojen joulun ajat on tarkistettu myymälöiden omilta S-kaupat-sivuilta 15.–16.12.2026, K-Citymarketien ajat kauppojen omilta K-Ruoka-sivuilta 2.–17.12.2026 ja kaikkien 209 Lidlin ajat myymälöiden omilta Lidl-sivuilta 15.12.2026 (useimmat Lidlit ovat jouluaattona auki klo 7–16 tai 7–17, joulupäivänä kiinni ja tapaninpäivänä auki); 394 S-marketin ajat myymälöiden omilta S-kaupat-sivuilta 15.12.2026 (mukana ne S-marketit, joiden osuuskauppa oli jo merkinnyt joulun poikkeusajat), 360 Salen ja Alepan ajat samoin myymälöiden omilta S-kaupat-sivuilta 15.12.2026 ja 92 K-Supermarketin ajat kauppojen omilta K-Ruoka-sivuilta 11.–17.12.2026 (mukana ne, jotka olivat jo merkinneet jouluaaton ajat) sekä 207 Tokmannin ajat myymälöiden omilta Tokmanni-sivuilta 16.12.2026 (useimmat Tokmannit ovat jouluaattona auki klo 8–16, joulupäivänä kiinni ja tapaninpäivänä auki); pääkaupunkiseudun Prismat ovat HOK-Elannon kohdassa. Prismojen, S-markettien, Salejen ja Alepojen uudenvuodenaaton (to 31.12.) ja uudenvuodenpäivän (pe 1.1.2027) ajat on poimittu samoilta S-kaupat-sivuilta 17.12.2026 niille myymälöille, jotka olivat jo merkinneet ne; ne näkyvät kaupungin kohdalla taulukon alla. Kaikkien 820 S-ryhmän kaupan joulu-, tapanin- ja uudenvuodenpäivän ajat tarkistettiin uudelleen 24.12.2026.
 
 Alko, HOK-Elanto ja Posti
 
@@ -1167,7 +1167,7 @@ Alko, HOK-Elanto ja Posti
 | [Sale Länkipohja Jämsä](https://www.s-kaupat.fi/myymala/sale-lankipohja-jamsa/501271928) | 9–16 | 12–16 | 11–16 |
 | [Tokmanni Jämsä](https://www.tokmanni.fi/store/jamsa) | 8–16 | suljettu | 10–18 |
 
-- **S-market Jämsänkoski** – uudenvuodenaattona 9–22, uudenvuodenpäivänä 7–22 (S-kaupat 17.12.2026)
+- **S-market Jämsänkoski** – uudenvuodenaattona 9–22 (S-kaupat 17.12.2026)
 - **Sale Länkipohja Jämsä** – uudenvuodenaattona 9–20, uudenvuodenpäivänä 11–16 (S-kaupat 17.12.2026)
 - **Tokmanni Jämsä** – tarkistettu myymälän omalta sivulta 16.12.2026
 
@@ -1452,7 +1452,7 @@ Alko, HOK-Elanto ja Posti
 | [Lidl Myllytie 3](https://www.lidl.fi/s/fi-FI/myymaelaet/kempele/myllytie-3/) | 7–16 | suljettu | 9–20 |
 | [S-market Kempele](https://www.s-kaupat.fi/myymala/s-market-kempele/726283697) | 7–18 | 11–19 | 9–22 |
 | [S-market Zeniitti](https://www.s-kaupat.fi/myymala/s-market-zeniitti/726728751) | 7–18 | 11–19 | 8–22 |
-| [Sale Linnakangas](https://www.s-kaupat.fi/myymala/sale-linnakangas/726240982) | 7–16 | 11–19 | 7–22 |
+| [Sale Linnakangas](https://www.s-kaupat.fi/myymala/sale-linnakangas/726240982) | 7–16 | 11–19 | 9–22 |
 
 - **Zeppelin** – uudenvuodenaattona 7–18 ja uudenvuodenpäivänä 11–18, Prisman ja liikkeiden omat ajat voivat poiketa, tarkistettu 12.12.2026
 - **Prisma Zeppelin Kempele** – uudenvuodenaattona 7–21, uudenvuodenpäivänä 9–21 (S-kaupat 17.12.2026)
@@ -1660,7 +1660,7 @@ Alko, HOK-Elanto ja Posti
 | [Tokmanni Kotka Jumalniemi](https://www.tokmanni.fi/store/kotka-jumalniemi) | 8–16 | suljettu | 10–18 |
 | [Tokmanni Kotka Kotkansaari](https://www.tokmanni.fi/store/kotkansaari-kotka) | 8–16 | suljettu | 10–18 |
 
-- **Prisma Kotka** – uudenvuodenaattona 8–22, uudenvuodenpäivänä 7–22 (S-kaupat 17.12.2026)
+- **Prisma Kotka** – uudenvuodenaattona 8–22 (S-kaupat 17.12.2026)
 - **S-market Karhula** – uudenvuodenaattona 7–21, uudenvuodenpäivänä 9–20 (S-kaupat 17.12.2026)
 - **S-market Karhuvuori** – uudenvuodenaattona 7–21, uudenvuodenpäivänä 10–19 (S-kaupat 17.12.2026)
 - **S-market Pasaati Kotka** – uudenvuodenaattona 7–18, uudenvuodenpäivänä suljettu (S-kaupat 17.12.2026)
@@ -1875,9 +1875,7 @@ Alko, HOK-Elanto ja Posti
 | [Sale Ruka](https://www.s-kaupat.fi/myymala/sale-ruka/517608261) | 7–17 | 12–18 | 12–18 |
 | [Tokmanni Kuusamo](https://www.tokmanni.fi/store/kuusamo) | 8–16 | suljettu | ei tietoa |
 
-- **Prisma Kuusamo** – uudenvuodenaattona 8–21, uudenvuodenpäivänä 8–21 (S-kaupat 17.12.2026)
 - **K-Citymarket Kuusamo** – uudenvuodenaattona 8–21, uudenvuodenpäivänä 8–21, tarkistettu kaupan omalta sivulta 11.12.2026
-- **Sale Ruka** – uudenvuodenaattona 8–21, uudenvuodenpäivänä 8–21 (S-kaupat 17.12.2026)
 - **Tokmanni Kuusamo** – tarkistettu myymälän omalta sivulta 16.12.2026
 
 ### Kyyjärvi
@@ -2183,7 +2181,7 @@ Alko, HOK-Elanto ja Posti
 | --- | --- | --- | --- |
 | [Prisma Loimaa](https://www.s-kaupat.fi/myymala/prisma-loimaa/697949170) | 7–18 | 9–22 | 7–22 |
 | [Lidl Kartanomäenkatu 4](https://www.lidl.fi/s/fi-FI/myymaelaet/loimaa/kartanomaeenkatu-4/) | 7–16 | suljettu | 8–21 |
-| [Sale Alastaro](https://www.s-kaupat.fi/myymala/sale-alastaro/725873045) | 8–16 | 9–17 | 9–22 |
+| [Sale Alastaro](https://www.s-kaupat.fi/myymala/sale-alastaro/725873045) | 8–16 | 10–19 | 9–22 |
 | [Tokmanni Loimaa](https://www.tokmanni.fi/store/loimaa) | 8–16 | suljettu | 10–18 |
 
 - **Prisma Loimaa** – uudenvuodenaattona 7–22, uudenvuodenpäivänä 9–22 (S-kaupat 17.12.2026)
@@ -2240,7 +2238,7 @@ Alko, HOK-Elanto ja Posti
 | Myymälä | 24.12. | 25.12. | 26.12. |
 | --- | --- | --- | --- |
 | [S-market Jomala](https://www.s-kaupat.fi/myymala/s-market-jomala/697945376) | 16 asti (yöllä auki) | 9–22 | 9–22 |
-| [Sale Varuboden City](https://www.s-kaupat.fi/myymala/sale-varuboden-city/725873038) | 7–15 | 10–22 | 10–22 |
+| [Sale Varuboden City](https://www.s-kaupat.fi/myymala/sale-varuboden-city/725873038) | 7–15 | 10–22 | suljettu |
 | [K-Supermarket Mathis-Hallen](https://www.k-ruoka.fi/kauppa/k-supermarket-mathis-hallen/aukioloajat) | 8–13 | 11–16 | 10–22 |
 
 - **S-market Jomala** – uudenvuodenaattona 6–22, uudenvuodenpäivänä 9–24 (S-kaupat 17.12.2026)
@@ -2602,7 +2600,7 @@ Alko, HOK-Elanto ja Posti
 | [S-market Herkku Oulu](https://www.s-kaupat.fi/myymala/s-market-herkku-oulu/720566314) | 7–15 | suljettu | 9–22 |
 | [S-market Hiukkavaara](https://www.s-kaupat.fi/myymala/s-market-hiukkavaara/726722520) | 7–18 | 11–19 | 8–23 |
 | [S-market Jääli](https://www.s-kaupat.fi/myymala/s-market-jaali/726638148) | 7–18 | 11–19 | 8–22 |
-| [S-market Kaukovainio](https://www.s-kaupat.fi/myymala/s-market-kaukovainio/726014021) | 7–18 | 11–19 | 9–22 |
+| [S-market Kaukovainio](https://www.s-kaupat.fi/myymala/s-market-kaukovainio/726014021) | 7–18 | 11–18 | 9–22 |
 | [S-market Kello](https://www.s-kaupat.fi/myymala/s-market-kello/503142853) | 7–18 | 11–19 | 9–22 |
 | [S-market Kiiminki](https://www.s-kaupat.fi/myymala/s-market-kiiminki/685838229) | 7–18 | 11–19 | 9–22 |
 | [S-market Oulunsalo](https://www.s-kaupat.fi/myymala/s-market-oulunsalo/503141962) | 7–18 | 11–19 | 9–22 |
@@ -2617,7 +2615,7 @@ Alko, HOK-Elanto ja Posti
 | [Sale Höyhtyä](https://www.s-kaupat.fi/myymala/sale-hoyhtya/503139479) | 7–18 | 11–19 | 9–23 |
 | [Sale Keiska, Haukipudas](https://www.s-kaupat.fi/myymala/sale-keiska-haukipudas/616419610) | 6–18 | 11–19 | 9–23 |
 | [Sale Kuivasjärvi](https://www.s-kaupat.fi/myymala/sale-kuivasjarvi/500355870) | 7–18 | 11–19 | 9–21 |
-| [Sale Maikkula](https://www.s-kaupat.fi/myymala/sale-maikkula/603215807) | 7–18 | 11–19 | 9–22 |
+| [Sale Maikkula](https://www.s-kaupat.fi/myymala/sale-maikkula/603215807) | 7–18 | 10–19 | 9–22 |
 | [Sale Myllyoja](https://www.s-kaupat.fi/myymala/sale-myllyoja/516528676) | 7–18 | 11–19 | 9–22 |
 | [Sale Mäntylä Oulu](https://www.s-kaupat.fi/myymala/sale-mantyla-oulu/603159633) | 7–18 | 11–19 | 9–22 |
 | [Sale Puistolinna](https://www.s-kaupat.fi/myymala/sale-puistolinna/726135798) | 7–18 | 11–19 | 9–22 |
@@ -2649,7 +2647,7 @@ Alko, HOK-Elanto ja Posti
 - **K-Citymarket Oulu Kaakkuri** – uudenvuodenaattona 7–21, uudenvuodenpäivänä 10–21, tarkistettu kaupan omalta sivulta 2.12.2026
 - **S-market Haukipudas** – uudenvuodenaattona 7–21, uudenvuodenpäivänä 9–22 (S-kaupat 17.12.2026)
 - **S-market Herkku Oulu** – uudenvuodenaattona 7–21, uudenvuodenpäivänä 9–22 (S-kaupat 17.12.2026)
-- **S-market Hiukkavaara** – uudenvuodenaattona 6.30–21, uudenvuodenpäivänä 6.30–23 (S-kaupat 17.12.2026)
+- **S-market Hiukkavaara** – uudenvuodenaattona 6.30–21 (S-kaupat 17.12.2026)
 - **S-market Jääli** – uudenvuodenaattona 7–21, uudenvuodenpäivänä 8–22 (S-kaupat 17.12.2026)
 - **S-market Kaukovainio** – uudenvuodenaattona 7–21, uudenvuodenpäivänä 9–22 (S-kaupat 17.12.2026)
 - **S-market Kello** – uudenvuodenaattona 7–21, uudenvuodenpäivänä 9–22 (S-kaupat 17.12.2026)
@@ -3021,7 +3019,7 @@ Alko, HOK-Elanto ja Posti
 
 | Myymälä | 24.12. | 25.12. | 26.12. |
 | --- | --- | --- | --- |
-| [S-market Pälkäne](https://www.s-kaupat.fi/myymala/s-market-palkane/501175962) | 8–16 | 12–19 | 9–2 |
+| [S-market Pälkäne](https://www.s-kaupat.fi/myymala/s-market-palkane/501175962) | 8–16 | 12–19 | 9–22 |
 | [K-Supermarket Pälkäne](https://www.k-ruoka.fi/kauppa/k-supermarket-palkane/aukioloajat) | 8–14 | 10–19 | 10–21 |
 | [Tokmanni Pälkäne](https://www.tokmanni.fi/store/tokmanni-palkane) | 8–16 | suljettu | 11–18 |
 
@@ -3108,7 +3106,7 @@ Alko, HOK-Elanto ja Posti
 | --- | --- | --- | --- |
 | [S-market Ranua](https://www.s-kaupat.fi/myymala/s-market-ranua/726517713) | 7–16 | 12–18 | 7–22 |
 
-- **S-market Ranua** – uudenvuodenaattona 7–21, uudenvuodenpäivänä 7–22 (S-kaupat 17.12.2026)
+- **S-market Ranua** – uudenvuodenaattona 7–21 (S-kaupat 17.12.2026)
 
 ### Rauma
 
@@ -3216,7 +3214,7 @@ Alko, HOK-Elanto ja Posti
 - **S-market Saarenkylä** – uudenvuodenaattona 6.30–22, uudenvuodenpäivänä 9–22 (S-kaupat 17.12.2026)
 - **Sale Korkalovaara** – uudenvuodenaattona 7–21, uudenvuodenpäivänä 9–22 (S-kaupat 17.12.2026)
 - **Sale Muurola** – uudenvuodenaattona 7–21, uudenvuodenpäivänä 9–21 (S-kaupat 17.12.2026)
-- **Sale Rantavitikka** – uudenvuodenaattona 7–21, uudenvuodenpäivänä 7–24 (S-kaupat 17.12.2026)
+- **Sale Rantavitikka** – uudenvuodenaattona 7–21 (S-kaupat 17.12.2026)
 - **K-Supermarket Ounasvaara** – uudenvuodenaattona 6.30–21, tarkistettu kaupan omalta sivulta 16.12.2026
 - **Tokmanni Rovaniemi Eteläkeskus** – tarkistettu myymälän omalta sivulta 16.12.2026
 - **Tokmanni Rovaniemi Revontuli** – tarkistettu myymälän omalta sivulta 16.12.2026
@@ -3420,7 +3418,7 @@ Alko, HOK-Elanto ja Posti
 | [Sale Kestilä](https://www.s-kaupat.fi/myymala/sale-kestila/502135734) | 8–16 | 11–19 | 9–22 |
 | [Sale Rantsila](https://www.s-kaupat.fi/myymala/sale-rantsila/502048929) | 7–16 | 9–21 | 9–21 |
 
-- **S-market Pulkkila** – uudenvuodenaattona 7–21, uudenvuodenpäivänä 6–22 (S-kaupat 17.12.2026)
+- **S-market Pulkkila** – uudenvuodenaattona 7–21 (S-kaupat 17.12.2026)
 - **Sale Kestilä** – uudenvuodenaattona 8–21, uudenvuodenpäivänä 9–21 (S-kaupat 17.12.2026)
 
 ### Siilinjärvi
@@ -3491,7 +3489,7 @@ Alko, HOK-Elanto ja Posti
 | Myymälä | 24.12. | 25.12. | 26.12. |
 | --- | --- | --- | --- |
 | [Lidl Hämeentie 6](https://www.lidl.fi/s/fi-FI/myymaelaet/somero/haemeentie-6/) | 7–17 | suljettu | 8–21 |
-| [S-market Somero](https://www.s-kaupat.fi/myymala/s-market-somero/502853294) | 9–15 | 9–21 | 7–21 |
+| [S-market Somero](https://www.s-kaupat.fi/myymala/s-market-somero/502853294) | 9–15 | 9–21 | 9–21 |
 | [Tokmanni Somero](https://www.tokmanni.fi/store/somero) | 8–16 | suljettu | 10–18 |
 
 - **Tokmanni Somero** – tarkistettu myymälän omalta sivulta 16.12.2026
@@ -3867,7 +3865,7 @@ Alko, HOK-Elanto ja Posti
 
 | Myymälä | 24.12. | 25.12. | 26.12. |
 | --- | --- | --- | --- |
-| [S-market Tyrnävä](https://www.s-kaupat.fi/myymala/s-market-tyrnava/502115033) | 7–18 | 11–19 | 9–21 |
+| [S-market Tyrnävä](https://www.s-kaupat.fi/myymala/s-market-tyrnava/502115033) | 7–18 | 12–18 | 9–21 |
 
 - **S-market Tyrnävä** – uudenvuodenaattona 7–21, uudenvuodenpäivänä 9–21 (S-kaupat 17.12.2026)
 
@@ -4283,7 +4281,7 @@ Kun jaat linkin, mainitse Uutistenlukija ja tietojen päiväys.
 ### Alko, HOK-Elanto ja Posti
 
 - **Alko:** su 20.12. sunnuntaiaukiolon mukaan, ke 23.12. perjantain aukiolon mukaan (vähintään klo 18), **jouluaattona to 24.12. kaikki myymälät klo 9–13**, joulupäivänä pe 25.12. kaikki kiinni, tapaninpäivänä la 26.12. ja su 27.12. myymälän sunnuntaiaukiolon mukaan. Uudenvuodenaattona to 31.12. lauantaiaukiolon mukaan, vähintään klo 18, ja uudenvuodenpäivänä pe 1.1.2027 sunnuntaiaukiolon mukaan. ([Alko: aukioloajat juhlapyhinä 2026](https://www.alko.fi/fi/palvelut/asiointi-myymalassa/aukioloajat))
-- **Ruokakaupat pääkaupunkiseudulla (HOK-Elanto):** Prismat ovat auki 18.–23.12. klo 6–24, jouluaattona 6–18, joulupäivänä 10–21 ja tapaninpäivänä 6–24; Prismat Itäkeskus, Kaari, Kerava, Olari ja Tripla palvelevat ympäri vuorokauden. S-marketit ovat aattona auki vähintään 7–16 ja tapaninpäivänä lauantain ajoin; joulupäivänä useimmat ovat auki supistetusti, osa kiinni. Alepat ovat aattona auki vähintään 9–15 ja joulupäivänä kiinni (paitsi 24 h -myymälät). Sokos Helsinki on aattona auki 8–12, joulupäivänä kiinni ja tapaninpäivänä 12–18; Sokos Kaari aattona 8–12, joulupäivänä kiinni ja tapaninpäivänä 10–18; uudenvuodenaattona molemmat 9–18. Food Market Herkku on aattona auki 9–14, joulupäivänä kiinni, tapaninpäivänä 11–18 ja uudenvuodenaattona 8–18. Ruoan verkkokaupan (S-kaupat) kotiinkuljetuksia toimitetaan aattona klo 13 asti, joulupäivälle ei nouto- eikä toimitustilauksia. ([HOK-Elanto](https://hok-elanto.fi/artikkeli/joulun-ja-uuden-vuoden-aukioloajat-2026))
+- **Ruokakaupat pääkaupunkiseudulla (HOK-Elanto):** Prismat ovat auki 18.–23.12. klo 6–24, jouluaattona 6–18, joulupäivänä 10–21 ja tapaninpäivänä 6–24; Prismat Itäkeskus, Kaari, Kerava, Olari ja Tripla palvelevat ympäri vuorokauden. S-marketit ovat aattona auki vähintään 7–16 ja tapaninpäivänä lauantain ajoin; joulupäivänä useimmat ovat auki supistetusti, osa kiinni. Alepat ovat aattona auki vähintään 9–15 ja joulupäivänä kiinni (paitsi 24 h -myymälät). Uudenvuodenpäivänä 1.1. S-marketit ja Alepat ovat auki sunnuntain aukioloajoin; Sokos Helsinki, Sokos Kaari ja Food Market Herkku ovat kiinni. Sokos Helsinki on aattona auki 8–12, joulupäivänä kiinni ja tapaninpäivänä 12–18; Sokos Kaari aattona 8–12, joulupäivänä kiinni ja tapaninpäivänä 10–18; uudenvuodenaattona molemmat 9–18. Food Market Herkku on aattona auki 9–14, joulupäivänä kiinni, tapaninpäivänä 11–18 ja uudenvuodenaattona 8–18. Ruoan verkkokaupan (S-kaupat) kotiinkuljetuksia toimitetaan aattona klo 13 asti, joulupäivälle ei nouto- eikä toimitustilauksia. ([HOK-Elanto](https://hok-elanto.fi/artikkeli/joulun-ja-uuden-vuoden-aukioloajat-2026))
 
 **Posti:** valtaosa Posteista on kumppaniliikkeissä (kaupat, kioskit), ja ne palvelevat joulun ajan kumppanin omien aukioloaikojen mukaan; pakettiautomaatteja on yli 2 300. Postin omat myymälät (Helsingin Postitalo Elielinaukio 2 F, Runeberginkatu 58 ja Kauniaistentie 7) ovat aatonaattona ke 23.12. ja uudenvuodenaattona to 31.12. auki: Postitalo klo 8–18, Runeberginkatu ja Kauniainen klo 11–18. Jouluna 24.–27.12. sekä uudenvuodenpäivänä 1.1. ja loppiaisena 6.1. omat myymälät ovat kiinni. Kotimaan joulupakettien viimeiset jättöpäivät ovat [joulupakettioppaassa](https://uutistenlukija.fi/oppaat/joulupaketit-2026/) ([Posti 30.11.2026](https://www.posti.fi/ajankohtaista-postilla/postin-aukioloajat-jouluna-ja-loppuvuoden-pyhina-2026)). Tarkista apteekin pyhäpäivien aukioloajat apteekin omalta sivulta.
 
