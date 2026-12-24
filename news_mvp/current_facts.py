@@ -8,6 +8,8 @@ import re
 from . import frontpage
 
 FILE = 'data/current-facts.json'
+# The times FMI ends a title with: ", ke 18.00 - to 0.00" or ", ke 10.00 - 15.00".
+TITLE_TIMES = re.compile(r', [a-zäö]{2} \d{1,2}\.\d{2} - (?:[a-zäö]{2} )?\d{1,2}\.\d{2}$')
 # Pages stop showing warnings two hours after they were fetched (activeWarningsFor in
 # oma-kunta.js, tanaan.js and frontpage.js). Renew the check time before that, allowing for
 # a long story tick, but never merely because one more tick has checked the feed.
@@ -50,8 +52,16 @@ def shown(header, facts):
 
 
 def _in_force(warnings, now):
-    """Pages hide a warning themselves when it expires; that needs no release."""
-    return warnings and {code: [row for row in rows if frontpage.date(row[0]) > now] for code, rows in warnings.items()}
+    """Pages hide a warning themselves when it expires; that needs no release.
+
+    Nor does a new start for a warning already in force: FMI moves it to the issue time at
+    every re-issue, in the title too ("ke 18.00 - to 0.00" became "ke 17.54 - to 0.00" and then
+    "ke 20.16 - to 0.00" on 23 Dec). Area, level, end and a start still ahead all count.
+    """
+    def row_in_force(until, start, title):
+        return [until, start, title] if frontpage.date(start) > now else [until, '', TITLE_TIMES.sub('', title)]
+    return warnings and {code: sorted(row_in_force(*row) for row in rows if frontpage.date(row[0]) > now)
+                         for code, rows in warnings.items()}
 
 
 def _published(state):

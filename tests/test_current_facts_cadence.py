@@ -12,6 +12,9 @@ from news_mvp import current_facts, frontpage
 RELEASES = json.loads((Path(__file__).parent / 'fixtures/current_facts/releases_20261223.json').read_text())
 # Warnings as released at 11:58, 12:52 (FMI added one for the north) and 13:59 UTC.
 NEW_WARNING = json.loads((Path(__file__).parent / 'fixtures/current_facts/new_warning_20261223.json').read_text())
+# Warnings as released 23 Dec 15:19, 16:07, 17:53, 18:21, 21:04 and 22:09 UTC. FMI moved the start of
+# the North Karelia warning in force at 15:54 and 18:16; at 22:01 it shortened another one.
+RESTAMPED = json.loads((Path(__file__).parent / 'fixtures/current_facts/restamped_20261223.json').read_text())
 
 
 def fetched(row):
@@ -66,6 +69,39 @@ class RefreshCadence(unittest.TestCase):
         regions = json.loads(json.dumps(after['warnings']['regions']))
         next(rows for rows in regions.values() if rows)[0]['valid_until'] = '2026-12-31T00:00:00+00:00'
         self.assertEqual(current_facts.changed(snapshot(after, regions=regions), published, fetched(after)), 'warnings')
+
+    def test_a_new_start_for_a_warning_in_force_does_not_redeploy(self):
+        rows = [{'warnings': row, 'roads': self.first['roads']} for row in RESTAMPED]
+        for before, after in (rows[0:2], rows[2:4]):
+            self.assertNotEqual(before['warnings']['regions'], after['warnings']['regions'])
+            published = release(self.work.name, snapshot(before), fetched(before))
+            self.assertEqual(current_facts.changed(snapshot(after), published, fetched(after)), '')
+        published = release(self.work.name, snapshot(rows[4]), fetched(rows[4]))
+        self.assertEqual(current_facts.changed(snapshot(rows[5]), published, fetched(rows[5])), 'warnings')
+
+    def test_area_level_and_coming_start_still_redeploy(self):
+        row = {'warnings': RESTAMPED[1], 'roads': self.first['roads']}
+        now = fetched(row)
+        published = release(self.work.name, snapshot(row), now)
+        code = next(c for c, items in RESTAMPED[1]['regions'].items()
+                    if any('Pohjois-Karjala' in item['title'] for item in items))
+
+        def edited(match, **values):
+            regions = json.loads(json.dumps(RESTAMPED[1]['regions']))
+            item = next(item for item in regions[code] if match(item))
+            item.update({key: value(item[key]) for key, value in values.items()})
+            return current_facts.changed(snapshot(row, regions=regions), published, now)
+
+        def current(item):
+            return 'Pohjois-Karjala' in item['title']
+
+        def ahead(item):
+            return datetime.fromisoformat(item['valid_from']) > now
+        self.assertEqual(edited(current, title=lambda text: text), '')
+        self.assertEqual(edited(current, title=lambda text: text.replace('Keltainen', 'Oranssi')), 'warnings')
+        self.assertEqual(edited(current, title=lambda text: text.replace('Pohjois-Karjala', 'Kainuu')), 'warnings')
+        self.assertEqual(edited(ahead, valid_from=lambda at: (
+            datetime.fromisoformat(at) + timedelta(hours=1)).isoformat()), 'warnings')
 
     def test_an_expired_warning_does_not_redeploy(self):
         row = {'warnings': NEW_WARNING[2], 'roads': self.first['roads']}
