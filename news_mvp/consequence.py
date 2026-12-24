@@ -127,6 +127,31 @@ _STOPPED = re.compile(r"pois käytöstä|viiväst|viivet|estää|keskeyt|käytt�
                       r"\bei(?:vät)? ole käytettävissä", re.I)
 
 
+# The state's own wording for an incident ("epäilty alueloukkaus"). It accuses no person, so it
+# is taken out before the allegation check; the same words about a person stay held.
+_STATE_SUSPICION = re.compile(
+    r"\bepäil(?:ty|tyä|tynä|lyn|lystä|tyyn)\s+(?:alueloukkau|ilmatilaloukkau|ilmatilan loukkau|"
+    r"drooni-?isku|drooni-?hyökkäy)\w*|"
+    r"\bepäillään loukanneen \w*\s?(?:ilmatila|aluevesi|alue)\w*|"
+    r"\bepäillä(?:än|\w*) (?:alueloukkau|ilmatilaloukkau)\w*", re.I)
+_STATE_INCIDENT = re.compile(
+    r"alueloukkau|ilmatilaloukkau|ilmatilan loukkau|loukan(?:nut|neen) \w*\s?(?:ilmatila|aluevesi|alue)|"
+    r"\b(?:ammuttiin|ampu(?:i|ivat|nut|neet)) alas\b|drooni-?isku|drooni-?hyökkäy|"
+    r"torjun(?:ut|eet)\b.{0,40}ilmatila", re.I)
+_STATE_INCIDENT_HAPPENED = re.compile(
+    r"\b(?:havaits(?:i|ivat)|havaittiin|ammuttiin|ampu(?:i|ivat)|torju(?:i|ivat|ttiin)|torjunut|"
+    r"loukan(?:nut|neen)|osu(?:i|ivat|nut)|tapahtu(?:i|nut)|tutkitaan|selvitetään|tutkii)\b", re.I)
+_STATE_BACKGROUND = re.compile(
+    r"harjoitu|lakiesity|hallituksen esity|lausun|asetu(?:s|kse)|selvityshenki|kehittämi|yhteistyö|"
+    r"tilasto|katsau|raport|tutkimushan|webinaar|seminaar", re.I)
+
+
+def state_incident(title, body):
+    """An authority's report of an actual airspace, territorial or drone incident."""
+    return bool(_STATE_INCIDENT.search(title) and _STATE_INCIDENT_HAPPENED.search(title + "\n" + body)
+                and not _STATE_BACKGROUND.search(title))
+
+
 def breach(title, body):
     """A breach the issuer reports as its own event: 'exposed', 'disrupted' or ''.
 
@@ -145,7 +170,7 @@ def breach(title, body):
 
 def hold(text):
     """Headlines are negative signals only, never evidence for publication."""
-    if _RISK.search(text):
+    if _RISK.search(_STATE_SUSPICION.sub(" ", text)):
         return "sensitive-or-unverified"
     if _ENDED.search(text) and not (
             _ONGOING_OUTAGE.search(text)
@@ -402,6 +427,8 @@ def preview(recipe):
         urlsplit(recipe["url"]).path).replace("-", " ")
     provider = recipe.get("provider")
     story_key = str(recipe.get("story_key") or "")
+    if _STATE_INCIDENT.search(title) and not _STATE_BACKGROUND.search(title):
+        return 5
     if (_COST.search(title) or _DEADLINE.search(title) or _DECISION.search(title)
             or _LOCAL_DECISION.search(title) or _BREACH.search(title)):
         return 4
@@ -526,6 +553,12 @@ def assess(packet, now, events=()):
             consequence = "Travel conditions or access change"
             if expired_transport(primary, now):
                 danger = "expired-disruption"
+        elif provider in ("valtioneuvosto", "sttinfo") and state_incident(title, body):
+            audience = (2, "Everyone in Finland")
+            pressure = (2, "National security incident under investigation")
+            addition = (2, "State what is confirmed, by whom, when and where, and what is not yet known")
+            action = (2, "Follow the authorities' instructions in the area")
+            consequence = "The state reports an airspace or territorial incident"
         elif breached == "exposed":
             audience = (2, "People whose personal data may be in the wrong hands")
             pressure = (2, "Data already exposed")
