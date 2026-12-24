@@ -121,6 +121,26 @@ ROWS = [
 (K,'Pöytyä','Yläneen kirkko','klo 18 uudenvuoden aaton hartaus.',[('https://poytyanseurakunta.fi/tapahtumahaku/uudenvuodenaaton-kynttilahartaus-ylaneen-kirkossa', 'Pöytyän seurakunta')]),
 (K,'Rauma','Kodisjoen kirkko','klo 18 uudenvuodenaaton hartaus.',[('https://raumanseurakunta.fi/tapahtumahaku/hartaushetki', 'Rauman seurakunta')]),
 (K,'Uusikaupunki','Uusi kirkko','klo 18 uudenvuodenaaton hartaus.',[('https://visituusikaupunki.fi/fi/ajankohtaista/joulukuun-tapahtumavinkkeja-15122026-612027', 'Visit Uusikaupunki')]),
+# ski resorts, hotels and spas, read on their own pages 24.12.2026
+(P,'Hyrynsalmi','Ukkohalla','klo 15 lasten karkkibingo ja klo 16 limudisko Hello Halla Restaurantissa. Rinteet ovat auki klo 10–22.',[('https://ukkohalla.fi/tapahtumat/ukkohallan-uusivuosi-2026/', 'Ukkohalla')]),
+(P,'Kemi','Sisäsatama','klo 15–18 jäälyhtytalkoot Rantabulevardilla: tuo oma lyhty, maksuttoman kynttilän saa Sataman Krouwista tai Ravintola Meritähdestä. Pulkkamäki on valaistu värivaloin.',[('https://www.kemi.fi/tiedotteet/tehdaan-yhdessa-kemin-sisasatamasta-uudenvuoden-tunnelmallisin-kavelykatu/', 'Kemin kaupunki')]),
+(P,'Kolari','Ylläs','rinteissä saa laskea puoleenyöhön asti, ja ilotulitus on Ylläsjärven puolella noin klo 00.',[('https://ski.yllas.fi/tapahtumat/uuden-vuoden-aatto-yomaki-ja-ilotulitus-36241ef1', 'Ylläs Ski Resort')]),
+(P,'Kuusamo','Ruka, eturinteet','klo 19.30 ja 00 hiihdonopettajien soihtulasku, musiikkia ja rinnevalaistus. Parhaat katselupaikat ovat Kaltiolammen ympärillä.',[('https://www.ruka.fi/fi/tapahtumat/uuden-vuoden-soihtulaskunaytos', 'Ruka')]),
+(D,'Forssa','Ravintola Status','uudenvuoden bileet klo 22 alkaen (Wahreninkatu 4).',[('https://ravintolastatus.fi/tapahtuma/uudenvuoden-bileet/', 'Ravintola Status')]),
+(D,'Hanko','Restaurant Segel','klo 17–24 uudenvuodenaaton illallinen, seitsemän ruokalajia 99 € (Satamakatu 9). Pöytä varataan ennakkoon.',[('https://hanko.fi/tapahtumat/uudenvuodenaatto-segelissa/', 'Hangon kaupunki')]),
+(D,'Helsinki','Halo, Kamppi','klo 20–22 stand up -ilta: Fabe, Mebe, Minna Tuominen ja Jussi Lankoski, 28 € (Ruoholahdenkatu 21). Ikäraja 18.',[('https://www.nauramaan.com/uudenvuodenaaton-stand-up-show-helsinki-2026-12-31', 'Nauramaan.com')]),
+(D,'Hollola','Messilä Camping','uudenvuodenaaton tanssit Vesijärven rannassa (Rantatie 5), ravintola avataan klo 14 ja kokko syttyy klo 22.',[('https://campingmessila.fi/', 'Messilä Camping')]),
+(D,'Hyrynsalmi','Ukkohalla','klo 21–04 Domiviio klo 23.15 ja 00.30 sekä DJ Tiiro. Vapaa pääsy, ikäraja 18.',[('https://ukkohalla.fi/tapahtumat/uusivuosi-ukkohallassa/', 'Ukkohalla')]),
+(D,'Ikaalinen','Ikaalinen Spa','ovet klo 21.30, LeeWings soittaa Leevi and the Leavingsiä klo 23. Ennakkoon 20 €, ovelta 25 €. Ikäraja 18.',[('https://ikaalinen.fi/tapahtumat/leewings', 'Ikaalisten kaupunki')]),
+(D,'Jämsä','Himos Areena','kolme bileiltaa: to 31.12. Korelon, pe 1.1. Playa ja la 2.1. Dog Hustlers, yhteislippu 60 €. Tarkista kellonaika järjestäjältä.',[('https://himosravintolat.fi/himosareena/uusivuosi/', 'Himos ravintolat')]),
+(D,'Karkkila','Tehtaan Hotelli, Klubin ravintola','klo 18–22 illallinen ja musiikkia: Soile Närhi, harmonikka, ja Riikka Lehtonen, laulu, 69 €. Pöytä varataan ennakkoon.',[('https://www.tehtaanhotelli.fi/uudenvuodenaaton-illallinen-31-12-2026/', 'Tehtaan Hotelli')]),
+(D,'Kittilä','Hullu Poro Areena, Levi','klo 21 alkaen, louna0nline noin klo 23 ja Tungevaag noin klo 00.05. Ennakkoon 33 €, ovelta 38 €. Ikäraja 18.',[('https://www.levi.fi/tapahtumat/tungevaag-ja-ouna0nline/', 'Visit Levi')]),
+(D,'Kolari','Taiga, Äkäslompolo','klo 22–04 Tuomo Pee klo 00.30 ja DJ Lexington. Ei pääsymaksua.',[('https://yllas.fi/tapahtumat/taigan-uusi-vuosi-31-12-2026-tuomo-pee-ja-dj-lexington', 'Ylläs')]),
+(D,'Kuhmo','Hotelli Kalevala','klo 18–21 gaalaillallinen, 54 € (varaa ennakkoon), ja klo 21.30–00.30 karaoke.',[('https://hotellikalevala.fi/uudenvuoden-juhlaillallinen/', 'Hotelli Kalevala')]),
+(D,'Kuusamo','Ravintola Piste, Ruka','klo 22–04 Dog Hustlers ja Titi’s Magic Dancers, show klo 00. Ennakkoon 20 €.',[('https://www.ruka.fi/fi/tapahtumat/new-year-31122026-piste', 'Ruka')]),
+(D,'Kuusamo','Ravintola Zone, Ruka','klo 23 alkaen, Faija klo 00.15. Ennakkoon 15 €, ovelta 17 €.',[('https://www.ruka.fi/fi/tapahtumat/faija-zonessa', 'Ruka')]),
+(D,'Salla','Papana Pupi, Sallatunturi','klo 22.30–03 Gimme ABBA! -show, esitys klo 23. Liput ovelta (Hangasjärventie 1).',[('https://www.visitsalla.fi/tapahtumat/gimme-abba-show-papana-pupi/', 'Visit Salla')]),
+(C,'Kittilä','Marian kappeli, Levi','<strong>pe 1.1.</strong> klo 19 Hyvää uuttavuotta! -konsertti. Vapaa pääsy.',[('https://www.levi.fi/tapahtumat/hyvaa-uuttavuotta-konsertti/', 'Visit Levi')]),
 ]
 
 TITLE = 'Uudenvuoden tanssit, konsertit ja lasten juhlat paikkakunnittain 2026–2027'
@@ -139,5 +159,5 @@ def section():
     return (f'<p>Tähän on koottu {len(ROWS)} yleisölle avointa uudenvuoden tapahtumaa {towns} paikkakunnalta: lasten '
             'juhlia, tansseja, konsertteja ja hartauksia. Tapahtumat ovat torstaina 31.12.2026, ellei kohdassa ole '
             'muuta päivää. Tiedot on tarkistettu järjestäjien, kuntien, tapahtumapaikkojen ja esiintyjien sivuilta '
-            '23.12.2026. Lista ei ole täydellinen, ja liput voivat loppua, joten tarkista tilanne järjestäjältä ennen '
+            '23.–24.12.2026. Lista ei ole täydellinen, ja liput voivat loppua, joten tarkista tilanne järjestäjältä ennen '
             'lähtöä. Ilotulitusten ajat ovat yllä olevassa taulukossa.</p>' + boxing_day.town_lists(ROWS, GROUPS))

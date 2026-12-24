@@ -4564,6 +4564,59 @@
         "reference": "Checked 23.12.2026 against the organiser's listing in the city calendar (date and place; fireworks without a time).",
         "review_sha256": "f31493bafa275b65f568ef9ba791946a337cb880e0de1f98cfd3b7b1479c9307"
       }
+    },
+    {
+      "id": "uv26-kuusamo-rukansalonki",
+      "supersedes": "uv26-kuusamo-ruka",
+      "town": "Kuusamo",
+      "locative": "Kuusamossa",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Lasten juhla ja ilotulitus",
+          "start": "2026-12-31T17:00+02:00",
+          "end": "2026-12-31T18:00+02:00"
+        },
+        {
+          "label": "Illan juhla",
+          "start": "2026-12-31T23:00+02:00",
+          "end": "2027-01-01T00:00+02:00"
+        },
+        {
+          "label": "Ilotulitus",
+          "start": "2027-01-01T00:00+02:00"
+        }
+      ],
+      "programme": "Klo ${s1}–${e1} lasten juhla ja ilotulitus, toinen ilotulitus 1.1. klo ${s3}",
+      "venue": "Ruka, Rukan Salonki",
+      "detail": "– Rukan Salonki Resortin (Salongintie 8) lasten uudenvuodenjuhla, jossa pulkkamäki, lasten disco ja ilotulitus klo ${s1}–${e1}, sekä illan juhla klo ${s2}–${e2_hour}, jossa ilotulitus keskiyöllä klo ${s3}. Molemmat ovat kaikille avoimia. Rukan kylään Rukakeskus ei ole ilmoittanut ilotulitusta, vaan eturinteillä nähdään hiihdonopettajien soihtulasku klo 19.30 ja keskiyöllä.",
+      "issuer": "Kuusamon tapahtumakalenteri",
+      "sources": [
+        {
+          "url": "https://tapahtumat.kuusamo.fi/fi-FI/page/6b101e98831a864c59484ea5",
+          "credit": "Kuusamon tapahtumakalenteri"
+        },
+        {
+          "url": "https://tapahtumat.kuusamo.fi/fi-FI/page/6b103a0d831a864c59488fe2",
+          "credit": "illan juhla"
+        },
+        {
+          "url": "https://www.ruka.fi/fi/tapahtumat/uuden-vuoden-soihtulaskunaytos",
+          "credit": "Ruka, soihtulasku"
+        },
+        {
+          "url": "https://www.ruka.fi/fi/tapahtumat/uusivuosi",
+          "credit": "Ruka, uusi vuosi"
+        }
+      ],
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-24T05:11+02:00",
+      "revised_at": "2026-12-24T05:11+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 24.12.2026 against the organiser's two calendar listings and Ruka's own New Year pages (dates, times, places, no resort fireworks).",
+        "review_sha256": "ae95e684e1cdcdf3ec19b7921ae04502398eb2fca835379809deb22719bf5195"
+      }
     }
   ],
   "answer_revision": [
