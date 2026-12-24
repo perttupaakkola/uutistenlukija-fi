@@ -168,6 +168,23 @@ def breach(title, body):
     return "disrupted" if _STOPPED.search(body) else ""
 
 
+def wire_rank(title, lead=""):
+    """How urgently a press-wire item must be opened: 5 state incident, 4 breach, 0 ordinary.
+
+    A wire opens one release per round. Only the feed's own headline and summary are known then;
+    they order the fetch and are never evidence for publication.
+    """
+    if hold(title):
+        return 0
+    if _STATE_INCIDENT.search(title) and not _STATE_BACKGROUND.search(title):
+        return 5
+    if not _BREACH_BACKGROUND.search(title) and (
+            _BREACH.search(title) or (_BREACH.search(lead) and _BREACH_HAPPENED.search(lead)
+                                      and not re.search(r"muistutta|neuvo|ohje", title, re.I))):
+        return 4
+    return 0
+
+
 def hold(text):
     """Headlines are negative signals only, never evidence for publication."""
     if _RISK.search(_STATE_SUSPICION.sub(" ", text)):
@@ -423,6 +440,8 @@ def _has_concrete_plan(body):
 
 def preview(recipe):
     """Order the bounded feed pool before collection. Ties keep provider rotation."""
+    if recipe.get("_wire_rank"):
+        return recipe["_wire_rank"]
     title = recipe.get("_headline") or recipe.get("title") or unquote(
         urlsplit(recipe["url"]).path).replace("-", " ")
     provider = recipe.get("provider")
@@ -553,7 +572,7 @@ def assess(packet, now, events=()):
             consequence = "Travel conditions or access change"
             if expired_transport(primary, now):
                 danger = "expired-disruption"
-        elif provider in ("valtioneuvosto", "sttinfo") and state_incident(title, body):
+        elif provider in ("valtioneuvosto", "sttinfo", "epressi") and state_incident(title, body):
             audience = (2, "Everyone in Finland")
             pressure = (2, "National security incident under investigation")
             addition = (2, "State what is confirmed, by whom, when and where, and what is not yet known")

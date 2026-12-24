@@ -1,4 +1,5 @@
 """Exact captured institutional article and rights parsing for official intake."""
+import html
 import json
 import re
 from difflib import SequenceMatcher
@@ -600,6 +601,28 @@ def _inspect_pick(url,check):
  except (ValueError,OSError) as error:raise PressWireRejection(url,error) from error
 
 
+def _feed_lead(item):
+ for tag in ('description','{http://purl.org/rss/1.0/modules/content/}encoded'):
+  text=' '.join(html.unescape(re.sub(r'<[^>]+>',' ',item.findtext(tag) or '')).split())
+  if text:return text[:700]
+ return ''
+
+
+def press_wire_pick(candidates,now):
+ """One (url, title, rank) per round. A major event goes first, everything else takes turns.
+
+ 24 Dec 2026: with the clock alone choosing, Oma Häme's breach release was one of 25 and was
+ never opened in 27 hours. Held, refused and duplicate items leave the pool, so a major item
+ cannot block the turn-taking for good.
+ """
+ from .consequence import wire_rank
+ ranked=[(url,title,wire_rank(title,lead)) for url,title,lead in candidates]
+ top=max(row[2] for row in ranked)
+ pool=[row for row in ranked if row[2]==top]
+ # Fifteen-minute rotation means an ineligible head item cannot starve the rest of the feed.
+ return pool[int(now.timestamp()//900)%len(pool)]
+
+
 def sttinfo_candidates(raw,spec,now,excluded,response):
  """Inspect one rotating release: one feed fetch in caller plus one page fetch here."""
  try:items=ET.fromstring(raw).findall('./channel/item')
@@ -615,10 +638,9 @@ def sttinfo_candidates(raw,spec,now,excluded,response):
   if (url in excluded or 'url:'+url in excluded or not 0<=age<=48*3600 or
       not re.fullmatch(spec['article_pattern'],url) or press_wire_non_news(title)):
    continue
-  candidates.append((url,title))
+  candidates.append((url,title,_feed_lead(item)))
  if not candidates:return []
- # Fifteen-minute rotation means an ineligible head item cannot starve the rest of the feed.
- url,feed_title=candidates[int(now.timestamp()//900)%len(candidates)]
+ url,feed_title,rank=press_wire_pick(candidates,now)
  def check():
   article=response(url,spec['hosts'])
   fields,page,publisher,reason=_sttinfo_parts(article,url,now)
@@ -628,7 +650,7 @@ def sttinfo_candidates(raw,spec,now,excluded,response):
   return article,publisher,reason
  article,publisher,reason=_inspect_pick(url,check)
  return [{'family':'finnish-official','provider':'sttinfo','url':url,
-          '_source_raw':article,'publisher':publisher,'publisher_reason':reason}]
+          '_source_raw':article,'publisher':publisher,'publisher_reason':reason,'_wire_rank':rank}]
 
 
 def epressi_feed_index(spec,now):
@@ -698,9 +720,9 @@ def epressi_candidates(raw,spec,now,excluded,response):
       any(re.search(r'p[oö]rssitiedote',category) for category in categories) or
       rejection):
    continue
-  candidates.append((url,title))
+  candidates.append((url,title,_feed_lead(item)))
  if not candidates:return []
- url,feed_title=candidates[int(now.timestamp()//900)%len(candidates)]
+ url,feed_title,rank=press_wire_pick(candidates,now)
  def check():
   article=response(url,spec['hosts'])
   fields,page,publisher,reason=_epressi_parts(article,url,now)
@@ -710,7 +732,7 @@ def epressi_candidates(raw,spec,now,excluded,response):
   return article,publisher,reason
  article,publisher,reason=_inspect_pick(url,check)
  return [{'family':'finnish-official','provider':'epressi','url':url,
-          '_source_raw':article,'publisher':publisher,'publisher_reason':reason}]
+          '_source_raw':article,'publisher':publisher,'publisher_reason':reason,'_wire_rank':rank}]
 
 
 def source_fields(raw,provider,url,now=None):
