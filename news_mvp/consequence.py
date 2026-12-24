@@ -23,7 +23,10 @@ _RISK = re.compile(
     r"syöp[äa]|syövän|sairastu[i en]|diagnoosi|potilaskerto|itsemurh|"
     r"\beronsa jälkeen|joutui (?:talousvaikeuksiin|pulaan)|(?:asunnon|kodin) sähköt katkaist|"
     r"häätöuh|ulosotossa|kodittomaksi|velkakierte|maksuvaikeuks|perhetraged|"
-    r"\b(?:epäil(?:l|y|t|e)|syytet|syyttää|väitet|väittää|rikosepäil|murha|henkiriko|"
+    # Not allegations against anyone: advice ("jos epäilet"), "epäilyttävä yhteydenotto",
+    # and a public body's own "suljettu epäillyn tietomurron vuoksi".
+    r"\b(?:epäil(?!lyn (?:tieto|kyber)|ty(?:ä)? (?:tietomurto|tietovuoto|tietoturvaloukkaus|kyberhyökkäys)|yttäv)"
+    r"(?:l|y|t|e(?!t(?:te)?(?:kö)?\b))|syytet|syyttää|väitet|väittää|rikosepäil|murha|henkiriko|"
     r"pahoinpit|raiskau|seksuaalirik|huhujen|vahvistamat|nimettöm\w* lähte|"
     r"yksityiseläm|haastattelussa kertoi|yhteistyössä \w*lehden)", re.I)
 _ENDED = re.compile(r"\b(?:tilanne|häiriö|liikennehaitta|katko|vaara|keskeytys) (?:on )?"
@@ -109,6 +112,35 @@ _MULTIDAY_CLOSURE = re.compile(
 _TRANSPORT_START_OR_VERSION = re.compile(
     r"(?:viimeisin versio |Tilanne alkaa )(\d+\.\d+\.20\d\d klo \d\d\.\d\d) \(Suomen aika\)")
 _OPEN_TRAFFIC_TTL = timedelta(hours=4)
+_BREACH = re.compile(r"tietoturva(?:loukkau|poikkeam|hyökkäy)|tietomur|tietovuo|kyberhyökkäy", re.I)
+_BREACH_HAPPENED = re.compile(
+    r"\b(?:havait(?:tu|tiin|un)|tapahtu(?:nut|i)\b|ilmoitt(?:anut|i)\b|kohdistu(?:nut|i)\b|"
+    r"päätynyt|pääs(?:syt|tä) käsiksi|vuotan(?:ut|ee)|joutun(?:ut|ee)|epäillyn (?:tieto|kyber))", re.I)
+_BREACH_BACKGROUND = re.compile(
+    r"harjoitu|webinaar|koulutu|\bopas|vinki|varautu|varaudu|viikko|kysely|hank(?:e|kee)|strateg|"
+    r"tilasto|katsau|rapor|tutkimu|palkin|palaut(?:et|u)", re.I)
+_EXPOSED = re.compile(
+    r"(?:tieto(?:ja|jen|nsa)?|tiedot|aineisto\w*|henkilötunnu\w*)\b.{0,90}\b(?:päätynyt|vuotan\w*|vaarantu\w*)|"
+    r"pääs(?:syt|tä) käsiksi|\bvuotan(?:ut|eet|ee\w*)\b.{0,60}(?:tieto|aineisto|henkilötunnu)", re.I)
+_NEGATED = re.compile(r"\b(?:ei|eivät|eikä)\b", re.I)
+_STOPPED = re.compile(r"pois käytöstä|viiväst|viivet|estää|keskeyt|käyttökatko|suljet|"
+                      r"\bei(?:vät)? ole käytettävissä", re.I)
+
+
+def breach(title, body):
+    """A breach the issuer reports as its own event: 'exposed', 'disrupted' or ''.
+
+    Guidance, exercises, statistics and restored services are not new breaches, and a sentence that
+    denies a leak ("tietoja ei ole vuotanut") never counts as exposure.
+    """
+    lead = title + "\n" + body[:700]
+    if (not _BREACH.search(lead) or not _BREACH_HAPPENED.search(body)
+            or _BREACH_BACKGROUND.search(title)):
+        return ""
+    sentences = re.split(r"(?<=[.!?])\s+|\n", title + "\n" + body)
+    if any(_EXPOSED.search(part) and not _NEGATED.search(part) for part in sentences):
+        return "exposed"
+    return "disrupted" if _STOPPED.search(body) else ""
 
 
 def hold(text):
@@ -371,7 +403,7 @@ def preview(recipe):
     provider = recipe.get("provider")
     story_key = str(recipe.get("story_key") or "")
     if (_COST.search(title) or _DEADLINE.search(title) or _DECISION.search(title)
-            or _LOCAL_DECISION.search(title)):
+            or _LOCAL_DECISION.search(title) or _BREACH.search(title)):
         return 4
     if provider == "fmi-warnings":
         if story_key.endswith((":Severe", ":Extreme")) or re.search(r"\b(?:oranssi|punai)", title, re.I):
@@ -462,6 +494,7 @@ def assess(packet, now, events=()):
         from .official_additional import sports_news_rejection
         sports = sports_packet(packet)
         sports_rejection = sports_news_rejection(title, body) if sports else None
+        breached = "" if sports or structured else breach(title, body)
         if sports_rejection:
             danger = sports_rejection
         elif sports:
@@ -493,6 +526,17 @@ def assess(packet, now, events=()):
             consequence = "Travel conditions or access change"
             if expired_transport(primary, now):
                 danger = "expired-disruption"
+        elif breached == "exposed":
+            audience = (2, "People whose personal data may be in the wrong hands")
+            pressure = (2, "Data already exposed")
+            addition = (2, "State whose data, what data and what is still being investigated")
+            action = (1, "Watch for misuse of the exposed data")
+            consequence = "Personal data held by a public body has leaked"
+        elif breached:
+            audience = (1, "Payees, customers or partners of the public body")
+            pressure = (2, "Service interrupted")
+            addition = (2, "State which service is down, since when and what is still unknown")
+            consequence = "A security breach interrupts a public body's service"
         elif deadline_delay is not None and _ACTION.search(body):
             audience = (1, "Eligible applicants or local participants")
             pressure = (2 if deadline_delay <= 3 else 1, "Dated closing window")
