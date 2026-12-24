@@ -156,3 +156,10 @@ Artifacts, screenshots, full JSON and private captured inputs belong under
 `RESULT.md` is an uncommitted report of actual runs, remaining real faults and
 links to durable pictures. The obsolete dated allow-list and bundled evidence
 have been deleted, without rewriting shared branch history.
+
+## Memory
+
+Chromium keeps a process for each of the last pages it left, for an instant Back. The check visits hundreds of
+pages, so its browser starts with that off and collects garbage before each page (`tests/test_reader_browser_memory.py`).
+The search Back step needs it on, because a wrong word in the search box shows only on an instantly restored page:
+it runs in its own short browser. If mutation proof `search D5` is MISSED, that step has lost the instant Back.

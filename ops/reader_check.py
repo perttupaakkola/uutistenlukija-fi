@@ -26,9 +26,9 @@ import urllib.request
 from zoneinfo import ZoneInfo
 
 try:
-    from .browser_check import CDP, BrowserFailure, serve
+    from .browser_check import CDP, ONE_PAGE_AT_A_TIME, BrowserFailure, serve
 except ImportError:
-    from browser_check import CDP, BrowserFailure, serve
+    from browser_check import CDP, ONE_PAGE_AT_A_TIME, BrowserFailure, serve
 
 CHROMIUM = '/home/pertt/.hermes/tools/chromium-1254/chrome-linux64/chrome'
 DESIGN = json.loads(Path(__file__).with_name('reader_design.json').read_text())
@@ -449,13 +449,16 @@ def chromium(binary=CHROMIUM):
 
 
 @contextmanager
-def _chromium(binary):
-    """Start exactly one niced Chromium tab; never start an external browser service."""
+def _chromium(binary, keep_pages=False):
+    """Start exactly one niced Chromium tab; never start an external browser service.
+
+    keep_pages leaves the instant Back on, as readers have it. Only for a browser that visits a few pages."""
     import websocket
     with tempfile.TemporaryDirectory(prefix='reader-chromium-', ignore_cleanup_errors=True) as profile:
         proc = subprocess.Popen(['nice', '-n', '15', binary, '--headless=new', '--no-sandbox',
                                  '--disable-dev-shm-usage', '--disable-gpu', '--no-first-run',
                                  '--disable-background-networking', '--disable-component-update',
+                                 *([] if keep_pages else [ONE_PAGE_AT_A_TIME]),
                                  '--remote-debugging-port=0', '--remote-allow-origins=http://localhost',
                                  '--user-data-dir=' + profile, 'about:blank'],
                                 stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
@@ -552,6 +555,7 @@ def pointer(cdp, selector):
                                             'clickCount': 1 if action != 'mouseMoved' else 0})
 
 
+BLOCKED_URLS = ['*google-analytics.com*', '*googletagmanager.com*', '*cloudflareinsights.com*']
 SETTLE_SECONDS = 8
 # Scripts add story rows and pictures after the load event. Count their requests until the body has arrived,
 # so the wait below cannot finish before those pictures exist. The page gets its own response unchanged.
@@ -577,6 +581,7 @@ def navigate(cdp, url, width, theme, media='screen', now=None):
     cdp.call('Emulation.setDeviceMetricsOverride', {'width': width, 'height': 900, 'deviceScaleFactor': 1, 'mobile': False})
     cdp.call('Emulation.setEmulatedMedia', {'media': media, 'features': [{'name': 'prefers-color-scheme', 'value': theme},
                                                                       {'name': 'prefers-reduced-motion', 'value': 'reduce'}]})
+    cdp._reader_visit = dict(width=width, theme=theme, media=media, now=now)
     # Install only one script at a time: avoid accumulating contradictory theme state.
     source = "try{localStorage.setItem('uutistenlukija-theme'," + json.dumps(theme) + ");" \
              "localStorage.setItem('cookie_consent_v2',JSON.stringify({v:2,analytics:false}));" \
@@ -592,6 +597,8 @@ def navigate(cdp, url, width, theme, media='screen', now=None):
     try:
         cdp.call('Page.navigate', {'url': 'about:blank'})
         wait(cdp, "location.href==='about:blank'")
+        # The page just left is garbage now; Chromium would let several pile up before collecting them.
+        cdp.call('HeapProfiler.collectGarbage')
         cdp.errors.clear()
         cdp.call('Page.navigate', {'url': url})
         wait(cdp, "location.href!== 'about:blank' && document.readyState==='complete'", 20)
@@ -623,7 +630,7 @@ def scoped_findings(cdp, selector, state, artifacts=None):
 def interaction(cdp, page, width, artifacts=None, *, representative=False):
     """Use CDP pointer/key input; JS reads state but never invokes click handlers."""
     result, records = [], []
-    def step(name, work):
+    def step(name, work, cdp=cdp):
         try:
             counts=work()
             records.append({'control': name, 'ok': True, **(counts if isinstance(counts,dict) else {})})
@@ -639,7 +646,7 @@ def interaction(cdp, page, width, artifacts=None, *, representative=False):
                     pass
             result.append(finding)
             records.append({'control': name, 'ok': False})
-    def require(expression, message):
+    def require(expression, message, cdp=cdp):
         if not cdp.evaluate(expression):
             raise BrowserFailure(message)
     def menu():
@@ -722,7 +729,7 @@ def interaction(cdp, page, width, artifacts=None, *, representative=False):
         if width == 390:
             step('search-shell', search_shell)
     if page['type'] == 'search-results':
-        def search_back():
+        def search_back(cdp):
             original = cdp.evaluate('new URLSearchParams(location.search).get("q")')
             pointer(cdp, '#search-input')
             cdp.call('Input.dispatchKeyEvent', {'type': 'keyDown', 'key': 'a', 'code': 'KeyA', 'modifiers': 2, 'windowsVirtualKeyCode': 65})
@@ -735,8 +742,13 @@ def interaction(cdp, page, width, artifacts=None, *, representative=False):
             cdp.call('Page.navigateToHistoryEntry', {'entryId': previous})
             wait(cdp, 'new URLSearchParams(location.search).get("q")===' + json.dumps(original))
             wait(cdp, 'document.querySelector("#search-input")?.value===' + json.dumps(original), 3)
-            require("document.querySelectorAll('#search-results a').length>0", 'Search has no results')
-        step('search-back', search_back)
+            require("document.querySelectorAll('#search-results a').length>0", 'Search has no results', cdp)
+        # Readers' browsers keep the page they left, and a wrong word in the box shows only then. The main
+        # browser keeps nothing, so this one step has its own.
+        with _chromium(CHROMIUM, keep_pages=True) as reader_browser:
+            reader_browser.call('Network.setBlockedURLs', {'urls': BLOCKED_URLS})
+            navigate(reader_browser, cdp.evaluate('location.href'), **cdp._reader_visit)
+            step('search-back', lambda: search_back(reader_browser), reader_browser)
     if page['type'] == 'municipality-town':
         def municipality():
             wait(cdp, "document.querySelector('#oma-kunta-select')?.options.length>2")
@@ -1190,7 +1202,7 @@ def check_site(target, output, *, mode='check', old=None, declaration=None,
                 browser.call('Network.setCacheDisabled',{'cacheDisabled':False})
                 report['browser_http_cache']='immutable-release-bundles'
             # Block analytics and unrelated services while retaining same-origin application data.
-            browser.call('Network.setBlockedURLs', {'urls': ['*google-analytics.com*', '*googletagmanager.com*', '*cloudflareinsights.com*']})
+            browser.call('Network.setBlockedURLs', {'urls': BLOCKED_URLS})
             baseline=[]
             if mode=='release':
                 try:

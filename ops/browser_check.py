@@ -14,6 +14,10 @@ import urllib.request
 from urllib.parse import urlsplit
 
 CHROMIUM = Path('/home/pertt/.hermes/tools/chromium-1254/chrome-linux64/chrome')
+# Chromium otherwise keeps a whole process alive for each of the last pages it left, so that Back is
+# instant. A check visits hundreds of pages: on 24 December 2026 that held 3 GB and filled the server's
+# fast swap. Every page that is left must be let go.
+ONE_PAGE_AT_A_TIME = '--disable-features=BackForwardCache'
 IMAGE_HOSTS = frozenset(('images.unsplash.com', 'images.pexels.com', 'upload.wikimedia.org'))
 
 
@@ -96,7 +100,7 @@ def browser(chromium=None):
         proc = subprocess.Popen([str(chromium or CHROMIUM), '--headless=new', '--no-sandbox',
                                  '--disable-dev-shm-usage', '--disable-gpu', '--no-first-run',
                                  '--disable-background-networking', '--disable-component-update',
-                                 '--disk-cache-size=1048576', '--media-cache-size=1048576',
+                                 '--disk-cache-size=1048576', '--media-cache-size=1048576', ONE_PAGE_AT_A_TIME,
                                  '--remote-debugging-port=0', '--remote-allow-origins=http://localhost',
                                  '--user-data-dir=' + profile, 'about:blank'],
                                 stdout=subprocess.DEVNULL, stderr=diagnostics,
