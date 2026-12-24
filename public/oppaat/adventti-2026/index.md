@@ -6,7 +6,7 @@
 
 Neljäs adventti oli 20.12.2026.
 
-Ensimmäinen adventtisunnuntai oli vuonna 2026 sunnuntaina 29. marraskuuta. Toinen adventti oli 6.12., jolloin vietetään myös itsenäisyyspäivää, kolmas adventti 13.12. samana päivänä kuin Lucian päivä ja neljäs adventti 20.12. Jouluaatto on torstaina 24.12.2026.
+Ensimmäinen adventtisunnuntai oli vuonna 2026 sunnuntaina 29. marraskuuta. Toinen adventti oli 6.12., jolloin vietetään myös itsenäisyyspäivää, kolmas adventti 13.12. samana päivänä kuin Lucian päivä ja neljäs adventti 20.12. Jouluaatto oli torstaina 24.12.2026.
 
 ## Adventtisunnuntait 2026
 

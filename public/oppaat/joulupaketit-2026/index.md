@@ -6,7 +6,7 @@
 
 Oppaan viimeinen lähetyspäivä oli 22.12.2026.
 
-Postin tavallisten kotimaan joulupakettien viimeinen lähetyspäivä oli 18.12.2026 ja kotimaan joulukorttien 16.12.2026. Matkahuollon ja DSV:n viimeinen päivä oli 21.12.2026 ja PostNordin 22.12.2026. Tarkista kuljetusyhtiöltä, onko jouluksi ehtivää toimitusta enää saatavilla.
+Postin tavallisten kotimaan joulupakettien viimeinen lähetyspäivä oli 18.12.2026 ja kotimaan joulukorttien 16.12.2026. Matkahuollon ja DSV:n viimeinen päivä oli 21.12.2026 ja PostNordin 22.12.2026.
 
 ## Kotimaan joulupaketit 2026: viimeiset lähetyspäivät
 
