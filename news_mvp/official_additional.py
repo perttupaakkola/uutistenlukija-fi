@@ -616,18 +616,19 @@ def press_wire_pick(candidates,now):
  cannot block the turn-taking for good.
  """
  from .consequence import wire_rank
+ from .wire_memory import turn
  ranked=[(url,title,wire_rank(title,lead)) for url,title,lead in candidates]
  top=max(row[2] for row in ranked)
  pool=[row for row in ranked if row[2]==top]
  # Fifteen-minute rotation means an ineligible head item cannot starve the rest of the feed.
- return pool[int(now.timestamp()//900)%len(pool)]
+ return pool[turn(now,len(pool))]
 
 
-def sttinfo_candidates(raw,spec,now,excluded,response):
- """Inspect one rotating release: one feed fetch in caller plus one page fetch here."""
+def sttinfo_rows(raw,spec,now):
+ """Every (url, title, lead, published) of the feed that a round may open."""
  try:items=ET.fromstring(raw).findall('./channel/item')
  except ET.ParseError as error:raise ValueError('Invalid STT Info RSS') from error
- candidates=[]
+ rows=[]
  for item in items[:50]:
   url=item.findtext('link','');title=item.findtext('title','').strip()
   try:
@@ -635,10 +636,26 @@ def sttinfo_candidates(raw,spec,now,excluded,response):
    if date.tzinfo is None:raise ValueError
    age=(now-date).total_seconds()
   except (TypeError,ValueError):continue
-  if (url in excluded or 'url:'+url in excluded or not 0<=age<=48*3600 or
+  if (not 0<=age<=48*3600 or
       not re.fullmatch(spec['article_pattern'],url) or press_wire_non_news(title)):
    continue
-  candidates.append((url,title,_feed_lead(item)))
+  rows.append((url,title,_feed_lead(item),date))
+ return rows
+
+
+def _wire_pool(provider,rows,spec,now,excluded,state_dir):
+ """The feed's open items plus major ones seen earlier or in another feed of the same wire."""
+ from . import wire_memory
+ wire_memory.remember(state_dir,provider,rows,now)
+ pool={url:(url,title,lead) for url,title,lead,_ in rows
+       if url not in excluded and 'url:'+url not in excluded}
+ for row in wire_memory.recall(state_dir,provider,spec,now,excluded):pool.setdefault(row[0],row)
+ return list(pool.values())
+
+
+def sttinfo_candidates(raw,spec,now,excluded,response,state_dir=None):
+ """Inspect one release: one feed fetch in caller plus one page fetch here."""
+ candidates=_wire_pool('sttinfo',sttinfo_rows(raw,spec,now),spec,now,excluded,state_dir)
  if not candidates:return []
  url,feed_title,rank=press_wire_pick(candidates,now)
  def check():
@@ -655,13 +672,19 @@ def sttinfo_candidates(raw,spec,now,excluded,response):
 
 def epressi_feed_index(spec,now):
  """Rotate two municipal, one general and one sports feed within the two-fetch cap."""
+ from .wire_memory import turn
  indexes=spec.get('indexes',[spec['index']])
  expected=['https://www.epressi.com/tiedotteet/kaupungit-ja-kunnat.rss',
            'https://www.epressi.com/tiedotteet.rss',
            'https://www.epressi.com/tiedotteet/urheilu.rss']
  if indexes!=expected or spec['index']!=expected[0]:
   raise ValueError('Invalid ePressi feed configuration')
- return indexes[(0,0,1,2)[int(now.timestamp()//900)%4]]
+ return indexes[(0,0,1,2)[turn(now,4)]]
+
+
+def wire_watch_index(provider,spec):
+ """The feed that carries every release of the wire, whatever its topic."""
+ return spec['indexes'][1] if provider=='epressi' else spec['index']
 
 
 def _epressi_parts(raw,url,now):
@@ -697,11 +720,11 @@ def _epressi_parts(raw,url,now):
          'publisher':publisher+' / ePressi'},page,publisher,reason
 
 
-def epressi_candidates(raw,spec,now,excluded,response):
- """Inspect one rotating release: one selected feed plus one page fetch per tick."""
+def epressi_rows(raw,spec,now):
+ """Every (url, title, lead, published) of the feed that a round may open."""
  try:items=ET.fromstring(raw).findall('./channel/item')
  except ET.ParseError as error:raise ValueError('Invalid ePressi RSS') from error
- candidates=[]
+ rows=[]
  for item in items[:50]:
   url=item.findtext('link','');title=item.findtext('title','').strip()
   categories=[' '.join((node.text or '').casefold().split()) for node in item.findall('category')]
@@ -715,12 +738,21 @@ def epressi_candidates(raw,spec,now,excluded,response):
    if date.tzinfo is None:raise ValueError
    age=(now-date).total_seconds()
   except (TypeError,ValueError):continue
-  if (url in excluded or 'url:'+url in excluded or not 0<=age<=48*3600 or
+  if (not 0<=age<=48*3600 or
       not re.fullmatch(spec['article_pattern'],url) or
       any(re.search(r'p[oö]rssitiedote',category) for category in categories) or
       rejection):
    continue
-  candidates.append((url,title,_feed_lead(item)))
+  rows.append((url,title,_feed_lead(item),date))
+ return rows
+
+
+WIRE_ROWS={'sttinfo':sttinfo_rows,'epressi':epressi_rows}
+
+
+def epressi_candidates(raw,spec,now,excluded,response,state_dir=None):
+ """Inspect one release: one selected feed plus one page fetch per tick."""
+ candidates=_wire_pool('epressi',epressi_rows(raw,spec,now),spec,now,excluded,state_dir)
  if not candidates:return []
  url,feed_title,rank=press_wire_pick(candidates,now)
  def check():

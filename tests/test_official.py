@@ -56,6 +56,7 @@ class Official(unittest.TestCase):
         feed=('<rss><channel>'+items+items+'</channel></rss>').encode();index=''.join(f'<a href="/fi/julkaisu/a{i}">item</a>' for i in range(8)).encode()
         # Every RSS provider gets the same feed body; HTML providers get the link index.
         rss_hosts=tuple(official.policy()['providers'][p]['index'] for p in official.RSS_PROVIDERS)
+        rss_hosts+=tuple(official.policy()['providers']['epressi']['indexes'])
         with patch.object(official,'response',side_effect=lambda url,hosts:feed if url in rss_hosts else index):rows=discover(self.config,NOW)
         # Discovery returns fallback depth rather than exactly one candidate per provider,
         # so a stale lead item cannot consume a provider's whole tick. The invariants that

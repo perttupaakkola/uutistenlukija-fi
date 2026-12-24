@@ -263,6 +263,10 @@ def _live_tick(config_path):
                 editions.check(store, now, train_day, state=config['state_dir'])
             errors=[]
             if not selection.available(store, config, time.time()):
+                if reviewed:
+                    # The cap can stop all searching for most of a day, longer than a
+                    # release stays in a press wire's feed.
+                    discover(config, watch_only=True)
                 return _finish(store, image_retry, config, config_path, errors)
             candidates = []
             events = set()

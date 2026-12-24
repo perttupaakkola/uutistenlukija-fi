@@ -233,7 +233,8 @@ def active_police_providers(now):
     """Rotate the police feed budget in three-feed batches every scheduler interval."""
     batches = [POLICE_PROVIDERS[i:i + POLICE_FEEDS_PER_TICK]
                for i in range(0, len(POLICE_PROVIDERS), POLICE_FEEDS_PER_TICK)]
-    return set(batches[int(now.timestamp() // 900) % len(batches)])
+    from .wire_memory import turn
+    return set(batches[turn(now, len(batches))])
 
 
 def html_index_candidates(raw, spec, provider, excluded):
@@ -335,7 +336,7 @@ def discover(config, now=None, excluded=(), errors=None, provider_only=None):
             from .official_additional import epressi_candidates, sttinfo_candidates
             try:
                 candidates = sttinfo_candidates if provider == 'sttinfo' else epressi_candidates
-                rows = candidates(raw, spec, now, excluded, response)
+                rows = candidates(raw, spec, now, excluded, response, config.get('state_dir'))
             except (ValueError, OSError) as error:
                 if errors is None:
                     raise

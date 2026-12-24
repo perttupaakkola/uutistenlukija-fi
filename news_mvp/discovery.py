@@ -22,9 +22,14 @@ class Links(HTMLParser):
         if tag=='a' and a.get('href'):self.links.append(a['href'])
         if tag=='img' and a.get('src'):self.images.append(a)
 
-def discover(config,now=None,excluded=(),errors=None,after_provider=None,recent_categories=()):
+def discover(config,now=None,excluded=(),errors=None,after_provider=None,recent_categories=(),watch_only=False):
     settings=config.get('discovery')
     if not settings:return []
+    if watch_only:
+        # A round that may not admit a story only notes major press-wire releases for later.
+        from .wire_memory import watch
+        watch(config,now)
+        return []
     if settings.get('family')=='news-reviewed-v2':
         return discover_mixed(config,now,excluded,errors,after_provider,recent_categories)
     if settings.get('family')=='finnish-official':

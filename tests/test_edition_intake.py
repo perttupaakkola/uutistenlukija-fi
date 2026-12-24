@@ -183,7 +183,12 @@ class Admission(LocalState):
     def test_full_and_reserved_ticks_skip_search_collect_and_discovery(self):
         self.config["explainers"] = {"enabled": True}
         replace = self.stub_tick()
-        replace("news_mvp.live.discover", side_effect=AssertionError("feed"))
+        def watched(config, **options):
+            # Only the press-wire watch may read a feed here: it fetches no release page.
+            if options != {"watch_only": True}:
+                raise AssertionError("feed")
+            return []
+        replace("news_mvp.live.discover", side_effect=watched)
         replace("news_mvp.live.collect", side_effect=AssertionError("collector"))
         for i in range(3):
             self.add(i, BASE - timedelta(hours=i + 1))
