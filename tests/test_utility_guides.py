@@ -84,6 +84,17 @@ class UtilityGuides(unittest.TestCase):
             exec(code, scope)
             self.assertNotIn(guides.ORIGIN + guides.GUIDE_PATHS[0], (output / 'sitemap.xml').read_text())
 
+    def test_every_guide_has_its_whole_title_and_a_description_cut_between_words(self):
+        for guide in guides.guides(datetime.fromisoformat('2026-12-25T00:00:00+00:00')):
+            with self.subTest(path=guide['path']):
+                head = guides.render_guide(guide, site.page, True).split('</head>')[0]
+                self.assertEqual(html.unescape(re.search('<title>(.*?)</title>', head)[1]), guide['title'] + ' · Uutistenlukija')
+                shown = html.unescape(re.search('name="description" content="([^"]*)"', head)[1])
+                whole = ' '.join(guide['description'].split())
+                self.assertLessEqual(len(shown), 160)
+                self.assertTrue(whole.startswith(shown.removesuffix('…')))
+                self.assertIn(whole[len(shown.removesuffix('…')):][:1], ('', ' '))
+
     def test_private_pages_are_noindex(self):
         for guide in guides.guides(datetime.fromisoformat('2026-10-09T00:00:00+00:00')):
             text = guides.render_guide(guide, site.page, False)

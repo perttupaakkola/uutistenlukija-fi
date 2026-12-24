@@ -1766,15 +1766,12 @@ def page(title, body, canonical_path=None, head_meta="", readability_present=Tru
         if not public:
             body = body.replace('/mvp-assets/oma-kunta.json', '/assets/oma-kunta.json').replace('/mvp-assets/header-data.json', '/assets/header-data.json')
         extra_scripts += f'<script src="{asset_url(assets, "frontpage.js")}" defer></script>'
-    title_for_head = (seo.meta_title(title, 59 - len(" · Uutistenlukija"))
-                      if canonical_path and canonical_path.startswith(OPPAAT_PATH) and canonical_path != OPPAAT_PATH
-                      else title)
 
     return f'''<!doctype html>
 <html lang="fi"{' class="reader-page"' if article_page else ""}><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="p:domain_verify" content="a2d575667319dc275a10ee095a79b376">
 <meta name="msvalidate.01" content="56013CE1805BED2AD3E5755AE14A4D84">
-{head}<title>{esc(title_for_head)} · Uutistenlukija</title>
+{head}<title>{esc(title)} · Uutistenlukija</title>
 <script id="initial-theme">(function(){{var t;try{{t=localStorage.getItem("uutistenlukija-theme")}}catch(e){{}}if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t;document.documentElement.style.colorScheme=t}})()</script>
 
 {icon_links}{style_links}</head><body{' class="reader-page"' if article_page else ""}>

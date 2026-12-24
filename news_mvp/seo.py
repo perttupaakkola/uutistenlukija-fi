@@ -199,9 +199,9 @@ def complete_page_head(head, title, path, body):
     values = {
         'description': description,
         'og:site_name': PUBLISHER, 'og:locale': 'fi_FI', 'og:type': 'website',
-        'og:title': meta_title(title, 59), 'og:description': description, 'og:url': SITE + path,
+        'og:title': _plain(title), 'og:description': description, 'og:url': SITE + path,
         'og:image': PUBLISHER_LOGO,
-        'twitter:card': 'summary_large_image', 'twitter:title': meta_title(title, 59),
+        'twitter:card': 'summary_large_image', 'twitter:title': _plain(title),
         'twitter:description': description,
     }
     image = re.search(r'property="og:image" content="([^"]*)"', head)

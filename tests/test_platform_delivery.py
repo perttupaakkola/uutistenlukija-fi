@@ -157,7 +157,7 @@ class PlatformDelivery(unittest.TestCase):
         self.assertEqual(html.count('/images/logo-compact.webp'), 2)
         self.assertNotIn('logo-dark.png', html)
 
-    def test_guide_snippets_are_short_without_changing_visible_title(self):
+    def test_guide_snippets_are_short_and_titles_whole(self):
         import html as html_module
         import re
         title = "Pitkä opas " * 10
@@ -165,7 +165,11 @@ class PlatformDelivery(unittest.TestCase):
         page = site.page(title, '<h1>' + title + '</h1>', '/oppaat/testi/',
                          head_meta='<meta name="description" content="' + description + '">')
         self.assertIn('<h1>' + title + '</h1>', page)
-        self.assertLessEqual(len(re.search(r'<title>(.*?)</title>', page)[1]), 60)
+        # Search engines shorten a long title for display themselves. Cut here, "Hiihtoloma 2027 kunnittain:
+        # Helsinki, ..." lost the towns and the week numbers people search for (22.-25.12.2026).
+        self.assertEqual(re.search(r'<title>(.*?)</title>', page)[1], title + ' · Uutistenlukija')
+        for name in ('og:title', 'twitter:title'):
+            self.assertIn('="' + name + '" content="' + title.strip() + '"', page)
         for content in re.findall(r'(?:name|property)="(?:description|og:description|twitter:description)" content="([^"]*)"', page):
             self.assertLessEqual(len(html_module.unescape(content)), 158)
 

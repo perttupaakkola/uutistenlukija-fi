@@ -12,6 +12,7 @@ from functools import lru_cache
 from html.parser import HTMLParser
 from zoneinfo import ZoneInfo
 
+from .seo import meta_description
 from . import boxing_day, calendar_feed, christmas_english, firework_bans, hiihtoloma, joulukuusi, kunnallisvero, new_year, new_year_events, new_year_hours, new_year_languages, verokortti
 from .christmas_lidl import LIDL_CHECKED, LIDL_ROWS
 from .christmas_smarket import SMARKET_CHECKED, SMARKET_ROWS
@@ -1770,7 +1771,7 @@ def render_guide(g, page, public, snapshot=None, *, events=None):
     faq = _faq_schema(g)
     if faq:
         schemas.append(faq)
-    meta = f'<meta name="description" content="{e(g["description"][:157] + "…" if len(g["description"]) > 160 else g["description"])}">' + ''.join(
+    meta = f'<meta name="description" content="{e(meta_description(g["description"]))}">' + ''.join(
         '<script type="application/ld+json">' +
         json.dumps(schema, ensure_ascii=False).replace('<', '\\u003c') + '</script>'
         for schema in schemas)
