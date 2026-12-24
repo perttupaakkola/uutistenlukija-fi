@@ -574,7 +574,7 @@ Taulukossa ovat kieltoalueet, jotka löytyivät pelastuslaitosten, hyvinvointial
 
 ### Kielto viime vuonna, vuoden 2026 päätöstä ei löytynyt 24.12.
 
-- **Joensuu**: keskusta
+- **Joensuu**: torin alue keskustassa ([Pohjois-Karjalan pelastuslaitos 29.12.2025](https://pelastustoimi.fi/-/vuosi-vaihtuu-ilotulitekieltoalue-joensuussa-sailyy))
 - **Jyväskylä**: katujen rajaama alue ydinkeskustassa ([Keski-Suomen pelastuslaitos 29.12.2025](https://pelastustoimi.fi/-/ilotulitteiden-kayttokielto-jyvaskylan-keskusta-alueella-2))
 - **Seinäjoki**: keskusta, sairaalanmäki ja teollisuusalue ([Etelä-Pohjanmaan hyvinvointialue 23.12.2025](https://hyvaep.fi/tiedote/ilotulitteiden-kayttokielto-seinajoella-31-12-2025-1-1-2026-rajatulla-alueella))
 

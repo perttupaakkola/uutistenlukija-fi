@@ -78,7 +78,9 @@ ROWS = (
 )
 
 LAST_YEAR = (
-    ('Joensuu', 'keskusta', None),
+    ('Joensuu', 'torin alue keskustassa',
+     ('https://pelastustoimi.fi/-/vuosi-vaihtuu-ilotulitekieltoalue-joensuussa-sailyy',
+      'Pohjois-Karjalan pelastuslaitos 29.12.2025')),
     ('Jyväskylä', 'katujen rajaama alue ydinkeskustassa',
      ('https://pelastustoimi.fi/-/ilotulitteiden-kayttokielto-jyvaskylan-keskusta-alueella-2',
       'Keski-Suomen pelastuslaitos 29.12.2025')),
@@ -103,7 +105,7 @@ def section():
     rows = ''.join(f'<tr><th scope="row">{headline_html(town)}</th><td>{html.escape(area)} ({_link(source)})</td></tr>'
                    for town, area, source in ROWS)
     last = ''.join(f'<li><strong>{html.escape(town)}</strong>: {html.escape(area)}'
-                   + (f' ({_link(source)})' if source else '') + '</li>' for town, area, source in LAST_YEAR)
+                   + f' ({_link(source)})</li>' for town, area, source in LAST_YEAR)
     return (
         '<p>Omia ilotulitteita saa ampua ilman ilmoitusta torstaina 31.12.2026 klo 18.00 – perjantaina 1.1.2027 '
         'klo 02.00, mutta ei kieltoalueilla. Muuna aikana käyttöön tarvitaan pelastuslaitoksen lupa. Ampujan on oltava '
