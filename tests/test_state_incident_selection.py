@@ -6,7 +6,7 @@ import json
 import unittest
 from pathlib import Path
 
-from news_mvp import consequence, official, selection
+from news_mvp import consequence, continuations, editions, official, selection
 from news_mvp.editorial import digest, timestamp
 
 RELEASES = json.loads((Path(__file__).parent / 'fixtures' / 'official_sources'
@@ -56,6 +56,35 @@ class StateIncidentSelectionTests(unittest.TestCase):
                      'Epäilty alueloukkaus, miestä epäillään vakoilusta',
                      'Poliisi epäilee miestä drooni-iskusta'):
             self.assertEqual(consequence.hold(text), 'sensitive-or-unverified', text)
+
+    def test_an_incident_leads_the_front_page_over_a_mild_weather_advisory(self):
+        """25 Dec 2026, 21.31: the lead was a yellow road-weather advisory for Monday."""
+        def article(ident, created, title, source, provider):
+            return ({'id': ident, 'created_at': created}, {'sources': [source],
+                    'publication_basis': {'provider': provider}}, {'title': title}, None)
+        advisory = {'title': 'Huono ajokeli: 16 aluetta', 'url': 'https://www.ilmatieteenlaitos.fi/varoitukset',
+                    'text': 'Varoituksen taso: keltainen.', 'published_at': '2026-12-25T18:00:00+00:00'}
+        rows = [article('missile', '2026-12-25T19:23:56+00:00', 'Suomen aluetta loukkasi todennäköisesti venäläisohjus',
+                        RELEASES['missile'], 'valtioneuvosto'),
+                article('weather', '2026-12-25T18:01:35+00:00',
+                        'Huonon ajokelin riski 16 alueella maanantaista tiistaihin', advisory, 'fmi-warnings')]
+        for order in (rows, rows[::-1]):
+            self.assertEqual(editions.choose(order, timestamp('2026-12-25T19:31:00+00:00'), 30).lead, 'missile')
+        self.assertEqual(editions.choose(rows[1:], timestamp('2026-12-25T19:31:00+00:00'), 30).lead, 'weather')
+
+    def test_reports_of_the_same_incident_recommend_each_other(self):
+        reports = ['Suomen aluetta loukkasi todennäköisesti venäläisohjus',
+                   'Ilmavoimat ampui alas kohteen, jonka alkuperää tutkitaan',
+                   'Puolustusvoimat ampui alas ilma-aluksen Pyhäjärvellä',
+                   'Pyhäjärvelle pudonnut ohjus räjäytettiin, alue yhä eristetty']
+        subjects = [continuations.subject({}, {'title': title}) for title in reports]
+        for left in subjects:
+            for right in subjects:
+                if left is not right:
+                    self.assertEqual(continuations.score(left, right), 10, (left.title, right.title))
+        for title in ('Suomi liittyy Naton ohjuspuolustukseen', 'Suomen ohjuspuolustus vahvistuu',
+                      'Porin keskustaan lentokielto paraativiikonlopuksi', 'Huonon ajokelin riski 16 alueella'):
+            self.assertNotIn('airspace', continuations.subject({}, {'title': title}).issues, title)
 
     def test_policy_and_exercises_are_not_incidents(self):
         for title in ('Hallituksen esitys: alueloukkauksiin voidaan puuttua nopeammin',

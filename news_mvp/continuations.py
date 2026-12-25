@@ -13,6 +13,11 @@ _ISSUES = {
     "energy-imports": r"\benergiatuon(?:ti|ni)",
     "bankruptcies": r"\bkonkurss(?:ien|it|ihakemu)",
     "mobile-5g": r"\b5g[- ]verk",
+    # Reports of one airspace incident follow each other for days under different headlines.
+    "airspace": r"\balueloukkau|\baluetta loukka|\bilmatila\w* loukka|\bloukan\w+ \w*\s?ilmatila|"
+                r"\bampu(?:i|ivat) alas\b|\balas ammut|"
+                r"\w*ohju(?:s|ks)(?!puolust|harjoi)\w*\b.*\b(?:suome|pyhäjärv|räjäyt|raivat)|"
+                r"\b(?:suome|pyhäjärv)\w*\b.*ohju(?:s|ks)(?!puolust|harjoi)",
     "pihlajasaari": r"\bpihlajasaar\w* (?:kehittämi|laituri)",
 }
 _SERVICES = {

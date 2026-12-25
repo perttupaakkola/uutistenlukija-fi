@@ -98,6 +98,9 @@ def choose(articles, now, width):
                 provider = "fmi-warnings"
             elif "tie.digitraffic.fi/" in url:
                 provider = "fintraffic-traffic"
+        # 25 Dec 2026: a mild weather advisory led over "the missile was Russian".
+        if consequence.state_incident(primary.get("title", ""), primary.get("text", "")):
+            importance = max(importance, 8)
         if provider == "fmi-warnings":
             importance = max(importance, 7 if consequence.is_severe_fmi(primary, packet) else 2)
         elif provider == "fintraffic-traffic":
