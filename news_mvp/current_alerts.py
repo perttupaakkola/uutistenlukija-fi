@@ -1,10 +1,13 @@
 """Current FMI CAP snapshot for service cards, independent of editorial selection."""
 from datetime import datetime, timezone
+from functools import lru_cache
+import gzip
+import sys
 import xml.etree.ElementTree as ET
 from urllib.request import Request, urlopen
 
 from .editorial import timestamp
-from .kunnallisvero import REGIONS
+from .kunnallisvero import REGIONS, load_data
 
 URL = 'https://alerts.fmi.fi/cap/feed/atom_fi-FI.xml'
 SOURCE = 'https://www.ilmatieteenlaitos.fi/varoitukset'
@@ -16,12 +19,43 @@ ISO = {'18': 1, '19': 2, '17': 4, '06': 5, '11': 6, '16': 7,
        '03': 14, '12': 15, '07': 16, '14': 17, '05': 18, '10': 19, '01': 21}
 
 
+# The feed carries every area's outline. 742 of FMI's 2,769 issues of 2026 were over 2 MB,
+# the largest 8.5 MB: a tight limit removes the warnings exactly when there are many.
+MAX_FEED = 40_000_000
+
+
 def fetch(url=URL):
-    with urlopen(Request(url, headers={'User-Agent': 'Uutistenlukija/1.0'}), timeout=8) as response:
-        raw = response.read(2_000_001)
-    if len(raw) > 2_000_000:
+    request = Request(url, headers={'User-Agent': 'Uutistenlukija/1.0', 'Accept-Encoding': 'gzip'})
+    with urlopen(request, timeout=8) as response:
+        raw = response.read(MAX_FEED + 1)
+        if response.headers.get('Content-Encoding', '').lower() == 'gzip':
+            raw = gzip.decompress(raw)
+    if len(raw) > MAX_FEED:
         raise ValueError('Oversized CAP feed')
     return raw
+
+
+@lru_cache(maxsize=1)
+def _places():
+    """Region of each municipality number, and of each region and municipality name."""
+    rows = load_data()
+    return ({f"{row['kuntanumero']:03d}": row['maakuntanumero'] for row in rows},
+            {**{row['kunta']: row['maakuntanumero'] for row in rows},
+             **{name: code for code, name in REGIONS.items()}})
+
+
+def area_regions(area):
+    """Region codes of one warning area. FMI names whole regions or single municipalities."""
+    numbers, names = _places()
+    codes = set()
+    for geocode in area.findall(CAP + 'geocode'):
+        kind, value = geocode.findtext(CAP + 'valueName'), geocode.findtext(CAP + 'value') or ''
+        if kind == 'ISO 3166-2' and value.startswith('FI-'):
+            codes.add(ISO.get(value[3:]))
+        elif kind == 'FI-kuntanumero':
+            codes.add(numbers.get(value))
+    codes.add(names.get(area.findtext(CAP + 'areaDesc')))
+    return codes - {None}
 
 
 def parse(raw, now=None):
@@ -57,6 +91,7 @@ def parse(raw, now=None):
             raise ValueError('CAP identity missing')
         alerts.append((ident, kind, alert))
     regions = {str(code): [] for code in REGIONS}
+    unread = []
     for ident, kind, alert in alerts:
         if kind == 'Cancel' or ident in superseded:
             continue
@@ -72,23 +107,21 @@ def parse(raw, now=None):
         title = info.findtext(CAP + 'headline')
         if not title or len(title) > 1000 or info.findtext(CAP + 'web') != SOURCE:
             raise ValueError('Invalid CAP warning')
-        codes = set()
-        for area in info.findall(CAP + 'area'):
-            for geocode in area.findall(CAP + 'geocode'):
-                if geocode.findtext(CAP + 'valueName') == 'ISO 3166-2':
-                    value = geocode.findtext(CAP + 'value') or ''
-                    if value.startswith('FI-') and value[3:] in ISO:
-                        codes.add(ISO[value[3:]])
-            name = area.findtext(CAP + 'areaDesc')
-            codes.update(code for code, region in REGIONS.items() if name == region)
-        # Marine warnings have no administrative region. Unmapped land warnings
-        # must fail closed instead of certifying an empty region.
-        if not codes and info.findtext(CAP + 'eventCode/' + CAP + 'value') not in ('seaWind', 'seaWaveHeight', 'seaIcing', 'seaWaterLevel'):
-            raise ValueError('Unmapped CAP warning area')
+        # Marine warnings (seaWind, seaThunderstorm, seaWaterHeight...; Saimaa too) have no region.
+        marine = (info.findtext(CAP + 'eventCode/' + CAP + 'value') or '').startswith('sea')
+        areas = [(area.findtext(CAP + 'areaDesc'), area_regions(area)) for area in info.findall(CAP + 'area')]
+        codes = set().union(*(found for _, found in areas))
+        if not marine:
+            unread += [name or title for name, found in areas if not found] or ([] if areas else [title])
         item = {'id': ident, 'title': title, 'path': SOURCE,
                 'valid_from': onset.isoformat(), 'valid_until': expires.isoformat()}
         for code in sorted(codes):
             regions[str(code)].append(item)
+    if unread:
+        # A place we cannot put on the map may lie in any region without a warning of its own:
+        # those say "not available" (None), never "no warnings". The known warnings stay.
+        print('FMI warning area not recognised: ' + ', '.join(sorted(set(unread)))[:200], file=sys.stderr)
+        regions = {code: rows or None for code, rows in regions.items()}
     return {'fetched_at': now.isoformat(), 'updated_at': updated.isoformat(), 'regions': regions}
 
 
@@ -99,6 +132,9 @@ def public(item):
     regions = {}
     for code in REGIONS:
         rows = item['regions'][str(code)]
+        if rows is None:  # unknown, see parse(): the pages say "not available"
+            regions[str(code)] = None
+            continue
         if not isinstance(rows, list) or len(rows) > 100:
             raise ValueError('Invalid regional warnings')
         regions[str(code)] = []

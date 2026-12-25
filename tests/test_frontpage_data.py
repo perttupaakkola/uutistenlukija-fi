@@ -46,6 +46,35 @@ class FrontpageData(unittest.TestCase):
             self.assertNotIn('private', Path(state, 'frontpage-data.json').read_text())
             self.assertEqual(f.load(state), snapshot)
 
+    def test_statfin_unit_name_of_the_november_2026_release_is_accepted(self):
+        # The table's unit became "change percentage"; every figure after September was silently refused.
+        renamed = json.loads(json.dumps(FINNISH_INFLATION))
+        renamed['dimension']['contentscode']['category']['unit']['Vuosimuutos']['base'] = 'change percentage'
+        self.assertEqual(f.parse_inflation(json.dumps(renamed))['value'], 2.2)
+        renamed['dimension']['contentscode']['category']['unit']['Vuosimuutos']['base'] = 'index points'
+        with self.assertRaises(ValueError): f.parse_inflation(json.dumps(renamed))
+
+    def test_a_failing_source_leaves_its_reason_until_it_works_again(self):
+        # 25 Dec 2026: warnings stood still for six hours and nothing recorded why.
+        with tempfile.TemporaryDirectory() as folder:
+            state = Path(folder)
+            answers = {f.HELSINKI_URL: json.dumps(WEATHER).encode(), f.ECB_URL: MARKETS,
+                       f.STATFI_URL: json.dumps(FINNISH_INFLATION).encode()}
+            def read(url):
+                return answers.get(url, b'<feed/>')
+            f.refresh(state, NOW, read)
+            first = json.loads((state/f.FAILURES_FILE).read_text())
+            self.assertEqual(list(first), ['warnings'])
+            self.assertIn('Unexpected FMI feed', first['warnings']['error'])
+            self.assertEqual((state/'frontpage-failed-warnings.raw').read_bytes(), b'<feed/>')
+            f.refresh(state, NOW + timedelta(hours=1), read)
+            second = json.loads((state/f.FAILURES_FILE).read_text())
+            self.assertEqual(second['warnings']['since'], NOW.isoformat())
+            self.assertNotEqual(second['warnings']['tried'], first['warnings']['tried'])
+            self.assertNotIn('Unexpected', (state/'frontpage-data.json').read_text())
+            f.record_failures(state, {}, {}, NOW + timedelta(hours=2))
+            self.assertEqual(json.loads((state/f.FAILURES_FILE).read_text()), {})
+
     def test_stale_future_and_unavailable_data_are_not_current(self):
         item = f.parse_weather(json.dumps(WEATHER))
         self.assertIsNotNone(f.current_weather(item, NOW))

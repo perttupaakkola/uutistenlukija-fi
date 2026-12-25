@@ -45,7 +45,7 @@ def shown(header, facts):
     in a new order several times a day (3 of the 5 "changes" of 22-23 Dec).
     """
     warnings = header.get('warnings')
-    return {'warnings': warnings and {code: sorted([row[key] for key in ('valid_until', 'valid_from', 'title')] for row in rows)
+    return {'warnings': warnings and {code: rows and sorted([row[key] for key in ('valid_until', 'valid_from', 'title')] for row in rows)
                                       for code, rows in warnings['regions'].items()},
             'day': facts['day'],
             'roads': hashlib.sha256(json.dumps(facts['roads'], sort_keys=True).encode()).hexdigest()}
@@ -60,7 +60,7 @@ def _in_force(warnings, now):
     """
     def row_in_force(until, start, title):
         return [until, start, title] if frontpage.date(start) > now else [until, '', TITLE_TIMES.sub('', title)]
-    return warnings and {code: sorted(row_in_force(*row) for row in rows if frontpage.date(row[0]) > now)
+    return warnings and {code: rows and sorted(row_in_force(*row) for row in rows if frontpage.date(row[0]) > now)
                          for code, rows in warnings.items()}
 
 

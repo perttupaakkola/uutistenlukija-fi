@@ -131,7 +131,7 @@ def parse_inflation(raw):
     month = next(iter(item['dimension']['timeperiod_m']['category']['index']))
     if (not re.fullmatch(r'20[0-9]{2}M(?:0[1-9]|1[0-2])', month) or
             item['dimension']['contentscode']['category']['index'] != {'Vuosimuutos': 0} or
-            item['dimension']['contentscode']['category']['unit']['Vuosimuutos']['base'] != 'per cent' or
+            item['dimension']['contentscode']['category']['unit']['Vuosimuutos']['base'] not in ('per cent', 'change percentage') or
             len(item['value']) != 1):
         raise ValueError('Unexpected StatFin CPI dimension')
     return {'month': month, 'value': number(item['value'][0], -20, 50),
@@ -193,6 +193,31 @@ def build_regional_weather(fetcher=fetch, *, helsinki=None, previous=None, now=N
     return result
 
 
+FAILURES_FILE = 'frontpage-failures.json'
+
+
+def record_failures(state_dir, failures, raw, now):
+    """Private: which sources are failing, since when and why, and the last answer we could not read."""
+    from .site import atomic_write
+    path = Path(state_dir) / FAILURES_FILE
+    try:
+        old = json.loads(path.read_text())
+        if not isinstance(old, dict):
+            old = {}
+    except (OSError, ValueError):
+        old = {}
+    value = {key: {'since': (old.get(key) or {}).get('since') or now.isoformat(), 'tried': now.isoformat(), 'error': error}
+             for key, error in sorted(failures.items())}
+    try:
+        for key, data in raw.items():
+            if isinstance(data, bytes) and 0 < len(data) <= 10_000_000:
+                (Path(state_dir) / ('frontpage-failed-' + key + '.raw')).write_bytes(data)
+        if value != old:
+            atomic_write(path, json.dumps(value, ensure_ascii=False, indent=1) + '\n')
+    except OSError:
+        pass  # Diagnosis must never cost readers the data that did arrive.
+
+
 def refresh(state_dir, now=None, reader=fetch, *, include_regions=None):
     """Called under the existing publisher lock. Failures retain bounded old data."""
     now = now or datetime.now(timezone.utc)
@@ -209,9 +234,12 @@ def refresh(state_dir, now=None, reader=fetch, *, include_regions=None):
     from . import current_alerts
     targets['warnings'] = (current_alerts.URL, lambda raw: current_alerts.parse(raw, now), 0)
 
+    failures, raw_failed = {}, {}
+
     def update(key):
         url, parser, ttl = targets[key]
         previous = cache.get(key) or {}
+        raw = None
         try:
             age = (now - date(previous['fetched_at'])).total_seconds()
             if 0 <= age < ttl:
@@ -224,12 +252,16 @@ def refresh(state_dir, now=None, reader=fetch, *, include_regions=None):
             else:
                 raw = fetch_inflation(url) if key == 'finnish_inflation' and reader is fetch else reader(url)
             return key, {**parser(raw), 'fetched_at': now.isoformat()}
-        except Exception:
-            # No upstream exception text (or headers) goes into public output.
+        except Exception as error:
+            # No upstream exception text (or headers) goes into public output. The private record below
+            # keeps the reason: on 25 Dec the warnings stood still for six hours and nothing said why.
+            failures[key] = (type(error).__name__ + ': ' + str(error))[:200]
+            raw_failed[key] = raw
             return key, previous
 
     with ThreadPoolExecutor(max_workers=6) as executor:
         result = dict(executor.map(update, targets))
+    record_failures(state_dir, failures, raw_failed, now)
     if not result.get('warnings'):
         result.pop('warnings', None)
     if reader is fetch:
@@ -408,7 +440,8 @@ def header_data(snapshot=None):
     while len(payload.encode('utf-8')) >= 80_000 and any(len(row['hours']) > 24 for row in forecasts):
         max(forecasts, key=lambda row: len(row['hours']))['hours'].pop()
         payload = encoded()
-    if len(payload.encode('utf-8')) >= 80_000:
+    # The 132 regional warnings of 27 June 2026 did not fit in 80 kB beside even 24 h forecasts.
+    if len(payload.encode('utf-8')) >= 250_000:
         data.pop('warnings', None)  # Clients explicitly show “not available”.
         payload = encoded()
     return payload

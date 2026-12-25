@@ -25,6 +25,7 @@ HELSINKI = ZoneInfo('Europe/Helsinki')
 CAP = 'urn:oasis:names:tc:emergency:cap:1.2'
 ATOM = 'http://www.w3.org/2005/Atom'
 MAX_RESPONSE = 2_000_000
+MAX_FMI_RESPONSE = 10_000_000  # compressed; FMI's biggest issue of 2026 was 8.5 MB unpacked
 LARGE_AREA_COUNT = 3
 FMI_RIGHTS_SENTENCE = ('Ilmatieteen laitoksen avoimen datan palvelussa sovelletaan '
                        'Creative Commons Nimeä 4.0 Kansainvälinen -lisenssiä (CC BY 4.0).')
@@ -61,8 +62,9 @@ def fetch_source(provider, *, rights=False):
         final = web_url(response.url)
         if final != web_url(url) or urlsplit(final).hostname not in spec['hosts']:
             raise ValueError('Structured source redirect left its exact allowlist')
-        raw = response.read(MAX_RESPONSE + 1)
-        if len(raw) > MAX_RESPONSE:
+        limit = MAX_FMI_RESPONSE if provider == FMI and not rights else MAX_RESPONSE
+        raw = response.read(limit + 1)
+        if len(raw) > limit:
             raise ValueError('Structured source exceeds bounded download size')
         if response.headers.get('Content-Encoding', '').lower() == 'gzip':
             try:

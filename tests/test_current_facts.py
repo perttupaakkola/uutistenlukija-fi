@@ -63,6 +63,35 @@ class CurrentAlerts(unittest.TestCase):
         self.assertTrue(all(not rows for rows in current_alerts.parse(
             ET.tostring(root), NOW + timedelta(days=4))['regions'].values()))
 
+    def test_every_sea_warning_type_leaves_land_warnings_readable(self):
+        # The list had "seaWaterLevel", a name FMI does not use: one sea-level warning
+        # made the reader refuse every warning in the country.
+        original = (FIX / 'fmi_20261222.xml').read_bytes()
+        land = current_alerts.parse(original, NOW)['regions']
+        for event in ('seaIcing', 'seaThunderstorm', 'seaWaterHeight', 'seaWaveHeight', 'seaWind', 'rain'):
+            with self.subTest(event=event):
+                root = ET.fromstring(original)
+                entry = copy.deepcopy(root.find(current_alerts.ATOM + 'entry'))
+                alert = entry.find('.//' + current_alerts.CAP + 'alert')
+                alert.find(current_alerts.CAP + 'identifier').text = 'sea-' + event
+                reference = alert.find(current_alerts.CAP + 'references')
+                if reference is not None:
+                    alert.remove(reference)
+                for info in alert.findall(current_alerts.CAP + 'info'):
+                    info.find(current_alerts.CAP + 'eventCode/' + current_alerts.CAP + 'value').text = event
+                    for area in info.findall(current_alerts.CAP + 'area')[1:]:
+                        info.remove(area)
+                    area = info.find(current_alerts.CAP + 'area')
+                    area.find(current_alerts.CAP + 'areaDesc').text = 'Perämeren pohjoisosa'
+                    for code in area.findall(current_alerts.CAP + 'geocode'):
+                        area.remove(code)
+                root.append(entry)
+                if event == 'rain':  # A land warning without a known area: no all-clear anywhere, known ones stay.
+                    self.assertEqual(current_alerts.parse(ET.tostring(root), NOW)['regions'],
+                                     {code: rows or None for code, rows in land.items()})
+                else:
+                    self.assertEqual(current_alerts.parse(ET.tostring(root), NOW)['regions'], land)
+
     def test_invalid_or_partial_feed_cannot_certify_empty_regions(self):
         for raw in (b'<feed/>', b'{}', b''):
             with self.assertRaises((ValueError, ET.ParseError)):current_alerts.parse(raw, NOW)

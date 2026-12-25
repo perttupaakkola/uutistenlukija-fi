@@ -3,7 +3,7 @@
   "hermes_step": 5,
   "origin": "https://uutistenlukija.fi",
   "ga4_id": "G-35XERS8V6J",
-  "source_commit": "e99c65c4bfc85f1cf81bceebbba080e7920592c3",
+  "source_commit": "3d5d8fbf043d2ae375cb5e80e9690d74dab2f588",
   "job_id": "07f9068133fa026bc89c8b9cb76833f9edca6d30b71a28fa792c6078f2d873de",
   "packet_sha256": "05a5af97c8b9833815c54438bf3b71e9f8096b0c1f4f43e5fdc00ade57c7a24a",
   "draft_sha256": "bea3977cc643f40db20971f67f2e91a6c77b2d6dc79d2e6736d9a25b91c3ae96",
@@ -439,11 +439,11 @@
     "categories/ulkomaat/sivu/4/index.html": "0a2ee164ff86ba52b7b079280213e4109bca1af4623490b1fc01233dc82e3bda",
     "categories/urheilu/index.html": "0003589ce54750f170f3e566a4fa70561ff8bf2caaa192fbebf835af855650a7",
     "categories/urheilu/rss.xml": "0197d355e01b8d5f310a20daa6aebcfc9e05be67706457b7a6521004be5fc87f",
-    "data/current-facts.json": "7ec79249b5fbbb38fee0d0589bd23e8fd8da8fe1bd149a570f1214001ee9be98",
+    "data/current-facts.json": "471f44bdd466b12d1dea6082d64e2182b9d127772f00ac9e4c2cbf3218fc629d",
     "data/junavahti-history.json": "c8ae4a7dc16c18c10c8586ec934fa3a615bb029de5aaa3f747b65d57581de77c",
     "favicon.ico": "a3e9191f39ad1a254e6e26137eb27fc6d897c45aab4d70c57aa3bfd30848be9f",
     "haku/index.html": "0bc4d89365bb1556358997d158221f45b4ca350cf49ef5226adc54c534aba93f",
-    "index.html": "5bbeeea65d7fa8c81391e0c24749bf2948ade4edb73a064f56701a5eb0e28cf9",
+    "index.html": "3db567835335f99530d662255733a2bbb95d4403921c4c0a5d7fbc64a96490a5",
     "junavahti/index.html": "6fccc90d356acaf4c308b852dc75a83bd0b332c2aa35855e0e1bd601c4a8e12a",
     "junavahti/junavahti.csv": "7823dab2102aadc513a3547b645fe579fd6737b0d964353f3e1fb280b966a59c",
     "kalenteri/kelan-maksupaivat-2027.ics": "650db04fbe559e4eeedfdafa521d078cadd73c39677eb29caec82ec843889f24",
@@ -2031,7 +2031,7 @@
     "mvp-assets/ffe1ad8b8cdf278f466f2f1d643cd6aea5028a774b62856acac2220d502d66da.jpg": "ffe1ad8b8cdf278f466f2f1d643cd6aea5028a774b62856acac2220d502d66da",
     "mvp-assets/fff5bba226ac75008c92d270c58cb9a1aa786cb9706b34fcea217b81add872c3.jpg": "fff5bba226ac75008c92d270c58cb9a1aa786cb9706b34fcea217b81add872c3",
     "mvp-assets/frontpage.js": "89ba3b8e4e0802afd4ef49ae2e7df4c461f7941279e2cb09a593d04bd165909e",
-    "mvp-assets/header-data.json": "633851f5dead44783c4c93ac26ea405982f23aa16534a2c09e7be6d6662b6167",
+    "mvp-assets/header-data.json": "ada32b0a4b20b5a1e28c5bf6371b3aa06c33d030de1cc9e1ed3973a887bc6eac",
     "mvp-assets/header.js": "fb06cc544a2ea64604fb921366cd4282ae9790ceccf61d3ddb61d4e31fa5981a",
     "mvp-assets/images/apple-touch-icon.png": "5fadb5f25ffc7825df52d47d65a79cba7e0d04f057a29c7e4d03262900aac2f7",
     "mvp-assets/images/categories/kotimaa.jpg": "b6c59392b7191645fe4686781c8ba119a308afba16fbae0980d9c49e5d02c623",
@@ -4951,7 +4951,7 @@
     "sitemap.xml": "072af4a676b48ddcfd7468ea763e037e0a77370d82ee48979d5aa2410e874b58",
     "syysloma-2026/index.html": "29e937af48e57bb7558705d559f5f147ca0a984dda15f7e57a71d06e1d9f5f88",
     "talous/menetelma/index.html": "ac199f790314d77ee227105642b88c10c46b819609ce01f8f8431eb31022a13c",
-    "tanaan/index.html": "71ca1ae5fc49457ad039153504cf8b83159677b5d907bf4710825bd4df4416c5",
+    "tanaan/index.html": "3ceeef9bbd63d216d9a924c00d8fb4e6939818cbeb4a1fa559a7c250e8b0d959",
     "tietoja/index.html": "111a60f237326ef449b0e754cd4525931023f3214f67cb7c89cd3336491a0216",
     "tietosuoja/index.html": "9e6dfab7d269295b336d64286caf003f41d78b4d18aa70b617e2c90572c1f050",
     "tuoreimmat/index.html": "8c416d70d8744d2ef382c5db2fd3887929f1b7dc8f76f5b47398a05d59a787bf",
@@ -7277,7 +7277,7 @@
         "header_rules": 4,
         "redirect_line_chars": 170,
         "header_line_chars": 52,
-        "total_size": 971222734
+        "total_size": 971223455
       },
       "limits": {
         "redirects": 2000,
@@ -7297,5 +7297,6 @@
     },
     "omitted_aliases": [],
     "missing_previous_assets": []
-  }
+  },
+  "refresh_request": "f3397a50f6016fa9c878be8d4f492f62d972ea8a518b29611645be02b04950ca"
 }

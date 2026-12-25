@@ -1,0 +1,870 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xml:lang="fi-FI">
+  <title>Ilmatieteen laitoksen varoitukset</title>
+  <link rel="alternate" type="application/atom+xml" href="https://alerts.fmi.fi/cap/feed/atom_sv-FI.xml" hreflang="sv-FI" />
+  <link rel="alternate" type="application/atom+xml" href="https://alerts.fmi.fi/cap/feed/atom_en-GB.xml" hreflang="en-GB" />
+  <link rel="related" href="https://www.ilmatieteenlaitos.fi/varoitukset" hreflang="fi-FI" />
+  <link rel="self" href="https://alerts.fmi.fi/cap/feed/atom_fi-FI.xml" />
+  <author>
+    <name>Ilmatieteen laitos</name>
+    <uri>https://www.ilmatieteenlaitos.fi</uri>
+    <email>cap@fmi.fi</email>
+  </author>
+  <subtitle>Ilmatieteen laitoksen avoimen datan (CAP) voimassa olevat varoitukset 0-5 vuorokautta</subtitle>
+  <id>https://alerts.fmi.fi/cap/feed/atom_fi-FI.xml</id>
+  <rights>Copyright Finnish Meteorological Institute. Licensed under Creative Commons BY 4.0</rights>
+  <updated>2026-12-25T12:32:58Z</updated>
+  <dc:rights>Copyright Finnish Meteorological Institute. Licensed under Creative Commons BY 4.0</dc:rights>
+  <entry>
+    <title>Keltainen tuulivaroitus merelle: Paikoin kaikki merialueet, la 15.00 - su 0.00</title>
+    <link type="application/cap+xml" href="https://alerts.fmi.fi/cap/2026/12-25/12-32-58Z/2.49.0.1.246.0.0.2026.30976378.335300625784347746250924403707955473483.xml" />
+    <category term="MET" />
+    <author>
+      <name>Ilmatieteen laitos</name>
+      <uri>https://www.ilmatieteenlaitos.fi</uri>
+      <email>cap@fmi.fi</email>
+    </author>
+    <id>urn:oid:2.49.0.1.246.0.0.2026.30976378.335300625784347746250924403707955473483</id>
+    <updated>2026-12-25T12:32:58Z</updated>
+    <published>2026-12-25T12:32:58Z</published>
+    <content type="text/xml">
+      <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+        <identifier>urn:oid:2.49.0.1.246.0.0.2026.30976378.335300625784347746250924403707955473483</identifier>
+        <sender>urn:oid:2.49.0.0.246.0</sender>
+        <sent>2026-12-25T14:32:58+02:00</sent>
+        <status>Actual</status>
+        <msgType>Update</msgType>
+        <scope>Public</scope>
+        <code>profile:cap:https://alerts.fmi.fi/cap/profile/v1.1.0</code>
+        <code>profile:cap:https://git.smhi.se/metcoop/metcoop-cap-profile/blob/version-1.0/metcoop-cap-profile.md</code>
+        <references>urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30877565.335300625784347746250924403707955473483,2026-12-24T11:06:05+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30942442.335300625784347746250924403707955473483,2026-12-25T05:07:22+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30868126.335300625784347746250924403707955473483,2026-12-24T08:28:46+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30910731.335300625784347746250924403707955473483,2026-12-24T20:18:51+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30924014.335300625784347746250924403707955473483,2026-12-25T00:00:14+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30890901.335300625784347746250924403707955473483,2026-12-24T14:48:21+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30955316.335300625784347746250924403707955473483,2026-12-25T08:41:56+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30966780.335300625784347746250924403707955473483,2026-12-25T11:53:00+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30856658.335300625784347746250924403707955473483,2026-12-24T05:17:38+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30901585.335300625784347746250924403707955473483,2026-12-24T17:46:25+02:00</references>
+        <info>
+          <language>fi-FI</language>
+          <category>Met</category>
+          <event>Tuulivaroitus merelle</event>
+          <urgency>Future</urgency>
+          <severity>Moderate</severity>
+          <certainty>Possible</certainty>
+          <eventCode>
+            <valueName>profile:cap:https://alerts.fmi.fi/cap/profile/v1.1.0</valueName>
+            <value>seaWind</value>
+          </eventCode>
+          <onset>2026-12-26T15:00:00+02:00</onset>
+          <expires>2026-12-27T00:00:00+02:00</expires>
+          <senderName>Ilmatieteen laitos</senderName>
+          <headline>Keltainen tuulivaroitus merelle: Paikoin kaikki merialueet, la 15.00 - su 0.00</headline>
+          <description>Kovan tuulen varoitus: Kovan lounaistuulen todennäköisyys on 30 % lauantaipäivästä lauantain ja sunnuntain väliseen yöhön.</description>
+          <web>https://www.ilmatieteenlaitos.fi/varoitukset</web>
+          <contact>https://www.ilmatieteenlaitos.fi/yhteystiedot</contact>
+          <parameter>
+            <valueName>windIntensity</valueName>
+            <value>15</value>
+          </parameter>
+          <parameter>
+            <valueName>windIntensityUom</valueName>
+            <value>m/s</value>
+          </parameter>
+          <parameter>
+            <valueName>windDirection</valueName>
+            <value>225</value>
+          </parameter>
+          <parameter>
+            <valueName>windDirectionUom</valueName>
+            <value>°</value>
+          </parameter>
+          <parameter>
+            <valueName>color</valueName>
+            <value>yellow</value>
+          </parameter>
+          <parameter>
+            <valueName>probability</valueName>
+            <value>30</value>
+          </parameter>
+          <parameter>
+            <valueName>probabilityUom</valueName>
+            <value>%</value>
+          </parameter>
+          <parameter>
+            <valueName>typicalImpacts</valueName>
+            <value>Mahdollisesti vaarallinen huviveneille.</value>
+          </parameter>
+          <area>
+            <areaDesc>Suomenlahden länsiosa</areaDesc>
+            <geocode>
+              <valueName>METAREA</valueName>
+              <value>B5W</value>
+            </geocode>
+          </area>
+          <area>
+            <areaDesc>Ahvenanmeri</areaDesc>
+            <geocode>
+              <valueName>METAREA</valueName>
+              <value>B4W</value>
+            </geocode>
+          </area>
+          <area>
+            <areaDesc>Saaristomeri</areaDesc>
+            <geocode>
+              <valueName>METAREA</valueName>
+              <value>B4E</value>
+            </geocode>
+          </area>
+          <area>
+            <areaDesc>Selkämeren eteläosa</areaDesc>
+            <geocode>
+              <valueName>METAREA</valueName>
+              <value>B3S</value>
+            </geocode>
+          </area>
+          <area>
+            <areaDesc>Selkämeren pohjoisosa</areaDesc>
+            <geocode>
+              <valueName>METAREA</valueName>
+              <value>B3N</value>
+            </geocode>
+          </area>
+          <area>
+            <areaDesc>Pohjois-Itämeren itäosa</areaDesc>
+            <geocode>
+              <valueName>METAREA</valueName>
+              <value>B7E</value>
+            </geocode>
+          </area>
+          <area>
+            <areaDesc>Pohjois-Itämeren länsiosa</areaDesc>
+            <geocode>
+              <valueName>METAREA</valueName>
+              <value>B7W</value>
+            </geocode>
+          </area>
+        </info>
+      </alert>
+    </content>
+    <summary type="text">Kovan tuulen varoitus: Kovan lounaistuulen todennäköisyys on 30 % lauantaipäivästä lauantain ja sunnuntain väliseen yöhön.</summary>
+  </entry>
+  <entry>
+    <title>Keltainen tuulivaroitus merelle: Pohjanlahti, pe 14.32 - la 0.00</title>
+    <link type="application/cap+xml" href="https://alerts.fmi.fi/cap/2026/12-25/12-32-58Z/2.49.0.1.246.0.0.2026.30976378.162670697467077359486546456059157457245.xml" />
+    <category term="MET" />
+    <author>
+      <name>Ilmatieteen laitos</name>
+      <uri>https://www.ilmatieteenlaitos.fi</uri>
+      <email>cap@fmi.fi</email>
+    </author>
+    <id>urn:oid:2.49.0.1.246.0.0.2026.30976378.162670697467077359486546456059157457245</id>
+    <updated>2026-12-25T12:32:58Z</updated>
+    <published>2026-12-25T12:32:58Z</published>
+    <content type="text/xml">
+      <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+        <identifier>urn:oid:2.49.0.1.246.0.0.2026.30976378.162670697467077359486546456059157457245</identifier>
+        <sender>urn:oid:2.49.0.0.246.0</sender>
+        <sent>2026-12-25T14:32:58+02:00</sent>
+        <status>Actual</status>
+        <msgType>Update</msgType>
+        <scope>Public</scope>
+        <code>profile:cap:https://alerts.fmi.fi/cap/profile/v1.1.0</code>
+        <code>profile:cap:https://git.smhi.se/metcoop/metcoop-cap-profile/blob/version-1.0/metcoop-cap-profile.md</code>
+        <references>urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30769953.162670697467077359486546456059157457245,2026-12-23T05:12:33+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30804631.162670697467077359486546456059157457245,2026-12-23T14:50:31+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30890901.162670697467077359486546456059157457245,2026-12-24T14:48:21+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30966780.162670697467077359486546456059157457245,2026-12-25T11:53:00+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30942442.162670697467077359486546456059157457245,2026-12-25T05:07:22+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30837675.162670697467077359486546456059157457245,2026-12-24T00:01:15+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30924014.162670697467077359486546456059157457245,2026-12-25T00:00:14+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30783200.162670697467077359486546456059157457245,2026-12-23T08:53:20+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30877565.162670697467077359486546456059157457245,2026-12-24T11:06:05+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30792536.162670697467077359486546456059157457245,2026-12-23T11:28:56+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30824186.162670697467077359486546456059157457245,2026-12-23T20:16:26+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30910731.162670697467077359486546456059157457245,2026-12-24T20:18:51+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30901585.162670697467077359486546456059157457245,2026-12-24T17:46:25+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30856658.162670697467077359486546456059157457245,2026-12-24T05:17:38+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30868126.162670697467077359486546456059157457245,2026-12-24T08:28:46+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30815679.162670697467077359486546456059157457245,2026-12-23T17:54:39+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30955316.162670697467077359486546456059157457245,2026-12-25T08:41:56+02:00</references>
+        <info>
+          <language>fi-FI</language>
+          <category>Met</category>
+          <event>Tuulivaroitus merelle</event>
+          <urgency>Immediate</urgency>
+          <severity>Moderate</severity>
+          <certainty>Likely</certainty>
+          <eventCode>
+            <valueName>profile:cap:https://alerts.fmi.fi/cap/profile/v1.1.0</valueName>
+            <value>seaWind</value>
+          </eventCode>
+          <onset>2026-12-25T14:32:58+02:00</onset>
+          <expires>2026-12-26T00:00:00+02:00</expires>
+          <senderName>Ilmatieteen laitos</senderName>
+          <headline>Keltainen tuulivaroitus merelle: Pohjanlahti, pe 14.32 - la 0.00</headline>
+          <description>Kovan tuulen varoitus: Etelän ja lounaan välistä tuulta aluksi 15 m/s.</description>
+          <web>https://www.ilmatieteenlaitos.fi/varoitukset</web>
+          <contact>https://www.ilmatieteenlaitos.fi/yhteystiedot</contact>
+          <parameter>
+            <valueName>windIntensity</valueName>
+            <value>15</value>
+          </parameter>
+          <parameter>
+            <valueName>windIntensityUom</valueName>
+            <value>m/s</value>
+          </parameter>
+          <parameter>
+            <valueName>windDirection</valueName>
+            <value>202</value>
+          </parameter>
+          <parameter>
+            <valueName>windDirectionUom</valueName>
+            <value>°</value>
+          </parameter>
+          <parameter>
+            <valueName>color</valueName>
+            <value>yellow</value>
+          </parameter>
+          <parameter>
+            <valueName>probability</valueName>
+            <value>60</value>
+          </parameter>
+          <parameter>
+            <valueName>probabilityUom</valueName>
+            <value>%</value>
+          </parameter>
+          <parameter>
+            <valueName>typicalImpacts</valueName>
+            <value>Mahdollisesti vaarallinen huviveneille.</value>
+          </parameter>
+          <area>
+            <areaDesc>Perämeren pohjoisosa</areaDesc>
+            <geocode>
+              <valueName>METAREA</valueName>
+              <value>B1N</value>
+            </geocode>
+          </area>
+          <area>
+            <areaDesc>Perämeren eteläosa</areaDesc>
+            <geocode>
+              <valueName>METAREA</valueName>
+              <value>B1S</value>
+            </geocode>
+          </area>
+          <area>
+            <areaDesc>Selkämeren eteläosa</areaDesc>
+            <geocode>
+              <valueName>METAREA</valueName>
+              <value>B3S</value>
+            </geocode>
+          </area>
+          <area>
+            <areaDesc>Merenkurkku</areaDesc>
+            <geocode>
+              <valueName>METAREA</valueName>
+              <value>B2</value>
+            </geocode>
+          </area>
+          <area>
+            <areaDesc>Selkämeren pohjoisosa</areaDesc>
+            <geocode>
+              <valueName>METAREA</valueName>
+              <value>B3N</value>
+            </geocode>
+          </area>
+        </info>
+      </alert>
+    </content>
+    <summary type="text">Kovan tuulen varoitus: Etelän ja lounaan välistä tuulta aluksi 15 m/s.</summary>
+  </entry>
+  <entry>
+    <title>Keltainen liikennesää: Maan pohjoisosa, su 0.00 - ma 0.00</title>
+    <link type="application/cap+xml" href="https://alerts.fmi.fi/cap/2026/12-25/12-32-58Z/2.49.0.1.246.0.0.2026.30976378.282729983472999671901494957812501793904.xml" />
+    <category term="MET" />
+    <author>
+      <name>Ilmatieteen laitos</name>
+      <uri>https://www.ilmatieteenlaitos.fi</uri>
+      <email>cap@fmi.fi</email>
+    </author>
+    <id>urn:oid:2.49.0.1.246.0.0.2026.30976378.282729983472999671901494957812501793904</id>
+    <updated>2026-12-25T12:32:58Z</updated>
+    <published>2026-12-25T12:32:58Z</published>
+    <content type="text/xml">
+      <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+        <identifier>urn:oid:2.49.0.1.246.0.0.2026.30976378.282729983472999671901494957812501793904</identifier>
+        <sender>urn:oid:2.49.0.0.246.0</sender>
+        <sent>2026-12-25T14:32:58+02:00</sent>
+        <status>Actual</status>
+        <msgType>Update</msgType>
+        <scope>Public</scope>
+        <code>profile:cap:https://alerts.fmi.fi/cap/profile/v1.1.0</code>
+        <code>profile:cap:https://git.smhi.se/metcoop/metcoop-cap-profile/blob/version-1.0/metcoop-cap-profile.md</code>
+        <references>urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30910731.282729983472999671901494957812501793904,2026-12-24T20:18:51+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30824186.282729983472999671901494957812501793904,2026-12-23T20:16:26+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30856658.282729983472999671901494957812501793904,2026-12-24T05:17:38+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30901585.282729983472999671901494957812501793904,2026-12-24T17:46:25+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30877565.282729983472999671901494957812501793904,2026-12-24T11:06:05+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30966780.282729983472999671901494957812501793904,2026-12-25T11:53:00+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30837675.282729983472999671901494957812501793904,2026-12-24T00:01:15+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30924014.282729983472999671901494957812501793904,2026-12-25T00:00:14+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30804631.282729983472999671901494957812501793904,2026-12-23T14:50:31+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30890901.282729983472999671901494957812501793904,2026-12-24T14:48:21+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30868126.282729983472999671901494957812501793904,2026-12-24T08:28:46+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30942442.282729983472999671901494957812501793904,2026-12-25T05:07:22+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30815679.282729983472999671901494957812501793904,2026-12-23T17:54:39+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30955316.282729983472999671901494957812501793904,2026-12-25T08:41:56+02:00</references>
+        <info>
+          <language>fi-FI</language>
+          <category>Met</category>
+          <event>Liikennesää</event>
+          <urgency>Future</urgency>
+          <severity>Moderate</severity>
+          <certainty>Possible</certainty>
+          <eventCode>
+            <valueName>profile:cap:https://alerts.fmi.fi/cap/profile/v1.1.0</valueName>
+            <value>trafficWeather</value>
+          </eventCode>
+          <onset>2026-12-27T00:00:00+02:00</onset>
+          <expires>2026-12-28T00:00:00+02:00</expires>
+          <senderName>Ilmatieteen laitos</senderName>
+          <headline>Keltainen liikennesää: Maan pohjoisosa, su 0.00 - ma 0.00</headline>
+          <description>Liikennesää: Huonon ajokelin todennäköisyys on 20 % lauantain ja sunnuntain välisestä yöstä sunnuntain ja maanantain väliseen yöhön lumi- tai räntäsateen vuoksi.</description>
+          <web>https://www.ilmatieteenlaitos.fi/varoitukset</web>
+          <contact>https://www.ilmatieteenlaitos.fi/yhteystiedot</contact>
+          <parameter>
+            <valueName>eventCause</valueName>
+            <value>snowOrSleet</value>
+          </parameter>
+          <parameter>
+            <valueName>color</valueName>
+            <value>yellow</value>
+          </parameter>
+          <parameter>
+            <valueName>probability</valueName>
+            <value>20</value>
+          </parameter>
+          <parameter>
+            <valueName>probabilityUom</valueName>
+            <value>%</value>
+          </parameter>
+          <parameter>
+            <valueName>typicalImpacts</valueName>
+            <value>Liikenteen sujuvuus heikentyy ja keskinopeus laskee. Onnettomuusriski on kohonnut.</value>
+          </parameter>
+          <area>
+            <areaDesc>Pohjois-Pohjanmaa</areaDesc>
+            <geocode>
+              <valueName>ISO 3166-2</valueName>
+              <value>FI-14</value>
+            </geocode>
+          </area>
+          <area>
+            <areaDesc>Kainuu</areaDesc>
+            <geocode>
+              <valueName>ISO 3166-2</valueName>
+              <value>FI-05</value>
+            </geocode>
+          </area>
+          <area>
+            <areaDesc>Lappi</areaDesc>
+            <geocode>
+              <valueName>ISO 3166-2</valueName>
+              <value>FI-10</value>
+            </geocode>
+          </area>
+        </info>
+      </alert>
+    </content>
+    <summary type="text">Liikennesää: Huonon ajokelin todennäköisyys on 20 % lauantain ja sunnuntain välisestä yöstä sunnuntain ja maanantain väliseen yöhön lumi- tai räntäsateen vuoksi.</summary>
+  </entry>
+  <entry>
+    <title>Keltainen liikennesää: Paikoin maan pohjoisosa, ma 16.00 - ti 16.00</title>
+    <link type="application/cap+xml" href="https://alerts.fmi.fi/cap/2026/12-25/12-32-58Z/2.49.0.1.246.0.0.2026.30976378.190634333450167046141867974889776014888.xml" />
+    <category term="MET" />
+    <author>
+      <name>Ilmatieteen laitos</name>
+      <uri>https://www.ilmatieteenlaitos.fi</uri>
+      <email>cap@fmi.fi</email>
+    </author>
+    <id>urn:oid:2.49.0.1.246.0.0.2026.30976378.190634333450167046141867974889776014888</id>
+    <updated>2026-12-25T12:32:58Z</updated>
+    <published>2026-12-25T12:32:58Z</published>
+    <content type="text/xml">
+      <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+        <identifier>urn:oid:2.49.0.1.246.0.0.2026.30976378.190634333450167046141867974889776014888</identifier>
+        <sender>urn:oid:2.49.0.0.246.0</sender>
+        <sent>2026-12-25T14:32:58+02:00</sent>
+        <status>Actual</status>
+        <msgType>Update</msgType>
+        <scope>Public</scope>
+        <code>profile:cap:https://alerts.fmi.fi/cap/profile/v1.1.0</code>
+        <code>profile:cap:https://git.smhi.se/metcoop/metcoop-cap-profile/blob/version-1.0/metcoop-cap-profile.md</code>
+        <references>urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30966780.190634333450167046141867974889776014888,2026-12-25T11:53:00+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30955316.190634333450167046141867974889776014888,2026-12-25T08:41:56+02:00</references>
+        <info>
+          <language>fi-FI</language>
+          <category>Met</category>
+          <event>Liikennesää</event>
+          <urgency>Future</urgency>
+          <severity>Moderate</severity>
+          <certainty>Possible</certainty>
+          <eventCode>
+            <valueName>profile:cap:https://alerts.fmi.fi/cap/profile/v1.1.0</valueName>
+            <value>trafficWeather</value>
+          </eventCode>
+          <onset>2026-12-28T16:00:00+02:00</onset>
+          <expires>2026-12-29T16:00:00+02:00</expires>
+          <senderName>Ilmatieteen laitos</senderName>
+          <headline>Keltainen liikennesää: Paikoin maan pohjoisosa, ma 16.00 - ti 16.00</headline>
+          <description>Liikennesää: Huonon ajokelin todennäköisyys on 20 % maanantai-illasta tiistaipäivään lumisateen vuoksi.</description>
+          <web>https://www.ilmatieteenlaitos.fi/varoitukset</web>
+          <contact>https://www.ilmatieteenlaitos.fi/yhteystiedot</contact>
+          <parameter>
+            <valueName>eventCause</valueName>
+            <value>snow</value>
+          </parameter>
+          <parameter>
+            <valueName>color</valueName>
+            <value>yellow</value>
+          </parameter>
+          <parameter>
+            <valueName>probability</valueName>
+            <value>20</value>
+          </parameter>
+          <parameter>
+            <valueName>probabilityUom</valueName>
+            <value>%</value>
+          </parameter>
+          <parameter>
+            <valueName>typicalImpacts</valueName>
+            <value>Liikenteen sujuvuus heikentyy ja keskinopeus laskee. Onnettomuusriski on kohonnut.</value>
+          </parameter>
+          <area>
+            <areaDesc>Keminmaa</areaDesc>
+            <geocode>
+              <valueName>FI-kuntanumero</valueName>
+              <value>241</value>
+            </geocode>
+          </area>
+          <area>
+            <areaDesc>Rovaniemi</areaDesc>
+            <geocode>
+              <valueName>FI-kuntanumero</valueName>
+              <value>698</value>
+            </geocode>
+          </area>
+          <area>
+            <areaDesc>Posio</areaDesc>
+            <geocode>
+              <valueName>FI-kuntanumero</valueName>
+              <value>614</value>
+            </geocode>
+          </area>
+          <area>
+            <areaDesc>Pudasjärvi</areaDesc>
+            <geocode>
+              <valueName>FI-kuntanumero</valueName>
+              <value>615</value>
+            </geocode>
+          </area>
+          <area>
+            <areaDesc>Pello</areaDesc>
+            <geocode>
+              <valueName>FI-kuntanumero</valueName>
+              <value>854</value>
+            </geocode>
+          </area>
+          <area>
+            <areaDesc>Simo</areaDesc>
+            <geocode>
+              <valueName>FI-kuntanumero</valueName>
+              <value>751</value>
+            </geocode>
+          </area>
+          <area>
+            <areaDesc>Tornio</areaDesc>
+            <geocode>
+              <valueName>FI-kuntanumero</valueName>
+              <value>851</value>
+            </geocode>
+          </area>
+          <area>
+            <areaDesc>Ylitornio</areaDesc>
+            <geocode>
+              <valueName>FI-kuntanumero</valueName>
+              <value>976</value>
+            </geocode>
+          </area>
+          <area>
+            <areaDesc>Kainuu</areaDesc>
+            <geocode>
+              <valueName>ISO 3166-2</valueName>
+              <value>FI-05</value>
+            </geocode>
+          </area>
+          <area>
+            <areaDesc>Kuusamo</areaDesc>
+            <geocode>
+              <valueName>FI-kuntanumero</valueName>
+              <value>305</value>
+            </geocode>
+          </area>
+          <area>
+            <areaDesc>Kemijärvi</areaDesc>
+            <geocode>
+              <valueName>FI-kuntanumero</valueName>
+              <value>320</value>
+            </geocode>
+          </area>
+          <area>
+            <areaDesc>Taivalkoski</areaDesc>
+            <geocode>
+              <valueName>FI-kuntanumero</valueName>
+              <value>832</value>
+            </geocode>
+          </area>
+          <area>
+            <areaDesc>Tervola</areaDesc>
+            <geocode>
+              <valueName>FI-kuntanumero</valueName>
+              <value>845</value>
+            </geocode>
+          </area>
+          <area>
+            <areaDesc>Salla</areaDesc>
+            <geocode>
+              <valueName>FI-kuntanumero</valueName>
+              <value>732</value>
+            </geocode>
+          </area>
+          <area>
+            <areaDesc>Ranua</areaDesc>
+            <geocode>
+              <valueName>FI-kuntanumero</valueName>
+              <value>683</value>
+            </geocode>
+          </area>
+          <area>
+            <areaDesc>Kemi</areaDesc>
+            <geocode>
+              <valueName>FI-kuntanumero</valueName>
+              <value>240</value>
+            </geocode>
+          </area>
+        </info>
+      </alert>
+    </content>
+    <summary type="text">Liikennesää: Huonon ajokelin todennäköisyys on 20 % maanantai-illasta tiistaipäivään lumisateen vuoksi.</summary>
+  </entry>
+  <entry>
+    <title>Keltainen tuulivaroitus merelle: Suomenlahti ja Pohjois-Itämeri, su 0.00 - ma 0.00</title>
+    <link type="application/cap+xml" href="https://alerts.fmi.fi/cap/2026/12-25/12-32-58Z/2.49.0.1.246.0.0.2026.30976378.37715386316022177830216721120555431305.xml" />
+    <category term="MET" />
+    <author>
+      <name>Ilmatieteen laitos</name>
+      <uri>https://www.ilmatieteenlaitos.fi</uri>
+      <email>cap@fmi.fi</email>
+    </author>
+    <id>urn:oid:2.49.0.1.246.0.0.2026.30976378.37715386316022177830216721120555431305</id>
+    <updated>2026-12-25T12:32:58Z</updated>
+    <published>2026-12-25T12:32:58Z</published>
+    <content type="text/xml">
+      <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+        <identifier>urn:oid:2.49.0.1.246.0.0.2026.30976378.37715386316022177830216721120555431305</identifier>
+        <sender>urn:oid:2.49.0.0.246.0</sender>
+        <sent>2026-12-25T14:32:58+02:00</sent>
+        <status>Actual</status>
+        <msgType>Update</msgType>
+        <scope>Public</scope>
+        <code>profile:cap:https://alerts.fmi.fi/cap/profile/v1.1.0</code>
+        <code>profile:cap:https://git.smhi.se/metcoop/metcoop-cap-profile/blob/version-1.0/metcoop-cap-profile.md</code>
+        <references>urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30942442.37715386316022177830216721120555431305,2026-12-25T05:07:22+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30804631.37715386316022177830216721120555431305,2026-12-23T14:50:31+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30966780.37715386316022177830216721120555431305,2026-12-25T11:53:00+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30824186.37715386316022177830216721120555431305,2026-12-23T20:16:26+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30837675.37715386316022177830216721120555431305,2026-12-24T00:01:15+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30868126.37715386316022177830216721120555431305,2026-12-24T08:28:46+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30856658.37715386316022177830216721120555431305,2026-12-24T05:17:38+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30877565.37715386316022177830216721120555431305,2026-12-24T11:06:05+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30890901.37715386316022177830216721120555431305,2026-12-24T14:48:21+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30910731.37715386316022177830216721120555431305,2026-12-24T20:18:51+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30924014.37715386316022177830216721120555431305,2026-12-25T00:00:14+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30955316.37715386316022177830216721120555431305,2026-12-25T08:41:56+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30815679.37715386316022177830216721120555431305,2026-12-23T17:54:39+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30901585.37715386316022177830216721120555431305,2026-12-24T17:46:25+02:00</references>
+        <info>
+          <language>fi-FI</language>
+          <category>Met</category>
+          <event>Tuulivaroitus merelle</event>
+          <urgency>Future</urgency>
+          <severity>Moderate</severity>
+          <certainty>Likely</certainty>
+          <eventCode>
+            <valueName>profile:cap:https://alerts.fmi.fi/cap/profile/v1.1.0</valueName>
+            <value>seaWind</value>
+          </eventCode>
+          <onset>2026-12-27T00:00:00+02:00</onset>
+          <expires>2026-12-28T00:00:00+02:00</expires>
+          <senderName>Ilmatieteen laitos</senderName>
+          <headline>Keltainen tuulivaroitus merelle: Suomenlahti ja Pohjois-Itämeri, su 0.00 - ma 0.00</headline>
+          <description>Kovan tuulen varoitus: Kovan lounaistuulen todennäköisyys on 70 % lauantain ja sunnuntain välisestä yöstä sunnuntain ja maanantain väliseen yöhön.</description>
+          <web>https://www.ilmatieteenlaitos.fi/varoitukset</web>
+          <contact>https://www.ilmatieteenlaitos.fi/yhteystiedot</contact>
+          <parameter>
+            <valueName>windIntensity</valueName>
+            <value>17</value>
+          </parameter>
+          <parameter>
+            <valueName>windIntensityUom</valueName>
+            <value>m/s</value>
+          </parameter>
+          <parameter>
+            <valueName>windDirection</valueName>
+            <value>225</value>
+          </parameter>
+          <parameter>
+            <valueName>windDirectionUom</valueName>
+            <value>°</value>
+          </parameter>
+          <parameter>
+            <valueName>color</valueName>
+            <value>yellow</value>
+          </parameter>
+          <parameter>
+            <valueName>probability</valueName>
+            <value>70</value>
+          </parameter>
+          <parameter>
+            <valueName>probabilityUom</valueName>
+            <value>%</value>
+          </parameter>
+          <parameter>
+            <valueName>typicalImpacts</valueName>
+            <value>Mahdollisesti vaarallinen huviveneille.</value>
+          </parameter>
+          <area>
+            <areaDesc>Suomenlahden länsiosa</areaDesc>
+            <geocode>
+              <valueName>METAREA</valueName>
+              <value>B5W</value>
+            </geocode>
+          </area>
+          <area>
+            <areaDesc>Suomenlahden itäosa</areaDesc>
+            <geocode>
+              <valueName>METAREA</valueName>
+              <value>B5E</value>
+            </geocode>
+          </area>
+          <area>
+            <areaDesc>Pohjois-Itämeren itäosa</areaDesc>
+            <geocode>
+              <valueName>METAREA</valueName>
+              <value>B7E</value>
+            </geocode>
+          </area>
+          <area>
+            <areaDesc>Pohjois-Itämeren länsiosa</areaDesc>
+            <geocode>
+              <valueName>METAREA</valueName>
+              <value>B7W</value>
+            </geocode>
+          </area>
+        </info>
+      </alert>
+    </content>
+    <summary type="text">Kovan tuulen varoitus: Kovan lounaistuulen todennäköisyys on 70 % lauantain ja sunnuntain välisestä yöstä sunnuntain ja maanantain väliseen yöhön.</summary>
+  </entry>
+  <entry>
+    <title>Keltainen liikennesää: Maan pohjois- ja paikoin keskiosa, pe 17.00 - la 8.00</title>
+    <link type="application/cap+xml" href="https://alerts.fmi.fi/cap/2026/12-25/12-32-58Z/2.49.0.1.246.0.0.2026.30976378.213382270480674612311590118030263847488.xml" />
+    <category term="MET" />
+    <author>
+      <name>Ilmatieteen laitos</name>
+      <uri>https://www.ilmatieteenlaitos.fi</uri>
+      <email>cap@fmi.fi</email>
+    </author>
+    <id>urn:oid:2.49.0.1.246.0.0.2026.30976378.213382270480674612311590118030263847488</id>
+    <updated>2026-12-25T12:32:58Z</updated>
+    <published>2026-12-25T12:32:58Z</published>
+    <content type="text/xml">
+      <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+        <identifier>urn:oid:2.49.0.1.246.0.0.2026.30976378.213382270480674612311590118030263847488</identifier>
+        <sender>urn:oid:2.49.0.0.246.0</sender>
+        <sent>2026-12-25T14:32:58+02:00</sent>
+        <status>Actual</status>
+        <msgType>Update</msgType>
+        <scope>Public</scope>
+        <code>profile:cap:https://alerts.fmi.fi/cap/profile/v1.1.0</code>
+        <code>profile:cap:https://git.smhi.se/metcoop/metcoop-cap-profile/blob/version-1.0/metcoop-cap-profile.md</code>
+        <references>urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30901585.213382270480674612311590118030263847488,2026-12-24T17:46:25+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30815679.213382270480674612311590118030263847488,2026-12-23T17:54:39+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30804631.213382270480674612311590118030263847488,2026-12-23T14:50:31+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30769953.213382270480674612311590118030263847488,2026-12-23T05:12:33+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30868126.213382270480674612311590118030263847488,2026-12-24T08:28:46+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30924014.213382270480674612311590118030263847488,2026-12-25T00:00:14+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30665028.213382270480674612311590118030263847488,2026-12-22T00:03:48+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30877565.213382270480674612311590118030263847488,2026-12-24T11:06:05+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30718804.213382270480674612311590118030263847488,2026-12-22T15:00:04+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30696481.213382270480674612311590118030263847488,2026-12-22T08:48:01+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30856658.213382270480674612311590118030263847488,2026-12-24T05:17:38+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30824186.213382270480674612311590118030263847488,2026-12-23T20:16:26+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30955316.213382270480674612311590118030263847488,2026-12-25T08:41:56+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30707197.213382270480674612311590118030263847488,2026-12-22T11:46:37+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30727806.213382270480674612311590118030263847488,2026-12-22T17:30:06+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30737687.213382270480674612311590118030263847488,2026-12-22T20:14:47+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30751264.213382270480674612311590118030263847488,2026-12-23T00:01:04+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30683201.213382270480674612311590118030263847488,2026-12-22T05:06:41+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30792536.213382270480674612311590118030263847488,2026-12-23T11:28:56+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30966780.213382270480674612311590118030263847488,2026-12-25T11:53:00+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30783200.213382270480674612311590118030263847488,2026-12-23T08:53:20+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30837675.213382270480674612311590118030263847488,2026-12-24T00:01:15+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30890901.213382270480674612311590118030263847488,2026-12-24T14:48:21+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30910731.213382270480674612311590118030263847488,2026-12-24T20:18:51+02:00 urn:oid:2.49.0.0.246.0,urn:oid:2.49.0.1.246.0.0.2026.30942442.213382270480674612311590118030263847488,2026-12-25T05:07:22+02:00</references>
+        <info>
+          <language>fi-FI</language>
+          <category>Met</category>
+          <event>Liikennesää</event>
+          <urgency>Expected</urgency>
+          <severity>Moderate</severity>
+          <certainty>Possible</certainty>
+          <eventCode>
+            <valueName>profile:cap:https://alerts.fmi.fi/cap/profile/v1.1.0</valueName>
+            <value>trafficWeather</value>
+          </eventCode>
+          <onset>2026-12-25T17:00:00+02:00</onset>
+          <expires>2026-12-26T08:00:00+02:00</expires>
+          <senderName>Ilmatieteen laitos</senderName>
+          <headline>Keltainen liikennesää: Maan pohjois- ja paikoin keskiosa, pe 17.00 - la 8.00</headline>
+          <description>Liikennesää: Ajokeli on huono aluksi lumi- tai räntäsateen vuoksi.</description>
+          <web>https://www.ilmatieteenlaitos.fi/varoitukset</web>
+          <contact>https://www.ilmatieteenlaitos.fi/yhteystiedot</contact>
+          <parameter>
+            <valueName>eventCause</valueName>
+            <value>snowOrSleet</value>
+          </parameter>
+          <parameter>
+            <valueName>color</valueName>
+            <value>yellow</value>
+          </parameter>
+          <parameter>
+            <valueName>probability</valueName>
+            <value>30</value>
+          </parameter>
+          <parameter>
+            <valueName>probabilityUom</valueName>
+            <value>%</value>
+          </parameter>
+          <parameter>
+            <valueName>typicalImpacts</valueName>
+            <value>Liikenteen sujuvuus heikentyy ja keskinopeus laskee. Onnettomuusriski on kohonnut.</value>
+          </parameter>
+          <area>
+            <areaDesc>Pohjois-Pohjanmaa</areaDesc>
+            <geocode>
+              <valueName>ISO 3166-2</valueName>
+              <value>FI-14</value>
+            </geocode>
+          </area>
+          <area>
+            <areaDesc>Pohjois-Karjala</areaDesc>
+            <geocode>
+              <valueName>ISO 3166-2</valueName>
+              <value>FI-13</value>
+            </geocode>
+          </area>
+          <area>
+            <areaDesc>Kainuu</areaDesc>
+            <geocode>
+              <valueName>ISO 3166-2</valueName>
+              <value>FI-05</value>
+            </geocode>
+          </area>
+          <area>
+            <areaDesc>Keski-Suomi</areaDesc>
+            <geocode>
+              <valueName>ISO 3166-2</valueName>
+              <value>FI-08</value>
+            </geocode>
+          </area>
+          <area>
+            <areaDesc>Keski-Pohjanmaa</areaDesc>
+            <geocode>
+              <valueName>ISO 3166-2</valueName>
+              <value>FI-07</value>
+            </geocode>
+          </area>
+          <area>
+            <areaDesc>Lappi</areaDesc>
+            <geocode>
+              <valueName>ISO 3166-2</valueName>
+              <value>FI-10</value>
+            </geocode>
+          </area>
+          <area>
+            <areaDesc>Pohjois-Savo</areaDesc>
+            <geocode>
+              <valueName>ISO 3166-2</valueName>
+              <value>FI-15</value>
+            </geocode>
+          </area>
+        </info>
+      </alert>
+    </content>
+    <summary type="text">Liikennesää: Ajokeli on huono aluksi lumi- tai räntäsateen vuoksi.</summary>
+  </entry>
+  <entry>
+    <title>Keltainen tuulivaroitus merelle: Paikoin kaikki merialueet, su 0.00 - 14.00</title>
+    <link type="application/cap+xml" href="https://alerts.fmi.fi/cap/2026/12-25/12-32-58Z/2.49.0.1.246.0.0.2026.30976378.267648095480490361223971739750502015655.xml" />
+    <category term="MET" />
+    <author>
+      <name>Ilmatieteen laitos</name>
+      <uri>https://www.ilmatieteenlaitos.fi</uri>
+      <email>cap@fmi.fi</email>
+    </author>
+    <id>urn:oid:2.49.0.1.246.0.0.2026.30976378.267648095480490361223971739750502015655</id>
+    <updated>2026-12-25T12:32:58Z</updated>
+    <published>2026-12-25T12:32:58Z</published>
+    <content type="text/xml">
+      <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+        <identifier>urn:oid:2.49.0.1.246.0.0.2026.30976378.267648095480490361223971739750502015655</identifier>
+        <sender>urn:oid:2.49.0.0.246.0</sender>
+        <sent>2026-12-25T14:32:58+02:00</sent>
+        <status>Actual</status>
+        <msgType>Alert</msgType>
+        <scope>Public</scope>
+        <code>profile:cap:https://alerts.fmi.fi/cap/profile/v1.1.0</code>
+        <code>profile:cap:https://git.smhi.se/metcoop/metcoop-cap-profile/blob/version-1.0/metcoop-cap-profile.md</code>
+        <info>
+          <language>fi-FI</language>
+          <category>Met</category>
+          <event>Tuulivaroitus merelle</event>
+          <urgency>Future</urgency>
+          <severity>Moderate</severity>
+          <certainty>Likely</certainty>
+          <eventCode>
+            <valueName>profile:cap:https://alerts.fmi.fi/cap/profile/v1.1.0</valueName>
+            <value>seaWind</value>
+          </eventCode>
+          <onset>2026-12-27T00:00:00+02:00</onset>
+          <expires>2026-12-27T14:00:00+02:00</expires>
+          <senderName>Ilmatieteen laitos</senderName>
+          <headline>Keltainen tuulivaroitus merelle: Paikoin kaikki merialueet, su 0.00 - 14.00</headline>
+          <description>Kovan tuulen varoitus: Kovan lounaistuulen todennäköisyys on 70 % lauantain ja sunnuntain välisestä yöstä sunnuntaipäivään.</description>
+          <web>https://www.ilmatieteenlaitos.fi/varoitukset</web>
+          <contact>https://www.ilmatieteenlaitos.fi/yhteystiedot</contact>
+          <parameter>
+            <valueName>windIntensity</valueName>
+            <value>15</value>
+          </parameter>
+          <parameter>
+            <valueName>windIntensityUom</valueName>
+            <value>m/s</value>
+          </parameter>
+          <parameter>
+            <valueName>windDirection</valueName>
+            <value>225</value>
+          </parameter>
+          <parameter>
+            <valueName>windDirectionUom</valueName>
+            <value>°</value>
+          </parameter>
+          <parameter>
+            <valueName>color</valueName>
+            <value>yellow</value>
+          </parameter>
+          <parameter>
+            <valueName>probability</valueName>
+            <value>70</value>
+          </parameter>
+          <parameter>
+            <valueName>probabilityUom</valueName>
+            <value>%</value>
+          </parameter>
+          <parameter>
+            <valueName>typicalImpacts</valueName>
+            <value>Mahdollisesti vaarallinen huviveneille.</value>
+          </parameter>
+          <area>
+            <areaDesc>Ahvenanmeri</areaDesc>
+            <geocode>
+              <valueName>METAREA</valueName>
+              <value>B4W</value>
+            </geocode>
+          </area>
+          <area>
+            <areaDesc>Perämeren pohjoisosa</areaDesc>
+            <geocode>
+              <valueName>METAREA</valueName>
+              <value>B1N</value>
+            </geocode>
+          </area>
+          <area>
+            <areaDesc>Saaristomeri</areaDesc>
+            <geocode>
+              <valueName>METAREA</valueName>
+              <value>B4E</value>
+            </geocode>
+          </area>
+          <area>
+            <areaDesc>Perämeren eteläosa</areaDesc>
+            <geocode>
+              <valueName>METAREA</valueName>
+              <value>B1S</value>
+            </geocode>
+          </area>
+          <area>
+            <areaDesc>Selkämeren eteläosa</areaDesc>
+            <geocode>
+              <valueName>METAREA</valueName>
+              <value>B3S</value>
+            </geocode>
+          </area>
+          <area>
+            <areaDesc>Merenkurkku</areaDesc>
+            <geocode>
+              <valueName>METAREA</valueName>
+              <value>B2</value>
+            </geocode>
+          </area>
+          <area>
+            <areaDesc>Selkämeren pohjoisosa</areaDesc>
+            <geocode>
+              <valueName>METAREA</valueName>
+              <value>B3N</value>
+            </geocode>
+          </area>
+        </info>
+      </alert>
+    </content>
+    <summary type="text">Kovan tuulen varoitus: Kovan lounaistuulen todennäköisyys on 70 % lauantain ja sunnuntain välisestä yöstä sunnuntaipäivään.</summary>
+  </entry>
+</feed>
