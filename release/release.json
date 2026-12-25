@@ -4,387 +4,28 @@
   "origin": "https://uutistenlukija.fi",
   "ga4_id": "G-35XERS8V6J",
   "source_commit": "3d5d8fbf043d2ae375cb5e80e9690d74dab2f588",
-  "job_id": "07f9068133fa026bc89c8b9cb76833f9edca6d30b71a28fa792c6078f2d873de",
-  "packet_sha256": "05a5af97c8b9833815c54438bf3b71e9f8096b0c1f4f43e5fdc00ade57c7a24a",
-  "draft_sha256": "bea3977cc643f40db20971f67f2e91a6c77b2d6dc79d2e6736d9a25b91c3ae96",
-  "image_sha256": "b8adcd0facc5afa71d1c09df4561b349a7d63d9811282a2f73c3a581ec6ad954",
+  "job_id": "a9933d3c13a40004aa06d9f15e2cba540389782ef6d4446cc6658b7daa19e8df",
+  "packet_sha256": "520b463e5a9a2d0b1b582445e6c8ac875b1371873a164857c3f4f7aee171c0a7",
+  "draft_sha256": "d1a35dfd8c20ab2d36d5dde6676844f856054eb33e2eaeba58eeb83003d8f620",
+  "image_sha256": null,
   "text_only": {
     "policy": "official-text-v1",
     "policy_sha256": "e6deae40a5a9b26d7e85ad9fe34f4204cfd3948180e8aae1f0c39d75e519c758",
-    "provenance_sha256": "79c82d5099e436b9e4d8dc2ad9b06528ab06a91facd23865734dac9ca8ac4d3a"
+    "provenance_sha256": "c3189ef93e3d4617b4d6b6767f2653daefe6c4330d2dab62391bf32129b22951"
   },
-  "stock_image": {
-    "alt": "Kuvituskuva: Laitekaapin metallisten verkkolaitteiden edessä risteilee runsaasti sinisiä, valkoisia ja punaisia kaapeleita.",
-    "caption": "Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.",
-    "classifier_output": {
-      "category": "Kotimaa",
-      "concepts": [
-        {
-          "depictable_scene": "Imatran kaupungintalon todellinen julkisivu ulkoa kuvattuna, rakennus selvästi kuvan pääaiheena ympäröivän piha- tai katualueen kanssa.",
-          "must_avoid": [
-            "other city's town hall",
-            "Imatra rapids or hotel as main subject",
-            "generated imitation of the real building"
-          ],
-          "must_show": [
-            "Imatra city hall building exterior"
-          ],
-          "rank": 1,
-          "safe_to_generate": false,
-          "search_queries": [
-            "Imatran kaupungintalo",
-            "Imatra city hall",
-            "Imatra town hall building exterior",
-            "Imatran kaupungintalo julkisivu"
-          ],
-          "subject": "Imatran kaupunki: kaupungintalon rakennus"
-        },
-        {
-          "depictable_scene": "Toimistopöydällä on avoin kannettava tietokone, jonka näyttö on tumma, ja sen vieressä pino valkoisia ikkunallisia kirjekuoria. Pehmeä päivänvalo osuu pöydän pintaan, ja tausta on epäterävä.",
-          "must_avoid": [
-            "people, faces, hands or other body parts",
-            "readable text, logos or company names",
-            "hooded hacker imagery",
-            "charts, graphs, bars and curves"
-          ],
-          "must_show": [
-            "open laptop with dark screen",
-            "stack of white window envelopes"
-          ],
-          "rank": 2,
-          "safe_to_generate": true,
-          "search_queries": [
-            "laptop envelopes desk",
-            "window envelopes stack",
-            "invoice envelopes laptop office desk",
-            "laskut kirjekuoret pöytä"
-          ],
-          "subject": "Kaupungin laskutustietoja: kannettava tietokone ja laskukirjekuoria"
-        },
-        {
-          "depictable_scene": "Lähikuva palvelinkaapista laitetilassa: päällekkäin asennettuja metallirunkoisia palvelimia, verkkokaapeleita kytkettyinä liitäntöihin ja pieniä merkkivaloja.",
-          "must_avoid": [
-            "people, faces, hands or other body parts",
-            "readable text, logos or company names",
-            "hooded hacker imagery",
-            "charts, graphs, bars and curves"
-          ],
-          "must_show": [
-            "server rack with metal units",
-            "network cables plugged into ports"
-          ],
-          "rank": 3,
-          "safe_to_generate": true,
-          "search_queries": [
-            "server rack cables",
-            "network cables server",
-            "data center server rack close-up",
-            "palvelinkaappi verkkokaapelit"
-          ],
-          "subject": "Palvelinlaitteita tietomurrossa: järjestelmän tekninen ympäristö"
-        }
-      ],
-      "version": "article-first-v1"
-    },
-    "credit": "Photo by Kim Scarborough from Chicago, IL on Wikimedia Commons",
-    "depicted": null,
-    "generated": false,
-    "hotlink": false,
-    "license": "CC BY-SA 2.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-    "local_path": "media/b8adcd0facc5afa71d1c09df4561b349a7d63d9811282a2f73c3a581ec6ad954.jpg",
-    "pixel_review": {
-      "alt_fi": "Laitekaapin metallisten verkkolaitteiden edessä risteilee runsaasti sinisiä, valkoisia ja punaisia kaapeleita.",
-      "approved": true,
-      "article_text_sha256": "ee920ea1ba09d8787be9b732d7109d0b0f7b0f0633c094291b1e720f5537e9f4",
-      "concept_sha256": "d7be9feb1a94d0c927b877ca888f7b092325a06560401b5cf259e895b1025460",
-      "description": "A rack of stacked metal network equipment is largely covered by tangled blue, white and red cables, with cables connected along a row of ports.",
-      "fit_score": 8,
-      "image_sha256": "b8adcd0facc5afa71d1c09df4561b349a7d63d9811282a2f73c3a581ec6ad954",
-      "model": "codex-oauth:gpt-6.1-sol",
-      "must_show_visible": [
-        true,
-        true
-      ],
-      "no_people": true,
-      "reason": "The visible equipment rack and connected network cables match the selected technical environment and illustrate infrastructure relevant to the data breach story. They do not establish any connection to Imatra or Basware or document the reported breach. Dense cabling obscures much of the equipment.",
-      "reviewed_at": "2026-12-25T11:33:35.177193+00:00",
-      "source_context": {
-        "image_sha256": "b8adcd0facc5afa71d1c09df4561b349a7d63d9811282a2f73c3a581ec6ad954",
-        "license": "CC BY-SA 2.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-        "photo_id": "wikimedia-22948476",
-        "photo_url": "https://commons.wikimedia.org/wiki/File:Server%20Rack%20with%20Spaghetti-Like%20Mass%20of%20Network%20Cables.jpg",
-        "photographer": "Kim Scarborough from Chicago, IL",
-        "provider": "wikimedia",
-        "title": "Server Rack with Spaghetti-Like Mass of Network Cables.jpg"
-      },
-      "source_context_sha256": "add035a34280ab506d17e87b91260032e91dd6498eacf23aaf29d504799c305c",
-      "text_audit": {
-        "examples": [],
-        "readable_text_present": false
-      }
-    },
-    "pixels": {
-      "height": 1440,
-      "mode": "RGB",
-      "variance": 5714.2,
-      "width": 1920
-    },
-    "relevance_check": {
-      "accepted": true,
-      "evidence": "A rack of stacked metal network equipment is largely covered by tangled blue, white and red cables, with cables connected along a row of ports.",
-      "matched": [
-        "cables",
-        "metal",
-        "network",
-        "ports",
-        "rack"
-      ],
-      "method": "vision",
-      "reason": "Exact-pixel full-article score meets the 8/10 threshold"
-    },
-    "selection_evidence": {
-      "article_text_sha256": "ee920ea1ba09d8787be9b732d7109d0b0f7b0f0633c094291b1e720f5537e9f4",
-      "decision_sha256": "795f22f05fd2b537dfd952d5888ea3e4de58296210f4f0af18bed1bfd0343828",
-      "minimum_real_fit": 8,
-      "searches": [
-        {
-          "candidates": [],
-          "concept_rank": 1,
-          "outcome": "no_qualifying_candidate",
-          "provider": "pexels",
-          "queries": [
-            "Imatran kaupungintalo",
-            "Imatra city hall",
-            "Imatra town hall building exterior"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 1,
-          "outcome": "no_qualifying_candidate",
-          "provider": "unsplash",
-          "queries": [
-            "Imatran kaupungintalo",
-            "Imatra city hall",
-            "Imatra town hall building exterior"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 1,
-          "outcome": "no_qualifying_candidate",
-          "provider": "wikimedia",
-          "queries": [
-            "Imatran kaupungintalo",
-            "Imatra city hall",
-            "Imatra town hall building exterior"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 1,
-          "outcome": "no_qualifying_candidate",
-          "provider": "google",
-          "queries": [
-            "Imatran kaupungintalo",
-            "Imatra city hall",
-            "Imatra town hall building exterior"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 2,
-          "outcome": "no_qualifying_candidate",
-          "provider": "pexels",
-          "queries": [
-            "laptop envelopes desk",
-            "window envelopes stack",
-            "invoice envelopes laptop office desk"
-          ]
-        },
-        {
-          "candidates": [
-            {
-              "approved": false,
-              "fit_score": 5,
-              "image_sha256": "655b77a5d12d3cbaec08237921f4705d12efc38bfd7c52805b39c7627a69fdf8",
-              "license": "Unsplash License",
-              "reason": "The laptop provides only a broad office connection to the article about a possible municipal billing data leak. The required stack of white window envelopes is absent, and the scene does not visibly establish billing, Basware or the municipality. Readable planner text and a cup logo also conflict with the selected concept. One or more required conc",
-              "source_url": "https://unsplash.com/photos/gray-and-black-laptop-computer-on-white-table-RaYjMmmaSCA?utm_source=uutistenlukija&utm_medium=referral"
-            },
-            {
-              "approved": false,
-              "fit_score": 5,
-              "image_sha256": "1663f7b82eeb583960596fcb48ae4790cb594dd18e63bfbca865f52efc465a1d",
-              "license": "Unsplash License",
-              "reason": "The dark-screen laptop matches one required element, but the stack of white window envelopes is absent. The generic desk scene offers only broad computer-related context and does not concretely illustrate the city's billing data, Basware system or reported breach. One or more required concept elements are not visible.",
-              "source_url": "https://unsplash.com/photos/a-laptop-computer-sitting-on-top-of-a-wooden-desk--Px5V6LDxCo?utm_source=uutistenlukija&utm_medium=referral"
-            },
-            {
-              "approved": false,
-              "fit_score": 4,
-              "image_sha256": "2b437ecafd115e4dc3055e5c6347b635ccaafbccb6f512f4cf7b7adaf87c8e29",
-              "license": "Unsplash License",
-              "reason": "The computer provides only a broad technology connection to the reported billing data breach. Its screen is light and displays code, and the required stack of white window envelopes is absent. Nothing visible establishes a connection to the city's billing system or the breach. One or more required concept elements are not visible.",
-              "source_url": "https://unsplash.com/photos/laptop-notebook-phone-and-mug-on-desk-5qk-I8wqBgs?utm_source=uutistenlukija&utm_medium=referral"
-            },
-            {
-              "approved": false,
-              "fit_score": 5,
-              "image_sha256": "0a763d936fc5122860dd971fac12d6df6ceba0875a3e08ede4fd3337fb46ffc2",
-              "license": "Unsplash License",
-              "reason": "The laptop provides only a broad office and computing connection to the billing data breach article. The required stack of white window envelopes is absent, and the visible scene does not concretely illustrate the city's billing system or breach. One or more required concept elements are not visible.",
-              "source_url": "https://unsplash.com/photos/macbook-pro-white-ceramic-mugand-black-smartphone-on-table-cckf4TsHAuw?utm_source=uutistenlukija&utm_medium=referral"
-            }
-          ],
-          "concept_rank": 2,
-          "outcome": "no_qualifying_candidate",
-          "provider": "unsplash",
-          "queries": [
-            "laptop envelopes desk",
-            "window envelopes stack",
-            "invoice envelopes laptop office desk"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 2,
-          "outcome": "no_qualifying_candidate",
-          "provider": "wikimedia",
-          "queries": [
-            "laptop envelopes desk",
-            "window envelopes stack",
-            "invoice envelopes laptop office desk"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 2,
-          "outcome": "no_qualifying_candidate",
-          "provider": "google",
-          "queries": [
-            "laptop envelopes desk",
-            "window envelopes stack",
-            "invoice envelopes laptop office desk"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 3,
-          "outcome": "no_qualifying_candidate",
-          "provider": "pexels",
-          "queries": [
-            "server rack cables",
-            "network cables server",
-            "data center server rack close-up"
-          ]
-        },
-        {
-          "candidates": [
-            {
-              "approved": false,
-              "fit_score": 6,
-              "image_sha256": "b8722217c381fb76049a43cc648077a370cfe43d4ceac6a52315ad49282cd8e0",
-              "license": "Unsplash License",
-              "reason": "The rack and connected cables match the selected technical scene, but provide only contextual relevance to the reported Basware breach and possible disclosure of Imatra billing data. Nothing visible connects this equipment to those systems. Readable labels also conflict with the concept's text restriction.",
-              "source_url": "https://unsplash.com/photos/fiber-optic-cables-in-network-switch-eVWWr6nmDf8?utm_source=uutistenlukija&utm_medium=referral"
-            },
-            {
-              "approved": false,
-              "fit_score": 5,
-              "image_sha256": "81541c31a5fd76c37fd9dddefc11276bd5b2b736aa3689e8f0cfd4031701b66b",
-              "license": "Unsplash License",
-              "reason": "The image matches the selected server-rack concept, but provides only broad technical context for the article. Nothing visible connects the equipment to the city's billing system, Basware, or the reported breach. Visible labels and logos also conflict with the concept's exclusions.",
-              "source_url": "https://unsplash.com/photos/a-rack-of-servers-in-a-server-room-2JJ3wBHu4_0?utm_source=uutistenlukija&utm_medium=referral"
-            },
-            {
-              "approved": false,
-              "fit_score": 7,
-              "image_sha256": "0eddce75509e4380f38bda35f2083b6881db52332cda2762720c05fcde483f22",
-              "license": "Unsplash License",
-              "reason": "The image matches the selected technical scene but provides only general infrastructure context for the article. Nothing visible connects the equipment to Imatra, Basware or the affected billing system. Small readable equipment labels also conflict with the concept's text restriction.",
-              "source_url": "https://unsplash.com/photos/a-bunch-of-wires-that-are-connected-to-a-server-T-IN5o3kxyA?utm_source=uutistenlukija&utm_medium=referral"
-            },
-            {
-              "approved": false,
-              "fit_score": 4,
-              "image_sha256": "0b92895de35992f9e1cc9538de8ce42098d20dc074c9bf1028ec46977488b85a",
-              "license": "Unsplash License",
-              "reason": "The visible structure resembles the rear of a modular display wall rather than a server rack. The cables cannot clearly be identified as network cables plugged into server ports. It provides only a broad technology connection to the article and does not establish the selected server environment. One or more required concept elements are not visible",
-              "source_url": "https://unsplash.com/photos/cables-and-wires-on-display-panels-3Nwt6w-KU3E?utm_source=uutistenlukija&utm_medium=referral"
-            }
-          ],
-          "concept_rank": 3,
-          "outcome": "no_qualifying_candidate",
-          "provider": "unsplash",
-          "queries": [
-            "server rack cables",
-            "network cables server",
-            "data center server rack close-up"
-          ]
-        },
-        {
-          "candidates": [
-            {
-              "approved": true,
-              "fit_score": 8,
-              "image_sha256": "b8adcd0facc5afa71d1c09df4561b349a7d63d9811282a2f73c3a581ec6ad954",
-              "license": "CC BY-SA 2.0",
-              "reason": "The visible equipment rack and connected network cables match the selected technical environment and illustrate infrastructure relevant to the data breach story. They do not establish any connection to Imatra or Basware or document the reported breach. Dense cabling obscures much of the equipment.",
-              "source_url": "https://commons.wikimedia.org/wiki/File:Server%20Rack%20with%20Spaghetti-Like%20Mass%20of%20Network%20Cables.jpg"
-            }
-          ],
-          "concept_rank": 3,
-          "outcome": "accepted",
-          "provider": "wikimedia",
-          "queries": [
-            "server rack cables",
-            "network cables server",
-            "data center server rack close-up"
-          ]
-        }
-      ],
-      "selected": {
-        "concept_rank": 3,
-        "fit_score": 8,
-        "image_sha256": "b8adcd0facc5afa71d1c09df4561b349a7d63d9811282a2f73c3a581ec6ad954",
-        "kind": "real"
-      },
-      "version": "article-first-v1"
-    },
-    "sha256": "b8adcd0facc5afa71d1c09df4561b349a7d63d9811282a2f73c3a581ec6ad954",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Server%20Rack%20with%20Spaghetti-Like%20Mass%20of%20Network%20Cables.jpg",
-    "stock_provenance": {
-      "attribution": {
-        "changes": "Tallennettu JPEG-muodossa; kuvan sisältöä ei muokattu.",
-        "title": "Server Rack with Spaghetti-Like Mass of Network Cables.jpg"
-      },
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Server_Rack_with_Spaghetti-Like_Mass_of_Network_Cables.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "license": "CC BY-SA 2.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-      "photo_id": "wikimedia-22948476",
-      "photo_url": "https://commons.wikimedia.org/wiki/File:Server%20Rack%20with%20Spaghetti-Like%20Mass%20of%20Network%20Cables.jpg",
-      "photographer": "Kim Scarborough from Chicago, IL",
-      "photographer_url": "https://commons.wikimedia.org/wiki/File:Server%20Rack%20with%20Spaghetti-Like%20Mass%20of%20Network%20Cables.jpg",
-      "provider": "wikimedia",
-      "query": "network cables server",
-      "retrieved_at": "2026-12-25T11:33:21Z"
-    },
-    "stock_provenance_sha256": "aa5995949a8fe8077626f3f727eb3c0bf03bde27511b4c8192b61f3cfc56c813",
-    "url": "https://uutistenlukija.fi/media/b8adcd0facc5afa71d1c09df4561b349a7d63d9811282a2f73c3a581ec6ad954.jpg"
-  },
-  "new_article_files": [],
+  "text_only_review_sha256": "793325105182dc10db08b9fd3f2431294b8c8ca2f39ed6bb57bb74f56d6ea9c3",
+  "new_article_files": [
+    "uutiset/huonon-ajokelin-riski-16-alueella-maanantaista-tiistaihin-a9933d3c13a4/index.html"
+  ],
   "files": {
     "0bce47347326f83e8507a46c6b0c3bdb.txt": "f1a2b584ad8690f8447736e1c18c93360e63182fd2e6fe49ec7359a97c9b40c5",
     "404.html": "97445a052201c525b207d0ccdc4c63b53f239e91d3522b89f356f198562a9ee3",
     "_headers": "c65e248aebffe3b1e6da7873e604839612b4722ba24ba95c90bba8efeeadde90",
     "_redirects": "397d0ee9b2ad10f240cc61ea359c7b0b199e7c3a8aacb6a676f6b9648772be7a",
     "ai-kuvat/index.html": "9dbc7988c94a42e5ac993021fce57955a1cf8c8edc189f70dc9597363a6d7390",
-    "assets/search-index.json": "ae3e9eb3ed0296eb2f06b3a7d3edf82ebf55545b694b3ef4dffc8381e49eb4ce",
-    "categories/kotimaa/index.html": "d0a8ef4e0842eb13a1684e054d84ac6373e33970618786dd8b2283bd847c2935",
-    "categories/kotimaa/rss.xml": "3b1087a0a417ab9ec0c0f683128c73d34d0424f7382a5b4f7c1b659b71a81f9c",
+    "assets/search-index.json": "790b330c75bd21884951772550213421e69f1fdc7b83d93b6ea7ba882021a59d",
+    "categories/kotimaa/index.html": "b4dd045f66b7f405cfe5f28604f9da4c2cc3f6987bfff676d953aae65ed416d7",
+    "categories/kotimaa/rss.xml": "e3a35ad2965eb7edd3717c5b2e1b6ba6118bab72a017d54f07ffba9c3974ffbc",
     "categories/kotimaa/sivu/10/index.html": "9f180293b8eba2b7a65fd4c790d471fa8f21ba0f1fe56842d363ef18bbe1279b",
     "categories/kotimaa/sivu/11/index.html": "87485e97f9e4164552d12945c4d6aa9719c0a51be1ced8da039607f6869ab02a",
     "categories/kotimaa/sivu/12/index.html": "ea1b377cca1df3e05a94783ca83f38597e8c68966978edda32866391c614a8c4",
@@ -439,11 +80,11 @@
     "categories/ulkomaat/sivu/4/index.html": "0a2ee164ff86ba52b7b079280213e4109bca1af4623490b1fc01233dc82e3bda",
     "categories/urheilu/index.html": "0003589ce54750f170f3e566a4fa70561ff8bf2caaa192fbebf835af855650a7",
     "categories/urheilu/rss.xml": "0197d355e01b8d5f310a20daa6aebcfc9e05be67706457b7a6521004be5fc87f",
-    "data/current-facts.json": "97ecb0e5e87e6161300508c23091102703587c25465c271163dab3d972bfe29c",
+    "data/current-facts.json": "044cf41a158e60062dcdb3867b709bef9d18bc4b279b6f830e7d528044310824",
     "data/junavahti-history.json": "c8ae4a7dc16c18c10c8586ec934fa3a615bb029de5aaa3f747b65d57581de77c",
     "favicon.ico": "a3e9191f39ad1a254e6e26137eb27fc6d897c45aab4d70c57aa3bfd30848be9f",
     "haku/index.html": "0bc4d89365bb1556358997d158221f45b4ca350cf49ef5226adc54c534aba93f",
-    "index.html": "3db567835335f99530d662255733a2bbb95d4403921c4c0a5d7fbc64a96490a5",
+    "index.html": "008e085fc5c965febc17a2bfd9f2edb2894d2777d558b2c02116eb0fdc09eab4",
     "junavahti/index.html": "6fccc90d356acaf4c308b852dc75a83bd0b332c2aa35855e0e1bd601c4a8e12a",
     "junavahti/junavahti.csv": "7823dab2102aadc513a3547b645fe579fd6737b0d964353f3e1fb280b966a59c",
     "kalenteri/kelan-maksupaivat-2027.ics": "650db04fbe559e4eeedfdafa521d078cadd73c39677eb29caec82ec843889f24",
@@ -2031,7 +1672,7 @@
     "mvp-assets/ffe1ad8b8cdf278f466f2f1d643cd6aea5028a774b62856acac2220d502d66da.jpg": "ffe1ad8b8cdf278f466f2f1d643cd6aea5028a774b62856acac2220d502d66da",
     "mvp-assets/fff5bba226ac75008c92d270c58cb9a1aa786cb9706b34fcea217b81add872c3.jpg": "fff5bba226ac75008c92d270c58cb9a1aa786cb9706b34fcea217b81add872c3",
     "mvp-assets/frontpage.js": "89ba3b8e4e0802afd4ef49ae2e7df4c461f7941279e2cb09a593d04bd165909e",
-    "mvp-assets/header-data.json": "2142ec0b492f7e64b40322d4def6485747dd9f681916065dde6c47eed58ceb03",
+    "mvp-assets/header-data.json": "8c1c99910710f51aa08f743804ae95bb045bb2a61be4eab0a892975a37b3212a",
     "mvp-assets/header.js": "fb06cc544a2ea64604fb921366cd4282ae9790ceccf61d3ddb61d4e31fa5981a",
     "mvp-assets/images/apple-touch-icon.png": "5fadb5f25ffc7825df52d47d65a79cba7e0d04f057a29c7e4d03262900aac2f7",
     "mvp-assets/images/categories/kotimaa.jpg": "b6c59392b7191645fe4686781c8ba119a308afba16fbae0980d9c49e5d02c623",
@@ -2056,9 +1697,9 @@
     "mvp-assets/images/og-ulkomaat.svg": "cf240120af161c2d7361c0fb6f2d8f6aaea6d59310965f345413d6a25f1f80cb",
     "mvp-assets/images/og-urheilu.svg": "797bb8b906724b791e08a0439c2cb6279a7689c69587ed249f87d5e6e9dfdb6f",
     "mvp-assets/images/publisher-logo.png": "d36ad588267df4482c916c646ea1ece5d2e29af5617660e246994dc0bdc46993",
-    "mvp-assets/latest-stories.json": "941ccc50adcad86f6e343a6619cefc2286f869ef47a1124863441a1c8656aa29",
+    "mvp-assets/latest-stories.json": "e840d4ce3afff92bfcd15da92ab1b5a964f39ca971e3ec3adf64d41628e98a6c",
     "mvp-assets/oma-kunta.js": "2cce2e85747f77f6988c15601464fe2a7767c9acb36af5ed198c2842ef8c6115",
-    "mvp-assets/oma-kunta.json": "792c2b793774647abcd962cabcbcce915e3e2568c1423fddd74f102617609413",
+    "mvp-assets/oma-kunta.json": "a914c9fa47e30c73579620dee35cd0132b0ffcd6c35a201ffd605687bddd61cc",
     "mvp-assets/portal.js": "87410e5bdcbcfdb8197168966f30dece5b24ec0dd6d4c39a267160b0e97235cc",
     "mvp-assets/responsive/0056f6edce98b04ee98f3ea449a874d0604c847ecf782d63d2bbdcbc5711bedd-160-d980025da4b565ce57586706852916e4d19b40a625caf63fb391d2389dc73559.jpg": "d980025da4b565ce57586706852916e4d19b40a625caf63fb391d2389dc73559",
     "mvp-assets/responsive/0056f6edce98b04ee98f3ea449a874d0604c847ecf782d63d2bbdcbc5711bedd-320-df20b806d6b76327b448dd40d1a7cdfbcbc4a32ddc5c18205942ffec07643ec8.jpg": "df20b806d6b76327b448dd40d1a7cdfbcbc4a32ddc5c18205942ffec07643ec8",
@@ -4866,7 +4507,7 @@
     "mvp-assets/versioned/bc05853eb599/css/category-hero.css": "bc05853eb599b7a3c3ea750467bc1f7ffe45865f4d329c93b61fc0d6ccf202a0",
     "mvp-assets/versioned/c9c2ed02b6b3/style-readability.css": "c9c2ed02b6b3c4594549af2e7937a4611e3987c5293f75233a4ef02bac881ada",
     "mvp-assets/versioned/fb06cc544a2e/header.js": "fb06cc544a2ea64604fb921366cd4282ae9790ceccf61d3ddb61d4e31fa5981a",
-    "oma-kunta/index.html": "d046d6ae92ec1d7cb58d4bca2ecfabd03280df2a9dd5bb894e67e279fe892f4a",
+    "oma-kunta/index.html": "763d095ae7be706a12204ba62d14ed66087909d1331d250ef07402f80e68e3f6",
     "oppaat/adventti-2026/index.html": "c68c0e4d94392d9b3823ec2cae52f47df93261ac72b0984a96f541365696de43",
     "oppaat/adventti-2026/index.md": "11753aa6e848b37b5ad006fa8b74e043ba3f710fd884da558a4a27b9dc5dbc77",
     "oppaat/black-friday-2026/index.html": "f9b0c93c0af2513af0d3ae7617a9c7d6dd14b1f56af411f711102ec5bda2c481",
@@ -4945,16 +4586,16 @@
     "oppaat/veronpalautus-2026/index.html": "a7ae4c86cadadb69c11105be609a624a332228f676ed12256e25cd5ac100a11c",
     "oppaat/veronpalautus-2026/index.md": "9acbbf86f8d8eeb3c53d5987898efdd72254ed7597d2fdbd16887d5de6624b07",
     "robots.txt": "6dc23d5568c5bc8604aa1f40cc531e4ba269d6434cad28e660c4d327f2527a13",
-    "rss.xml": "74df183e14658aaefa816c1b11e165d4744ee8bfcc6aa656673922e518970305",
+    "rss.xml": "de2091b117d937b45981a823da92650479548e53407783ce7dabe6f82c53137f",
     "seuraa/index.html": "ca3a57ea1b468c999655cf0eed8a3621a88fe81a26e5e9013c019039c86f4a6a",
     "sitemap-poistuvat.xml": "c1ba197b6d1a14df969ea73ad255bb40080c9fa122bb9afbda3ba0b6e081b121",
-    "sitemap.xml": "072af4a676b48ddcfd7468ea763e037e0a77370d82ee48979d5aa2410e874b58",
+    "sitemap.xml": "9925a1b871e8f535a13ac7607f2e782590f2b702304a71e7c2fe1878372ce608",
     "syysloma-2026/index.html": "29e937af48e57bb7558705d559f5f147ca0a984dda15f7e57a71d06e1d9f5f88",
     "talous/menetelma/index.html": "ac199f790314d77ee227105642b88c10c46b819609ce01f8f8431eb31022a13c",
-    "tanaan/index.html": "3ceeef9bbd63d216d9a924c00d8fb4e6939818cbeb4a1fa559a7c250e8b0d959",
+    "tanaan/index.html": "8c0d154725ea77da10b5ba5ba434c604b619d07fd6c882ba8997ad38019a2e7e",
     "tietoja/index.html": "111a60f237326ef449b0e754cd4525931023f3214f67cb7c89cd3336491a0216",
     "tietosuoja/index.html": "9e6dfab7d269295b336d64286caf003f41d78b4d18aa70b617e2c90572c1f050",
-    "tuoreimmat/index.html": "8c416d70d8744d2ef382c5db2fd3887929f1b7dc8f76f5b47398a05d59a787bf",
+    "tuoreimmat/index.html": "1dcca21fae9d0fe473c9dae70cd0b07679bbb54177e1e035ca10086f0faed800",
     "tuoreimmat/sivu/10/index.html": "06fa332fc5371394868fbbc60a6be2b47bf90567d06b896167db7d1bd2efedb2",
     "tuoreimmat/sivu/11/index.html": "ae5db489e7152d74b9076e4ca4cb832c528e443703d0ce13fedc0144b1b083f5",
     "tuoreimmat/sivu/12/index.html": "64c000e0f45dd525d2075c14011a236f547d33d998fff2c56b8727987d238a64",
@@ -5344,6 +4985,7 @@
     "uutiset/huittisten-museossa-sateenkaarihistoriaa-runonlausuntaa-14bcdd950c90/index.html": "0ceb9cdb44b1e0dca2c93a7ea9e899391df5d5ad66d943f4e9cf7490994599ef",
     "uutiset/huono-ajokeli-mahdollinen-joulupaivana-viidella-alueella-d799a9f35dad/index.html": "22f161a4372ba6d1adbe7fe8545d86116f3566dc51b0d629dcea5ade655e9aba",
     "uutiset/huono-ajokeli-mahdollinen-maan-itaosassa-maanantaina-772c166ed5ed/index.html": "4b89e0f9a5c93e6aaaefe30fdfcac80c27658caf18db5a63ab047a851748e511",
+    "uutiset/huonon-ajokelin-riski-16-alueella-maanantaista-tiistaihin-a9933d3c13a4/index.html": "0265af5b5ec5b96ff9d1b5b0ec930d890d465e71584395684a765606b1033968",
     "uutiset/huonon-ajokelin-riski-maan-itaosassa-torstaina-24-12-c60416025676/index.html": "4bd435b197b9a626d3f78bda2dadac4898f729e22156f03e01b00fea808dcf60",
     "uutiset/huonon-ajokelin-riski-pohjoisessa-tiistaiaamuna-22-12-8177f40d2f3c/index.html": "7f35f3114abcf626a3c7afe07d01ddd692bde8bd73ec84622f5117582dbca295",
     "uutiset/hurrikaani-polo-toiseksi-voimakkain-tyynenmeren-itaosassa-df134e357787/index.html": "b404afd5dd22692567c33341aef8a60c48ef7eabefb9e410150d69edd7779973",
@@ -6444,827 +6086,109 @@
     "uutiset/zelenskyin-vierailu-katkaisee-liikennetta-helsingissa-6d2e6fa949b4/index.html": "7ea5c047ca343c815817964b2407d6246d34f631d8f912fa5db2a14d514f5190",
     "uutiset/zelenskyin-vierailu-paattyi-liikenne-palautuu-normaaliksi-6fab564c2db2/index.html": "bb6922080ae57717c28f1153fba98ff7116c370b8b3652edc998b25e4701e5aa"
   },
-  "schema_version": 4,
-  "release_kind": "site_refresh",
-  "anchor_job_id": "07f9068133fa026bc89c8b9cb76833f9edca6d30b71a28fa792c6078f2d873de",
-  "anchor_article_file": "uutiset/imatran-laskutustietoja-voinut-vuotaa-tietomurrossa-07f9068133fa/index.html",
-  "style_sha256": "b557277dc74fff626a83bf9270209fbd4dc5b85f4588e4c8ee6bb5705140062f",
+  "schema_version": 5,
   "packet": {
     "fixture": false,
-    "image": {
-      "alt": "Kuvituskuva: Laitekaapin metallisten verkkolaitteiden edessä risteilee runsaasti sinisiä, valkoisia ja punaisia kaapeleita.",
-      "caption": "Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.",
-      "classifier_output": {
-        "category": "Kotimaa",
-        "concepts": [
-          {
-            "depictable_scene": "Imatran kaupungintalon todellinen julkisivu ulkoa kuvattuna, rakennus selvästi kuvan pääaiheena ympäröivän piha- tai katualueen kanssa.",
-            "must_avoid": [
-              "other city's town hall",
-              "Imatra rapids or hotel as main subject",
-              "generated imitation of the real building"
-            ],
-            "must_show": [
-              "Imatra city hall building exterior"
-            ],
-            "rank": 1,
-            "safe_to_generate": false,
-            "search_queries": [
-              "Imatran kaupungintalo",
-              "Imatra city hall",
-              "Imatra town hall building exterior",
-              "Imatran kaupungintalo julkisivu"
-            ],
-            "subject": "Imatran kaupunki: kaupungintalon rakennus"
-          },
-          {
-            "depictable_scene": "Toimistopöydällä on avoin kannettava tietokone, jonka näyttö on tumma, ja sen vieressä pino valkoisia ikkunallisia kirjekuoria. Pehmeä päivänvalo osuu pöydän pintaan, ja tausta on epäterävä.",
-            "must_avoid": [
-              "people, faces, hands or other body parts",
-              "readable text, logos or company names",
-              "hooded hacker imagery",
-              "charts, graphs, bars and curves"
-            ],
-            "must_show": [
-              "open laptop with dark screen",
-              "stack of white window envelopes"
-            ],
-            "rank": 2,
-            "safe_to_generate": true,
-            "search_queries": [
-              "laptop envelopes desk",
-              "window envelopes stack",
-              "invoice envelopes laptop office desk",
-              "laskut kirjekuoret pöytä"
-            ],
-            "subject": "Kaupungin laskutustietoja: kannettava tietokone ja laskukirjekuoria"
-          },
-          {
-            "depictable_scene": "Lähikuva palvelinkaapista laitetilassa: päällekkäin asennettuja metallirunkoisia palvelimia, verkkokaapeleita kytkettyinä liitäntöihin ja pieniä merkkivaloja.",
-            "must_avoid": [
-              "people, faces, hands or other body parts",
-              "readable text, logos or company names",
-              "hooded hacker imagery",
-              "charts, graphs, bars and curves"
-            ],
-            "must_show": [
-              "server rack with metal units",
-              "network cables plugged into ports"
-            ],
-            "rank": 3,
-            "safe_to_generate": true,
-            "search_queries": [
-              "server rack cables",
-              "network cables server",
-              "data center server rack close-up",
-              "palvelinkaappi verkkokaapelit"
-            ],
-            "subject": "Palvelinlaitteita tietomurrossa: järjestelmän tekninen ympäristö"
-          }
-        ],
-        "version": "article-first-v1"
-      },
-      "credit": "Photo by Kim Scarborough from Chicago, IL on Wikimedia Commons",
-      "depicted": null,
-      "generated": false,
-      "hotlink": false,
-      "license": "CC BY-SA 2.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-      "local_path": "media/b8adcd0facc5afa71d1c09df4561b349a7d63d9811282a2f73c3a581ec6ad954.jpg",
-      "pixel_review": {
-        "alt_fi": "Laitekaapin metallisten verkkolaitteiden edessä risteilee runsaasti sinisiä, valkoisia ja punaisia kaapeleita.",
-        "approved": true,
-        "article_text_sha256": "ee920ea1ba09d8787be9b732d7109d0b0f7b0f0633c094291b1e720f5537e9f4",
-        "concept_sha256": "d7be9feb1a94d0c927b877ca888f7b092325a06560401b5cf259e895b1025460",
-        "description": "A rack of stacked metal network equipment is largely covered by tangled blue, white and red cables, with cables connected along a row of ports.",
-        "fit_score": 8,
-        "image_sha256": "b8adcd0facc5afa71d1c09df4561b349a7d63d9811282a2f73c3a581ec6ad954",
-        "model": "codex-oauth:gpt-6.1-sol",
-        "must_show_visible": [
-          true,
-          true
-        ],
-        "no_people": true,
-        "reason": "The visible equipment rack and connected network cables match the selected technical environment and illustrate infrastructure relevant to the data breach story. They do not establish any connection to Imatra or Basware or document the reported breach. Dense cabling obscures much of the equipment.",
-        "reviewed_at": "2026-12-25T11:33:35.177193+00:00",
-        "source_context": {
-          "image_sha256": "b8adcd0facc5afa71d1c09df4561b349a7d63d9811282a2f73c3a581ec6ad954",
-          "license": "CC BY-SA 2.0",
-          "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-          "photo_id": "wikimedia-22948476",
-          "photo_url": "https://commons.wikimedia.org/wiki/File:Server%20Rack%20with%20Spaghetti-Like%20Mass%20of%20Network%20Cables.jpg",
-          "photographer": "Kim Scarborough from Chicago, IL",
-          "provider": "wikimedia",
-          "title": "Server Rack with Spaghetti-Like Mass of Network Cables.jpg"
-        },
-        "source_context_sha256": "add035a34280ab506d17e87b91260032e91dd6498eacf23aaf29d504799c305c",
-        "text_audit": {
-          "examples": [],
-          "readable_text_present": false
-        }
-      },
-      "pixels": {
-        "height": 1440,
-        "mode": "RGB",
-        "variance": 5714.2,
-        "width": 1920
-      },
-      "relevance_check": {
-        "accepted": true,
-        "evidence": "A rack of stacked metal network equipment is largely covered by tangled blue, white and red cables, with cables connected along a row of ports.",
-        "matched": [
-          "cables",
-          "metal",
-          "network",
-          "ports",
-          "rack"
-        ],
-        "method": "vision",
-        "reason": "Exact-pixel full-article score meets the 8/10 threshold"
-      },
-      "selection_evidence": {
-        "article_text_sha256": "ee920ea1ba09d8787be9b732d7109d0b0f7b0f0633c094291b1e720f5537e9f4",
-        "decision_sha256": "795f22f05fd2b537dfd952d5888ea3e4de58296210f4f0af18bed1bfd0343828",
-        "minimum_real_fit": 8,
-        "searches": [
-          {
-            "candidates": [],
-            "concept_rank": 1,
-            "outcome": "no_qualifying_candidate",
-            "provider": "pexels",
-            "queries": [
-              "Imatran kaupungintalo",
-              "Imatra city hall",
-              "Imatra town hall building exterior"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 1,
-            "outcome": "no_qualifying_candidate",
-            "provider": "unsplash",
-            "queries": [
-              "Imatran kaupungintalo",
-              "Imatra city hall",
-              "Imatra town hall building exterior"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 1,
-            "outcome": "no_qualifying_candidate",
-            "provider": "wikimedia",
-            "queries": [
-              "Imatran kaupungintalo",
-              "Imatra city hall",
-              "Imatra town hall building exterior"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 1,
-            "outcome": "no_qualifying_candidate",
-            "provider": "google",
-            "queries": [
-              "Imatran kaupungintalo",
-              "Imatra city hall",
-              "Imatra town hall building exterior"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
-            "provider": "pexels",
-            "queries": [
-              "laptop envelopes desk",
-              "window envelopes stack",
-              "invoice envelopes laptop office desk"
-            ]
-          },
-          {
-            "candidates": [
-              {
-                "approved": false,
-                "fit_score": 5,
-                "image_sha256": "655b77a5d12d3cbaec08237921f4705d12efc38bfd7c52805b39c7627a69fdf8",
-                "license": "Unsplash License",
-                "reason": "The laptop provides only a broad office connection to the article about a possible municipal billing data leak. The required stack of white window envelopes is absent, and the scene does not visibly establish billing, Basware or the municipality. Readable planner text and a cup logo also conflict with the selected concept. One or more required conc",
-                "source_url": "https://unsplash.com/photos/gray-and-black-laptop-computer-on-white-table-RaYjMmmaSCA?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 5,
-                "image_sha256": "1663f7b82eeb583960596fcb48ae4790cb594dd18e63bfbca865f52efc465a1d",
-                "license": "Unsplash License",
-                "reason": "The dark-screen laptop matches one required element, but the stack of white window envelopes is absent. The generic desk scene offers only broad computer-related context and does not concretely illustrate the city's billing data, Basware system or reported breach. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/a-laptop-computer-sitting-on-top-of-a-wooden-desk--Px5V6LDxCo?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 4,
-                "image_sha256": "2b437ecafd115e4dc3055e5c6347b635ccaafbccb6f512f4cf7b7adaf87c8e29",
-                "license": "Unsplash License",
-                "reason": "The computer provides only a broad technology connection to the reported billing data breach. Its screen is light and displays code, and the required stack of white window envelopes is absent. Nothing visible establishes a connection to the city's billing system or the breach. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/laptop-notebook-phone-and-mug-on-desk-5qk-I8wqBgs?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 5,
-                "image_sha256": "0a763d936fc5122860dd971fac12d6df6ceba0875a3e08ede4fd3337fb46ffc2",
-                "license": "Unsplash License",
-                "reason": "The laptop provides only a broad office and computing connection to the billing data breach article. The required stack of white window envelopes is absent, and the visible scene does not concretely illustrate the city's billing system or breach. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/macbook-pro-white-ceramic-mugand-black-smartphone-on-table-cckf4TsHAuw?utm_source=uutistenlukija&utm_medium=referral"
-              }
-            ],
-            "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
-            "provider": "unsplash",
-            "queries": [
-              "laptop envelopes desk",
-              "window envelopes stack",
-              "invoice envelopes laptop office desk"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
-            "provider": "wikimedia",
-            "queries": [
-              "laptop envelopes desk",
-              "window envelopes stack",
-              "invoice envelopes laptop office desk"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
-            "provider": "google",
-            "queries": [
-              "laptop envelopes desk",
-              "window envelopes stack",
-              "invoice envelopes laptop office desk"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 3,
-            "outcome": "no_qualifying_candidate",
-            "provider": "pexels",
-            "queries": [
-              "server rack cables",
-              "network cables server",
-              "data center server rack close-up"
-            ]
-          },
-          {
-            "candidates": [
-              {
-                "approved": false,
-                "fit_score": 6,
-                "image_sha256": "b8722217c381fb76049a43cc648077a370cfe43d4ceac6a52315ad49282cd8e0",
-                "license": "Unsplash License",
-                "reason": "The rack and connected cables match the selected technical scene, but provide only contextual relevance to the reported Basware breach and possible disclosure of Imatra billing data. Nothing visible connects this equipment to those systems. Readable labels also conflict with the concept's text restriction.",
-                "source_url": "https://unsplash.com/photos/fiber-optic-cables-in-network-switch-eVWWr6nmDf8?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 5,
-                "image_sha256": "81541c31a5fd76c37fd9dddefc11276bd5b2b736aa3689e8f0cfd4031701b66b",
-                "license": "Unsplash License",
-                "reason": "The image matches the selected server-rack concept, but provides only broad technical context for the article. Nothing visible connects the equipment to the city's billing system, Basware, or the reported breach. Visible labels and logos also conflict with the concept's exclusions.",
-                "source_url": "https://unsplash.com/photos/a-rack-of-servers-in-a-server-room-2JJ3wBHu4_0?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 7,
-                "image_sha256": "0eddce75509e4380f38bda35f2083b6881db52332cda2762720c05fcde483f22",
-                "license": "Unsplash License",
-                "reason": "The image matches the selected technical scene but provides only general infrastructure context for the article. Nothing visible connects the equipment to Imatra, Basware or the affected billing system. Small readable equipment labels also conflict with the concept's text restriction.",
-                "source_url": "https://unsplash.com/photos/a-bunch-of-wires-that-are-connected-to-a-server-T-IN5o3kxyA?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 4,
-                "image_sha256": "0b92895de35992f9e1cc9538de8ce42098d20dc074c9bf1028ec46977488b85a",
-                "license": "Unsplash License",
-                "reason": "The visible structure resembles the rear of a modular display wall rather than a server rack. The cables cannot clearly be identified as network cables plugged into server ports. It provides only a broad technology connection to the article and does not establish the selected server environment. One or more required concept elements are not visible",
-                "source_url": "https://unsplash.com/photos/cables-and-wires-on-display-panels-3Nwt6w-KU3E?utm_source=uutistenlukija&utm_medium=referral"
-              }
-            ],
-            "concept_rank": 3,
-            "outcome": "no_qualifying_candidate",
-            "provider": "unsplash",
-            "queries": [
-              "server rack cables",
-              "network cables server",
-              "data center server rack close-up"
-            ]
-          },
-          {
-            "candidates": [
-              {
-                "approved": true,
-                "fit_score": 8,
-                "image_sha256": "b8adcd0facc5afa71d1c09df4561b349a7d63d9811282a2f73c3a581ec6ad954",
-                "license": "CC BY-SA 2.0",
-                "reason": "The visible equipment rack and connected network cables match the selected technical environment and illustrate infrastructure relevant to the data breach story. They do not establish any connection to Imatra or Basware or document the reported breach. Dense cabling obscures much of the equipment.",
-                "source_url": "https://commons.wikimedia.org/wiki/File:Server%20Rack%20with%20Spaghetti-Like%20Mass%20of%20Network%20Cables.jpg"
-              }
-            ],
-            "concept_rank": 3,
-            "outcome": "accepted",
-            "provider": "wikimedia",
-            "queries": [
-              "server rack cables",
-              "network cables server",
-              "data center server rack close-up"
-            ]
-          }
-        ],
-        "selected": {
-          "concept_rank": 3,
-          "fit_score": 8,
-          "image_sha256": "b8adcd0facc5afa71d1c09df4561b349a7d63d9811282a2f73c3a581ec6ad954",
-          "kind": "real"
-        },
-        "version": "article-first-v1"
-      },
-      "sha256": "b8adcd0facc5afa71d1c09df4561b349a7d63d9811282a2f73c3a581ec6ad954",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Server%20Rack%20with%20Spaghetti-Like%20Mass%20of%20Network%20Cables.jpg",
-      "stock_provenance": {
-        "attribution": {
-          "changes": "Tallennettu JPEG-muodossa; kuvan sisältöä ei muokattu.",
-          "title": "Server Rack with Spaghetti-Like Mass of Network Cables.jpg"
-        },
-        "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Server_Rack_with_Spaghetti-Like_Mass_of_Network_Cables.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license": "CC BY-SA 2.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-        "photo_id": "wikimedia-22948476",
-        "photo_url": "https://commons.wikimedia.org/wiki/File:Server%20Rack%20with%20Spaghetti-Like%20Mass%20of%20Network%20Cables.jpg",
-        "photographer": "Kim Scarborough from Chicago, IL",
-        "photographer_url": "https://commons.wikimedia.org/wiki/File:Server%20Rack%20with%20Spaghetti-Like%20Mass%20of%20Network%20Cables.jpg",
-        "provider": "wikimedia",
-        "query": "network cables server",
-        "retrieved_at": "2026-12-25T11:33:21Z"
-      },
-      "stock_provenance_sha256": "aa5995949a8fe8077626f3f727eb3c0bf03bde27511b4c8192b61f3cfc56c813",
-      "url": "https://uutistenlukija.fi/media/b8adcd0facc5afa71d1c09df4561b349a7d63d9811282a2f73c3a581ec6ad954.jpg"
-    },
+    "image": null,
+    "image_note": "Ei lähdekuvaa: rakenteinen avoin data on tekstimuotoista. Kuvitus saatetaan liittää myöhemmin tekoälyllä tuotettuna.",
     "publication_basis": {
       "policy": "official-text-v1",
       "policy_sha256": "e6deae40a5a9b26d7e85ad9fe34f4204cfd3948180e8aae1f0c39d75e519c758",
-      "provider": "epressi",
+      "provider": "fmi-warnings",
       "related_sources": 0,
-      "source_fields_sha256": "36a06bdabbb435f5ad30bafd480321b1d8d29c19a0524f2f2131950a92700eed",
-      "source_sha256": "19fd12a26745629e05187f98663969396b2f0bfa893520863d37a5e8bc841f4f"
+      "source_endpoint": "https://alerts.fmi.fi/cap/feed/atom_fi-FI.xml",
+      "source_fields_sha256": "941dcfce663843beab8e101d17794d453f845efbeb90a2fa5f15e61a682ea3ae",
+      "source_sha256": "3dfea3edbb9970d4c44a0f14e89028cea3c943602c507e79d4c352e42d8e89bb",
+      "story_key": "fmi-warning:2026-12-28:trafficWeather:Moderate"
     },
     "sources": [
       {
         "id": "A",
-        "published_at": "2026-12-25T12:22:00+02:00",
-        "publisher": "Imatran kaupunki / ePressi",
+        "published_at": "2026-12-25T15:39:06+00:00",
+        "publisher": "Ilmatieteen laitos",
         "reuse": {
           "changes": "Itsenäinen suomenkielinen uutisteksti; lähteen tietoja on tiivistetty.",
-          "license": "Owner-approved 2026-10-22 publication basis: press releases distributed via ePressi to media for publication; ePressi states no explicit reuse grant; release-specific restrictions are checked and images are excluded",
-          "notice": "Lähde: <julkaisija> / ePressi",
-          "url": "https://www.epressi.com/"
+          "license": "Creative Commons Nimeä 4.0 Kansainvälinen (CC BY 4.0)",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "notice": "Lähde: Ilmatieteen laitos, CC BY 4.0",
+          "url": "https://www.ilmatieteenlaitos.fi/avoin-data-lisenssi"
         },
-        "text": "Tämän hetken tiedon mukaan kaupungin laskutus- ja toimittajatietoja on voinut päätyä ulkopuolisen tahon haltuun.\nImatran kaupunki selvittää Baswareen kohdistuneen tietomurron vaikutuksia.\nKaupunki käyttää Baswaren toimittamaa järjestelmää laskutukseen. Torstai-iltana 24.12. saadun tiedon mukaan kaupungin laskutus- ja toimittajatietoja on voinut päätyä ulkopuolisten tahojen haltuun. Asiasta on tehty ilmoitus tietosuojavaltuutetulle.\nTieto tietomurrosta tuli kaupungille maanantaina 21.12., jolloin Basware myös ilmoitti keskeyttävänsä maksuliikenteen. Maksuliikenne saatiin palautettua keskiviikkona 23.12.\nKaupunki jatkaa tilanteen selvittämistä. Asiasta tiedotetaan lisää heti kun varmistettua tietoa on saatavilla tai viimeistään maanantaina 28.12.\nTarvittaessa tiedotetta päivitetään kaupungin verkkosivuille: Imatran kaupunki selvittää Baswareen kohdistuneen tietomurron vaikutuksia | Imatran kaupunki\nLisätietoja:\ntietohallintopäällikkö Petri Hiirsalmi, petri.hiirsalmi@imatra.fi, p. 020 617 2211",
-        "title": "Imatran kaupunki selvittää Baswareen kohdistuneen tietomurron vaikutuksia",
-        "url": "https://www.epressi.com/tiedotteet/kaupungit-ja-kunnat/imatran-kaupunki-selvittaa-baswareen-kohdistuneen-tietomurron-vaikutuksia.html"
+        "text": "Ilmatieteen laitoksen CAP-varoituspäivitys julkaistiin 25.12.2026 klo 17.39 (Suomen aika).\nVaroitustyyppi: Liikennesää. Vakavuus: Moderate. Väri: yellow. Alueet: Pohjois-Pohjanmaa, Keminmaa, Rovaniemi, Posio, Pello, Simo, Tornio, Pohjois-Karjala, Ylitornio, Kainuu, Kemijärvi, Tervola, Salla, Ranua, Pohjois-Savo ja Kemi.\nKeltainen liikennesää: Paikoin maan keski- ja pohjoisosa, ma 16.00 - ti 16.00 Alueet: Pohjois-Pohjanmaa, Keminmaa, Rovaniemi, Posio, Pello, Simo, Tornio, Pohjois-Karjala, Ylitornio, Kainuu, Kemijärvi, Tervola, Salla, Ranua, Pohjois-Savo ja Kemi. Voimassa 28.12.2026 klo 16.00 (Suomen aika)–29.12.2026 klo 16.00 (Suomen aika). Kuvaus: Liikennesää: Huonon ajokelin todennäköisyys on 20 % maanantai-illasta tiistaipäivään lumi- tai räntäsateen vuoksi. Varoituksessa ilmoitettu tyypillinen vaikutus: Liikenteen sujuvuus heikentyy ja keskinopeus laskee. Onnettomuusriski on kohonnut. Varmuus: Possible.",
+        "title": "Liikennesää maanantaina: Pohjois-Pohjanmaa ja Keminmaa sekä 14 muuta aluetta",
+        "url": "https://www.ilmatieteenlaitos.fi/varoitukset"
       }
     ],
-    "story_key": "url:https://www.epressi.com/tiedotteet/kaupungit-ja-kunnat/imatran-kaupunki-selvittaa-baswareen-kohdistuneen-tietomurron-vaikutuksia.html",
+    "story_key": "fmi-warning:2026-12-28:trafficWeather:Moderate",
     "supporting_documents": [
       {
         "id": "RIGHTS",
-        "purpose": "owner-approved press-wire publication basis; not a platform grant, news or image evidence",
-        "retrieved_at": "2026-12-25T11:31:20.800462+00:00",
-        "sha256": "f5c20062b1050660bba049efe747512fec54b77ceb24ecf019619388f1934bbf",
-        "text": "owner-approved 2026-10-22: press releases distributed via ePressi to media for publication",
-        "url": "https://www.epressi.com/"
+        "purpose": "structured-data reuse permission; not news or image evidence",
+        "retrieved_at": "2026-12-25T18:01:35.694149+00:00",
+        "sha256": "630f102eff22da1ff5ac240e0676f6e6fdd93045181f15ca23238bea544cca64",
+        "text": "Ilmatieteen laitoksen avoimen datan palvelussa sovelletaan Creative Commons Nimeä 4.0 Kansainvälinen -lisenssiä (CC BY 4.0).",
+        "url": "https://www.ilmatieteenlaitos.fi/avoin-data-lisenssi"
       }
     ]
   },
   "draft": {
     "category": "Kotimaa",
-    "image": {
-      "alt": "Kuvituskuva: Laitekaapin metallisten verkkolaitteiden edessä risteilee runsaasti sinisiä, valkoisia ja punaisia kaapeleita.",
-      "caption": "Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.",
-      "classifier_output": {
-        "category": "Kotimaa",
-        "concepts": [
-          {
-            "depictable_scene": "Imatran kaupungintalon todellinen julkisivu ulkoa kuvattuna, rakennus selvästi kuvan pääaiheena ympäröivän piha- tai katualueen kanssa.",
-            "must_avoid": [
-              "other city's town hall",
-              "Imatra rapids or hotel as main subject",
-              "generated imitation of the real building"
-            ],
-            "must_show": [
-              "Imatra city hall building exterior"
-            ],
-            "rank": 1,
-            "safe_to_generate": false,
-            "search_queries": [
-              "Imatran kaupungintalo",
-              "Imatra city hall",
-              "Imatra town hall building exterior",
-              "Imatran kaupungintalo julkisivu"
-            ],
-            "subject": "Imatran kaupunki: kaupungintalon rakennus"
-          },
-          {
-            "depictable_scene": "Toimistopöydällä on avoin kannettava tietokone, jonka näyttö on tumma, ja sen vieressä pino valkoisia ikkunallisia kirjekuoria. Pehmeä päivänvalo osuu pöydän pintaan, ja tausta on epäterävä.",
-            "must_avoid": [
-              "people, faces, hands or other body parts",
-              "readable text, logos or company names",
-              "hooded hacker imagery",
-              "charts, graphs, bars and curves"
-            ],
-            "must_show": [
-              "open laptop with dark screen",
-              "stack of white window envelopes"
-            ],
-            "rank": 2,
-            "safe_to_generate": true,
-            "search_queries": [
-              "laptop envelopes desk",
-              "window envelopes stack",
-              "invoice envelopes laptop office desk",
-              "laskut kirjekuoret pöytä"
-            ],
-            "subject": "Kaupungin laskutustietoja: kannettava tietokone ja laskukirjekuoria"
-          },
-          {
-            "depictable_scene": "Lähikuva palvelinkaapista laitetilassa: päällekkäin asennettuja metallirunkoisia palvelimia, verkkokaapeleita kytkettyinä liitäntöihin ja pieniä merkkivaloja.",
-            "must_avoid": [
-              "people, faces, hands or other body parts",
-              "readable text, logos or company names",
-              "hooded hacker imagery",
-              "charts, graphs, bars and curves"
-            ],
-            "must_show": [
-              "server rack with metal units",
-              "network cables plugged into ports"
-            ],
-            "rank": 3,
-            "safe_to_generate": true,
-            "search_queries": [
-              "server rack cables",
-              "network cables server",
-              "data center server rack close-up",
-              "palvelinkaappi verkkokaapelit"
-            ],
-            "subject": "Palvelinlaitteita tietomurrossa: järjestelmän tekninen ympäristö"
-          }
-        ],
-        "version": "article-first-v1"
-      },
-      "credit": "Photo by Kim Scarborough from Chicago, IL on Wikimedia Commons",
-      "depicted": null,
-      "generated": false,
-      "hotlink": false,
-      "license": "CC BY-SA 2.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-      "local_path": "media/b8adcd0facc5afa71d1c09df4561b349a7d63d9811282a2f73c3a581ec6ad954.jpg",
-      "pixel_review": {
-        "alt_fi": "Laitekaapin metallisten verkkolaitteiden edessä risteilee runsaasti sinisiä, valkoisia ja punaisia kaapeleita.",
-        "approved": true,
-        "article_text_sha256": "ee920ea1ba09d8787be9b732d7109d0b0f7b0f0633c094291b1e720f5537e9f4",
-        "concept_sha256": "d7be9feb1a94d0c927b877ca888f7b092325a06560401b5cf259e895b1025460",
-        "description": "A rack of stacked metal network equipment is largely covered by tangled blue, white and red cables, with cables connected along a row of ports.",
-        "fit_score": 8,
-        "image_sha256": "b8adcd0facc5afa71d1c09df4561b349a7d63d9811282a2f73c3a581ec6ad954",
-        "model": "codex-oauth:gpt-6.1-sol",
-        "must_show_visible": [
-          true,
-          true
-        ],
-        "no_people": true,
-        "reason": "The visible equipment rack and connected network cables match the selected technical environment and illustrate infrastructure relevant to the data breach story. They do not establish any connection to Imatra or Basware or document the reported breach. Dense cabling obscures much of the equipment.",
-        "reviewed_at": "2026-12-25T11:33:35.177193+00:00",
-        "source_context": {
-          "image_sha256": "b8adcd0facc5afa71d1c09df4561b349a7d63d9811282a2f73c3a581ec6ad954",
-          "license": "CC BY-SA 2.0",
-          "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-          "photo_id": "wikimedia-22948476",
-          "photo_url": "https://commons.wikimedia.org/wiki/File:Server%20Rack%20with%20Spaghetti-Like%20Mass%20of%20Network%20Cables.jpg",
-          "photographer": "Kim Scarborough from Chicago, IL",
-          "provider": "wikimedia",
-          "title": "Server Rack with Spaghetti-Like Mass of Network Cables.jpg"
-        },
-        "source_context_sha256": "add035a34280ab506d17e87b91260032e91dd6498eacf23aaf29d504799c305c",
-        "text_audit": {
-          "examples": [],
-          "readable_text_present": false
-        }
-      },
-      "pixels": {
-        "height": 1440,
-        "mode": "RGB",
-        "variance": 5714.2,
-        "width": 1920
-      },
-      "relevance_check": {
-        "accepted": true,
-        "evidence": "A rack of stacked metal network equipment is largely covered by tangled blue, white and red cables, with cables connected along a row of ports.",
-        "matched": [
-          "cables",
-          "metal",
-          "network",
-          "ports",
-          "rack"
-        ],
-        "method": "vision",
-        "reason": "Exact-pixel full-article score meets the 8/10 threshold"
-      },
-      "selection_evidence": {
-        "article_text_sha256": "ee920ea1ba09d8787be9b732d7109d0b0f7b0f0633c094291b1e720f5537e9f4",
-        "decision_sha256": "795f22f05fd2b537dfd952d5888ea3e4de58296210f4f0af18bed1bfd0343828",
-        "minimum_real_fit": 8,
-        "searches": [
-          {
-            "candidates": [],
-            "concept_rank": 1,
-            "outcome": "no_qualifying_candidate",
-            "provider": "pexels",
-            "queries": [
-              "Imatran kaupungintalo",
-              "Imatra city hall",
-              "Imatra town hall building exterior"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 1,
-            "outcome": "no_qualifying_candidate",
-            "provider": "unsplash",
-            "queries": [
-              "Imatran kaupungintalo",
-              "Imatra city hall",
-              "Imatra town hall building exterior"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 1,
-            "outcome": "no_qualifying_candidate",
-            "provider": "wikimedia",
-            "queries": [
-              "Imatran kaupungintalo",
-              "Imatra city hall",
-              "Imatra town hall building exterior"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 1,
-            "outcome": "no_qualifying_candidate",
-            "provider": "google",
-            "queries": [
-              "Imatran kaupungintalo",
-              "Imatra city hall",
-              "Imatra town hall building exterior"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
-            "provider": "pexels",
-            "queries": [
-              "laptop envelopes desk",
-              "window envelopes stack",
-              "invoice envelopes laptop office desk"
-            ]
-          },
-          {
-            "candidates": [
-              {
-                "approved": false,
-                "fit_score": 5,
-                "image_sha256": "655b77a5d12d3cbaec08237921f4705d12efc38bfd7c52805b39c7627a69fdf8",
-                "license": "Unsplash License",
-                "reason": "The laptop provides only a broad office connection to the article about a possible municipal billing data leak. The required stack of white window envelopes is absent, and the scene does not visibly establish billing, Basware or the municipality. Readable planner text and a cup logo also conflict with the selected concept. One or more required conc",
-                "source_url": "https://unsplash.com/photos/gray-and-black-laptop-computer-on-white-table-RaYjMmmaSCA?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 5,
-                "image_sha256": "1663f7b82eeb583960596fcb48ae4790cb594dd18e63bfbca865f52efc465a1d",
-                "license": "Unsplash License",
-                "reason": "The dark-screen laptop matches one required element, but the stack of white window envelopes is absent. The generic desk scene offers only broad computer-related context and does not concretely illustrate the city's billing data, Basware system or reported breach. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/a-laptop-computer-sitting-on-top-of-a-wooden-desk--Px5V6LDxCo?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 4,
-                "image_sha256": "2b437ecafd115e4dc3055e5c6347b635ccaafbccb6f512f4cf7b7adaf87c8e29",
-                "license": "Unsplash License",
-                "reason": "The computer provides only a broad technology connection to the reported billing data breach. Its screen is light and displays code, and the required stack of white window envelopes is absent. Nothing visible establishes a connection to the city's billing system or the breach. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/laptop-notebook-phone-and-mug-on-desk-5qk-I8wqBgs?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 5,
-                "image_sha256": "0a763d936fc5122860dd971fac12d6df6ceba0875a3e08ede4fd3337fb46ffc2",
-                "license": "Unsplash License",
-                "reason": "The laptop provides only a broad office and computing connection to the billing data breach article. The required stack of white window envelopes is absent, and the visible scene does not concretely illustrate the city's billing system or breach. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/macbook-pro-white-ceramic-mugand-black-smartphone-on-table-cckf4TsHAuw?utm_source=uutistenlukija&utm_medium=referral"
-              }
-            ],
-            "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
-            "provider": "unsplash",
-            "queries": [
-              "laptop envelopes desk",
-              "window envelopes stack",
-              "invoice envelopes laptop office desk"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
-            "provider": "wikimedia",
-            "queries": [
-              "laptop envelopes desk",
-              "window envelopes stack",
-              "invoice envelopes laptop office desk"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
-            "provider": "google",
-            "queries": [
-              "laptop envelopes desk",
-              "window envelopes stack",
-              "invoice envelopes laptop office desk"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 3,
-            "outcome": "no_qualifying_candidate",
-            "provider": "pexels",
-            "queries": [
-              "server rack cables",
-              "network cables server",
-              "data center server rack close-up"
-            ]
-          },
-          {
-            "candidates": [
-              {
-                "approved": false,
-                "fit_score": 6,
-                "image_sha256": "b8722217c381fb76049a43cc648077a370cfe43d4ceac6a52315ad49282cd8e0",
-                "license": "Unsplash License",
-                "reason": "The rack and connected cables match the selected technical scene, but provide only contextual relevance to the reported Basware breach and possible disclosure of Imatra billing data. Nothing visible connects this equipment to those systems. Readable labels also conflict with the concept's text restriction.",
-                "source_url": "https://unsplash.com/photos/fiber-optic-cables-in-network-switch-eVWWr6nmDf8?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 5,
-                "image_sha256": "81541c31a5fd76c37fd9dddefc11276bd5b2b736aa3689e8f0cfd4031701b66b",
-                "license": "Unsplash License",
-                "reason": "The image matches the selected server-rack concept, but provides only broad technical context for the article. Nothing visible connects the equipment to the city's billing system, Basware, or the reported breach. Visible labels and logos also conflict with the concept's exclusions.",
-                "source_url": "https://unsplash.com/photos/a-rack-of-servers-in-a-server-room-2JJ3wBHu4_0?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 7,
-                "image_sha256": "0eddce75509e4380f38bda35f2083b6881db52332cda2762720c05fcde483f22",
-                "license": "Unsplash License",
-                "reason": "The image matches the selected technical scene but provides only general infrastructure context for the article. Nothing visible connects the equipment to Imatra, Basware or the affected billing system. Small readable equipment labels also conflict with the concept's text restriction.",
-                "source_url": "https://unsplash.com/photos/a-bunch-of-wires-that-are-connected-to-a-server-T-IN5o3kxyA?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 4,
-                "image_sha256": "0b92895de35992f9e1cc9538de8ce42098d20dc074c9bf1028ec46977488b85a",
-                "license": "Unsplash License",
-                "reason": "The visible structure resembles the rear of a modular display wall rather than a server rack. The cables cannot clearly be identified as network cables plugged into server ports. It provides only a broad technology connection to the article and does not establish the selected server environment. One or more required concept elements are not visible",
-                "source_url": "https://unsplash.com/photos/cables-and-wires-on-display-panels-3Nwt6w-KU3E?utm_source=uutistenlukija&utm_medium=referral"
-              }
-            ],
-            "concept_rank": 3,
-            "outcome": "no_qualifying_candidate",
-            "provider": "unsplash",
-            "queries": [
-              "server rack cables",
-              "network cables server",
-              "data center server rack close-up"
-            ]
-          },
-          {
-            "candidates": [
-              {
-                "approved": true,
-                "fit_score": 8,
-                "image_sha256": "b8adcd0facc5afa71d1c09df4561b349a7d63d9811282a2f73c3a581ec6ad954",
-                "license": "CC BY-SA 2.0",
-                "reason": "The visible equipment rack and connected network cables match the selected technical environment and illustrate infrastructure relevant to the data breach story. They do not establish any connection to Imatra or Basware or document the reported breach. Dense cabling obscures much of the equipment.",
-                "source_url": "https://commons.wikimedia.org/wiki/File:Server%20Rack%20with%20Spaghetti-Like%20Mass%20of%20Network%20Cables.jpg"
-              }
-            ],
-            "concept_rank": 3,
-            "outcome": "accepted",
-            "provider": "wikimedia",
-            "queries": [
-              "server rack cables",
-              "network cables server",
-              "data center server rack close-up"
-            ]
-          }
-        ],
-        "selected": {
-          "concept_rank": 3,
-          "fit_score": 8,
-          "image_sha256": "b8adcd0facc5afa71d1c09df4561b349a7d63d9811282a2f73c3a581ec6ad954",
-          "kind": "real"
-        },
-        "version": "article-first-v1"
-      },
-      "sha256": "b8adcd0facc5afa71d1c09df4561b349a7d63d9811282a2f73c3a581ec6ad954",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Server%20Rack%20with%20Spaghetti-Like%20Mass%20of%20Network%20Cables.jpg",
-      "stock_provenance": {
-        "attribution": {
-          "changes": "Tallennettu JPEG-muodossa; kuvan sisältöä ei muokattu.",
-          "title": "Server Rack with Spaghetti-Like Mass of Network Cables.jpg"
-        },
-        "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Server_Rack_with_Spaghetti-Like_Mass_of_Network_Cables.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "license": "CC BY-SA 2.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-        "photo_id": "wikimedia-22948476",
-        "photo_url": "https://commons.wikimedia.org/wiki/File:Server%20Rack%20with%20Spaghetti-Like%20Mass%20of%20Network%20Cables.jpg",
-        "photographer": "Kim Scarborough from Chicago, IL",
-        "photographer_url": "https://commons.wikimedia.org/wiki/File:Server%20Rack%20with%20Spaghetti-Like%20Mass%20of%20Network%20Cables.jpg",
-        "provider": "wikimedia",
-        "query": "network cables server",
-        "retrieved_at": "2026-12-25T11:33:21Z"
-      },
-      "stock_provenance_sha256": "aa5995949a8fe8077626f3f727eb3c0bf03bde27511b4c8192b61f3cfc56c813",
-      "url": "https://uutistenlukija.fi/media/b8adcd0facc5afa71d1c09df4561b349a7d63d9811282a2f73c3a581ec6ad954.jpg"
-    },
+    "image": null,
     "paragraphs": [
       {
         "source_ids": [
           "A"
         ],
-        "text": "Imatran kaupunki sai tiedon mahdollisesta tietovuodosta torstai-iltana 24.12. Kaupungin mukaan asiasta on tehty ilmoitus tietosuojavaltuutetulle."
+        "text": "Liikennesäävaroitus on voimassa vuorokauden: maanantaista 28.12.2026 klo 16.00 tiistaihin 29.12.2026 klo 16.00 Suomen aikaa."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Basware toimittaa järjestelmän, jota kaupunki käyttää laskutukseen. Arvio tietojen päätymisestä ulkopuolisille perustuu kaupungin tämänhetkisiin tietoihin, eikä sitä ole vahvistettu."
+        "text": "Varoitus koskee neljää maakuntaa: Pohjois-Pohjanmaata, Kainuuta, Pohjois-Karjalaa ja Pohjois-Savoa."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Itse tietomurrosta kaupunki kuuli jo maanantaina 21.12. eli kolme päivää ennen tietoa mahdollisesta vuodosta. Samana maanantaina Basware ilmoitti keskeyttävänsä maksuliikenteen."
+        "text": "Lisäksi varoitusalueeseen kuuluu 12 kuntaa: Kemi, Kemijärvi, Keminmaa, Pello, Posio, Ranua, Rovaniemi, Salla, Simo, Tervola, Tornio ja Ylitornio."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Maksuliikenne saatiin palautettua keskiviikkona 23.12. Murron vaikutusten selvittäminen jatkuu kaupungissa edelleen."
+        "text": "Jos ajokeli huononee, liikenne on tyypillisesti tavallista hitaampaa ja onnettomuusriski kohonnut. Matkaan kannattaa silloin varata lisää aikaa."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Kaupunki kertoo tiedottavansa asiasta jo ennen maanantain määräpäivää, jos se saa varmistettua tietoa. Tiedotetta päivitetään tarvittaessa kaupungin verkkosivuilla, ja lisätietoja antaa kaupungin tietohallintopäällikkö."
+        "text": "Lähde: Ilmatieteen laitos, CC BY 4.0."
       }
     ],
-    "summary": "Imatran kaupungin laskutus- ja toimittajatietoja on voinut päätyä ulkopuolisille kaupungin käyttämään Baswareen kohdistuneessa tietomurrossa. Kaupunki selvittää vaikutuksia ja lupaa lisätietoa viimeistään maanantaina 28.12.",
-    "title": "Imatran laskutustietoja on voinut vuotaa tietomurrossa"
+    "publication_variant": {
+      "mode": "text-only-v1",
+      "packet_sha256": "520b463e5a9a2d0b1b582445e6c8ac875b1371873a164857c3f4f7aee171c0a7"
+    },
+    "summary": "Lumi- tai räntäsade voi heikentää ajokeliä paikoin maan keski- ja pohjoisosassa joulun jälkeisen viikon alussa. Ilmatieteen laitos arvioi huonon ajokelin todennäköisyydeksi 20 prosenttia.",
+    "title": "Huonon ajokelin riski 16 alueella maanantaista tiistaihin"
   },
   "review": {
     "approved": true,
-    "draft_sha256": "bea3977cc643f40db20971f67f2e91a6c77b2d6dc79d2e6736d9a25b91c3ae96",
+    "draft_sha256": "d1a35dfd8c20ab2d36d5dde6676844f856054eb33e2eaeba58eeb83003d8f620",
     "fixable": false,
+    "publication_variant": "text-only-v1",
     "reasons": [
-      "Uutisen ydin on tuettu lähteessä A: kaupungin mukaan laskutus- ja toimittajatietoja on tämän hetken tiedon perusteella voinut päätyä ulkopuolisen haltuun Baswareen kohdistuneen tietomurron yhteydessä. Otsikko, ingressi ja toinen kappale säilyttävät epävarmuuden (\"on voinut\", \"eikä sitä ole vahvistettu\"). Lähde lupaa tiedottaa lisää, kun varmistettua tietoa on saatavilla, joten rajaus on perusteltu.",
-      "Otsikko \"Imatran laskutustietoja on voinut vuotaa tietomurrossa\" on noin 54 merkkiä eli alle 60 merkin tavoitteen. Paikka on heti alussa, eikä otsikossa ole varoitusväriä tai järjestelmäjargonia. Toimittajatiedot mainitaan ingressissä, joten otsikon tiivistys ei johda harhaan.",
-      "Päivämäärät vastaavat lähdettä A: tieto murrosta ja Baswaren ilmoitus maksuliikenteen keskeyttämisestä maanantaina 21.12., maksuliikenteen palautuminen keskiviikkona 23.12., tieto mahdollisesta vuodosta torstai-iltana 24.12. ja lisätiedot viimeistään maanantaina 28.12. Viikonpäivät täsmäävät vuoden 2026 kalenteriin.",
-      "Uusi vaikutus on 24.12. saatu tieto mahdollisesta tietovuodosta ja siitä tehty ilmoitus tietosuojavaltuutetulle. Kyse ei ole pelkästä päättyneestä häiriöstä: maksuliikenne on palautunut, mutta murron vaikutusten selvittäminen jatkuu lähteen A mukaan.",
-      "Jutun oma vertailu on kolmen päivän ero murrosta saadun tiedon (21.12.) ja mahdollista vuotoa koskevan tiedon (24.12.) välillä. Laskelma on oikein, eikä siitä päätellä syytä tai viivyttelyä.",
-      "Käytännön apuna kerrotaan, että tiedotetta päivitetään tarvittaessa kaupungin verkkosivuilla ja että lisätietoja antaa tietohallintopäällikkö. Molemmat ovat lähteessä A. Lähteen ilmoittama seuraava tarkistuspäivä on viimeistään maanantai 28.12.",
-      "Juttu ei lisää lähteestä puuttuvia tietoja, kuten vuodon laajuutta, tekijää, henkilötietojen vuotamista tai neuvoja asiakkaille. Yksityishenkilöiden tietoja ei ole, eikä tietohallintopäällikön nimeä tai yhteystietoja toisteta. Tapausta ei yleistetä muihin kuntiin.",
-      "Lähteitä on yksi, kaupungin oma ePressi-tiedote. Se riittää kaupungin omaa tilannetta koskevaan rajattuun uutiseen. Keskeiset tiedot esitetään kaupungin tietoina, riippumatonta vahvistusta ei väitetä, ja jokaisen kappaleen viite A on oikea. Related-lähteitä ei ole.",
-      "Tiedote on julkaistu 25.12.2026 klo 12.22 Suomen aikaa, joten aihe on ajankohtainen. Kategoria Kotimaa sopii aiheeseen. Tekstin käyttöperuste on kirjattu pakettiin, ja sitä käytetään vain lupaperusteena, ei uutisväitteiden tukena.",
-      "Teksti on omin sanoin jäsennelty, neutraali ja tiivis. Neljännen kappaleen maininta selvittämisen jatkumisesta sivuaa ingressiä, mutta kappaleen uusi tieto on maksuliikenteen palautuminen. Viides kappale täydentää määräpäivää ehdolla aiemmasta tiedottamisesta. Kyse ei ole hylkäykseen riittävästä toistosta.",
-      "Kuva on todellinen valokuva verkkolaitteista ja kaapeleista. Se kuvaa tietomurtoon liittyvää teknistä ympäristöä kolmanneksi sijoitetun konseptin mukaisesti. Pikselitarkastuksen sopivuusarvo on 8/10, vaaditut kohteet näkyvät, eikä kuvassa ole tarkastuksen mukaan ihmisiä tai luettavaa tekstiä. Haut on kirjattu kaikille kolmelle konseptille.",
-      "Kuvan käyttöoikeus perustuu yksilöityyn Wikimedia Commons -lähteeseen: tekijä Kim Scarborough, lisenssi CC BY-SA 2.0, lisenssilinkki ja muutosmerkintä ovat mukana. Kuvateksti kertoo, ettei kuva esitä uutisen tapahtumaa. Luonnoksen ja lähdepaketin kuvatiedot ja kuvan tiivisteet vastaavat toisiaan. Tiivisteitä ei ole laskettu tässä arviossa uudelleen."
+      "Otsikko: 'Huonon ajokelin riski 16 alueella maanantaista tiistaihin' on noin 57 merkkiä eli alle 60 merkin tavoitteen. Se alkaa lukijavaikutuksella eikä sisällä varoitusväriä tai järjestelmäjargonia. Lähde A luettelee täsmälleen 16 aluetta, ja ajankohta vastaa voimassaoloa.",
+      "Ingressi: lumi- tai räntäsade syynä, rajaus 'paikoin maan keski- ja pohjoisosassa' ja huonon ajokelin 20 prosentin todennäköisyys ovat lähteessä A. Epävarmuus on säilytetty ('voi heikentää'), ja arvio on attribuoitu Ilmatieteen laitokselle.",
+      "Voimassaolo: maanantai 28.12.2026 klo 16.00 – tiistai 29.12.2026 klo 16.00 Suomen aikaa vastaa lähdettä A. Viikonpäivät ovat oikein, ja väli on tasan vuorokausi.",
+      "Alueet: neljä maakuntaa (Pohjois-Pohjanmaa, Kainuu, Pohjois-Karjala, Pohjois-Savo) ja 12 kuntaa (Kemi, Kemijärvi, Keminmaa, Pello, Posio, Ranua, Rovaniemi, Salla, Simo, Tervola, Tornio, Ylitornio) vastaavat lähteen A luetteloa. Yhtään aluetta ei puutu eikä ole lisätty, eikä varoitusta ole laajennettu koko maahan tai koko Lappiin.",
+      "Vaikutukset: hitaampi liikenne ja kohonnut onnettomuusriski perustuvat lähteen A ilmoittamaan tyypilliseen vaikutukseen, ja ne on esitetty ehdollisina ('Jos ajokeli huononee', 'tyypillisesti'). Vakavuutta, vahinkoja tai muita vaikutuksia ei ole keksitty.",
+      "Uusi vaikutus ja käytännön apu: juttu kertoo tulevasta, vielä alkamattomasta ajokeliriskistä ja ryhmittelee lähteen sekalaisen alueluettelon maakuntiin ja kuntiin. Kehotus varata lisää matka-aikaa ei ole lähteessä sanatarkasti, mutta se on maltillinen johtopäätös keskinopeuden laskusta eikä uusi tosiasiaväite.",
+      "Seuraava tarkistuspäivä: lähde A ei ilmoita seuraavaa päivitysaikaa. Tiedossa on vain varoituksen päättyminen 29.12.2026 klo 16.00, eikä juttu arvaa muuta päivää.",
+      "Ajankohtaisuus ja lähteen riittävyys: varoitus on julkaistu 25.12.2026 ja alkaa 28.12.2026. Ilmatieteen laitos on varoituksen antaja, joten yksi virallinen lähde riittää. Kyse on laitoksen omasta ennusteesta, ei riippumattomasti vahvistetusta tapahtumasta. Kaikki source_ids-viitteet osoittavat oikein lähteeseen A.",
+      "Kieli ja muotoilu: teksti on tiivistä, neutraalia ja omin sanoin kirjoitettua. Ingressiä ei toisteta kappaleissa, eikä CAP-metadataa, väriä tai vakavuus- ja varmuusluokkia selosteta. Paikannimien taivutus on oikein.",
+      "Oikeudet ja attribuutio: vaadittu merkintä 'Lähde: Ilmatieteen laitos, CC BY 4.0' on mukana, ja RIGHTS-asiakirja tukee avoimen datan uudelleenkäyttöä. Sitä ei ole käytetty uutisväitteen näyttönä.",
+      "Tekstiversio: publication_variant.mode on text-only-v1, packet_sha256 ja tekstin publication_basis ovat mukana, ja kuva on null sekä lähdepaketissa että luonnoksessa. Teksti ei viittaa puuttuvaan kuvaan eikä nojaa siihen."
     ]
   },
   "hosting": {
@@ -7272,12 +6196,12 @@
       "usage": {
         "redirects": 1461,
         "dynamic_redirects": 0,
-        "files": 6066,
+        "files": 6067,
         "largest_file": 6430914,
         "header_rules": 4,
         "redirect_line_chars": 170,
         "header_line_chars": 52,
-        "total_size": 971223465
+        "total_size": 971244897
       },
       "limits": {
         "redirects": 2000,
