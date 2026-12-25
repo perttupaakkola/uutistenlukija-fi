@@ -69,6 +69,39 @@ class PhoneReading(unittest.TestCase):
                 reader.navigate(cdp, base+'/', 1280, 'light')
                 self.assertEqual(cdp.evaluate("getComputedStyle(document.querySelector('tbody tr')).display"), 'table-row')
 
+    def test_guide_tables_of_dates_and_figures_fit_a_phone(self):
+        # 25 Dec: the winter holiday dates of every town stood off the right edge of the screen.
+        import datetime
+        import re
+        from news_mvp import site
+        names = ('koulujen-loma-ajat-2026-2027', 'elakkeet-2027', 'valityspalkkiot-2026', 'kunnallisvero-2027')
+        now = datetime.datetime(2026, 12, 26, tzinfo=datetime.timezone.utc)
+        found = {guide['path'].strip('/').split('/')[-1]: guide for guide in utility_guides.guides(now)}
+        with tempfile.TemporaryDirectory() as temporary:
+            folder = Path(temporary)
+            (folder/'style.css').write_bytes(styles.build(ROOT/'static'))
+            for name in names:
+                body = re.search('<main.*</main>', utility_guides.render_guide(found[name], site.page, True), re.S)[0]
+                (folder/name).mkdir()
+                (folder/name/'index.html').write_text('<!doctype html><html lang="fi"><meta charset="utf-8">'
+                                                      '<link rel="stylesheet" href="/style.css">' + body + '</html>')
+            with reader.serve(folder) as base, reader.browser_slot(), browser() as cdp:
+                guard_requests(cdp, base)
+                for name in names:
+                    for width in (390, 360):
+                        with self.subTest(name=name, width=width):
+                            reader.navigate(cdp, f'{base}/{name}/', width, 'light')
+                            wide = cdp.evaluate("[...document.querySelectorAll('main table')].map(t=>t.closest('.guide-summary-table'))"
+                                                ".filter(w=>w.scrollWidth-w.clientWidth>1&&!(innerWidth<390&&w.querySelector('td:nth-child(5)')))"
+                                                ".map(w=>w.innerText.slice(0,60)).join('|')")
+                            self.assertEqual(wide, '')
+                            # 26 Dec: hiding a heading row and repeating it as ::before text is refused by the release's reader check.
+                            hidden = cdp.evaluate("[...document.querySelectorAll('main table tr, main table th, main table td')]"
+                                                  ".filter(e=>e.textContent.trim()&&!e.closest('details:not([open])')&&!e.checkVisibility())"
+                                                  ".map(e=>e.textContent.trim().slice(0,60)).join('|')")
+                            self.assertEqual(hidden, '')
+                            self.assertGreater(cdp.evaluate("document.querySelectorAll('main table').length"), 0)
+
 
 if __name__ == '__main__':
     unittest.main()

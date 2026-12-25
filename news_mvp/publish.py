@@ -763,6 +763,18 @@ def _sitemap_url_entry(url,lastmod=None,news=None):
     return '<url>'+body+'</url>'
 
 
+_GUIDE_UPDATED = re.compile(r'<div class="guide-updated">Päivitetty <time datetime="(\d{4}-\d{2}-\d{2})">')
+
+
+def _guide_lastmod(site, path):
+    """The date the guide itself shows readers as "Päivitetty"; None on every other page.
+
+    Read from the finished page, so the sitemap can never claim a newer date than the page does.
+    """
+    shown = _GUIDE_UPDATED.search(bundle_io.read_text(site/path/'index.html', encoding='utf-8'))
+    return shown[1] if shown else None
+
+
 def _article_sitemap_entries(identifiers,title_by_id,article_mod,news_by_id,*,paths=None):
     """All ordinary article URLs, with news metadata on only the selected subset."""
     entries=[]
@@ -1032,7 +1044,9 @@ def public_bundle(store,job,state,*,site_refresh=False,correction_version=None,p
                 continue
             children.append(int(child.name))
         listing_paths += [root+'sivu/'+str(number)+'/' for number in sorted(children)]
-    entries += [_sitemap_url_entry('https://uutistenlukija.fi/'+path)
+    guide_paths = {path.lstrip('/') for path in GUIDE_PATHS}
+    entries += [_sitemap_url_entry('https://uutistenlukija.fi/'+path,
+                                   _guide_lastmod(site, path) if path in guide_paths else None)
                 for path in listing_paths if _published_page(site, path)]
     atomic_write(site/'sitemap.xml','<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="'+NEWS_SITEMAP_NS+'">'+''.join(entries)+'</urlset>')
     privacy='''<article class="story"><h1>Tietosuoja ja evästeet</h1><p>Voit käyttää uutispalvelua sallimatta analytiikkaa. Luvallasi käytämme Google Analyticsia sivuston käytön mittaamiseen. Emme käytä mainonnan evästeitä.</p><p>Suostumus tallennetaan selaimeesi. Voit muuttaa valintaasi sivun Evästeasetukset-painikkeella. Analytiikan poistaminen käytöstä poistaa tämän sivuston Google Analytics -evästeet selaimesta.</p><p>Palvelun tuotantotapa kuvataan <a href="/tietoja/">Tietoa Uutistenlukijasta</a> -sivulla ja korjauskäytäntö <a href="/korjaukset/">Korjausperiaatteissa</a>.</p></article>'''

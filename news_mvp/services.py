@@ -3,7 +3,7 @@ from dataclasses import dataclass
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
-from . import continuations, hiihtoloma, holiday_reference, junavahti, kunnallisvero, utility_guides
+from . import continuations, hiihtoloma, holiday_reference, junavahti, kunnallisvero, new_year_hours, utility_guides
 
 HELSINKI = ZoneInfo("Europe/Helsinki")
 
@@ -98,6 +98,19 @@ WINDOWS = {
 }
 
 
+# From 27 December the same guide opens with the New Year hours, so its entrances say so.
+NEW_YEAR_SHOPS = Window(
+    "hours", "Kauppojen aukioloajat uutenavuotena",
+    "Ruokakaupat ja kauppakeskukset 31.12.2026 ja 1.1.2027 paikkakunnittain.",
+    "2026-12-27", new_year_hours.SHOWN_UNTIL[:19], 5, places=tuple(new_year_hours.shop_towns()))
+
+
+def _window(path, local):
+    if path == "/oppaat/joulu-2026/" and NEW_YEAR_SHOPS.includes(local):
+        return NEW_YEAR_SHOPS
+    return WINDOWS.get(path)
+
+
 @dataclass(frozen=True)
 class Service:
     path: str
@@ -122,7 +135,7 @@ class Service:
 def _guide_entry(guide, local, events):
     path = guide["path"]
     window = (Window("new-year", priority=40, **guide["service"])
-              if path == utility_guides.GUIDE_PATHS[31] else WINDOWS.get(path))
+              if path == utility_guides.GUIDE_PATHS[31] else _window(path, local))
     current = bool(window and window.includes(local))
     places = {row["town"] for row in events}
     # A town with no dates left must not trigger a current local recommendation.

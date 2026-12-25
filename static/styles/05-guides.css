@@ -548,6 +548,146 @@
   font-size: .8125rem;
 }
 }
+/* Six columns: the source links used to run out of the right edge on a computer. */
+@media screen and (min-width:521px) {
+.single-article.guide-page .content .holiday-table :is(th,td) {
+  min-width: 0;
+  padding-inline: .4rem;
+  font-size: .875rem;
+}
+.single-article.guide-page .content .holiday-table td:last-child a {
+  overflow-wrap: normal;
+}
+}
+/* Phones, 25 Dec: the winter holiday weeks, tax, pension and fee tables fit the screen.
+   value-table: short figures side by side. holiday-table, pair-table: town, week and dates first, the rest under them. */
+@media screen and (max-width:520px) {
+.single-article.guide-page .content :is(.value-table,.holiday-table,.pair-table)::before {
+  display: none;
+}
+.single-article.guide-page .content :is(.value-table,.holiday-table,.pair-table) table {
+  min-width: 0;
+}
+.single-article.guide-page .content .municipal-tax table {
+  min-width: 0;
+  width: 100%;
+}
+.single-article.guide-page .content :is(.value-table,.holiday-table,.pair-table) :is(th,td) {
+  box-sizing: border-box;
+  min-width: 0;
+  width: auto;
+  padding: .5rem .3rem;
+  text-align: left;
+  font-size: .8125rem;
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
+.single-article.guide-page .content .value-table table {
+  table-layout: fixed;
+}
+.single-article.guide-page .content .value-table thead th {
+  font-size: .75rem;
+}
+.single-article.guide-page .content .value-table tr>:first-child {
+  width: 27%;
+}
+.single-article.guide-page .content :is(.holiday-table,.pair-table) :is(table,thead,tbody) {
+  display: block;
+}
+.single-article.guide-page .content .holiday-table tr {
+  display: grid;
+  grid-template-columns: 8.4rem 3.6rem minmax(0,1fr);
+  border-bottom: 1px solid var(--portal-line,var(--line-light));
+}
+.single-article.guide-page .content :is(.holiday-table,.pair-table) :is(th,td) {
+  border-bottom: 0;
+}
+.single-article.guide-page .content .pair-table tr {
+  display: grid;
+  grid-template-columns: 8.4rem minmax(0,1fr);
+  border-bottom: 1px solid var(--portal-line,var(--line-light));
+}
+.single-article.guide-page .content .pair-table tr>:nth-child(2) {
+  grid-column: 1;
+  grid-row: 2;
+  padding-top: 0;
+}
+.single-article.guide-page .content .pair-table tr>:nth-child(3) {
+  grid-column: 2;
+  grid-row: 1;
+}
+.single-article.guide-page .content .pair-table tr>:nth-child(4) {
+  grid-column: 2;
+  grid-row: 2;
+  padding-top: 0;
+}
+.single-article.guide-page .content .holiday-table tr>:first-child {
+  grid-column: 1;
+  grid-row: 1;
+}
+.single-article.guide-page .content .holiday-table tr>:nth-child(2) {
+  grid-column: 1;
+  grid-row: 2;
+  padding-top: 0;
+}
+.single-article.guide-page .content .holiday-table tr>:nth-child(3) {
+  grid-column: 2;
+  grid-row: 1;
+}
+.single-article.guide-page .content .holiday-table tr>:nth-child(4) {
+  grid-column: 3;
+  grid-row: 1;
+  font-weight: 600;
+}
+.single-article.guide-page .content .holiday-table tr>:nth-child(5) {
+  grid-column: 2 / span 2;
+  grid-row: 2;
+  padding-top: 0;
+}
+.single-article.guide-page .content .holiday-table td:nth-child(5)::before {
+  content: "Kevätlukukausi ";
+}
+.single-article.guide-page .content .holiday-table tr>:nth-child(6) {
+  grid-column: 1 / -1;
+  grid-row: 3;
+  padding-top: 0;
+}
+.single-article.guide-page .content .holiday-table td:nth-child(6)::before {
+  content: "Lähde: ";
+}
+.single-article.guide-page .content .municipal-tax :is(th,td) {
+  width: 3rem;
+  padding-inline: .2rem;
+  font-size: .8125rem;
+}
+.single-article.guide-page .content .municipal-tax thead th {
+  font-size: .6875rem;
+}
+.single-article.guide-page .content .municipal-tax tr>:first-child {
+  width: 6.7rem;
+}
+.single-article.guide-page .content .municipal-tax tr>:nth-child(5) {
+  width: 4.7rem;
+}
+}
+@media screen and (max-width:350px) {
+.single-article.guide-page .content .value-table :is(th,td) {
+  padding-inline: .15rem;
+  font-size: .75rem;
+}
+.single-article.guide-page .content .value-table thead th {
+  font-size: .6875rem;
+}
+.single-article.guide-page .content .value-table tr>:first-child {
+  width: 29%;
+}
+.single-article.guide-page .content .holiday-table thead th {
+  font-size: .75rem;
+}
+.single-article.guide-page .content .holiday-table tr {
+  grid-template-columns: 7rem 3.3rem minmax(0,1fr);
+}
+}
 .single-article .content .guide-summary-table caption {
   position: sticky;
   left: 0;

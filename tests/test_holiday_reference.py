@@ -55,7 +55,7 @@ class HolidayReference(unittest.TestCase):
             sitemap = (output/'sitemap.xml').read_text()
             self.assertIn('<loc>https://uutistenlukija.fi/syysloma-2026/</loc>',sitemap)
             self.assertNotIn('<news:news>',sitemap)
-            self.assertNotIn('<lastmod>',sitemap)
+            self.assertNotIn('/syysloma-2026/</loc><lastmod>',sitemap)
             (output/'syysloma-2026/index.html').write_text('<link rel="canonical" href="https://wrong.invalid/">')
             scope['entries'] = []
             exec(code,scope)

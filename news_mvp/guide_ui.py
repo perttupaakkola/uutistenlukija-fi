@@ -1,6 +1,7 @@
 """Shared, progressively usable table markup for guides only."""
 from html.parser import HTMLParser
 from functools import lru_cache
+import re
 
 
 class _Tables(HTMLParser):
@@ -66,3 +67,11 @@ def _readable_tables(body, headline):
     parser = _Tables(headline)
     parser.feed(body)
     return ''.join(parser.parts)
+
+
+def table_roles(table):
+    """Explicit roles for a table whose rows become grids on a phone; the browser drops them otherwise."""
+    for tag, role in (('table', 'table'), ('thead', 'rowgroup'), ('tbody', 'rowgroup'), ('tr', 'row'), ('td', 'cell')):
+        table = re.sub(f'<{tag}(?=[ >])', f'<{tag} role="{role}"', table)
+    return table.replace('<th scope="col"', '<th role="columnheader" scope="col"').replace(
+        '<th scope="row"', '<th role="rowheader" scope="row"')

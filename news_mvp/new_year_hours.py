@@ -17,6 +17,8 @@ ANCHOR = 'uudenvuoden-aukiolo'
 SHOWN_FROM = '2026-12-25T00:00:00+02:00'
 # From here the 24.-26.12. tables have expired, and the New Year tables by town take their place.
 FULL_FROM = '2026-12-26T23:00:00+02:00'
+# New Year's Day is over: the tables are history and leave the guide.
+SHOWN_UNTIL = '2027-01-01T23:00:00+02:00'
 HOK = 'https://hok-elanto.fi/artikkeli/joulun-ja-uuden-vuoden-aukioloajat-2026'
 ALKO = 'https://www.alko.fi/fi/palvelut/asiointi-myymalassa/aukioloajat'
 DAY = '24 h'
@@ -29,6 +31,25 @@ def data():
 
 def towns():
     return sorted({row[0] for row in data()['shops'] + data()['centres']})
+
+
+def shop_towns():
+    """Towns with their own table, and so with an anchor of their own on the page."""
+    return sorted({row[0] for row in data()['shops']})
+
+
+def answer(eve_over):
+    eve = ('' if eve_over else
+           'Uudenvuodenaattona torstaina 31.12.2026 ruokakaupat ovat auki, mutta moni kauppa ja kauppakeskus sulkee tavallista '
+           'aiemmin, usein klo 18–21. ')
+    return (eve + 'Uudenvuodenpäivänä perjantaina 1.1.2027 useimmat ruokakaupat ovat auki ja moni '
+            'kauppakeskus on kiinni. Alkoista palvelevat 1.1. vain ne, jotka ovat auki myös sunnuntaisin. Etsi oman kauppasi '
+            'aika paikkakunnan kohdalta.')
+
+
+def description():
+    return (f'Kauppojen aukioloajat uudenvuodenaattona 31.12.2026 ja uudenvuodenpäivänä 1.1.2027: {len(data()["shops"])} ruokakauppaa '
+            f'{len(shop_towns())} paikkakunnalla, kauppakeskukset ja Alko. Lisäksi välipäivien ja loppiaisen 6.1. päivät.')
 
 
 def _link(url, name):

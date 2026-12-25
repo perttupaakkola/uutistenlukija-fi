@@ -175,7 +175,7 @@ class HiihtolomaAndPensionsTests(unittest.TestCase):
         ids = re.findall(r' id="([^"]+)"', body)
         self.assertEqual(len(ids), len(set(ids)))
         for anchor in options:
-            self.assertIn(f'<tr id="{anchor}">', body)
+            self.assertIn(f'<tr role="row" id="{anchor}">', body)
 
         # All 70 municipal sources linked directly in rendered HTML
         for row in self.hiihto_rows:

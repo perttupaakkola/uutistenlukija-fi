@@ -176,12 +176,13 @@ class HolidayWeekGuides(unittest.TestCase):
                 ['24.12.', '25.12.', '26.12.'],
             )
 
-        # Service window end date remains 2026-12-27 (not current on 2026-12-31).
+        # The Christmas window ends 2026-12-27; from then the same guide is offered for its New Year hours only.
         self.assertEqual(services.WINDOWS[JOULU_PATH].end, '2026-12-27')
         cat_nye = services.catalogue(
             datetime.fromisoformat('2026-12-31T12:00:00+02:00'), self.guide_list, self.events
         )
-        self.assertFalse(cat_nye[JOULU_PATH].current)
+        self.assertEqual(cat_nye[JOULU_PATH].name, 'Kauppojen aukioloajat uutenavuotena')
+        self.assertNotIn('24.–26.12.', cat_nye[JOULU_PATH].summary)
 
     def test_ski_guide_winter_upgrade_and_service_window(self):
         guide = self.guides[SKI_PATH]

@@ -161,10 +161,11 @@ class ServiceDiscovery(unittest.TestCase):
     def test_helsinki_dates_late_sessions_and_expiry(self):
         cases = [
             ("2026-12-24T12:00+02:00", {HOURS, MARKETS, NEW_YEAR, TAX}, {LUCIA}),
-            ("2026-12-31T12:00+02:00", {MARKETS, NEW_YEAR, TAX}, {LUCIA, HOURS}),
-            ("2026-12-31T22:30+00:00", {NEW_YEAR, TAX}, {LUCIA, HOURS}),
-            ("2026-12-31T23:00+00:00", {MARKETS, TAX}, {LUCIA, HOURS, NEW_YEAR}),
-            ("2027-01-01T12:00+02:00", {MARKETS, TAX}, {LUCIA, HOURS, NEW_YEAR}),
+            ("2026-12-31T12:00+02:00", {MARKETS, NEW_YEAR, TAX, HOURS}, {LUCIA}),
+            ("2026-12-31T22:30+00:00", {NEW_YEAR, TAX, HOURS}, {LUCIA}),
+            ("2026-12-31T23:00+00:00", {MARKETS, TAX, HOURS}, {LUCIA, NEW_YEAR}),
+            ("2027-01-01T12:00+02:00", {MARKETS, TAX, HOURS}, {LUCIA, NEW_YEAR}),
+            ("2027-01-01T23:30+02:00", {MARKETS, TAX}, {LUCIA, HOURS, NEW_YEAR}),
             ("2027-01-11T00:00+02:00", {TAX}, {MARKETS, NEW_YEAR, HOURS, LUCIA}),
         ]
         for when, includes, excludes in cases:
@@ -174,10 +175,10 @@ class ServiceDiscovery(unittest.TestCase):
                 paths = rail_paths(root)
                 self.assertTrue(includes.issubset(paths), paths)
                 self.assertTrue(excludes.isdisjoint(paths), paths)
-                if HOURS in includes:
-                    self.assertEqual(paths[0], HOURS)
-                elif NEW_YEAR in includes:
-                    self.assertEqual(paths[0], NEW_YEAR)
+                # Shop hours lead before Christmas; from 27.12. the fireworks list does, then the New Year hours.
+                leader = HOURS if when < "2026-12-27" or NEW_YEAR not in includes else NEW_YEAR
+                if leader in includes:
+                    self.assertEqual(paths[0], leader)
                 rows = json.loads((root / "assets/search-index.json").read_text())
                 self.assertEqual([r["path"] for r in rows if r["path"] in ALL_GUIDES and r["current"]][:8], paths)
                 self.assertCountEqual([row["path"] for row in rows if row["path"] in ALL_GUIDES], ALL_GUIDES)

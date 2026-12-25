@@ -36,7 +36,7 @@ Prosenttipalkkio lasketaan asunnon kauppahinnasta. Alla oleva taulukko näyttä�
 
 Taulukossa ovat kaikki kunnat, joissa vähintään viidessä hinnastossa on vertailukelpoinen prosenttipalkkio osakehuoneistolle, järjestettynä mediaanin mukaan edullisimmasta alkaen. Viimeinen sarake on oma laskelmamme: mediaani 200 000 euron kauppahinnasta.
 
-| Kunta | Hinnastojen mediaani | Vaihteluväli | Hinnastoja (n) | Mediaani 200 000 €:n asunnosta |
+| Kunta | Hinnas­tojen medi­aani | Vaih­telu­väli | Hinnas­toja (n) | Medi­aani 200 000 €:n asun­nosta |
 | --- | --- | --- | --- | --- |
 | Helsinki | 3,85 % | 1,49–5,02 % | 98 | 7 700 € |
 | Savonlinna | 3,85 % | 3,7–5 % | 6 | 7 700 € |
@@ -80,7 +80,7 @@ Muissa kunnissa vertailukelpoisia hinnastoja on alle viisi, joten mediaania ei n
 
 Maakunnista edullisimmat julkaistut hinnastot ovat Pohjois-Pohjanmaalla (mediaani 3,97 %), Uudellamaalla ja Pirkanmaalla (molemmissa 4 %). Kalleimmat ovat Päijät-Hämeessä, jossa mediaani on 4,98 %. Etelä-Pohjanmaalla, Etelä-Savossa, Kainuussa, Keski-Pohjanmaalla ja [Keski-Suomessa](https://valittajatutka.fi/valityspalkkiot/#maakunta-keski-suomi) mediaani on 4,96 %.
 
-| Maakunta | Hinnastojen mediaani | Vaihteluväli | Hinnastoja (n) | Mediaani 200 000 €:n asunnosta |
+| Maakunta | Hinnas­tojen medi­aani | Vaih­telu­väli | Hinnas­toja (n) | Medi­aani 200 000 €:n asun­nosta |
 | --- | --- | --- | --- | --- |
 | Pohjois-Pohjanmaa | 3,97 % | 2,5–5,02 % | 49 | 7 940 € |
 | Uusimaa | 4 % | 1,49–5,02 % | 251 | 8 000 € |

@@ -2,7 +2,7 @@
 from datetime import datetime
 import re
 import unittest
-from news_mvp import christmas_english, new_year_hours as hours, utility_guides
+from news_mvp import christmas_english, new_year_hours as hours, services, utility_guides
 
 
 class NewYearHours(unittest.TestCase):
@@ -41,6 +41,24 @@ class NewYearHours(unittest.TestCase):
                 self.assertIn(target, ids)
         self.assertEqual(after.count('<section id="rovaniemi">'), 1)
         self.assertIn('>Prisma Rovaniemi</a></th><td>8–21</td><td>10–21</td>', after)
+
+    def test_guide_and_its_entrances_speak_of_new_year_from_27_to_1(self):
+        entry = lambda value: services.catalogue(datetime.fromisoformat(value), [self.guide(value)], {})['/oppaat/joulu-2026/']
+        self.assertIn('24.–26.12.', entry('2026-12-26T12:00:00+02:00').summary)
+        self.assertNotIn('Uudenvuodenaattona', self.guide('2026-12-26T12:00:00+02:00')['answer'])
+        for value in ('2026-12-27T00:05:00+02:00', '2027-01-01T22:00:00+02:00'):
+            self.assertTrue(entry(value).current)
+            self.assertIn('1.1.2027', entry(value).summary)
+            self.assertIn('Uudenvuodenpäivänä perjantaina 1.1.2027', self.guide(value)['answer'])
+            page = self.rendered(value)
+            for town in entry(value).places:
+                self.assertIn(f'id="{utility_guides._anchor(town)}"', page)
+        self.assertNotIn('31.12.', self.guide('2027-01-01T09:00:00+02:00')['answer'])
+        after = '2027-01-01T23:05:00+02:00'
+        self.assertFalse(entry(after).current)
+        self.assertNotIn(hours.TITLE, dict(self.guide(after)['sections']))
+        self.assertNotIn(utility_guides.STORE_HOURS_TITLE, dict(self.guide(after)['sections']))
+        self.assertNotIn('Uudenvuodenaattona torstaina', self.guide(after)['answer'])
 
     def test_english_hours_agree(self):
         listed = {row[2]: row[3:] for row in hours.data()['shops']}

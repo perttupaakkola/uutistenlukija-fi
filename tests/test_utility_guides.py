@@ -78,7 +78,14 @@ class UtilityGuides(unittest.TestCase):
             for path in guides.GUIDE_PATHS:
                 self.assertIn('<loc>' + guides.ORIGIN + path + '</loc>', sitemap)
             self.assertNotIn('<news:news>', sitemap)
-            self.assertNotIn('<lastmod>', sitemap)
+            # Each guide carries exactly the date its own page shows; no other listing page has one.
+            shown = {}
+            for path in guides.GUIDE_PATHS:
+                text = (output / path.strip('/') / 'index.html').read_text()
+                shown[guides.ORIGIN + path] = re.search('Päivitetty <time datetime="([^"]+)"', text)[1]
+            listed = dict(re.findall('<loc>([^<]+)</loc><lastmod>([^<]+)</lastmod>', sitemap))
+            self.assertEqual(listed, shown)
+            self.assertEqual(sitemap.count('<lastmod>'), len(guides.GUIDE_PATHS))
             (output / guides.GUIDE_PATHS[0].strip('/') / 'index.html').write_text('<link rel="canonical" href="https://wrong.invalid/">')
             scope['entries'] = []
             exec(code, scope)

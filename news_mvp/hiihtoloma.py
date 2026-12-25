@@ -9,6 +9,7 @@ from decimal import Decimal, ROUND_HALF_UP
 from pathlib import Path
 
 from . import kunnallisvero
+from .guide_ui import table_roles
 
 DATA_PATH = Path(__file__).resolve().parents[1] / 'data/hiihtoloma_2027.json'
 UPDATED = '2026-12-18'
@@ -121,7 +122,7 @@ def _summary_table(total_count, covered_pop, weeks):
         f'<td>{_integer(covered_pop)} (100,0 %)</td></tr>'
     )
     return (
-        '<div class="guide-summary-table guide-lookup" tabindex="0" role="region" '
+        '<div class="guide-summary-table guide-lookup value-table" tabindex="0" role="region" '
         'aria-label="Hiihtolomaviikkojen väestöjakauma 2027">'
         '<table><caption>Tarkistettujen kuntien väestöjakauma hiihtolomaviikoittain 2027</caption>'
         '<thead><tr>' + ''.join(f'<th scope="col">{h}</th>' for h in headers) +
@@ -142,11 +143,11 @@ def _week_table(week, rows):
         )
     caption = f'Viikon {week} ({WEEK_DATES[week]}) talvilomakunnat ({len(rows)} kuntaa)'
     return (
-        '<div class="guide-summary-table" tabindex="0" role="region" '
+        '<div class="guide-summary-table pair-table" tabindex="0" role="region" '
         f'aria-label="{html.escape(caption)}">'
-        f'<table><caption>{html.escape(caption)}</caption>'
-        '<thead><tr>' + ''.join(f'<th scope="col">{h}</th>' for h in headers) +
-        '</tr></thead><tbody>' + ''.join(body) + '</tbody></table></div>'
+        + table_roles(f'<table><caption>{html.escape(caption)}</caption>'
+                      '<thead><tr>' + ''.join(f'<th scope="col">{h}</th>' for h in headers) +
+                      '</tr></thead><tbody>' + ''.join(body) + '</tbody></table>') + '</div>'
     )
 
 
@@ -166,11 +167,11 @@ def _full_table(rows):
         )
     caption = f'Kaikkien {len(rows)} tarkistetun kunnan talvilomat ja kevätlukukauden alku 2027'
     return (
-        '<div id="kaikki-kunnat" class="guide-summary-table" tabindex="0" role="region" '
+        '<div id="kaikki-kunnat" class="guide-summary-table holiday-table" tabindex="0" role="region" '
         f'aria-label="{html.escape(caption)}">'
-        f'<table><caption>{html.escape(caption)}</caption>'
-        '<thead><tr>' + ''.join(f'<th scope="col">{h}</th>' for h in headers) +
-        '</tr></thead><tbody>' + ''.join(body) + '</tbody></table></div>'
+        + table_roles(f'<table><caption>{html.escape(caption)}</caption>'
+                      '<thead><tr>' + ''.join(f'<th scope="col">{h}</th>' for h in headers) +
+                      '</tr></thead><tbody>' + ''.join(body) + '</tbody></table>') + '</div>'
     )
 
 
