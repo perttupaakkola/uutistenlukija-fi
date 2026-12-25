@@ -152,6 +152,48 @@ def state_incident(title, body):
                 and not _STATE_BACKGROUND.search(title))
 
 
+# A police force's own report of a serious local event. From 14 to 25 December 2026 every police
+# release was held, because the words of any crime report ("epäilee", "henkirikos") also mark
+# allegations. The writer and reviewer rules still forbid identifying anyone.
+_POLICE_GRAVE = re.compile(
+    r"\bhenkiriko|\btapo(?:n|sta|ksi)\b|\btappo|\bmurha|puuko|teräase|ampuma-ase|ampumi|räjäh|"
+    r"\bkuol(?:i|lut|emaan|ettava)|\bmenehty|työtapaturma|vakava\w* (?:liikenne)?onnettomuu", re.I)
+_POLICE_EVENT = re.compile(
+    _POLICE_GRAVE.pattern + r"|väkivalta(?:rikos|riko|teko|tilan)|väkivallante|ryöst(?!äytymi)|tulipalo|rakennuspalo|"
+    r"loukkaantu|siltaonnettomuu|linja-auto kyljellään|poliisioperaatio|poliisitehtävä|"
+    r"usean partion tehtävä|uhkau|taskuvar|asuntomur|poliisi varoittaa", re.I)
+_POLICE_FOUND = re.compile(r"\b(?:kado(?:nnut|nneeksi|nneen)|kateissa)\b.*\blöyty", re.I)
+_POLICE_ROUTINE = re.compile(
+    r"rattijuop|liikennejuop|päihtyn|valvo|valvont|harjoit|poliisilaitoksen|poliisilla rauhalli|aukiolo|huutokaup|"
+    r"oikaisu|syyteharkin|esitutkin|käräjäoikeu|vangi|mielenosoitu|vuosi\w* sitten|(?:tammi|helmi|maalis|huhti|touko|"
+    r"kesä|heinä|elo|syys|loka|marras|joulu)kuu(?:ssa|inen)", re.I)
+# Children, sexual and family violence, and deaths that may be self-inflicted are never picked
+# automatically, whatever else the release says.
+_POLICE_PROTECTED = re.compile(
+    r"seksuaal|raisk|sukuelim|paritu|ihmiskaup|itsemurh|itsetuho|\blaps(?!etta)|\blaste|alaikäi|"
+    r"\btyttö|\btytö|\bpoika|\bpojan|\bpojat|\bpoik(?:ia|ien)|\bnuor(?:i|en|et|ten|ia|uko|ehko)|"
+    r"\b(?:\d|1[0-7])(?:\s*[–-]\s*\d+)?[- ]vuoti|vauva|koulun|koulussa|koululla|päiväko|"
+    r"lähisuh|parisuh|perhe|puoliso|avopuoli|avovaimo|avomie|vaimo|aviomie|äiti|isänsä|yksityisasun|"
+    r"parvekke|junan alle|jäi junan|vainaj|kuolleena|hoivakot|vanhainkod|selviämishoi", re.I)
+_POLICE_APPEAL = re.compile(
+    r"pyytää (?:\w+ ){0,4}(?:havainto|vihje|yhteydeno|ottamaan|välttämään)|havain(?:toja|noista)|vihjee|varoittaa", re.I)
+
+
+def police_event(title, body=""):
+    """'grave', 'event' or 'found' for a police report worth a story; '' keeps the ordinary hold."""
+    if _POLICE_ROUTINE.search(title) or _POLICE_PROTECTED.search(title + "\n" + body):
+        return ""
+    if _POLICE_FOUND.search(title):
+        return "found"
+    if not _POLICE_EVENT.search(title):
+        return ""
+    return "grave" if _POLICE_GRAVE.search(title) else "event"
+
+
+def is_police(provider):
+    return str(provider or "").startswith("poliisi-")
+
+
 def breach(title, body):
     """A breach the issuer reports as its own event: 'exposed', 'disrupted' or ''.
 
@@ -446,6 +488,8 @@ def preview(recipe):
         urlsplit(recipe["url"]).path).replace("-", " ")
     provider = recipe.get("provider")
     story_key = str(recipe.get("story_key") or "")
+    if is_police(provider):
+        return {"grave": 5, "event": 4, "found": 4}.get(police_event(title), 0)
     if _STATE_INCIDENT.search(title) and not _STATE_BACKGROUND.search(title):
         return 5
     if (_COST.search(title) or _DEADLINE.search(title) or _DECISION.search(title)
@@ -513,7 +557,8 @@ def assess(packet, now, events=()):
     local_day = now.astimezone(HELSINKI).date()
     delay = (step.day - local_day).days if step else None
     deadline = step and step.kind == "deadline"
-    danger = hold(basis.get("topic_title", "")) or hold(text)
+    police = police_event(title, body) if is_police(basis.get("provider")) else ""
+    danger = "" if police else hold(basis.get("topic_title", "")) or hold(text)
     if key and key in events:
         danger = "duplicate-event"
     elif packet.get("kind") == "explainer" and (
@@ -578,6 +623,14 @@ def assess(packet, now, events=()):
             addition = (2, "State what is confirmed, by whom, when and where, and what is not yet known")
             action = (2, "Follow the authorities' instructions in the area")
             consequence = "The state reports an airspace or territorial incident"
+        elif police:
+            appeal = bool(_POLICE_APPEAL.search(text))
+            audience = (2, "Residents of the named town or district")
+            pressure = (2, "Serious new event") if police == "grave" or appeal else (1, "New local event")
+            addition = (2, "State what police confirm, where and when, and what is still open; identify nobody")
+            if appeal:
+                action = (1, "Contact the police or avoid the area")
+            consequence = "Police report a serious event or a resolved search in a named place"
         elif breached == "exposed":
             audience = (2, "People whose personal data may be in the wrong hands")
             pressure = (2, "Data already exposed")

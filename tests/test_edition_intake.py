@@ -109,7 +109,9 @@ class Admission(LocalState):
         self.assertEqual(decisions["c4436a12e9f4"].rejection, "ended-disruption")
         self.assertEqual(decisions["f534d62d263d"].rejection, "sensitive-or-unverified")
         self.assertEqual(decisions["f73cfb7f9988"].rejection, "sensitive-or-unverified")
-        self.assertEqual(sum(d.eligible for d in decisions.values()), 4)
+        # Since 25 Dec 2026 a police operation in a public place (Oodi, 10 Dec) is news again.
+        self.assertTrue(decisions["b153771ef671"].eligible)
+        self.assertEqual(sum(d.eligible for d in decisions.values()), 5)
         self.assertTrue(decisions["0cd7076314ca"].eligible)
         self.assertTrue(decisions["be5cb41ec613"].eligible)
         self.assertTrue(decisions["3ae2f57e8f33"].eligible)

@@ -106,7 +106,28 @@ def inventory(store):
 
 def headline_hold(recipe):
     title = recipe.get("_headline") or recipe.get("title") or ""
+    if consequence.is_police(recipe.get("provider")) and consequence.police_event(title):
+        return ""  # the full text is still checked by assess()
     return consequence.hold(title)
+
+
+POLICE_PER_DAY = 2
+
+
+def police_available(store, packet, now):
+    """At most two police stories in 24 h: the paper is a broad one, not a crime page."""
+    if not consequence.is_police((packet.get('publication_basis') or {}).get('provider')):
+        return True
+    current = datetime.fromtimestamp(now, timezone.utc)
+    since = current - timedelta(hours=24)
+    count = 0
+    for created_at, raw in store.db.execute(
+            'SELECT created_at,packet FROM jobs WHERE created_at>=?',
+            ((since.date() - timedelta(days=1)).isoformat(),)):
+        prior = json.loads(raw)
+        count += (prior.get('fixture') is not True and since < timestamp(created_at) <= current and
+                  consequence.is_police((prior.get('publication_basis') or {}).get('provider')))
+    return count < POLICE_PER_DAY
 
 
 def sports_packet(packet):
