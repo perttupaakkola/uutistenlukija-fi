@@ -4,7 +4,7 @@ import tempfile
 import unittest
 from ops import reader_check as reader
 from ops.browser_check import browser, guard_requests
-from news_mvp import styles
+from news_mvp import styles, utility_guides
 
 ROOT = Path(__file__).resolve().parents[1]
 ROWS = ''.join(f'<tr><th scope="row"><a href="/x/">{name}</a></th><td>7–16</td><td>suljettu</td><td>{last}</td></tr>'
@@ -43,6 +43,31 @@ class PhoneReading(unittest.TestCase):
                 cdp.call('CSS.forcePseudoState', {'nodeId': node, 'forcedPseudoClasses': ['hover']})
                 cdp.evaluate("new Promise(r=>setTimeout(r,400))")
                 self.assertEqual(cdp.evaluate("getComputedStyle(document.querySelector('.oma-kunta-btn--primary')).color"), 'rgb(255, 255, 255)')
+
+
+    def test_programme_shows_time_and_place_without_scrolling(self):
+        # 25 Dec: the New Year list, our most-read page, showed when but not where on a phone.
+        rows = [utility_guides._event_row({'town': town}, when, place) for town, when, place in (
+            ('Alavieska', '1.1. klo 00.00 ilotulitus', 'Anttilanranta'),
+            ('Lappeenranta', 'Klo 17 lastenohjelmaa, 18–22 valot. Ilotulitusta ei ole ilmoitettu.', 'liikekeskuksen piha'))]
+        table = utility_guides._lookup_table('Ohjelma', ('Kunta', 'Aika ja ohjelma', 'Paikka'), rows, ' programme-table')
+        self.assertEqual((table.count('role="row"'), table.count('role="cell"'), table.count('role="rowheader"')), (3, 4, 2))
+        with tempfile.TemporaryDirectory() as temporary:
+            folder = Path(temporary)
+            (folder/'style.css').write_bytes(styles.build(ROOT/'static'))
+            (folder/'index.html').write_text('<!doctype html><html lang="fi"><meta charset="utf-8"><link rel="stylesheet" href="/style.css">'
+                                             '<main><article class="guide-page single-article"><div class="content">' + table + '</div></article></main></html>')
+            with reader.serve(folder) as base, reader.browser_slot(), browser() as cdp:
+                guard_requests(cdp, base)
+                for width in (390, 360, 320):
+                    with self.subTest(width=width):
+                        reader.navigate(cdp, base+'/', width, 'light')
+                        self.assertTrue(cdp.evaluate("[...document.querySelectorAll('td:last-child')].every(c=>{const r=document.createRange();r.selectNodeContents(c);"
+                                                     "const b=r.getBoundingClientRect();return b.width>0&&b.left>=0&&b.right<=innerWidth})"))
+                        # A place name of 13 letters stays on one line.
+                        self.assertLess(cdp.evaluate("(()=>{const r=document.createRange();r.selectNodeContents(document.querySelector('td:last-child'));return r.getBoundingClientRect().height})()"), 32)
+                reader.navigate(cdp, base+'/', 1280, 'light')
+                self.assertEqual(cdp.evaluate("getComputedStyle(document.querySelector('tbody tr')).display"), 'table-row')
 
 
 if __name__ == '__main__':

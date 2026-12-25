@@ -116,7 +116,7 @@ class UtilityGuides(unittest.TestCase):
                 self.assertIn(f'href="#{anchor}"', rendered)
                 self.assertIn(f'<section id="{anchor}">', rendered)
                 place_column = 'Kunta' if path == '/oppaat/uudenvuoden-ilotulitukset-2026/' else 'Kaupunki'
-                self.assertIn(f'<th scope="col">{place_column}</th>', rendered)
+                self.assertRegex(rendered, f'<th scope="col"(?: role="columnheader")?>{place_column}</th>')
                 self.assertIn(html.escape(first['place']), rendered)
                 schemas = [json.loads(raw) for raw in re.findall(
                     r'<script type="application/ld\+json">(.*?)</script>', rendered)]

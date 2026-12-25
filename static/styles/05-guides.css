@@ -499,6 +499,55 @@
   width: 29%;
 }
 }
+/* New Year programme on phones: the place stands under the time, so long words keep their full width.
+   The markup carries table roles, because a grid row would otherwise lose them for screen readers. */
+@media screen and (max-width:520px) {
+.single-article.guide-page .content .guide-lookup.programme-table::before {
+  display: none;
+}
+.single-article.guide-page .content .guide-lookup.programme-table :is(table,thead,tbody) {
+  display: block;
+}
+.single-article.guide-page .content .guide-lookup.programme-table table {
+  min-width: 0;
+}
+.single-article.guide-page .content .guide-lookup.programme-table :is(th,td) {
+  box-sizing: border-box;
+  min-width: 0;
+  width: auto;
+  border-bottom: 0;
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+.single-article.guide-page .content .guide-lookup.programme-table tr {
+  display: grid;
+  grid-template-columns: 8.5rem minmax(0,1fr);
+  border-bottom: 1px solid var(--portal-line,var(--line-light));
+}
+.single-article.guide-page .content .guide-lookup.programme-table tr>:first-child {
+  width: auto;
+  grid-row: 1 / span 2;
+}
+.single-article.guide-page .content .guide-lookup.programme-table :is(th,td):nth-child(2) {
+  padding-bottom: 0;
+}
+.single-article.guide-page .content .guide-lookup.programme-table :is(th,td):nth-child(3) {
+  width: auto;
+  grid-column: 2;
+  padding-top: 0;
+}
+.single-article.guide-page .content .guide-lookup.programme-table td:nth-child(3) {
+  font-weight: 600;
+}
+}
+@media screen and (max-width:350px) {
+.single-article.guide-page .content .guide-lookup.programme-table tr {
+  grid-template-columns: 7.4rem minmax(0,1fr);
+}
+.single-article.guide-page .content .guide-lookup.programme-table th a {
+  font-size: .8125rem;
+}
+}
 .single-article .content .guide-summary-table caption {
   position: sticky;
   left: 0;

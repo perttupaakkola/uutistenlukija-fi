@@ -896,6 +896,17 @@ section.portal-feed-item a{color:var(--portal-blue,var(--action-navy));text-deco
 @media(max-width:350px){.single-article.guide-page .content .tree-table :is(th,td),.single-article.guide-page .content .tree-table th a{font-size:.8125rem}}
 @media(max-width:350px){.single-article.guide-page .content .tree-table tr>:first-child{width:7.4rem}}
 @media(max-width:350px){.single-article.guide-page .content .tree-table :is(th,td):nth-child(3){width:29%}}
+@media screen and (max-width:520px){.single-article.guide-page .content .guide-lookup.programme-table::before{display:none}}
+@media screen and (max-width:520px){.single-article.guide-page .content .guide-lookup.programme-table :is(table,thead,tbody){display:block}}
+@media screen and (max-width:520px){.single-article.guide-page .content .guide-lookup.programme-table table{min-width:0}}
+@media screen and (max-width:520px){.single-article.guide-page .content .guide-lookup.programme-table :is(th,td){box-sizing:border-box;min-width:0;width:auto;border-bottom:0;overflow-wrap:anywhere;hyphens:auto}}
+@media screen and (max-width:520px){.single-article.guide-page .content .guide-lookup.programme-table tr{display:grid;grid-template-columns:8.5rem minmax(0,1fr);border-bottom:1px solid var(--portal-line,var(--line-light))}}
+@media screen and (max-width:520px){.single-article.guide-page .content .guide-lookup.programme-table tr>:first-child{width:auto;grid-row:1 / span 2}}
+@media screen and (max-width:520px){.single-article.guide-page .content .guide-lookup.programme-table :is(th,td):nth-child(2){padding-bottom:0}}
+@media screen and (max-width:520px){.single-article.guide-page .content .guide-lookup.programme-table :is(th,td):nth-child(3){width:auto;grid-column:2;padding-top:0}}
+@media screen and (max-width:520px){.single-article.guide-page .content .guide-lookup.programme-table td:nth-child(3){font-weight:600}}
+@media screen and (max-width:350px){.single-article.guide-page .content .guide-lookup.programme-table tr{grid-template-columns:7.4rem minmax(0,1fr)}}
+@media screen and (max-width:350px){.single-article.guide-page .content .guide-lookup.programme-table th a{font-size:.8125rem}}
 .single-article .content .guide-summary-table caption{position:sticky;left:0;width:calc(100cqw - 1rem);max-width:calc(100cqw - 1rem);min-width:0;box-sizing:border-box;white-space:normal}
 @media print{.guide-summary-table{container-type:normal}}
 @media print{.single-article .content .guide-summary-table caption{position:static;width:auto;max-width:none}}

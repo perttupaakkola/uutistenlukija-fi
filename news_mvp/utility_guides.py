@@ -1403,11 +1403,16 @@ def _town_lookup(towns):
             f'<details><summary>Kaikki paikkakunnat ({len(names)})</summary><ul>{links}</ul></details></nav>')
 
 
-def _lookup_table(label, headings, rows):
+def _lookup_table(label, headings, rows, kind=''):
     columns = ''.join(f'<th scope="col">{html.escape(title)}</th>' for title in headings)
-    return ('<div class="guide-summary-table guide-lookup" tabindex="0" role="region" '
-            f'aria-label="{html.escape(label)}"><table><thead><tr>{columns}</tr></thead>'
-            f'<tbody>{"".join(rows)}</tbody></table></div>')
+    table = f'<table><thead><tr>{columns}</tr></thead><tbody>{"".join(rows)}</tbody></table>'
+    if kind:
+        # Phones lay these rows out as a grid; explicit roles keep them a table for screen readers.
+        for tag, role in (('<table>', 'table'), ('<thead>', 'rowgroup'), ('<tbody>', 'rowgroup'), ('<tr>', 'row'),
+                          ('<th scope="col">', 'columnheader'), ('<th scope="row">', 'rowheader'), ('<td>', 'cell')):
+            table = table.replace(tag, f'{tag[:-1]} role="{role}">')
+    return (f'<div class="guide-summary-table guide-lookup{kind}" tabindex="0" role="region" '
+            f'aria-label="{html.escape(label)}">{table}</div>')
 
 
 def _event_row(event, when, place):
@@ -1522,7 +1527,8 @@ def _event_guide_html(g, events):
                     by_region += f'<p><a href="#{anchor}" lang="{code}">{e(new_year_languages.JUMPS[code])}</a></p>'
                     extra += f'<section id="{anchor}" lang="{code}"><h2>{e(title)}</h2>{translated}</section>'
             table = ('<p>' + e(g['calendar_note']) + '</p>' + by_region +
-                     _lookup_table('Uudenvuoden ohjelma', ('Kunta', 'Aika ja ohjelma', 'Paikka'), rows))
+                     _lookup_table('Uudenvuoden ohjelma', ('Kunta', 'Aika ja ohjelma', 'Paikka'), rows,
+                                   ' programme-table'))
         else:
             table, remaining = _session_summary(g, events)
         summary = ('<section aria-labelledby="tapahtumat-lyhyesti"><h2 id="tapahtumat-lyhyesti">'

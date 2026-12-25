@@ -137,7 +137,7 @@ def owner(selector):
     if selector.startswith('@keyframes') or selector.startswith('@-webkit-keyframes'):return 'base'
     if selector.startswith('@page'):return 'base'
     if re.search(r'consent|#cookie|\.cm-|dialog',s):return 'consent'
-    if re.search(r'guide-|\.holiday-hours|\.municipal-tax|\.tree-table|#aukioloajat',s):return 'guides'
+    if re.search(r'guide-|\.holiday-hours|\.municipal-tax|\.tree-table|\.programme-table|#aukioloajat',s):return 'guides'
     if re.search(r'oma-kunta|tanaan-|seuraa-|junavahti|train-|calendar-subscribe',s):return 'services'
     if re.search(r'search-toggle|site-search|portal-search|header-search',s):return 'shell'
     if re.search(r'search|\.missing',s):return 'search'

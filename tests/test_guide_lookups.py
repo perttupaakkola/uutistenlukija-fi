@@ -17,7 +17,7 @@ def summary(markup):
 
 
 def rows(markup):
-    return [guides._plain(row).replace('\xad', '') for row in re.findall('<tr>(.*?)</tr>', markup) if 'scope="row"' in row]
+    return [guides._plain(row).replace('\xad', '') for row in re.findall('<tr(?: role="row")?>(.*?)</tr>', markup) if 'scope="row"' in row]
 
 
 class GuideLookups(unittest.TestCase):
@@ -70,11 +70,11 @@ class GuideLookups(unittest.TestCase):
                     for url in re.findall('<a href="(https?://[^"]+)"', section):
                         self.assertIn(f'href="{url}"', body, url)
                 self.assertIn('tabindex="0" role="region"', body)
-                self.assertIn('<th scope="row">', body)
+                self.assertIn('<th scope="row"', body)
 
     def test_new_year_programme_and_midnight_are_specific_to_the_venue(self):
         table = summary(self.bodies[NEW_YEAR])
-        self.assertEqual(re.findall('<th scope="col">([^<]+)</th>', table), ['Kunta', 'Aika ja ohjelma', 'Paikka'])
+        self.assertEqual(re.findall('<th scope="col" role="columnheader">([^<]+)</th>', table), ['Kunta', 'Aika ja ohjelma', 'Paikka'])
         self.assertEqual(table.count('31.12.2026'), 1)
         self.assertIn('1.1.2027', table)
         entries = rows(table)

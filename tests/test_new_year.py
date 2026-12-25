@@ -260,7 +260,7 @@ class NewYear(unittest.TestCase):
             site.render_site(store, root, public=True)
             page = (root / PATH.strip('/') / 'index.html').read_text()
             self.assertIn('href="' + FEED + '"', page)
-            self.assertIn('<td>Klo 21.45 ilotulitus</td>', page)
+            self.assertIn('<td role="cell">Klo 21.45 ilotulitus</td>', page)
             self.assertIn('ilotulitus klo 21.45, maksuton', page)
             self.assertIn('<time datetime="2026-12-14">14.12.2026</time>', page)
             self.assertIn('"dateModified": "2026-12-14"', page)
@@ -284,7 +284,7 @@ class NewYear(unittest.TestCase):
         self.assertEqual(items(guide)[row['id']]['eventStatus'], 'https://schema.org/EventCancelled')
         self.assertIn('Peruttu.', feed(guide)[0].findtext('description'))
         body = guides.render_guide(guide, site.page, True)
-        self.assertIn('<td>Peruttu. ', body)
+        self.assertIn('<td role="cell">Peruttu. ', body)
         self.assertIn('id="tampere"', body)
         self.assertIn('href="' + row['sources'][0]['url'] + '"', body)
 
