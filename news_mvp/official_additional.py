@@ -891,7 +891,7 @@ def source_fields(raw,provider,url,now=None):
   # Compare normalised titles so a formatting artefact is not read as a content disagreement,
   # while a genuinely different headline still fails.
   if visible.strip()!=meta.one('citation_online_date').strip() or datetime.strptime(visible.strip(),'%d %B %Y').date()!=day or meta.one('citation_title').strip()!=title:raise ValueError('Publication date/title disagreement')
-  if not re.search(r'ecb\.(?:mp|pr)'+day.strftime('%y%m%d')+r'~',url):raise ValueError('URL date mismatch')
+  if not re.search(r'ecb\.(?:mp|pr)'+day.strftime('%y%m%d')+r'(?:_\d+)?~',url):raise ValueError('URL date mismatch')
   main=parse(raw,lambda t,a:t=='main').text()
   if not main.startswith('PRESS RELEASE\n') or 'Reproduction is permitted provided that the source is acknowledged.' not in main:raise ValueError('Missing institutional press reuse notice')
   body=parse(raw,lambda t,a:t=='div' and a.get('class')=='section').text()

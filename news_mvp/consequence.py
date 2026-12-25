@@ -145,10 +145,11 @@ _STATE_SUSPICION = re.compile(
 _STATE_INCIDENT = re.compile(
     r"alueloukkau|ilmatilaloukkau|ilmatilan loukkau|loukan(?:nut|neen) \w*\s?(?:ilmatila|aluevesi|alue)|"
     r"\b(?:ammuttiin|ampu(?:i|ivat|nut|neet)) alas\b|drooni-?isku|drooni-?hyökkäy|"
-    r"torjun(?:ut|eet)\b.{0,40}ilmatila", re.I)
+    r"torjun(?:ut|eet)\b.{0,40}ilmatila|\balas ammut|\bristeilyohju", re.I)
 _STATE_INCIDENT_HAPPENED = re.compile(
     r"\b(?:havaits(?:i|ivat)|havaittiin|ammuttiin|ampu(?:i|ivat)|torju(?:i|ivat|ttiin)|torjunut|"
-    r"loukan(?:nut|neen)|osu(?:i|ivat|nut)|tapahtu(?:i|nut)|tutkitaan|selvitetään|tutkii)\b", re.I)
+    r"loukan(?:nut|neen)|osu(?:i|ivat|nut)|tapahtu(?:i|nut)|tutkitaan|selvitetään|tutkii|"
+    r"räjäyt(?:ti|ettiin)|raivattiin)\b", re.I)
 _STATE_BACKGROUND = re.compile(
     r"harjoitu|lakiesity|hallituksen esity|lausun|asetu(?:s|kse)|selvityshenki|kehittämi|yhteistyö|"
     r"tilasto|katsau|raport|tutkimushan|webinaar|seminaar", re.I)
@@ -165,7 +166,8 @@ def state_incident(title, body):
 # allegations. The writer and reviewer rules still forbid identifying anyone.
 _POLICE_GRAVE = re.compile(
     r"\bhenkiriko|\btapo(?:n|sta|ksi)\b|\btappo|\bmurha|puuko|teräase|ampuma-ase|ampumi|räjäh|"
-    r"\bkuol(?:i|lut|emaan|ettava)|\bmenehty|työtapaturma|vakava\w* (?:liikenne)?onnettomuu", re.I)
+    r"\bkuol(?:i|lut|emaan|ettava)|\bmenehty|työtapaturma|vakava\w* (?:liikenne)?onnettomuu|"
+    r"\bohju(?:s|ks)|risteilyohju|\balas am[mp]u|miehittämät\w* ilma-alu", re.I)
 _POLICE_EVENT = re.compile(
     _POLICE_GRAVE.pattern + r"|väkivalta(?:rikos|riko|teko|tilan)|väkivallante|ryöst(?!äytymi)|tulipalo|rakennuspalo|"
     r"loukkaantu|siltaonnettomuu|linja-auto kyljellään|poliisioperaatio|poliisitehtävä|"

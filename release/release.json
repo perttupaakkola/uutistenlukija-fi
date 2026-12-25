@@ -3,7 +3,7 @@
   "hermes_step": 5,
   "origin": "https://uutistenlukija.fi",
   "ga4_id": "G-35XERS8V6J",
-  "source_commit": "3d5d8fbf043d2ae375cb5e80e9690d74dab2f588",
+  "source_commit": "31603672ad81f829473823e0b1a2a112cc91f352",
   "job_id": "a9933d3c13a40004aa06d9f15e2cba540389782ef6d4446cc6658b7daa19e8df",
   "packet_sha256": "520b463e5a9a2d0b1b582445e6c8ac875b1371873a164857c3f4f7aee171c0a7",
   "draft_sha256": "d1a35dfd8c20ab2d36d5dde6676844f856054eb33e2eaeba58eeb83003d8f620",
@@ -14,9 +14,7 @@
     "provenance_sha256": "c3189ef93e3d4617b4d6b6767f2653daefe6c4330d2dab62391bf32129b22951"
   },
   "text_only_review_sha256": "793325105182dc10db08b9fd3f2431294b8c8ca2f39ed6bb57bb74f56d6ea9c3",
-  "new_article_files": [
-    "uutiset/huonon-ajokelin-riski-16-alueella-maanantaista-tiistaihin-a9933d3c13a4/index.html"
-  ],
+  "new_article_files": [],
   "files": {
     "0bce47347326f83e8507a46c6b0c3bdb.txt": "f1a2b584ad8690f8447736e1c18c93360e63182fd2e6fe49ec7359a97c9b40c5",
     "404.html": "97445a052201c525b207d0ccdc4c63b53f239e91d3522b89f356f198562a9ee3",
@@ -80,7 +78,7 @@
     "categories/ulkomaat/sivu/4/index.html": "0a2ee164ff86ba52b7b079280213e4109bca1af4623490b1fc01233dc82e3bda",
     "categories/urheilu/index.html": "0003589ce54750f170f3e566a4fa70561ff8bf2caaa192fbebf835af855650a7",
     "categories/urheilu/rss.xml": "0197d355e01b8d5f310a20daa6aebcfc9e05be67706457b7a6521004be5fc87f",
-    "data/current-facts.json": "044cf41a158e60062dcdb3867b709bef9d18bc4b279b6f830e7d528044310824",
+    "data/current-facts.json": "b94b025458fbd77887e3e6d5e9ede7773f5c51e82ca1f57cdf56e05e570c3301",
     "data/junavahti-history.json": "c8ae4a7dc16c18c10c8586ec934fa3a615bb029de5aaa3f747b65d57581de77c",
     "favicon.ico": "a3e9191f39ad1a254e6e26137eb27fc6d897c45aab4d70c57aa3bfd30848be9f",
     "haku/index.html": "0bc4d89365bb1556358997d158221f45b4ca350cf49ef5226adc54c534aba93f",
@@ -1672,7 +1670,7 @@
     "mvp-assets/ffe1ad8b8cdf278f466f2f1d643cd6aea5028a774b62856acac2220d502d66da.jpg": "ffe1ad8b8cdf278f466f2f1d643cd6aea5028a774b62856acac2220d502d66da",
     "mvp-assets/fff5bba226ac75008c92d270c58cb9a1aa786cb9706b34fcea217b81add872c3.jpg": "fff5bba226ac75008c92d270c58cb9a1aa786cb9706b34fcea217b81add872c3",
     "mvp-assets/frontpage.js": "89ba3b8e4e0802afd4ef49ae2e7df4c461f7941279e2cb09a593d04bd165909e",
-    "mvp-assets/header-data.json": "8c1c99910710f51aa08f743804ae95bb045bb2a61be4eab0a892975a37b3212a",
+    "mvp-assets/header-data.json": "7daa2ba8f976a31f358cacb166d1708ebeeab3fc190c50faf3747039fd6e923c",
     "mvp-assets/header.js": "fb06cc544a2ea64604fb921366cd4282ae9790ceccf61d3ddb61d4e31fa5981a",
     "mvp-assets/images/apple-touch-icon.png": "5fadb5f25ffc7825df52d47d65a79cba7e0d04f057a29c7e4d03262900aac2f7",
     "mvp-assets/images/categories/kotimaa.jpg": "b6c59392b7191645fe4686781c8ba119a308afba16fbae0980d9c49e5d02c623",
@@ -6086,7 +6084,11 @@
     "uutiset/zelenskyin-vierailu-katkaisee-liikennetta-helsingissa-6d2e6fa949b4/index.html": "7ea5c047ca343c815817964b2407d6246d34f631d8f912fa5db2a14d514f5190",
     "uutiset/zelenskyin-vierailu-paattyi-liikenne-palautuu-normaaliksi-6fab564c2db2/index.html": "bb6922080ae57717c28f1153fba98ff7116c370b8b3652edc998b25e4701e5aa"
   },
-  "schema_version": 5,
+  "schema_version": 4,
+  "release_kind": "site_refresh",
+  "anchor_job_id": "a9933d3c13a40004aa06d9f15e2cba540389782ef6d4446cc6658b7daa19e8df",
+  "anchor_article_file": "uutiset/huonon-ajokelin-riski-16-alueella-maanantaista-tiistaihin-a9933d3c13a4/index.html",
+  "style_sha256": "b557277dc74fff626a83bf9270209fbd4dc5b85f4588e4c8ee6bb5705140062f",
   "packet": {
     "fixture": false,
     "image": null,
@@ -6201,7 +6203,7 @@
         "header_rules": 4,
         "redirect_line_chars": 170,
         "header_line_chars": 52,
-        "total_size": 971244897
+        "total_size": 971244883
       },
       "limits": {
         "redirects": 2000,
@@ -6221,5 +6223,6 @@
     },
     "omitted_aliases": [],
     "missing_previous_assets": []
-  }
+  },
+  "refresh_request": "5a1f324f9ca74b5d4b68ceaa17a45e9f20f794202de96fc13e67bc37938150ef"
 }

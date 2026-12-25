@@ -26,9 +26,9 @@ EPRESSI_URL = (
     'kaupunki-uudistaa-koulukuljetusten-aikatauluja.html'
 )
 NOW = datetime(2026, 10, 10, 20, 0, tzinfo=timezone.utc)
-# Task J explicitly widens only ePressi federation news. Retain the exact-byte
-# policy guard with the newly reviewed source configuration pinned.
-PINNED_OFFICIAL_POLICY_SHA256 = '90ba9ad75827a8ca0ffe5d8f03c63d170b8f9a7f30203971a8087e47addcc06f'
+# Exact-byte guard: change it only together with a record under reviews/source-policy/.
+# Last change: release-addresses-20261225.md (dots and same-day numbers in addresses).
+PINNED_OFFICIAL_POLICY_SHA256 = 'e9fc7422bfd0526930aea9302d0f9da841f9ab0397ec0fac505bf0c215316674'
 
 
 def espoo_page(*, og_title, h1_title, next_title,

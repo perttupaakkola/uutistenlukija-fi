@@ -6,7 +6,7 @@ import json
 import unittest
 from pathlib import Path
 
-from news_mvp import consequence, selection
+from news_mvp import consequence, official, selection
 from news_mvp.editorial import digest, timestamp
 
 RELEASES = json.loads((Path(__file__).parent / 'fixtures' / 'official_sources'
@@ -34,6 +34,22 @@ class StateIncidentSelectionTests(unittest.TestCase):
                 self.assertEqual(decision.total, 8)
                 self.assertTrue(decision.eligible)
 
+    def test_a_date_in_the_address_does_not_hide_a_release(self):
+        """Liferay keeps dots in addresses. On 25 Dec 2026 "TP-UTVA:ssa esillä 23.12.2026 ..." (the
+        missile was Russian) was dropped unread, like every release with a date in its title."""
+        providers = official.policy()['providers']
+        for provider, address in (
+                ('valtioneuvosto', 'https://valtioneuvosto.fi/-/tp-utva-ssa-esilla-23.12.2026-tapahtunut-alueloukkaus'),
+                ('valtioneuvosto', 'https://valtioneuvosto.fi/-/1410837/metsakatoasetusta-taydentava-laki-voimaan-30.12'),
+                ('poliisi-sisa-suomi', 'https://poliisi.fi/-/tampereen-epilassa-20.9.2026-tapahtuneen-liikenneonnettomuuden-jatkotiedote'),
+                ('poliisi-oulu', 'https://poliisi.fi/-/jatkotiedote-oulussa-4.12-tapahtuneeseen-liikenneonnettomuuteen-liittyen')):
+            self.assertRegex(address, '^(?:' + providers[provider]['article_pattern'] + ')$')
+        for provider, address in (('valtioneuvosto', 'https://valtioneuvosto.fi/-/../ajankohtaista'),
+                                  ('valtioneuvosto', 'https://valtioneuvosto.fi/ajankohtaista'),
+                                  ('poliisi-oulu', 'https://poliisi.fi/-/..'),
+                                  ('poliisi-oulu', 'https://poliisi.fi/uutisarkisto')):
+            self.assertNotRegex(address, '^(?:' + providers[provider]['article_pattern'] + ')$')
+
     def test_allegations_against_people_stay_held(self):
         for text in ('Miestä epäillään alueloukkauksen valmistelusta ja murhasta',
                      'Epäilty vangittiin drooni-iskusta', 'Epäillyn miehen drooni löytyi',
@@ -43,7 +59,8 @@ class StateIncidentSelectionTests(unittest.TestCase):
 
     def test_policy_and_exercises_are_not_incidents(self):
         for title in ('Hallituksen esitys: alueloukkauksiin voidaan puuttua nopeammin',
-                      'Harjoituksessa torjuttiin drooni-isku', 'Lausuntokierros alueloukkauksista',
+                      'Harjoituksessa torjuttiin drooni-isku', 'Harjoitus: ohjus ammutaan alas Lohtajalla',
+                      'Puolustusministeri Häkkänen: Suomi liittyy Naton integroituun ilma- ja ohjuspuolustukseen', 'Lausuntokierros alueloukkauksista',
                       'Selvityshenkilö laatimaan toimenpidesuositukset Suomen droonialan kehittämiseksi'):
             self.assertFalse(consequence.state_incident(title, 'Ilmavoimat havaitsi kohteen.'), title)
 

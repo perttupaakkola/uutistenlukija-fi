@@ -85,7 +85,7 @@
       "hosts": [
         "www.ecb.europa.eu"
       ],
-      "article_pattern": "https://www\\.ecb\\.europa\\.eu//press/pr/date/\\d{4}/html/ecb\\.(?:pr|mp)\\d{6}~[a-f0-9]+\\.en\\.html",
+      "article_pattern": "https://www\\.ecb\\.europa\\.eu//press/pr/date/\\d{4}/html/ecb\\.(?:pr|mp)\\d{6}(?:_\\d+)?~[a-f0-9]+\\.en\\.html",
       "license": "ECB website reuse conditions: accurate attribution, modifications identified; free source access; named-author works excluded",
       "timezone": "Europe/Berlin",
       "rights_text_sha256": "57ee9d76934e9f5e84db28774d672a180db0ebea78a728fc7516212ada9482d9",
@@ -155,7 +155,7 @@
         "valtioneuvosto.fi"
       ],
       "timezone": "Europe/Helsinki",
-      "article_pattern": "https://valtioneuvosto\\.fi/-/(?:[0-9]+/)?[a-z0-9-]{5,}/?",
+      "article_pattern": "https://valtioneuvosto\\.fi/-/(?:[0-9]+/)?[a-z0-9][a-z0-9.-]{4,}/?",
       "notice": "Lähde: Valtioneuvosto. Tekstin uudelleenkäyttö sallittu lähde mainiten; kaupallinen käyttö vaatii erillisen sopimuksen.",
       "text_only": true,
       "commercial_use": false,
@@ -185,7 +185,7 @@
         "poliisi.fi"
       ],
       "timezone": "Europe/Helsinki",
-      "article_pattern": "https://poliisi\\.fi/-/[a-z0-9-]+",
+      "article_pattern": "https://poliisi\\.fi/-/[a-z0-9][a-z0-9.-]+",
       "notice": "Lähde: Poliisi. Vain tekstiaineistoa; poliisin kuvia ei käytetä.",
       "text_only": true,
       "commercial_use": false,
@@ -202,7 +202,7 @@
         "poliisi.fi"
       ],
       "timezone": "Europe/Helsinki",
-      "article_pattern": "https://poliisi\\.fi/-/[a-z0-9-]+",
+      "article_pattern": "https://poliisi\\.fi/-/[a-z0-9][a-z0-9.-]+",
       "notice": "Lähde: Poliisi. Vain tekstiaineistoa; poliisin kuvia ei käytetä.",
       "text_only": true,
       "commercial_use": false,
@@ -219,7 +219,7 @@
         "poliisi.fi"
       ],
       "timezone": "Europe/Helsinki",
-      "article_pattern": "https://poliisi\\.fi/-/[a-z0-9-]+",
+      "article_pattern": "https://poliisi\\.fi/-/[a-z0-9][a-z0-9.-]+",
       "notice": "Lähde: Poliisi. Vain tekstiaineistoa; poliisin kuvia ei käytetä.",
       "text_only": true,
       "commercial_use": false,
@@ -236,7 +236,7 @@
         "poliisi.fi"
       ],
       "timezone": "Europe/Helsinki",
-      "article_pattern": "https://poliisi\\.fi/-/[a-z0-9-]+",
+      "article_pattern": "https://poliisi\\.fi/-/[a-z0-9][a-z0-9.-]+",
       "notice": "Lähde: Poliisi. Vain tekstiaineistoa; poliisin kuvia ei käytetä.",
       "text_only": true,
       "commercial_use": false,
@@ -253,7 +253,7 @@
         "poliisi.fi"
       ],
       "timezone": "Europe/Helsinki",
-      "article_pattern": "https://poliisi\\.fi/-/[a-z0-9-]+",
+      "article_pattern": "https://poliisi\\.fi/-/[a-z0-9][a-z0-9.-]+",
       "notice": "Lähde: Poliisi. Vain tekstiaineistoa; poliisin kuvia ei käytetä.",
       "text_only": true,
       "commercial_use": false,
@@ -270,7 +270,7 @@
         "poliisi.fi"
       ],
       "timezone": "Europe/Helsinki",
-      "article_pattern": "https://poliisi\\.fi/-/[a-z0-9-]+",
+      "article_pattern": "https://poliisi\\.fi/-/[a-z0-9][a-z0-9.-]+",
       "notice": "Lähde: Poliisi. Vain tekstiaineistoa; poliisin kuvia ei käytetä.",
       "text_only": true,
       "commercial_use": false,
