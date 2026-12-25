@@ -1578,26 +1578,21 @@ def _job_title(job):
         return ""
 
 
-THEME_SHEETS = ("css/style.css", "css/homepage-polish.css", "css/article.css",
-                "css/category.css", "css/category-hero.css", "css/empty-state.css",
-                "css/search.css", "css/portal-overhaul.css")
-THEME_BUNDLE = "css/portal.bundle.css"
+# One compiler, one blocking stylesheet URL on every public and preview page.
+from . import styles
+THEME_SHEETS = styles.SOURCES
+THEME_BUNDLE = "style.css"
 
 
 def theme_bundle(static_root):
-    """Join only sibling sheets. Relative URLs keep the same CSS base directory."""
-    parts = [bundle_io.read_bytes(static_root / name) for name in THEME_SHEETS]
-    # File-scoped directives could become invalid or affect neighbouring rules.
-    if any(part.startswith(b"\xef\xbb\xbf") or re.search(
-            rb"@(?:import|charset|namespace)\b", part, re.I) for part in parts):
-        return None
-    return b"\n".join(parts)
+    return styles.build(static_root)
 
 
 def asset_url(assets, name):
     """Stable content version: returning browsers must not mix release assets."""
     source = ROOT / ('cutover' if name == 'analytics.js' else 'static') / name
-    version = hashlib.sha256(bundle_io.read_bytes(source)).hexdigest()[:12]
+    data = theme_bundle(ROOT / 'static') if name == THEME_BUNDLE else bundle_io.read_bytes(source)
+    version = hashlib.sha256(data).hexdigest()[:12]
     return f'/{assets}/versioned/{version}/{name}' if assets == "mvp-assets" else f'/{assets}/{name}?v={version}'
 
 
@@ -1646,25 +1641,15 @@ def page(title, body, canonical_path=None, head_meta="", readability_present=Tru
         return (f'<img src="/{assets}/images/logo-compact.webp" alt="Uutistenlukija" '
                 f'class="site-footer-brand__image" loading="lazy" decoding="async" '
                 f'width="480" height="94">')
-    # Keep the separately reconciled compatibility layer and optional reading
-    # rules last. Private previews continue to use individual source sheets.
-    bundle = theme_bundle(ROOT / "static") if public else None
-    if bundle is not None:
-        version = hashlib.sha256(bundle).hexdigest()[:12]
-        style_links = f'<link rel="stylesheet" href="/{assets}/versioned/{version}/{THEME_BUNDLE}">'
-    else:
-        style_links = "".join(f'<link rel="stylesheet" href="{asset_url(assets, name)}">'
-                              for name in THEME_SHEETS)
-    style_links += f'<link rel="stylesheet" href="{asset_url(assets, "style.css")}">'
-    if readability_present:
-        style_links += f'<link rel="stylesheet" href="{asset_url(assets, "style-readability.css")}">'
+    # A single blocking link preserves first paint; the initial theme script
+    # still resolves the reader's preference before this link is parsed.
+    style_links = f'<link rel="stylesheet" href="{asset_url(assets, THEME_BUNDLE)}">'
     guide_surface = ((canonical_path or '').startswith('/oppaat/')
                      or canonical_path == OMA_KUNTA_PATH
                      or 'class="story single-article guide-page"' in body)
     guide_script = ''
     if guide_surface:
-        # Keep the three shared stylesheets and article asset hashes intact.
-        style_links += '<style data-reader-module="guide-layout">' + bundle_io.read_text(ROOT / 'static/guide-dates.css') + '</style>'
+        # Print classes live in the shared stylesheet, outside print media.
         guide_script = '<script data-reader-module="guide-print">' + bundle_io.read_text(ROOT / 'static/guide-print.js') + '</script>'
     banner = "" if public else '<div class="preview">Yksityinen esikatselu · ei julkaistu</div>'
     consent = (bundle_io.read_text(ROOT / "static/consent.html") if public else "")
@@ -2641,17 +2626,10 @@ def render_site(store, output_dir, state_dir=None, public=False, include_ids=Non
         # conservatively detected duplicate records.
         render_search_surface(output_dir, listing_items, snapshot=snapshot, catalogue=catalogue, shell=shell)
 
-    # Shell assets. The imported theme and everything it loads relatively is copied
-    # byte-for-byte into the current assets namespace, so the CSS keeps resolving its
-    # own nested images and the built site ships the exact audited bytes.
+    # Shared assets. Only the compiled stylesheet is served; relative images
+    # resolve from the asset namespace, beside the compiled style.css.
     static_root = ROOT / "static"
     atomic_write(output_dir / "favicon.ico", bundle_io.read_bytes(static_root / "favicon.ico"))
-    for sheet in sorted((static_root / "css").glob("*.css")):
-        atomic_write(output_dir / assets / "css" / sheet.name, bundle_io.read_bytes(sheet))
-    if public:
-        bundle = theme_bundle(static_root)
-        if bundle is not None:
-            atomic_write(output_dir / assets / THEME_BUNDLE, bundle)
     for source_image in sorted((static_root / "images").rglob("*")):
         if source_image.is_file():
             relative = source_image.relative_to(static_root / "images")
@@ -2682,13 +2660,7 @@ def render_site(store, output_dir, state_dir=None, public=False, include_ids=Non
     atomic_write(output_dir / assets / "frontpage.js", bundle_io.read_bytes(static_root / "frontpage.js"))
     if public:
         atomic_write(output_dir / assets / "search.js", bundle_io.read_bytes(static_root / "search.js"))
-    # Root /assets/style.css is the small compatibility layer (consent, skip/focus,
-    # 44px controls) that loads after the imported theme sheets.
-    atomic_write(output_dir / assets / "style.css", bundle_io.read_bytes(static_root / "style.css"))
-    # Reading-quality layer, kept separate so the base design stays untouched.
-    readability = static_root / "style-readability.css"
-    if readability.exists():
-        atomic_write(output_dir / assets / "style-readability.css", bundle_io.read_bytes(readability))
+    atomic_write(output_dir / assets / THEME_BUNDLE, theme_bundle(static_root))
     if public:
         atomic_write(output_dir / assets / "analytics.js", bundle_io.read_text(ROOT / "cutover/analytics.js"))
         atomic_write(output_dir / assets / "consent.js", bundle_io.read_text(ROOT / "static/consent.js"))

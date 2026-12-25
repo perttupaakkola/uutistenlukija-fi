@@ -1,3 +1,4 @@
+from style_support import css as stylesheet_css
 """Focused regressions for the 2026-09-30 PDF-audit remediation.
 
 All records are synthetic and render only into temporary directories. No test sends
@@ -274,20 +275,20 @@ class PdfAuditRemediation(unittest.TestCase):
         self.assertIn('data-share-url="https://uutistenlukija.fi/', article)
 
     def test_scoped_normal_text_contrast_rules_exceed_four_point_five(self):
-        compatibility = (site.ROOT / "static/style.css").read_text()
-        portal = (site.ROOT / "static/css/portal-overhaul.css").read_text()
-        theme = (site.ROOT / "static/css/style.css").read_text()
+        compatibility = stylesheet_css()
+        portal = stylesheet_css()
+        theme = stylesheet_css()
         self.assertIn(
             ':root[data-theme="dark"] .portal-feed-item__meta a{color:#8ab4ff}',
             compatibility,
         )
-        self.assertIn(
-            '[data-theme="dark"] .portal-river .portal-module-head a { color: #8ab4ff; }',
-            portal,
-        )
+        from news_mvp import styles
+        self.assertTrue(any(':root[data-theme="dark"] .portal-news-section>h2 a' in styles.split(rule.selector)
+                            and dict(styles.declarations(rule.body)).get('color')=='#8ab4ff'
+                            for rule in styles.rules(portal)))
         self.assertRegex(
             theme,
-            r"\.site-footer-copyright\s*\{[^}]*background:\s*#0a0b0d;[^}]*color:\s*#808080;",
+            r"\.site-footer-copyright\s*\{[^}]*background:\s*#0a0b0d;[^}]*color:\s*#808080(?:;|})",
         )
 
         def luminance(rgb):
@@ -317,7 +318,7 @@ class PdfAuditRemediation(unittest.TestCase):
         self.assertIn(f'<h3><a href="/{site.article_path(teaser)}">{site.headline_html(title)}</a></h3>',
                       teaser_html)
 
-        portal = (output / "assets/css/portal-overhaul.css").read_text()
+        portal = (output / "assets/style.css").read_text()
         global_rule = re.search(r"^\.portal-teaser h3\s*\{([^}]*)\}", portal, re.M)
         self.assertIsNotNone(global_rule)
         self.assertRegex(global_rule.group(1), r"overflow-wrap:\s*anywhere")

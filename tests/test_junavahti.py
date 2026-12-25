@@ -1,3 +1,4 @@
+from style_support import css as stylesheet_css
 """Small, hand-made Digitraffic fixtures; no network access in this suite."""
 import ast
 import copy
@@ -387,7 +388,7 @@ class Junavahti(unittest.TestCase):
         from test_white_background import WhitePageBackground
         WhitePageBackground().test_light_page_background_variables_are_white()
         from test_white_background import light_blocks, WHITE
-        css = (Path(site.ROOT) / 'static/css/style.css').read_text()
+        css = stylesheet_css()
         backgrounds = [value.strip() for _, body in light_blocks(css)
                        for value in re.findall(r'--bg\s*:\s*([^;}]+)', body)]
         self.assertTrue(backgrounds)

@@ -1,0 +1,557 @@
+/* GUIDES: one owning section; keep component variants together. */
+
+.guide-contents ul {
+  display: block;
+}
+
+.guide-contents li+li {
+  margin-top: var(--space-4px);
+}
+
+.single-article .content .guide-lookup table>thead {
+  display: table-header-group;
+}
+
+.single-article .content .guide-lookup table>tbody {
+  display: table-row-group;
+}
+
+.single-article .content .guide-lookup table>thead,.single-article .content .guide-lookup table>tbody {
+  min-width: 0;
+  width: auto;
+}
+
+.single-article .content .guide-lookup :is(td,th) {
+  padding: var(--space-_45rem) var(--space-_35rem);
+  overflow-wrap: anywhere;
+  hyphens: auto;
+  text-align: left;
+  background: var(--portal-bg,var(--surface-white));
+  border-bottom: 1px solid var(--portal-line,var(--line-light));
+}
+
+.single-article .content .guide-lookup thead th {
+  position: sticky;
+}
+
+.single-article .content .guide-lookup th:first-child {
+  width: 28%;
+}
+
+.guide-lookup,.guide-lookup :is(table,thead,tbody,tr,details,summary) {
+  background: var(--portal-bg,var(--surface-white));
+}
+
+.guide-lookup {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.guide-lookup summary,.guide-lookup a {
+  min-height: 44px;
+  padding-block: var(--space-_5rem);
+}
+
+.guide-lookup a {
+  display: inline-block;
+}
+
+.guide-lookup summary,.guide-lookup button {
+  cursor: pointer;
+}
+
+.guide-lookup select {
+  min-height: 44px;
+  padding: var(--space-_35rem) var(--space-_65rem);
+  background: var(--portal-bg,var(--surface-white));
+  color: inherit;
+  border: 1px solid var(--portal-line-dark,var(--paint-aeb8c7));
+  border-radius: var(--space-5px);
+  font: inherit;
+}
+
+.guide-lookup button {
+  max-width: 100%;
+  min-height: 44px;
+  padding: var(--space-_35rem) var(--space-_65rem);
+  background: var(--portal-bg,var(--surface-white));
+  color: inherit;
+  border: 1px solid var(--portal-line-dark,var(--paint-aeb8c7));
+  border-radius: var(--space-5px);
+  font: inherit;
+}
+
+.guide-lookup :focus-visible,.guide-lookup:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+.guide-lookup label {
+  display: block;
+}
+
+.guide-lookup select {
+  max-width: calc(100% - 5.5em);
+}
+
+/* important: The HTML hidden state must beat component display values. */
+#guide-picker[hidden] {
+  display: none!important;
+}
+
+@media(max-width:520px) {
+.single-article .content .guide-lookup :is(th,td) {
+  font-size: var(--type-_94rem);
+  padding: var(--space-_4rem) .18rem;
+}
+}
+
+.tanaan-guide-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-8px);
+}
+
+.tanaan-guide-list li {
+  padding: var(--space-10px) var(--space-14px);
+  border: 1px solid var(--portal-line,var(--line-light));
+  border-radius: var(--space-8px);
+  background: var(--portal-bg,var(--surface-white));
+}
+
+.tanaan-guide-list a {
+  color: var(--portal-blue,var(--action-navy));
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+:root[data-theme="dark"] .tanaan-guide-list li {
+  background: var(--portal-card,var(--paint-181b1f));
+  color: var(--portal-ink,var(--ink-on-dark));
+}
+
+:root[data-theme="dark"] .tanaan-guide-list a {
+  color: var(--link-on-dark);
+}
+
+.guide-updated {
+  margin: var(--space-_35rem) 0;
+  color: inherit;
+  font-size: var(--type-_92rem);
+}
+
+.guide-town-jump ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-_35rem) var(--space-1rem);
+  padding-left: 0;
+  list-style: none;
+}
+
+.guide-town-jump li,.guide-summary-table table {
+  margin: 0;
+}
+
+.guide-summary-table th,.guide-summary-table td {
+  padding: var(--space-_45rem) var(--space-_6rem);
+  vertical-align: top;
+}
+
+.guide-summary-table {
+  position: relative;
+  container-type: inline-size;
+  max-height: none;
+  overflow-x: auto;
+  overflow-y: visible;
+  max-width: 100%;
+  margin-bottom: var(--space-1_5rem);
+  isolation: isolate;
+}
+
+.guide-summary-table::before {
+  content: "Vieritä taulukkoa ↔";
+  display: block;
+  position: sticky;
+  left: 0;
+  width: fit-content;
+  max-width: 100%;
+  padding: var(--space-_5rem) var(--space-_3rem);
+  font-size: var(--type-_85rem);
+  font-weight: 650;
+  color: var(--portal-ink,var(--ink-primary));
+}
+
+.single-article .content .guide-summary-table table,.single-article .content .guide-lookup table {
+  display: table;
+  table-layout: auto;
+  width: 100%;
+  min-width: 42rem;
+  overflow: visible;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.single-article .content .guide-summary-table :is(th,td),.single-article .content .guide-lookup :is(th,td) {
+  overflow-wrap: normal;
+  word-break: normal;
+  hyphens: manual;
+  min-width: 5rem;
+  background: var(--portal-bg,var(--surface-white));
+}
+
+.single-article .content .guide-summary-table :is(th,td):first-child,.single-article .content .guide-lookup :is(th,td):first-child {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  min-width: 8rem;
+  width: auto;
+  box-shadow: 1px 0 0 var(--portal-line,var(--line-light));
+  background: var(--portal-bg,var(--surface-white));
+}
+
+.single-article .content .guide-summary-table thead th,.single-article .content .guide-lookup thead th {
+  top: auto;
+}
+
+.guide-summary-table caption {
+  max-width: 40rem;
+  text-align: left;
+  white-space: normal;
+}
+
+.single-article .content .municipal-tax table {
+  table-layout: fixed;
+  min-width: 22rem;
+  width: 100%;
+}
+
+.single-article .content .municipal-tax :is(th,td) {
+  min-width: 0;
+  width: 4rem;
+  padding: var(--space-_45rem) var(--space-_3rem);
+}
+
+.single-article .content .municipal-tax :is(th,td):first-child {
+  min-width: 0;
+  width: 8rem;
+}
+
+.guide-page :is(h1,h2,h3),.guide-page :is(th,td) {
+  overflow-wrap: normal;
+  hyphens: manual;
+}
+
+.guide-page [id],.guide-page[id],.guide-town-jump [id] {
+  scroll-margin-top: 10rem;
+}
+
+.guide-page .guide-contents a,.guide-page .content nav a,.guide-page .guide-town-jump a,.guide-page .guide-share a,.guide-page .guide-lookup summary,.guide-page .guide-shop-hours>summary {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding-block: var(--space-_4rem);
+}
+
+.single-article.guide-page a,.guide-index-content a,.guide-directory a {
+  color: var(--portal-blue,var(--action-navy));
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.guide-page .guide-contents ul {
+  display: block;
+  list-style: disc;
+  padding-left: var(--space-1_3rem);
+}
+
+.guide-shop-hours>summary {
+  cursor: pointer;
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.guide-shop-hours:not([open])>section {
+  display: none;
+}
+
+.guide-directory ul,.guide-index-content nav ul {
+  display: block;
+  padding-left: var(--space-1_3rem);
+}
+
+.guide-directory li a,.guide-index-content nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.guide-index-content .portal-list-page {
+  width: 100%;
+  padding-inline: 0;
+  margin-inline: 0;
+}
+
+:root[data-theme="dark"] :is(.guide-page,.missing,.search-recovery,.about-page,.guide-index-content,.guide-directory,.oma-kunta-page,.tanaan-page) a {
+  color: var(--link-on-dark);
+}
+
+@media(max-width:520px) {
+.guide-page [id] {
+  scroll-margin-top: 11rem;
+}
+}
+
+@media(max-width:520px) {
+.single-article .content .municipal-tax table {
+  width: 22rem;
+  font-size: var(--type-_875rem);
+}
+}
+
+@media print {
+/* important: Print must override screen layout and inline table dimensions in Chromium. */
+.guide-summary-table {
+  max-height: none!important;
+  height: auto!important;
+  overflow: visible!important;
+  display: block!important;
+  break-inside: auto;
+}
+}
+
+@media print {
+.guide-summary-table::before {
+  display: none;
+}
+}
+
+@media print {
+/* important: Print must override screen layout and inline table dimensions in Chromium. */
+.single-article .content .guide-summary-table table,.single-article .content .guide-lookup table {
+  min-width: 0!important;
+  width: 100%!important;
+  table-layout: auto!important;
+  font-size: var(--type-9pt);
+}
+}
+
+@media print {
+/* important: Print must override screen layout and inline table dimensions in Chromium. */
+.single-article .content .guide-summary-table :is(th,td),.single-article .content .guide-lookup :is(th,td) {
+  position: static!important;
+  min-width: 0!important;
+  width: auto!important;
+  white-space: normal!important;
+  overflow-wrap: anywhere;
+  background: var(--surface-white)!important;
+  color: var(--paint-000)!important;
+  box-shadow: none;
+}
+}
+
+@media print {
+/* important: Print must override screen layout and inline table dimensions in Chromium. */
+.guide-shop-hours:not([open])>section,.guide-shop-hours>* {
+  display: block!important;
+}
+}
+
+@media print {
+/* important: Print must override screen layout and inline table dimensions in Chromium. */
+:is(.guide-page,.oma-kunta-page,.tanaan-page,.seuraa-page,.missing,.search-page) :is(h1,h2,h3,p,a,li,th,td) {
+  color: var(--paint-000)!important;
+  background: var(--surface-white)!important;
+}
+}
+
+.guide-page .content p>a,.guide-page .content li>a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.single-article .content .guide-summary-table table>thead {
+  display: table-header-group;
+  width: auto;
+  min-width: 0;
+  max-width: none;
+}
+
+.single-article .content .guide-summary-table table>tbody {
+  display: table-row-group;
+  width: auto;
+  min-width: 0;
+  max-width: none;
+}
+
+.single-article .content .guide-summary-table table>caption {
+  display: table-caption;
+}
+
+.single-article .content .municipal-tax :is(th,td):nth-child(2) {
+  width: 3.5rem;
+}
+
+.single-article .content .municipal-tax :is(th,td):nth-child(3) {
+  width: 4rem;
+}
+
+.single-article .content .municipal-tax :is(th,td) {
+  box-sizing: border-box;
+  font-size: var(--type-_875rem);
+}
+
+.single-article .content .municipal-tax :is(th,td):nth-child(4) {
+  width: 6.5rem;
+}
+
+/* Christmas tree guide: three short columns fit a phone without sideways scrolling. */
+.tree-table::before {
+  display: none;
+}
+.single-article .content .tree-table table {
+  table-layout: fixed;
+  min-width: 0;
+  width: 100%;
+}
+.single-article .content .tree-table :is(th,td) {
+  box-sizing: border-box;
+  min-width: 0;
+  width: auto;
+  text-align: left;
+  font-size: .9375rem;
+  padding: .5rem .35rem;
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
+.single-article .content .tree-table :is(th,td):first-child {
+  min-width: 0;
+  width: 32%;
+}
+.single-article .content .tree-table :is(th,td):nth-child(3) {
+  width: 30%;
+}
+/* A town name of up to 15 letters stays whole; longer ones ("Kristiinankaupunki") break at their soft hyphens. */
+.single-article.guide-page .content .tree-table :is(th[scope=row],th[scope=row] a) {
+  overflow-wrap: break-word;
+  hyphens: manual;
+}
+@media(max-width:520px) {
+.single-article.guide-page .content .tree-table :is(th,td),.single-article.guide-page .content .tree-table th a {
+  font-size: .875rem;
+}
+.single-article.guide-page .content .tree-table tr>:first-child {
+  width: 8.2rem;
+}
+.single-article.guide-page .content .tree-table :is(th,td):nth-child(3) {
+  width: 26%;
+}
+}
+@media(max-width:350px) {
+.single-article.guide-page .content .tree-table :is(th,td) {
+  padding-inline: .25rem;
+}
+.single-article.guide-page .content .tree-table :is(th,td),.single-article.guide-page .content .tree-table th a {
+  font-size: .8125rem;
+}
+.single-article.guide-page .content .tree-table tr>:first-child {
+  width: 7.4rem;
+}
+.single-article.guide-page .content .tree-table :is(th,td):nth-child(3) {
+  width: 29%;
+}
+}
+.single-article .content .guide-summary-table caption {
+  position: sticky;
+  left: 0;
+  width: calc(100cqw - 1rem);
+  max-width: calc(100cqw - 1rem);
+  min-width: 0;
+  box-sizing: border-box;
+  white-space: normal;
+}
+
+@media print {
+.guide-summary-table {
+  container-type: normal;
+}
+}
+
+@media print {
+.single-article .content .guide-summary-table caption {
+  position: static;
+  width: auto;
+  max-width: none;
+}
+}
+
+@media screen and (max-width:680px) {
+.tanaan-guide-list a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+}
+
+.single-article.guide-page .content .guide-lookup :is(th,td) {
+  overflow-wrap: normal;
+  word-break: normal;
+  hyphens: manual;
+}
+
+.single-article.guide-page .content th a {
+  overflow-wrap: normal;
+  word-break: normal;
+  hyphens: none;
+}
+
+/* important: beforeprint classes must beat the screen disclosure rules outside print media. */
+.guide-page .guide-shop-hours>section.guide-print-omit,.guide-page.guide-print-selected .content>:not(#aukioloajat),.guide-page.guide-print-selected #aukioloajat>:not(h2):not(.guide-shop-hours),.guide-page.guide-print-selected>header .guide-contents,.guide-page.guide-print-selected>header>p:not(.lead) {
+  display: none!important;
+}
+
+@media print {
+/* important: Print must override screen layout and inline table dimensions in Chromium. */
+.guide-page details::details-content {
+  content-visibility: visible!important;
+  display: block!important;
+}
+}
+
+@media print {
+/* important: Print must override screen layout and inline table dimensions in Chromium. */
+.single-article.guide-page .content :is(th,td) {
+  overflow-wrap: normal!important;
+  word-break: normal!important;
+  hyphens: manual!important;
+}
+}
+
+@media print {
+/* important: Print must override screen layout and inline table dimensions in Chromium. */
+.single-article.guide-page .content th {
+  hyphens: none!important;
+}
+}
+
+@media print {
+/* important: Print must override screen layout and inline table dimensions in Chromium. */
+.guide-page .guide-town-jump,.guide-page .guide-share {
+  display: none!important;
+}
+}
+
+@media print {
+.guide-page .guide-shop-hours>section {
+  break-before: auto;
+}
+}
+
+@media print {
+.guide-page .guide-shop-hours h3 {
+  break-after: avoid;
+}
+}

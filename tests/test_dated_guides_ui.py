@@ -5,7 +5,7 @@ import tempfile
 import unittest
 from ops import reader_check as reader
 from ops.browser_check import browser, guard_requests
-from news_mvp import site
+from news_mvp import site, styles
 from news_mvp.store import database
 from guide_helpers import render_at
 
@@ -18,10 +18,9 @@ class GuidePrinting(unittest.TestCase):
             folder = Path(temporary)
             (folder/'portal.js').write_bytes((root/'static/portal.js').read_bytes())
             (folder/'print.js').write_bytes((root/'static/guide-print.js').read_bytes())
-            (folder/'guide.css').write_bytes((root/'static/guide-dates.css').read_bytes())
-            (folder/'style.css').write_bytes((root/'static/style-readability.css').read_bytes())
+            (folder/'style.css').write_bytes(styles.build(root/'static'))
             (folder/'index.html').write_text('''<!doctype html><meta charset="utf-8">
-<link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/guide.css"><main><article class="guide-page single-article">
+<link rel="stylesheet" href="/style.css"><main><article class="guide-page single-article">
 <div class="content"><section id="events"><details id="history"><summary>Aiemmat</summary>
 <div class="guide-summary-table"><table><tr><th>Viikko</th><td>9</td></tr></table></div></details></section>
 <section id="aukioloajat"><h2>Aukioloajat</h2><p id="common">Muut kaupungit ja yleiset tiedot</p>

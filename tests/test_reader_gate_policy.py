@@ -1,3 +1,4 @@
+from style_support import css as stylesheet_css
 """Offline release policy checks; rendered checks run in ops.reader_browser_fixtures."""
 from datetime import datetime, timezone
 import json
@@ -119,7 +120,7 @@ class DifferentialGate(unittest.TestCase):
         # 23 Dec: a weather story led the front page and its blue label counted as a non-white area.
         # A change of lead between sections would have refused a sound release.
         import re
-        css=(Path(__file__).parent.parent/'static/css/portal-overhaul.css').read_text()
+        css=stylesheet_css()
         used={'rgb(%d, %d, %d)'%tuple(int(c[i:i+2],16) for i in (0,2,4)) for c in re.findall(
             r'\.portal-lead__category--\w+[^{]*\{\s*--category-accent-light:\s*#([0-9a-fA-F]{6})',css)}
         entry=next(e for e in reader.DESIGN['entries'] if e['selector']=='.portal-lead__category')

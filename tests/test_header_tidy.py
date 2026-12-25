@@ -1,3 +1,4 @@
+from style_support import css as stylesheet_css
 """Focused contracts for the approved tidy header."""
 
 import unittest
@@ -30,8 +31,8 @@ class HeaderTidyTests(unittest.TestCase):
         header = rendered.split("</header>", 1)[0]
         self.assertNotIn("portal-weather", header)
         self.assertIn("portal-search--wide", header)
-        css = (site.ROOT / "static/css/portal-overhaul.css").read_text()
-        self.assertIn(".portal-search--wide { width: 100%; max-width: 560px; }", css)
+        css = stylesheet_css()
+        self.assertIn(".portal-search--wide{width:100%;max-width:560px}", css)
 
 
 if __name__ == "__main__":

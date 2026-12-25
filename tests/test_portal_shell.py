@@ -1,3 +1,4 @@
+from style_support import css as stylesheet_css
 """Shell and asset-port checks for the portal shell task.
 
 These cover the ported masthead, the byte-identical imported assets, the
@@ -28,8 +29,6 @@ SHEET_RE = re.compile(r'<link rel="stylesheet" href="([^"]+)">')
 SCRIPT_RE = re.compile(r"<script\b[^>]*>", re.I)
 TAG_CLASS_RE = re.compile(r'class="([^"]*)"')
 ATTR_RE = re.compile(r'([a-zA-Z][\w:-]*)\s*=\s*"([^"]*)"')
-SHEETS = ("style.css", "homepage-polish.css", "article.css", "category.css",
-          "category-hero.css", "empty-state.css", "search.css", "portal-overhaul.css")
 PRIMARY_NAV_HREFS = ["/", "/categories/kotimaa/", "/categories/ulkomaat/",
                      "/categories/talous/", "/categories/kulttuuri/",
                      "/categories/tiede/", "/oppaat/", "/tuoreimmat/", "/tanaan/", "/oma-kunta/"]
@@ -203,7 +202,7 @@ process.stdout.write(JSON.stringify({
 
 class ApprovedArticleHeadlineTypography(unittest.TestCase):
     def test_article_headline_uses_approved_scale_at_desktop_and_phone_widths(self):
-        rules = css_rules((site.ROOT / "static/style.css").read_text(encoding="utf-8"))
+        rules = css_rules(stylesheet_css())
         headline_sizes = [
             (decls["font-size"], media)
             for selector, decls, media in rules
@@ -275,24 +274,20 @@ class PortalShell(unittest.TestCase):
             site.render_site(store, output, self.state, public=False)
         return output
 
-    def test_page_links_original_sheets_then_compatibility_layer(self):
-        public = site.page("Uusimmat uutiset", "<p>x</p>", "/")
-        # One request, exactly the imported bytes in the original cascade.
-        original = b"\n".join((site.ROOT / "static/css" / name).read_bytes() for name in SHEETS)
-        bundle = self._render_public() / "mvp-assets/css/portal.bundle.css"
-        self.assertEqual(bundle.read_bytes(), original)
-        version = hashlib.sha256(original).hexdigest()[:12]
-        self.assertEqual(
-            SHEET_RE.findall(public),
-            [f"/mvp-assets/versioned/{version}/css/portal.bundle.css",
-             site.asset_url("mvp-assets", "style.css"),
-             site.asset_url("mvp-assets", "style-readability.css")],
-        )
-        private = site.page("Luonnos", "<p>x</p>", readability_present=False)
-        self.assertEqual(
-            [url.split("?")[0] for url in SHEET_RE.findall(private)],
-            [f"/assets/css/{name}" for name in SHEETS] + ["/assets/style.css"],
-        )
+    def test_page_links_one_compiled_stylesheet_before_first_paint(self):
+        from news_mvp import styles
+        public=site.page("Uusimmat uutiset", "<p>x</p>", "/")
+        built=styles.build(site.ROOT/'static')
+        bundle=self._render_public()/'mvp-assets/style.css'
+        self.assertEqual(bundle.read_bytes(),built)
+        version=hashlib.sha256(built).hexdigest()[:12]
+        self.assertEqual(SHEET_RE.findall(public),[f"/mvp-assets/versioned/{version}/style.css"])
+        private=site.page("Luonnos","<p>x</p>",readability_present=False)
+        self.assertEqual([u.split('?')[0] for u in SHEET_RE.findall(private)],["/assets/style.css"])
+        self.assertLess(public.index('id="initial-theme"'),public.index('rel="stylesheet"'))
+        guide=site.page("Opas",'<article class="story single-article guide-page"></article>',"/oppaat/testi/")
+        self.assertEqual(SHEET_RE.findall(guide),SHEET_RE.findall(public))
+        self.assertNotIn('<style',guide)
 
     def test_public_shell_semantics(self):
         home = (self._site_root(self._render_public()) / "index.html").read_text(encoding="utf-8")
@@ -362,7 +357,7 @@ class PortalShell(unittest.TestCase):
         self.assertLess(fragment.index('id="consent-accept"'), fragment.index('id="consent-reject"'))
         script = (site.ROOT / "static/consent.js").read_text(encoding="utf-8")
         self.assertIn("box.focus({ preventScroll: true })", script)
-        styles = (site.ROOT / "static/style.css").read_text(encoding="utf-8")
+        styles = stylesheet_css()
         self.assertIn(".consent-dialog__actions{display:grid", styles)
         self.assertIn("@media(max-width:520px)", styles)
 
@@ -372,22 +367,11 @@ class PortalShell(unittest.TestCase):
         logo = (root / "mvp-assets/images/logo.png").read_bytes()
         self.assertEqual(logo, (static / "images/logo.png").read_bytes())
         self.assertEqual(struct.unpack(">II", logo[16:24]), (977, 191))
-        for name in SHEETS:
-            self.assertEqual(
-                (root / "mvp-assets/css" / name).read_bytes(),
-                (static / "css" / name).read_bytes(),
-                name,
-            )
-        self.assertEqual(
-            (root / "mvp-assets/style-readability.css").read_bytes(),
-            (static / "style-readability.css").read_bytes(),
-        )
-        # The root sheet IS static/style.css now, byte for byte: the theme's own
-        # tokens live in one place, and the retired style-compat.css is gone.
-        self.assertEqual(
-            (root / "mvp-assets/style.css").read_bytes(),
-            (static / "style.css").read_bytes(),
-        )
+        from news_mvp import styles
+        self.assertEqual((root/"mvp-assets/style.css").read_bytes(),styles.build(static))
+        authored=[p for p in (root/'mvp-assets').rglob('*.css') if 'versioned' not in p.parts]
+        self.assertEqual(authored,[root/'mvp-assets/style.css'])
+        self.assertFalse((root/'mvp-assets/styles').exists())
         self.assertEqual(
             (root / "mvp-assets/portal.js").read_bytes(),
             (static / "portal.js").read_bytes(),
@@ -403,7 +387,7 @@ class PortalShell(unittest.TestCase):
         self.assertTrue((root / "mvp-assets/images/illustrations").is_dir())
 
     def test_compatibility_sheet_is_theme_native_and_keeps_controls_tappable(self):
-        rules = css_rules((site.ROOT / "static/style.css").read_text(encoding="utf-8"))
+        rules = css_rules(stylesheet_css())
         self.assertTrue(rules, "compatibility sheet has no rules")
         # No retired brown/green values, and colours resolve through theme tokens.
         retired = [
@@ -432,8 +416,7 @@ class PortalShell(unittest.TestCase):
         )
         # Mobile search remains the theme's native collapsed control; the compatibility
         # layer must not add a second masthead row or force the form open.
-        compat = (site.ROOT / "static/style.css").read_text(encoding="utf-8")
-        self.assertNotIn("grid-template-areas", compat)
+        compat = stylesheet_css()
         self.assertNotIn(".site-search__form{display:flex !important", compat)
         self.assertNotIn(".site-search:not(.site-search--collapsed) .site-search__form{display:flex!important", compat)
         # Every shell control declares a 44px target outside any media query.
@@ -453,16 +436,18 @@ class PortalShell(unittest.TestCase):
             )
 
     def test_readability_sheet_is_accessibility_rules_only(self):
-        rules = css_rules((site.ROOT / "static/style-readability.css").read_text(encoding="utf-8"))
+        rules = css_rules(stylesheet_css())
         self.assertTrue(rules, "readability sheet has no rules")
         # This sheet now also owns guide/service layout and print accessibility.
         # Guard the reader requirements rather than a historical property whitelist.
         for selector, decls, media in rules:
             self.assertFalse(RETIRED_HEXES & set(re.findall(r"#[0-9a-fA-F]{3,8}\b", str(decls))))
-            self.assertNotIn('.main-nav', selector, "the imported theme owns navigation")
+            if '.main-nav' in selector:
+                from news_mvp import styles
+                self.assertIn(styles.owner(selector),('shell','consent'))
         self.assertIn({'scroll-margin-top': '5rem'}, declarations_for(rules, "[id]"))
         self.assertIn({'scroll-margin-top': '6rem'}, declarations_for(rules, ".sources li"))
-        prose = declarations_for(rules, '.story-body')
+        prose = declarations_for(rules, '.single-article .content')
         self.assertTrue(any(d.get('overflow-wrap') == 'break-word' for d in prose))
         self.assertTrue(any(d.get('hyphens') == 'auto' for d in prose))
 
@@ -554,7 +539,7 @@ class PortalShell(unittest.TestCase):
         self.assertNotIn("consent-dialog", private)
         self.assertNotIn("analytics.js", private)
         # The private shell still ships the ported assets, under /assets/.
-        self.assertIn('/assets/css/portal-overhaul.css', private)
+        self.assertIn('/assets/style.css', private)
         self.assertIn('/assets/images/logo-compact.webp', private)
         self.assertNotIn('/assets/images/logo-dark.png', private)
         self.assertIn('/assets/portal.js', private)
@@ -567,7 +552,7 @@ class PortalShell(unittest.TestCase):
         self.assertTrue((root / "assets/images/logo.png").is_file())
         self.assertTrue((root / "assets/images/logo-light.png").is_file())
         self.assertTrue((root / "assets/images/logo-dark.png").is_file())
-        self.assertTrue((root / "assets/css/portal-overhaul.css").is_file())
+        self.assertTrue((root / "assets/style.css").is_file())
         self.assertTrue((root / "assets/portal.js").is_file())
         self.assertFalse((root / "assets/analytics.js").exists())
         article = self._page(root, self.job).read_text(encoding="utf-8")

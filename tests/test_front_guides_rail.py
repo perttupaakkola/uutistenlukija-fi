@@ -1,3 +1,4 @@
+from style_support import css as stylesheet_css
 import json
 import re
 import unittest, pathlib
@@ -36,7 +37,7 @@ class FrontGuidesRail(unittest.TestCase):
         self.assertIn('href="/oppaat/">Kaikki oppaat</a>', rail)
 
     def test_three_desktop_rail_modules_stretch_to_one_row_height(self):
-        css = ROOT.joinpath('static/css/portal-overhaul.css').read_text()
+        css = stylesheet_css()
         rules = re.findall(r'\.portal-right-rail\s*\{([^}]*)\}', css)
         three_column_rules = [rule for rule in rules if 'repeat(3' in rule]
         self.assertEqual(len(three_column_rules), 2)

@@ -113,30 +113,24 @@ class FrontpageData(unittest.TestCase):
         import re
         first = site.page('T', 'Body', '/')
         urls = re.findall(r'(?:src|href)="([^"]+\.(?:css|js)[^"]*)"', first)
-        self.assertEqual(len(urls), 8)
-        self.assertEqual(sum(url.endswith('/css/portal.bundle.css') for url in urls), 1)
+        self.assertEqual(len(urls), 6)
+        self.assertEqual(sum(url.endswith('/style.css') for url in urls), 1)
         self.assertEqual(sum(url.endswith('/header.js') for url in urls), 1)
         self.assertTrue(all(re.search(r'/versioned/[0-9a-f]{12}/', url) for url in urls))
 
-        # A file-scoped directive prevents bundling. Every individual sheet
-        # must still be usable and independently versioned in that case.
-        with patch.object(site, 'theme_bundle', return_value=None):
-            fallback = site.page('T', 'Body', '/')
-        original = re.findall(r'(?:src|href)="([^"]+\.(?:css|js)[^"]*)"', fallback)
-        self.assertEqual(len(original), 15)
-        self.assertTrue(all(re.search(r'/versioned/[0-9a-f]{12}/', url) for url in original))
-        self.assertEqual(original, [site.asset_url('mvp-assets', name) for name in site.THEME_SHEETS]
-                         + urls[1:])
+        self.assertEqual(sum('.css' in url for url in urls),1)
 
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
-            (root/'static').mkdir()
-            path = root/'static/style.css'
-            path.write_text('before')
+            from news_mvp import styles
+            for name in styles.SOURCES:
+                source=root/'static'/name;source.parent.mkdir(parents=True,exist_ok=True);source.write_text('')
+            path=root/'static'/styles.SOURCES[1]
+            path.write_text('body{color:red}')
             with patch.object(site, 'ROOT', root):
                 before = site.asset_url('mvp-assets', 'style.css')
                 self.assertEqual(before, site.asset_url('mvp-assets', 'style.css'))
-                path.write_text('after')
+                path.write_text('body{color:blue}')
                 after = site.asset_url('mvp-assets', 'style.css')
                 self.assertNotEqual(before, after)
                 self.assertEqual(before.rsplit('/',1)[1], after.rsplit('/',1)[1])

@@ -1,3 +1,4 @@
+from style_support import css as stylesheet_css
 """Plain article/archive defects identified in the December stories audit."""
 import copy
 import html
@@ -24,7 +25,7 @@ class ArticleUIRepairs(unittest.TestCase):
 
     def test_chart_lead_date_label_has_no_dark_box(self):
         from pathlib import Path
-        css = (Path(site.__file__).parents[1] / 'static/style.css').read_text()
+        css = stylesheet_css()
         rule = '.portal-lead.portal-lead--data-chart .portal-lead__time{background:none;padding-inline:0}'
         self.assertGreater(css.index(rule), css.index('.portal-lead__time{display:inline-block'))
 

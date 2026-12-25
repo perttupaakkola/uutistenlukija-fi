@@ -1,3 +1,4 @@
+from style_support import css as stylesheet_css
 """Owner contract: article-only white surfaces and concise reader notices."""
 import copy
 import json
@@ -66,13 +67,15 @@ class OwnerCleanup(ArticleAndCategoryRendering):
                 check_article(html.replace(rendered, old, 1), packet, draft)
 
     def test_white_rule_is_light_only_and_scoped(self):
-        css = (Path(site.__file__).parents[1] / 'static/style.css').read_text()
+        css = stylesheet_css()
         self.assertIn(':root.reader-page:not([data-theme="dark"]){--bg:#fff;--portal-bg:#fff;background:#fff}', css)
         self.assertIn(':root.reader-page:not([data-theme="dark"]) body.reader-page', css)
         self.assertIn(':root.reader-page:not([data-theme="dark"]) .single-article{background:#fff}', css)
         self.assertNotIn('--bg:#f7f5f0;', css)  # owner rule: site stays white
-        portal_css = (Path(site.__file__).parents[1] / 'static/css/portal-overhaul.css').read_text()
-        self.assertIn('[data-theme="dark"] {\n  --portal-bg: #101214;', portal_css)
+        portal_css = stylesheet_css()
+        from news_mvp import styles
+        dark={p:v for r in styles.rules(portal_css) if r.selector=='[data-theme="dark"]' and not r.context for p,v in styles.declarations(r.body)}
+        self.assertEqual(dark['--portal-bg'],'#101214')
 
 
 if __name__ == '__main__':

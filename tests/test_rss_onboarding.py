@@ -1,3 +1,4 @@
+from style_support import css as stylesheet_css
 """Synthetic credential-free RSS onboarding tests; exact unchanged portal JS."""
 import json, shutil, subprocess, tempfile, unittest
 from pathlib import Path
@@ -65,6 +66,6 @@ class RssOnboarding(unittest.TestCase):
         self.assertNotIn('front-shortcuts',html)
         self.assertIn('portal-lead',html)
         self.assertNotIn('gwene',html.lower())
-        css=(Path(__file__).parents[1]/'static/css/portal-overhaul.css').read_text()
+        css=stylesheet_css()
         self.assertNotIn('#f7f3ee',css)
         self.assertNotIn('type="email"',html)

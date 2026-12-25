@@ -1,3 +1,4 @@
+from style_support import css as stylesheet_css
 import hashlib
 import struct
 import unittest
@@ -7,7 +8,6 @@ from test_portal_shell import css_rules, declarations_for
 
 
 ROOT = Path(__file__).resolve().parents[1]
-COMPATIBILITY_STYLE = ROOT / "static/style.css"
 LOGO = ROOT / "static/images/logo.png"
 MOBILE_SCOPE = ("@media(max-width:600px)",)
 LEAD_SELECTOR = ".portal-lead .portal-lead__body"
@@ -37,16 +37,16 @@ def declarations_in_scope(rules, selector, media):
 class MobileSpacingTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.rules = css_rules(COMPATIBILITY_STYLE.read_text(encoding="utf-8"))
+        cls.rules = css_rules(stylesheet_css())
 
-    def test_mobile_lead_sizes_are_scoped_important_and_full_width(self):
+    def test_mobile_lead_sizes_are_scoped_and_full_width(self):
         self.assertEqual(
             declarations_in_scope(self.rules, LEAD_SELECTOR, MOBILE_SCOPE),
             {
-                "inline-size": "100%!important",
-                "max-inline-size": "100%!important",
-                "width": "100%!important",
-                "max-width": "100%!important",
+                "inline-size": "100%",
+                "max-inline-size": "100%",
+                "width": "100%",
+                "max-width": "100%",
             },
         )
         self.assertEqual(media_scopes_for(self.rules, LEAD_SELECTOR), [MOBILE_SCOPE])
@@ -67,14 +67,14 @@ class MobileSpacingTests(unittest.TestCase):
             media_scopes_for(self.rules, CAPTION_SELECTOR), [(), MOBILE_SCOPE]
         )
 
-    def test_footer_logo_disables_filter_outside_media_queries(self):
+    def test_footer_logo_uses_existing_white_ink_filter_outside_media_queries(self):
         self.assertEqual(
             declarations_in_scope(self.rules, FOOTER_LOGO_SELECTOR, ()),
             {
                 "display": "block",
                 "width": "min(220px,100%)",
                 "height": "auto",
-                "filter": "none",
+                "filter": "brightness(0) invert(1)",
                 "opacity": ".94",
             },
         )

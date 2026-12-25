@@ -213,27 +213,29 @@ class MobileDelivery(unittest.TestCase):
                 responsive.home_candidates([item], root, site.atomic_write)
             self.assertEqual((self.state / self.draft["image"]["local_path"]).read_bytes(), raw)
 
-    def test_bundle_invalidation_and_incompatible_sheet_fallback(self):
-        market = (self.root / "oppaat/joulumarkkinat-2026/index.html").read_text()
-        for markup in (self.home, market, (self.root / site.article_path(self.jobs[0]) / "index.html").read_text()):
-            links = re.findall(r'<link rel="stylesheet" href="([^"]+)">', markup)
-            self.assertEqual(len(links), 3)
-            for url in links:
-                path = url[1:]
-                version = path.split("/versioned/")[1].split("/")[0]
-                self.assertEqual(self.files[path][:12], version)
+    def test_bundle_invalidation_and_incompatible_sources_refuse(self):
+        market=(self.root/"oppaat/joulumarkkinat-2026/index.html").read_text()
+        for markup in (self.home,market,(self.root/site.article_path(self.jobs[0])/"index.html").read_text()):
+            links=re.findall(r'<link rel="stylesheet" href="([^"]+)">',markup)
+            self.assertNotRegex(markup,r'<style(?:\s|>)',"Public CSS belongs in the single built stylesheet")
+            self.assertEqual(len(links),1)
+            path=links[0][1:]
+            self.assertEqual(self.files[path][:12],path.split('/versioned/')[1].split('/')[0])
         with tempfile.TemporaryDirectory() as work:
-            root = Path(work)
-            for name in site.THEME_SHEETS:
-                site.atomic_write(root / name, name)
-            expected = "\n".join(site.THEME_SHEETS).encode()
-            self.assertEqual(site.theme_bundle(root), expected)
-            last = root / site.THEME_SHEETS[-1]
-            last.write_bytes(b"body { background: url(../images/logo.png) }")
-            self.assertNotEqual(site.theme_bundle(root), expected)
-            for directive in (b"@import", b"@CHARSET", b"@namespace", b"\xef\xbb\xbf"):
+            root=Path(work)
+            parts=[]
+            for i,name in enumerate(site.THEME_SHEETS):
+                value=f'.sheet-{i}{{order:{i}}}'
+                site.atomic_write(root/name,value);parts.append(value)
+            expected=('\n'.join(parts)+'\n').encode()
+            self.assertEqual(site.theme_bundle(root),expected)
+            last=root/site.THEME_SHEETS[-1]
+            last.write_bytes(b'body { background: url(images/logo.png) }')
+            self.assertNotEqual(site.theme_bundle(root),expected)
+            self.assertIn(b'url(images/logo.png)',site.theme_bundle(root))
+            for directive in (b'@import',b'@CHARSET',b'@namespace',b'\xef\xbb\xbfbody{color:red}'):
                 last.write_bytes(directive)
-                self.assertIsNone(site.theme_bundle(root))
+                with self.assertRaises(ValueError):site.theme_bundle(root)
 
     @unittest.skipUnless(shutil.which("node"), "Node required for the offline image error test")
     def test_failed_alternate_retries_original_once_even_before_script_load(self):

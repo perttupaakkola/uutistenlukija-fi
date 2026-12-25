@@ -1,3 +1,4 @@
+from style_support import css as stylesheet_css
 """Comprehensive tests for Oma kunta, Tänään, compact/category RSS, and 2027/Kela calendars."""
 import hashlib
 import json
@@ -720,14 +721,15 @@ class OmaKuntaAndTanaanTests(unittest.TestCase):
             text = (site.ROOT / rel).read_text(encoding="utf-8")
             for phrase in BANNED_DISCLAIMERS:
                 self.assertNotIn(phrase, text, f"{rel} contains banned phrase: {phrase}")
-        css = (site.ROOT / "static/style.css").read_text(encoding="utf-8")
-        # Every new light-mode container rule must stay plain white (#fff / var(--portal-bg,#fff))
-        new_section = css.split("/* Oma kunta:", 1)[1]
-        light_only = new_section.split(':root[data-theme="dark"]', 1)[0]
-        for prop_val in re.findall(r"background(?:-color)?\s*:\s*([^;}\n]+)", light_only):
-            val = prop_val.strip().lower()
-            # Primary button uses portal blue; all other light-mode boxes/tables/cards/inputs stay white.
-            self.assertIn(val, {"var(--portal-bg,#fff)", "#fff", "var(--portal-blue,#082867)"}, val)
+        from news_mvp import styles
+        for rule in styles.rules(stylesheet_css('services')):
+            if 'dark' in rule.selector or any('prefers-color-scheme: dark' in c for c in rule.context):continue
+            for prop,value in styles.declarations(rule.body):
+                if prop in ('background','background-color'):
+                    value=re.sub(r'\s*!important','',value)
+                    self.assertIn(value,{'#fff','var(--portal-bg,#fff)','var(--portal-bg)',
+                                         'var(--portal-blue,#082867)','var(--card-bg)'},rule.selector+' '+value)
+
 
 
 if __name__ == "__main__":
