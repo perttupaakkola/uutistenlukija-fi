@@ -13,6 +13,8 @@ from news_mvp.editorial import digest, timestamp
 
 RELEASES = json.loads((Path(__file__).parent / 'fixtures' / 'official_sources'
                        / 'public_body_breaches_20261223.json').read_text())
+THEFTS = json.loads((Path(__file__).parent / 'fixtures' / 'official_sources'
+                     / 'public_body_data_theft_20261223.json').read_text())
 NOW = timestamp('2026-12-24T07:15:00Z')
 
 
@@ -68,6 +70,25 @@ class BreachSelectionTests(unittest.TestCase):
         body = ('Kaupungin järjestelmässä havaittiin tietoturvaloukkaus. '
                 'Henkilötietoja ei ole vuotanut. Aineistot eivät ole vaarantuneet.')
         self.assertEqual(consequence.breach('Tietoturvaloukkaus kaupungin järjestelmässä', body), '')
+
+    def test_downloaded_personal_data_is_exposed_not_an_outage(self):
+        # 25 Dec 07:34 UTC: Soite's release scored 5 as an outage and lost the slot to Helsinki's 5.
+        for provider, source in THEFTS.items():
+            with self.subTest(provider):
+                decision = consequence.assess(packet(provider, source), NOW)
+                self.assertTrue(decision.eligible)
+                self.assertEqual(decision.pressure[1], 'Data already exposed')
+                self.assertGreater(decision.total, decide('helsinki').total)
+
+    def test_taken_data_needs_a_taker_and_a_plain_statement(self):
+        title, start = 'Tietomurto kaupungin palvelussa', 'Palvelussa havaittiin tietomurto. '
+        for sentence, expected in (
+                ('Asiakkaiden henkilötiedot on varastettu.', 'exposed'),
+                ('Murtautuja on kopioinut hen\u00adki\u00adlö\u00adtie\u00adto\u00adja.', 'exposed'),
+                ('Murtautuja ei ole ladannut tietoja.', ''),
+                ('Jos olet ladannut lomakkeelta tietoja, vaihda salasana.', '')):
+            with self.subTest(sentence):
+                self.assertEqual(consequence.breach(title, start + sentence), expected)
 
     def test_guidance_exercises_and_old_events_are_not_breaches(self):
         for title, body in (

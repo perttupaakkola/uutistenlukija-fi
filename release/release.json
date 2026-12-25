@@ -3,7 +3,7 @@
   "hermes_step": 5,
   "origin": "https://uutistenlukija.fi",
   "ga4_id": "G-35XERS8V6J",
-  "source_commit": "8e12a3a843a31b9fd15fc067727d1e76bb85cbe5",
+  "source_commit": "debf641b973f89949c09be38325c32249a78552e",
   "job_id": "bb4e7b01c85049e1d407089b3cf8ddae86108ebaca563a73f6d98d93ac1530c6",
   "packet_sha256": "4c22cf94ac31fa3608731bbb3303dfcb3a85cf97b5e3cc0b3fca98b96d65a03e",
   "draft_sha256": "4e35f90abea7972e832a1e1d137d8f9c9e5b3d942f659359c8e979ba52275314",
@@ -13,9 +13,7 @@
     "policy_sha256": "e6deae40a5a9b26d7e85ad9fe34f4204cfd3948180e8aae1f0c39d75e519c758",
     "provenance_sha256": "0bcb3b9d89c622f2e08556abf3c5151d751ea09659e41d1d845a947fdbe7dfc5"
   },
-  "new_article_files": [
-    "uutiset/helsingin-kaupungin-laskujen-maksut-voivat-viivastya-bb4e7b01c850/index.html"
-  ],
+  "new_article_files": [],
   "files": {
     "0bce47347326f83e8507a46c6b0c3bdb.txt": "f1a2b584ad8690f8447736e1c18c93360e63182fd2e6fe49ec7359a97c9b40c5",
     "404.html": "5c0f56aacf9496adab98225d8192b6b8194dee67d64f6664a6ec0d8da4046b85",
@@ -6071,7 +6069,11 @@
     "uutiset/zelenskyin-vierailu-katkaisee-liikennetta-helsingissa-6d2e6fa949b4/index.html": "236d91e8ef00d1e40b0e04087932e4d32d412c5a120ff996558cf1a21a6aed2b",
     "uutiset/zelenskyin-vierailu-paattyi-liikenne-palautuu-normaaliksi-6fab564c2db2/index.html": "8bbf48146c02ffc3c9431283e7ce47250d101328fcbae7b4d01c04d21edda24b"
   },
-  "schema_version": 2,
+  "schema_version": 4,
+  "release_kind": "site_refresh",
+  "anchor_job_id": "bb4e7b01c85049e1d407089b3cf8ddae86108ebaca563a73f6d98d93ac1530c6",
+  "anchor_article_file": "uutiset/helsingin-kaupungin-laskujen-maksut-voivat-viivastya-bb4e7b01c850/index.html",
+  "style_sha256": "33b7591ea4764f1bc2c48ed7d4e930d170d34c23aef5f03adaac22b385b6f233",
   "packet": {
     "fixture": false,
     "image": {
@@ -6917,5 +6919,6 @@
     },
     "omitted_aliases": [],
     "missing_previous_assets": []
-  }
+  },
+  "refresh_request": "93f8d124296f5c47478efbfc3aee9021128c2b5276df3ca4682ed53f886f2db5"
 }

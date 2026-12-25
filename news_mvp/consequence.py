@@ -122,6 +122,14 @@ _BREACH_BACKGROUND = re.compile(
 _EXPOSED = re.compile(
     r"(?:tieto(?:ja|jen|nsa)?|tiedot|aineisto\w*|henkilötunnu\w*)\b.{0,90}\b(?:päätynyt|vuotan\w*|vaarantu\w*)|"
     r"pääs(?:syt|tä) käsiksi|\bvuotan(?:ut|eet|ee\w*)\b.{0,60}(?:tieto|aineisto|henkilötunnu)", re.I)
+# "ulkopuolinen taho on ladannut lomakkeille tallennettuja tietoja" (Fimlab, 22-23 Dec 2026):
+# taken data is exposed data, also when the issuer never writes "vuotanut".
+_TAKEN = re.compile(
+    r"\b(?:ladan(?:nut|neet)|varasta(?:nut|neet)|kopioi(?:nut|neet)|vienyt|vieneet|saanut haltuunsa)\b"
+    r".{0,60}\b(?:\w*tieto(?:ja|jen|nsa|jaan)?|\w*tiedot|aineisto\w*|henkilötunnu\w*)\b|"
+    r"\b(?:\w*tieto(?:ja|jen)|\w*tiedot|aineisto\w*|henkilötunnu\w*)\b.{0,60}"
+    r"\b(?:varastet(?:tu|tiin)|on (?:ladattu|kopioitu|viety))\b", re.I)
+_IF = re.compile(r"^\W*(?:jos|mikäli)\b", re.I)
 _NEGATED = re.compile(r"\b(?:ei|eivät|eikä)\b", re.I)
 _STOPPED = re.compile(r"pois käytöstä|viiväst|viivet|estää|keskeyt|käyttökatko|suljet|"
                       r"\bei(?:vät)? ole käytettävissä", re.I)
@@ -200,12 +208,14 @@ def breach(title, body):
     Guidance, exercises, statistics and restored services are not new breaches, and a sentence that
     denies a leak ("tietoja ei ole vuotanut") never counts as exposure.
     """
+    title, body = title.replace("\u00ad", ""), body.replace("\u00ad", "")  # ePressi hyphenates words
     lead = title + "\n" + body[:700]
     if (not _BREACH.search(lead) or not _BREACH_HAPPENED.search(body)
             or _BREACH_BACKGROUND.search(title)):
         return ""
     sentences = re.split(r"(?<=[.!?])\s+|\n", title + "\n" + body)
-    if any(_EXPOSED.search(part) and not _NEGATED.search(part) for part in sentences):
+    if any((_EXPOSED.search(part) or (_TAKEN.search(part) and not _IF.search(part)))
+           and not _NEGATED.search(part) for part in sentences):
         return "exposed"
     return "disrupted" if _STOPPED.search(body) else ""
 
