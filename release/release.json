@@ -4,25 +4,389 @@
   "origin": "https://uutistenlukija.fi",
   "ga4_id": "G-35XERS8V6J",
   "source_commit": "4a71f1f8456658181f64304d6091b161fe7ead0f",
-  "job_id": "5c06b0cebbf87dc45885f87db421c0c2d4bc31a5af1cfb5b258644a04df6a2c7",
-  "packet_sha256": "60cd57bbefef2eb71010ce3efe717ca66ceced2d4c6e55f3158a64763805b4e0",
-  "draft_sha256": "19ab6ceece5d629755c1791f0331c700c0c7f1caf683ed5637192a69fc4b0334",
-  "image_sha256": "798af15099c877ab251b845d1e491d4fca15e174d42c027e8674a032eadd46c4",
+  "job_id": "07f9068133fa026bc89c8b9cb76833f9edca6d30b71a28fa792c6078f2d873de",
+  "packet_sha256": "05a5af97c8b9833815c54438bf3b71e9f8096b0c1f4f43e5fdc00ade57c7a24a",
+  "draft_sha256": "bea3977cc643f40db20971f67f2e91a6c77b2d6dc79d2e6736d9a25b91c3ae96",
+  "image_sha256": "b8adcd0facc5afa71d1c09df4561b349a7d63d9811282a2f73c3a581ec6ad954",
   "text_only": {
     "policy": "official-text-v1",
     "policy_sha256": "e6deae40a5a9b26d7e85ad9fe34f4204cfd3948180e8aae1f0c39d75e519c758",
-    "provenance_sha256": "d4c19b2c5cca5902c53ad074f05dd3113b7aec7c76eaa39ef8182874ecbb820d"
+    "provenance_sha256": "79c82d5099e436b9e4d8dc2ad9b06528ab06a91facd23865734dac9ca8ac4d3a"
   },
-  "new_article_files": [],
+  "stock_image": {
+    "alt": "Kuvituskuva: Laitekaapin metallisten verkkolaitteiden edessä risteilee runsaasti sinisiä, valkoisia ja punaisia kaapeleita.",
+    "caption": "Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.",
+    "classifier_output": {
+      "category": "Kotimaa",
+      "concepts": [
+        {
+          "depictable_scene": "Imatran kaupungintalon todellinen julkisivu ulkoa kuvattuna, rakennus selvästi kuvan pääaiheena ympäröivän piha- tai katualueen kanssa.",
+          "must_avoid": [
+            "other city's town hall",
+            "Imatra rapids or hotel as main subject",
+            "generated imitation of the real building"
+          ],
+          "must_show": [
+            "Imatra city hall building exterior"
+          ],
+          "rank": 1,
+          "safe_to_generate": false,
+          "search_queries": [
+            "Imatran kaupungintalo",
+            "Imatra city hall",
+            "Imatra town hall building exterior",
+            "Imatran kaupungintalo julkisivu"
+          ],
+          "subject": "Imatran kaupunki: kaupungintalon rakennus"
+        },
+        {
+          "depictable_scene": "Toimistopöydällä on avoin kannettava tietokone, jonka näyttö on tumma, ja sen vieressä pino valkoisia ikkunallisia kirjekuoria. Pehmeä päivänvalo osuu pöydän pintaan, ja tausta on epäterävä.",
+          "must_avoid": [
+            "people, faces, hands or other body parts",
+            "readable text, logos or company names",
+            "hooded hacker imagery",
+            "charts, graphs, bars and curves"
+          ],
+          "must_show": [
+            "open laptop with dark screen",
+            "stack of white window envelopes"
+          ],
+          "rank": 2,
+          "safe_to_generate": true,
+          "search_queries": [
+            "laptop envelopes desk",
+            "window envelopes stack",
+            "invoice envelopes laptop office desk",
+            "laskut kirjekuoret pöytä"
+          ],
+          "subject": "Kaupungin laskutustietoja: kannettava tietokone ja laskukirjekuoria"
+        },
+        {
+          "depictable_scene": "Lähikuva palvelinkaapista laitetilassa: päällekkäin asennettuja metallirunkoisia palvelimia, verkkokaapeleita kytkettyinä liitäntöihin ja pieniä merkkivaloja.",
+          "must_avoid": [
+            "people, faces, hands or other body parts",
+            "readable text, logos or company names",
+            "hooded hacker imagery",
+            "charts, graphs, bars and curves"
+          ],
+          "must_show": [
+            "server rack with metal units",
+            "network cables plugged into ports"
+          ],
+          "rank": 3,
+          "safe_to_generate": true,
+          "search_queries": [
+            "server rack cables",
+            "network cables server",
+            "data center server rack close-up",
+            "palvelinkaappi verkkokaapelit"
+          ],
+          "subject": "Palvelinlaitteita tietomurrossa: järjestelmän tekninen ympäristö"
+        }
+      ],
+      "version": "article-first-v1"
+    },
+    "credit": "Photo by Kim Scarborough from Chicago, IL on Wikimedia Commons",
+    "depicted": null,
+    "generated": false,
+    "hotlink": false,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "local_path": "media/b8adcd0facc5afa71d1c09df4561b349a7d63d9811282a2f73c3a581ec6ad954.jpg",
+    "pixel_review": {
+      "alt_fi": "Laitekaapin metallisten verkkolaitteiden edessä risteilee runsaasti sinisiä, valkoisia ja punaisia kaapeleita.",
+      "approved": true,
+      "article_text_sha256": "ee920ea1ba09d8787be9b732d7109d0b0f7b0f0633c094291b1e720f5537e9f4",
+      "concept_sha256": "d7be9feb1a94d0c927b877ca888f7b092325a06560401b5cf259e895b1025460",
+      "description": "A rack of stacked metal network equipment is largely covered by tangled blue, white and red cables, with cables connected along a row of ports.",
+      "fit_score": 8,
+      "image_sha256": "b8adcd0facc5afa71d1c09df4561b349a7d63d9811282a2f73c3a581ec6ad954",
+      "model": "codex-oauth:gpt-6.1-sol",
+      "must_show_visible": [
+        true,
+        true
+      ],
+      "no_people": true,
+      "reason": "The visible equipment rack and connected network cables match the selected technical environment and illustrate infrastructure relevant to the data breach story. They do not establish any connection to Imatra or Basware or document the reported breach. Dense cabling obscures much of the equipment.",
+      "reviewed_at": "2026-12-25T11:33:35.177193+00:00",
+      "source_context": {
+        "image_sha256": "b8adcd0facc5afa71d1c09df4561b349a7d63d9811282a2f73c3a581ec6ad954",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "photo_id": "wikimedia-22948476",
+        "photo_url": "https://commons.wikimedia.org/wiki/File:Server%20Rack%20with%20Spaghetti-Like%20Mass%20of%20Network%20Cables.jpg",
+        "photographer": "Kim Scarborough from Chicago, IL",
+        "provider": "wikimedia",
+        "title": "Server Rack with Spaghetti-Like Mass of Network Cables.jpg"
+      },
+      "source_context_sha256": "add035a34280ab506d17e87b91260032e91dd6498eacf23aaf29d504799c305c",
+      "text_audit": {
+        "examples": [],
+        "readable_text_present": false
+      }
+    },
+    "pixels": {
+      "height": 1440,
+      "mode": "RGB",
+      "variance": 5714.2,
+      "width": 1920
+    },
+    "relevance_check": {
+      "accepted": true,
+      "evidence": "A rack of stacked metal network equipment is largely covered by tangled blue, white and red cables, with cables connected along a row of ports.",
+      "matched": [
+        "cables",
+        "metal",
+        "network",
+        "ports",
+        "rack"
+      ],
+      "method": "vision",
+      "reason": "Exact-pixel full-article score meets the 8/10 threshold"
+    },
+    "selection_evidence": {
+      "article_text_sha256": "ee920ea1ba09d8787be9b732d7109d0b0f7b0f0633c094291b1e720f5537e9f4",
+      "decision_sha256": "795f22f05fd2b537dfd952d5888ea3e4de58296210f4f0af18bed1bfd0343828",
+      "minimum_real_fit": 8,
+      "searches": [
+        {
+          "candidates": [],
+          "concept_rank": 1,
+          "outcome": "no_qualifying_candidate",
+          "provider": "pexels",
+          "queries": [
+            "Imatran kaupungintalo",
+            "Imatra city hall",
+            "Imatra town hall building exterior"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 1,
+          "outcome": "no_qualifying_candidate",
+          "provider": "unsplash",
+          "queries": [
+            "Imatran kaupungintalo",
+            "Imatra city hall",
+            "Imatra town hall building exterior"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 1,
+          "outcome": "no_qualifying_candidate",
+          "provider": "wikimedia",
+          "queries": [
+            "Imatran kaupungintalo",
+            "Imatra city hall",
+            "Imatra town hall building exterior"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 1,
+          "outcome": "no_qualifying_candidate",
+          "provider": "google",
+          "queries": [
+            "Imatran kaupungintalo",
+            "Imatra city hall",
+            "Imatra town hall building exterior"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 2,
+          "outcome": "no_qualifying_candidate",
+          "provider": "pexels",
+          "queries": [
+            "laptop envelopes desk",
+            "window envelopes stack",
+            "invoice envelopes laptop office desk"
+          ]
+        },
+        {
+          "candidates": [
+            {
+              "approved": false,
+              "fit_score": 5,
+              "image_sha256": "655b77a5d12d3cbaec08237921f4705d12efc38bfd7c52805b39c7627a69fdf8",
+              "license": "Unsplash License",
+              "reason": "The laptop provides only a broad office connection to the article about a possible municipal billing data leak. The required stack of white window envelopes is absent, and the scene does not visibly establish billing, Basware or the municipality. Readable planner text and a cup logo also conflict with the selected concept. One or more required conc",
+              "source_url": "https://unsplash.com/photos/gray-and-black-laptop-computer-on-white-table-RaYjMmmaSCA?utm_source=uutistenlukija&utm_medium=referral"
+            },
+            {
+              "approved": false,
+              "fit_score": 5,
+              "image_sha256": "1663f7b82eeb583960596fcb48ae4790cb594dd18e63bfbca865f52efc465a1d",
+              "license": "Unsplash License",
+              "reason": "The dark-screen laptop matches one required element, but the stack of white window envelopes is absent. The generic desk scene offers only broad computer-related context and does not concretely illustrate the city's billing data, Basware system or reported breach. One or more required concept elements are not visible.",
+              "source_url": "https://unsplash.com/photos/a-laptop-computer-sitting-on-top-of-a-wooden-desk--Px5V6LDxCo?utm_source=uutistenlukija&utm_medium=referral"
+            },
+            {
+              "approved": false,
+              "fit_score": 4,
+              "image_sha256": "2b437ecafd115e4dc3055e5c6347b635ccaafbccb6f512f4cf7b7adaf87c8e29",
+              "license": "Unsplash License",
+              "reason": "The computer provides only a broad technology connection to the reported billing data breach. Its screen is light and displays code, and the required stack of white window envelopes is absent. Nothing visible establishes a connection to the city's billing system or the breach. One or more required concept elements are not visible.",
+              "source_url": "https://unsplash.com/photos/laptop-notebook-phone-and-mug-on-desk-5qk-I8wqBgs?utm_source=uutistenlukija&utm_medium=referral"
+            },
+            {
+              "approved": false,
+              "fit_score": 5,
+              "image_sha256": "0a763d936fc5122860dd971fac12d6df6ceba0875a3e08ede4fd3337fb46ffc2",
+              "license": "Unsplash License",
+              "reason": "The laptop provides only a broad office and computing connection to the billing data breach article. The required stack of white window envelopes is absent, and the visible scene does not concretely illustrate the city's billing system or breach. One or more required concept elements are not visible.",
+              "source_url": "https://unsplash.com/photos/macbook-pro-white-ceramic-mugand-black-smartphone-on-table-cckf4TsHAuw?utm_source=uutistenlukija&utm_medium=referral"
+            }
+          ],
+          "concept_rank": 2,
+          "outcome": "no_qualifying_candidate",
+          "provider": "unsplash",
+          "queries": [
+            "laptop envelopes desk",
+            "window envelopes stack",
+            "invoice envelopes laptop office desk"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 2,
+          "outcome": "no_qualifying_candidate",
+          "provider": "wikimedia",
+          "queries": [
+            "laptop envelopes desk",
+            "window envelopes stack",
+            "invoice envelopes laptop office desk"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 2,
+          "outcome": "no_qualifying_candidate",
+          "provider": "google",
+          "queries": [
+            "laptop envelopes desk",
+            "window envelopes stack",
+            "invoice envelopes laptop office desk"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 3,
+          "outcome": "no_qualifying_candidate",
+          "provider": "pexels",
+          "queries": [
+            "server rack cables",
+            "network cables server",
+            "data center server rack close-up"
+          ]
+        },
+        {
+          "candidates": [
+            {
+              "approved": false,
+              "fit_score": 6,
+              "image_sha256": "b8722217c381fb76049a43cc648077a370cfe43d4ceac6a52315ad49282cd8e0",
+              "license": "Unsplash License",
+              "reason": "The rack and connected cables match the selected technical scene, but provide only contextual relevance to the reported Basware breach and possible disclosure of Imatra billing data. Nothing visible connects this equipment to those systems. Readable labels also conflict with the concept's text restriction.",
+              "source_url": "https://unsplash.com/photos/fiber-optic-cables-in-network-switch-eVWWr6nmDf8?utm_source=uutistenlukija&utm_medium=referral"
+            },
+            {
+              "approved": false,
+              "fit_score": 5,
+              "image_sha256": "81541c31a5fd76c37fd9dddefc11276bd5b2b736aa3689e8f0cfd4031701b66b",
+              "license": "Unsplash License",
+              "reason": "The image matches the selected server-rack concept, but provides only broad technical context for the article. Nothing visible connects the equipment to the city's billing system, Basware, or the reported breach. Visible labels and logos also conflict with the concept's exclusions.",
+              "source_url": "https://unsplash.com/photos/a-rack-of-servers-in-a-server-room-2JJ3wBHu4_0?utm_source=uutistenlukija&utm_medium=referral"
+            },
+            {
+              "approved": false,
+              "fit_score": 7,
+              "image_sha256": "0eddce75509e4380f38bda35f2083b6881db52332cda2762720c05fcde483f22",
+              "license": "Unsplash License",
+              "reason": "The image matches the selected technical scene but provides only general infrastructure context for the article. Nothing visible connects the equipment to Imatra, Basware or the affected billing system. Small readable equipment labels also conflict with the concept's text restriction.",
+              "source_url": "https://unsplash.com/photos/a-bunch-of-wires-that-are-connected-to-a-server-T-IN5o3kxyA?utm_source=uutistenlukija&utm_medium=referral"
+            },
+            {
+              "approved": false,
+              "fit_score": 4,
+              "image_sha256": "0b92895de35992f9e1cc9538de8ce42098d20dc074c9bf1028ec46977488b85a",
+              "license": "Unsplash License",
+              "reason": "The visible structure resembles the rear of a modular display wall rather than a server rack. The cables cannot clearly be identified as network cables plugged into server ports. It provides only a broad technology connection to the article and does not establish the selected server environment. One or more required concept elements are not visible",
+              "source_url": "https://unsplash.com/photos/cables-and-wires-on-display-panels-3Nwt6w-KU3E?utm_source=uutistenlukija&utm_medium=referral"
+            }
+          ],
+          "concept_rank": 3,
+          "outcome": "no_qualifying_candidate",
+          "provider": "unsplash",
+          "queries": [
+            "server rack cables",
+            "network cables server",
+            "data center server rack close-up"
+          ]
+        },
+        {
+          "candidates": [
+            {
+              "approved": true,
+              "fit_score": 8,
+              "image_sha256": "b8adcd0facc5afa71d1c09df4561b349a7d63d9811282a2f73c3a581ec6ad954",
+              "license": "CC BY-SA 2.0",
+              "reason": "The visible equipment rack and connected network cables match the selected technical environment and illustrate infrastructure relevant to the data breach story. They do not establish any connection to Imatra or Basware or document the reported breach. Dense cabling obscures much of the equipment.",
+              "source_url": "https://commons.wikimedia.org/wiki/File:Server%20Rack%20with%20Spaghetti-Like%20Mass%20of%20Network%20Cables.jpg"
+            }
+          ],
+          "concept_rank": 3,
+          "outcome": "accepted",
+          "provider": "wikimedia",
+          "queries": [
+            "server rack cables",
+            "network cables server",
+            "data center server rack close-up"
+          ]
+        }
+      ],
+      "selected": {
+        "concept_rank": 3,
+        "fit_score": 8,
+        "image_sha256": "b8adcd0facc5afa71d1c09df4561b349a7d63d9811282a2f73c3a581ec6ad954",
+        "kind": "real"
+      },
+      "version": "article-first-v1"
+    },
+    "sha256": "b8adcd0facc5afa71d1c09df4561b349a7d63d9811282a2f73c3a581ec6ad954",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Server%20Rack%20with%20Spaghetti-Like%20Mass%20of%20Network%20Cables.jpg",
+    "stock_provenance": {
+      "attribution": {
+        "changes": "Tallennettu JPEG-muodossa; kuvan sisältöä ei muokattu.",
+        "title": "Server Rack with Spaghetti-Like Mass of Network Cables.jpg"
+      },
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Server_Rack_with_Spaghetti-Like_Mass_of_Network_Cables.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "photo_id": "wikimedia-22948476",
+      "photo_url": "https://commons.wikimedia.org/wiki/File:Server%20Rack%20with%20Spaghetti-Like%20Mass%20of%20Network%20Cables.jpg",
+      "photographer": "Kim Scarborough from Chicago, IL",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:Server%20Rack%20with%20Spaghetti-Like%20Mass%20of%20Network%20Cables.jpg",
+      "provider": "wikimedia",
+      "query": "network cables server",
+      "retrieved_at": "2026-12-25T11:33:21Z"
+    },
+    "stock_provenance_sha256": "aa5995949a8fe8077626f3f727eb3c0bf03bde27511b4c8192b61f3cfc56c813",
+    "url": "https://uutistenlukija.fi/media/b8adcd0facc5afa71d1c09df4561b349a7d63d9811282a2f73c3a581ec6ad954.jpg"
+  },
+  "new_article_files": [
+    "uutiset/imatran-laskutustietoja-voinut-vuotaa-tietomurrossa-07f9068133fa/index.html"
+  ],
   "files": {
     "0bce47347326f83e8507a46c6b0c3bdb.txt": "f1a2b584ad8690f8447736e1c18c93360e63182fd2e6fe49ec7359a97c9b40c5",
     "404.html": "f4fa36641869f305eb51360d1b1fe2c4756b7b7286f8946706893a4e92d0abed",
     "_headers": "c65e248aebffe3b1e6da7873e604839612b4722ba24ba95c90bba8efeeadde90",
     "_redirects": "397d0ee9b2ad10f240cc61ea359c7b0b199e7c3a8aacb6a676f6b9648772be7a",
     "ai-kuvat/index.html": "e4130ce78ebdea69deddce0700c847414083c71ab1aa98ae1c6dd24d39bad0e8",
-    "assets/search-index.json": "56960a60206567c85deb029d80923eac92c632c7ae55b14cba23457561d59472",
-    "categories/kotimaa/index.html": "97f3824bf6dce62c10b54313a4c1aa00e86fccb6093a1c30f2ca2cb12fe966f0",
-    "categories/kotimaa/rss.xml": "a99deaeed8b2d8ff01ecce9a7ee502a96c7ce7ea137ef449dd7909b733f7633e",
+    "assets/search-index.json": "ae3e9eb3ed0296eb2f06b3a7d3edf82ebf55545b694b3ef4dffc8381e49eb4ce",
+    "categories/kotimaa/index.html": "8d5eb8200d2013f75ab40ccb6c763f9726b8e878ea2cfb7c05f0706223d1a71e",
+    "categories/kotimaa/rss.xml": "3b1087a0a417ab9ec0c0f683128c73d34d0424f7382a5b4f7c1b659b71a81f9c",
     "categories/kotimaa/sivu/10/index.html": "4449787265534a71a894cd0f32368b97296293881f787bb545457f474eda209b",
     "categories/kotimaa/sivu/11/index.html": "e91b42a11ad43ef69edc961d91c310814e2e020ead4081f6800937e605fbd178",
     "categories/kotimaa/sivu/12/index.html": "9a2f34a8668404c3ed8c43bef9fd39b9c608a90c2309bb67cf9f464e050d7a2c",
@@ -81,7 +445,7 @@
     "data/junavahti-history.json": "c8ae4a7dc16c18c10c8586ec934fa3a615bb029de5aaa3f747b65d57581de77c",
     "favicon.ico": "a3e9191f39ad1a254e6e26137eb27fc6d897c45aab4d70c57aa3bfd30848be9f",
     "haku/index.html": "46780203c39a144976472bcdc82cb5a249d6a32d4327e4f5e2d2ce8aeedcd4e0",
-    "index.html": "95a5f7c9b4a00cfdc2aafaadb905cc9001272e6b4d4151ce0931dd3668cdccc6",
+    "index.html": "5a37b992cd1d4eb049d3876c268d300071b331fac6cc4bf387b0da92687d8ffe",
     "junavahti/index.html": "27e958c097155cbb4f92669abd61d325a5c44012f4c97c4d3b919eaf1c427840",
     "junavahti/junavahti.csv": "7823dab2102aadc513a3547b645fe579fd6737b0d964353f3e1fb280b966a59c",
     "kalenteri/kelan-maksupaivat-2027.ics": "650db04fbe559e4eeedfdafa521d078cadd73c39677eb29caec82ec843889f24",
@@ -1137,7 +1501,7 @@
     "mvp-assets/analytics.js": "63a498b0ba3b97e6c692ca1b83b8771fad49c730916aa9eccd9904184040138b",
     "mvp-assets/archive-pages.json": "75a6cd861d29abfda0a26b60b31f2c03720ca8b4297a935f77937862c3b0782f",
     "mvp-assets/article-news.js": "5d246f2de55a5f34591df79695609548b191825fd3c34728b0565bd1552d522b",
-    "mvp-assets/asset-retention.json": "4aee10853622cb18e7a2fc6f96d6bb1e7ab254dde1c0aadf3faa2830425e02e6",
+    "mvp-assets/asset-retention.json": "6a975af70ae59e024352060f0d3eccdb9de87ccca2cb4b5c91ef4eff0c758d0e",
     "mvp-assets/b01f91afc1c26198c04628db1607adacd88d2e48b4545999cbf63fb0c2d9d379.jpg": "b01f91afc1c26198c04628db1607adacd88d2e48b4545999cbf63fb0c2d9d379",
     "mvp-assets/b062616a5820d106f657844d4c81f16b95ba5290c562c49ad52339e4073ec3de.jpg": "b062616a5820d106f657844d4c81f16b95ba5290c562c49ad52339e4073ec3de",
     "mvp-assets/b08421aaeb3d7c0b1b24f701e145184760507aea7f421b08eb81319fb0377693.jpg": "b08421aaeb3d7c0b1b24f701e145184760507aea7f421b08eb81319fb0377693",
@@ -1189,6 +1553,7 @@
     "mvp-assets/b7f14e84c413edf9c67405b2d5182be4879905f269471de902323ff08204e073.jpg": "b7f14e84c413edf9c67405b2d5182be4879905f269471de902323ff08204e073",
     "mvp-assets/b807c814004de093ab8731ecee3dd080f0e394700047f1d53b00f7f8aa63ae12.jpg": "b807c814004de093ab8731ecee3dd080f0e394700047f1d53b00f7f8aa63ae12",
     "mvp-assets/b864612b6e6681022a5a18fd63b0f4cfebd8c5627010c3026db3e30c9a479eb0.jpg": "b864612b6e6681022a5a18fd63b0f4cfebd8c5627010c3026db3e30c9a479eb0",
+    "mvp-assets/b8adcd0facc5afa71d1c09df4561b349a7d63d9811282a2f73c3a581ec6ad954.jpg": "b8adcd0facc5afa71d1c09df4561b349a7d63d9811282a2f73c3a581ec6ad954",
     "mvp-assets/b8cccae784292e409c61927823405fc1058a165589156a111202c278f7baa4ff.jpg": "b8cccae784292e409c61927823405fc1058a165589156a111202c278f7baa4ff",
     "mvp-assets/b9285a83e434390227ef90db58cc2b443252c364662798baca214c7bc29b8795.jpg": "b9285a83e434390227ef90db58cc2b443252c364662798baca214c7bc29b8795",
     "mvp-assets/b92fc86778d03f5c173a6e4d0c0fa879441dd18b4807356c7f5e26b2e631d421.jpg": "b92fc86778d03f5c173a6e4d0c0fa879441dd18b4807356c7f5e26b2e631d421",
@@ -1693,9 +2058,9 @@
     "mvp-assets/images/og-ulkomaat.svg": "cf240120af161c2d7361c0fb6f2d8f6aaea6d59310965f345413d6a25f1f80cb",
     "mvp-assets/images/og-urheilu.svg": "797bb8b906724b791e08a0439c2cb6279a7689c69587ed249f87d5e6e9dfdb6f",
     "mvp-assets/images/publisher-logo.png": "d36ad588267df4482c916c646ea1ece5d2e29af5617660e246994dc0bdc46993",
-    "mvp-assets/latest-stories.json": "63cd10ff8d5ebe9ba0180cb112475be6732dd9cf6d835d56099b071ddd13a5d3",
+    "mvp-assets/latest-stories.json": "941ccc50adcad86f6e343a6619cefc2286f869ef47a1124863441a1c8656aa29",
     "mvp-assets/oma-kunta.js": "2cce2e85747f77f6988c15601464fe2a7767c9acb36af5ed198c2842ef8c6115",
-    "mvp-assets/oma-kunta.json": "cd23b8b1a317258555952505a46e5fa38131d1cdb20c3c5b562c7272a405cc00",
+    "mvp-assets/oma-kunta.json": "792c2b793774647abcd962cabcbcce915e3e2568c1423fddd74f102617609413",
     "mvp-assets/portal.js": "87410e5bdcbcfdb8197168966f30dece5b24ec0dd6d4c39a267160b0e97235cc",
     "mvp-assets/responsive/0056f6edce98b04ee98f3ea449a874d0604c847ecf782d63d2bbdcbc5711bedd-160-d980025da4b565ce57586706852916e4d19b40a625caf63fb391d2389dc73559.jpg": "d980025da4b565ce57586706852916e4d19b40a625caf63fb391d2389dc73559",
     "mvp-assets/responsive/0056f6edce98b04ee98f3ea449a874d0604c847ecf782d63d2bbdcbc5711bedd-320-df20b806d6b76327b448dd40d1a7cdfbcbc4a32ddc5c18205942ffec07643ec8.jpg": "df20b806d6b76327b448dd40d1a7cdfbcbc4a32ddc5c18205942ffec07643ec8",
@@ -3622,6 +3987,9 @@
     "mvp-assets/responsive/b807c814004de093ab8731ecee3dd080f0e394700047f1d53b00f7f8aa63ae12-320-2786bfc155712359ed7d92bf8d46318f74fbe0b8adad03790c46bde8fa913c33.jpg": "2786bfc155712359ed7d92bf8d46318f74fbe0b8adad03790c46bde8fa913c33",
     "mvp-assets/responsive/b864612b6e6681022a5a18fd63b0f4cfebd8c5627010c3026db3e30c9a479eb0-160-f7df51d3dd0bf0d9b157b9841114c446eaaad07160f043a1745d8f74260effec.jpg": "f7df51d3dd0bf0d9b157b9841114c446eaaad07160f043a1745d8f74260effec",
     "mvp-assets/responsive/b864612b6e6681022a5a18fd63b0f4cfebd8c5627010c3026db3e30c9a479eb0-320-e6234bbf0a232734d6c267e580c344890bc1130d06957022dcf7b7a1e52020b8.jpg": "e6234bbf0a232734d6c267e580c344890bc1130d06957022dcf7b7a1e52020b8",
+    "mvp-assets/responsive/b8adcd0facc5afa71d1c09df4561b349a7d63d9811282a2f73c3a581ec6ad954-1280-01e0147d58e2d096a131f84af2973d82eeed58a50f0eec94a0fe610d9898c0f9.jpg": "01e0147d58e2d096a131f84af2973d82eeed58a50f0eec94a0fe610d9898c0f9",
+    "mvp-assets/responsive/b8adcd0facc5afa71d1c09df4561b349a7d63d9811282a2f73c3a581ec6ad954-320-6274f960333faf15dce19092d8b8fa224703b28eecacaf9703233e5010847e07.jpg": "6274f960333faf15dce19092d8b8fa224703b28eecacaf9703233e5010847e07",
+    "mvp-assets/responsive/b8adcd0facc5afa71d1c09df4561b349a7d63d9811282a2f73c3a581ec6ad954-800-849a06031488b2e7752cf01b208c671cafcf5352b472b39b5569402d7a0ea3e4.jpg": "849a06031488b2e7752cf01b208c671cafcf5352b472b39b5569402d7a0ea3e4",
     "mvp-assets/responsive/b8cccae784292e409c61927823405fc1058a165589156a111202c278f7baa4ff-160-70cde60c61aaaeab488c84afaf339639f06b116a289cffb77d4463e3e2072f98.jpg": "70cde60c61aaaeab488c84afaf339639f06b116a289cffb77d4463e3e2072f98",
     "mvp-assets/responsive/b8cccae784292e409c61927823405fc1058a165589156a111202c278f7baa4ff-320-cd7a971bc40cc29d4fd7e6aae1778e86eadf861dd28d674c6c8139b9ba01d30c.jpg": "cd7a971bc40cc29d4fd7e6aae1778e86eadf861dd28d674c6c8139b9ba01d30c",
     "mvp-assets/responsive/b9285a83e434390227ef90db58cc2b443252c364662798baca214c7bc29b8795-160-08c3f0d43041ebf1e04454503678a966faddd805a16428857853a65172a19ced.jpg": "08c3f0d43041ebf1e04454503678a966faddd805a16428857853a65172a19ced",
@@ -4469,7 +4837,7 @@
     "mvp-assets/responsive/ffe1ad8b8cdf278f466f2f1d643cd6aea5028a774b62856acac2220d502d66da-320-43a1578c826bc400338495acb6d436d434f9d1c7beb5ad9b6fa69a0bdf1b4623.jpg": "43a1578c826bc400338495acb6d436d434f9d1c7beb5ad9b6fa69a0bdf1b4623",
     "mvp-assets/responsive/fff5bba226ac75008c92d270c58cb9a1aa786cb9706b34fcea217b81add872c3-160-3902e6f5f39221fa90c763a1d9a0798bbf35d020eba6717cf71109aec6fced22.jpg": "3902e6f5f39221fa90c763a1d9a0798bbf35d020eba6717cf71109aec6fced22",
     "mvp-assets/responsive/fff5bba226ac75008c92d270c58cb9a1aa786cb9706b34fcea217b81add872c3-320-e5a452e8d9baf8a9a0ad892b683e3186f7289501fac631f9c7f22832c0281248.jpg": "e5a452e8d9baf8a9a0ad892b683e3186f7289501fac631f9c7f22832c0281248",
-    "mvp-assets/responsive-progress.json": "484e4fd2efc63577a6ee1a7432cceaabadde92cdc0bbb61e3199b64454c5d399",
+    "mvp-assets/responsive-progress.json": "05d294f8a44ed7fc89a6b83bbad587fcb9d16f27f332c508a7e9372fb8a350a7",
     "mvp-assets/search.js": "9d5f88622e55df56c233c3750f944634289e3e46ef19e79b86556624b34f99a1",
     "mvp-assets/style-readability.css": "2a5ffd4019fc6d67ff00eb53503e238712037c824111c4a9c25367a61270a295",
     "mvp-assets/style.css": "48301f6f8f0a66e263a0ae921ce762fbc9305b33ec0b1eb0d6b3705c4c11b043",
@@ -4498,7 +4866,7 @@
     "mvp-assets/versioned/bc05853eb599/css/category-hero.css": "bc05853eb599b7a3c3ea750467bc1f7ffe45865f4d329c93b61fc0d6ccf202a0",
     "mvp-assets/versioned/c9c2ed02b6b3/style-readability.css": "c9c2ed02b6b3c4594549af2e7937a4611e3987c5293f75233a4ef02bac881ada",
     "mvp-assets/versioned/fb06cc544a2e/header.js": "fb06cc544a2ea64604fb921366cd4282ae9790ceccf61d3ddb61d4e31fa5981a",
-    "oma-kunta/index.html": "8468708c50821c6537ca7fab435480bef21c470ff3f3ebfaaf55ecf59dfd9335",
+    "oma-kunta/index.html": "2700a1463da9b42aa7fbb58868e9fde3eacfc684cf7365fc89d4ec8956a6d3bc",
     "oppaat/adventti-2026/index.html": "2dedf9271f4d073b2fb7e3f557a0591c1b78d064a125d8ab594504f2470447d0",
     "oppaat/adventti-2026/index.md": "11753aa6e848b37b5ad006fa8b74e043ba3f710fd884da558a4a27b9dc5dbc77",
     "oppaat/black-friday-2026/index.html": "3f1c2f9cd60774e244142f206ea79ab7126e1b1fa44aae728ae4f2614a705160",
@@ -4577,16 +4945,16 @@
     "oppaat/veronpalautus-2026/index.html": "f51bb9c39b64e25def9cfa271cda13339a9bb35eaffc9b3cf8cd7ac6c8a570e6",
     "oppaat/veronpalautus-2026/index.md": "9acbbf86f8d8eeb3c53d5987898efdd72254ed7597d2fdbd16887d5de6624b07",
     "robots.txt": "6dc23d5568c5bc8604aa1f40cc531e4ba269d6434cad28e660c4d327f2527a13",
-    "rss.xml": "5be81fe6fe50024acae1780c979015e213c27c3a7c7630c0abd8b204eeb6481c",
+    "rss.xml": "74df183e14658aaefa816c1b11e165d4744ee8bfcc6aa656673922e518970305",
     "seuraa/index.html": "dcf4bd21c9252c5f1506841a3452fc0266841d5ed9ebc236e181055ace3e3a78",
     "sitemap-poistuvat.xml": "c1ba197b6d1a14df969ea73ad255bb40080c9fa122bb9afbda3ba0b6e081b121",
-    "sitemap.xml": "fcaef0a72ed1e52be21e41e43e04606a9d6b400dfc16e3b3e74d43d20fc84c8c",
+    "sitemap.xml": "072af4a676b48ddcfd7468ea763e037e0a77370d82ee48979d5aa2410e874b58",
     "syysloma-2026/index.html": "330bdd2fef5dde3878ffc1fd27b4dec80fc8b1d7aa094ebe0dfd553a14df17f3",
     "talous/menetelma/index.html": "6add0ea3c873ee2ab531d0e8fb5673b23d5870fe632602e11cebbdfd378640e1",
-    "tanaan/index.html": "93217b8940b233c4d9b472a1d0a03bc8e3e74519960b95862f8547ac28732bfe",
+    "tanaan/index.html": "0a1eb9ceb6452db2a761ed4ec6afeeffd0a9dc0f06ac495efa67832a8f8105ef",
     "tietoja/index.html": "d5796b622893659dcdc9835e0e1d991e8524e73a5177971037d759b463e8e39b",
     "tietosuoja/index.html": "bcc2f3e2dbab31bf914b83d39695194da1ded7d224259d3ff8ffa60930e8028d",
-    "tuoreimmat/index.html": "bc39c7ac87156776df846cfb4059ec6664bbc3bd0cd76ed7e5b2efbaab3089ba",
+    "tuoreimmat/index.html": "3c9834fb294d22552b3c59d7cd6fa2eb79e896ad124e640494e95f127dca9226",
     "tuoreimmat/sivu/10/index.html": "4241742f099cf74e454ca63b9d87128cc2c815b6a11b0774f621df9bc40c5f40",
     "tuoreimmat/sivu/11/index.html": "babc3c187e6fd3493d56c0b0778f27f438c47d33dbd16aa6e02fd52b5c067535",
     "tuoreimmat/sivu/12/index.html": "37149eb3162253ed131e91c1b54dedd9e43baa9ce4cfe782a320ad91ac92a058",
@@ -4994,6 +5362,7 @@
     "uutiset/imatran-ensilumenlatu-pitenee-4-2-kilometriin-70334eb06126/index.html": "5964562e9b300467c4209a527ae90b74d0183e91bd1412a127e665ffc98581d3",
     "uutiset/imatran-koskinaytos-kerasi-arviolta-8000-katsojaa-d641e8b31c37/index.html": "8c26054137d9adb85d15805930fb87ce7ae723f44a52c80844976a575507fd22",
     "uutiset/imatran-koulutulokkaiden-ilmoittautuminen-alkaa-7-12-31587114979c/index.html": "9b4f64bc774102f392bc585bbe8909ae9557688a1a960a60296e5111df47117b",
+    "uutiset/imatran-laskutustietoja-voinut-vuotaa-tietomurrossa-07f9068133fa/index.html": "534bfdf1ad958fa0ecca6043c241619e656f52f9265ae4bbb1a77cd5a4edc2ce",
     "uutiset/imatran-paakirjasto-keraa-joulukortteja-ikaihmisille-1dd7536e8073/index.html": "4ea005b482d2d9020d9cbb6781c502d544c1c6d79a5cefdb9c8994e718c31c6b",
     "uutiset/imatran-rakentamismaaraykset-uudistuvat-1-1-2027-ad08095b3f6f/index.html": "16f46a2b9654f3ce9c739c9b0542914f60cf84830f8d3460452aa1d0d02ba298",
     "uutiset/imo-sopi-laivojen-paastosaantojen-paapiirteista-40bb97e312b0/index.html": "df51d3ece1cd92f67bd6883f380a40eee54b3063393e15de5d75b088ad77ae00",
@@ -6075,137 +6444,143 @@
     "uutiset/zelenskyin-vierailu-katkaisee-liikennetta-helsingissa-6d2e6fa949b4/index.html": "335459c9652b5f00f90502bf4485f77c9d104e951aae4b1b7feebe75d66c18b3",
     "uutiset/zelenskyin-vierailu-paattyi-liikenne-palautuu-normaaliksi-6fab564c2db2/index.html": "55270f7bb8448d88e7953a686172839bfb2aaee3d0eaf3ea1122c0d484728e26"
   },
-  "schema_version": 4,
-  "release_kind": "site_refresh",
-  "anchor_job_id": "5c06b0cebbf87dc45885f87db421c0c2d4bc31a5af1cfb5b258644a04df6a2c7",
-  "anchor_article_file": "uutiset/raahessa-napistys-muuttui-ryostoepailyksi-keskiviikkona-5c06b0cebbf8/index.html",
-  "style_sha256": "48301f6f8f0a66e263a0ae921ce762fbc9305b33ec0b1eb0d6b3705c4c11b043",
+  "schema_version": 2,
   "packet": {
     "fixture": false,
     "image": {
-      "alt": "AI-generoitu kuva: Avoin vihreä kangasreppu, jonka sisällä on leipää ja pakattuja elintarvikkeita, seisoo lattialla ruokahyllyn vieressä.",
-      "attempts": 1,
-      "caption": "AI-generoitu kuva. Ei valokuva tapahtumasta.",
+      "alt": "Kuvituskuva: Laitekaapin metallisten verkkolaitteiden edessä risteilee runsaasti sinisiä, valkoisia ja punaisia kaapeleita.",
+      "caption": "Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.",
       "classifier_output": {
         "category": "Kotimaa",
         "concepts": [
           {
-            "depictable_scene": "Avoin, yksivärinen kangasreppu seisoo ruokakaupan lattialla hyllyn vieressä. Repun suuaukosta näkyy tavallisia elintarvikkeita, kuten leipää ja pakattua ruokaa. Taustalla kaupan hyllyt jäävät epäteräviksi, ja valaistus on tavallinen myymälävalo.",
+            "depictable_scene": "Imatran kaupungintalon todellinen julkisivu ulkoa kuvattuna, rakennus selvästi kuvan pääaiheena ympäröivän piha- tai katualueen kanssa.",
             "must_avoid": [
-              "people, children, faces, hands or other body parts",
-              "violence, weapons or blood",
-              "readable text, logos or brand names",
-              "charts, graphs, bars and curves"
+              "other city's town hall",
+              "Imatra rapids or hotel as main subject",
+              "generated imitation of the real building"
             ],
             "must_show": [
-              "open backpack with food items inside",
-              "grocery store shelves"
+              "Imatra city hall building exterior"
             ],
             "rank": 1,
-            "safe_to_generate": true,
-            "search_queries": [
-              "backpack with groceries",
-              "open backpack food",
-              "reppu elintarvikkeita",
-              "backpack grocery store floor"
-            ],
-            "subject": "reppu ja elintarvikkeita"
-          },
-          {
-            "depictable_scene": "Suomalainen poliisiauto sinivalkoisine raidoituksineen pysäköitynä kadun varteen talvisessa kaupunkiympäristössä. Auto näkyy kokonaan viistosti edestä tai sivulta.",
-            "must_avoid": [
-              "identifiable suspects or arrest scenes",
-              "foreign police vehicles",
-              "violence, weapons or accident scenes"
-            ],
-            "must_show": [
-              "Finnish police car"
-            ],
-            "rank": 2,
             "safe_to_generate": false,
             "search_queries": [
-              "Finnish police car",
-              "poliisiauto Suomi",
-              "police car Finland winter",
-              "poliisiauto Oulu"
+              "Imatran kaupungintalo",
+              "Imatra city hall",
+              "Imatra town hall building exterior",
+              "Imatran kaupungintalo julkisivu"
             ],
-            "subject": "Poliisipartio ja poliisiauto"
+            "subject": "Imatran kaupunki: kaupungintalon rakennus"
           },
           {
-            "depictable_scene": "Pienen ruokakaupan käytävä, jonka molemmilla puolilla on täysiä elintarvikehyllyjä. Etualalla hyllyllä on leipää ja pakattuja ruokatarvikkeita, ja käytävä jatkuu kohti myymälän takaosaa tasaisessa sisävalossa.",
+            "depictable_scene": "Toimistopöydällä on avoin kannettava tietokone, jonka näyttö on tumma, ja sen vieressä pino valkoisia ikkunallisia kirjekuoria. Pehmeä päivänvalo osuu pöydän pintaan, ja tausta on epäterävä.",
             "must_avoid": [
-              "people, children, faces, hands or other body parts",
-              "violence, weapons or blood",
-              "readable text, logos or brand names",
+              "people, faces, hands or other body parts",
+              "readable text, logos or company names",
+              "hooded hacker imagery",
               "charts, graphs, bars and curves"
             ],
             "must_show": [
-              "grocery store aisle",
-              "shelves stocked with food"
+              "open laptop with dark screen",
+              "stack of white window envelopes"
+            ],
+            "rank": 2,
+            "safe_to_generate": true,
+            "search_queries": [
+              "laptop envelopes desk",
+              "window envelopes stack",
+              "invoice envelopes laptop office desk",
+              "laskut kirjekuoret pöytä"
+            ],
+            "subject": "Kaupungin laskutustietoja: kannettava tietokone ja laskukirjekuoria"
+          },
+          {
+            "depictable_scene": "Lähikuva palvelinkaapista laitetilassa: päällekkäin asennettuja metallirunkoisia palvelimia, verkkokaapeleita kytkettyinä liitäntöihin ja pieniä merkkivaloja.",
+            "must_avoid": [
+              "people, faces, hands or other body parts",
+              "readable text, logos or company names",
+              "hooded hacker imagery",
+              "charts, graphs, bars and curves"
+            ],
+            "must_show": [
+              "server rack with metal units",
+              "network cables plugged into ports"
             ],
             "rank": 3,
             "safe_to_generate": true,
             "search_queries": [
-              "grocery store aisle",
-              "ruokakauppa hyllyt",
-              "supermarket shelves Finland",
-              "empty grocery aisle food shelves"
+              "server rack cables",
+              "network cables server",
+              "data center server rack close-up",
+              "palvelinkaappi verkkokaapelit"
             ],
-            "subject": "kaupan elintarvikehyllyt"
+            "subject": "Palvelinlaitteita tietomurrossa: järjestelmän tekninen ympäristö"
           }
         ],
         "version": "article-first-v1"
       },
-      "credit": "AI-kuvitus",
-      "depicted": "An open olive-green backpack containing bread, packaged meat, cheese and leafy greens stands on a store floor beside shelves of packaged dry foods. No people or readable text are visible.",
-      "generated": true,
-      "license": "AI-generated image",
-      "license_url": "https://uutistenlukija.fi/ai-kuvat/",
-      "local_path": "media/798af15099c877ab251b845d1e491d4fca15e174d42c027e8674a032eadd46c4.jpg",
-      "model": "codex-oauth:gpt-image-2",
+      "credit": "Photo by Kim Scarborough from Chicago, IL on Wikimedia Commons",
+      "depicted": null,
+      "generated": false,
+      "hotlink": false,
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "local_path": "media/b8adcd0facc5afa71d1c09df4561b349a7d63d9811282a2f73c3a581ec6ad954.jpg",
       "pixel_review": {
-        "alt_fi": "Avoin vihreä kangasreppu, jonka sisällä on leipää ja pakattuja elintarvikkeita, seisoo lattialla ruokahyllyn vieressä.",
+        "alt_fi": "Laitekaapin metallisten verkkolaitteiden edessä risteilee runsaasti sinisiä, valkoisia ja punaisia kaapeleita.",
         "approved": true,
-        "article_text_sha256": "94b4f1ab85ea8ae3f5c9e22f97e80e5df0572b1fd904f5e7d98f0781c8871b9c",
-        "concept_sha256": "e50c8f591ad8499a6e95de9bea928a559dfac11170da51efc6ed5819537da2e5",
-        "description": "An open olive-green backpack containing bread, packaged meat, cheese and leafy greens stands on a store floor beside shelves of packaged dry foods. No people or readable text are visible.",
-        "fit_score": 9,
-        "image_sha256": "798af15099c877ab251b845d1e491d4fca15e174d42c027e8674a032eadd46c4",
+        "article_text_sha256": "ee920ea1ba09d8787be9b732d7109d0b0f7b0f0633c094291b1e720f5537e9f4",
+        "concept_sha256": "d7be9feb1a94d0c927b877ca888f7b092325a06560401b5cf259e895b1025460",
+        "description": "A rack of stacked metal network equipment is largely covered by tangled blue, white and red cables, with cables connected along a row of ports.",
+        "fit_score": 8,
+        "image_sha256": "b8adcd0facc5afa71d1c09df4561b349a7d63d9811282a2f73c3a581ec6ad954",
         "model": "codex-oauth:gpt-6.1-sol",
         "must_show_visible": [
           true,
           true
         ],
         "no_people": true,
-        "reason": "The visible food-filled backpack beside grocery shelves closely matches the selected concept and illustrates the article's concrete subject of groceries packed into a backpack without depicting violence or claiming to document the actual incident.",
-        "reviewed_at": "2026-12-25T10:53:47.459451+00:00",
+        "reason": "The visible equipment rack and connected network cables match the selected technical environment and illustrate infrastructure relevant to the data breach story. They do not establish any connection to Imatra or Basware or document the reported breach. Dense cabling obscures much of the equipment.",
+        "reviewed_at": "2026-12-25T11:33:35.177193+00:00",
+        "source_context": {
+          "image_sha256": "b8adcd0facc5afa71d1c09df4561b349a7d63d9811282a2f73c3a581ec6ad954",
+          "license": "CC BY-SA 2.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+          "photo_id": "wikimedia-22948476",
+          "photo_url": "https://commons.wikimedia.org/wiki/File:Server%20Rack%20with%20Spaghetti-Like%20Mass%20of%20Network%20Cables.jpg",
+          "photographer": "Kim Scarborough from Chicago, IL",
+          "provider": "wikimedia",
+          "title": "Server Rack with Spaghetti-Like Mass of Network Cables.jpg"
+        },
+        "source_context_sha256": "add035a34280ab506d17e87b91260032e91dd6498eacf23aaf29d504799c305c",
         "text_audit": {
           "examples": [],
           "readable_text_present": false
         }
       },
       "pixels": {
-        "height": 1024,
+        "height": 1440,
         "mode": "RGB",
-        "variance": 9512.9,
-        "width": 1536
+        "variance": 5714.2,
+        "width": 1920
       },
-      "prompt_sha256": "a944c56aa27cdaef481e9125f79c94b0ee896f5ea3ff22d92d8321c0601980a5",
-      "prompt_version": "imagery-v4-article-first-exact-concept",
       "relevance_check": {
         "accepted": true,
-        "evidence": "Avoin, yksivärinen kangasreppu seisoo ruokakaupan lattialla hyllyn vieressä. Repun suuaukosta näkyy tavallisia elintarvikkeita, kuten leipää ja pakattua ruokaa. Taustalla kaupan hyllyt jäävät epäteräviksi, ja valaistus on tavallinen myymälävalo.",
+        "evidence": "A rack of stacked metal network equipment is largely covered by tangled blue, white and red cables, with cables connected along a row of ports.",
         "matched": [
-          "open backpack with food items inside",
-          "grocery store shelves"
+          "cables",
+          "metal",
+          "network",
+          "ports",
+          "rack"
         ],
-        "method": "generation",
-        "reason": "generated from the accepted scene"
+        "method": "vision",
+        "reason": "Exact-pixel full-article score meets the 8/10 threshold"
       },
-      "review_note": "Tekoälyn tuottama kuva vastaa valittua konkreettista aihetta. Artikkeli kertoo selvästi, ettei kuva ole valokuva tapahtumasta. Kuva ei esitä tunnistettavaa todellista henkilöä.",
       "selection_evidence": {
-        "article_text_sha256": "94b4f1ab85ea8ae3f5c9e22f97e80e5df0572b1fd904f5e7d98f0781c8871b9c",
-        "decision_sha256": "abf2f21bc088e9e11e5e2d3b1eb3507eb45b2b9685aa14af2e2b3260eb19a148",
+        "article_text_sha256": "ee920ea1ba09d8787be9b732d7109d0b0f7b0f0633c094291b1e720f5537e9f4",
+        "decision_sha256": "795f22f05fd2b537dfd952d5888ea3e4de58296210f4f0af18bed1bfd0343828",
         "minimum_real_fit": 8,
         "searches": [
           {
@@ -6214,53 +6589,20 @@
             "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "backpack with groceries",
-              "open backpack food",
-              "reppu elintarvikkeita"
+              "Imatran kaupungintalo",
+              "Imatra city hall",
+              "Imatra town hall building exterior"
             ]
           },
           {
-            "candidates": [
-              {
-                "approved": false,
-                "fit_score": 4,
-                "image_sha256": "d74f1805a15678daea28cfd1d5a59382d0f438c44e293974a2fc5ba8519b0bcf",
-                "license": "Unsplash License",
-                "reason": "The street scene provides only broad shop context for the article. It does not show an open backpack containing food or grocery store shelves, and it has no visible connection to the reported incident. People and readable branding also conflict with the selected concept. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/person-with-yellow-backpack-on-street-PMEOSSCCTDY?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 2,
-                "image_sha256": "f5ca943b9bca44fb3b1b6d3efe71d0a9da6b7028af7fb4e7773ce826e0ea3b72",
-                "license": "Unsplash License",
-                "reason": "The image shows neither an open backpack containing food nor grocery store shelves. The outdoor pedestrian scene does not concretely illustrate the reported shop robbery, and it includes a person contrary to the selected concept. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/man-with-backpack-walks-past-yellow-and-white-building-yoN-BPZb7YE?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 4,
-                "image_sha256": "0c5350121166eb099f826d307ba742ec8cebdb09c0e013a626d7153a90c2c45d",
-                "license": "Unsplash License",
-                "reason": "The street and grocery storefront provide only broad context for the article. The image does not show an open backpack containing food or grocery store shelves, and it provides no visible connection to the reported incident. People and readable business signs also conflict with the selected concept. One or more required concept elements are not vis",
-                "source_url": "https://unsplash.com/photos/street-corner-with-brick-building-omM_Nuwf32M?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 4,
-                "image_sha256": "fe3f071b10d3319654c02cf25a31d6a2df8ffaf71bedb904f7a27868bdcacb74",
-                "license": "Unsplash License",
-                "reason": "The backpack and food provide only contextual relevance. The backpack is closed and worn by a person, with no food visible inside, and grocery store shelves are not clearly shown. People and exposed body parts also violate the selected concept. The scene does not document the reported incident. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/a-person-with-a-backpack-standing-in-front-of-a-fruit-stand-NxjG3W0bsRg?utm_source=uutistenlukija&utm_medium=referral"
-              }
-            ],
+            "candidates": [],
             "concept_rank": 1,
             "outcome": "no_qualifying_candidate",
             "provider": "unsplash",
             "queries": [
-              "backpack with groceries",
-              "open backpack food",
-              "reppu elintarvikkeita"
+              "Imatran kaupungintalo",
+              "Imatra city hall",
+              "Imatra town hall building exterior"
             ]
           },
           {
@@ -6269,9 +6611,9 @@
             "outcome": "no_qualifying_candidate",
             "provider": "wikimedia",
             "queries": [
-              "backpack with groceries",
-              "open backpack food",
-              "reppu elintarvikkeita"
+              "Imatran kaupungintalo",
+              "Imatra city hall",
+              "Imatra town hall building exterior"
             ]
           },
           {
@@ -6280,9 +6622,9 @@
             "outcome": "no_qualifying_candidate",
             "provider": "google",
             "queries": [
-              "backpack with groceries",
-              "open backpack food",
-              "reppu elintarvikkeita"
+              "Imatran kaupungintalo",
+              "Imatra city hall",
+              "Imatra town hall building exterior"
             ]
           },
           {
@@ -6291,53 +6633,53 @@
             "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "Finnish police car",
-              "poliisiauto Suomi",
-              "police car Finland winter"
+              "laptop envelopes desk",
+              "window envelopes stack",
+              "invoice envelopes laptop office desk"
             ]
           },
           {
             "candidates": [
               {
                 "approved": false,
+                "fit_score": 5,
+                "image_sha256": "655b77a5d12d3cbaec08237921f4705d12efc38bfd7c52805b39c7627a69fdf8",
+                "license": "Unsplash License",
+                "reason": "The laptop provides only a broad office connection to the article about a possible municipal billing data leak. The required stack of white window envelopes is absent, and the scene does not visibly establish billing, Basware or the municipality. Readable planner text and a cup logo also conflict with the selected concept. One or more required conc",
+                "source_url": "https://unsplash.com/photos/gray-and-black-laptop-computer-on-white-table-RaYjMmmaSCA?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 5,
+                "image_sha256": "1663f7b82eeb583960596fcb48ae4790cb594dd18e63bfbca865f52efc465a1d",
+                "license": "Unsplash License",
+                "reason": "The dark-screen laptop matches one required element, but the stack of white window envelopes is absent. The generic desk scene offers only broad computer-related context and does not concretely illustrate the city's billing data, Basware system or reported breach. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/a-laptop-computer-sitting-on-top-of-a-wooden-desk--Px5V6LDxCo?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
                 "fit_score": 4,
-                "image_sha256": "331f2e472de77a97bad22010a1bee32099b31780c57607af6a56a784ea4fa904",
+                "image_sha256": "2b437ecafd115e4dc3055e5c6347b635ccaafbccb6f512f4cf7b7adaf87c8e29",
                 "license": "Unsplash License",
-                "reason": "The vehicle's visible markings identify a foreign police vehicle, not the required Finnish police car. It offers only a broad policing theme and does not concretely illustrate the reported incident in Raahe or the selected Finnish winter street scene. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/a-car-with-a-logo-on-it-JNSGiYMkbRA?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The computer provides only a broad technology connection to the reported billing data breach. Its screen is light and displays code, and the required stack of white window envelopes is absent. Nothing visible establishes a connection to the city's billing system or the breach. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/laptop-notebook-phone-and-mug-on-desk-5qk-I8wqBgs?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
-                "fit_score": 1,
-                "image_sha256": "dbe94f7be628386bc914008fbe1d320d67207b7fe3f9d4a177c93b73d4be3c77",
+                "fit_score": 5,
+                "image_sha256": "0a763d936fc5122860dd971fac12d6df6ceba0875a3e08ede4fd3337fb46ffc2",
                 "license": "Unsplash License",
-                "reason": "The visible waterfront skyline does not illustrate the shop robbery investigation in Raahe or the selected police patrol concept. No Finnish police car is visible. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/a-view-of-a-city-from-across-the-water-tFnZnjYrd9g?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 2,
-                "image_sha256": "7fdf593154f0a19be97664ff9cef07893d18808f86bd7dd8ed4e91a65301cff8",
-                "license": "Unsplash License",
-                "reason": "No Finnish police car is clearly visible. The city square does not concretely illustrate the reported shop robbery in Raahe or the police response. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/a-group-of-people-walking-around-a-city-square--Ho6puHitXY?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 2,
-                "image_sha256": "504664788ab39973717b2a8e9c42461c79143718dec30966c5a09c98a065193b",
-                "license": "Unsplash License",
-                "reason": "The visible car has no police markings or emergency lights and does not depict a Finnish police car. The snowy urban setting has no concrete visible connection to the reported shop robbery or police response. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/blue-car-on-road-during-daytime--a18iB2X0Dw?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The laptop provides only a broad office and computing connection to the billing data breach article. The required stack of white window envelopes is absent, and the visible scene does not concretely illustrate the city's billing system or breach. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/macbook-pro-white-ceramic-mugand-black-smartphone-on-table-cckf4TsHAuw?utm_source=uutistenlukija&utm_medium=referral"
               }
             ],
             "concept_rank": 2,
             "outcome": "no_qualifying_candidate",
             "provider": "unsplash",
             "queries": [
-              "Finnish police car",
-              "poliisiauto Suomi",
-              "police car Finland winter"
+              "laptop envelopes desk",
+              "window envelopes stack",
+              "invoice envelopes laptop office desk"
             ]
           },
           {
@@ -6346,9 +6688,9 @@
             "outcome": "no_qualifying_candidate",
             "provider": "wikimedia",
             "queries": [
-              "Finnish police car",
-              "poliisiauto Suomi",
-              "police car Finland winter"
+              "laptop envelopes desk",
+              "window envelopes stack",
+              "invoice envelopes laptop office desk"
             ]
           },
           {
@@ -6357,9 +6699,9 @@
             "outcome": "no_qualifying_candidate",
             "provider": "google",
             "queries": [
-              "Finnish police car",
-              "poliisiauto Suomi",
-              "police car Finland winter"
+              "laptop envelopes desk",
+              "window envelopes stack",
+              "invoice envelopes laptop office desk"
             ]
           },
           {
@@ -6368,254 +6710,277 @@
             "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "grocery store aisle",
-              "ruokakauppa hyllyt",
-              "supermarket shelves Finland"
+              "server rack cables",
+              "network cables server",
+              "data center server rack close-up"
             ]
           },
           {
             "candidates": [
               {
                 "approved": false,
-                "fit_score": 7,
-                "image_sha256": "b431585fa3b4045ba73eacba74c642591095ad1cabf8cfb140670d17bf4ef9e8",
+                "fit_score": 6,
+                "image_sha256": "b8722217c381fb76049a43cc648077a370cfe43d4ceac6a52315ad49282cd8e0",
                 "license": "Unsplash License",
-                "reason": "The stocked grocery aisle matches both required scene elements and provides context for the reported grocery theft, without establishing the actual venue or incident. However, visible people and readable branding violate the selected concept's exclusions.",
-                "source_url": "https://unsplash.com/photos/grocery-store-aisle-with-food-products-ezeC8-clZSs?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The rack and connected cables match the selected technical scene, but provide only contextual relevance to the reported Basware breach and possible disclosure of Imatra billing data. Nothing visible connects this equipment to those systems. Readable labels also conflict with the concept's text restriction.",
+                "source_url": "https://unsplash.com/photos/fiber-optic-cables-in-network-switch-eVWWr6nmDf8?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 5,
+                "image_sha256": "81541c31a5fd76c37fd9dddefc11276bd5b2b736aa3689e8f0cfd4031701b66b",
+                "license": "Unsplash License",
+                "reason": "The image matches the selected server-rack concept, but provides only broad technical context for the article. Nothing visible connects the equipment to the city's billing system, Basware, or the reported breach. Visible labels and logos also conflict with the concept's exclusions.",
+                "source_url": "https://unsplash.com/photos/a-rack-of-servers-in-a-server-room-2JJ3wBHu4_0?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
                 "fit_score": 7,
-                "image_sha256": "3ba9a5460db21cd6a40b20391be5d8f1235394e75331f996ff1d199737b0b03c",
+                "image_sha256": "0eddce75509e4380f38bda35f2083b6881db52332cda2762720c05fcde483f22",
                 "license": "Unsplash License",
-                "reason": "The aisle and food shelves match the selected concept and provide context for the grocery theft story, without documenting the reported incident or establishing the store's identity. However, prominent readable text and brand logos violate the concept's must_avoid requirements.",
-                "source_url": "https://unsplash.com/photos/grocery-store-aisle-with-stocked-shelves-ivfp_yxZuYQ?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The image matches the selected technical scene but provides only general infrastructure context for the article. Nothing visible connects the equipment to Imatra, Basware or the affected billing system. Small readable equipment labels also conflict with the concept's text restriction.",
+                "source_url": "https://unsplash.com/photos/a-bunch-of-wires-that-are-connected-to-a-server-T-IN5o3kxyA?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
-                "fit_score": 7,
-                "image_sha256": "67192909404dad255381093f14ed6de3515d0a1d329f3f472f3f21ad8b5f0f92",
+                "fit_score": 4,
+                "image_sha256": "0b92895de35992f9e1cc9538de8ce42098d20dc074c9bf1028ec46977488b85a",
                 "license": "Unsplash License",
-                "reason": "The stocked grocery aisle matches both required concept elements, but it provides only generic context for the reported robbery suspicion and does not establish the actual store. Visible people and readable brands also conflict with the concept's exclusions.",
-                "source_url": "https://unsplash.com/photos/grocery-store-aisle-with-stocked-shelves-rWMIbqmOxrY?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 7,
-                "image_sha256": "87e5ec67dabb005dbf30b38cacc3f0c3f25f3d98220eebd3b0c4453e0d8d5eae",
-                "license": "Unsplash License",
-                "reason": "The image clearly matches the selected grocery aisle concept, but provides only contextual illustration of the reported robbery suspicion and no visible connection to the shop involved. Readable product branding also conflicts with the concept's exclusions.",
-                "source_url": "https://unsplash.com/photos/aisle-of-shelves-stocked-with-groceries-in-a-store-cghqmLvDvvQ?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The visible structure resembles the rear of a modular display wall rather than a server rack. The cables cannot clearly be identified as network cables plugged into server ports. It provides only a broad technology connection to the article and does not establish the selected server environment. One or more required concept elements are not visible",
+                "source_url": "https://unsplash.com/photos/cables-and-wires-on-display-panels-3Nwt6w-KU3E?utm_source=uutistenlukija&utm_medium=referral"
               }
             ],
             "concept_rank": 3,
             "outcome": "no_qualifying_candidate",
             "provider": "unsplash",
             "queries": [
-              "grocery store aisle",
-              "ruokakauppa hyllyt",
-              "supermarket shelves Finland"
+              "server rack cables",
+              "network cables server",
+              "data center server rack close-up"
             ]
           },
           {
-            "candidates": [],
+            "candidates": [
+              {
+                "approved": true,
+                "fit_score": 8,
+                "image_sha256": "b8adcd0facc5afa71d1c09df4561b349a7d63d9811282a2f73c3a581ec6ad954",
+                "license": "CC BY-SA 2.0",
+                "reason": "The visible equipment rack and connected network cables match the selected technical environment and illustrate infrastructure relevant to the data breach story. They do not establish any connection to Imatra or Basware or document the reported breach. Dense cabling obscures much of the equipment.",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Server%20Rack%20with%20Spaghetti-Like%20Mass%20of%20Network%20Cables.jpg"
+              }
+            ],
             "concept_rank": 3,
-            "outcome": "no_qualifying_candidate",
+            "outcome": "accepted",
             "provider": "wikimedia",
             "queries": [
-              "grocery store aisle",
-              "ruokakauppa hyllyt",
-              "supermarket shelves Finland"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 3,
-            "outcome": "no_qualifying_candidate",
-            "provider": "google",
-            "queries": [
-              "grocery store aisle",
-              "ruokakauppa hyllyt",
-              "supermarket shelves Finland"
+              "server rack cables",
+              "network cables server",
+              "data center server rack close-up"
             ]
           }
         ],
         "selected": {
-          "concept_rank": 1,
-          "fit_score": 9,
-          "image_sha256": "798af15099c877ab251b845d1e491d4fca15e174d42c027e8674a032eadd46c4",
-          "kind": "generated"
+          "concept_rank": 3,
+          "fit_score": 8,
+          "image_sha256": "b8adcd0facc5afa71d1c09df4561b349a7d63d9811282a2f73c3a581ec6ad954",
+          "kind": "real"
         },
         "version": "article-first-v1"
       },
-      "sha256": "798af15099c877ab251b845d1e491d4fca15e174d42c027e8674a032eadd46c4",
-      "source_url": "https://uutistenlukija.fi/ai-kuvat/",
-      "subject": "reppu ja elintarvikkeita",
-      "url": "https://uutistenlukija.fi/media/798af15099c877ab251b845d1e491d4fca15e174d42c027e8674a032eadd46c4.jpg"
+      "sha256": "b8adcd0facc5afa71d1c09df4561b349a7d63d9811282a2f73c3a581ec6ad954",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Server%20Rack%20with%20Spaghetti-Like%20Mass%20of%20Network%20Cables.jpg",
+      "stock_provenance": {
+        "attribution": {
+          "changes": "Tallennettu JPEG-muodossa; kuvan sisältöä ei muokattu.",
+          "title": "Server Rack with Spaghetti-Like Mass of Network Cables.jpg"
+        },
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Server_Rack_with_Spaghetti-Like_Mass_of_Network_Cables.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "photo_id": "wikimedia-22948476",
+        "photo_url": "https://commons.wikimedia.org/wiki/File:Server%20Rack%20with%20Spaghetti-Like%20Mass%20of%20Network%20Cables.jpg",
+        "photographer": "Kim Scarborough from Chicago, IL",
+        "photographer_url": "https://commons.wikimedia.org/wiki/File:Server%20Rack%20with%20Spaghetti-Like%20Mass%20of%20Network%20Cables.jpg",
+        "provider": "wikimedia",
+        "query": "network cables server",
+        "retrieved_at": "2026-12-25T11:33:21Z"
+      },
+      "stock_provenance_sha256": "aa5995949a8fe8077626f3f727eb3c0bf03bde27511b4c8192b61f3cfc56c813",
+      "url": "https://uutistenlukija.fi/media/b8adcd0facc5afa71d1c09df4561b349a7d63d9811282a2f73c3a581ec6ad954.jpg"
     },
     "publication_basis": {
       "policy": "official-text-v1",
       "policy_sha256": "e6deae40a5a9b26d7e85ad9fe34f4204cfd3948180e8aae1f0c39d75e519c758",
-      "provider": "poliisi-oulu",
+      "provider": "epressi",
       "related_sources": 0,
-      "source_fields_sha256": "8e0371fce458c9d7158fdaa24dd5c8ab7fc04dfab77890b7f8dfb19061b4de72",
-      "source_sha256": "f4a80cff7963a2102ca8949f4521983d079d500e85bf9ad504360ef10355c9f0"
+      "source_fields_sha256": "36a06bdabbb435f5ad30bafd480321b1d8d29c19a0524f2f2131950a92700eed",
+      "source_sha256": "19fd12a26745629e05187f98663969396b2f0bfa893520863d37a5e8bc841f4f"
     },
     "sources": [
       {
         "id": "A",
-        "published_at": "2026-12-24T05:01+0200",
-        "publisher": "Poliisi / Oulun poliisilaitos",
+        "published_at": "2026-12-25T12:22:00+02:00",
+        "publisher": "Imatran kaupunki / ePressi",
         "reuse": {
           "changes": "Itsenäinen suomenkielinen uutisteksti; lähteen tietoja on tiivistetty.",
-          "license": "Poliisi.fi-sivuston käyttöehdot: tekstiaineiston käyttö ja linkitys sallittu hyvän tavan mukaisissa asiayhteyksissä lähde mainiten; kaupallinen, poliittinen ja uskonnollinen käyttö kielletty; kuvien käyttö edellyttää lupaa",
-          "license_url": "https://poliisi.fi/tietoa-sivustosta",
-          "notice": "Lähde: Poliisi. Vain tekstiaineistoa; poliisin kuvia ei käytetä.",
-          "url": "https://poliisi.fi/tietoa-sivustosta"
+          "license": "Owner-approved 2026-10-22 publication basis: press releases distributed via ePressi to media for publication; ePressi states no explicit reuse grant; release-specific restrictions are checked and images are excluded",
+          "notice": "Lähde: <julkaisija> / ePressi",
+          "url": "https://www.epressi.com/"
         },
-        "text": "Raahelaista kauppiasta uhattiin väkivallalla näpistysasian yhteydessä keskiviikkona kello 14.45 aikaan. Uhkaaminen tai väkivallan käyttäminen johtaa siihen, että teko muuttuu näpistyksestä ryöstöksi. Tällä on suuri merkitys rangaistusta mitattaessa.\nRaahelaisessa kaupassa asioinut henkilö keräsi kaupasta erilaisia elintarvikkeita ja pakkasi niitä reppuun ja kätki vaatteisiin ollessaan liikkeessä sisällä. Myyjän mentyä paikalle oli nainen paennut juosten ulos.\nKauppias oli tavoittanut naisen lähistöltä ja pyrkinyt ottamaan tavaroita takaisin. Tilanteessa nainen oli yrittänyt purra, mutta kauppias oli onnistunut väistämään. Tekijän reppu oli jäänyt kauppiaan haltuun, mutta nainen oli päässyt poistumaan paikalta. Poliisipartio tavoitti naisen lyhyen jäljityksen jälkeen ja hänet otettiin kiinni.\nPartio kirjasi rikosilmoituksen ryöstöstä. Pääosa anastetusta omaisuudesta saatiin takaisin.\nHuumausaineiden käytön yleistyminen liikenteessä näkyy kasvavina rattijuopumustapauksina, joissa käytetty päihde on huumausaine tai huumaustarkoituksessa käytetty lääkeaine.\nKuluneen vuorokauden aikana Oulun poliisilaitoksen alueella kiinni jääneestä kuudesta autoilijasta vain yhdellä käytetty päihde oli alkoholi. Muiden osalta käytetty päihde oli huumausaine.",
-        "title": "Näpistys muuttui ryöstöksi Raahessa",
-        "url": "https://poliisi.fi/-/napistys-muuttui-ryostoksi-raahessa"
+        "text": "Tämän hetken tiedon mukaan kaupungin laskutus- ja toimittajatietoja on voinut päätyä ulkopuolisen tahon haltuun.\nImatran kaupunki selvittää Baswareen kohdistuneen tietomurron vaikutuksia.\nKaupunki käyttää Baswaren toimittamaa järjestelmää laskutukseen. Torstai-iltana 24.12. saadun tiedon mukaan kaupungin laskutus- ja toimittajatietoja on voinut päätyä ulkopuolisten tahojen haltuun. Asiasta on tehty ilmoitus tietosuojavaltuutetulle.\nTieto tietomurrosta tuli kaupungille maanantaina 21.12., jolloin Basware myös ilmoitti keskeyttävänsä maksuliikenteen. Maksuliikenne saatiin palautettua keskiviikkona 23.12.\nKaupunki jatkaa tilanteen selvittämistä. Asiasta tiedotetaan lisää heti kun varmistettua tietoa on saatavilla tai viimeistään maanantaina 28.12.\nTarvittaessa tiedotetta päivitetään kaupungin verkkosivuille: Imatran kaupunki selvittää Baswareen kohdistuneen tietomurron vaikutuksia | Imatran kaupunki\nLisätietoja:\ntietohallintopäällikkö Petri Hiirsalmi, petri.hiirsalmi@imatra.fi, p. 020 617 2211",
+        "title": "Imatran kaupunki selvittää Baswareen kohdistuneen tietomurron vaikutuksia",
+        "url": "https://www.epressi.com/tiedotteet/kaupungit-ja-kunnat/imatran-kaupunki-selvittaa-baswareen-kohdistuneen-tietomurron-vaikutuksia.html"
       }
     ],
-    "story_key": "url:https://poliisi.fi/-/napistys-muuttui-ryostoksi-raahessa",
+    "story_key": "url:https://www.epressi.com/tiedotteet/kaupungit-ja-kunnat/imatran-kaupunki-selvittaa-baswareen-kohdistuneen-tietomurron-vaikutuksia.html",
     "supporting_documents": [
       {
         "id": "RIGHTS",
-        "purpose": "text reuse permission; not news or image evidence",
-        "retrieved_at": "2026-12-25T10:49:49.015236+00:00",
-        "sha256": "6b9fb3d6b66fc902b85e0e8e45f68e00f7824bcaa491f8dddde890c425554fd3",
-        "text": "Tekijänoikeudet tekstiin, kuviin ja muuhun sisältöön\nSivuston tekstiaineiston käyttö ja siihen linkitys on sallittu hyvän tavan mukaisissa asiayhteyksissä. Toivomme, että lähdetiedoksi merkitään Poliisi tai tarkemmin. Oikeudet sivustossa julkaistaviin teksti- ja kuva-aineistoihin ovat poliisilla. Sivuston kuvien käyttö edellyttää lupaa. Kuvia ei saa manipuloida tai muuttaa.\nAineiston tai kuvien käyttö on kielletty\nkaupalliseen, poliittiseen kuten vaalikampanja tai uskonnolliseen tarkoitukseen\nsopimattomalla tai hyvän tavan vastaisella tavalla.\nLisätietoja referenssioikeudesta poliisi.fi/referenssioikeus.\n",
-        "url": "https://poliisi.fi/tietoa-sivustosta"
+        "purpose": "owner-approved press-wire publication basis; not a platform grant, news or image evidence",
+        "retrieved_at": "2026-12-25T11:31:20.800462+00:00",
+        "sha256": "f5c20062b1050660bba049efe747512fec54b77ceb24ecf019619388f1934bbf",
+        "text": "owner-approved 2026-10-22: press releases distributed via ePressi to media for publication",
+        "url": "https://www.epressi.com/"
       }
     ]
   },
   "draft": {
     "category": "Kotimaa",
     "image": {
-      "alt": "AI-generoitu kuva: Avoin vihreä kangasreppu, jonka sisällä on leipää ja pakattuja elintarvikkeita, seisoo lattialla ruokahyllyn vieressä.",
-      "attempts": 1,
-      "caption": "AI-generoitu kuva. Ei valokuva tapahtumasta.",
+      "alt": "Kuvituskuva: Laitekaapin metallisten verkkolaitteiden edessä risteilee runsaasti sinisiä, valkoisia ja punaisia kaapeleita.",
+      "caption": "Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.",
       "classifier_output": {
         "category": "Kotimaa",
         "concepts": [
           {
-            "depictable_scene": "Avoin, yksivärinen kangasreppu seisoo ruokakaupan lattialla hyllyn vieressä. Repun suuaukosta näkyy tavallisia elintarvikkeita, kuten leipää ja pakattua ruokaa. Taustalla kaupan hyllyt jäävät epäteräviksi, ja valaistus on tavallinen myymälävalo.",
+            "depictable_scene": "Imatran kaupungintalon todellinen julkisivu ulkoa kuvattuna, rakennus selvästi kuvan pääaiheena ympäröivän piha- tai katualueen kanssa.",
             "must_avoid": [
-              "people, children, faces, hands or other body parts",
-              "violence, weapons or blood",
-              "readable text, logos or brand names",
-              "charts, graphs, bars and curves"
+              "other city's town hall",
+              "Imatra rapids or hotel as main subject",
+              "generated imitation of the real building"
             ],
             "must_show": [
-              "open backpack with food items inside",
-              "grocery store shelves"
+              "Imatra city hall building exterior"
             ],
             "rank": 1,
-            "safe_to_generate": true,
-            "search_queries": [
-              "backpack with groceries",
-              "open backpack food",
-              "reppu elintarvikkeita",
-              "backpack grocery store floor"
-            ],
-            "subject": "reppu ja elintarvikkeita"
-          },
-          {
-            "depictable_scene": "Suomalainen poliisiauto sinivalkoisine raidoituksineen pysäköitynä kadun varteen talvisessa kaupunkiympäristössä. Auto näkyy kokonaan viistosti edestä tai sivulta.",
-            "must_avoid": [
-              "identifiable suspects or arrest scenes",
-              "foreign police vehicles",
-              "violence, weapons or accident scenes"
-            ],
-            "must_show": [
-              "Finnish police car"
-            ],
-            "rank": 2,
             "safe_to_generate": false,
             "search_queries": [
-              "Finnish police car",
-              "poliisiauto Suomi",
-              "police car Finland winter",
-              "poliisiauto Oulu"
+              "Imatran kaupungintalo",
+              "Imatra city hall",
+              "Imatra town hall building exterior",
+              "Imatran kaupungintalo julkisivu"
             ],
-            "subject": "Poliisipartio ja poliisiauto"
+            "subject": "Imatran kaupunki: kaupungintalon rakennus"
           },
           {
-            "depictable_scene": "Pienen ruokakaupan käytävä, jonka molemmilla puolilla on täysiä elintarvikehyllyjä. Etualalla hyllyllä on leipää ja pakattuja ruokatarvikkeita, ja käytävä jatkuu kohti myymälän takaosaa tasaisessa sisävalossa.",
+            "depictable_scene": "Toimistopöydällä on avoin kannettava tietokone, jonka näyttö on tumma, ja sen vieressä pino valkoisia ikkunallisia kirjekuoria. Pehmeä päivänvalo osuu pöydän pintaan, ja tausta on epäterävä.",
             "must_avoid": [
-              "people, children, faces, hands or other body parts",
-              "violence, weapons or blood",
-              "readable text, logos or brand names",
+              "people, faces, hands or other body parts",
+              "readable text, logos or company names",
+              "hooded hacker imagery",
               "charts, graphs, bars and curves"
             ],
             "must_show": [
-              "grocery store aisle",
-              "shelves stocked with food"
+              "open laptop with dark screen",
+              "stack of white window envelopes"
+            ],
+            "rank": 2,
+            "safe_to_generate": true,
+            "search_queries": [
+              "laptop envelopes desk",
+              "window envelopes stack",
+              "invoice envelopes laptop office desk",
+              "laskut kirjekuoret pöytä"
+            ],
+            "subject": "Kaupungin laskutustietoja: kannettava tietokone ja laskukirjekuoria"
+          },
+          {
+            "depictable_scene": "Lähikuva palvelinkaapista laitetilassa: päällekkäin asennettuja metallirunkoisia palvelimia, verkkokaapeleita kytkettyinä liitäntöihin ja pieniä merkkivaloja.",
+            "must_avoid": [
+              "people, faces, hands or other body parts",
+              "readable text, logos or company names",
+              "hooded hacker imagery",
+              "charts, graphs, bars and curves"
+            ],
+            "must_show": [
+              "server rack with metal units",
+              "network cables plugged into ports"
             ],
             "rank": 3,
             "safe_to_generate": true,
             "search_queries": [
-              "grocery store aisle",
-              "ruokakauppa hyllyt",
-              "supermarket shelves Finland",
-              "empty grocery aisle food shelves"
+              "server rack cables",
+              "network cables server",
+              "data center server rack close-up",
+              "palvelinkaappi verkkokaapelit"
             ],
-            "subject": "kaupan elintarvikehyllyt"
+            "subject": "Palvelinlaitteita tietomurrossa: järjestelmän tekninen ympäristö"
           }
         ],
         "version": "article-first-v1"
       },
-      "credit": "AI-kuvitus",
-      "depicted": "An open olive-green backpack containing bread, packaged meat, cheese and leafy greens stands on a store floor beside shelves of packaged dry foods. No people or readable text are visible.",
-      "generated": true,
-      "license": "AI-generated image",
-      "license_url": "https://uutistenlukija.fi/ai-kuvat/",
-      "local_path": "media/798af15099c877ab251b845d1e491d4fca15e174d42c027e8674a032eadd46c4.jpg",
-      "model": "codex-oauth:gpt-image-2",
+      "credit": "Photo by Kim Scarborough from Chicago, IL on Wikimedia Commons",
+      "depicted": null,
+      "generated": false,
+      "hotlink": false,
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "local_path": "media/b8adcd0facc5afa71d1c09df4561b349a7d63d9811282a2f73c3a581ec6ad954.jpg",
       "pixel_review": {
-        "alt_fi": "Avoin vihreä kangasreppu, jonka sisällä on leipää ja pakattuja elintarvikkeita, seisoo lattialla ruokahyllyn vieressä.",
+        "alt_fi": "Laitekaapin metallisten verkkolaitteiden edessä risteilee runsaasti sinisiä, valkoisia ja punaisia kaapeleita.",
         "approved": true,
-        "article_text_sha256": "94b4f1ab85ea8ae3f5c9e22f97e80e5df0572b1fd904f5e7d98f0781c8871b9c",
-        "concept_sha256": "e50c8f591ad8499a6e95de9bea928a559dfac11170da51efc6ed5819537da2e5",
-        "description": "An open olive-green backpack containing bread, packaged meat, cheese and leafy greens stands on a store floor beside shelves of packaged dry foods. No people or readable text are visible.",
-        "fit_score": 9,
-        "image_sha256": "798af15099c877ab251b845d1e491d4fca15e174d42c027e8674a032eadd46c4",
+        "article_text_sha256": "ee920ea1ba09d8787be9b732d7109d0b0f7b0f0633c094291b1e720f5537e9f4",
+        "concept_sha256": "d7be9feb1a94d0c927b877ca888f7b092325a06560401b5cf259e895b1025460",
+        "description": "A rack of stacked metal network equipment is largely covered by tangled blue, white and red cables, with cables connected along a row of ports.",
+        "fit_score": 8,
+        "image_sha256": "b8adcd0facc5afa71d1c09df4561b349a7d63d9811282a2f73c3a581ec6ad954",
         "model": "codex-oauth:gpt-6.1-sol",
         "must_show_visible": [
           true,
           true
         ],
         "no_people": true,
-        "reason": "The visible food-filled backpack beside grocery shelves closely matches the selected concept and illustrates the article's concrete subject of groceries packed into a backpack without depicting violence or claiming to document the actual incident.",
-        "reviewed_at": "2026-12-25T10:53:47.459451+00:00",
+        "reason": "The visible equipment rack and connected network cables match the selected technical environment and illustrate infrastructure relevant to the data breach story. They do not establish any connection to Imatra or Basware or document the reported breach. Dense cabling obscures much of the equipment.",
+        "reviewed_at": "2026-12-25T11:33:35.177193+00:00",
+        "source_context": {
+          "image_sha256": "b8adcd0facc5afa71d1c09df4561b349a7d63d9811282a2f73c3a581ec6ad954",
+          "license": "CC BY-SA 2.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+          "photo_id": "wikimedia-22948476",
+          "photo_url": "https://commons.wikimedia.org/wiki/File:Server%20Rack%20with%20Spaghetti-Like%20Mass%20of%20Network%20Cables.jpg",
+          "photographer": "Kim Scarborough from Chicago, IL",
+          "provider": "wikimedia",
+          "title": "Server Rack with Spaghetti-Like Mass of Network Cables.jpg"
+        },
+        "source_context_sha256": "add035a34280ab506d17e87b91260032e91dd6498eacf23aaf29d504799c305c",
         "text_audit": {
           "examples": [],
           "readable_text_present": false
         }
       },
       "pixels": {
-        "height": 1024,
+        "height": 1440,
         "mode": "RGB",
-        "variance": 9512.9,
-        "width": 1536
+        "variance": 5714.2,
+        "width": 1920
       },
-      "prompt_sha256": "a944c56aa27cdaef481e9125f79c94b0ee896f5ea3ff22d92d8321c0601980a5",
-      "prompt_version": "imagery-v4-article-first-exact-concept",
       "relevance_check": {
         "accepted": true,
-        "evidence": "Avoin, yksivärinen kangasreppu seisoo ruokakaupan lattialla hyllyn vieressä. Repun suuaukosta näkyy tavallisia elintarvikkeita, kuten leipää ja pakattua ruokaa. Taustalla kaupan hyllyt jäävät epäteräviksi, ja valaistus on tavallinen myymälävalo.",
+        "evidence": "A rack of stacked metal network equipment is largely covered by tangled blue, white and red cables, with cables connected along a row of ports.",
         "matched": [
-          "open backpack with food items inside",
-          "grocery store shelves"
+          "cables",
+          "metal",
+          "network",
+          "ports",
+          "rack"
         ],
-        "method": "generation",
-        "reason": "generated from the accepted scene"
+        "method": "vision",
+        "reason": "Exact-pixel full-article score meets the 8/10 threshold"
       },
-      "review_note": "Tekoälyn tuottama kuva vastaa valittua konkreettista aihetta. Artikkeli kertoo selvästi, ettei kuva ole valokuva tapahtumasta. Kuva ei esitä tunnistettavaa todellista henkilöä.",
       "selection_evidence": {
-        "article_text_sha256": "94b4f1ab85ea8ae3f5c9e22f97e80e5df0572b1fd904f5e7d98f0781c8871b9c",
-        "decision_sha256": "abf2f21bc088e9e11e5e2d3b1eb3507eb45b2b9685aa14af2e2b3260eb19a148",
+        "article_text_sha256": "ee920ea1ba09d8787be9b732d7109d0b0f7b0f0633c094291b1e720f5537e9f4",
+        "decision_sha256": "795f22f05fd2b537dfd952d5888ea3e4de58296210f4f0af18bed1bfd0343828",
         "minimum_real_fit": 8,
         "searches": [
           {
@@ -6624,53 +6989,20 @@
             "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "backpack with groceries",
-              "open backpack food",
-              "reppu elintarvikkeita"
+              "Imatran kaupungintalo",
+              "Imatra city hall",
+              "Imatra town hall building exterior"
             ]
           },
           {
-            "candidates": [
-              {
-                "approved": false,
-                "fit_score": 4,
-                "image_sha256": "d74f1805a15678daea28cfd1d5a59382d0f438c44e293974a2fc5ba8519b0bcf",
-                "license": "Unsplash License",
-                "reason": "The street scene provides only broad shop context for the article. It does not show an open backpack containing food or grocery store shelves, and it has no visible connection to the reported incident. People and readable branding also conflict with the selected concept. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/person-with-yellow-backpack-on-street-PMEOSSCCTDY?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 2,
-                "image_sha256": "f5ca943b9bca44fb3b1b6d3efe71d0a9da6b7028af7fb4e7773ce826e0ea3b72",
-                "license": "Unsplash License",
-                "reason": "The image shows neither an open backpack containing food nor grocery store shelves. The outdoor pedestrian scene does not concretely illustrate the reported shop robbery, and it includes a person contrary to the selected concept. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/man-with-backpack-walks-past-yellow-and-white-building-yoN-BPZb7YE?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 4,
-                "image_sha256": "0c5350121166eb099f826d307ba742ec8cebdb09c0e013a626d7153a90c2c45d",
-                "license": "Unsplash License",
-                "reason": "The street and grocery storefront provide only broad context for the article. The image does not show an open backpack containing food or grocery store shelves, and it provides no visible connection to the reported incident. People and readable business signs also conflict with the selected concept. One or more required concept elements are not vis",
-                "source_url": "https://unsplash.com/photos/street-corner-with-brick-building-omM_Nuwf32M?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 4,
-                "image_sha256": "fe3f071b10d3319654c02cf25a31d6a2df8ffaf71bedb904f7a27868bdcacb74",
-                "license": "Unsplash License",
-                "reason": "The backpack and food provide only contextual relevance. The backpack is closed and worn by a person, with no food visible inside, and grocery store shelves are not clearly shown. People and exposed body parts also violate the selected concept. The scene does not document the reported incident. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/a-person-with-a-backpack-standing-in-front-of-a-fruit-stand-NxjG3W0bsRg?utm_source=uutistenlukija&utm_medium=referral"
-              }
-            ],
+            "candidates": [],
             "concept_rank": 1,
             "outcome": "no_qualifying_candidate",
             "provider": "unsplash",
             "queries": [
-              "backpack with groceries",
-              "open backpack food",
-              "reppu elintarvikkeita"
+              "Imatran kaupungintalo",
+              "Imatra city hall",
+              "Imatra town hall building exterior"
             ]
           },
           {
@@ -6679,9 +7011,9 @@
             "outcome": "no_qualifying_candidate",
             "provider": "wikimedia",
             "queries": [
-              "backpack with groceries",
-              "open backpack food",
-              "reppu elintarvikkeita"
+              "Imatran kaupungintalo",
+              "Imatra city hall",
+              "Imatra town hall building exterior"
             ]
           },
           {
@@ -6690,9 +7022,9 @@
             "outcome": "no_qualifying_candidate",
             "provider": "google",
             "queries": [
-              "backpack with groceries",
-              "open backpack food",
-              "reppu elintarvikkeita"
+              "Imatran kaupungintalo",
+              "Imatra city hall",
+              "Imatra town hall building exterior"
             ]
           },
           {
@@ -6701,53 +7033,53 @@
             "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "Finnish police car",
-              "poliisiauto Suomi",
-              "police car Finland winter"
+              "laptop envelopes desk",
+              "window envelopes stack",
+              "invoice envelopes laptop office desk"
             ]
           },
           {
             "candidates": [
               {
                 "approved": false,
+                "fit_score": 5,
+                "image_sha256": "655b77a5d12d3cbaec08237921f4705d12efc38bfd7c52805b39c7627a69fdf8",
+                "license": "Unsplash License",
+                "reason": "The laptop provides only a broad office connection to the article about a possible municipal billing data leak. The required stack of white window envelopes is absent, and the scene does not visibly establish billing, Basware or the municipality. Readable planner text and a cup logo also conflict with the selected concept. One or more required conc",
+                "source_url": "https://unsplash.com/photos/gray-and-black-laptop-computer-on-white-table-RaYjMmmaSCA?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 5,
+                "image_sha256": "1663f7b82eeb583960596fcb48ae4790cb594dd18e63bfbca865f52efc465a1d",
+                "license": "Unsplash License",
+                "reason": "The dark-screen laptop matches one required element, but the stack of white window envelopes is absent. The generic desk scene offers only broad computer-related context and does not concretely illustrate the city's billing data, Basware system or reported breach. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/a-laptop-computer-sitting-on-top-of-a-wooden-desk--Px5V6LDxCo?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
                 "fit_score": 4,
-                "image_sha256": "331f2e472de77a97bad22010a1bee32099b31780c57607af6a56a784ea4fa904",
+                "image_sha256": "2b437ecafd115e4dc3055e5c6347b635ccaafbccb6f512f4cf7b7adaf87c8e29",
                 "license": "Unsplash License",
-                "reason": "The vehicle's visible markings identify a foreign police vehicle, not the required Finnish police car. It offers only a broad policing theme and does not concretely illustrate the reported incident in Raahe or the selected Finnish winter street scene. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/a-car-with-a-logo-on-it-JNSGiYMkbRA?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The computer provides only a broad technology connection to the reported billing data breach. Its screen is light and displays code, and the required stack of white window envelopes is absent. Nothing visible establishes a connection to the city's billing system or the breach. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/laptop-notebook-phone-and-mug-on-desk-5qk-I8wqBgs?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
-                "fit_score": 1,
-                "image_sha256": "dbe94f7be628386bc914008fbe1d320d67207b7fe3f9d4a177c93b73d4be3c77",
+                "fit_score": 5,
+                "image_sha256": "0a763d936fc5122860dd971fac12d6df6ceba0875a3e08ede4fd3337fb46ffc2",
                 "license": "Unsplash License",
-                "reason": "The visible waterfront skyline does not illustrate the shop robbery investigation in Raahe or the selected police patrol concept. No Finnish police car is visible. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/a-view-of-a-city-from-across-the-water-tFnZnjYrd9g?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 2,
-                "image_sha256": "7fdf593154f0a19be97664ff9cef07893d18808f86bd7dd8ed4e91a65301cff8",
-                "license": "Unsplash License",
-                "reason": "No Finnish police car is clearly visible. The city square does not concretely illustrate the reported shop robbery in Raahe or the police response. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/a-group-of-people-walking-around-a-city-square--Ho6puHitXY?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 2,
-                "image_sha256": "504664788ab39973717b2a8e9c42461c79143718dec30966c5a09c98a065193b",
-                "license": "Unsplash License",
-                "reason": "The visible car has no police markings or emergency lights and does not depict a Finnish police car. The snowy urban setting has no concrete visible connection to the reported shop robbery or police response. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/blue-car-on-road-during-daytime--a18iB2X0Dw?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The laptop provides only a broad office and computing connection to the billing data breach article. The required stack of white window envelopes is absent, and the visible scene does not concretely illustrate the city's billing system or breach. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/macbook-pro-white-ceramic-mugand-black-smartphone-on-table-cckf4TsHAuw?utm_source=uutistenlukija&utm_medium=referral"
               }
             ],
             "concept_rank": 2,
             "outcome": "no_qualifying_candidate",
             "provider": "unsplash",
             "queries": [
-              "Finnish police car",
-              "poliisiauto Suomi",
-              "police car Finland winter"
+              "laptop envelopes desk",
+              "window envelopes stack",
+              "invoice envelopes laptop office desk"
             ]
           },
           {
@@ -6756,9 +7088,9 @@
             "outcome": "no_qualifying_candidate",
             "provider": "wikimedia",
             "queries": [
-              "Finnish police car",
-              "poliisiauto Suomi",
-              "police car Finland winter"
+              "laptop envelopes desk",
+              "window envelopes stack",
+              "invoice envelopes laptop office desk"
             ]
           },
           {
@@ -6767,9 +7099,9 @@
             "outcome": "no_qualifying_candidate",
             "provider": "google",
             "queries": [
-              "Finnish police car",
-              "poliisiauto Suomi",
-              "police car Finland winter"
+              "laptop envelopes desk",
+              "window envelopes stack",
+              "invoice envelopes laptop office desk"
             ]
           },
           {
@@ -6778,137 +7110,157 @@
             "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "grocery store aisle",
-              "ruokakauppa hyllyt",
-              "supermarket shelves Finland"
+              "server rack cables",
+              "network cables server",
+              "data center server rack close-up"
             ]
           },
           {
             "candidates": [
               {
                 "approved": false,
-                "fit_score": 7,
-                "image_sha256": "b431585fa3b4045ba73eacba74c642591095ad1cabf8cfb140670d17bf4ef9e8",
+                "fit_score": 6,
+                "image_sha256": "b8722217c381fb76049a43cc648077a370cfe43d4ceac6a52315ad49282cd8e0",
                 "license": "Unsplash License",
-                "reason": "The stocked grocery aisle matches both required scene elements and provides context for the reported grocery theft, without establishing the actual venue or incident. However, visible people and readable branding violate the selected concept's exclusions.",
-                "source_url": "https://unsplash.com/photos/grocery-store-aisle-with-food-products-ezeC8-clZSs?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The rack and connected cables match the selected technical scene, but provide only contextual relevance to the reported Basware breach and possible disclosure of Imatra billing data. Nothing visible connects this equipment to those systems. Readable labels also conflict with the concept's text restriction.",
+                "source_url": "https://unsplash.com/photos/fiber-optic-cables-in-network-switch-eVWWr6nmDf8?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 5,
+                "image_sha256": "81541c31a5fd76c37fd9dddefc11276bd5b2b736aa3689e8f0cfd4031701b66b",
+                "license": "Unsplash License",
+                "reason": "The image matches the selected server-rack concept, but provides only broad technical context for the article. Nothing visible connects the equipment to the city's billing system, Basware, or the reported breach. Visible labels and logos also conflict with the concept's exclusions.",
+                "source_url": "https://unsplash.com/photos/a-rack-of-servers-in-a-server-room-2JJ3wBHu4_0?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
                 "fit_score": 7,
-                "image_sha256": "3ba9a5460db21cd6a40b20391be5d8f1235394e75331f996ff1d199737b0b03c",
+                "image_sha256": "0eddce75509e4380f38bda35f2083b6881db52332cda2762720c05fcde483f22",
                 "license": "Unsplash License",
-                "reason": "The aisle and food shelves match the selected concept and provide context for the grocery theft story, without documenting the reported incident or establishing the store's identity. However, prominent readable text and brand logos violate the concept's must_avoid requirements.",
-                "source_url": "https://unsplash.com/photos/grocery-store-aisle-with-stocked-shelves-ivfp_yxZuYQ?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The image matches the selected technical scene but provides only general infrastructure context for the article. Nothing visible connects the equipment to Imatra, Basware or the affected billing system. Small readable equipment labels also conflict with the concept's text restriction.",
+                "source_url": "https://unsplash.com/photos/a-bunch-of-wires-that-are-connected-to-a-server-T-IN5o3kxyA?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
-                "fit_score": 7,
-                "image_sha256": "67192909404dad255381093f14ed6de3515d0a1d329f3f472f3f21ad8b5f0f92",
+                "fit_score": 4,
+                "image_sha256": "0b92895de35992f9e1cc9538de8ce42098d20dc074c9bf1028ec46977488b85a",
                 "license": "Unsplash License",
-                "reason": "The stocked grocery aisle matches both required concept elements, but it provides only generic context for the reported robbery suspicion and does not establish the actual store. Visible people and readable brands also conflict with the concept's exclusions.",
-                "source_url": "https://unsplash.com/photos/grocery-store-aisle-with-stocked-shelves-rWMIbqmOxrY?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 7,
-                "image_sha256": "87e5ec67dabb005dbf30b38cacc3f0c3f25f3d98220eebd3b0c4453e0d8d5eae",
-                "license": "Unsplash License",
-                "reason": "The image clearly matches the selected grocery aisle concept, but provides only contextual illustration of the reported robbery suspicion and no visible connection to the shop involved. Readable product branding also conflicts with the concept's exclusions.",
-                "source_url": "https://unsplash.com/photos/aisle-of-shelves-stocked-with-groceries-in-a-store-cghqmLvDvvQ?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The visible structure resembles the rear of a modular display wall rather than a server rack. The cables cannot clearly be identified as network cables plugged into server ports. It provides only a broad technology connection to the article and does not establish the selected server environment. One or more required concept elements are not visible",
+                "source_url": "https://unsplash.com/photos/cables-and-wires-on-display-panels-3Nwt6w-KU3E?utm_source=uutistenlukija&utm_medium=referral"
               }
             ],
             "concept_rank": 3,
             "outcome": "no_qualifying_candidate",
             "provider": "unsplash",
             "queries": [
-              "grocery store aisle",
-              "ruokakauppa hyllyt",
-              "supermarket shelves Finland"
+              "server rack cables",
+              "network cables server",
+              "data center server rack close-up"
             ]
           },
           {
-            "candidates": [],
+            "candidates": [
+              {
+                "approved": true,
+                "fit_score": 8,
+                "image_sha256": "b8adcd0facc5afa71d1c09df4561b349a7d63d9811282a2f73c3a581ec6ad954",
+                "license": "CC BY-SA 2.0",
+                "reason": "The visible equipment rack and connected network cables match the selected technical environment and illustrate infrastructure relevant to the data breach story. They do not establish any connection to Imatra or Basware or document the reported breach. Dense cabling obscures much of the equipment.",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Server%20Rack%20with%20Spaghetti-Like%20Mass%20of%20Network%20Cables.jpg"
+              }
+            ],
             "concept_rank": 3,
-            "outcome": "no_qualifying_candidate",
+            "outcome": "accepted",
             "provider": "wikimedia",
             "queries": [
-              "grocery store aisle",
-              "ruokakauppa hyllyt",
-              "supermarket shelves Finland"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 3,
-            "outcome": "no_qualifying_candidate",
-            "provider": "google",
-            "queries": [
-              "grocery store aisle",
-              "ruokakauppa hyllyt",
-              "supermarket shelves Finland"
+              "server rack cables",
+              "network cables server",
+              "data center server rack close-up"
             ]
           }
         ],
         "selected": {
-          "concept_rank": 1,
-          "fit_score": 9,
-          "image_sha256": "798af15099c877ab251b845d1e491d4fca15e174d42c027e8674a032eadd46c4",
-          "kind": "generated"
+          "concept_rank": 3,
+          "fit_score": 8,
+          "image_sha256": "b8adcd0facc5afa71d1c09df4561b349a7d63d9811282a2f73c3a581ec6ad954",
+          "kind": "real"
         },
         "version": "article-first-v1"
       },
-      "sha256": "798af15099c877ab251b845d1e491d4fca15e174d42c027e8674a032eadd46c4",
-      "source_url": "https://uutistenlukija.fi/ai-kuvat/",
-      "subject": "reppu ja elintarvikkeita",
-      "url": "https://uutistenlukija.fi/media/798af15099c877ab251b845d1e491d4fca15e174d42c027e8674a032eadd46c4.jpg"
+      "sha256": "b8adcd0facc5afa71d1c09df4561b349a7d63d9811282a2f73c3a581ec6ad954",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Server%20Rack%20with%20Spaghetti-Like%20Mass%20of%20Network%20Cables.jpg",
+      "stock_provenance": {
+        "attribution": {
+          "changes": "Tallennettu JPEG-muodossa; kuvan sisältöä ei muokattu.",
+          "title": "Server Rack with Spaghetti-Like Mass of Network Cables.jpg"
+        },
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Server_Rack_with_Spaghetti-Like_Mass_of_Network_Cables.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "photo_id": "wikimedia-22948476",
+        "photo_url": "https://commons.wikimedia.org/wiki/File:Server%20Rack%20with%20Spaghetti-Like%20Mass%20of%20Network%20Cables.jpg",
+        "photographer": "Kim Scarborough from Chicago, IL",
+        "photographer_url": "https://commons.wikimedia.org/wiki/File:Server%20Rack%20with%20Spaghetti-Like%20Mass%20of%20Network%20Cables.jpg",
+        "provider": "wikimedia",
+        "query": "network cables server",
+        "retrieved_at": "2026-12-25T11:33:21Z"
+      },
+      "stock_provenance_sha256": "aa5995949a8fe8077626f3f727eb3c0bf03bde27511b4c8192b61f3cfc56c813",
+      "url": "https://uutistenlukija.fi/media/b8adcd0facc5afa71d1c09df4561b349a7d63d9811282a2f73c3a581ec6ad954.jpg"
     },
     "paragraphs": [
       {
         "source_ids": [
           "A"
         ],
-        "text": "Tilanne sattui 23. joulukuuta noin kello 14.45. Oulun poliisilaitoksen mukaan kaupassa asioinut henkilö pakkasi elintarvikkeita reppuun ja kätki niitä vaatteisiinsa. Kun myyjä tuli paikalle, hän juoksi ulos."
+        "text": "Imatran kaupunki sai tiedon mahdollisesta tietovuodosta torstai-iltana 24.12. Kaupungin mukaan asiasta on tehty ilmoitus tietosuojavaltuutetulle."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Kauppias tavoitti epäillyn kaupan lähistöltä ja yritti ottaa tavarat takaisin. Poliisin mukaan epäilty yritti tällöin purra kauppiasta, joka onnistui väistämään."
+        "text": "Basware toimittaa järjestelmän, jota kaupunki käyttää laskutukseen. Arvio tietojen päätymisestä ulkopuolisille perustuu kaupungin tämänhetkisiin tietoihin, eikä sitä ole vahvistettu."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Epäilty pääsi pois paikalta, mutta reppu jäi kauppiaalle. Poliisipartio löysi epäillyn lyhyen jäljityksen jälkeen. Suurin osa viedystä tavarasta saatiin takaisin."
+        "text": "Itse tietomurrosta kaupunki kuuli jo maanantaina 21.12. eli kolme päivää ennen tietoa mahdollisesta vuodosta. Samana maanantaina Basware ilmoitti keskeyttävänsä maksuliikenteen."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Poliisi muistuttaa, että näpistys muuttuu ryöstöksi, jos tekijä uhkaa väkivallalla tai käyttää sitä. Poliisin mukaan ero vaikuttaa paljon siihen, millainen rangaistus teosta mitataan."
+        "text": "Maksuliikenne saatiin palautettua keskiviikkona 23.12. Murron vaikutusten selvittäminen jatkuu kaupungissa edelleen."
+      },
+      {
+        "source_ids": [
+          "A"
+        ],
+        "text": "Kaupunki kertoo tiedottavansa asiasta jo ennen maanantain määräpäivää, jos se saa varmistettua tietoa. Tiedotetta päivitetään tarvittaessa kaupungin verkkosivuilla, ja lisätietoja antaa kaupungin tietohallintopäällikkö."
       }
     ],
-    "summary": "Poliisi kirjasi raahelaisessa kaupassa alkaneesta näpistyksestä rikosilmoituksen ryöstönä, koska kauppiasta uhattiin poliisin mukaan väkivallalla. Epäilty otettiin kiinni.",
-    "title": "Raahessa näpistys muuttui ryöstöepäilyksi keskiviikkona"
+    "summary": "Imatran kaupungin laskutus- ja toimittajatietoja on voinut päätyä ulkopuolisille kaupungin käyttämään Baswareen kohdistuneessa tietomurrossa. Kaupunki selvittää vaikutuksia ja lupaa lisätietoa viimeistään maanantaina 28.12.",
+    "title": "Imatran laskutustietoja on voinut vuotaa tietomurrossa"
   },
   "review": {
     "approved": true,
-    "draft_sha256": "19ab6ceece5d629755c1791f0331c700c0c7f1caf683ed5637192a69fc4b0334",
+    "draft_sha256": "bea3977cc643f40db20971f67f2e91a6c77b2d6dc79d2e6736d9a25b91c3ae96",
     "fixable": false,
     "reasons": [
-      "Otsikko: 'Raahessa näpistys muuttui ryöstöepäilyksi keskiviikkona' on noin 55 merkkiä ja alkaa paikalla. Lähde A tukee sitä: teko muuttui näpistyksestä ryöstöksi ja partio kirjasi rikosilmoituksen ryöstöstä. 'Ryöstöepäily' on lähteen otsikkoa varovaisempi ja oikea muotoilu, koska asiaa ei ole ratkaistu.",
-      "Ingressi: lähteen A mukaan kauppiasta uhattiin väkivallalla, uhkaaminen muuttaa näpistyksen ryöstöksi, ilmoitus kirjattiin ryöstöstä ja tekijä otettiin kiinni. Syy-yhteys on siis lähteessä, ja uhkaus esitetään poliisin väitteenä.",
-      "Kappale 1: lähteen A 'keskiviikkona kello 14.45 aikaan' ja julkaisupäivä torstai 24.12.2026 vastaavat luonnoksen ajankohtaa 23. joulukuuta noin kello 14.45. Elintarvikkeiden pakkaaminen reppuun, kätkeminen vaatteisiin ja juokseminen ulos myyjän tultua ovat lähteessä. Pronomini 'hän' on hieman monitulkintainen, mutta seuraava kappale selventää viittauksen, joten kyse on vain lievästä tyylipuutteesta.",
-      "Kappaleet 2 ja 3: kauppias tavoitti epäillyn lähistöltä, yritti ottaa tavaroita takaisin ja väisti puremisyrityksen. Reppu jäi kauppiaalle, partio tavoitti epäillyn lyhyen jäljityksen jälkeen ja pääosa omaisuudesta saatiin takaisin. Kaikki on lähteessä A, eikä vammoja, motiivia tai muita seurauksia ole lisätty.",
-      "Kappale 4: tieto siitä, että väkivalta tai sillä uhkaaminen muuttaa näpistyksen ryöstöksi ja että erolla on suuri merkitys rangaistusta mitattaessa, on lähteessä A ja esitetään poliisin kertomana. Tämä on jutun käytännön apu lukijalle. Luonnos ei keksi rangaistusasteikkoa.",
-      "Uusi vaikutus ja jatko: uutta on ryöstöstä kirjattu rikosilmoitus ja epäillyn kiinniotto. Lähde A ei ilmoita seuraavaa tarkistuspäivää tai käsittelyvaihetta, joten päivä ei ole tiedossa, eikä luonnos arvaa sitä. Omaa vertailua ei ole, mutta teon rikosnimikkeen muuttumisen selitys riittää lyhyen uutisen lukijahyödyksi.",
-      "Yksityisyys: epäiltyä, kauppiasta tai kauppaa ei nimetä, eikä ikää tai muita tunnistetietoja kerrota. Luonnos jättää pois myös lähteessä mainitun sukupuolen. Epäillystä käytetään asianmukaisesti sanaa epäilty.",
-      "Rajaus ja muotoilu: tiedotteen erillinen rattijuopumusosuus on perustellusti jätetty pois. Teksti on tiivis, neutraali ja omin sanoin kirjoitettu. Tapahtumat etenevät aikajärjestyksessä, eikä ingressiä toisteta sanasta sanaan. Yleistyksiä Raahen ulkopuolelle ei ole.",
-      "Lähteet: juttu perustuu yhteen viranomaislähteeseen A, ja kaikkien kappaleiden source_ids-merkinnät ovat oikein. Tiedot ovat poliisin ilmoittamia, eikä luonnos väitä niille riippumatonta vahvistusta. Tiedote on julkaistu 24.12.2026, joten aihe on ajankohtainen.",
-      "Tekstin käyttöoikeus: RIGHTS-asiakirja sallii tekstiaineiston käytön hyvän tavan mukaisissa yhteyksissä ja toivoo lähdemainintaa. Oulun poliisilaitos nimetään tekstissä. Ehdot kieltävät kaupallisen käytön, eikä paketti sisällä erillistä tietoa palvelun kaupallisuudesta. Arvio nojaa tältä osin paketin official-text-v1-julkaisuperusteeseen. Poliisin kuvia ei käytetä.",
-      "Kuva: elintarvikkeita sisältävä reppu ruokahyllyn vieressä liittyy suoraan jutun ytimeen eikä esitä ihmisiä, väkivaltaa tai luettavaa tekstiä. Kuva vastaa ensimmäiseksi sijoitettua turvallista konseptia, ja kuvateksti kertoo, ettei se ole valokuva tapahtumasta. Merkintä on AI-kuvitus.",
-      "Kuvan prosessi: kaikille kolmelle konseptille on kirjattu haut, eikä yksikään todellinen kuva yltänyt rajaan 8/10. Generoidun kuvan pikselitarkastus on hyväksytty arvosanalla 9. Kuvan sha256 on sama tietueessa, pikselitarkastuksessa ja valintatiedoissa, ja luonnoksen kuvatietue vastaa lähdepaketin tietuetta. Arvio kuvan sisällöstä perustuu toimitettuihin tarkastustietoihin, ei omaan kuvan katseluun."
+      "Uutisen ydin on tuettu lähteessä A: kaupungin mukaan laskutus- ja toimittajatietoja on tämän hetken tiedon perusteella voinut päätyä ulkopuolisen haltuun Baswareen kohdistuneen tietomurron yhteydessä. Otsikko, ingressi ja toinen kappale säilyttävät epävarmuuden (\"on voinut\", \"eikä sitä ole vahvistettu\"). Lähde lupaa tiedottaa lisää, kun varmistettua tietoa on saatavilla, joten rajaus on perusteltu.",
+      "Otsikko \"Imatran laskutustietoja on voinut vuotaa tietomurrossa\" on noin 54 merkkiä eli alle 60 merkin tavoitteen. Paikka on heti alussa, eikä otsikossa ole varoitusväriä tai järjestelmäjargonia. Toimittajatiedot mainitaan ingressissä, joten otsikon tiivistys ei johda harhaan.",
+      "Päivämäärät vastaavat lähdettä A: tieto murrosta ja Baswaren ilmoitus maksuliikenteen keskeyttämisestä maanantaina 21.12., maksuliikenteen palautuminen keskiviikkona 23.12., tieto mahdollisesta vuodosta torstai-iltana 24.12. ja lisätiedot viimeistään maanantaina 28.12. Viikonpäivät täsmäävät vuoden 2026 kalenteriin.",
+      "Uusi vaikutus on 24.12. saatu tieto mahdollisesta tietovuodosta ja siitä tehty ilmoitus tietosuojavaltuutetulle. Kyse ei ole pelkästä päättyneestä häiriöstä: maksuliikenne on palautunut, mutta murron vaikutusten selvittäminen jatkuu lähteen A mukaan.",
+      "Jutun oma vertailu on kolmen päivän ero murrosta saadun tiedon (21.12.) ja mahdollista vuotoa koskevan tiedon (24.12.) välillä. Laskelma on oikein, eikä siitä päätellä syytä tai viivyttelyä.",
+      "Käytännön apuna kerrotaan, että tiedotetta päivitetään tarvittaessa kaupungin verkkosivuilla ja että lisätietoja antaa tietohallintopäällikkö. Molemmat ovat lähteessä A. Lähteen ilmoittama seuraava tarkistuspäivä on viimeistään maanantai 28.12.",
+      "Juttu ei lisää lähteestä puuttuvia tietoja, kuten vuodon laajuutta, tekijää, henkilötietojen vuotamista tai neuvoja asiakkaille. Yksityishenkilöiden tietoja ei ole, eikä tietohallintopäällikön nimeä tai yhteystietoja toisteta. Tapausta ei yleistetä muihin kuntiin.",
+      "Lähteitä on yksi, kaupungin oma ePressi-tiedote. Se riittää kaupungin omaa tilannetta koskevaan rajattuun uutiseen. Keskeiset tiedot esitetään kaupungin tietoina, riippumatonta vahvistusta ei väitetä, ja jokaisen kappaleen viite A on oikea. Related-lähteitä ei ole.",
+      "Tiedote on julkaistu 25.12.2026 klo 12.22 Suomen aikaa, joten aihe on ajankohtainen. Kategoria Kotimaa sopii aiheeseen. Tekstin käyttöperuste on kirjattu pakettiin, ja sitä käytetään vain lupaperusteena, ei uutisväitteiden tukena.",
+      "Teksti on omin sanoin jäsennelty, neutraali ja tiivis. Neljännen kappaleen maininta selvittämisen jatkumisesta sivuaa ingressiä, mutta kappaleen uusi tieto on maksuliikenteen palautuminen. Viides kappale täydentää määräpäivää ehdolla aiemmasta tiedottamisesta. Kyse ei ole hylkäykseen riittävästä toistosta.",
+      "Kuva on todellinen valokuva verkkolaitteista ja kaapeleista. Se kuvaa tietomurtoon liittyvää teknistä ympäristöä kolmanneksi sijoitetun konseptin mukaisesti. Pikselitarkastuksen sopivuusarvo on 8/10, vaaditut kohteet näkyvät, eikä kuvassa ole tarkastuksen mukaan ihmisiä tai luettavaa tekstiä. Haut on kirjattu kaikille kolmelle konseptille.",
+      "Kuvan käyttöoikeus perustuu yksilöityyn Wikimedia Commons -lähteeseen: tekijä Kim Scarborough, lisenssi CC BY-SA 2.0, lisenssilinkki ja muutosmerkintä ovat mukana. Kuvateksti kertoo, ettei kuva esitä uutisen tapahtumaa. Luonnoksen ja lähdepaketin kuvatiedot ja kuvan tiivisteet vastaavat toisiaan. Tiivisteitä ei ole laskettu tässä arviossa uudelleen."
     ]
   },
   "hosting": {
@@ -6916,12 +7268,12 @@
       "usage": {
         "redirects": 1461,
         "dynamic_redirects": 0,
-        "files": 6059,
+        "files": 6064,
         "largest_file": 6430914,
         "header_rules": 4,
         "redirect_line_chars": 170,
         "header_line_chars": 52,
-        "total_size": 969812516
+        "total_size": 970930141
       },
       "limits": {
         "redirects": 2000,
@@ -6941,6 +7293,5 @@
     },
     "omitted_aliases": [],
     "missing_previous_assets": []
-  },
-  "refresh_request": "528e4a5a1fd913a46e29ecdfacd9dd669702da240d4beec355245ff444f00fd3"
+  }
 }
