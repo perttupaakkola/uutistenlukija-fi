@@ -821,6 +821,21 @@
 }
 }
 
+/* The label and its time wrap as one piece, never between "klo" and the hour. */
+.portal-lead__time time {
+  white-space: nowrap;
+}
+
+/* One line with a full finger-tap height; the negative margin keeps the headline where it was. */
+@media (min-width: 351px) and (max-width: 900px) {
+.portal-lead__time {
+  display: inline-block;
+  margin-block: -8px;
+  line-height: 44px;
+  white-space: nowrap;
+}
+}
+
 @media (max-width: 900px) {
 .portal-meta-row {
   gap: var(--space-16px);

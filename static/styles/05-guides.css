@@ -408,6 +408,41 @@
   width: 6.5rem;
 }
 
+/* Shop hours: the name wraps and every day's hours show on a phone without sideways scrolling. */
+@media screen and (max-width:700px) {
+.single-article.guide-page .content .guide-shop-hours .guide-summary-table table {
+  table-layout: fixed;
+  min-width: 0;
+}
+.single-article.guide-page .content .guide-shop-hours .guide-summary-table :is(th,td) {
+  box-sizing: border-box;
+  min-width: 0;
+  padding: .5rem .3rem;
+  font-size: .875rem;
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+.single-article.guide-page .content .guide-shop-hours .guide-summary-table :is(th,td):first-child {
+  width: 38%;
+}
+.single-article.guide-page .content .guide-shop-hours .guide-summary-table :is(th,td) a {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+.single-article.guide-page .content .guide-shop-hours .guide-summary-table::before {
+  display: none;
+}
+}
+@media screen and (max-width:350px) {
+.single-article.guide-page .content .guide-shop-hours .guide-summary-table :is(th,td) {
+  padding-inline: .1rem;
+  font-size: .8125rem;
+}
+.single-article.guide-page .content .guide-shop-hours .guide-summary-table :is(th,td):first-child {
+  width: 37.5%;
+}
+}
 /* Christmas tree guide: three short columns fit a phone without sideways scrolling. */
 .tree-table::before {
   display: none;

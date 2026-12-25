@@ -466,7 +466,7 @@ def _christmas_hours():
         parts.append(f'<section id="{_anchor(town)}"><h3>{html.escape(town)}</h3>')
         notes = []
         direct_link = ''
-        for label, rows in (('Kauppakeskus', centres), ('Myymälä', shops)):
+        for label, rows in (('Kauppa\u00adkeskus', centres), ('Myymälä', shops)):
             body = []
             for municipality, name, eve, christmas, boxing, url, note in rows:
                 if municipality != town:

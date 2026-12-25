@@ -618,6 +618,10 @@
   font: 650 var(--type-_9rem)/1.4 var(--font-sans,system-ui,sans-serif);
 }
 
+.single-article .article-hero.image-unavailable img {
+  display: none;
+}
+
 .article-hero.image-unavailable .article-hero-caption {
   display: none;
 }

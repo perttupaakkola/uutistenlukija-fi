@@ -265,7 +265,7 @@ Alko, HOK-Elanto ja Posti
 
 ### Espoo
 
-| Kauppakeskus | 24.12. | 25.12. | 26.12. |
+| Kauppa­keskus | 24.12. | 25.12. | 26.12. |
 | --- | --- | --- | --- |
 | [Sello](https://www.sello.fi/info/aukioloajat) | erikoisliikkeet 9–13, osa liikkeistä | suljettu | 12–18 |
 
@@ -554,7 +554,7 @@ Alko, HOK-Elanto ja Posti
 
 ### Helsinki
 
-| Kauppakeskus | 24.12. | 25.12. | 26.12. |
+| Kauppa­keskus | 24.12. | 25.12. | 26.12. |
 | --- | --- | --- | --- |
 | [Mall of Tripla](https://malloftripla.fi/aukioloajat) | 9–14 | suljettu, osa liikkeistä auki | 11–19 |
 | [Itis](https://itis.fi/aukioloajat) | 10–14 | suljettu | 10–19 |
@@ -894,7 +894,7 @@ Alko, HOK-Elanto ja Posti
 
 ### Hämeenlinna
 
-| Kauppakeskus | 24.12. | 25.12. | 26.12. |
+| Kauppa­keskus | 24.12. | 25.12. | 26.12. |
 | --- | --- | --- | --- |
 | [Willa](https://www.kauppakeskuswilla.fi/aukioloajat) | 8.30–14 | suljettu | 10.30–18 |
 
@@ -1080,7 +1080,7 @@ Alko, HOK-Elanto ja Posti
 
 ### Joensuu
 
-| Kauppakeskus | 24.12. | 25.12. | 26.12. |
+| Kauppa­keskus | 24.12. | 25.12. | 26.12. |
 | --- | --- | --- | --- |
 | [Iso Myy](https://isomyy.fi/info/aukioloajat/) | suljettu | suljettu | 11–17 |
 
@@ -1202,7 +1202,7 @@ Alko, HOK-Elanto ja Posti
 
 ### Jyväskylä
 
-| Kauppakeskus | 24.12. | 25.12. | 26.12. |
+| Kauppa­keskus | 24.12. | 25.12. | 26.12. |
 | --- | --- | --- | --- |
 | [Seppä](https://kauppakeskusseppa.fi/aukioloajat) | 9–13 | suljettu | 10–19 |
 | [Forum](https://forumjkl.fi/info/aukioloajat) | 1. kerros 7–16, 2.–4. kerros suljettu | suljettu | 1. kerros 9–20, 2.–4. kerros 12–18 |
@@ -1532,7 +1532,7 @@ Alko, HOK-Elanto ja Posti
 
 ### Kempele
 
-| Kauppakeskus | 24.12. | 25.12. | 26.12. |
+| Kauppa­keskus | 24.12. | 25.12. | 26.12. |
 | --- | --- | --- | --- |
 | [Zeppelin](https://www.kauppakeskuszeppelin.fi/info) | yleiset tilat 7–15 | suljettu | yleiset tilat 11–18 |
 
@@ -1666,7 +1666,7 @@ Alko, HOK-Elanto ja Posti
 
 ### Kokkola
 
-| Kauppakeskus | 24.12. | 25.12. | 26.12. |
+| Kauppa­keskus | 24.12. | 25.12. | 26.12. |
 | --- | --- | --- | --- |
 | [Akseli](https://www.kauppakeskusakseli.fi/joulunaika) | 9–12 | suljettu | 10–17 |
 
@@ -1733,7 +1733,7 @@ Alko, HOK-Elanto ja Posti
 
 ### Kotka
 
-| Kauppakeskus | 24.12. | 25.12. | 26.12. |
+| Kauppa­keskus | 24.12. | 25.12. | 26.12. |
 | --- | --- | --- | --- |
 | [Pasaati](https://pasaati.fi/aukioloajat) | kauppakäytävät 7–12 | suljettu | 12–18 |
 
@@ -1760,7 +1760,7 @@ Alko, HOK-Elanto ja Posti
 
 ### Kouvola
 
-| Kauppakeskus | 24.12. | 25.12. | 26.12. |
+| Kauppa­keskus | 24.12. | 25.12. | 26.12. |
 | --- | --- | --- | --- |
 | [Veturi](https://www.kauppakeskusveturi.fi/aukioloajat) | suljettu | suljettu | 10–18 |
 
@@ -1866,7 +1866,7 @@ Alko, HOK-Elanto ja Posti
 
 ### Kuopio
 
-| Kauppakeskus | 24.12. | 25.12. | 26.12. |
+| Kauppa­keskus | 24.12. | 25.12. | 26.12. |
 | --- | --- | --- | --- |
 | [Matkus](https://www.matkus.fi/fi/aukioloajat) | suljettu | suljettu | 11–18 |
 
@@ -1984,7 +1984,7 @@ Alko, HOK-Elanto ja Posti
 
 ### Lahti
 
-| Kauppakeskus | 24.12. | 25.12. | 26.12. |
+| Kauppa­keskus | 24.12. | 25.12. | 26.12. |
 | --- | --- | --- | --- |
 | [Karisma](https://www.kauppakeskuskarisma.fi/aukioloajat) | kauppakeskus ja K-Citymarket 7–16 | 10–18 | 7–22 (kauppakeskus ja K-Citymarket ovat muina juhlapyhinä auki tavalliseen tapaan 7–22) |
 
@@ -2082,7 +2082,7 @@ Alko, HOK-Elanto ja Posti
 
 ### Lappeenranta
 
-| Kauppakeskus | 24.12. | 25.12. | 26.12. |
+| Kauppa­keskus | 24.12. | 25.12. | 26.12. |
 | --- | --- | --- | --- |
 | [Galleria](https://gallerialappeenranta.fi/info/aukioloajat) | kauppakäytävä suljettu | suljettu | 12–16 |
 
@@ -2148,7 +2148,7 @@ Alko, HOK-Elanto ja Posti
 
 ### Lempäälä
 
-| Kauppakeskus | 24.12. | 25.12. | 26.12. |
+| Kauppa­keskus | 24.12. | 25.12. | 26.12. |
 | --- | --- | --- | --- |
 | [Ideapark](https://lempaala.ideapark.fi/info) | 8–15, vain osa liikkeistä | suljettu | 10–19, useimmat liikkeet 12–18 |
 
@@ -2666,7 +2666,7 @@ Alko, HOK-Elanto ja Posti
 
 ### Oulu
 
-| Kauppakeskus | 24.12. | 25.12. | 26.12. |
+| Kauppa­keskus | 24.12. | 25.12. | 26.12. |
 | --- | --- | --- | --- |
 | [Ideapark](https://oulu.ideapark.fi/info/aukioloajat/) | 9–14, liikkeiden aukiolo vapaaehtoinen (esim. Tokmanni 9–14, Stadium, KappAhl ja Ritaharjun apteekki 10–14) | suljettu | 12–18 |
 | [Valkea](https://kauppakeskusvalkea.fi/aukioloajat) | 9–13 | suljettu | 11–18 |
@@ -2964,7 +2964,7 @@ Alko, HOK-Elanto ja Posti
 
 ### Pori
 
-| Kauppakeskus | 24.12. | 25.12. | 26.12. |
+| Kauppa­keskus | 24.12. | 25.12. | 26.12. |
 | --- | --- | --- | --- |
 | [Puuvilla](https://porinpuuvilla.fi/aukioloajat) | vain osa yrityksistä auki | vain osa yrityksistä auki | 12–18 |
 
@@ -3006,7 +3006,7 @@ Alko, HOK-Elanto ja Posti
 
 ### Porvoo
 
-| Kauppakeskus | 24.12. | 25.12. | 26.12. |
+| Kauppa­keskus | 24.12. | 25.12. | 26.12. |
 | --- | --- | --- | --- |
 | [Lundi](https://lundi.fi/aukioloajat) | kauppakeskus 7–13 | suljettu | 10–18 |
 
@@ -3165,7 +3165,7 @@ Alko, HOK-Elanto ja Posti
 
 ### Raisio
 
-| Kauppakeskus | 24.12. | 25.12. | 26.12. |
+| Kauppa­keskus | 24.12. | 25.12. | 26.12. |
 | --- | --- | --- | --- |
 | [Mylly](https://www.kauppakeskusmylly.fi/aukioloajat) | 9–12 | suljettu | 11–19 |
 
@@ -3277,7 +3277,7 @@ Alko, HOK-Elanto ja Posti
 
 ### Rovaniemi
 
-| Kauppakeskus | 24.12. | 25.12. | 26.12. |
+| Kauppa­keskus | 24.12. | 25.12. | 26.12. |
 | --- | --- | --- | --- |
 | [Sampokeskus](https://sampokeskus.fi/info/poikkeavat-aukioloajat) | liikkeet 10–13 | sisäänkäynti auki, vain osa liikkeistä | liikkeet 12–18 |
 | [Revontuli](https://www.kauppakeskusrevontuli.fi/myymalat-ja-aukioloajat/) | suljettu | suljettu | 12–18 |
@@ -3359,7 +3359,7 @@ Alko, HOK-Elanto ja Posti
 
 ### Salo
 
-| Kauppakeskus | 24.12. | 25.12. | 26.12. |
+| Kauppa­keskus | 24.12. | 25.12. | 26.12. |
 | --- | --- | --- | --- |
 | [Plaza](https://kauppakeskusplaza.fi/info) | kauppakeskus ja S-market 7–15, erikoisliikkeet liikekohtaisesti | kauppakeskus ja S-market 10–20, erikoisliikkeet suljettu | 10–20, erikoisliikkeet vähintään 12–16 |
 
@@ -3696,7 +3696,7 @@ Alko, HOK-Elanto ja Posti
 
 ### Tampere
 
-| Kauppakeskus | 24.12. | 25.12. | 26.12. |
+| Kauppa­keskus | 24.12. | 25.12. | 26.12. |
 | --- | --- | --- | --- |
 | [Ratina](https://www.ratina.fi/info) | osa liikkeistä auki klo 9–16 välillä | suljettu | liikkeet vähintään 12–18 |
 | [Koskikeskus](https://www.koskikeskus.fi/aukioloajat/) | suljettu | suljettu | 10–20 |
@@ -3848,7 +3848,7 @@ Alko, HOK-Elanto ja Posti
 
 ### Turku
 
-| Kauppakeskus | 24.12. | 25.12. | 26.12. |
+| Kauppa­keskus | 24.12. | 25.12. | 26.12. |
 | --- | --- | --- | --- |
 | [Skanssi](https://skanssi.fi/aukioloajat) | osa liikkeistä palvelee | liikkeet suljettu, paitsi K-Citymarket | 11–19 |
 | [Hansakortteli](https://hansakortteli.fi/joulu2026) | liikkeiden aukiolo vapaaehtoinen, yleiset tilat 7–15 | suljettu | 12–18 |
@@ -4029,7 +4029,7 @@ Alko, HOK-Elanto ja Posti
 
 Vaasan kauppakeskus [Rewell](https://www.rewell.fi/aukioloajat/) on joulupäivänä 25.12.2026 suljettu. Tarkista myös liikkeen oma aukioloaika.
 
-| Kauppakeskus | 24.12. | 25.12. | 26.12. |
+| Kauppa­keskus | 24.12. | 25.12. | 26.12. |
 | --- | --- | --- | --- |
 | [Rewell](https://www.rewell.fi/aukioloajat/) | 8–15 | suljettu | 10–21 |
 
@@ -4083,7 +4083,7 @@ Kun jaat linkin, mainitse Uutistenlukija ja tietojen päiväys.
 
 ### Vantaa
 
-| Kauppakeskus | 24.12. | 25.12. | 26.12. |
+| Kauppa­keskus | 24.12. | 25.12. | 26.12. |
 | --- | --- | --- | --- |
 | [Jumbo](https://jumbo.fi/info/aukioloajat) | 9–14 | suljettu | 11–18 |
 

@@ -87,6 +87,10 @@
   color: var(--surface-white);
 }
 
+.oma-kunta-btn--primary:hover {
+  color: var(--surface-white);
+}
+
 .oma-kunta-btn:focus-visible,.oma-kunta-field input:focus-visible,.oma-kunta-field select:focus-visible,.oma-kunta-region summary:focus-visible {
   outline: 3px solid var(--accent,var(--paint-c0392b));
   outline-offset: 2px;
