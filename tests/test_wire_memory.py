@@ -85,9 +85,9 @@ class WireMemoryTests(unittest.TestCase):
         self.assertEqual(items, {})
 
     def test_watch_reads_both_general_feeds_at_most_every_half_hour(self):
-        self.assertEqual(self.watch(SLOT), [official.policy()['providers']['sttinfo']['index'], GENERAL])
+        self.assertEqual(self.watch(SLOT)[:2], [official.policy()['providers']['sttinfo']['index'], GENERAL])
         self.assertEqual(self.watch(SLOT + timedelta(minutes=15)), [])
-        self.assertEqual(len(self.watch(SLOT + timedelta(minutes=30))), 2)
+        self.assertEqual(self.watch(SLOT + timedelta(minutes=30)).count(GENERAL), 1)
         items = json.loads((Path(self.config['state_dir']) / wire_memory.FILE).read_text())['items']
         self.assertEqual(set(items), {OMA_HAME, BORDER_GUARD['url'], SOITE})
 

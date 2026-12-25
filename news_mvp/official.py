@@ -3,7 +3,9 @@ from .primary_data import binding_and_text, FILES, capture_primary, Links, TABLE
 _AUTO_PRIMARY = object()
 import hashlib
 import json
+import os
 import re
+import sys
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
@@ -215,6 +217,40 @@ def _spaced_fetch(url, hosts):
             raise
 
 
+POLICE_COPY_HOURS = 12
+
+
+def police_feed(provider, spec, state_dir, now):
+    """A police feed, or our last copy of it when Cloudflare refuses us.
+
+    25 Dec 2026: the challenge is random, so some refusals outlive every retry. One of them took the Oulu
+    feed out of the very round that filled the day's free slot. The copy only says which pages exist; the
+    page itself is still fetched, dated and checked before anything is used.
+    """
+    from urllib.error import HTTPError
+    copy = Path(state_dir) / 'police-feeds' / (provider + '.xml') if state_dir else None
+    try:
+        raw = response(spec['index'], spec['hosts'])
+    except HTTPError as error:
+        age = now.timestamp() - copy.stat().st_mtime if copy and copy.exists() else -1
+        if error.code != 429 or not 0 <= age <= POLICE_COPY_HOURS * 3600:
+            raise
+        print(f'Police feed refused (429), our copy from {age / 60:.0f} min ago was read: {provider}',
+              file=sys.stderr, flush=True)
+        return copy.read_bytes()
+    if copy:
+        try:
+            if ET.fromstring(raw).findall('./channel/item'):
+                copy.parent.mkdir(parents=True, exist_ok=True)
+                temporary = copy.with_suffix('.tmp')
+                temporary.write_bytes(raw)
+                os.utime(temporary, (now.timestamp(),) * 2)
+                os.replace(temporary, copy)
+        except ET.ParseError:
+            pass  # discover() reports a broken feed; the last good copy stays
+    return raw
+
+
 def response(url, hosts, allow_pdf=False, allow_json=False):
     raw, mime, final = _spaced_fetch(url, hosts)
     allowed = ('text/html', 'application/rss+xml', 'application/xml', 'text/xml')
@@ -312,7 +348,8 @@ def discover(config, now=None, excluded=(), errors=None, provider_only=None):
             if provider == 'epressi':
                 from .official_additional import epressi_feed_index
                 index = epressi_feed_index(spec, now)
-            raw = response(index, spec['hosts'])
+            raw = (police_feed(provider, spec, config.get('state_dir'), now)
+                   if provider in POLICE_PROVIDERS else response(index, spec['hosts']))
         except (ValueError,OSError) as error:
             fallback = HTML_INDEX_FALLBACK.get(provider)
             if fallback is None:

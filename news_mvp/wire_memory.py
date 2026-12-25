@@ -82,6 +82,7 @@ def recall(state_dir, provider, spec, now, excluded=()):
 def watch(config, now=None):
     """Read the general feeds in a round that may not search. Never stops the round.
 
+    One police feed is read as well, each in its turn, so that a refused one has a copy of the last hours.
     An unreachable feed is reported by the next searching round, which asks the same address.
     """
     from . import official
@@ -93,7 +94,8 @@ def watch(config, now=None):
     data = _load(state_dir)
     if 0 <= now.timestamp() - data.get('watched', 0) < WATCH_EVERY.total_seconds():
         return
-    _save(state_dir, dict(data, watched=now.timestamp()))
+    police = (int(data.get('police', -1)) + 1) % len(official.POLICE_PROVIDERS)
+    _save(state_dir, dict(data, watched=now.timestamp(), police=police))
     for provider in WIRES:
         spec = official.policy()['providers'][provider]
         try:
@@ -101,3 +103,8 @@ def watch(config, now=None):
             remember(state_dir, provider, WIRE_ROWS[provider](raw, spec, now), now)
         except (OSError, ValueError):
             continue
+    provider = official.POLICE_PROVIDERS[police]
+    try:
+        official.police_feed(provider, official.policy()['providers'][provider], state_dir, now)
+    except (OSError, ValueError):
+        pass
