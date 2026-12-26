@@ -109,4 +109,8 @@ Sivu kertoo säännölliset maksupäivät. Oma maksupäiväsi voi poiketa, jos t
 - [Arkipyhät 2027](https://uutistenlukija.fi/oppaat/pyhapaivat-2027/)
 - [Joulu 2026 ja kauppojen aukioloajat](https://uutistenlukija.fi/oppaat/joulu-2026/)
 - [Talousuutiset](https://uutistenlukija.fi/categories/talous/)
+- [Joulumarkkinat 2026](https://uutistenlukija.fi/oppaat/joulumarkkinat-2026/)
+- [Joulukuusen keräys 2027](https://uutistenlukija.fi/oppaat/joulukuusen-kerays-2027/)
+- [Uudenvuoden ilotulitukset 2026](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/)
+- [Kauneimmat Joululaulut 2026](https://uutistenlukija.fi/oppaat/kauneimmat-joululaulut-2026/)
 - [Kaikki oppaat](https://uutistenlukija.fi/oppaat/)

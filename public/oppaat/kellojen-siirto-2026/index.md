@@ -80,4 +80,8 @@ Suomen siirtohetki ei ole yleispätevä ohje kaikkien maiden kelloille. Myöskä
 - [Talvirenkaat 2026–2027](https://uutistenlukija.fi/oppaat/talvirenkaat-2026/)
 - [Palovaroittimen tarkistus: testinappi ja uusimisajankohta](https://uutistenlukija.fi/oppaat/palovaroittimen-tarkistus/)
 - [Sähkökatko: mitä tehdä heti, miten varautua ja milloin saat korvauksen](https://uutistenlukija.fi/oppaat/sahkokatko/)
+- [Joulu 2026 ja kauppojen aukioloajat](https://uutistenlukija.fi/oppaat/joulu-2026/)
+- [Joulumarkkinat 2026](https://uutistenlukija.fi/oppaat/joulumarkkinat-2026/)
+- [Joulukuusen keräys 2027](https://uutistenlukija.fi/oppaat/joulukuusen-kerays-2027/)
+- [Uudenvuoden ilotulitukset 2026](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/)
 - [Kaikki oppaat](https://uutistenlukija.fi/oppaat/)

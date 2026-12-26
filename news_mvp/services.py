@@ -193,8 +193,25 @@ def current(catalogue):
     return [entry for entry in catalogue.values() if entry.current]
 
 
+# A window this short is a season; longer ones are standing references that need a reviewed link.
+SEASON_DAYS = 100
+SEASON_LINKS = 4
+
+
+def season_links(path, catalogue, taken):
+    """This season's lists, best first, so a new list is linked from every guide on its first day."""
+    found = []
+    for entry in current(catalogue):
+        window = entry.window
+        length = datetime.fromisoformat(window.end).date() - datetime.fromisoformat(window.start).date()
+        if (entry.evidence == "reviewed-guide" and entry.path != path and entry.path not in taken
+                and length <= timedelta(days=SEASON_DAYS)):
+            found.append((entry.path, entry.name))
+    return found[:SEASON_LINKS]
+
+
 def guide_links(guide, catalogue, reports):
-    """Use reviewed cross-links, omitting expired seasonal shortcuts."""
+    """Reviewed cross-links without expired seasonal shortcuts, then the lists in season now."""
     entry = catalogue[guide["path"]]
     links = continuations.report_links(reports, entry.topic, entry)
     for path, label in guide["related"]:
@@ -206,4 +223,5 @@ def guide_links(guide, catalogue, reports):
             continue
         elif path.startswith(("/categories/", "/oppaat/#")):
             links.append((path, label))
+    links.extend(season_links(guide["path"], catalogue, {path for path, _ in links}))
     return tuple(links)

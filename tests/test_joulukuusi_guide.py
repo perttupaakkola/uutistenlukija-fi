@@ -30,7 +30,9 @@ class TreeCollectionGuide(unittest.TestCase):
         self.assertIn('17.1.', self.rows['Joensuu']['tapa'])
         self.assertEqual(self.rows['Ulvila']['hinta'], '0 €')
         self.assertFalse(self.rows['Jämsä']['dated'])  # the city's page is from December 2025
-        self.assertEqual(len(self.rows), 243)
+        self.assertIn('puujätteen', self.rows['Kankaanpää']['tapa'])
+        self.assertFalse(self.rows['Muhos']['dated'])  # brushwood rule, not a tree notice
+        self.assertEqual(len(self.rows), 248)
         self.assertEqual(sum(len(stops) for _, stops in joulukuusi.KYMENLAAKSO), 27)
 
     def test_municipality_links_resolve_and_csv_matches(self):

@@ -68,4 +68,8 @@ Talvirenkaita ei vaadita automaattisesti jokaisena marraskuun päivänä: sää-
 - [Ajokeli ja tiesää reitillä](https://uutistenlukija.fi/oppaat/#oppaat-ajokeli-title)
 - [Säävaroituksen alue ja voimassaolo](https://uutistenlukija.fi/oppaat/#oppaat-saavaroitukset-title)
 - [Näkyminen pimeässä](https://uutistenlukija.fi/oppaat/#oppaat-heijastin-title)
+- [Joulu 2026 ja kauppojen aukioloajat](https://uutistenlukija.fi/oppaat/joulu-2026/)
+- [Joulumarkkinat 2026](https://uutistenlukija.fi/oppaat/joulumarkkinat-2026/)
+- [Joulukuusen keräys 2027](https://uutistenlukija.fi/oppaat/joulukuusen-kerays-2027/)
+- [Uudenvuoden ilotulitukset 2026](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/)
 - [Kaikki oppaat](https://uutistenlukija.fi/oppaat/)

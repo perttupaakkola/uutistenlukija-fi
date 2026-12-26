@@ -187,6 +187,23 @@ class ServiceDiscovery(unittest.TestCase):
                 self.assertNotIn(TRAIN, contents(root, "/haku/"))
                 self.assertNotIn(LUCIA, contents(root, NEW_YEAR).split("Jatka lukemista</h2>")[-1])
 
+    def test_every_guide_links_the_lists_in_season(self):
+        """26 Dec 2026: the tree list was live for two days with no link from any other guide."""
+        tree = "/oppaat/joulukuusen-kerays-2027/"
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            render(root, [], now="2026-12-27T12:00+02:00", day=None)
+            for route in utility_guides.GUIDE_PATHS:
+                links = contents(root, route).split("Jatka lukemista</h2>")[-1].split("</ul>")[0]
+                paths = re.findall(r'<li><a href="([^"]+)"', links)
+                self.assertEqual(len(paths), len(set(paths)), route)
+                self.assertNotIn(route, paths)
+                self.assertNotIn(LUCIA, paths)
+                if route != tree:
+                    self.assertIn(tree, paths, route)
+                if route != NEW_YEAR:
+                    self.assertIn(NEW_YEAR, paths, route)
+
     def test_issue_or_verified_place_and_service_required(self):
         def score(left, right, packet=None, other=None):
             return site.related_story_score(packet or {}, {"title": left}, other or {}, {"title": right})

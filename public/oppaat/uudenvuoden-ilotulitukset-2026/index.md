@@ -1165,4 +1165,6 @@ Vantaan, Porvoon, Hyvinkään, Riihimäen, Salon, Kotkan, Haminan, Tuusulan ja N
 - [Arkipyhät 2027](https://uutistenlukija.fi/oppaat/pyhapaivat-2027/)
 - [Joulumarkkinat 2026](https://uutistenlukija.fi/oppaat/joulumarkkinat-2026/)
 - [Kauneimmat Joululaulut 2026](https://uutistenlukija.fi/oppaat/kauneimmat-joululaulut-2026/)
+- [Joulukuusen keräys 2027](https://uutistenlukija.fi/oppaat/joulukuusen-kerays-2027/)
+- [Laskettelukausi ja lumitilanne 2026–2027](https://uutistenlukija.fi/oppaat/laskettelukausi-2026-2027/)
 - [Kaikki oppaat](https://uutistenlukija.fi/oppaat/)

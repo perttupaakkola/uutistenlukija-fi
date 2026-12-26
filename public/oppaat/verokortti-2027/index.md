@@ -158,4 +158,8 @@ Tiedot tarkistettu 17.12.2026 Verohallinnon, Finlexin sekä sosiaali- ja terveys
 - [Kunnallisvero 2027](https://uutistenlukija.fi/oppaat/kunnallisvero-2027/)
 - [Eläkkeet 2027](https://uutistenlukija.fi/oppaat/elakkeet-2027/)
 - [Talousuutiset](https://uutistenlukija.fi/categories/talous/)
+- [Joulu 2026 ja kauppojen aukioloajat](https://uutistenlukija.fi/oppaat/joulu-2026/)
+- [Joulumarkkinat 2026](https://uutistenlukija.fi/oppaat/joulumarkkinat-2026/)
+- [Joulukuusen keräys 2027](https://uutistenlukija.fi/oppaat/joulukuusen-kerays-2027/)
+- [Uudenvuoden ilotulitukset 2026](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/)
 - [Kaikki oppaat](https://uutistenlukija.fi/oppaat/)

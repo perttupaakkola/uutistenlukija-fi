@@ -244,4 +244,8 @@ Taulukot koskevat peruskouluja 70 tarkistetussa kunnassa (77,9 % Suomen väestö
 - [Talvirenkaat 2026–2027](https://uutistenlukija.fi/oppaat/talvirenkaat-2026/)
 - [Kunnallisvero 2027](https://uutistenlukija.fi/oppaat/kunnallisvero-2027/)
 - [Kotimaan uutiset](https://uutistenlukija.fi/categories/kotimaa/)
+- [Joulu 2026 ja kauppojen aukioloajat](https://uutistenlukija.fi/oppaat/joulu-2026/)
+- [Joulumarkkinat 2026](https://uutistenlukija.fi/oppaat/joulumarkkinat-2026/)
+- [Joulukuusen keräys 2027](https://uutistenlukija.fi/oppaat/joulukuusen-kerays-2027/)
+- [Uudenvuoden ilotulitukset 2026](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/)
 - [Kaikki oppaat](https://uutistenlukija.fi/oppaat/)

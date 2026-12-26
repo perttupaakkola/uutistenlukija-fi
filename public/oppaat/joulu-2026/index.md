@@ -4595,4 +4595,8 @@ Sivu kertoo Suomen virallisen kalenterin päivät. Oman työpaikkasi vapaat ja j
 - [Uudenvuoden ilotulitukset 2026](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/)
 - [Kelan maksupäivät 2026–2027](https://uutistenlukija.fi/oppaat/kelan-maksupaivat-2026-2027/)
 - [Arkipyhät 2027](https://uutistenlukija.fi/oppaat/pyhapaivat-2027/)
+- [Joulumarkkinat 2026](https://uutistenlukija.fi/oppaat/joulumarkkinat-2026/)
+- [Joulukuusen keräys 2027](https://uutistenlukija.fi/oppaat/joulukuusen-kerays-2027/)
+- [Kauneimmat Joululaulut 2026](https://uutistenlukija.fi/oppaat/kauneimmat-joululaulut-2026/)
+- [Laskettelukausi ja lumitilanne 2026–2027](https://uutistenlukija.fi/oppaat/laskettelukausi-2026-2027/)
 - [Kaikki oppaat](https://uutistenlukija.fi/oppaat/)

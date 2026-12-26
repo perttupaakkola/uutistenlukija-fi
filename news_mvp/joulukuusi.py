@@ -9,8 +9,8 @@ import html
 import io
 import unicodedata
 
-UPDATED = '2026-12-23'
-CHECKED = '22.–23.12.2026'
+UPDATED = '2026-12-26'
+CHECKED = '22.–26.12.2026'
 CSV_NAME = 'joulukuusen-kerays-2027.csv'
 KIVO = 'https://kivo.fi/tietoa-meista/jasenisto'
 
@@ -242,6 +242,20 @@ AREAS = (
           'Kuusen voi viedä pyhien jälkeen maksutta Hevossuon jäteasemalle.',
           'https://www.rauma.fi/ajankohtaista/jouluna-syntyy-paljon-jatetta-tutustu-lajitteluohjeisiin/', False,
           'Rauman kaupunki'),
+    _area('Kankaanpää', 'Kankaanpää',
+          'Vie puujätteen vastaanottoon, ei jätepisteelle', 'Ei ilmoitettu',
+          'Kuivuneen kuusen voi polttaa puuna, hakettaa kompostiin tai viedä puujätteen vastaanottoon. Kuusta ei saa laittaa '
+          'jäteastiaan, jättää jätepisteelle eikä viedä haravointijätteen keräykseen. Kaupunki kertoo, että joinain vuosina '
+          'kuusille on ollut oma keräys loppiaisena; tälle talvelle sellaista ei ole ilmoitettu.',
+          'https://kankaanpaa.fi/wp-content/uploads/2026/12/2026_Joulun-lajitteluvinkkeja_paivitys.pdf', True,
+          'Kankaanpään kaupunki'),
+    _area('Lakeuden EKO', 'Liminka, Muhos, Tyrnävä, Utajärvi',
+          'Vie itse risujätteen vastaanottoon', 'Risut 0 €',
+          'Lakeuden EKO ei anna kuuselle omaa ohjetta. Kotitalouksien risut ja oksat otetaan kierrätysasemilla vastaan '
+          'maksutta, enintään peräkärryllinen kerralla. Muhos (Heinäläntie 13) on auki ke ja pe klo 14–18, Tyrnävä '
+          '(Mestarintie 12) to klo 14–18 ja Utajärvi (Mustikkakankaantie 40) ti klo 14–18. Limingan lajitteluasema Tupoksessa '
+          '(Ratahaka 8a) on auki arkisin klo 14–18. Tarkista pyhien aukiolo ennen lähtöä.',
+          'https://lakeudeneko.fi/risu-ja-puutarhajatteiden-vastaanottoa-keskitetaan-lakeuden-ekon-alueella/', False),
     _area('Raahe', 'Raahe', 'Vie itse jäteasemalle', '0 €',
           'Raahen jäteasema (Kiiluntie 167) ottaa joulukuuset vastaan haketettavaksi. Risujätteen vastaanotto on toistaiseksi '
           'maksutonta.',

@@ -1,12 +1,12 @@
 # Joulukuusen keräys 2027 kunnittain: milloin kuusi haetaan ja mitä se maksaa
 
 - Kanoninen sivu: https://uutistenlukija.fi/oppaat/joulukuusen-kerays-2027/
-- Päivitetty: 2026-12-23
+- Päivitetty: 2026-12-26
 - Ensisijainen lähde: [HSY ja muut kuntien jäteyhtiöt; lähde jokaisen alueen kohdalla](https://www.hsy.fi/hsy/ajankohtaista/tiedotteet/hsy-aloittaa-joulukuusien-kerayksen-7.1.2027/)
 
 Pääkaupunkiseudulla HSY hakee joulukuuset maksutta 7.1.2027 alkaen, kun kuusi on pihalla viimeistään loppiaisena 6.1. Tampereella nouto jäteastian viereltä maksaa 7,10 €. Turussa ja Oulussa kuusi viedään itse maksutta jäteasemalle. Jyväskylässä keräys on maksuton, jos kuusi on keräyspaikalla 6.1. mennessä. Kuopiossa Jätekukko hakee kuuset maksutta jäteastian viereltä. Ota koristeet pois.
 
-## Joulukuusen keräys 243 kunnassa
+## Joulukuusen keräys 248 kunnassa
 
 Kunnan nimestä pääset alueen tarkempaan ohjeeseen ja lähteeseen. [Lataa taulukko (CSV)](https://uutistenlukija.fi/oppaat/joulukuusen-kerays-2027/joulukuusen-kerays-2027.csv)
 
@@ -70,6 +70,7 @@ Kunnan nimestä pääset alueen tarkempaan ohjeeseen ja lähteeseen. [Lataa taul
 | Kajaani | Vie itse vastaanottopaikalle | 0 € |
 | Kalajoki | Haetaan jäteastian viereltä tammikuun ajan | 0 € |
 | Kangasala | Haetaan jäteastian viereltä tammikuussa | 7,10 € |
+| Kankaanpää | Vie puujätteen vastaanottoon, ei jätepisteelle | Ei ilmoitettu |
 | Kannonkoski | Haetaan jäteastian viereltä yhtiön ilmoittamana aikana | 0 € (yksi kuusi) |
 | Kannus | Haetaan jäteastian viereltä tammikuun ajan | 0 € |
 | Karijoki | Vie itse hyötykäyttöasemalle | Ei ilmoitettu |
@@ -119,6 +120,7 @@ Kunnan nimestä pääset alueen tarkempaan ohjeeseen ja lähteeseen. [Lataa taul
 | Leppävirta | Vie itse risujen vastaanottopaikalle | Ei ilmoitettu |
 | Lieksa | Haetaan jäteastian viereltä joulun jälkeen | 0 € |
 | Lieto | Vie itse lajitteluasemalle | 0 € |
+| Liminka | Vie itse risujätteen vastaanottoon | Risut 0 € |
 | Liperi | Vie itse Kontiokaaren asemalle | 0 € asemalla, nouto maksullinen |
 | Lohja | Vie itse jäteasemalle | 0 € |
 | Loimaa | Vie itse jäteasemalle tammikuussa | 0 € |
@@ -134,6 +136,7 @@ Kunnan nimestä pääset alueen tarkempaan ohjeeseen ja lähteeseen. [Lataa taul
 | Merikarvia | Vie Poriin keräyslavalle 28.12. alkaen | 0 € |
 | Miehikkälä | Vie itse jäteasemalle | 0 € |
 | Mikkeli | Taloyhtiöstä haetaan, omakotitaloon tilataan | 3,77 € omakotitalosta, 0 € asemalla |
+| Muhos | Vie itse risujätteen vastaanottoon | Risut 0 € |
 | Multia | Haetaan jäteastian viereltä yhtiön ilmoittamana aikana | 0 € (yksi kuusi) |
 | Muonio | Vie itse jäteasemalle | 0 € asemalla, nouto maksullinen |
 | Mustasaari | Vie itse hyötykäyttöasemalle | 0 € |
@@ -234,8 +237,10 @@ Kunnan nimestä pääset alueen tarkempaan ohjeeseen ja lähteeseen. [Lataa taul
 | Turku | Vie itse lajitteluasemalle | 0 € |
 | Tuusniemi | Haetaan jäteastian viereltä joulun jälkeen | 0 € |
 | Tuusula | Haetaan jäteastian viereltä alkuvuonna | 0 € |
+| Tyrnävä | Vie itse risujätteen vastaanottoon | Risut 0 € |
 | Ulvila | Vie Poriin keräyslavalle 28.12. alkaen | 0 € |
 | Urjala | Vie itse jäteasemalle tammikuussa | 0 € |
+| Utajärvi | Vie itse risujätteen vastaanottoon | Risut 0 € |
 | Uurainen | Haetaan jäteastian viereltä yhtiön ilmoittamana aikana | 0 € (yksi kuusi) |
 | Uusikaarlepyy | Vie itse puutarhajätteen keräyspaikalle | 0 € |
 | Uusikaupunki | Vie itse lajitteluasemalle | 0 € |
@@ -464,6 +469,18 @@ Kuusen voi viedä pyhien jälkeen maksutta Hevossuon jäteasemalle. Ohje on yhti
 
 Kunta: Rauma. [Lähde: Rauman kaupunki](https://www.rauma.fi/ajankohtaista/jouluna-syntyy-paljon-jatetta-tutustu-lajitteluohjeisiin/).
 
+### Kankaanpää
+
+Kuivuneen kuusen voi polttaa puuna, hakettaa kompostiin tai viedä puujätteen vastaanottoon. Kuusta ei saa laittaa jäteastiaan, jättää jätepisteelle eikä viedä haravointijätteen keräykseen. Kaupunki kertoo, että joinain vuosina kuusille on ollut oma keräys loppiaisena; tälle talvelle sellaista ei ole ilmoitettu.
+
+Kunta: Kankaanpää. [Lähde: Kankaanpään kaupunki](https://kankaanpaa.fi/wp-content/uploads/2026/12/2026_Joulun-lajitteluvinkkeja_paivitys.pdf).
+
+### Lakeuden EKO
+
+Lakeuden EKO ei anna kuuselle omaa ohjetta. Kotitalouksien risut ja oksat otetaan kierrätysasemilla vastaan maksutta, enintään peräkärryllinen kerralla. Muhos (Heinäläntie 13) on auki ke ja pe klo 14–18, Tyrnävä (Mestarintie 12) to klo 14–18 ja Utajärvi (Mustikkakankaantie 40) ti klo 14–18. Limingan lajitteluasema Tupoksessa (Ratahaka 8a) on auki arkisin klo 14–18. Tarkista pyhien aukiolo ennen lähtöä. Ohje on yhtiön pysyvä ohje, ei erillinen tiedote talvelle 2027.
+
+Kunnat: Liminka, Muhos, Tyrnävä, Utajärvi. [Lähde: Lakeuden EKO](https://lakeudeneko.fi/risu-ja-puutarhajatteiden-vastaanottoa-keskitetaan-lakeuden-ekon-alueella/).
+
 ### Raahe
 
 Raahen jäteasema (Kiiluntie 167) ottaa joulukuuset vastaan haketettavaksi. Risujätteen vastaanotto on toistaiseksi maksutonta. Ohje on yhtiön pysyvä ohje, ei erillinen tiedote talvelle 2027.
@@ -564,7 +581,7 @@ Tekokuusi ei kuulu kuusikeräykseen. HSY:n alueella rikkinäinen tekokuusi on se
 
 ## Mitä jos oma kunta puuttuu?
 
-Tiedot on tarkistettu jäteyhtiöiden sivuilta 22.–23.12.2026. Taulukossa ovat vain kunnat, joiden jäteyhtiön oma ohje löytyi. Taloyhtiössä voi olla oma käytäntönsä, joten katso myös porraskäytävän ilmoitus. Kuntien jäteyhtiöt on koottu [Kiertovoima KIVOn jäsenluetteloon](https://kivo.fi/tietoa-meista/jasenisto).
+Tiedot on tarkistettu jäteyhtiöiden sivuilta 22.–26.12.2026. Taulukossa ovat vain kunnat, joiden jäteyhtiön oma ohje löytyi. Taloyhtiössä voi olla oma käytäntönsä, joten katso myös porraskäytävän ilmoitus. Kuntien jäteyhtiöt on koottu [Kiertovoima KIVOn jäsenluetteloon](https://kivo.fi/tietoa-meista/jasenisto).
 
 ## Ladattavat tiedostot
 
@@ -576,4 +593,7 @@ Tiedot on tarkistettu jäteyhtiöiden sivuilta 22.–23.12.2026. Taulukossa ovat
 - [Uudenvuoden ilotulitukset 2026](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/)
 - [Arkipyhät 2027](https://uutistenlukija.fi/oppaat/pyhapaivat-2027/)
 - [Kotimaan uutiset](https://uutistenlukija.fi/categories/kotimaa/)
+- [Joulumarkkinat 2026](https://uutistenlukija.fi/oppaat/joulumarkkinat-2026/)
+- [Kauneimmat Joululaulut 2026](https://uutistenlukija.fi/oppaat/kauneimmat-joululaulut-2026/)
+- [Laskettelukausi ja lumitilanne 2026–2027](https://uutistenlukija.fi/oppaat/laskettelukausi-2026-2027/)
 - [Kaikki oppaat](https://uutistenlukija.fi/oppaat/)
