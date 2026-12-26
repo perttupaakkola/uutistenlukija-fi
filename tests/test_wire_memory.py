@@ -122,7 +122,7 @@ class WireMemoryTests(unittest.TestCase):
     def test_a_slot_at_the_same_time_every_day_meets_every_feed(self):
         days = [SLOT + timedelta(days=i) for i in range(4)]
         self.assertEqual({epressi_feed_index(SPEC, now) for now in days}, set(SPEC['indexes']))
-        self.assertEqual({p for now in days[:2] for p in official.active_police_providers(now)},
+        self.assertEqual({p for now in days for p in official.active_police_providers(now)},
                          set(official.POLICE_PROVIDERS))
         for size in range(2, 51):
             with self.subTest(size=size):

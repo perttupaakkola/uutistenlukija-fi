@@ -152,7 +152,7 @@ SOURCE_HEALTH = {}
 
 def discover_mixed(config,now=None,excluded=(),errors=None,after_provider=None,recent_categories=()):
     from .official import (discover as official_discover, PROVIDER_ORDER,
-                           POLICE_PROVIDERS, active_police_providers)
+                           POLICE_PROVIDERS, active_police_providers, police_waiting)
     from .data_sources import FAMILIES as DATA_FAMILIES, discover_family
     from . import source_outage
     errors=errors if errors is not None else []
@@ -174,7 +174,7 @@ def discover_mixed(config,now=None,excluded=(),errors=None,after_provider=None,r
     active_police=active_police_providers(now)
     for provider in order:
         if provider in POLICE_PROVIDERS and provider not in active_police:
-            pools[provider]=[]
+            pools[provider]=police_waiting(provider,config.get('state_dir'),now,excluded)
             continue
         # A server that has not answered for a day is asked every few hours, not every tick.
         if source_outage.paused(config.get('state_dir'),provider,now):

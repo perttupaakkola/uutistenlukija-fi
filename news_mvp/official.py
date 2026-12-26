@@ -31,7 +31,9 @@ MAX_ARTICLE_CHARS = 12000
 # Providers whose article extraction and rights capture live in official_additional.py.
 # Kept in one place so adding a source cannot leave a half-wired branch behind.
 POLICE_PROVIDERS = ('poliisi-helsinki', 'poliisi-ita-uusimaa', 'poliisi-lansi-uusimaa',
-                    'poliisi-sisa-suomi', 'poliisi-lounais-suomi', 'poliisi-oulu')
+                    'poliisi-sisa-suomi', 'poliisi-lounais-suomi', 'poliisi-oulu',
+                    'poliisi-ita-suomi', 'poliisi-hame', 'poliisi-kaakkois-suomi',
+                    'poliisi-lappi', 'poliisi-pohjanmaa')
 POLICE_FEEDS_PER_TICK = 3
 ADDITIONAL_PROVIDERS = ('kuntaliitto', 'ecb', 'ec-press', 'kuopio', 'vantaa', 'espoo',
                         'valtioneuvosto', 'oulu', 'sttinfo', 'epressi') + POLICE_PROVIDERS
@@ -267,7 +269,10 @@ def response(url, hosts, allow_pdf=False, allow_json=False):
 
 def active_police_providers(now):
     """Rotate the police feed budget in three-feed batches every scheduler interval."""
-    batches = [POLICE_PROVIDERS[i:i + POLICE_FEEDS_PER_TICK]
+    # The last batch is filled up from the second one: every round reads the same number, and no
+    # feed is asked twice in a row.
+    ring = POLICE_PROVIDERS + POLICE_PROVIDERS[POLICE_FEEDS_PER_TICK:2 * POLICE_FEEDS_PER_TICK]
+    batches = [ring[i:i + POLICE_FEEDS_PER_TICK]
                for i in range(0, len(POLICE_PROVIDERS), POLICE_FEEDS_PER_TICK)]
     from .wire_memory import turn
     return set(batches[turn(now, len(batches))])
@@ -330,6 +335,52 @@ def ec_press_api_url(url):
             reference.replace('/', '%2F') + '&language=fi')
 
 
+def rss_candidates(raw, spec, provider, now, excluded):
+    """Fresh, allowed and unused links of an institution's own feed."""
+    try:
+        items = ET.fromstring(raw).findall('./channel/item')
+    except ET.ParseError as error:
+        raise ValueError('Invalid official RSS') from error
+    rows = []
+    for item in items[:50]:
+        url = item.findtext('link', '')
+        try:
+            date = parsedate_to_datetime(item.findtext('pubDate', ''))
+            if date.tzinfo is None:
+                raise ValueError('Missing RSS timezone')
+            age = (now-date).total_seconds()
+        except (ValueError, TypeError):
+            continue
+        if url not in excluded and 0 <= age <= 48*3600 and re.fullmatch(spec['article_pattern'], url):
+            # Feed titles can reject or prioritise a fetch. They never enter
+            # the article packet, which is reconstructed from captured bytes.
+            row = {'family': 'finnish-official', 'provider': provider, 'url': url}
+            if item.findtext('title'):
+                row['_headline'] = item.findtext('title')[:400]
+            rows.append(row)
+    return rows
+
+
+POLICE_WAITING_HOURS = 6  # quiet rounds refresh one of the eleven copies every half hour
+
+
+def police_waiting(provider, state_dir, now, excluded):
+    """Serious events in our recent copy of a police feed whose turn it is not. Costs no request.
+
+    Eleven feeds take turns of three, so the round that fills the day's free slot asks only three. A
+    killing reported in a fourth district would otherwise lose to a lane closure.
+    """
+    from .consequence import police_event
+    copy = Path(state_dir) / 'police-feeds' / (provider + '.xml') if state_dir else None
+    try:
+        if not 0 <= now.timestamp() - copy.stat().st_mtime <= POLICE_WAITING_HOURS * 3600:
+            return []
+        rows = rss_candidates(copy.read_bytes(), policy()['providers'][provider], provider, now, excluded)
+    except (AttributeError, OSError, ValueError):
+        return []
+    return [row for row in rows if police_event(row.get('_headline', ''))][:DEPTH_PER_PROVIDER]
+
+
 def discover(config, now=None, excluded=(), errors=None, provider_only=None):
     """Round-robin bounded discovery; collection still verifies dates and current rights."""
     settings = config['discovery']
@@ -384,26 +435,12 @@ def discover(config, now=None, excluded=(), errors=None, provider_only=None):
                 errors.append(entry)
                 rows = []
         elif provider in RSS_PROVIDERS:
-            try:
-                items = ET.fromstring(raw).findall('./channel/item')
-            except ET.ParseError as error:
-                raise ValueError('Invalid official RSS') from error
-            for item in items[:50]:
-                url = item.findtext('link', '')
-                try:
-                    date = parsedate_to_datetime(item.findtext('pubDate', ''))
-                    if date.tzinfo is None:
-                        raise ValueError('Missing RSS timezone')
-                    age = (now-date).total_seconds()
-                except (ValueError, TypeError):
-                    continue
-                if url not in excluded and 0 <= age <= 48*3600 and re.fullmatch(spec['article_pattern'], url):
-                    # Feed titles can reject or prioritise a fetch. They never enter
-                    # the article packet, which is reconstructed from captured bytes.
-                    row = {'family': 'finnish-official', 'provider': provider, 'url': url}
-                    if item.findtext('title'):
-                        row['_headline'] = item.findtext('title')[:400]
-                    rows.append(row)
+            rows = rss_candidates(raw, spec, provider, now, excluded)
+            if provider in POLICE_PROVIDERS:
+                # Only the first three are opened: a killing must not wait behind three newer advisories.
+                from .consequence import police_event
+                rank = {'grave': 0, 'event': 1, 'found': 1}
+                rows.sort(key=lambda row: rank.get(police_event(row.get('_headline', '')), 2))
         elif provider == 'kuntaliitto':
             rows = kuntaliitto_candidates(raw, spec, now, excluded)
         else:

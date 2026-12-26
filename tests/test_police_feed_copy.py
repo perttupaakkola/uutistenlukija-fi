@@ -2,9 +2,11 @@
 filled the day's free slot, so nothing from Oulu could compete. The refusals are random; retries only help."""
 import contextlib
 import io
+import os
 import tempfile
 import unittest
 from datetime import datetime, timedelta, timezone
+from email.utils import format_datetime
 from pathlib import Path
 from unittest.mock import patch
 from urllib.error import HTTPError
@@ -89,6 +91,40 @@ class PoliceFeedCopy(unittest.TestCase):
             rows = discover_mixed(self.config, NOW, errors=errors)
         self.assertIn(URL, [row['url'] for row in rows])
         self.assertNotIn('poliisi-oulu', {error['provider'] for error in errors})
+
+    def test_every_police_department_is_read(self):
+        """26 Dec 2026: five of the eleven were missing; their shootings and fatal fires were never seen."""
+        self.assertEqual(len(official.POLICE_PROVIDERS), 11)
+        addresses = {official.policy()['providers'][p]['index'] for p in official.POLICE_PROVIDERS}
+        self.assertEqual(len(addresses), 11)
+        asked = set()
+        for quarter in range(4):
+            turn = official.active_police_providers(NOW + timedelta(minutes=15 * quarter))
+            self.assertEqual(len(turn), official.POLICE_FEEDS_PER_TICK)
+            asked |= turn
+        self.assertEqual(asked, set(official.POLICE_PROVIDERS))
+
+    def test_a_serious_event_waits_in_the_copy_until_the_slot_is_free(self):
+        def item(slug, title, hours):
+            return (f'<item><title>{title}</title><link>https://poliisi.fi/-/{slug}</link>'
+                    f'<pubDate>{format_datetime(NOW - timedelta(hours=hours))}</pubDate></item>')
+        feed = ('<rss><channel>' + item('neuvonta', 'Poliisin neuvonta palvelee loppiaisena', 1)
+                + item('koulu', 'Koulukiertue sai kiitosta', 2) + item('lupa', 'Lupa-asioita Parikkalassa', 3)
+                + item('ampuminen', 'Jatkotiedote Kouvolan ampumistapaukseen', 4)
+                + item('vanha', 'Puukotus Imatralla', 60) + '</channel></rss>').encode()
+        name = 'poliisi-kaakkois-suomi'
+        copy = Path(self.state) / 'police-feeds' / (name + '.xml')
+        copy.parent.mkdir(parents=True, exist_ok=True)
+        copy.write_bytes(feed)
+        event = 'https://poliisi.fi/-/ampuminen'
+        for age, excluded, expected in ((1, (), [event]), (5, (), [event]), (7, (), []), (1, (event,), [])):
+            os.utime(copy, ((NOW - timedelta(hours=age)).timestamp(),) * 2)
+            rows = official.police_waiting(name, self.state, NOW, excluded)
+            self.assertEqual([row['url'] for row in rows], expected, (age, excluded))
+        self.assertEqual(official.police_waiting(name, None, NOW, ()), [])
+        with patch.object(official, 'response', return_value=feed):
+            rows = official.discover(self.config, now=NOW, provider_only=name)
+        self.assertEqual((rows[0]['url'], len(rows)), (event, 3))
 
 
 if __name__ == '__main__':
