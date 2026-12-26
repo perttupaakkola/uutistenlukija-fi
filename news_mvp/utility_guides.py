@@ -13,7 +13,7 @@ from html.parser import HTMLParser
 from zoneinfo import ZoneInfo
 
 from .seo import meta_description
-from . import boxing_day, calendar_feed, christmas_english, firework_bans, hiihtoloma, joulukuusi, kunnallisvero, new_year, new_year_events, new_year_hours, new_year_languages, verokortti
+from . import boxing_day, calendar_feed, christmas_english, firework_bans, hiihtoloma, joulukuusi, kunnallisvero, loppiainen, new_year, new_year_events, new_year_hours, new_year_languages, verokortti
 from .christmas_lidl import LIDL_CHECKED, LIDL_ROWS
 from .christmas_smarket import SMARKET_CHECKED, SMARKET_ROWS
 from .christmas_sale_alepa import SALE_ALEPA_CHECKED, SALE_ALEPA_ROWS
@@ -67,7 +67,7 @@ GUIDE_UPDATED = (
     '2026-10-14', '2026-10-12', '2026-10-27', '2026-11-06', '2026-10-13',
     hiihtoloma.UPDATED, '2026-10-15', '2026-10-15', '2026-10-20', '2026-10-15',
     '2026-10-14', '2026-12-17', '2026-10-15', '2026-12-22', KELA_UPDATED,
-    '2026-12-22', '2026-12-25', '2026-11-19', '2026-12-11', '2026-11-01',
+    '2026-12-22', '2026-12-27', '2026-11-19', '2026-12-11', '2026-11-01',
     '2026-12-18', '2026-12-22', '2026-11-17', '2026-11-02', '2026-12-14', '2026-11-18',
     None, kunnallisvero.UPDATED, verokortti.UPDATED, joulukuusi.UPDATED,  # New Year carries its own reviewed revision.
 )
@@ -1080,7 +1080,25 @@ def guides(now) -> tuple[dict, ...]:
                     guide['description'] = new_year_hours.description()
                 guide['sections'] += ((new_year_hours.TITLE,
                                        new_year_hours.section(_town_lookup, _anchor, full)),)
-                first.insert(0 if full else len(first), new_year_hours.TITLE)
+                # The full tables are 260,000 characters; what stands behind them is not found by search,
+                # so the short answers of the week come first and a link at the top leads to the shops.
+                first.append(new_year_hours.TITLE)
+            if (datetime.fromisoformat(joulukuusi.SECTION_FROM) <= local
+                    < datetime.fromisoformat(joulukuusi.SECTION_UNTIL)):
+                guide['sections'] += ((joulukuusi.SECTION, joulukuusi.section(GUIDE_PATHS[34])),)
+                first.insert(0, joulukuusi.SECTION)
+            if (datetime.fromisoformat(new_year.TIMETABLE_FROM) <= local
+                    < datetime.fromisoformat(new_year.TIMETABLE_UNTIL)):
+                fireworks = next(item for item in result if item['path'] == GUIDE_PATHS[31])
+                guide['sections'] += ((new_year.TIMETABLE, new_year.timetable(fireworks)),)
+                first.insert(0, new_year.TIMETABLE)
+            if (datetime.fromisoformat(loppiainen.SHOWN_FROM) <= local
+                    < datetime.fromisoformat(loppiainen.OVER_FROM)):
+                lead = datetime.fromisoformat(loppiainen.LEAD_FROM) <= local
+                if lead:
+                    guide['answer'], guide['description'] = loppiainen.answer(), loppiainen.description()
+                guide['sections'] += ((loppiainen.TITLE, loppiainen.section(_anchor if lead else None)),)
+                first.insert(0 if lead else len(first), loppiainen.TITLE)
             guide['sections'] = tuple(sorted(
                 guide['sections'], key=lambda part: first.index(part[0]) if part[0] in first else len(first)))
         if fathers_over and guide['path'] in (GUIDE_PATHS[8], GUIDE_PATHS[28]):
@@ -1714,9 +1732,15 @@ def render_guide(g, page, public, snapshot=None, *, events=None):
                 + ([f'<a href="#{new_year_anchor}">Kauppojen aukioloajat 31.12. ja 1.1.</a>']
                    if any(t == new_year_hours.TITLE for t, _ in g['sections']) else []))
             + (' · <a href="#joulurauha">Joulurauhan julistukset kaupungeittain 24.12.</a>'
-               if any(t == peace for t, _ in g['sections']) else '')
+               if christmas_hours and any(t == peace for t, _ in g['sections']) else '')
             + (' · <a href="#tapaninpaiva">Tapaninpäivän tapahtumat 26.12.</a>'
-               if any(t == boxing_day.TITLE for t, _ in g['sections']) else '')
+               if christmas_hours and any(t == boxing_day.TITLE for t, _ in g['sections']) else '')
+            + (f' · <a href="#{new_year.TIMETABLE_ANCHOR}">Uudenvuoden ilotulitukset kunnittain</a>'
+               if any(t == new_year.TIMETABLE for t, _ in g['sections']) else '')
+            + (f' · <a href="#{loppiainen.ANCHOR}">Loppiaisen tapahtumat 6.1.</a>'
+               if any(t == loppiainen.TITLE for t, _ in g['sections']) else '')
+            + (f' · <a href="#{joulukuusi.SECTION_ANCHOR}">Joulukuusen keräys tammikuussa</a>'
+               if any(t == joulukuusi.SECTION for t, _ in g['sections']) else '')
             + (f' · <a href="#{christmas_english.ANCHOR}" lang="en">{christmas_english.JUMP}</a>'
                if any(t == christmas_english.TITLE for t, _ in g['sections']) else '')
             + '</p>') if hours else ''
@@ -1731,6 +1755,9 @@ def render_guide(g, page, public, snapshot=None, *, events=None):
                   'joulurauha' if hours and title == peace else
                   'tapaninpaiva' if hours and title == boxing_day.TITLE else
                   christmas_english.ANCHOR if title == christmas_english.TITLE else
+                  joulukuusi.SECTION_ANCHOR if title == joulukuusi.SECTION else
+                  loppiainen.ANCHOR if title == loppiainen.TITLE else
+                  new_year.TIMETABLE_ANCHOR if title == new_year.TIMETABLE else
                   'maakunnittain' if title == new_year.REGION_HEADING else 'ohje-' + str(index + 1))
         lang = ' lang="en"' if title == christmas_english.TITLE else ''
         contents.append(f'<li><a href="#{anchor}"{lang}>{e(title)}</a></li>')

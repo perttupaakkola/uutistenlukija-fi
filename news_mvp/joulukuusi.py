@@ -383,6 +383,28 @@ def _helsinki():
                 for name, when, spots, url, label in HELSINKI))
 
 
+# The same answer inside the Christmas guide. ChatGPT's search re-reads the pages it knows every day but
+# had not opened one new address of ours in four days (26 Dec 2026), and people ask from 27 December on.
+SECTION = 'Mihin joulukuusi joulun jälkeen? Keräys tammikuussa 2027'
+SECTION_ANCHOR = 'joulukuusi'
+SECTION_FROM = '2026-12-26T23:00:00+02:00'
+SECTION_UNTIL = '2027-02-01T00:00:00+02:00'
+CITIES = ('Espoo', 'Helsinki', 'Hyvinkää', 'Hämeenlinna', 'Joensuu', 'Jyväskylä', 'Järvenpää', 'Kajaani', 'Kokkola', 'Kotka',
+          'Kouvola', 'Kuopio', 'Lahti', 'Lappeenranta', 'Lohja', 'Mikkeli', 'Oulu', 'Pori', 'Porvoo', 'Rovaniemi', 'Salo',
+          'Seinäjoki', 'Tampere', 'Turku', 'Vaasa', 'Vantaa')
+
+
+def section(path):
+    data = {r['kunta']: r for r in rows()}
+    body = ''.join(
+        f'<tr><th scope="row"><a href="{path}#{_anchor(r["alue"])}">{html.escape(r["kunta"])}</a></th>'
+        f'<td>{html.escape(r["tapa"])}</td><td>{html.escape(r["hinta"])}</td></tr>' for r in map(data.__getitem__, CITIES))
+    return ('<p>Osassa kunnista kuusi haetaan pihasta, osassa se viedään itse. Pääkaupunkiseudulla ja Jyväskylässä kuusen pitää '
+            'olla paikallaan viimeistään loppiaisena 6.1.2027. Ota koristeet pois.</p>'
+            f'<p><a href="{path}">Joulukuusen keräys {len(data)} kunnassa: ohjeet ja lähteet</a></p>' +
+            _table('Joulukuusen keräys suurissa kaupungeissa', ('Kaupunki', 'Miten', 'Hinta kuuselta'), body))
+
+
 def guide(path, origin):
     data = rows()
     title = 'Joulukuusen keräys 2027 kunnittain: milloin kuusi haetaan ja mitä se maksaa'

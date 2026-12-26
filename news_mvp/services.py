@@ -3,7 +3,7 @@ from dataclasses import dataclass
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
-from . import continuations, hiihtoloma, holiday_reference, junavahti, kunnallisvero, new_year_hours, utility_guides
+from . import continuations, hiihtoloma, holiday_reference, junavahti, kunnallisvero, loppiainen, new_year_hours, utility_guides
 
 HELSINKI = ZoneInfo("Europe/Helsinki")
 
@@ -105,9 +105,17 @@ NEW_YEAR_SHOPS = Window(
     "2026-12-27", new_year_hours.SHOWN_UNTIL[:19], 5, places=tuple(new_year_hours.shop_towns()))
 
 
+EPIPHANY = Window(
+    "epiphany", "Loppiaisen tapahtumat 6.1.2027",
+    "Loppiaistulet, tanssit, konsertit ja kauppojen aukiolo paikkakunnittain.",
+    "2027-01-02", loppiainen.OVER_FROM[:19], 5, places=tuple(sorted(loppiainen.towns())))
+
+
 def _window(path, local):
-    if path == "/oppaat/joulu-2026/" and NEW_YEAR_SHOPS.includes(local):
-        return NEW_YEAR_SHOPS
+    if path == "/oppaat/joulu-2026/":
+        for window in (NEW_YEAR_SHOPS, EPIPHANY):
+            if window.includes(local):
+                return window
     return WINDOWS.get(path)
 
 

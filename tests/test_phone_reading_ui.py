@@ -74,8 +74,8 @@ class PhoneReading(unittest.TestCase):
         import datetime
         import re
         from news_mvp import site
-        names = ('koulujen-loma-ajat-2026-2027', 'elakkeet-2027', 'valityspalkkiot-2026', 'kunnallisvero-2027')
-        now = datetime.datetime(2026, 12, 26, tzinfo=datetime.timezone.utc)
+        names = ('joulu-2026', 'koulujen-loma-ajat-2026-2027', 'elakkeet-2027', 'valityspalkkiot-2026', 'kunnallisvero-2027')
+        now = datetime.datetime(2026, 12, 27, 9, tzinfo=datetime.timezone.utc)
         found = {guide['path'].strip('/').split('/')[-1]: guide for guide in utility_guides.guides(now)}
         with tempfile.TemporaryDirectory() as temporary:
             folder = Path(temporary)

@@ -1,12 +1,203 @@
 # Joulu 2026: jouluaatto to 24.12. – välipäivät, arkipyhät ja uusivuosi pe 1.1.2027
 
 - Kanoninen sivu: https://uutistenlukija.fi/oppaat/joulu-2026/
-- Päivitetty: 2026-12-25
+- Päivitetty: 2026-12-27
 - Ensisijainen lähde: [Helsingin yliopiston almanakkatoimisto: almanakka, pyhä- ja liputuspäivät](https://almanakka.helsinki.fi/)
 
 Joulupyhät päättyivät 26.12.2026.
 
 Uudenvuodenaattona torstaina 31.12.2026 ruokakaupat ovat auki, mutta moni kauppa ja kauppakeskus sulkee tavallista aiemmin, usein klo 18–21. Uudenvuodenpäivänä perjantaina 1.1.2027 useimmat ruokakaupat ovat auki ja moni kauppakeskus on kiinni. Alkoista palvelevat 1.1. vain ne, jotka ovat auki myös sunnuntaisin. Etsi oman kauppasi aika paikkakunnan kohdalta.
+
+## Uudenvuoden ilotulitukset 31.12.2026: kellonajat ja paikat kunnittain
+
+Ilotulitus tai pyroshow on ilmoitettu 84 kunnassa. Lahden, Jyväskylän ja Joensuun kaupungit eivät järjestä omaa ilotulitusta, ja Vaasassa nähdään valoesityksiä. Kova tuuli voi siirtää tai perua ilotulituksen, joten tarkista tilanne järjestäjän sivulta. Kunnan nimestä pääset lähteeseen ja tarkempiin tietoihin.
+
+[Kaikki uudenvuoden ilotulitukset, tanssit ja lasten juhlat sekä kieltoalueet](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/)
+
+| Kunta | Aika ja ohjelma | Paikka |
+| --- | --- | --- |
+| [Alajärvi](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#alajarvi) | Klo 18 ilotulitus | keskustan uimaranta |
+| [Alavieska](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#alavieska) | 1.1. klo 00.00 ilotulitus | Anttilanranta |
+| [Askola](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#askola) | Klo 17 ilotulitus | Korttia |
+| [Askola](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#askola) | Klo 19 tarjoilu alkaa, 20 ilotulitus | Askola-Areena |
+| [Eurajoki](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#eurajoki) | Klo 19.30 ilotulitus | liikuntakeskus |
+| [Heinola](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#heinola) | Klo 17–19 juhla, 18.00–18.10 ilotulitus | satama |
+| [Heinola](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#heinola) | Klo 21 ilotulitus | Vierumäki |
+| [Helsinki](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#helsinki) | Klo 17–18 lasten juhla, 22.15–1.1. klo 00.15 konsertti, vuodenvaihteessa pyro- ja lasershow | Kansalaistori |
+| [Hirvensalmi](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#hirvensalmi) | Klo 16.30–18.30 perhejuhla, 18 ilotulitus | Lahnaniemi |
+| [Huittinen](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#huittinen) | Klo 22 ilotulitus | Vampula |
+| [Hämeenlinna](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#hameenlinna) | Noin klo 21.15 ilotulitus | Kalpalinna |
+| [Hämeenlinna](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#hameenlinna) | Ilotulitus bileiden aikana. Tarkkaa kellonaikaa ei ole ilmoitettu. | Nummen Niilo Warehouse |
+| [Iisalmi](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#iisalmi) | Klo 17–18 juhla, 18 kirkonkellot ja ilotulitus | Kirkkoaukio |
+| [Iitti](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#iitti) | Klo 19 vastaanotto alkaa, päätteeksi ilotulitus | Kausalan tori |
+| [Iitti](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#iitti) | Klo 19 vastaanottajaiset, noin 20 ilotulitus | Lyöttilä |
+| [Imatra](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#imatra) | Klo 20 koskinäytös ja ilotulitus | Imatrankoski |
+| [Inari](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#inari) | Klo 18 lasten disco, 20 soihtulasku ja ilotulitus | Saariselkä |
+| [Isokyrö](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#isokyro) | Klo 17 perhetapahtuma, 18 ilotulitus | urheilukenttä |
+| [Joensuu](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#joensuu) | Klo 18.30 ilotulitus | Hammaslahti |
+| [Joensuu](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#joensuu) | Klo 20–21 vastaanottajaiset torilla, 21 ilotulitus | Eno |
+| [Joensuu](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#joensuu) | Klo 20 ilotulitus | Tuupovaara |
+| [Joensuu](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#joensuu) | Klo 22 hotelli Kimmelin ilotulitus | Sirkkalan puisto |
+| [Jämsä](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#jamsa) | Klo 22 ilotulitus | Himos |
+| [Järvenpää](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#jarvenpaa) | Klo 17 ilotulitus, tapahtuma 17–19 | Haarajoki |
+| [Kaarina](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#kaarina) | Klo 20.00–20.10 ilotulitus | keskusta |
+| [Kajaani](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#kajaani) | Klo 18 tulitaidetta ja erikoistehosteita | linnanrauniot |
+| [Kangasala](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#kangasala) | Klo 20 ohjelma alkaa, 21 ilotulitus ja valoshow | Kuhmalahti |
+| [Kauhava](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#kauhava) | Klo 16–18 perhetapahtuma, päätteeksi ilotulitus | Härmän Kylpylä |
+| [Kemi](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#kemi) | Klo 21 ilotulitus | Sisäsatama |
+| [Kemi](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#kemi) | Klo 19 ilotulitus, tapahtuma 19–19.30 | Kontionkadun asukaspuisto |
+| [Kerava](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#kerava) | Klo 18 ilotulitus | Aurinkomäki |
+| [Kirkkonummi](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#kirkkonummi) | Klo 18.00–18.10 musiikki-ilotulitus | keskustan urheilupuisto |
+| [Kittilä](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#kittila) | 1.1. klo 00.00 ilotulitus | Levi |
+| [Kittilä](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#kittila) | Klo 18.10 ilotulitus | kirkonkylä |
+| [Kiuruvesi](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#kiuruvesi) | Klo 18.30 juhla alkaa, noin klo 19.20 ilotulitus | seurakuntatalon puistoalue |
+| [Kolari](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#kolari) | 1.1. noin klo 00.00 ilotulitus | Ylläs |
+| [Kotka](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#kotka) | 1.1. klo 00.00 ilotulitus saaressa | Haapasaari |
+| [Kouvola](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#kouvola) | Klo 18.15 musiikki-ilotulitus | Kauppakeskus Veturi |
+| [Kuhmo](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#kuhmo) | Klo 18.30–19.15 taikashow, 20 ilotulitus | Kuhmo-talo |
+| [Kuopio](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#kuopio) | Klo 21 ilotulitus Tahkon sillalla | Tahko |
+| [Kuopio](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#kuopio) | Klo 22 ilotulitus | Bellanranta |
+| [Kuopio](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#kuopio) | Klo 18 tapahtuma alkaa, 19 ilotulitus | Kaislastenlahti |
+| [Kuopio](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#kuopio) | Klo 21 ilotulitus järven rannalla | Kivennapa |
+| [Kurikka](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#kurikka) | Klo 20 alkaen ilotulitus | Kiuaskallio |
+| [Kuusamo](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#kuusamo) | Klo 17–18 lasten juhla ja ilotulitus, toinen ilotulitus 1.1. klo 00.00 | Ruka, Rukan Salonki |
+| [Laitila](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#laitila) | Klo 18–20 juhla, 19.30 ilotulitus | Wirvoitusjuomatehdas |
+| [Lapinlahti](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#lapinlahti) | Klo 19 vastaanotto, sen jälkeen ilotulitus | Varpaisjärven tori |
+| [Lapinlahti](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#lapinlahti) | Klo 20.50 vastaanotto, sen jälkeen ilotulitus | kunnantalo |
+| [Lappeenranta](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#lappeenranta) | Klo 20 ja 1.1. klo 00.00 ilotulitukset | Satamatori |
+| [Laukaa](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#laukaa) | Klo 21 ilotulitus | Peurunka |
+| [Laukaa](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#laukaa) | Klo 19 ilotulitus | satamapuisto |
+| [Lieksa](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#lieksa) | Klo 19 ilotulitus | Vuonislahti |
+| [Lieksa](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#lieksa) | Klo 21.30 ilotulitus Kolin kylällä | Koli |
+| [Lieto](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#lieto) | Klo 20 lasten ilotulitus | Hyvättylänpuisto |
+| [Lieto](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#lieto) | Klo 18 alkaen ilotulitus | Liedon asema, Mannin Navetta |
+| [Lohja](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#lohja) | Klo 16 alkaen torijuhla, 18–20 lasten ohjelmaa, 1.1. klo 00.00 ilotulitus | tori |
+| [Lohja](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#lohja) | Ilotulitus bileiden aikana. Tarkkaa kellonaikaa ei ole ilmoitettu. | Lohja Spa, Karjalohja |
+| [Loppi](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#loppi) | Klo 23.55–1.1. klo 00.00 ilotulitus | Läyliäinen |
+| [Luumäki](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#luumaki) | Tapahtuma klo 18–20, ilotulitus klo 19.45 | Taavetin linnoitus |
+| [Maarianhamina](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#maarianhamina) | 1.1. klo 00.00 musiikki-ilotulitus | Miramarpuisto |
+| [Mikkeli](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#mikkeli) | Klo 18 lasten ilotulitus | Pankalampi |
+| [Naantali](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#naantali) | 1.1. klo 00.00 ilotulitus | Kylpylän edusta |
+| [Nokia](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#nokia) | Klo 18 ja 1.1. klo 00.00 ilotulitukset | Siuro, Siuronkosken silta |
+| [Nurmes](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#nurmes) | Ilotulitus klo 19 | Nurmeksen kauppatori |
+| [Nurmes](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#nurmes) | Klo 18 lasten ilotulitus, 1.1. klo 00.00 toinen ilotulitus | Bomba |
+| [Nurmijärvi](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#nurmijarvi) | Noin klo 21 ilotulitus | Krannila |
+| [Oripää](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#oripaa) | Klo 18.00–18.15 ilotulitus | Mahdollisuuksien aukio |
+| [Oulu](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#oulu) | Klo 19–20 lasten juhla, 19.50 tuli- ja pyroshow | Rotuaari |
+| [Paimio](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#paimio) | Klo 18 ilotulitus | Jokipuisto |
+| [Pomarkku](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#pomarkku) | Klo 18 ilotulitus | keskusta |
+| [Pori](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#pori) | Klo 17.50 vastaanotto Raatihuoneella, 18.30 pyroshow Etelärannassa | Raatihuone ja Eteläranta |
+| [Posio](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#posio) | Klo 17–18 juhla, 21 ilotulitus | Himmerkki |
+| [Posio](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#posio) | 1.1. klo 00.00 ilotulitus | Kirikeskus |
+| [Pudasjärvi](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#pudasjarvi) | Klo 20.30–20.45 ilotulitus | keskusta |
+| [Pudasjärvi](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#pudasjarvi) | Klo 19 alkaen ilmainen yömäki, 23.40 lamppulasku ja sen jälkeen ilotulitus | Iso-Syöte |
+| [Pöytyä](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#poytya) | Klo 19 ilotulitus | Yläneen yhtenäiskoulu |
+| [Raahe](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#raahe) | Juhla klo 18–20, ilotulitus klo 20.15 | Härkätori |
+| [Rantasalmi](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#rantasalmi) | 1.1. noin klo 00.00 ilotulitus | Järvisydän |
+| [Rauma](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#rauma) | Klo 18 koko perheen ilotulitus | Kaaron koulu |
+| [Ristijärvi](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#ristijarvi) | Klo 19 ilotulitus | urheilukenttä |
+| [Rovaniemi](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#rovaniemi) | Klo 17–18.30 koko perheen juhla Aalto-keskuksessa, 1.1. klo 00.00 ilotulitus | Kemijoen ranta |
+| [Rusko](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#rusko) | Klo 18.30 alkaen ilotulitus | Vahto |
+| [Savonlinna](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#savonlinna) | Klo 21.30–22 vastaanotto Waahdon terassilla, 22 ilotulitus | keskusta |
+| [Savonlinna](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#savonlinna) | 1.1. klo 00.00 ilotulitus | Wanha Kasino |
+| [Seinäjoki](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#seinajoki) | Klo 19 juhla alkaa, puheiden jälkeen ilotulitus. Ei keskiyön näytöstä. | Lakeudenpuisto |
+| [Siikajoki](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#siikajoki) | Klo 20 ilotulitus | Paavola |
+| [Siikalatva](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#siikalatva) | Klo 19–21 vastaanotto, noin 20 ilotulitus | Piippola |
+| [Siilinjärvi](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#siilinjarvi) | Klo 20 ilotulitus ranta-alueella | Kunnonpaikka |
+| [Simo](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#simo) | Klo 19 alkaen, pienimuotoinen ilotulitus | Simoniemen ranta |
+| [Sipoo](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#sipoo) | Klo 18 ilotulitus | Nikkilä |
+| [Sodankylä](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#sodankyla) | 1.1. klo 00.00 hotellin ilotulitus | Hotelli Sodankylä |
+| [Sotkamo](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#sotkamo) | Klo 21 ilotulitus | Vuokatti |
+| [Sulkava](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#sulkava) | Klo 18 vastaanotto ja ilotulitus | tori |
+| [Taipalsaari](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#taipalsaari) | Ilotulitus. Kellonaikaa ei ole vielä ilmoitettu. | kirkonkylän ranta |
+| [Taivalkoski](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#taivalkoski) | Tapahtuma klo 19–21.10, ohjelmassa ilotulitus | Taivalvaaran hiihtokeskus |
+| [Tammela](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#tammela) | Klo 19 juhla alkaa, 21 ilotulitus | Liesjärvi |
+| [Tampere](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#tampere) | Klo 22 ilotulitus | Ratinan suvanto |
+| [Tornio](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#tornio) | 1.1. klo 00.00 ja 01.00 ilotulitukset Suomen aikaa | Victoriantori |
+| [Turku](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#turku) | Klo 18 lasten ilotulitus, ohjelmaa klo 15–17.30 | Kupittaa |
+| [Turku](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#turku) | 1.1. klo 00.00 kaupungin ilotulitus | Samppalinnanmäki |
+| [Tuusniemi](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#tuusniemi) | Noin klo 20 ilotulitus (kunnan lupa) | satama |
+| [Varkaus](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#varkaus) | Klo 21 ilotulitus | Huruslahti |
+| [Vesilahti](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#vesilahti) | Klo 20 ja 1.1. klo 00.00 ilotulitukset | Narva |
+| [Vihti](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#vihti) | Klo 19 ilotulitus | Nummela |
+| [Vihti](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#vihti) | Klo 23.30 glögitarjoilu, 1.1. klo 00.00 ilotulitus | Kirkonkylä, Kyläaukio |
+| [Ylöjärvi](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#ylojarvi) | Klo 16–20 perhetapahtuma, 20 ilotulitus | Liikuntakeskus ja jäähalli |
+| [Äänekoski](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#aanekoski) | Klo 18.00–18.40 juhla, 18.30 ilotulitus | Monitoimiaukio ja Rantapuisto |
+
+## Mihin joulukuusi joulun jälkeen? Keräys tammikuussa 2027
+
+Osassa kunnista kuusi haetaan pihasta, osassa se viedään itse. Pääkaupunkiseudulla ja Jyväskylässä kuusen pitää olla paikallaan viimeistään loppiaisena 6.1.2027. Ota koristeet pois.
+
+[Joulukuusen keräys 248 kunnassa: ohjeet ja lähteet](https://uutistenlukija.fi/oppaat/joulukuusen-kerays-2027/)
+
+**Joulukuusen keräys suurissa kaupungeissa**
+
+| Kaupunki | Miten | Hinta kuuselta |
+| --- | --- | --- |
+| [Espoo](https://uutistenlukija.fi/oppaat/joulukuusen-kerays-2027/#hsy-paakaupunkiseutu) | Haetaan pihasta 7.1. alkaen, ulos viimeistään 6.1. | 0 € |
+| [Helsinki](https://uutistenlukija.fi/oppaat/joulukuusen-kerays-2027/#hsy-paakaupunkiseutu) | Haetaan pihasta 7.1. alkaen, ulos viimeistään 6.1. | 0 € |
+| [Hyvinkää](https://uutistenlukija.fi/oppaat/joulukuusen-kerays-2027/#kiertokapula) | Haetaan jäteastian viereltä alkuvuonna | 0 € |
+| [Hämeenlinna](https://uutistenlukija.fi/oppaat/joulukuusen-kerays-2027/#kiertokapula) | Haetaan jäteastian viereltä alkuvuonna | 0 € |
+| [Joensuu](https://uutistenlukija.fi/oppaat/joulukuusen-kerays-2027/#puhas-joensuu) | Vie kantakaupungin ekopisteelle 17.1. mennessä | 0 € |
+| [Jyväskylä](https://uutistenlukija.fi/oppaat/joulukuusen-kerays-2027/#mustankorkea) | Vie keräyspaikalle viimeistään 6.1. | 0 €, myöhemmin noin 8 € |
+| [Järvenpää](https://uutistenlukija.fi/oppaat/joulukuusen-kerays-2027/#kiertokapula) | Haetaan jäteastian viereltä alkuvuonna | 0 € |
+| [Kajaani](https://uutistenlukija.fi/oppaat/joulukuusen-kerays-2027/#ekokymppi) | Vie itse vastaanottopaikalle | 0 € |
+| [Kokkola](https://uutistenlukija.fi/oppaat/joulukuusen-kerays-2027/#ekorosk) | Vie itse puutarhajätteen keräyspaikalle | 0 € |
+| [Kotka](https://uutistenlukija.fi/oppaat/joulukuusen-kerays-2027/#kymenlaakson-jate) | Tuo keräysautolle 4., 5. tai 7.1. | 0 € |
+| [Kouvola](https://uutistenlukija.fi/oppaat/joulukuusen-kerays-2027/#kymenlaakson-jate) | Tuo keräysautolle 4., 5. tai 7.1. | 0 € |
+| [Kuopio](https://uutistenlukija.fi/oppaat/joulukuusen-kerays-2027/#jatekukko) | Haetaan jäteastian viereltä joulun jälkeen | 0 € |
+| [Lahti](https://uutistenlukija.fi/oppaat/joulukuusen-kerays-2027/#salpakierto) | Haetaan jäteastian viereltä tai vie itse | 14,09 € noudettuna, 0 € asemalla |
+| [Lappeenranta](https://uutistenlukija.fi/oppaat/joulukuusen-kerays-2027/#etela-karjalan-jatehuolto) | Haetaan jäteastian viereltä | Taksan mukaan |
+| [Lohja](https://uutistenlukija.fi/oppaat/joulukuusen-kerays-2027/#rosk-n-roll) | Vie itse jäteasemalle | 0 € |
+| [Mikkeli](https://uutistenlukija.fi/oppaat/joulukuusen-kerays-2027/#metsasairila) | Taloyhtiöstä haetaan, omakotitaloon tilataan | 3,77 € omakotitalosta, 0 € asemalla |
+| [Oulu](https://uutistenlukija.fi/oppaat/joulukuusen-kerays-2027/#kiertokaari) | Vie itse Ruskon jätekeskukseen | 0 € |
+| [Pori](https://uutistenlukija.fi/oppaat/joulukuusen-kerays-2027/#keraamo-ja-porin-kaupunki) | Vie lavalle 28.12. alkaen, varmimmin 6.1. mennessä | 0 € |
+| [Porvoo](https://uutistenlukija.fi/oppaat/joulukuusen-kerays-2027/#rosk-n-roll) | Vie itse jäteasemalle | 0 € |
+| [Rovaniemi](https://uutistenlukija.fi/oppaat/joulukuusen-kerays-2027/#napapiirin-residuum) | Vie keräyspaikalle 22.12.–17.1. | 0 € |
+| [Salo](https://uutistenlukija.fi/oppaat/joulukuusen-kerays-2027/#lounais-suomen-jatehuolto) | Vie itse lajitteluasemalle | 0 € |
+| [Seinäjoki](https://uutistenlukija.fi/oppaat/joulukuusen-kerays-2027/#lakeuden-etappi) | Haetaan jäteastian viereltä helmikuun loppuun | 0 € |
+| [Tampere](https://uutistenlukija.fi/oppaat/joulukuusen-kerays-2027/#pirkanmaan-jatehuolto) | Haetaan jäteastian viereltä tammikuussa | 7,10 € |
+| [Turku](https://uutistenlukija.fi/oppaat/joulukuusen-kerays-2027/#lounais-suomen-jatehuolto) | Vie itse lajitteluasemalle | 0 € |
+| [Vaasa](https://uutistenlukija.fi/oppaat/joulukuusen-kerays-2027/#stormossen) | Vie itse hyötykäyttöasemalle | 0 € |
+| [Vantaa](https://uutistenlukija.fi/oppaat/joulukuusen-kerays-2027/#hsy-paakaupunkiseutu) | Haetaan pihasta 7.1. alkaen, ulos viimeistään 6.1. | 0 € |
+
+## In English: shops open on Christmas Day, Boxing Day and New Year’s Day 2026–2027
+
+- **Christmas Day, Friday 25 December:** the quietest day of the year. All Alko and Lidl stores are closed. Many supermarkets open for shorter hours: 335 of the 394 S-market stores we checked are open. Several cities have no buses at all. In Helsinki the metro, trams and buses start at about 11:00 and local trains at about 7:00.
+- **Boxing Day, Saturday 26 December:** most supermarkets are open. Alko opens only the stores that are normally open on Sundays.
+- **New Year’s Eve, Thursday 31 December:** many shops close early. All Alko stores are open at least until 18:00.
+- **New Year’s Day, Friday 1 January:** most supermarkets are open with Sunday hours. Alko opens only the stores that are normally open on Sundays. In Helsinki the Sokos department stores are closed.
+
+**Open 24 hours every day, also on Christmas Day and New Year’s Day:**
+
+- Helsinki: [Prisma Itäkeskus, Prisma Kaari, Prisma Tripla](https://hok-elanto.fi/artikkeli/joulun-ja-uuden-vuoden-aukioloajat-2026) and [K-Citymarket Ruoholahti](https://www.k-ruoka.fi/kauppa/k-citymarket-helsinki-ruoholahti/aukioloajat)
+- Espoo: [Prisma Olari](https://hok-elanto.fi/artikkeli/joulun-ja-uuden-vuoden-aukioloajat-2026)
+- Vantaa: [K-Citymarket Tammisto](https://www.k-ruoka.fi/kauppa/k-citymarket-vantaa-tammisto/aukioloajat)
+- Tampere: [Prisma Kaleva](https://www.s-kaupat.fi/myymala/prisma-kaleva/517609418)
+- Turku: [Prisma Tampereentie](https://www.s-kaupat.fi/myymala/prisma-tampereentie/512905688)
+
+**Other supermarkets in cities and Lapland resorts**
+
+| Place and shop | Opening hours |
+| --- | --- |
+| Vantaa: [Prisma Jumbo](https://www.s-kaupat.fi/myymala/prisma-jumbo/613761030) | 25 Dec 10–21, 26 Dec 6–24 31 Dec and 1 Jan: see the shop’s page |
+| Tampere: [Prisma Hämeenkatu, city centre](https://www.s-kaupat.fi/myymala/prisma-hameenkatu-tampere/726413330) | 25 Dec 10–22, 26 Dec 9–24 31 Dec 7–22, 1 Jan 9–24 |
+| Oulu: [K-Citymarket Kaakkuri](https://www.k-ruoka.fi/kauppa/k-citymarket-oulu-kaakkuri/aukioloajat) | 25 Dec 12–18, 26 Dec 10–21 31 Dec 7–21, 1 Jan 10–21 |
+| Oulu: [Prisma Raksila](https://www.s-kaupat.fi/myymala/prisma-raksila-oulu/516528759) | 25 Dec closed, 26 Dec 10–22 31 Dec 7–21, 1 Jan 10–22 |
+| Jyväskylä: [K-Citymarket Keljo](https://www.k-ruoka.fi/kauppa/k-citymarket-jyvaskyla-keljo/aukioloajat) | 25 Dec 10–21, 26 Dec 10–21 31 Dec 8–21, 1 Jan 10–20 |
+| Kuopio: [K-Citymarket Päiväranta](https://www.k-ruoka.fi/kauppa/k-citymarket-kuopio-paivaranta/aukioloajat) | 25 Dec 9–20, 26 Dec 7–22 31 Dec 7–22, 1 Jan 7–22 |
+| Rovaniemi: [S-market Talvitie](https://www.s-kaupat.fi/myymala/s-market-talvitie/726407211) | 25 Dec 9–22, 26 Dec 7–22 31 Dec and 1 Jan: see the shop’s page |
+| Rovaniemi: [S-market Saarenkylä](https://www.s-kaupat.fi/myymala/s-market-saarenkyla/720563139) | 25 Dec 11–21, 26 Dec 9–22 31 Dec 6:30–22, 1 Jan 9–22 |
+| Rovaniemi: [Prisma Rovaniemi](https://www.s-kaupat.fi/myymala/prisma-rovaniemi/552112880) | 25 Dec closed, 26 Dec 9–23 31 Dec 8–21, 1 Jan 10–21 |
+| Levi area: [S-market Kittilä, Kittilä village](https://www.s-kaupat.fi/myymala/s-market-kittila/613757699) | 25 Dec 11–19, 26 Dec 8–22 31 Dec 7–22, 1 Jan 9–22 |
+| Ylläs area: [S-market Kolari](https://www.s-kaupat.fi/myymala/s-market-kolari/644409864) | 25 Dec 11–19, 26 Dec 9–21 31 Dec 7–21, 1 Jan 9–21 |
+| Muonio: [S-market Muonio](https://www.s-kaupat.fi/myymala/s-market-muonio/726522643) | 25 Dec 11–19, 26 Dec 10–21 31 Dec 8–21, 1 Jan 10–21 |
+| Inari: [Sale Inari](https://www.s-kaupat.fi/myymala/sale-inari/725917623) | 25 Dec 11–19, 26 Dec 9–21 31 Dec 9–21, 1 Jan 9–21 |
+| Ivalo: [S-market Ivalo](https://www.s-kaupat.fi/myymala/s-market-ivalo/502098866) | 25 Dec 11–19, 26 Dec 9–21 31 Dec 7–21, 1 Jan 9–22 |
+| Ruka: [Sale Ruka](https://www.s-kaupat.fi/myymala/sale-ruka/517608261) | 25 Dec 12–18, 26 Dec 12–18 31 Dec and 1 Jan: see the shop’s page |
+| Sodankylä: [S-market Sodankylä](https://www.s-kaupat.fi/myymala/s-market-sodankyla/590782637) | 25 Dec 11–19, 26 Dec 9–22 31 Dec 6:30–21, 1 Jan 9–22 |
+
+Times are from the shops’ own pages, checked in December 2026; S-group shops (Prisma, S-market, Sale) on 24 December. More: [Alko](https://www.alko.fi/en/services/shopping-alko-store/opening-hours), [HOK-Elanto (Helsinki region, in Finnish)](https://hok-elanto.fi/artikkeli/joulun-ja-uuden-vuoden-aukioloajat-2026), hundreds of other shops by town (in Finnish) and [New Year’s Eve fireworks by town (in English)](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#in-english).
 
 ## Kaupat auki uudenvuodenaattona 31.12.2026 ja uudenvuodenpäivänä 1.1.2027
 
@@ -2672,43 +2863,266 @@ Ruokakauppojen ja ravintoloiden omat ajat voivat olla pidemmät. ”Osa auki” 
 
 Kauppakeskusten, S-ryhmän ja Lidlin ajat on luettu niiden omilta sivuilta 24.12.2026 ja K-kauppojen ajat 2.–17.12.2026. ”Ei tietoa” tarkoittaa, ettei aikaa ollut vielä ilmoitettu. Tarkista aika kaupan nimen linkistä.
 
-## In English: shops open on Christmas Day, Boxing Day and New Year’s Day 2026–2027
+## Loppiaisen tapahtumat 6.1.2027 paikkakunnittain
 
-- **Christmas Day, Friday 25 December:** the quietest day of the year. All Alko and Lidl stores are closed. Many supermarkets open for shorter hours: 335 of the 394 S-market stores we checked are open. Several cities have no buses at all. In Helsinki the metro, trams and buses start at about 11:00 and local trains at about 7:00.
-- **Boxing Day, Saturday 26 December:** most supermarkets are open. Alko opens only the stores that are normally open on Sundays.
-- **New Year’s Eve, Thursday 31 December:** many shops close early. All Alko stores are open at least until 18:00.
-- **New Year’s Day, Friday 1 January:** most supermarkets are open with Sunday hours. Alko opens only the stores that are normally open on Sundays. In Helsinki the Sokos department stores are closed.
+Loppiainen on keskiviikkona 6.1.2027, ja se on yleinen vapaapäivä. Listalla on 102 tapahtumaa 66 paikkakunnalta: loppiaistulia, valoajeluja, luistelua, tansseja ja konsertteja. Tiedot on luettu järjestäjien sivuilta 25.12.2026. Tarkista ulkotapahtuma järjestäjältä ennen lähtöä, koska sää voi perua sen.
 
-**Open 24 hours every day, also on Christmas Day and New Year’s Day:**
+- **Aura, Aurajoen matkailutie** (ke 6.1.2027): klo 17–20 Loppiaisvaloajelu. Sisupuistossa (Turuntie 2 B) jätkänkynttilöitä, tulitaiteilija ja kioski. ([Aurajoentie](https://aurajoentie.fi/loppiaisvaloajelu27))
+- **Enonkoski, luostari** (ke 6.1.2027): klo 11–14 loppiaisohjelmaa ja messu. Ota sisäkengät mukaan. ([Enonkosken luostariyhteisö](https://www.luostariyhteiso.fi/events/event/loppiaistapahtuma-ja-messu-luostarissa-6-1-2027/))
+- **Espoo, Matinkylän tekojää** (ke 6.1.2027): klo 18–21 kuutamoluistelu, järjestäjänä Espoon Taitoluisteluklubi. ([Suomen Taitoluisteluliitto](https://opiluistelemaan.fi/jaaurheilupaivat/osallistu/))
+- **Espoo, Museo Leikki, WeeGee** (ke 6.1.2027): klo 11–12.30 Kuueläin-työpaja, klo 13.30–14.30 kurkkumopon ajokoulu ja klo 14.30–16 heijastinpaja. Pääsymaksu. ([Museo Leikki](https://museoleikki.fi/fi/joululoma))
+- **Espoo, Tapiola** (ke 6.1.2027): klo 16–22 Tapiolan valot -valopolun viimeinen ilta. ([Espoon kaupunki](https://www.espoo.fi/fi/uutiset/2026/12/espoossa-juhlitaan-uuttavuotta-windows95manin-esityksella-ja-valoteoksilla))
+- **Espoo, Tapiolan kirkko** (ke 6.1.2027): klo 16 Loppiaisen Kauneimmat Joululaulut. ([Kauneimmat Joululaulut](https://kauneimmatjoululaulut.fi/tapahtumat/loppiaisen-kauneimmat-joululaulut/))
+- **Finström, Breidablick** (ti 5.1.2027): klo 19–23 Trettondagsaftonsdans, Musikmakarna, 20 €. ([aland.com](https://www.aland.com/evenemang/trettondagsaftonsdans-pa-breidablick))
+- **Forssa, Kalliomäki** (ke 6.1.2027): klo 16–19 loppiaiskävely soihtujen ja jouluvalojen keskellä. Reitti kulkee 11 linjalla. ([Visit Häme](https://visithame.fi/event/6941441c1fc9c500075e384f))
+- **Forssa, luontomuseo** (ke 6.1.2027): klo 12–16 talviluontopäivä: lähiluontoretki klo 12, sisällä ohjelmaa lapsille. ([Forssan luontomuseo](https://luontomuseo.fi/tapahtuma/loppiaisen-talviluontopaiva-6-1-2027/))
+- **Hattula, Hämeen Härkätie** (ke 6.1.2027): klo 16 alkaen loppiaistulet: tienvarsi valaistaan sään salliessa ulkotulin ja jäälyhdyin. ([Hattulan kunta](https://hattula.fi/joulu/))
+- **Hattula, Kouvalan maamiesseurantalo** (ke 6.1.2027): klo 16–19 kaksi orkesteria: Next Monday ja Jaana Saaristo, 15 € (Hyrväläntie 771). ([Etelä-Hattulan maa- ja kotitalousseura, Visit Häme](https://visithame.fi/event/6b034baa8e81bc0007edf1a4))
+- **Heinola, Aschanin talo** (ke 6.1.2027): klo 12–15 loppiaiskahvit 1700-luvun tapaan, vapaa pääsy, kahvista kerätään maksu. ([Heinolan kaupunki](https://www.heinola.fi/tapahtumat/loppiaiskahvit-kivalterin-talolla/))
+- **Heinola, kirkko** (ke 6.1.2027): klo 16 loppiainen lähetykselle: Sauli ja Jaana Ahvenjärvi, joululauluja. ([Heinolan seurakunta](https://heinolanseurakunta.fi/tapahtumahaku/loppiainen-lahetykselle-musiikki-ilta/))
+- **Helsinki, Finlandia-talo** (ke 6.1.2027): klo 14 Loppiaisen Strauss-konsertti, Lohjan kaupunginorkesteri (myös ti 5.1. klo 19). ([TMG Events](http://tmgevents.fi/wp-content/uploads/TMG-Loppiaisen-Strauss-konsertit-2027.pdf))
+- **Helsinki, Havis Amandan aukio** (ke 6.1.2027): klo 11–19 Mantan joulutorin ja luistinradan viimeinen päivä, vapaa pääsy. ([Mantan joulutori](https://mantanjoulutori.fi/))
+- **Helsinki, keskusta** (ke 6.1.2027): klo 17–22 Lux Helsingin viimeinen ilta. Teokset ovat Rautatientorin, Kaisaniemenpuiston, Senaatintorin ja Kauppatorin välillä, vapaa pääsy. ([Lux Helsinki](https://luxhelsinki.fi/info/))
+- **Helsinki, Malmin kirkko** (ke 6.1.2027): noin klo 15.15 Kauneimmat Joululaulut messun jälkeen. ([Helsingin seurakunnat](https://www.helsinginseurakunnat.fi/tapahtumat/kauneimmatjoululaulutmalminkirkossa6.1.))
+- **Helsinki, Meilahden kirkko** (ti 5.1.2027): klo 19 Spira Ensemblen loppiaiskonsertti. ([Spira Ensemble](https://spiraensemble.fi/2026/11/spiras-traditionella-trettondagskonserter-2/))
+- **Helsinki, Mikael Agricolan kirkko** (ke 6.1.2027): klo 18 Loppiaisen valoa: Maria Ylipää ja jouluorkesteri. ([Helsingin seurakunnat](https://www.helsinginseurakunnat.fi/meilahdenseurakunta/tapahtumat/loppiaisenvaloa-konserttimikaelagricolankirkossa))
+- **Helsinki, StepUp, Kaikukatu** (ke 6.1.2027): klo 11–15 lasten loppiaisrieha: ilmaisia tanssin kokeilutunteja. ([StepUp](https://www.stepupschool.fi/))
+- **Hollola, Hämeenkosken Seurala** (ke 6.1.2027): klo 17–21 loppiaisiltamat: näytelmä Seitsemän sisarusta ja tanssit, 15 € käteisellä (Asikkalantie 1). ([Hollolan kunta](https://hollola.fi/tapahtumat/loppiaisiltamat/))
+- **Hyvinkää, Suomen Rautatiemuseo** (ke 6.1.2027): klo 10–18 loppiaistapahtuma tavaraliikenteestä: opastuksia, filmejä ja matkalaukkurata lapsille. Kuuluu museolippuun. ([Suomen Rautatiemuseo](https://rautatiemuseo.fi/rtm-event/loppiainen))
+- **Hämeenlinna, Lammin seurakunta** (ke 6.1.2027): klo 13–14 loppiaiskonsertti, Aimo Pesonen ja Elvi-Maria Veijonen, maksuton. Tarkista paikka seurakunnalta. ([Visit Häme](https://visithame.fi/event/6b22af01ed64af00079f6178))
+- **Hämeenlinna, Renko, Nummenkylä** (ke 6.1.2027): klo 16–19 loppiaiskahvila Härkätien loppiaistulien palaessa (Hämeen Härkätie 4151). ([Visit Häme](https://visithame.fi/event/6b18f1acc0872e0007cfb823), [Hämeen Kylät](https://www.hameenkylat.fi/avoimet-joulukylat/))
+- **Ikaalinen, Ikaalinen Spa** (ke 6.1.2027): Hurma, osa Tanssistartti-viikkoa. Tarkista kellonaika kylpylästä. ([Tanssistartti](https://tanssikurssit.fi/tapahtuma/tanssistartti))
+- **Ikaalinen, Luhalahden kirkko** (ke 6.1.2027): klo 18 loppiaiskonsertti. ([Ikaalisten kaupunki](https://ikaalinen.fi/tapahtumat/loppiaiskonsertti-luhalahden-kirkossa))
+- **Joensuu, kirkko** (ke 6.1.2027): klo 18 Canzonetta-kuoro: Buxtehude, Bach ja Vivaldin Gloria, vapaa pääsy, ohjelma 15 €. ([Joensuun seurakunnat](https://www.joensuunseurakunnat.fi/kirkot-ja-tilat/kirkot/joensuun-ev.lut.-kirkko))
+- **Jokioinen, rantabulevardi, Nirpanpuisto** (ke 6.1.2027): klo 18–20.30 Loppiaistulet, koko perheen ulkoiluilta: mehua, makkaraa ja lettuja. ([Jokioisten kunta](https://www.jokioinen.fi/tapahtumakalenteri/?eventid=388))
+- **Jyväskylä, Paviljonki** (ke 6.1.2027): klo 15 Jyväskylä Sinfonia: JAZZinfonia, 36 €. ([Paviljonki](https://www.paviljonki.fi/tapahtuma/jyvaskyla-sinfonia-jazzinfonia/))
+- **Jyväskylä, Villa Rana** (ke 6.1.2027): klo 15–16 lastenmusiikkiorkesteri Loiskis esittelee soittimia (Seminaarinkatu 13). ([Loiskis](https://events.liveto.io/events/suuri-soitinesittelykonsertti-2), [Villa Rana](https://www.villarana.fi/tapahtumat/))
+- **Jämijärvi, Yliluoman kotieläinpiha** (ke 6.1.2027): klo 10–12, 5 €. Kyläyhdistyksen grillikahvio paikalla (Yliluomantie 5). ([Jämijärven kunta](https://jamijarvi.fi/tapahtumat/yliluoman-kotielainpiha-avoinna/))
+- **Kaarina, kirkko** (ke 6.1.2027): klo 18 Fourtune Cello Quartet ja valoteos, vapaa pääsy. ([Turun ja Kaarinan seurakunnat](https://turunseurakunnat.fi/tapahtumahaku/fourtune-cello-quartetin-loppiaiskonsertti/))
+- **Kangasala, Nuorisoseuran Pirtti** (ke 6.1.2027): klo 12–15.45 päivätanssit, Pepe Niilahden yhtye (Tapulintie 6). ([Kangasalan Eläkkeensaajat](https://kangasalan.elakkeensaajat.fi/tapahtumat/tanssit-56/), [tanssi.net](https://tanssi.net/cal/events/2027/01/06/))
+- **Kaskinen, Bladhin talo** (ke 6.1.2027): klo 16–18 Rauhan tähti, So what -kuoron joulukonsertti. ([Visit Kaskinen](https://visitkaskinen.fi/fi/rauhan-tahti))
+- **Kemi, Satamakonttorin sauna** (ke 6.1.2027): klo 16–21 loppiaissauna meren rannalla, 14 €, perhelippu 30 €. ([Kemin kaupunki](https://www.kemi.fi/tapahtumat/loppiaissauna-satamakonttorilla))
+- **Kerava, kirkko** (ke 6.1.2027): klo 16 orkesterikonsertti: Beethovenia ja Madetojaa, vapaa pääsy, ohjelma 15 €. ([Keravan seurakunta](https://www.keravanseurakunta.fi/tapahtumat/2027-01-06/loppiaisen-orkesterikonsertti))
+- **Kirkkonummi, Masalan kirkko** (ke 6.1.2027): klo 13.30–15 lasten loppiainen: askartelua, leikkiä ja kahvio, ehtoolliskirkkohetki klo 15. Maksuton. ([Kirkkonummen tapahtumakalenteri](https://tapahtumat.kirkkonummi.fi/fi-FI/page/6af5905e23508e000727e2b0))
+- **Kittilä, Marian kappeli, Levi** (ke 6.1.2027): klo 19 loppiaisen iltakirkko. ([Levi](https://www.levi.fi/tapahtumat/loppiaisen-iltakirkko/))
+- **Kokkola, Lohtajan kirkko** (ke 6.1.2027): klo 18 Heli Huuki ja Teemu Santalo, vapaa pääsy, ohjelma 10 €. ([Lohtajan seurakunta](https://www.lohtajanseurakunta.fi/tapahtumat/2027-01-06/loppiaiskonsertti))
+- **Kotka, Kymin kirkko** (ke 6.1.2027): klo 16 loppiaiskonsertti. ([Kotka-Kymin seurakunta](https://kotka-kyminseurakunta.fi/toimintaa/musiikki/))
+- **Kouvola, Elimäen-Vilppulan nuorisoseura** (ke 6.1.2027): klo 13–16.30 päivätanssit, Helena Lerkkanen ja Mika Heikkinen, 10 €. ([Elimäen-Vilppulan nuorisoseura](http://www.elimaenvilppulanns.com/tanssit.html))
+- **Kouvola, Myllykosken Seuratalo** (ke 6.1.2027): klo 19–23 Leif Lindeman & Rosette, 22 €. ([Gramofoni](https://gramofoni.fi/tanssipaikat/))
+- **Kuopio, Männistön kirkko** (ke 6.1.2027): klo 11 messu, jossa lauletaan Kauneimpia Joululauluja. ([Kuopion seurakunnat](https://kuopionseurakunnat.fi/tapahtumahaku/loppiaisen-kauneimmat-joululaulut-messu/))
+- **Kuopio, Puijo** (ke 6.1.2027): Puijon Joulupolun viimeinen päivä. Iltaisin polulle on pieni pääsymaksu. ([Puijo Peak](https://www.puijopeak.fi/tiedotteet/puijon-joulupolku-aukeaa-11-12-2026-hienoimpana-kuin-koskaan/))
+- **Lahti, Mukkulan kirkko** (ke 6.1.2027): klo 10 messu ja sen jälkeen lounas ja lähetystapahtuma (ti 5.1. klo 18 Eve & Ossi). ([Kohtaamispaikka](https://kohtaamispaikka.info/loppiaistapahtuma/))
+- **Lappeenranta, Lappeen Marian kirkko** (ke 6.1.2027): klo 11 messu ja sen jälkeen seurakuntien yhteinen loppiaisjuhla, joulupuuroa ja -lauluja. ([Lappeenrannan seurakunnat](https://lappeenrannanseurakunnat.fi/tapahtumahaku/loppiaisjuhla/))
+- **Lempäälä, Ideapark, Ilopark** (ke 6.1.2027): klo 12–14 lasten disco, 5 €. ([Ideapark](https://lempaala.ideapark.fi/tapahtumat/iloparkin-jouluohjelma-4/))
+- **Lieto, Tarvasjoen jäähalli** (ke 6.1.2027): klo 17.45–18.30 maksuton luistelu- ja kiekkoiluvuoro. ([Lieto](https://www.lieto.fi/lieto/tapahtumat/luistelua-tarvasjoen-jaahallilla/))
+- **Lieto, Vilkkimäen Studio** (ke 6.1.2027): Loppiaisvaloajelun kohde klo 17–20: valaistu meijeri, nuotioherkkuja ja ohjelmaa perheille (Vilkkimäentie 5). ([Aurajoentie](https://aurajoentie.fi/loppiaisvaloajelu27))
+- **Liperi, Pärnätupa** (ke 6.1.2027): ovet klo 17, musiikki klo 18: Jouni Laasonen & Oscu, 15 €. Sisään vain ennakkolipulla, ikäraja 18. ([Pärnätupa](https://parna.fi/tapahtumat/loppiaistanssit))
+- **Loimaa, Heimolinna** (ke 6.1.2027): klo 15 loppiaiskonsertti, Kimpasa ja Metsämaan koulun Lucia-kuoro, 15 € käteisellä sisältää kahvin. ([Jaakolan Taide](https://www.jaakolantaide.fi/yleinen/loppiaiskonsertti-6-1-2027-heimolinnassa/))
+- **Loimaa, ViihdeFarmi** (ke 6.1.2027): klo 13–17 Tino Ahlgren ja Jere Toivonen, sitten karaokea, 15 € (Oripääntie 1120). ([ViihdeFarmi](https://viihdefarmi.fi/))
+- **Loppi, kirkko** (ke 6.1.2027): klo 18 Valoa kohti: Encore ja Lopen Mieslaulajat. ([Lopen seurakunta](https://lopenseurakunta.fi/tapahtumahaku/valoa-kohti-loppiaiskonsertti/))
+- **Maarianhamina, Hotell Arkipelag** (ti 5.1.2027): Trettondagsafton, Green Fish. Tarkista kellonaika hotellista. ([aland.com](https://www.aland.com/evenemang/trettondagsafton-med-green-fish-pa-arken))
+- **Marttila, Härkätie** (ke 6.1.2027): klo 16–20 loppiaistulet. Ajosuunnaksi toivotaan Tarvasjoelta Koskelle. ([Marttilan kunta](https://marttila.fi/tapahtuma/harkatien-loppiaistulet/))
+- **Marttila, kirkko** (ke 6.1.2027): klo 14.30 yhteislaulutilaisuus ennen loppiaistulien syttymistä. ([Salon seurakunta](https://www.salonseurakunta.fi/tapahtumat/2027-01-06/yhteislaulutilaisuus-loppiaisen-iloa-ja-valoa-uskon-toivon-ja-rakkauden-savelin))
+- **Mynämäki, Asmandian laavu** (ke 6.1.2027): klo 16 Hyvästit joululle: lauletaan pois jouluvalot, tarjoilua, ilmainen. ([Mynämäen tapahtumakalenteri](https://tapahtumat.mynamaki.fi/fi-FI/page/6ae9c750f172774729cec943))
+- **Mäntsälä, Seurojentalo** (ke 6.1.2027): klo 13–16.30 Doris Taipale, 15 € käteisellä, sisältää kahvin (Huvitie 3). ([Mäntsälän tapahtumakalenteri](https://tapahtumat.mantsala.fi/fi-FI/page/68f223ef4eca2e0585368119), [tanssi.net](https://tanssi.net/cal/events/2027/01/06/))
+- **Naantali, kaupungintalon edusta** (ke 6.1.2027): klo 13–15 kaikille avoin loppiaiskävely, ei ilmoittautumista. ([Armonlaakson Vaeltajat, Suomen Latu](https://www.suomenlatu.fi/tapahtumat/loppiaiskavely-6-1-2027/))
+- **Nokia, Kerhola** (ke 6.1.2027): klo 17–22 Energia. ([Tanssiin.fi](https://www.tanssiin.fi/tanssilavat/kerhola/))
+- **Nokia, Pyhäjärven ranta** (ke 6.1.2027): klo 13–15 loppiaisen lintukävely, lähtö kylpylähotelli Edenin pysäköintipaikalta. ([Suomen luonnonsuojeluliitto](https://www.sll.fi/nokia/tapahtuma/loppiaisen-lintukavely/))
+- **Nokia, uimahalli** (ke 6.1.2027): peuhupäivä klo 12–15, halli auki klo 12–20. ([Nokian kaupunki](https://nokiankaupunki.fi/tiedotteet/joulunajan-ohjelma-nokian-uimahallissa), [Visit Nokia](https://visitnokia.fi/tapahtumat/tapahtumakalenteri/))
+- **Nurmijärvi, Ruusulinna** (ti 5.1.2027): klo 20–01 Energia, 22 €. ([tanssi.net](https://tanssi.net/cal/events/2027/01/05/))
+- **Närpiö, Norrnäsin rukoushuone** (ke 6.1.2027): klo 18 Trettondagsfest: Göran Stenlund ja Gerbykvartetten (ruotsiksi). ([SLEF](https://slef.fi/evenemang/41937/))
+- **Oripää, Mahdollisuuksien aukio** (ke 6.1.2027): klo 17 tulitaiteilijan esitys, kahvia ja makkaraa klo 20 asti (Turuntie 1). Kirkossa klo 19 loppiaishartaus ja Kauneimpia Joululauluja. ([Aurajoentie](https://aurajoentie.fi/loppiaisvaloajelu27))
+- **Oulu, Koskelan seurakuntakoti** (ke 6.1.2027): klo 17 Kauneimmat Joululaulut (Mertatie 6). ([Oulun seurakunnat](https://oulunseurakunnat.fi/tapahtumahaku/kauneimmat-joululaulut-16))
+- **Oulu, Ouluhalli** (ke 6.1.2027): klo 15.45 pesäpallon talvisarjan ottelu Lippo–Jokilaakson Pesäkuula. ([Oulun Lippo Naiset](https://events.liveto.io/organizers/oulun-lippo-naiset))
+- **Oulu, Oulunsuun Pirtti** (ke 6.1.2027): klo 13–15.45 päivätanssit, Timo Jääskelä, 13 €. ([tanssi.net](https://tanssi.net/cal/events/2027/01/06/))
+- **Oulu, Tanssikeskus Citydance** (ke 6.1.2027): klo 13 alkaen avoimet ovet: maksuttomia tanssitunteja lapsille, nuorille ja aikuisille (Tyrnäväntie 16 D). ([Citydance](https://citydance.fi/tapahtuma/avoimet-ovet-6-1-2027))
+- **Paimio, hiihtotunneli Finnfoam Paippi** (ke 6.1.2027): klo 9–11 maksuton hiihtovuoro paimiolaisille. Omat sukset mukaan. ([Paimion kaupunki](https://www.paimio.fi/event/avoin-hiihtovuoro-paimiolaisille-finnfoam-paipissa-loppiaisena/))
+- **Paimio, keskusta (Vista)** (ke 6.1.2027): klo 17–18.30 juhlavalokulkue: valaistuja kuorma-autoja ja muita ajoneuvoja, päätepiste Jokipuisto. ([Paimion kaupunki](https://www.paimio.fi/event/juhlavalokulkue/))
+- **Pori, iso tekojäärata** (ke 6.1.2027): klo 16.30–19 Jääurheilupäivät: lajikokeiluja ja jäädisko, maksuton. ([Suomen Taitoluisteluliitto](https://opiluistelemaan.fi/jaaurheilupaivat/osallistu/))
+- **Pori, keskusta** (ke 6.1.2027): klo 18–22 VALON Porin viimeinen ilta: mm. Raatihuoneenpuisto, Keski-Porin kirkko ja Pohjoispuisto. ([Porin kaupunki](https://www.pori.fi/uutinen/valon-pori-kutsuu-keskustaan-uudenvuodenaatosta-loppiaiseen/21/12/2026/))
+- **Pyhäjärvi, Emoniemen kalasatama** (ke 6.1.2027): klo 10–14 suurahvenpilkki, aikuiset 15 €, nuoret ilmaiseksi. Järjestetään, jos jää kantaa. ([Pyhäjärven kaupunki](https://www.pyhajarvi.fi/fi/tapahtumat/yleinen-suurahvenpilkki-opcup-13))
+- **Pöytyä, Aurajoen matkailutie** (ke 6.1.2027): klo 17–20 Loppiaisvaloajelu: valoteoksia Turuntien varrella, tulitaiteilija Haverissa noin klo 18.15 ja kirkossa loppiaiskonsertti klo 17. ([Aurajoentie](https://aurajoentie.fi/loppiaisvaloajelu27))
+- **Raasepori, Tammisaaren kirkko** (ke 6.1.2027): klo 18 Spira Ensemblen loppiaiskonsertti, ohjelma 25 €, lapset ja opiskelijat 15 €. ([Spira Ensemble](https://spiraensemble.fi/2026/11/spiras-traditionella-trettondagskonserter-2/))
+- **Raisio, kirkko** (ke 6.1.2027): klo 15 loppiaisen urkukonsertti, Arttu Selonen, vapaa pääsy. ([Raision seurakunta](https://www.raisionseurakunta.fi/tapahtumat/2027-01-06/tietajat-tietaa-loppiaisen-urkukonsertti))
+- **Rauma, Lönnströmin kotimuseo** (ke 6.1.2027): klo 12–16 joulukattaus vielä esillä. ([Museot.fi](https://museot.fi/tapahtumat?museokortti=0&topic_90=1))
+- **Rauma, Unajan seurakuntakoti** (ke 6.1.2027): klo 13 kauden viimeiset Kauneimmat Joululaulut (Unajantie 332). ([Rauman seurakunta](https://raumanseurakunta.fi/kauneimmat-joululaulut-kutsuvat-joulun-aitoon-tunnelmaan-ympari-raumaa))
+- **Reisjärvi, kristillinen opisto** (ke 6.1.2027): loppiaispäivät 5.–6.1.: loppiaisena perhepyhäkoulu klo 12 ja keskustelu klo 13. ([Reisjärven kristillinen opisto](https://www.rkropisto.fi/tapahtumat-ja-palvelut/loppiaispaivat/))
+- **Riihimäki, Suomen Erä- ja metsästysmuseo** (ke 6.1.2027): klo 10–14 Loppiaistulet: tuli kodassa, omat eväät mukaan. ([Visit Häme](https://visithame.fi/event/6b1144cd230f4c00072168a9))
+- **Rovaniemi, Kulttuuritalo Korundi** (ke 6.1.2027): klo 16 sopraano Barbara Hannigan ja pianisti Bertrand Chamayou. ([Korundi](https://korundi.fi/fi/kavijalle/tapahtumakalenteri/resitaali-barbara-hannigan-bertrand-chamayou))
+- **Salo, Perniön kirkko** (ke 6.1.2027): klo 16 loppiaiskonsertti, Erja Lyytinen. ([Salon seurakunta](https://www.salonseurakunta.fi/tapahtumat/2027-01-06/loppiaiskonsertti-pernion-kirkossa))
+- **Sastamala, Häijään Krouvi** (ke 6.1.2027): klo 17–21 Mouhijärven Eläkkeensaajien loppiaistanssit (Rieniläntie 1). ([Mouhijärven Eläkkeensaajat](https://mouhijarven.elakkeensaajat.fi/tapahtumat/loppiaistanssit/))
+- **Sauvo, kirkko** (ke 6.1.2027): klo 18 Sauvon musiikkijuhlien avajaiset: Monteverdiä, Kuninkaantien muusikot, 25 €. ([Sauvon musiikkijuhlat](http://sauvonmusiikkijuhlat.fi))
+- **Seinäjoki, jääurheilukeskus, iso tekojää** (ke 6.1.2027): klo 14–16 maksuton Jääjuhla: taitoluistelua, temppurata, poniajelua ja kasvomaalausta. Pakkasraja −15 astetta. ([Seinäjoen kaupunki](https://www.seinajoki.fi/tapahtumat/jaajuhla-3))
+- **Somero, Teeriharju** (ke 6.1.2027): klo 13 Tomi Markkola & Kipinä, 15 €. ([Teeriharju](https://teeriharju.fi/))
+- **Tampere, Aleksanterin kirkko** (ke 6.1.2027): klo 18 Harjun Kamarikuoro ja Pirkanmaan Barokki: Monteverdiä, 25/20 €. ([Tampereen seurakunnat](https://tampereenseurakunnat.fi/tapahtumahaku/varhaisbarokin-juhlaa-loppiaiseen/))
+- **Tampere, Finlaysonin kirkko** (ke 6.1.2027): klo 14 ja 15 koko perheen soiva joulukuvaelma, 20 minuuttia, vapaa pääsy. ([Tampereen seurakunnat](https://tampereenseurakunnat.fi/tapahtumahaku/soiva-joulukuvaelma-kuka-han-on/1/))
+- **Tampere, Hepokatti** (ti 5.1.2027): klo 19.30–23.30 Tarja Lunnas, Jarkko Salmi ja Sunset, 23 €. ([tanssi.net](https://tanssi.net/cal/events/2027/01/05/))
+- **Tampere, Lielahden kartano, Hiedanranta** (ke 6.1.2027): loppiaisen iltasoitto kartanon parvekkeelta, Suistamon Sähkö, noin 10 minuuttia, maksuton. Tarkista kellonaika. ([Tampereen tapahtumakalenteri](https://tapahtumat.tampere.fi/fi-FI/page/6b225e55d10cb900070ff06c))
+- **Tampere, Nokia Arena** (ke 6.1.2027): klo 17 jääkiekon Liigan ottelu Tappara–Ässät. ([Porin Ässät](https://assat.com/ottelut))
+- **Tampere, Ravintola Suoma** (ke 6.1.2027): klo 16–19 Iloiset loppiaistanssit, 14 €, kahvitarjoilu. ([Ravintola Suoma](https://ravintolasuoma.fi/product/iloiset-loppiaistanssit-2027))
+- **Tohmajärvi, Sivistyskeskus Ahjo** (ke 6.1.2027): klo 10–15 kaikille avoin hyvinvointipäivä, vapaa pääsy. ([Värtsilän Kisa](https://vartsi.net/hyvinvointipaiva-loppiaisena-tohmajarvella-evaita-parempaan-arkeen-ja-pysyvaan-elamantapamuutokseen/))
+- **Turku, Mikaelinkirkko** (ke 6.1.2027): klo 17 loppiaisen iltamusiikki. ([Turun ja Kaarinan seurakunnat](https://turunseurakunnat.fi/tapahtumahaku/loppiaisen-iltamusiikki/))
+- **Turku, Parkin kenttä** (ke 6.1.2027): klo 11–13.30 loppiaisluistelut: omatoimista luistelua, ohjelmaa ja glögiä, vapaa pääsy. ([Turun kaupunki](https://kalenteri.turku.fi/fi-FI/page/6af40044e180f84a7c5ad0e3))
+- **Turku, Pyhän Henrikin taidekappeli** (ke 6.1.2027): klo 18 Trio Usva: Kaamoskuvia. ([Pyhän Henrikin Ekumeeninen Taidekappeli](https://www.taidekappeli.fi/events/pianotrio-usvan-loppiaiskonsertti/))
+- **Uusikaupunki, Pyhämaan seurakuntakoti** (ke 6.1.2027): klo 16 Kauneimmat Joululaulut vielä kerran. ([Uudenkaupungin seurakunta](https://uudenkaupunginseurakunta.fi/tapahtumahaku/kauneimmat-joululaulut-viela-kerran-p))
+- **Vaasa, Luther-talo** (ke 6.1.2027): klo 16 Wasa sångargille -seniorikuoron konsertti. ([Sley](https://tapahtumat.sley.fi/74851))
+- **Vaasa, Onkilahti** (ke 6.1.2027): klo 10–14 joulukuuset kututuroiksi: tuo aito kuusi upotettavaksi jään alle ahvenille. ([Vaasan kaupunki](https://www.vaasa.fi/tapahtumat/joulukuuset-kututuroiksi-tapahtuma-vaasassa-06-01-2027-klo-10-14/))
+- **Vantaa, Puistokulma** (ke 6.1.2027): musiikki klo 16–20.30, Ari Lavu & Wire, tanssikurssi klo 15. Lippu 20 €. ([Puistokulma](https://puistokulma.fi/sunnuntaitanssit))
+- **Vesilahti, kirkko** (ke 6.1.2027): klo 17–18.30 Kolmen kuninkaan näytelmä, vapaa pääsy. ([Vesilahden kunta](https://vesilahti.fi/tapahtumat/kolmen-kuninkaan-naytelma-2))
 
-- Helsinki: [Prisma Itäkeskus, Prisma Kaari, Prisma Tripla](https://hok-elanto.fi/artikkeli/joulun-ja-uuden-vuoden-aukioloajat-2026) and [K-Citymarket Ruoholahti](https://www.k-ruoka.fi/kauppa/k-citymarket-helsinki-ruoholahti/aukioloajat)
-- Espoo: [Prisma Olari](https://hok-elanto.fi/artikkeli/joulun-ja-uuden-vuoden-aukioloajat-2026)
-- Vantaa: [K-Citymarket Tammisto](https://www.k-ruoka.fi/kauppa/k-citymarket-vantaa-tammisto/aukioloajat)
-- Tampere: [Prisma Kaleva](https://www.s-kaupat.fi/myymala/prisma-kaleva/517609418)
-- Turku: [Prisma Tampereentie](https://www.s-kaupat.fi/myymala/prisma-tampereentie/512905688)
+### Kaupat auki loppiaisena 6.1.2027
 
-**Other supermarkets in cities and Lapland resorts**
+Loppiainen on arkipyhä, ja jokainen kauppa päättää aukiolonsa itse. Useimmat ruokakaupat ovat auki sunnuntain tapaan.
 
-| Place and shop | Opening hours |
+- **S-ryhmä:** 346 Prismaa, S-markettia, Salea ja Alepaa on ilmoittanut loppiaisen ajan. Ne kaikki ovat auki. Luettelo on alempana.
+- **Sokos Helsinki** on auki klo 11–19 ja **Sokos Kaari** klo 10–18 ([HOK-Elanto](https://hok-elanto.fi/artikkeli/joulun-ja-uuden-vuoden-aukioloajat-2026)).
+- **Alko:** auki ovat vain myymälät, jotka palvelevat myös sunnuntaisin, sunnuntain ajoin. Tiistaina 5.1. on tavallinen aukiolo ([Alko](https://www.alko.fi/fi/palvelut/asiointi-myymalassa/aukioloajat)).
+- **Posti:** omat myymälät ovat kiinni. Kaupassa toimiva palvelupiste noudattaa kaupan aikoja ([Posti](https://www.posti.fi/ajankohtaista-postilla/postin-aukioloajat-jouluna-ja-loppuvuoden-pyhina-2026)).
+- **Pankit:** loppiainen ei ole pankkipäivä, joten tavalliset tilisiirrot kulkevat vasta torstaina 7.1.
+
+**Kauppakeskusten aukioloajat loppiaisena 6.1.2027**
+
+| Kauppakeskus | Auki 6.1. |
 | --- | --- |
-| Vantaa: [Prisma Jumbo](https://www.s-kaupat.fi/myymala/prisma-jumbo/613761030) | 25 Dec 10–21, 26 Dec 6–24 31 Dec and 1 Jan: see the shop’s page |
-| Tampere: [Prisma Hämeenkatu, city centre](https://www.s-kaupat.fi/myymala/prisma-hameenkatu-tampere/726413330) | 25 Dec 10–22, 26 Dec 9–24 31 Dec 7–22, 1 Jan 9–24 |
-| Oulu: [K-Citymarket Kaakkuri](https://www.k-ruoka.fi/kauppa/k-citymarket-oulu-kaakkuri/aukioloajat) | 25 Dec 12–18, 26 Dec 10–21 31 Dec 7–21, 1 Jan 10–21 |
-| Oulu: [Prisma Raksila](https://www.s-kaupat.fi/myymala/prisma-raksila-oulu/516528759) | 25 Dec closed, 26 Dec 10–22 31 Dec 7–21, 1 Jan 10–22 |
-| Jyväskylä: [K-Citymarket Keljo](https://www.k-ruoka.fi/kauppa/k-citymarket-jyvaskyla-keljo/aukioloajat) | 25 Dec 10–21, 26 Dec 10–21 31 Dec 8–21, 1 Jan 10–20 |
-| Kuopio: [K-Citymarket Päiväranta](https://www.k-ruoka.fi/kauppa/k-citymarket-kuopio-paivaranta/aukioloajat) | 25 Dec 9–20, 26 Dec 7–22 31 Dec 7–22, 1 Jan 7–22 |
-| Rovaniemi: [S-market Talvitie](https://www.s-kaupat.fi/myymala/s-market-talvitie/726407211) | 25 Dec 9–22, 26 Dec 7–22 31 Dec and 1 Jan: see the shop’s page |
-| Rovaniemi: [S-market Saarenkylä](https://www.s-kaupat.fi/myymala/s-market-saarenkyla/720563139) | 25 Dec 11–21, 26 Dec 9–22 31 Dec 6:30–22, 1 Jan 9–22 |
-| Rovaniemi: [Prisma Rovaniemi](https://www.s-kaupat.fi/myymala/prisma-rovaniemi/552112880) | 25 Dec closed, 26 Dec 9–23 31 Dec 8–21, 1 Jan 10–21 |
-| Levi area: [S-market Kittilä, Kittilä village](https://www.s-kaupat.fi/myymala/s-market-kittila/613757699) | 25 Dec 11–19, 26 Dec 8–22 31 Dec 7–22, 1 Jan 9–22 |
-| Ylläs area: [S-market Kolari](https://www.s-kaupat.fi/myymala/s-market-kolari/644409864) | 25 Dec 11–19, 26 Dec 9–21 31 Dec 7–21, 1 Jan 9–21 |
-| Muonio: [S-market Muonio](https://www.s-kaupat.fi/myymala/s-market-muonio/726522643) | 25 Dec 11–19, 26 Dec 10–21 31 Dec 8–21, 1 Jan 10–21 |
-| Inari: [Sale Inari](https://www.s-kaupat.fi/myymala/sale-inari/725917623) | 25 Dec 11–19, 26 Dec 9–21 31 Dec 9–21, 1 Jan 9–21 |
-| Ivalo: [S-market Ivalo](https://www.s-kaupat.fi/myymala/s-market-ivalo/502098866) | 25 Dec 11–19, 26 Dec 9–21 31 Dec 7–21, 1 Jan 9–22 |
-| Ruka: [Sale Ruka](https://www.s-kaupat.fi/myymala/sale-ruka/517608261) | 25 Dec 12–18, 26 Dec 12–18 31 Dec and 1 Jan: see the shop’s page |
-| Sodankylä: [S-market Sodankylä](https://www.s-kaupat.fi/myymala/s-market-sodankyla/590782637) | 25 Dec 11–19, 26 Dec 9–22 31 Dec 6:30–21, 1 Jan 9–22 |
+| Espoo: [Sello](https://www.sello.fi/info/aukioloajat) | liikkeet 12–18 |
+| Helsinki: [Citycenter](https://citycenter.fi/info/) | 12–18 |
+| Helsinki: [Columbus (Vuosaari)](https://columbus.fi/aukioloajat/) | 7–23 |
+| Helsinki: [Itis](https://itis.fi/aukioloajat) | 10–19 |
+| Helsinki: [Kaari](https://kauppakeskuskaari.fi/info/aukioloajat/) | sunnuntain ajoin |
+| Helsinki: [Kamppi](https://www.kamppihelsinki.fi/aukioloajat) | 12–18 |
+| Helsinki: [Mall of Tripla](https://malloftripla.fi/aukioloajat) | 11–19 |
+| Helsinki: [Malmin Nova](https://malminnova.fi/info) | 9–21 |
+| Joensuu: [Iso Myy](https://isomyy.fi/info/aukioloajat/) | 11–17 |
+| Jyväskylä: [Forum](https://forumjkl.fi/info/aukioloajat) | 1. kerros 8–21, muut 10–18 |
+| Jyväskylä: [Seppä](https://kauppakeskusseppa.fi/aukioloajat) | 11–19 |
+| Kempele: [Zeppelin](https://www.kauppakeskuszeppelin.fi/info) | yleiset tilat 11–18 |
+| Kokkola: [Akseli](https://www.kauppakeskusakseli.fi/joulunaika) | 10–17, liikkeiden oma valinta |
+| Lappeenranta: [Galleria](https://gallerialappeenranta.fi/info/aukioloajat) | 12–16 |
+| Lempäälä: [Ideapark](https://lempaala.ideapark.fi/info) | 10–19, useimmat liikkeet 12–18 |
+| Oulu: [Ideapark](https://oulu.ideapark.fi/info/aukioloajat/) | 12–18 |
+| Oulu: [Valkea](https://kauppakeskusvalkea.fi/aukioloajat) | 11–18 |
+| Pori: [Puuvilla](https://porinpuuvilla.fi/aukioloajat) | 10–20 |
+| Rovaniemi: [Revontuli](https://www.kauppakeskusrevontuli.fi/myymalat-ja-aukioloajat/) | 10–17 |
+| Salo: [Plaza](https://kauppakeskusplaza.fi/info) | 10–20, liikkeet 12–16 |
+| Tampere: [Duo (Hervanta)](https://kauppakeskusduo.fi/aukioloajat/) | 7–22 |
+| Tampere: [Ratina](https://www.ratina.fi/info) | 10–22, liikkeet vähintään 12–18 |
+| Turku: [Hansakortteli](https://hansakortteli.fi/joulu2026) | 12–18 |
+| Turku: [Skanssi](https://skanssi.fi/aukioloajat) | 11–19 |
+| Vaasa: [Rewell](https://www.rewell.fi/aukioloajat/) | 10–21 |
+| Vantaa: [Jumbo](https://jumbo.fi/info/aukioloajat) | 10–20 |
 
-Times are from the shops’ own pages, checked in December 2026; S-group shops (Prisma, S-market, Sale) on 24 December. More: [Alko](https://www.alko.fi/en/services/shopping-alko-store/opening-hours), [HOK-Elanto (Helsinki region, in Finnish)](https://hok-elanto.fi/artikkeli/joulun-ja-uuden-vuoden-aukioloajat-2026), hundreds of other shops by town (in Finnish) and [New Year’s Eve fireworks by town (in English)](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#in-english).
+#### S-ryhmän kaupat loppiaisena paikkakunnittain
+
+Mukana ovat vain kaupat, jotka ovat itse merkinneet loppiaisen ajan. Muun kaupan sivulla voi näkyä tavallinen keskiviikko. Ajat on luettu 25.12.2026.
+
+- **Asikkala**: [S-market Vääksy](https://www.s-kaupat.fi/myymala/s-market-vaaksy/726329489) 9–21
+- **Askola**: [Sale Askola](https://www.s-kaupat.fi/myymala/sale-askola/500549803) 9–19, [Sale Monninkylä](https://www.s-kaupat.fi/myymala/sale-monninkyla/500550579) 10–21
+- **Enonkoski**: [Sale Enonkoski](https://www.s-kaupat.fi/myymala/sale-enonkoski/519781462) 9–18
+- **Espoo**: [Alepa Jupperi](https://www.s-kaupat.fi/myymala/alepa-jupperi/726334901) 10–22, [Alepa Karakallio](https://www.s-kaupat.fi/myymala/alepa-karakallio/726620710) 9–22, [Alepa Kauklahti](https://www.s-kaupat.fi/myymala/alepa-kauklahti/726261758) 9–23, [Alepa Kivenlahti](https://www.s-kaupat.fi/myymala/alepa-kivenlahti/619730872) 9–23, [Alepa Laajalahti](https://www.s-kaupat.fi/myymala/alepa-laajalahti/500666441) 10–22, [Alepa Lintuvaara](https://www.s-kaupat.fi/myymala/alepa-lintuvaara/685836793) 9–24, [Alepa Mankkaa](https://www.s-kaupat.fi/myymala/alepa-mankkaa/542869649) 9–22, [Alepa Matinkylä](https://www.s-kaupat.fi/myymala/alepa-matinkyla/726256631) 9–22, [Alepa Otaniemi](https://www.s-kaupat.fi/myymala/alepa-otaniemi/725961770) 10–22, [Alepa Sello](https://www.s-kaupat.fi/myymala/alepa-sello/726025994) 9–22, [Alepa Soukka](https://www.s-kaupat.fi/myymala/alepa-soukka/625942131) 9–22, [Alepa Suvela](https://www.s-kaupat.fi/myymala/alepa-suvela/536738958) 9–22, [Alepa Tuomarila](https://www.s-kaupat.fi/myymala/alepa-tuomarila/725704256) 9–22, [Alepa Westend](https://www.s-kaupat.fi/myymala/alepa-westend/726350198) 9–22, [Alepa Ymmersta](https://www.s-kaupat.fi/myymala/alepa-ymmersta/725928078) 9–22, [S-market Niittykumpu](https://www.s-kaupat.fi/myymala/s-market-niittykumpu/725817297) 7–22, [S-market Tapiola](https://www.s-kaupat.fi/myymala/s-market-tapiola/726499904) 9–22
+- **Eura**: [S-market Eura](https://www.s-kaupat.fi/myymala/s-market-eura/542858873) 8–22, [Sale Kauttua](https://www.s-kaupat.fi/myymala/sale-kauttua/708281035) 9–23
+- **Eurajoki**: [S-market Eurajoki](https://www.s-kaupat.fi/myymala/s-market-eurajoki/726457682) 8–22
+- **Finström**: [S-market Godby](https://www.s-kaupat.fi/myymala/s-market-godby/708273529) 9–22
+- **Forssa**: [S-market Forssa](https://www.s-kaupat.fi/myymala/s-market-forssa/634976377) 9–21, [Sale Forssa](https://www.s-kaupat.fi/myymala/sale-forssa/697946697) 9–21
+- **Hamina**: [S-market Hamina](https://www.s-kaupat.fi/myymala/s-market-hamina/590773800) 9–21, [Sale Alakaupunki Hamina](https://www.s-kaupat.fi/myymala/sale-alakaupunki-hamina/502323140) 9–22, [Sale Husula](https://www.s-kaupat.fi/myymala/sale-husula/502323934) 9–22, [Sale Neuvoton](https://www.s-kaupat.fi/myymala/sale-neuvoton/502322688) 9–21, [Sale Poitsila](https://www.s-kaupat.fi/myymala/sale-poitsila/518545900) 9–22, [Sale Pyhältö](https://www.s-kaupat.fi/myymala/sale-pyhalto/502299175) 10–17
+- **Hanko**: [S-market Hanko](https://www.s-kaupat.fi/myymala/s-market-hanko/726522760) 9–23
+- **Hartola**: [S-market Hartola](https://www.s-kaupat.fi/myymala/s-market-hartola/501888333) 9–21
+- **Hattula**: [S-market Parola](https://www.s-kaupat.fi/myymala/s-market-parola/584197453) 9–21
+- **Hausjärvi**: [S-market Oitti](https://www.s-kaupat.fi/myymala/s-market-oitti/631673746) 10–21, [Sale Ryttylä](https://www.s-kaupat.fi/myymala/sale-ryttyla/603211228) 10–19
+- **Heinola**: [S-market Heinola](https://www.s-kaupat.fi/myymala/s-market-heinola/501890669) 9–18, [S-market Heinoska](https://www.s-kaupat.fi/myymala/s-market-heinoska/532519410) 9–21, [Sale Heinola KK](https://www.s-kaupat.fi/myymala/sale-heinola-kk/708275227) 9–21, [Sale Vierumäki](https://www.s-kaupat.fi/myymala/sale-vierumaki/542854799) 9–21
+- **Helsinki**: [Alepa Aurinkolahti](https://www.s-kaupat.fi/myymala/alepa-aurinkolahti/725698912) 9–23, [Alepa Caloniuksenkatu](https://www.s-kaupat.fi/myymala/alepa-caloniuksenkatu/663697878) 9–23, [Alepa Etelä-Haaga](https://www.s-kaupat.fi/myymala/alepa-etela-haaga/726171743) 9–23, [Alepa Helsinginkatu](https://www.s-kaupat.fi/myymala/alepa-helsinginkatu/512413709) 9–24, [Alepa Herttoniemi](https://www.s-kaupat.fi/myymala/alepa-herttoniemi/552106999) 10–23, [Alepa Hesperiankatu](https://www.s-kaupat.fi/myymala/alepa-hesperiankatu/519912901) 10–22, [Alepa Jollas](https://www.s-kaupat.fi/myymala/alepa-jollas/666494307) 9–22, [Alepa Kallio (Castréninkatu 9–11)](https://www.s-kaupat.fi/myymala/alepa-kallio/514030865) 9–23, [Alepa Kallio (Wallininkuja 7)](https://www.s-kaupat.fi/myymala/alepa-kallio/513929851) 9–22, [Alepa Kamppi](https://www.s-kaupat.fi/myymala/alepa-kamppi/552105918) 10–23, [Alepa Katajanokka](https://www.s-kaupat.fi/myymala/alepa-katajanokka/519971162) 9–22, [Alepa Kisahalli](https://www.s-kaupat.fi/myymala/alepa-kisahalli/639126028) 9–23, [Alepa Koskela](https://www.s-kaupat.fi/myymala/alepa-koskela/515454627) 9–23, [Alepa Kruununhaka](https://www.s-kaupat.fi/myymala/alepa-kruununhaka/515536274) 9–22, [Alepa Kruunuvuorenranta](https://www.s-kaupat.fi/myymala/alepa-kruunuvuorenranta/726030373) 9–22, [Alepa Kuusitie](https://www.s-kaupat.fi/myymala/alepa-kuusitie/500321112) 9–23, [Alepa Lehtisaari](https://www.s-kaupat.fi/myymala/alepa-lehtisaari/725801958) 10–22, [Alepa Malmin Nova](https://www.s-kaupat.fi/myymala/alepa-malmin-nova/726007267) 9–23, [Alepa Malminkartano](https://www.s-kaupat.fi/myymala/alepa-malminkartano/541224440) 9–23, [Alepa Maunula](https://www.s-kaupat.fi/myymala/alepa-maunula/613761972) 9–22, [Alepa Mellunmäki](https://www.s-kaupat.fi/myymala/alepa-mellunmaki/726030371) 9–23, [Alepa Munkkiniemen Puistotie](https://www.s-kaupat.fi/myymala/alepa-munkkiniemen-puistotie/518406624) 9–23, [Alepa Munkkiniemi](https://www.s-kaupat.fi/myymala/alepa-munkkiniemi/512132028) 10–22, [Alepa Pajamäki](https://www.s-kaupat.fi/myymala/alepa-pajamaki/500322359) 10–22, [Alepa Paloheinä](https://www.s-kaupat.fi/myymala/alepa-paloheina/517608774) 9–23, [Alepa Pietarinkatu](https://www.s-kaupat.fi/myymala/alepa-pietarinkatu/513931246) 9–23, [Alepa Pihlajisto](https://www.s-kaupat.fi/myymala/alepa-pihlajisto/546284563) 9–22, [Alepa Pohjolankatu](https://www.s-kaupat.fi/myymala/alepa-pohjolankatu/500323837) 9–22, [Alepa Puistola](https://www.s-kaupat.fi/myymala/alepa-puistola/660919390) 9–22, [Alepa Puotila](https://www.s-kaupat.fi/myymala/alepa-puotila/726544071) 9–23, [Alepa Ruoholahdenkatu](https://www.s-kaupat.fi/myymala/alepa-ruoholahdenkatu/708270699) 10–22, [Alepa Ruskeasuo](https://www.s-kaupat.fi/myymala/alepa-ruskeasuo/726171744) 9–22, [Alepa Siltamäki](https://www.s-kaupat.fi/myymala/alepa-siltamaki/725796790) 9–22, [Alepa Sturenkatu 40](https://www.s-kaupat.fi/myymala/alepa-sturenkatu-40/514030782) 9–23, [Alepa Teerisuontie](https://www.s-kaupat.fi/myymala/alepa-teerisuontie/726171802) 10–22, [Alepa Tuomarinkylä](https://www.s-kaupat.fi/myymala/alepa-tuomarinkyla/666609573) 9–22, [Alepa Töölöntori](https://www.s-kaupat.fi/myymala/alepa-toolontori/542858444) 9–23, [Alepa Ullanlinna](https://www.s-kaupat.fi/myymala/alepa-ullanlinna/519913800) 9–23, [Alepa Vallila](https://www.s-kaupat.fi/myymala/alepa-vallila/500323670) 9–23, [Alepa Verkkosaari](https://www.s-kaupat.fi/myymala/alepa-verkkosaari/726256636) 9–24, [Alepa Veräjämäki](https://www.s-kaupat.fi/myymala/alepa-verajamaki/726435586) 9–23, [Alepa Vihdintie](https://www.s-kaupat.fi/myymala/alepa-vihdintie/549358596) 9–23, [Alepa Viikinmäki](https://www.s-kaupat.fi/myymala/alepa-viikinmaki/726007218) 9–22, [Alepa Viikki](https://www.s-kaupat.fi/myymala/alepa-viikki/638123281) 9–22, [Alepa Viiskulma](https://www.s-kaupat.fi/myymala/alepa-viiskulma/552109589) 9–23, [Alepa Vuosaaren Satama](https://www.s-kaupat.fi/myymala/alepa-vuosaaren-satama/725854106) 9–22, [Alepa Vuosaari](https://www.s-kaupat.fi/myymala/alepa-vuosaari/552108268) 9–22, [S-market Suutarila](https://www.s-kaupat.fi/myymala/s-market-suutarila/726666563) 7–22, [S-market Tullinpuomi](https://www.s-kaupat.fi/myymala/s-market-tullinpuomi/725814660) 6.30–23
+- **Hirvensalmi**: [S-market Hirvensalmi](https://www.s-kaupat.fi/myymala/s-market-hirvensalmi/501861728) 10–18
+- **Hollola**: [Sale Hollola](https://www.s-kaupat.fi/myymala/sale-hollola/501276489) 10–18, [Sale Hämeenkoski](https://www.s-kaupat.fi/myymala/sale-hameenkoski/501285043) 9–20, [Sale Kukkila](https://www.s-kaupat.fi/myymala/sale-kukkila/629894882) 9–21
+- **Humppila**: [Sale Humppila](https://www.s-kaupat.fi/myymala/sale-humppila/603211145) 10–21
+- **Hyrynsalmi**: [S-market Hyrynsalmi](https://www.s-kaupat.fi/myymala/s-market-hyrynsalmi/626088553) 10–18
+- **Hyvinkää**: [Alepa Hyvinkää](https://www.s-kaupat.fi/myymala/alepa-hyvinkaa/552112617) 9–23
+- **Hämeenlinna**: [S-market Goodman Hämeenlinna](https://www.s-kaupat.fi/myymala/s-market-goodman-hameenlinna/708354790) 11–19, [S-market Harvialantie](https://www.s-kaupat.fi/myymala/s-market-harvialantie/708279724) 9–21, [S-market Hauho](https://www.s-kaupat.fi/myymala/s-market-hauho/634973192) 9–21, [S-market Idänpää Hämeenlinna](https://www.s-kaupat.fi/myymala/s-market-idanpaa-hameenlinna/590766861) 9–21, [S-market Iittala](https://www.s-kaupat.fi/myymala/s-market-iittala/501258420) 9–21, [S-market Jukola](https://www.s-kaupat.fi/myymala/s-market-jukola/726268437) 9–21, [S-market Lammi](https://www.s-kaupat.fi/myymala/s-market-lammi/501263826) 9–21, [S-market Tuulos](https://www.s-kaupat.fi/myymala/s-market-tuulos/603115502) 9–21, [Sale Käikälä](https://www.s-kaupat.fi/myymala/sale-kaikala/726015057) 9–21, [Sale Poltinaho](https://www.s-kaupat.fi/myymala/sale-poltinaho/697955177) 9–22, [Sale Renko](https://www.s-kaupat.fi/myymala/sale-renko/648553196) 9–21
+- **Iitti**: [S-market Kausala](https://www.s-kaupat.fi/myymala/s-market-kausala/726171826) 9–19
+- **Inari**: [Sale Inari](https://www.s-kaupat.fi/myymala/sale-inari/725917623) 9–21
+- **Inkoo**: [S-market Inkoo](https://www.s-kaupat.fi/myymala/s-market-inkoo/502536808) 10–21
+- **Janakkala**: [S-market Tervakoski](https://www.s-kaupat.fi/myymala/s-market-tervakoski/613764992) 9–21, [S-market Turenki](https://www.s-kaupat.fi/myymala/s-market-turenki/726425723) 9–21
+- **Jokioinen**: [S-market Jokioinen](https://www.s-kaupat.fi/myymala/s-market-jokioinen/726268436) 9–21
+- **Joroinen**: [S-market Joroinen](https://www.s-kaupat.fi/myymala/s-market-joroinen/501901888) 10–19
+- **Juupajoki**: [Sale Korkeakoski Juupajoki](https://www.s-kaupat.fi/myymala/sale-korkeakoski-juupajoki/501265797) 9–19
+- **Juva**: [S-market Juva](https://www.s-kaupat.fi/myymala/s-market-juva/501862619) 9–20
+- **Jämsä**: [Sale Länkipohja Jämsä](https://www.s-kaupat.fi/myymala/sale-lankipohja-jamsa/501271928) 9–18
+- **Järvenpää**: [Alepa Pellonkulma](https://www.s-kaupat.fi/myymala/alepa-pellonkulma/663516599) 9–23
+- **Kaarina**: [Prisma Piispanristi](https://www.s-kaupat.fi/myymala/prisma-piispanristi/518451844) 24 h
+- **Kajaani**: [Prisma Kajaani](https://www.s-kaupat.fi/myymala/prisma-kajaani/590772240) 10–21, [S-market Kajaani](https://www.s-kaupat.fi/myymala/s-market-kajaani/519685903) 10–22, [S-market Komiaho](https://www.s-kaupat.fi/myymala/s-market-komiaho/613758971) 10–21, [S-market Laajankangas](https://www.s-kaupat.fi/myymala/s-market-laajankangas/535583744) 10–21, [S-market Lehtikangas](https://www.s-kaupat.fi/myymala/s-market-lehtikangas/503135345) 10–21, [Sale Hetteenmäki](https://www.s-kaupat.fi/myymala/sale-hetteenmaki/708282512) 9–22, [Sale Vuolijoki](https://www.s-kaupat.fi/myymala/sale-vuolijoki/502097223) 10–18
+- **Kangasala**: [Prisma Kangasala](https://www.s-kaupat.fi/myymala/prisma-kangasala/542868245) 9–22, [Sale Nattari](https://www.s-kaupat.fi/myymala/sale-nattari/638130815) 8–22
+- **Kankaanpää**: [Sale Honkajoki](https://www.s-kaupat.fi/myymala/sale-honkajoki/725927362) 10–20, [Sale Opistonkatu](https://www.s-kaupat.fi/myymala/sale-opistonkatu/589691443) 9–21
+- **Karkkila**: [S-market Karkkila](https://www.s-kaupat.fi/myymala/s-market-karkkila/613764646) 9–22
+- **Karvia**: [Sale Karvia](https://www.s-kaupat.fi/myymala/sale-karvia/500941760) 8–21
+- **Kauniainen**: [Sale Grani](https://www.s-kaupat.fi/myymala/sale-grani/720577436) 9–21
+- **Kemiönsaari**: [S-market Kemiö](https://www.s-kaupat.fi/myymala/s-market-kemio/500988563) 9–22, [Sale Taalintehdas](https://www.s-kaupat.fi/myymala/sale-taalintehdas/542857479) 9–21
+- **Kempele**: [Prisma Zeppelin Kempele](https://www.s-kaupat.fi/myymala/prisma-zeppelin-kempele/638143040) 7–22
+- **Kerava**: [Alepa Ahjo](https://www.s-kaupat.fi/myymala/alepa-ahjo/726007219) 9–23, [Alepa Kaleva](https://www.s-kaupat.fi/myymala/alepa-kaleva/522856947) 9–22, [Alepa Kerava](https://www.s-kaupat.fi/myymala/alepa-kerava/726030372) 9–23, [Alepa Metsolantie](https://www.s-kaupat.fi/myymala/alepa-metsolantie/660918079) 9–22
+- **Kirkkonummi**: [Sale Kantvik](https://www.s-kaupat.fi/myymala/sale-kantvik/502515489) 9–21, [Sale Lindal](https://www.s-kaupat.fi/myymala/sale-lindal/515506798) 9–21
+- **Koski Tl**: [Sale Koski Tl](https://www.s-kaupat.fi/myymala/sale-koski-tl/500953773) 9–21
+- **Kotka**: [Prisma Kotka](https://www.s-kaupat.fi/myymala/prisma-kotka/515205409) 8–22, [S-market Karhula](https://www.s-kaupat.fi/myymala/s-market-karhula/613757277) 9–20, [S-market Karhuvuori](https://www.s-kaupat.fi/myymala/s-market-karhuvuori/519826747) 9–19, [S-market Pasaati Kotka](https://www.s-kaupat.fi/myymala/s-market-pasaati-kotka/649127164) 9–18, [Sale Hirssaari](https://www.s-kaupat.fi/myymala/sale-hirssaari/603210253) 9–22
+- **Kouvola**: [Prisma Kouvola](https://www.s-kaupat.fi/myymala/prisma-kouvola/515204949) 8–22, [S-market Elimäki](https://www.s-kaupat.fi/myymala/s-market-elimaki/502294614) 9–18, [S-market Eskolanmäki](https://www.s-kaupat.fi/myymala/s-market-eskolanmaki/725612617) 8–22, [S-market Inkeroinen](https://www.s-kaupat.fi/myymala/s-market-inkeroinen/511787046) 9–20, [S-market Jaala](https://www.s-kaupat.fi/myymala/s-market-jaala/502297047) 9–18, [S-market Jokela Valkeala](https://www.s-kaupat.fi/myymala/s-market-jokela-valkeala/645954785) 9–21, [S-market Koria](https://www.s-kaupat.fi/myymala/s-market-koria/502294960) 9–20, [S-market Kouvola](https://www.s-kaupat.fi/myymala/s-market-kouvola/590783361) 9–21, [S-market Kuusaankeskus](https://www.s-kaupat.fi/myymala/s-market-kuusaankeskus/677199291) 10–20, [S-market Kuusankoski](https://www.s-kaupat.fi/myymala/s-market-kuusankoski/518626155) 9–21, [S-market Lehtomäki](https://www.s-kaupat.fi/myymala/s-market-lehtomaki/726203039) 9–21, [S-market Myllykoski](https://www.s-kaupat.fi/myymala/s-market-myllykoski/503217374) 9–20, [S-market Tornionmäki](https://www.s-kaupat.fi/myymala/s-market-tornionmaki/700242456) 9–21, [S-market Valkeala](https://www.s-kaupat.fi/myymala/s-market-valkeala/502302813) 9–21, [Sale Anjala](https://www.s-kaupat.fi/myymala/sale-anjala/726471408) 9–22, [Sale Kaipiainen](https://www.s-kaupat.fi/myymala/sale-kaipiainen/502263148) 12–16, [Sale Kauppalankatu Kouvola](https://www.s-kaupat.fi/myymala/sale-kauppalankatu-kouvola/697945616) 9–23, [Sale Pilkanmaa](https://www.s-kaupat.fi/myymala/sale-pilkanmaa/509224796) 10–17, [Sale Sippola](https://www.s-kaupat.fi/myymala/sale-sippola/590772323) 12–16, [Sale Voikkaa](https://www.s-kaupat.fi/myymala/sale-voikkaa/613759646) 9–16
+- **Kuhmo**: [S-market Kuhmo](https://www.s-kaupat.fi/myymala/s-market-kuhmo/502096142) 10–21, [S-market Kuhmo Koulukatu](https://www.s-kaupat.fi/myymala/s-market-kuhmo-koulukatu/697945293) 10–18
+- **Kärkölä**: [S-market Järvelä](https://www.s-kaupat.fi/myymala/s-market-jarvela/634973432) 9–21
+- **Lahti**: [S-market Ahtiala](https://www.s-kaupat.fi/myymala/s-market-ahtiala/649122447) 9–22, [S-market Ankkuri](https://www.s-kaupat.fi/myymala/s-market-ankkuri/660869439) 9–22, [S-market Hennala](https://www.s-kaupat.fi/myymala/s-market-hennala/516081759) 9–22, [S-market Jalkaranta](https://www.s-kaupat.fi/myymala/s-market-jalkaranta/516923117) 9–22, [S-market Kiveriö](https://www.s-kaupat.fi/myymala/s-market-kiverio/542864418) 9–21, [S-market Mascot](https://www.s-kaupat.fi/myymala/s-market-mascot/519901540) 8–23, [S-market Mukkula](https://www.s-kaupat.fi/myymala/s-market-mukkula/550679518) 9–21, [S-market Nastola](https://www.s-kaupat.fi/myymala/s-market-nastola/542863444) 9–21, [S-market Sokos Lahti](https://www.s-kaupat.fi/myymala/s-market-sokos-lahti/590783601) 9–21, [S-market Tonttila](https://www.s-kaupat.fi/myymala/s-market-tonttila/685848772) 9–22, [S-market Villähde Nastola](https://www.s-kaupat.fi/myymala/s-market-villahde-nastola/708269410) 9–22, [Sale Ersta](https://www.s-kaupat.fi/myymala/sale-ersta/725903139) 9–21, [Sale Liipola](https://www.s-kaupat.fi/myymala/sale-liipola/590779765) 9–21, [Sale Metsäpelto](https://www.s-kaupat.fi/myymala/sale-metsapelto/685846750) 9–21, [Sale Nastola](https://www.s-kaupat.fi/myymala/sale-nastola/517602306) 9–21, [Sale Okeroinen](https://www.s-kaupat.fi/myymala/sale-okeroinen/697946770) 9–21
+- **Laitila**: [S-market Laitila](https://www.s-kaupat.fi/myymala/s-market-laitila/684473200) 8–22, [Sale Laitila](https://www.s-kaupat.fi/myymala/sale-laitila/500996319) 9–23
+- **Lapinjärvi**: [Sale Lapinjärvi](https://www.s-kaupat.fi/myymala/sale-lapinjarvi/590784849) 9–19
+- **Lappeenranta**: [Sale Ylämaa](https://www.s-kaupat.fi/myymala/sale-ylamaa/511787715) 11–18
+- **Lemi**: [Sale Kuukanniemi](https://www.s-kaupat.fi/myymala/sale-kuukanniemi/708269097) 11–18
+- **Lempäälä**: [Prisma Ideapark](https://www.s-kaupat.fi/myymala/prisma-ideapark/677095416) 10–19, [Sale Hakkari](https://www.s-kaupat.fi/myymala/sale-hakkari/685850356) 8–22
+- **Lohja**: [S-market Lohi Lohja](https://www.s-kaupat.fi/myymala/s-market-lohi-lohja/590772752) 9–22, [Sale Karjalohja](https://www.s-kaupat.fi/myymala/sale-karjalohja/500547617) 9–21, [Sale Perttilä](https://www.s-kaupat.fi/myymala/sale-perttila/628648859) 9–21, [Sale Sammatti](https://www.s-kaupat.fi/myymala/sale-sammatti/500553912) 9–21, [Sale Saukkola](https://www.s-kaupat.fi/myymala/sale-saukkola/726334890) 9–22
+- **Loppi**: [S-market Loppi](https://www.s-kaupat.fi/myymala/s-market-loppi/613765023) 9–21, [Sale Läyliäinen](https://www.s-kaupat.fi/myymala/sale-layliainen/685846917) 9–21
+- **Loviisa**: [S-market Loviisa](https://www.s-kaupat.fi/myymala/s-market-loviisa/649119302) 9–23, [Sale Liljendal](https://www.s-kaupat.fi/myymala/sale-liljendal/502664311) 10–15
+- **Luumäki**: [Sale Jurvala](https://www.s-kaupat.fi/myymala/sale-jurvala/502269699) 11–18
+- **Maarianhamina**: [S-market Jomala](https://www.s-kaupat.fi/myymala/s-market-jomala/697945376) 9–24, [Sale Varuboden City](https://www.s-kaupat.fi/myymala/sale-varuboden-city/725873038) 10–22
+- **Marttila**: [Sale Marttila](https://www.s-kaupat.fi/myymala/sale-marttila/613761899) 9–21
+- **Miehikkälä**: [Sale Miehikkälä](https://www.s-kaupat.fi/myymala/sale-miehikkala/511786824) 9–21
+- **Mikkeli**: [S-market Haukivuori](https://www.s-kaupat.fi/myymala/s-market-haukivuori/501889497) 10–18, [S-market Mikkeli](https://www.s-kaupat.fi/myymala/s-market-mikkeli/613757863) 10–18, [S-market Peitsari](https://www.s-kaupat.fi/myymala/s-market-peitsari/527256119) 9–22, [S-market Rantakylä](https://www.s-kaupat.fi/myymala/s-market-rantakyla/517596078) 9–21, [S-market Ristiina](https://www.s-kaupat.fi/myymala/s-market-ristiina/519894075) 9–20, [Sale Anttola](https://www.s-kaupat.fi/myymala/sale-anttola/501859904) 9–18, [Sale Laajalampi Mikkeli](https://www.s-kaupat.fi/myymala/sale-laajalampi-mikkeli/552160699) 9–18, [Sale Mikkeli](https://www.s-kaupat.fi/myymala/sale-mikkeli/685843229) 9–22, [Sale Nuijamies](https://www.s-kaupat.fi/myymala/sale-nuijamies/726274303) 9–22, [Sale Otava](https://www.s-kaupat.fi/myymala/sale-otava/503053670) 9–21, [Sale Savisilta](https://www.s-kaupat.fi/myymala/sale-savisilta/725865147) 9–21, [Sale Suomenniemi](https://www.s-kaupat.fi/myymala/sale-suomenniemi/502313778) 11–18, [Sale Tusku](https://www.s-kaupat.fi/myymala/sale-tusku/708273446) 9–22
+- **Myrskylä**: [Sale Myrskylä](https://www.s-kaupat.fi/myymala/sale-myrskyla/500555453) 9–21
+- **Mäntyharju**: [S-market Mäntyharju](https://www.s-kaupat.fi/myymala/s-market-mantyharju/542861232) 9–21, [Sale Pertunmaa](https://www.s-kaupat.fi/myymala/sale-pertunmaa/501865471) 10–18
+- **Nokia**: [Prisma Nokia](https://www.s-kaupat.fi/myymala/prisma-nokia/708269337) 9–22, [Sale Sorva](https://www.s-kaupat.fi/myymala/sale-sorva/708355177) 8–22
+- **Orimattila**: [Prisma Orimattila](https://www.s-kaupat.fi/myymala/prisma-orimattila/726544075) 8–22, [Sale Artjärvi](https://www.s-kaupat.fi/myymala/sale-artjarvi/666706346) 11–18
+- **Orivesi**: [Sale Eräjärvi Orivesi](https://www.s-kaupat.fi/myymala/sale-erajarvi-orivesi/501273031) 9–18
+- **Padasjoki**: [S-market Padasjoki](https://www.s-kaupat.fi/myymala/s-market-padasjoki/613764216) 9–21
+- **Paltamo**: [S-market Paltamo](https://www.s-kaupat.fi/myymala/s-market-paltamo/502097462) 10–21
+- **Parikkala**: [ABC Särkisalmi Parikkala](https://www.s-kaupat.fi/myymala/abc-sarkisalmi-parikkala/666714522) 8–21, [Sale Saari](https://www.s-kaupat.fi/myymala/sale-saari/502254907) 11–18
+- **Pieksämäki**: [Sale Jäppilä](https://www.s-kaupat.fi/myymala/sale-jappila/630129021) 12–18, [Sale Kontiopuisto](https://www.s-kaupat.fi/myymala/sale-kontiopuisto/507998722) 8–23, [Sale Naarajärvi](https://www.s-kaupat.fi/myymala/sale-naarajarvi/634972038) 9–21, [Sale Virtasalmi](https://www.s-kaupat.fi/myymala/sale-virtasalmi/501926604) 12–18
+- **Pirkkala**: [Sale Soukko](https://www.s-kaupat.fi/myymala/sale-soukko/726807260) 8–23, [Sale Suuppa](https://www.s-kaupat.fi/myymala/sale-suuppa/519729974) 8–23
+- **Pomarkku**: [Sale Pomarkku](https://www.s-kaupat.fi/myymala/sale-pomarkku/500930722) 9–21
+- **Pori**: [Sale Lavia](https://www.s-kaupat.fi/myymala/sale-lavia/632065876) 9–21, [Sale Paratiisinmäki](https://www.s-kaupat.fi/myymala/sale-paratiisinmaki/649123338) 9–22, [Sale Tori](https://www.s-kaupat.fi/myymala/sale-tori/726188680) 10–21, [Sale Vapaudenkatu](https://www.s-kaupat.fi/myymala/sale-vapaudenkatu/552113425) 9–23
+- **Pornainen**: [Sale Pornainen](https://www.s-kaupat.fi/myymala/sale-pornainen/660921370) 9–22
+- **Porvoo**: [S-market Kevätkumpu](https://www.s-kaupat.fi/myymala/s-market-kevatkumpu/518798186) 9–21, [S-market Näsi Porvoo](https://www.s-kaupat.fi/myymala/s-market-nasi-porvoo/613756626) 8–24, [Sale Gammelbacka](https://www.s-kaupat.fi/myymala/sale-gammelbacka/726179715) 10–22, [Sale Huhtinen](https://www.s-kaupat.fi/myymala/sale-huhtinen/725634856) 10–21, [Sale Lundi](https://www.s-kaupat.fi/myymala/sale-lundi/590782983) 10–18
+- **Pukkila**: [Sale Pukkila](https://www.s-kaupat.fi/myymala/sale-pukkila/519901706) 10–21
+- **Puumala**: [Sale Hurissalo](https://www.s-kaupat.fi/myymala/sale-hurissalo/501863930) 12–18, [Sale Puumala](https://www.s-kaupat.fi/myymala/sale-puumala/501858773) 10–18
+- **Pyhtää**: [Sale Pyhtää](https://www.s-kaupat.fi/myymala/sale-pyhtaa/725905047) 10–22
+- **Pyhäranta**: [Sale Pyhäranta](https://www.s-kaupat.fi/myymala/sale-pyharanta/500921572) 10–20
+- **Raasepori**: [S-market Karjaa](https://www.s-kaupat.fi/myymala/s-market-karjaa/649121837) 9–23, [S-market Pohja](https://www.s-kaupat.fi/myymala/s-market-pohja/500607940) 10–18, [S-market Tammisaari](https://www.s-kaupat.fi/myymala/s-market-tammisaari/552109746) 9–23, [Sale Tenhola](https://www.s-kaupat.fi/myymala/sale-tenhola/500611702) 10–18
+- **Rantasalmi**: [S-market Rantasalmi](https://www.s-kaupat.fi/myymala/s-market-rantasalmi/501787576) 9–22
+- **Rauma**: [Prisma Rauma](https://www.s-kaupat.fi/myymala/prisma-rauma/603211814) 9–23, [S-market Kehätie](https://www.s-kaupat.fi/myymala/s-market-kehatie/685845190) 8–22, [S-market Äyhö](https://www.s-kaupat.fi/myymala/s-market-ayho/603211301) 8–22, [Sale Kalliokatu](https://www.s-kaupat.fi/myymala/sale-kalliokatu/698479029) 9–22, [Sale Lahdenkatu](https://www.s-kaupat.fi/myymala/sale-lahdenkatu/502719131) 9–22, [Sale Lappi](https://www.s-kaupat.fi/myymala/sale-lappi/500924675) 9–22, [Sale Monnankatu](https://www.s-kaupat.fi/myymala/sale-monnankatu/515885283) 8–22, [Sale Syväraumankatu](https://www.s-kaupat.fi/myymala/sale-syvaraumankatu/603211947) 9–22
+- **Riihimäki**: [S-market Hirsimäki](https://www.s-kaupat.fi/myymala/s-market-hirsimaki/539680660) 9–22, [Sale Karavaani](https://www.s-kaupat.fi/myymala/sale-karavaani/502834740) 9–22, [Sale Riihimäki Keskusta](https://www.s-kaupat.fi/myymala/sale-riihimaki-keskusta/708275300) 10–22
+- **Ristijärvi**: [S-market Ristijärvi](https://www.s-kaupat.fi/myymala/s-market-ristijarvi/502096738) 10–18
+- **Rovaniemi**: [Sale Korkalovaara](https://www.s-kaupat.fi/myymala/sale-korkalovaara/625921564) 9–22
+- **Salo**: [Prisma Salo Halikko](https://www.s-kaupat.fi/myymala/prisma-salo-halikko/613764729) 24 h, [S-market Perniö](https://www.s-kaupat.fi/myymala/s-market-pernio/542862040) 9–21, [S-market Salo Plaza](https://www.s-kaupat.fi/myymala/s-market-salo-plaza/552105678) 10–20, [S-market Tupuri](https://www.s-kaupat.fi/myymala/s-market-tupuri/603213190) 9–22, [Sale Hermanni](https://www.s-kaupat.fi/myymala/sale-hermanni/517139523) 9–22, [Sale Kuusjoki](https://www.s-kaupat.fi/myymala/sale-kuusjoki/500980073) 9–21, [Sale Paukkula](https://www.s-kaupat.fi/myymala/sale-paukkula/500979224) 9–21
+- **Sastamala**: [Prisma Sastamala](https://www.s-kaupat.fi/myymala/prisma-sastamala/726278877) 9–22, [Sale Kiikka](https://www.s-kaupat.fi/myymala/sale-kiikka/590775508) 10–21
+- **Savonlinna**: [S-market Kerimäki](https://www.s-kaupat.fi/myymala/s-market-kerimaki/512023755) 9–21, [S-market Laitaatsilta](https://www.s-kaupat.fi/myymala/s-market-laitaatsilta/726414253) 9–22, [S-market Mertala](https://www.s-kaupat.fi/myymala/s-market-mertala/697944643) 9–21, [S-market Savonlinna](https://www.s-kaupat.fi/myymala/s-market-savonlinna/613757947) 7–21, [Sale Savonranta](https://www.s-kaupat.fi/myymala/sale-savonranta/509563730) 12–18
+- **Sipoo**: [S-market Nikkilä](https://www.s-kaupat.fi/myymala/s-market-nikkila/590782207) 9–23, [S-market Söderkulla](https://www.s-kaupat.fi/myymala/s-market-soderkulla/653462903) 9–23
+- **Siuntio**: [S-market Siuntio](https://www.s-kaupat.fi/myymala/s-market-siuntio/500608328) 9–21
+- **Somero**: [S-market Somero](https://www.s-kaupat.fi/myymala/s-market-somero/502853294) 9–21
+- **Sotkamo**: [S-market Sotkamo](https://www.s-kaupat.fi/myymala/s-market-sotkamo/502095417) 10–21, [S-market Vuokatti](https://www.s-kaupat.fi/myymala/s-market-vuokatti/603116740) 10–22
+- **Sulkava**: [S-market Sulkava](https://www.s-kaupat.fi/myymala/s-market-sulkava/511781007) 9–18
+- **Suomussalmi**: [S-market Suomussalmi](https://www.s-kaupat.fi/myymala/s-market-suomussalmi/502098510) 10–21
+- **Sysmä**: [S-market Sysmä](https://www.s-kaupat.fi/myymala/s-market-sysma/511781270) 9–21
+- **Säkylä**: [S-market Säkylä](https://www.s-kaupat.fi/myymala/s-market-sakyla/708281381) 8–22, [Sale Köyliö](https://www.s-kaupat.fi/myymala/sale-koylio/518625025) 10–20
+- **Tammela**: [S-market Tammela](https://www.s-kaupat.fi/myymala/s-market-tammela/613760495) 9–21
+- **Tampere**: [Prisma Hämeenkatu Tampere](https://www.s-kaupat.fi/myymala/prisma-hameenkatu-tampere/726413330) 9–24, [Prisma Kaleva](https://www.s-kaupat.fi/myymala/prisma-kaleva/517609418) 24 h, [Prisma Koivistonkylä](https://www.s-kaupat.fi/myymala/prisma-koivistonkyla/516079340) 9–22, [Prisma Lielahti](https://www.s-kaupat.fi/myymala/prisma-lielahti/697940575) 24 h, [Prisma Linnainmaa](https://www.s-kaupat.fi/myymala/prisma-linnainmaa/613756972) 24 h, [Sale Amuri](https://www.s-kaupat.fi/myymala/sale-amuri/684154107) 7–23, [Sale Annala](https://www.s-kaupat.fi/myymala/sale-annala/603210170) 7–22, [Sale Hallila](https://www.s-kaupat.fi/myymala/sale-hallila/590783445) 9–22, [Sale Hatanpää](https://www.s-kaupat.fi/myymala/sale-hatanpaa/725884548) 8–23, [Sale Hervantajärvi](https://www.s-kaupat.fi/myymala/sale-hervantajarvi/726396281) 8–23, [Sale Hippos](https://www.s-kaupat.fi/myymala/sale-hippos/726644918) 8–23, [Sale Härmälänranta](https://www.s-kaupat.fi/myymala/sale-harmalanranta/725903009) 8–23, [Sale Janka](https://www.s-kaupat.fi/myymala/sale-janka/725979920) 8–23, [Sale Järvensivu](https://www.s-kaupat.fi/myymala/sale-jarvensivu/666707070) 9–23, [Sale Kämmenniemi Tampere](https://www.s-kaupat.fi/myymala/sale-kammenniemi-tampere/725881454) 8–21, [Sale Osmonmäki](https://www.s-kaupat.fi/myymala/sale-osmonmaki/514575182) 7–23, [Sale Pispala](https://www.s-kaupat.fi/myymala/sale-pispala/666710454) 9–23, [Sale Tampella](https://www.s-kaupat.fi/myymala/sale-tampella/725782447) 9–23, [Sale Terälahti Tampere](https://www.s-kaupat.fi/myymala/sale-teralahti-tampere/501175889) 8–21, [Sale Vuores](https://www.s-kaupat.fi/myymala/sale-vuores/697954360) 7–22
+- **Turku**: [Prisma Tampereentie](https://www.s-kaupat.fi/myymala/prisma-tampereentie/512905688) 24 h
+- **Tuusula**: [Alepa Lahela](https://www.s-kaupat.fi/myymala/alepa-lahela/726256639) 9–22
+- **Ulvila**: [Sale Vanha-Ulvila](https://www.s-kaupat.fi/myymala/sale-vanha-ulvila/519929046) 9–23
+- **Valkeakoski**: [Prisma Valkeakoski](https://www.s-kaupat.fi/myymala/prisma-valkeakoski/411300380) 9–22, [Sale Valkeakoski](https://www.s-kaupat.fi/myymala/sale-valkeakoski/501238398) 9–21
+- **Vantaa**: [Alepa Havukoski](https://www.s-kaupat.fi/myymala/alepa-havukoski/725856933) 9–23, [Alepa Hiekkaharju](https://www.s-kaupat.fi/myymala/alepa-hiekkaharju/542796669) 9–23, [Alepa Ilola](https://www.s-kaupat.fi/myymala/alepa-ilola/720567478) 9–23, [Alepa Kartanonkoski](https://www.s-kaupat.fi/myymala/alepa-kartanonkoski/708270509) 9–22, [Alepa Kivistö](https://www.s-kaupat.fi/myymala/alepa-kivisto/725856934) 9–23, [Alepa Länsimäki](https://www.s-kaupat.fi/myymala/alepa-lansimaki/550097497) 9–22, [Alepa Mikkola](https://www.s-kaupat.fi/myymala/alepa-mikkola/512413626) 9–22, [Alepa Nissas](https://www.s-kaupat.fi/myymala/alepa-nissas/660917931) 9–23, [Alepa Päiväkumpu](https://www.s-kaupat.fi/myymala/alepa-paivakumpu/500289202) 9–22, [Alepa Viertola](https://www.s-kaupat.fi/myymala/alepa-viertola/725871160) 9–22
+- **Vesilahti**: [Sale Vesilahti](https://www.s-kaupat.fi/myymala/sale-vesilahti/638118281) 8–22
+- **Vihti**: [S-market Otalampi](https://www.s-kaupat.fi/myymala/s-market-otalampi/500543954) 9–22
+- **Virolahti**: [S-market Virojoki](https://www.s-kaupat.fi/myymala/s-market-virojoki/502316011) 9–18, [Sale Klamila](https://www.s-kaupat.fi/myymala/sale-klamila/502343841) 10–18
+- **Ylöjärvi**: [Prisma Ylöjärvi](https://www.s-kaupat.fi/myymala/prisma-ylojarvi/726308750) 9–22, [Sale Asemantie](https://www.s-kaupat.fi/myymala/sale-asemantie/506837053) 8–22, [Sale Kaurasmäki](https://www.s-kaupat.fi/myymala/sale-kaurasmaki/506264340) 8–22, [Sale Kuru](https://www.s-kaupat.fi/myymala/sale-kuru/501271175) 8–22, [Sale Metsäkylä](https://www.s-kaupat.fi/myymala/sale-metsakyla/685835555) 8–22
+- **Ypäjä**: [Sale Ypäjä](https://www.s-kaupat.fi/myymala/sale-ypaja/649122363) 9–21
 
 ## Joukkoliikenne jouluna 2026 kaupungeittain
 

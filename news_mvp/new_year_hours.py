@@ -49,7 +49,7 @@ def answer(eve_over):
 
 def description():
     return (f'Kauppojen aukioloajat uudenvuodenaattona 31.12.2026 ja uudenvuodenpäivänä 1.1.2027: {len(data()["shops"])} ruokakauppaa '
-            f'{len(shop_towns())} paikkakunnalla, kauppakeskukset ja Alko. Lisäksi välipäivien ja loppiaisen 6.1. päivät.')
+            f'{len(shop_towns())} paikkakunnalla, kauppakeskukset ja Alko. Lisäksi ilotulitusten kellonajat ja loppiaisen 6.1. tapahtumat.')
 
 
 def _link(url, name):

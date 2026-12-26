@@ -2,7 +2,7 @@
 from datetime import datetime
 import re
 import unittest
-from news_mvp import christmas_english, new_year_hours as hours, services, utility_guides
+from news_mvp import christmas_english, joulukuusi, new_year, new_year_hours as hours, services, utility_guides
 
 
 class NewYearHours(unittest.TestCase):
@@ -33,7 +33,11 @@ class NewYearHours(unittest.TestCase):
         self.assertLess(before.index(f'id="{hours.ANCHOR}"'), before.index('id="aukioloajat"'))
         self.assertIn(utility_guides.STORE_HOURS_TITLE, before)
         self.assertNotIn(utility_guides.STORE_HOURS_TITLE, after)
-        self.assertEqual(self.guide('2026-12-27T00:30:00+02:00')['sections'][0][0], hours.TITLE)
+        # The short answers of the week stand before the long tables; the first link leads to the shops.
+        self.assertEqual([t for t, _ in self.guide('2026-12-27T00:30:00+02:00')['sections']][:4],
+                         [new_year.TIMETABLE, joulukuusi.SECTION, christmas_english.TITLE, hours.TITLE])
+        self.assertNotIn('href="#tapaninpaiva"', after.split('<nav')[0])  # over: no longer among the first links
+        self.assertLess(after.index('href="#aukioloajat"'), after.index(f'href="#{new_year.TIMETABLE_ANCHOR}"'))
         for page in (before, after):
             ids = re.findall(r' id="([^"]+)"', page)
             self.assertEqual(len(set(ids)), len(ids))
@@ -41,6 +45,35 @@ class NewYearHours(unittest.TestCase):
                 self.assertIn(target, ids)
         self.assertEqual(after.count('<section id="rovaniemi">'), 1)
         self.assertIn('>Prisma Rovaniemi</a></th><td>8–21</td><td>10–21</td>', after)
+
+    def test_tree_collection_stands_near_the_top_until_february(self):
+        titles = lambda value: [t for t, _ in self.guide(value)['sections']]
+        self.assertNotIn(joulukuusi.SECTION, titles('2026-12-26T12:00:00+02:00'))
+        self.assertEqual(titles('2026-12-27T00:30:00+02:00')[1], joulukuusi.SECTION)
+        self.assertEqual(titles('2027-01-08T09:00:00+02:00')[0], joulukuusi.SECTION)
+        self.assertNotIn(joulukuusi.SECTION, titles('2027-02-01T09:00:00+02:00'))
+        page = self.rendered('2026-12-27T00:30:00+02:00')
+        self.assertIn(f'<section id="{joulukuusi.SECTION_ANCHOR}">', page)
+        self.assertIn('Tampere</a></th><td>Haetaan jäteastian viereltä tammikuussa</td><td>7,10 €</td>', page)
+        full = joulukuusi.guide('/x/', 'https://example.org')['sections'][1][1]
+        for anchor in re.findall(r'/oppaat/joulukuusen-kerays-2027/#([^"]+)', page):
+            self.assertIn(f'id="{anchor}"', full)
+
+    def test_fireworks_times_are_those_of_the_new_year_guide_until_the_night_is_over(self):
+        titles = lambda value: [t for t, _ in self.guide(value)['sections']]
+        self.assertNotIn(new_year.TIMETABLE, titles('2026-12-26T22:00:00+02:00'))
+        self.assertNotIn(new_year.TIMETABLE, titles('2027-01-01T02:05:00+02:00'))
+        value = '2026-12-31T21:00:00+02:00'
+        now = datetime.fromisoformat(value)
+        source = next(g for g in utility_guides.guides(now) if g['path'] == utility_guides.GUIDE_PATHS[31])
+        section = dict(self.guide(value)['sections'])[new_year.TIMETABLE]
+        self.assertIn('Tampere</a></th><td role="cell">Klo 22 ilotulitus</td><td role="cell">Ratinan suvanto</td>', section)
+        shown = [event for event in source['events'] if event['status'] not in ('no-fireworks', 'fireworks-unannounced', 'cancelled')]
+        self.assertEqual(section.count('scope="row"'), len(shown))
+        self.assertNotIn('Tapiolan', section)
+        full = utility_guides.render_guide(source, lambda _t, body, *_a, **_k: body, False)
+        for anchor in re.findall(r'/oppaat/uudenvuoden-ilotulitukset-2026/#([^"]+)', section):
+            self.assertIn(f'id="{anchor}"', full)
 
     def test_guide_and_its_entrances_speak_of_new_year_from_27_to_1(self):
         entry = lambda value: services.catalogue(datetime.fromisoformat(value), [self.guide(value)], {})['/oppaat/joulu-2026/']

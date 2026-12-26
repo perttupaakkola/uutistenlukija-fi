@@ -14,7 +14,7 @@ class EnglishHours(unittest.TestCase):
         titles = lambda value: [title for title, _ in self.guide(value)['sections']]
         self.assertNotIn(english.TITLE, titles('2026-12-24T23:59:00+02:00'))
         self.assertEqual(titles('2026-12-25T01:00:00+02:00').index(english.TITLE), 1)
-        self.assertEqual(titles('2026-12-31T12:00:00+02:00').index(english.TITLE), 1)
+        self.assertEqual(titles('2026-12-31T12:00:00+02:00').index(english.TITLE), 2)
         self.assertNotIn(english.TITLE, titles('2027-01-02T00:00:00+02:00'))
         rendered = utility_guides.render_guide(self.guide('2026-12-25T09:00:00+02:00'), lambda _t, body, *_a, **_k: body, False)
         self.assertEqual(rendered.count(f'<section id="{english.ANCHOR}" lang="en">'), 1)

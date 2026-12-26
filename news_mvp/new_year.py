@@ -241,6 +241,33 @@ def _region_section(events):
     return ''.join(parts)
 
 
+# The same times inside the Christmas guide. Google has never opened the New Year list (or any address of ours
+# from after 20 Oct 2026), but it re-reads the Christmas guide every few days (26 Dec 2026).
+TIMETABLE = 'Uudenvuoden ilotulitukset 31.12.2026: kellonajat ja paikat kunnittain'
+TIMETABLE_ANCHOR = 'ilotulitukset'
+TIMETABLE_FROM = '2026-12-26T23:00:00+02:00'
+TIMETABLE_UNTIL = '2027-01-01T02:00:00+02:00'
+
+
+def timetable(guide):
+    """Every announced display, from the approved rows of the New Year guide: a corrected time changes both pages."""
+    shown = [event for event in guide['events'] if event['status'] in ('announced', 'decision', 'permit', 'programme-pending')]
+    rows = ''.join(
+        f'<tr role="row"><th scope="row" role="rowheader"><a href="{guide["path"]}#{html.escape(event["anchor"])}">'
+        f'{html.escape(event["town"])}</a></th><td role="cell">{html.escape(event["programme"])}</td>'
+        f'<td role="cell">{html.escape(event["place"])}</td></tr>'
+        for event in sorted(shown, key=lambda event: event['town']))
+    head = ''.join(f'<th scope="col" role="columnheader">{name}</th>' for name in ('Kunta', 'Aika ja ohjelma', 'Paikka'))
+    towns = len({event['town'] for event in shown})
+    return (f'<p>Ilotulitus tai pyroshow on ilmoitettu {towns} kunnassa. Lahden, Jyväskylän ja Joensuun kaupungit eivät järjestä omaa '
+            'ilotulitusta, ja Vaasassa nähdään valoesityksiä. Kova tuuli voi siirtää tai perua ilotulituksen, joten tarkista '
+            'tilanne järjestäjän sivulta. Kunnan nimestä pääset lähteeseen ja tarkempiin tietoihin.</p>'
+            f'<p><a href="{guide["path"]}">Kaikki uudenvuoden ilotulitukset, tanssit ja lasten juhlat sekä kieltoalueet</a></p>'
+            '<div class="guide-summary-table guide-lookup programme-table" tabindex="0" role="region" '
+            'aria-label="Uudenvuoden ilotulitukset kunnittain"><table role="table"><thead role="rowgroup">'
+            f'<tr role="row">{head}</tr></thead><tbody role="rowgroup">{rows}</tbody></table></div>')
+
+
 def _copy_at(released, revisions, now):
     """The text live at `now`. Add a revision to the list, never replace an older one: a
     render for the time in between would fall back to copy citing superseded rows."""

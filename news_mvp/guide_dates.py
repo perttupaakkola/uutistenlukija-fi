@@ -177,7 +177,8 @@ FACTS = {
               'lauantaihin: jouluaatto oli torstaina 24.12.'),
         until('Välipäivät ovat ma 28.–to 31.12., uudenvuodenpäivä on perjantaina', '2027-01-07T00:00',
               'Välipäivät olivat ma 28.–to 31.12., uudenvuodenpäivä oli perjantaina'),
-        until(' Jos työskentelet maanantaista perjantaihin ja jouluaatto sekä pyhät ovat vapaita, neljä vapaata välipäivää riittää yhtenäiseen lomaan jouluaatosta sunnuntaihin 3.1.2027.', '2027-01-04T00:00',
+        until(' Jos työskentelet maanantaista perjantaihin ja jouluaatto sekä pyhät ovat vapaita, neljä vapaata välipäivää riittää yhtenäiseen lomaan jouluaatosta sunnuntaihin 3.1.2027.', '2027-01-06T23:01',  # the usual opening returns after Epiphany
+             
               ''),
     ),
     'verokortti-2027': (
