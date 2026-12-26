@@ -1,7 +1,7 @@
 # Uudenvuoden ilotulitukset 2026 kaupungeittain: ajat ja paikat to 31.12.
 
 - Kanoninen sivu: https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/
-- Päivitetty: 2026-12-26
+- Päivitetty: 2026-12-27
 - Ensisijainen lähde: [Kaupunkien ja järjestäjien ilmoitukset; lähde jokaisen kohdan lopussa](https://tapahtumat.hel.fi/fi/tapahtumat/helsinki:agqnqjjfku)
 
 Tampereen ilotulitus on Ratinan suvannossa klo 22 ja Turun kaupungin ilotulitus Samppalinnanmäellä keskiyöllä. Helsingin Kansalaistorilla nähdään pyro- ja lasershow keskiyöllä. Lahden ja Jyväskylän kaupungit eivät järjestä ilotulitusta. Omia ilotulitteita saa ampua klo 18–02, mutta monen kaupungin keskusta on kieltoaluetta. Taulukossa ovat muiden paikkakuntien ajat ja paikat. Tarkista mahdolliset muutokset järjestäjän sivulta.
@@ -601,6 +601,33 @@ Taulukossa ovat kieltoalueet, jotka löytyivät pelastuslaitosten, hyvinvointial
 
 Espoon kaupunginhallitus päätti 21.12.2026 valmistella aloitteen, jossa pelastusviranomaista pyydetään määrittämään kieltoalueet ensisijaisesti kaupunkikeskuksiin ([Espoon kaupunginhallitus 21.12.2026](https://espoo.oncloudos.com/cgi/DREQUEST.PHP?id=20261775-19&page=meetingitem)). Länsi-Uudenmaan pelastuslaitoksen ohjeessa ei ollut kieltoalueita 24.12.2026.
 
+## Yöliikenne uudenvuodenaattona 2026: metro, junat, ratikat ja bussit kaupungeittain
+
+Vuodenvaihteen jälkeen kotiin pääsee joukkoliikenteellä ainakin Helsingin seudulla, Tampereella, Turussa ja Kotkassa, joissa ajetaan yövuoroja torstain 31.12.2026 ja perjantain 1.1.2027 välisenä yönä. Kaupungeissa, joissa ajetaan tavalliset arkivuorot, viimeinen bussi voi lähteä jo ennen puoltayötä. Tarkista oman pysäkkisi lähtö reittioppaasta.
+
+**Joukkoliikenne uudenvuodenyönä 31.12.2026–1.1.2027**
+
+| Missä | Mitä ajetaan 31.12. illalla ja yöllä |
+| --- | --- |
+| Helsingin seutu: metro | Kulkee noin kaksi tuntia tavallista pidempään. Viimeiset lähdöt Rautatientorilta: Kivenlahteen klo 1.36, Mellunmäkeen klo 1.38 ja Vuosaareen klo 1.46. ([HSL 30.11.2026](https://www.hsl.fi/hsl/uutiset/liikennetiedote/2026/11/joulun-ajan-ja-vuodenvaihteen-joukkoliikenne-2026)) |
+| Helsingin seutu: junat | Lisäjunat Helsingistä yöllä: I-juna klo 0.36, 1.06, 1.36 ja 2.06, P-juna klo 2.18, 2.48, 3.18 ja 3.48. A-juna Leppävaaraan klo 0.23, 0.43, 0.53 ja 1.23. Muuten perjantain aikataulut. ([HSL 30.11.2026](https://www.hsl.fi/hsl/uutiset/liikennetiedote/2026/11/joulun-ajan-ja-vuodenvaihteen-joukkoliikenne-2026)) |
+| Helsinki, Kansalaistori | Klo 21.45–02 Elielinaukion bussit ajavat Kamppiin ja ratikat 1T, 2, 4 ja 10 poikkeusreittiä. Metrolla juhlaan pääsee järjestäjän mukaan kätevimmin Kampin asemalta. ([Helsingin uusivuosi 14.12.2026](https://helsinginuusivuosi.fi/2026/12/14/uudenvuodenaattona-poikkeusjarjestelyja-keskustan-liikenteessa/)) |
+| Joensuu | Tavalliset torstain vuorot. ([JOJO](https://jojo.joensuu.fi/aikataulut-ja-reitit/poikkeuksia-ajopaivissa)) |
+| Jyväskylä | Tavalliset arkivuorot. ([Linkki 17.12.2026](https://linkki.jyvaskyla.fi/uutiset/2026-12-17_vuodenvaihteen-pyhapaivien-linkki-palvelut)) |
+| Kotka ja Hamina | Torstain vuorot, lisäksi linjojen 1 ja 13 viikonlopun yövuorot. ([Jonne ja Minne](https://jonnejaminne.fi/aikataulut-ja-reitit/juhlapyhat-ja-loma-ajat)) |
+| Kouvola | Tavalliset arkivuorot. ([Kouvolan kaupunki](https://kouvola.fi/ajankohtaiset/kouvolan-joukkoliikenne-joulun-pyhina-2026)) |
+| Kuopio | Linjat 4–35 perjantain aikatauluilla, muut torstain vuoroilla. ([Vilkku](https://vilkku.kuopio.fi/ajankohtaista/2026/joulun-ja-vuodenvaihteen-2026-2027-poikkeukset-joukkoliikenteessa)) |
+| Lahti | Perjantain aikataulut. ([Lahden seudun liikenne](https://www.lsl.fi/ajankohtaista/joulun-ja-vuodenvaihteen-liikennointi-2026-2027/)) |
+| Mikkeli | Tavalliset torstain vuorot. ([Mikkelin kaupunki](https://mikkeli.fi/wp-content/uploads/2026/09/Mikkelin_joulu_vuodenvaihde2026.pdf)) |
+| Oulu | Perjantain aikataulut. ([Oulun seudun liikenne](https://osl.fi/poikkeustiedotteet)) |
+| Pori | Tavalliset arkivuorot. ([Porin joukkoliikenne](https://pjl.pori.fi/poikkeukset-liikenteessa-2)) |
+| Seinäjoki | Uudenvuodenaatto ei ole ajoton päivä, mutta yövuoroista ei ole ilmoitettu. Uudenvuodenpäivänä busseja ei ajeta. ([Härmän Liikenne](https://harmanliikenne.fi/seinajoen-kaupunkiliikenne/info/poikkeuspaivat/)) |
+| Tampere | Loma-ajan arkivuorot ja lisäksi yövuorot linjoilla 2–10, 20, 30, 40, 50, 60, 70 ja 80Y. ([Nysse](https://www.nysse.fi/ajankohtaista/liikennekalenteri.html)) |
+| Turku | Arkivuorot ja lisäksi yöliikenne sekä seutulinjojen myöhäiset lähdöt. ([Föli](https://www.foli.fi/fi/aikataulut-ja-reitit/juhlapyh%C3%A4t-ja-lomap%C3%A4iv%C3%A4t)) |
+| Kaukojunat | Pääosin perjantain aikataulut. Osa vuoroista on peruttu ja joitakin on lisätty. ([VR 23.11.2026](https://www.vr.fi/ajankohtaista/2026/11/23/junaliikenteen-poikkeukset-joulun-ja-uudenvuoden-aikana)) |
+
+Tiedot on luettu liikennöitsijöiden ja kaupunkien sivuilta 27.12.2026. Uudenvuodenpäivänä 1.1.2027 useimmissa kaupungeissa ajetaan sunnuntain vuorot.
+
 ## Uudenvuoden tanssit, konsertit ja lasten juhlat paikkakunnittain 2026–2027
 
 Tähän on koottu 147 yleisölle avointa uudenvuoden tapahtumaa 81 paikkakunnalta: lasten juhlia, tansseja, konsertteja ja hartauksia. Tapahtumat ovat torstaina 31.12.2026, ellei kohdassa ole muuta päivää. Tiedot on tarkistettu järjestäjien, kuntien, tapahtumapaikkojen ja esiintyjien sivuilta 23.–24.12.2026. Lista ei ole täydellinen, ja liput voivat loppua, joten tarkista tilanne järjestäjältä ennen lähtöä. Ilotulitusten ajat ovat yllä olevassa taulukossa.
@@ -872,6 +899,10 @@ Thursday 31 December 2026. All times are Finnish time (UTC+2) and come from the 
 
 Yes, from 18:00 on 31 December to 02:00 on 1 January, if you are at least 18 years old. Many city centres and ski resorts ban private fireworks, among them the centres of Helsinki, Tampere and Turku, Levi’s Front Slopes and Ruka village: list of banned areas (in Finnish).
 
+### Getting home after midnight
+
+In the Helsinki region the last metro trains leave the Central Railway Station at 1:36 (Kivenlahti), 1:38 (Mellunmäki) and 1:46 (Vuosaari). Extra trains to the airport leave Helsinki at 0:36, 1:06, 1:36 and 2:06 (I) and at 2:18, 2:48, 3:18 and 3:48 (P). Tampere and Turku also run night services. On New Year’s Day most cities run a Sunday timetable. ([HSL](https://hsl.fi/en/hsl/news/service-updates/2026/11/public-transport-over-christmas-and-new-year-2026))
+
 ## Nyårsfyrverkerier i Finland 2026: tider och platser ort för ort
 
 Torsdagen den 31 december 2026. Alla tider är finsk tid och kommer från städerna och arrangörerna. Länkarna leder till uppgifter på finska och till arrangörens egen sida. Städerna Lahtis och Jyväskylä ordnar inget fyrverkeri i år. Hård vind kan flytta eller stoppa ett fyrverkeri, så kontrollera arrangörens sida samma dag.
@@ -979,6 +1010,10 @@ Torsdagen den 31 december 2026. Alla tider är finsk tid och kommer från städe
 ### Får man skjuta egna raketer?
 
 Ja, från kl. 18 på nyårsafton till kl. 02 på nyårsdagen, om man har fyllt 18 år. I många stadskärnor och på skidorter är det förbjudet, bland annat i centrum av Helsingfors, Tammerfors och Åbo samt i delar av Vasa: lista över förbudsområden (på finska).
+
+### Hem efter midnatt
+
+I Helsingforsregionen går de sista metrotågen från Järnvägstorget kl. 1.36 (Stensvik), 1.38 (Mellungsbacka) och 1.46 (Nordsjö). Extra tåg till flygplatsen går från Helsingfors kl. 0.36, 1.06, 1.36 och 2.06 (I) samt kl. 2.18, 2.48, 3.18 och 3.48 (P). Också Tammerfors och Åbo har nattrafik. På nyårsdagen kör de flesta städer enligt söndagstidtabell. ([HRT](https://hsl.fi/sv/hrt/nyheter/liikennetiedotteet/2026/11/kollektivtrafiken-under-julhelgen-och-nyar-2026))
 
 ## Uudenvuoden ilotulitukset maakunnittain 31.12.2026
 

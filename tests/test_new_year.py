@@ -438,6 +438,33 @@ class EarlyDisplays(unittest.TestCase):
         self.assertEqual(rendered.count(f'id="{firework_bans.ANCHOR}"'), 1)
         self.assertLess(rendered.index(f'id="{firework_bans.ANCHOR}"'), rendered.index(f'id="{new_year_events.ANCHOR}"'))
 
+    def test_night_transport_stands_above_the_town_details_with_the_operator_behind_each_row(self):
+        from datetime import datetime
+        from news_mvp import firework_bans, new_year, new_year_events, new_year_transport as rides, utility_guides
+        path = '/oppaat/uudenvuoden-ilotulitukset-2026/'
+        def built(value):
+            return next(g for g in utility_guides.guides(datetime.fromisoformat(value)) if g['path'] == path)
+        self.assertNotIn(rides.TITLE, dict(built('2026-12-27T00:59:00+02:00')['sections']))
+        guide = built('2026-12-27T09:00:00+02:00')
+        places = [row[0] for row in rides.ROWS]
+        self.assertEqual(len(set(places)), len(places))
+        self.assertEqual(rides.section().count('<tr>'), len(places) + 1)
+        rendered = utility_guides.render_guide(guide, lambda _title, body, *_args, **_kw: body, False)
+        self.assertEqual(rendered.count(f'id="{rides.ANCHOR}"'), 1)
+        order = [rendered.index(f'id="{anchor}"') for anchor in (firework_bans.ANCHOR, rides.ANCHOR, new_year_events.ANCHOR, 'in-english')]
+        self.assertEqual(order, sorted(order))
+        self.assertLess(order[-1], rendered.index('<section id="helsinki">'))
+        # The English and Swedish copies give the same last metro and extra trains as the Finnish table.
+        times = ('36', '38', '46')
+        for language, mark in (('en', ':'), ('sv', '.')):
+            body = rides.abroad(language)
+            self.assertEqual(rendered.count(html.escape(rides.ABROAD[language][0])), 1)
+            for minute in times:
+                self.assertIn(f'1{mark}{minute}', body)
+            for clock in ('0.36', '1.06', '2.06', '2.18', '2.48', '3.18', '3.48'):
+                self.assertIn(clock.replace('.', mark), body)
+                self.assertIn(clock, rides.section())
+
     def test_english_and_swedish_lists_hold_every_display_and_follow_the_approved_clocks(self):
         import copy
         from datetime import datetime
