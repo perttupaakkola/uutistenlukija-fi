@@ -4,25 +4,338 @@
   "origin": "https://uutistenlukija.fi",
   "ga4_id": "G-35XERS8V6J",
   "source_commit": "cf85f676ab0a36c6401ed0ac79cf1a8010f8680a",
-  "job_id": "78cb6939b316a72a134ec0aca1029ee8a1221869338d43094dfa3cd3026cdb65",
-  "packet_sha256": "cbebb6f81ee982468fea2ba4ea211ea3debe45c31fb87399203520f7b780e08e",
-  "draft_sha256": "c00ef33158bfae76c5a831655f4a3249b75af1f31c0255d6f77a6e93e293b494",
-  "image_sha256": "b7749c94b2273d410c8b476f7fafb95ed9c68ad87a8a1aeccb06f0b11d0b3e28",
+  "job_id": "1fdf64717548941aacd3060a9fa248b61a901f2c0a684cb6616c2e43779ed01b",
+  "packet_sha256": "016c025c3066e35e729c4ae6d6a1cf92c8643c210dc564f3f66d110c59d57d78",
+  "draft_sha256": "70f00539ec9512b7de7d72df3414b89234c1448bc5e47691dc3a085432906d59",
+  "image_sha256": null,
   "text_only": {
     "policy": "official-text-v1",
-    "policy_sha256": "0766c65b26576c3ca796497681dbb6bffded998ff86f6d593d2d372bdddd67d2",
-    "provenance_sha256": "700d32dcadea2ed3b740fa5ded87dbdc44a20546a4e3f419cbb03dad203bd795"
+    "policy_sha256": "e6e187c894b26bbafe14e2ba7f64b4f68d69be7673a929c4121d9b8e39e6e838",
+    "provenance_sha256": "b426d37e626a769ba84a554c649d692ddff60719e6569d9a6786427c533a1cca"
   },
-  "new_article_files": [],
+  "stock_image": {
+    "alt": "Kuvituskuva: Sininen hälytysvalo loistaa auton katolla ja heijastuu kattopintaan taustan valojen näkyessä epätarkkoina.",
+    "caption": "Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.",
+    "classifier_output": {
+      "category": "Kotimaa",
+      "concepts": [
+        {
+          "depictable_scene": "Kouvolan oikeustalon julkisivu ja sisäänkäynti kadulta päivänvalossa kuvattuna.",
+          "must_avoid": [
+            "identifiable suspects or victims",
+            "violence or weapons",
+            "courthouse in another city"
+          ],
+          "must_show": [
+            "courthouse building exterior"
+          ],
+          "rank": 1,
+          "safe_to_generate": false,
+          "search_queries": [
+            "Kouvola oikeustalo",
+            "Kouvola käräjäoikeus",
+            "Kouvola courthouse building",
+            "courthouse exterior Finland"
+          ],
+          "subject": "Käräjäoikeus Kouvolassa"
+        },
+        {
+          "depictable_scene": "Lähikuva pysäköidyn auton katolla olevasta sinisestä hälytysvalosta talvisena iltana. Valo heijastuu auton kattopintaan, ja taustalla näkyy epätarkkana luminen katu ja katuvaloja.",
+          "must_avoid": [
+            "people, faces, hands or other body parts",
+            "weapons, blood, bullet holes or shell casings",
+            "readable text, logos or police insignia",
+            "recognizable real street or building",
+            "charts, graphs, bars and curves"
+          ],
+          "must_show": [
+            "blue emergency light on car roof"
+          ],
+          "rank": 2,
+          "safe_to_generate": true,
+          "search_queries": [
+            "poliisi sininen hälytysvalo",
+            "police car blue light",
+            "blue emergency light closeup",
+            "poliisiauto hälytysvalo talvi"
+          ],
+          "subject": "Poliisi ja sininen hälytysvalo"
+        },
+        {
+          "depictable_scene": "Pelkistetty istuntosali, jossa on pitkä puinen tuomarinpöytä, sen takana korkeaselkäisiä tuoleja ja edessä vaaleat puupöydät. Pehmeä päivänvalo tulee sivuikkunasta.",
+          "must_avoid": [
+            "people, faces, hands or other body parts",
+            "readable text, logos or coats of arms",
+            "weapons or handcuffs",
+            "American-style courtroom with flags",
+            "charts, graphs, bars and curves"
+          ],
+          "must_show": [
+            "long wooden judge's bench",
+            "row of vacant chairs"
+          ],
+          "rank": 3,
+          "safe_to_generate": true,
+          "search_queries": [
+            "käräjäoikeus istuntosali",
+            "empty courtroom interior",
+            "wooden judge's bench",
+            "oikeussali tuomarinpöytä"
+          ],
+          "subject": "Oikeus ja istuntosali"
+        }
+      ],
+      "version": "article-first-v1"
+    },
+    "credit": "Photo by (Augustin-Foto) Jonas Augustin on Unsplash",
+    "depicted": null,
+    "generated": false,
+    "hotlink": true,
+    "license": "Unsplash License",
+    "license_url": "https://unsplash.com/license",
+    "pixel_review": {
+      "alt_fi": "Sininen hälytysvalo loistaa auton katolla ja heijastuu kattopintaan taustan valojen näkyessä epätarkkoina.",
+      "approved": true,
+      "article_text_sha256": "d4a58020d898903e67188ed2cc2e0e85b35b1071f3cfb66f328e6701e8c37971",
+      "concept_sha256": "e53bf2b89ead3f9b8c7969aaabcdc0e90f80953d61dc5effdaa75658df893036",
+      "description": "A bright blue emergency beacon sits on a car roof, with blue light reflected on the roof and blurred warm lights in the background. No people are visible.",
+      "fit_score": 8,
+      "image_sha256": "bcdbf3f4554c326290a34635bfe27fceadb9ce92bc15400344ee912ffcf753df",
+      "model": "codex-oauth:gpt-6.1-sol",
+      "must_show_visible": [
+        true
+      ],
+      "no_people": true,
+      "reason": "The visible blue emergency light on a car roof matches the required concept and provides a concrete policing-related illustration for the ongoing shooting investigation. It does not document the specific incident or detention. Snow and a winter street are not visible.",
+      "reviewed_at": "2026-12-26T18:09:58.897397+00:00",
+      "text_audit": {
+        "examples": [],
+        "readable_text_present": false
+      }
+    },
+    "pixels": {
+      "height": 865,
+      "mode": "RGB",
+      "variance": 5726.3,
+      "width": 1536
+    },
+    "relevance_check": {
+      "accepted": true,
+      "evidence": "A bright blue emergency beacon sits on a car roof, with blue light reflected on the roof and blurred warm lights in the background. No people are visible.",
+      "matched": [
+        "blue",
+        "car",
+        "emergency",
+        "light",
+        "roof"
+      ],
+      "method": "vision",
+      "reason": "Exact-pixel full-article score meets the 8/10 threshold"
+    },
+    "selection_evidence": {
+      "article_text_sha256": "d4a58020d898903e67188ed2cc2e0e85b35b1071f3cfb66f328e6701e8c37971",
+      "decision_sha256": "a88fbef951efdecba69801edad596b2fb59592bf9fa7766913018dc78889763d",
+      "minimum_real_fit": 8,
+      "searches": [
+        {
+          "candidates": [],
+          "concept_rank": 1,
+          "outcome": "no_qualifying_candidate",
+          "provider": "pexels",
+          "queries": [
+            "Kouvola oikeustalo",
+            "Kouvola käräjäoikeus",
+            "Kouvola courthouse building"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 1,
+          "outcome": "no_qualifying_candidate",
+          "provider": "unsplash",
+          "queries": [
+            "Kouvola oikeustalo",
+            "Kouvola käräjäoikeus",
+            "Kouvola courthouse building"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 1,
+          "outcome": "no_qualifying_candidate",
+          "provider": "wikimedia",
+          "queries": [
+            "Kouvola oikeustalo",
+            "Kouvola käräjäoikeus",
+            "Kouvola courthouse building"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 1,
+          "outcome": "no_qualifying_candidate",
+          "provider": "google",
+          "queries": [
+            "Kouvola oikeustalo",
+            "Kouvola käräjäoikeus",
+            "Kouvola courthouse building"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 2,
+          "outcome": "no_qualifying_candidate",
+          "provider": "pexels",
+          "queries": [
+            "poliisi sininen hälytysvalo",
+            "police car blue light",
+            "blue emergency light closeup"
+          ]
+        },
+        {
+          "candidates": [
+            {
+              "approved": false,
+              "fit_score": 1,
+              "image_sha256": "7755bee99924df8593f7ef937deb665f5ecb53a2a20bf749dc1ef7dc1d4f1cef",
+              "license": "Unsplash License",
+              "reason": "The image shows a generic winter landscape with no visible connection to the shooting investigation or detention. No car or blue emergency light is visible, so the selected concept is absent. One or more required concept elements are not visible.",
+              "source_url": "https://unsplash.com/photos/snowy-path-through-a-dark-blue-landscape-IDazBOjjmpE?utm_source=uutistenlukija&utm_medium=referral"
+            },
+            {
+              "approved": true,
+              "fit_score": 8,
+              "image_sha256": "bcdbf3f4554c326290a34635bfe27fceadb9ce92bc15400344ee912ffcf753df",
+              "license": "Unsplash License",
+              "reason": "The visible blue emergency light on a car roof matches the required concept and provides a concrete policing-related illustration for the ongoing shooting investigation. It does not document the specific incident or detention. Snow and a winter street are not visible.",
+              "source_url": "https://unsplash.com/photos/a-blue-light-sitting-on-top-of-a-car-zF0JToEfmTQ?utm_source=uutistenlukija&utm_medium=referral"
+            }
+          ],
+          "concept_rank": 2,
+          "outcome": "accepted",
+          "provider": "unsplash",
+          "queries": [
+            "poliisi sininen hälytysvalo",
+            "police car blue light",
+            "blue emergency light closeup"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 3,
+          "outcome": "no_qualifying_candidate",
+          "provider": "pexels",
+          "queries": [
+            "käräjäoikeus istuntosali",
+            "empty courtroom interior",
+            "wooden judge's bench"
+          ]
+        },
+        {
+          "candidates": [
+            {
+              "approved": false,
+              "fit_score": 7,
+              "image_sha256": "1cabdd990d3cf78ccb452040199f3ffde5c7c0c9cc17e3ead8b209b41354d00c",
+              "license": "Unsplash License",
+              "reason": "The courtroom relates concretely to the article's detention decision and shows both required elements. However, the prominent emblem conflicts with the concept's prohibition on logos or coats of arms, and the ornate courtroom does not closely match the intended simple setting. Nothing visible establishes a connection to the court handling this case",
+              "source_url": "https://unsplash.com/photos/architectural-photography-of-trial-court-interior-view-HpmDAS1Dozs?utm_source=uutistenlukija&utm_medium=referral"
+            },
+            {
+              "approved": false,
+              "fit_score": 7,
+              "image_sha256": "6cb82d1c1725363be10e239d0590832971086979876dfc616b4ae750d12e13a5",
+              "license": "Unsplash License",
+              "reason": "The courtroom illustrates the judicial setting of the detention decision and shows both required elements, but the prominent coat of arms violates the concept's explicit exclusion. The pixels do not establish any connection to the court handling the Kouvola case.",
+              "source_url": "https://unsplash.com/photos/a-room-filled-with-wooden-desks-and-chairs-k0Z9WDQTBEc?utm_source=uutistenlukija&utm_medium=referral"
+            },
+            {
+              "approved": false,
+              "fit_score": 6,
+              "image_sha256": "dee3f42caa4ab108ca4384ea4bf1c13452c3686c297ac6331080aeca3244374b",
+              "license": "Unsplash License",
+              "reason": "The empty room provides general context for the court decision, but its identity as a courtroom is unclear. The foreground desk does not clearly show the required long judge's bench, and no visible evidence connects this room to the case. One or more required concept elements are not visible.",
+              "source_url": "https://unsplash.com/photos/an-empty-room-with-chairs-and-a-projector-screen-MJ6ZvtOr3ds?utm_source=uutistenlukija&utm_medium=referral"
+            },
+            {
+              "approved": false,
+              "fit_score": 5,
+              "image_sha256": "c887db47da014d8a90cc981f1da8f7c0a175a5d536621500d6f8b4c33e0c4ce4",
+              "license": "Unsplash License",
+              "reason": "The chamber provides only a broad institutional connection to the court decision. Its visible features do not establish a courtroom or a judge's bench, and nothing connects it to the court handling the Kouvola case. The mural also contains human figures, contrary to the selected concept's exclusions. One or more required concept elements are not vi",
+              "source_url": "https://unsplash.com/photos/brown-wooden-chairs-inside-building-m_-8_AhhJjE?utm_source=uutistenlukija&utm_medium=referral"
+            }
+          ],
+          "concept_rank": 3,
+          "outcome": "no_qualifying_candidate",
+          "provider": "unsplash",
+          "queries": [
+            "käräjäoikeus istuntosali",
+            "empty courtroom interior",
+            "wooden judge's bench"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 3,
+          "outcome": "no_qualifying_candidate",
+          "provider": "wikimedia",
+          "queries": [
+            "käräjäoikeus istuntosali",
+            "empty courtroom interior",
+            "wooden judge's bench"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 3,
+          "outcome": "no_qualifying_candidate",
+          "provider": "google",
+          "queries": [
+            "käräjäoikeus istuntosali",
+            "empty courtroom interior",
+            "wooden judge's bench"
+          ]
+        }
+      ],
+      "selected": {
+        "concept_rank": 2,
+        "fit_score": 8,
+        "image_sha256": "bcdbf3f4554c326290a34635bfe27fceadb9ce92bc15400344ee912ffcf753df",
+        "kind": "real"
+      },
+      "version": "article-first-v1"
+    },
+    "source_url": "https://unsplash.com/photos/a-blue-light-sitting-on-top-of-a-car-zF0JToEfmTQ?utm_source=uutistenlukija&utm_medium=referral",
+    "stock_provenance": {
+      "download_tracking": {
+        "successful": true,
+        "url": "https://api.unsplash.com/photos/zF0JToEfmTQ/download?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw5fHxwb2xpY2UlMjBjYXIlMjBibHVlJTIwbGlnaHR8ZW58MHwwfHx8MTc5ODMwODU4NHww"
+      },
+      "image_url": "https://images.unsplash.com/photo-1639865796267-b61a25aecc79?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw5fHxwb2xpY2UlMjBjYXIlMjBibHVlJTIwbGlnaHR8ZW58MHwwfHx8MTc5ODMwODU4NHww&w=1536&q=80&fm=jpg&fit=crop",
+      "photo_id": "zF0JToEfmTQ",
+      "photo_url": "https://unsplash.com/photos/a-blue-light-sitting-on-top-of-a-car-zF0JToEfmTQ?utm_source=uutistenlukija&utm_medium=referral",
+      "photographer": "(Augustin-Foto) Jonas Augustin",
+      "photographer_url": "https://unsplash.com/@augustinfoto?utm_source=uutistenlukija&utm_medium=referral",
+      "provider": "unsplash",
+      "query": "police car blue light",
+      "retrieved_at": "2026-12-26T18:09:46Z"
+    },
+    "stock_provenance_sha256": "1485b34a8040ca501178507b31c9155ed3b0489857a55759c4c37a9694e61c2e",
+    "url": "https://images.unsplash.com/photo-1639865796267-b61a25aecc79?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw5fHxwb2xpY2UlMjBjYXIlMjBibHVlJTIwbGlnaHR8ZW58MHwwfHx8MTc5ODMwODU4NHww&w=1536&q=80&fm=jpg&fit=crop"
+  },
+  "new_article_files": [
+    "uutiset/kouvolan-ampumisesta-epailty-vangittiin-joulupaivana-1fdf64717548/index.html"
+  ],
   "files": {
     "0bce47347326f83e8507a46c6b0c3bdb.txt": "f1a2b584ad8690f8447736e1c18c93360e63182fd2e6fe49ec7359a97c9b40c5",
     "404.html": "ebf619cb11834c2a1fe465980f5428befb3b5a7cf11e7370584f3f79794f30be",
     "_headers": "c65e248aebffe3b1e6da7873e604839612b4722ba24ba95c90bba8efeeadde90",
     "_redirects": "397d0ee9b2ad10f240cc61ea359c7b0b199e7c3a8aacb6a676f6b9648772be7a",
     "ai-kuvat/index.html": "f799677708be81bf3c1276688907ea9c1eaea6a26403e97d4e83d01bcb246274",
-    "assets/search-index.json": "eec3ead801a8f1f51b6fc4eca26125144575dd2d263969b4d4b294d9c4cd1193",
-    "categories/kotimaa/index.html": "ae2b192b10e5483f5a8337c40ead534007be10cded185731b95374713dd86ffe",
-    "categories/kotimaa/rss.xml": "006638af71ba28ff5603de4399cf166ed85dcb6e54903b35acfbb3a0a9ee8a33",
+    "assets/search-index.json": "d5179e0c6be49c660afc74aaa9e5d920d9139c896d9f2716f027a93fc5fd92b8",
+    "categories/kotimaa/index.html": "c3c71678a4bb913196a57a72a9c08b37fe0d2b903815f6f3d159eceadcd5bd43",
+    "categories/kotimaa/rss.xml": "ad597f127373ca705128141df9ce97ab70dbcb3926d73cafaa1fa906e0a27637",
     "categories/kotimaa/sivu/10/index.html": "6cbe83beef0670d091741dc1d1697bfaca7838d67bb13a78329c088ec6f77f68",
     "categories/kotimaa/sivu/11/index.html": "edff96e1089aa0abc1ee244e11f699c13761fd1c1ca415f08a5ad302597b29ed",
     "categories/kotimaa/sivu/12/index.html": "92a47487e5fa48c62de61afd0546def1e9bf9991e2ee65556b0abcde7b39a021",
@@ -77,11 +390,11 @@
     "categories/ulkomaat/sivu/4/index.html": "fb1d965f0f50672ba51cedfc6b39c6bded61c45dfec24df5d6c8b093b7950428",
     "categories/urheilu/index.html": "8f2382a9067b2c034b692bd1d99abe0b1d5a52826d436d107116ac5a87cb1978",
     "categories/urheilu/rss.xml": "0197d355e01b8d5f310a20daa6aebcfc9e05be67706457b7a6521004be5fc87f",
-    "data/current-facts.json": "ab60942149c18fd12ae2b7949b196b0ddd210e552d5ca1e3ae861e7d56336a6e",
+    "data/current-facts.json": "f6e4c650917a6e8ac10b9924f96a4a21c2591d3168b55224113b0c38ad2fe344",
     "data/junavahti-history.json": "ac519af603a60a55cf6efc05382bb573b34ff1347ab480b34c69f0a3c42b866b",
     "favicon.ico": "a3e9191f39ad1a254e6e26137eb27fc6d897c45aab4d70c57aa3bfd30848be9f",
     "haku/index.html": "1dee80083847a8e8f5b3ef32ec27ab4da335a9332f6c2027b9829caf5efe3ff0",
-    "index.html": "ea82bc03333820589f9912e7f0f3120cd8294808af2c1402ea07abe98422bdd0",
+    "index.html": "71a9a75c7cf723814f88993f8bb8823f25490949dd00f03bcdabad60c93a89e4",
     "junavahti/index.html": "ecc1cfde1d641ebe64e287457534ff63261be390258f84a63c62553a7945ed17",
     "junavahti/junavahti.csv": "f41190be366642e870fc70b2461b7cc67c4a906c04d17f084ae481b4600bd39a",
     "kalenteri/kelan-maksupaivat-2027.ics": "66c2f2e2f03625455ec140b8392675ed6ccd4884ee98ab7c9747d18f92050a11",
@@ -1672,7 +1985,7 @@
     "mvp-assets/ffe1ad8b8cdf278f466f2f1d643cd6aea5028a774b62856acac2220d502d66da.jpg": "ffe1ad8b8cdf278f466f2f1d643cd6aea5028a774b62856acac2220d502d66da",
     "mvp-assets/fff5bba226ac75008c92d270c58cb9a1aa786cb9706b34fcea217b81add872c3.jpg": "fff5bba226ac75008c92d270c58cb9a1aa786cb9706b34fcea217b81add872c3",
     "mvp-assets/frontpage.js": "89ba3b8e4e0802afd4ef49ae2e7df4c461f7941279e2cb09a593d04bd165909e",
-    "mvp-assets/header-data.json": "4ce3c5cec578c79c0e64ddc34f3d95b4dfaa216ea4d260b33c7d1bbcfed98384",
+    "mvp-assets/header-data.json": "a29950463b376aa171f33971bc238f79fd223412ac6f35687551f385faed61ca",
     "mvp-assets/header.js": "fb06cc544a2ea64604fb921366cd4282ae9790ceccf61d3ddb61d4e31fa5981a",
     "mvp-assets/images/apple-touch-icon.png": "5fadb5f25ffc7825df52d47d65a79cba7e0d04f057a29c7e4d03262900aac2f7",
     "mvp-assets/images/categories/kotimaa.jpg": "b6c59392b7191645fe4686781c8ba119a308afba16fbae0980d9c49e5d02c623",
@@ -1697,9 +2010,9 @@
     "mvp-assets/images/og-ulkomaat.svg": "cf240120af161c2d7361c0fb6f2d8f6aaea6d59310965f345413d6a25f1f80cb",
     "mvp-assets/images/og-urheilu.svg": "797bb8b906724b791e08a0439c2cb6279a7689c69587ed249f87d5e6e9dfdb6f",
     "mvp-assets/images/publisher-logo.png": "d36ad588267df4482c916c646ea1ece5d2e29af5617660e246994dc0bdc46993",
-    "mvp-assets/latest-stories.json": "7a95a131d747aa3db057d7cf3cb02b1b799e8949df039cff174dfe495547edfb",
+    "mvp-assets/latest-stories.json": "f87fdec3b0e7198b19a458c8d87753a01b5a5497245a39345c258eb9b5d9f82d",
     "mvp-assets/oma-kunta.js": "2cce2e85747f77f6988c15601464fe2a7767c9acb36af5ed198c2842ef8c6115",
-    "mvp-assets/oma-kunta.json": "19b89c0bce793cbf60acd6e083783a34b305b041f73db43eeb86e0d26c04d4fa",
+    "mvp-assets/oma-kunta.json": "8b430691ce7ff9f5b050f689334e891a03936e1b031c966faaaf1b2beb7c7b28",
     "mvp-assets/portal.js": "87410e5bdcbcfdb8197168966f30dece5b24ec0dd6d4c39a267160b0e97235cc",
     "mvp-assets/responsive/0056f6edce98b04ee98f3ea449a874d0604c847ecf782d63d2bbdcbc5711bedd-160-d980025da4b565ce57586706852916e4d19b40a625caf63fb391d2389dc73559.jpg": "d980025da4b565ce57586706852916e4d19b40a625caf63fb391d2389dc73559",
     "mvp-assets/responsive/0056f6edce98b04ee98f3ea449a874d0604c847ecf782d63d2bbdcbc5711bedd-320-df20b806d6b76327b448dd40d1a7cdfbcbc4a32ddc5c18205942ffec07643ec8.jpg": "df20b806d6b76327b448dd40d1a7cdfbcbc4a32ddc5c18205942ffec07643ec8",
@@ -4517,7 +4830,7 @@
     "mvp-assets/versioned/bc05853eb599/css/category-hero.css": "bc05853eb599b7a3c3ea750467bc1f7ffe45865f4d329c93b61fc0d6ccf202a0",
     "mvp-assets/versioned/c9c2ed02b6b3/style-readability.css": "c9c2ed02b6b3c4594549af2e7937a4611e3987c5293f75233a4ef02bac881ada",
     "mvp-assets/versioned/fb06cc544a2e/header.js": "fb06cc544a2ea64604fb921366cd4282ae9790ceccf61d3ddb61d4e31fa5981a",
-    "oma-kunta/index.html": "09c794ef9a025d01cbaed8fe2950dc0cd538521e74abf126fbe712d5af2f2485",
+    "oma-kunta/index.html": "40cdb91104fdf89e0e1d58502a28d71451eced02145ee7157415dbb67bb2103f",
     "oppaat/adventti-2026/index.html": "5f0c040cadf7e24c155f7eeb71a8aa578bd3d76cedd95231421b42b2ba12fe44",
     "oppaat/adventti-2026/index.md": "3967fef58a8052d640fcb5f00fbbe0f434c7ab00e3b96a899fedebc8f99134c9",
     "oppaat/black-friday-2026/index.html": "1bc3be9d039ba6d1c9db8f9bca9ecc6da165b81513e2b091ea026b0acdf842dd",
@@ -4596,16 +4909,16 @@
     "oppaat/veronpalautus-2026/index.html": "a5183c0ca91a47e0ce890d92a2293f932bf6864db9abc7d532e030f71d1349ee",
     "oppaat/veronpalautus-2026/index.md": "aa91cc3824c6a1effc6bbf48577852ecfe6353967d8ff545206a0d333ab6817f",
     "robots.txt": "6dc23d5568c5bc8604aa1f40cc531e4ba269d6434cad28e660c4d327f2527a13",
-    "rss.xml": "4b679f3e3af859d9b904cf32464b59852b1a475e2ee868b8b2d8f5e4f5f6e585",
+    "rss.xml": "ef64af2e7b036592c962c3024106b2334a072d6556fb911426a9f68520e8c091",
     "seuraa/index.html": "adcae6602d5cc6acc89fad961760ed95718cc279e234b9c7052b786a1a8041fb",
     "sitemap-poistuvat.xml": "c1ba197b6d1a14df969ea73ad255bb40080c9fa122bb9afbda3ba0b6e081b121",
-    "sitemap.xml": "3f9e3630260b8778fd54b2cba5f475da80b4d01f3de1ed9bcd6c07555e9c87a6",
+    "sitemap.xml": "9419c053f048cf694b270cfb84d0f8048f1a2331d564f6e2439ca1f9f398ea2f",
     "syysloma-2026/index.html": "9fa27135fa97df24cc2931e2b57c6a88f1e5680a70920dfa056c2abb9826f8ad",
     "talous/menetelma/index.html": "2cbef6aa2bc2079c73e5bd8914c537a2654ebdfd74f06aae00017667c22b2f5a",
-    "tanaan/index.html": "b4708267ffc8b43fc46a13cd36a1cee047ddc901d2c29cc8fb29fdc861d4f222",
+    "tanaan/index.html": "e6d23151ecd0f34be773b918b7b76574e40d539a74303346ddee889d7a3725f7",
     "tietoja/index.html": "8c539bd43311b93e0ab5c0f1576630d9241a6ae40d2959ae9ae1806e8d98e965",
     "tietosuoja/index.html": "9fea4405c907bdb10c5e151809e38184b1909dcbaca3f10710afcf8b3a37be3c",
-    "tuoreimmat/index.html": "87e5090d482a487e35e25284a416b795aaf1a69c8232ed6b4ced96fece822a0d",
+    "tuoreimmat/index.html": "0fbcef54058e11f70f7c354f8c98b4f1bd4f437ddc67249093f62132d28aafc0",
     "tuoreimmat/sivu/10/index.html": "1d5b1aa0f60f7e70d9c7e465813bf072f32cffb5e9b4f7fba57bb00ba1942249",
     "tuoreimmat/sivu/11/index.html": "c27920d6e1e1b3e94b9994136e62755210a55ac85d88369e98ebf82912d0e71f",
     "tuoreimmat/sivu/12/index.html": "d239e1023ee19b35c8e88b8060e2dd4b7823d9e809d23bc6a36e51e60210bc07",
@@ -5154,6 +5467,7 @@
     "uutiset/kotitalouksien-velkaantumisaste-nousi-117-7-prosenttiin-a4b32ef6c328/index.html": "859c80d295c426e235abb7ab862c63401f419dd7589dab2843432170728bfe66",
     "uutiset/kotkan-akkutehtaalla-epaillaan-tyoperaista-ihmiskauppaa-a372fd4a6cc8/index.html": "22da78bc2f358dbe253ca31f962d2bf29a2c02a881f9f9496d4f60c825e094b4",
     "uutiset/kouvola-hakee-taidetta-uuteen-teatteriin-kouluun-f0282202b9ca/index.html": "b793d4eba38b4622b7969a6cc8625deff3f1d8cbed060b08b569b0fc9e3c993e",
+    "uutiset/kouvolan-ampumisesta-epailty-vangittiin-joulupaivana-1fdf64717548/index.html": "de3842fa5d82411552106c91805fab1f6c68e4020b48bf14a109938dfddce7b3",
     "uutiset/kruunuvuorensillan-pyloni-valaistaan-siniseksi-6-joulukuuta-154f2afe2fc4/index.html": "abc403c1b397c18b25b4533071dd411faeb45cdef738eaba26a307f7b9953406",
     "uutiset/kuljettajalle-kaksi-rattijuopumusepailya-tunnin-sisalla-4c385f64ce9d/index.html": "1a3c1aeefc5b482ab65cd9200ee6049d76d2b9661987ea6d132c15b8c29120e9",
     "uutiset/kulttuurialan-toimipaikoista-lahes-puolet-uudellamaalla-a77ff3f0550b/index.html": "12fcc6f32f79580105fcc517e219411c4750787cf7e57456d8a59cb773be4084",
@@ -6100,137 +6414,131 @@
     "uutiset/zelenskyin-vierailu-katkaisee-liikennetta-helsingissa-6d2e6fa949b4/index.html": "e24ec0a425f3139e416753b5c97e30278bbbf58314fcdc63701943a34438316b",
     "uutiset/zelenskyin-vierailu-paattyi-liikenne-palautuu-normaaliksi-6fab564c2db2/index.html": "8366bf316d94e1ab714d2a9e76e0bab37bb4f51b1bf362ea353d72d025e45e67"
   },
-  "schema_version": 4,
-  "release_kind": "site_refresh",
-  "anchor_job_id": "78cb6939b316a72a134ec0aca1029ee8a1221869338d43094dfa3cd3026cdb65",
-  "anchor_article_file": "uutiset/pyhajarven-ohjus-rajaytettiin-alueen-eristys-jatkuu-78cb6939b316/index.html",
-  "style_sha256": "8eb4d1dd06021b8b79aee65968701c29ec30e001e7060888b52751d388b014d6",
+  "schema_version": 2,
   "packet": {
     "fixture": false,
     "image": {
-      "alt": "AI-generoitu kuva: Punavalkoinen eristysnauha kulkee kahden puutolpan välissä lumisen aukean edessä, ja taustalla näkyy metsää.",
-      "attempts": 1,
-      "caption": "AI-generoitu kuva. Ei valokuva tapahtumasta.",
+      "alt": "Kuvituskuva: Sininen hälytysvalo loistaa auton katolla ja heijastuu kattopintaan taustan valojen näkyessä epätarkkoina.",
+      "caption": "Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.",
       "classifier_output": {
         "category": "Kotimaa",
         "concepts": [
           {
-            "depictable_scene": "Raidallinen eristysnauha on pingotettu kahden pystytolpan väliin ulkona maastossa. Nauha kulkee vaakasuoraan kuvan etualalla terävänä, ja sen takana avautuu hiljainen, epätarkkana näkyvä maasto harmaassa talvipäivän valossa.",
+            "depictable_scene": "Kouvolan oikeustalon julkisivu ja sisäänkäynti kadulta päivänvalossa kuvattuna.",
+            "must_avoid": [
+              "identifiable suspects or victims",
+              "violence or weapons",
+              "courthouse in another city"
+            ],
+            "must_show": [
+              "courthouse building exterior"
+            ],
+            "rank": 1,
+            "safe_to_generate": false,
+            "search_queries": [
+              "Kouvola oikeustalo",
+              "Kouvola käräjäoikeus",
+              "Kouvola courthouse building",
+              "courthouse exterior Finland"
+            ],
+            "subject": "Käräjäoikeus Kouvolassa"
+          },
+          {
+            "depictable_scene": "Lähikuva pysäköidyn auton katolla olevasta sinisestä hälytysvalosta talvisena iltana. Valo heijastuu auton kattopintaan, ja taustalla näkyy epätarkkana luminen katu ja katuvaloja.",
             "must_avoid": [
               "people, faces, hands or other body parts",
-              "missile, wreckage, explosion, fire or smoke",
-              "weapons or military vehicles",
+              "weapons, blood, bullet holes or shell casings",
               "readable text, logos or police insignia",
+              "recognizable real street or building",
               "charts, graphs, bars and curves"
             ],
             "must_show": [
-              "striped barrier tape stretched across the foreground",
-              "open outdoor terrain behind the tape"
-            ],
-            "rank": 1,
-            "safe_to_generate": true,
-            "search_queries": [
-              "poliisin eristysnauha",
-              "police barrier tape",
-              "eristysnauha maastossa",
-              "striped cordon tape outdoors"
-            ],
-            "subject": "alueen eristys jatkuu"
-          },
-          {
-            "depictable_scene": "Suomalainen tunnusvärein maalattu poliisiauto seisoo pysäköitynä tien varressa ulkona, kuvattuna viistosti edestä niin, että auton kylki ja kattovalot näkyvät.",
-            "must_avoid": [
-              "foreign police vehicles",
-              "crash or arrest scenes",
-              "victims or violence",
-              "identifiable private persons"
-            ],
-            "must_show": [
-              "Finnish police car with roof lights"
+              "blue emergency light on car roof"
             ],
             "rank": 2,
-            "safe_to_generate": false,
+            "safe_to_generate": true,
             "search_queries": [
-              "suomalainen poliisiauto",
-              "Finnish police car",
-              "Oulun poliisilaitos poliisiauto",
-              "Finland police vehicle roadside"
+              "poliisi sininen hälytysvalo",
+              "police car blue light",
+              "blue emergency light closeup",
+              "poliisiauto hälytysvalo talvi"
             ],
-            "subject": "Oulun poliisilaitos johtaa toimintaa alueella"
+            "subject": "Poliisi ja sininen hälytysvalo"
           },
           {
-            "depictable_scene": "Todellinen valokuva Pohjois-Pohjanmaan Pyhäjärveltä: kaupungin rakennuksia tai järvenrantaa laajassa yleisnäkymässä.",
+            "depictable_scene": "Pelkistetty istuntosali, jossa on pitkä puinen tuomarinpöytä, sen takana korkeaselkäisiä tuoleja ja edessä vaaleat puupöydät. Pehmeä päivänvalo tulee sivuikkunasta.",
             "must_avoid": [
-              "other Finnish lakes or places named Pyhäjärvi",
-              "missile, explosion or smoke",
-              "implying the photo shows the detonation site"
+              "people, faces, hands or other body parts",
+              "readable text, logos or coats of arms",
+              "weapons or handcuffs",
+              "American-style courtroom with flags",
+              "charts, graphs, bars and curves"
             ],
             "must_show": [
-              "wide view of the town or lakeshore"
+              "long wooden judge's bench",
+              "row of vacant chairs"
             ],
             "rank": 3,
-            "safe_to_generate": false,
+            "safe_to_generate": true,
             "search_queries": [
-              "Pyhäjärvi Pohjois-Pohjanmaa",
-              "Pyhäjärvi town Finland",
-              "Pyhäjärvi Northern Ostrobothnia lakeshore",
-              "Pyhäjärven kaupunki maisema"
+              "käräjäoikeus istuntosali",
+              "empty courtroom interior",
+              "wooden judge's bench",
+              "oikeussali tuomarinpöytä"
             ],
-            "subject": "Pyhäjärven maisema"
+            "subject": "Oikeus ja istuntosali"
           }
         ],
         "version": "article-first-v1"
       },
-      "credit": "AI-kuvitus",
-      "depicted": "Red-and-white striped barrier tape stretches between two wooden posts across the foreground, with snow-covered open terrain and a blurred tree line behind it under a grey sky. No people or readable text are visible.",
-      "generated": true,
-      "license": "AI-generated image",
-      "license_url": "https://uutistenlukija.fi/ai-kuvat/",
-      "local_path": "media/b7749c94b2273d410c8b476f7fafb95ed9c68ad87a8a1aeccb06f0b11d0b3e28.jpg",
-      "model": "codex-oauth:gpt-image-2",
+      "credit": "Photo by (Augustin-Foto) Jonas Augustin on Unsplash",
+      "depicted": null,
+      "generated": false,
+      "hotlink": true,
+      "license": "Unsplash License",
+      "license_url": "https://unsplash.com/license",
       "pixel_review": {
-        "alt_fi": "Punavalkoinen eristysnauha kulkee kahden puutolpan välissä lumisen aukean edessä, ja taustalla näkyy metsää.",
+        "alt_fi": "Sininen hälytysvalo loistaa auton katolla ja heijastuu kattopintaan taustan valojen näkyessä epätarkkoina.",
         "approved": true,
-        "article_text_sha256": "a93c4671433294b7f24388bb71bce4fc6ee44285b4782e8791cbd9745a5975ef",
-        "concept_sha256": "8d12a13a407fa52b73d2517ec2eac9a0249721f776597bc486416f830ccf6e11",
-        "description": "Red-and-white striped barrier tape stretches between two wooden posts across the foreground, with snow-covered open terrain and a blurred tree line behind it under a grey sky. No people or readable text are visible.",
-        "fit_score": 9,
-        "image_sha256": "b7749c94b2273d410c8b476f7fafb95ed9c68ad87a8a1aeccb06f0b11d0b3e28",
+        "article_text_sha256": "d4a58020d898903e67188ed2cc2e0e85b35b1071f3cfb66f328e6701e8c37971",
+        "concept_sha256": "e53bf2b89ead3f9b8c7969aaabcdc0e90f80953d61dc5effdaa75658df893036",
+        "description": "A bright blue emergency beacon sits on a car roof, with blue light reflected on the roof and blurred warm lights in the background. No people are visible.",
+        "fit_score": 8,
+        "image_sha256": "bcdbf3f4554c326290a34635bfe27fceadb9ce92bc15400344ee912ffcf753df",
         "model": "codex-oauth:gpt-6.1-sol",
         "must_show_visible": [
-          true,
           true
         ],
         "no_people": true,
-        "reason": "The scene exactly matches the selected concept and concretely illustrates the continuing area cordon described in the article, without depicting a missile, explosion or claiming to document the actual site. No visible defects conflict with the concept.",
-        "reviewed_at": "2026-12-26T11:44:09.970611+00:00",
+        "reason": "The visible blue emergency light on a car roof matches the required concept and provides a concrete policing-related illustration for the ongoing shooting investigation. It does not document the specific incident or detention. Snow and a winter street are not visible.",
+        "reviewed_at": "2026-12-26T18:09:58.897397+00:00",
         "text_audit": {
           "examples": [],
           "readable_text_present": false
         }
       },
       "pixels": {
-        "height": 1024,
+        "height": 865,
         "mode": "RGB",
-        "variance": 6443.1,
+        "variance": 5726.3,
         "width": 1536
       },
-      "prompt_sha256": "1022ae0c380d504f9221a3e2eacd153bf6faaae1ed743869fa75c62141e24b69",
-      "prompt_version": "imagery-v4-article-first-exact-concept",
       "relevance_check": {
         "accepted": true,
-        "evidence": "Raidallinen eristysnauha on pingotettu kahden pystytolpan väliin ulkona maastossa. Nauha kulkee vaakasuoraan kuvan etualalla terävänä, ja sen takana avautuu hiljainen, epätarkkana näkyvä maasto harmaassa talvipäivän valossa.",
+        "evidence": "A bright blue emergency beacon sits on a car roof, with blue light reflected on the roof and blurred warm lights in the background. No people are visible.",
         "matched": [
-          "striped barrier tape stretched across the foreground",
-          "open outdoor terrain behind the tape"
+          "blue",
+          "car",
+          "emergency",
+          "light",
+          "roof"
         ],
-        "method": "generation",
-        "reason": "generated from the accepted scene"
+        "method": "vision",
+        "reason": "Exact-pixel full-article score meets the 8/10 threshold"
       },
-      "review_note": "Tekoälyn tuottama kuva vastaa valittua konkreettista aihetta. Artikkeli kertoo selvästi, ettei kuva ole valokuva tapahtumasta. Kuva ei esitä tunnistettavaa todellista henkilöä.",
       "selection_evidence": {
-        "article_text_sha256": "a93c4671433294b7f24388bb71bce4fc6ee44285b4782e8791cbd9745a5975ef",
-        "decision_sha256": "eadf9768eba14b0b9e239ed742171495238cd8cc07ef73d64901dea43bb785fa",
+        "article_text_sha256": "d4a58020d898903e67188ed2cc2e0e85b35b1071f3cfb66f328e6701e8c37971",
+        "decision_sha256": "a88fbef951efdecba69801edad596b2fb59592bf9fa7766913018dc78889763d",
         "minimum_real_fit": 8,
         "searches": [
           {
@@ -6239,126 +6547,136 @@
             "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "poliisin eristysnauha",
-              "police barrier tape",
-              "eristysnauha maastossa"
+              "Kouvola oikeustalo",
+              "Kouvola käräjäoikeus",
+              "Kouvola courthouse building"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 1,
+            "outcome": "no_qualifying_candidate",
+            "provider": "unsplash",
+            "queries": [
+              "Kouvola oikeustalo",
+              "Kouvola käräjäoikeus",
+              "Kouvola courthouse building"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 1,
+            "outcome": "no_qualifying_candidate",
+            "provider": "wikimedia",
+            "queries": [
+              "Kouvola oikeustalo",
+              "Kouvola käräjäoikeus",
+              "Kouvola courthouse building"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 1,
+            "outcome": "no_qualifying_candidate",
+            "provider": "google",
+            "queries": [
+              "Kouvola oikeustalo",
+              "Kouvola käräjäoikeus",
+              "Kouvola courthouse building"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 2,
+            "outcome": "no_qualifying_candidate",
+            "provider": "pexels",
+            "queries": [
+              "poliisi sininen hälytysvalo",
+              "police car blue light",
+              "blue emergency light closeup"
             ]
           },
           {
             "candidates": [
+              {
+                "approved": false,
+                "fit_score": 1,
+                "image_sha256": "7755bee99924df8593f7ef937deb665f5ecb53a2a20bf749dc1ef7dc1d4f1cef",
+                "license": "Unsplash License",
+                "reason": "The image shows a generic winter landscape with no visible connection to the shooting investigation or detention. No car or blue emergency light is visible, so the selected concept is absent. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/snowy-path-through-a-dark-blue-landscape-IDazBOjjmpE?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": true,
+                "fit_score": 8,
+                "image_sha256": "bcdbf3f4554c326290a34635bfe27fceadb9ce92bc15400344ee912ffcf753df",
+                "license": "Unsplash License",
+                "reason": "The visible blue emergency light on a car roof matches the required concept and provides a concrete policing-related illustration for the ongoing shooting investigation. It does not document the specific incident or detention. Snow and a winter street are not visible.",
+                "source_url": "https://unsplash.com/photos/a-blue-light-sitting-on-top-of-a-car-zF0JToEfmTQ?utm_source=uutistenlukija&utm_medium=referral"
+              }
+            ],
+            "concept_rank": 2,
+            "outcome": "accepted",
+            "provider": "unsplash",
+            "queries": [
+              "poliisi sininen hälytysvalo",
+              "police car blue light",
+              "blue emergency light closeup"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 3,
+            "outcome": "no_qualifying_candidate",
+            "provider": "pexels",
+            "queries": [
+              "käräjäoikeus istuntosali",
+              "empty courtroom interior",
+              "wooden judge's bench"
+            ]
+          },
+          {
+            "candidates": [
+              {
+                "approved": false,
+                "fit_score": 7,
+                "image_sha256": "1cabdd990d3cf78ccb452040199f3ffde5c7c0c9cc17e3ead8b209b41354d00c",
+                "license": "Unsplash License",
+                "reason": "The courtroom relates concretely to the article's detention decision and shows both required elements. However, the prominent emblem conflicts with the concept's prohibition on logos or coats of arms, and the ornate courtroom does not closely match the intended simple setting. Nothing visible establishes a connection to the court handling this case",
+                "source_url": "https://unsplash.com/photos/architectural-photography-of-trial-court-interior-view-HpmDAS1Dozs?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 7,
+                "image_sha256": "6cb82d1c1725363be10e239d0590832971086979876dfc616b4ae750d12e13a5",
+                "license": "Unsplash License",
+                "reason": "The courtroom illustrates the judicial setting of the detention decision and shows both required elements, but the prominent coat of arms violates the concept's explicit exclusion. The pixels do not establish any connection to the court handling the Kouvola case.",
+                "source_url": "https://unsplash.com/photos/a-room-filled-with-wooden-desks-and-chairs-k0Z9WDQTBEc?utm_source=uutistenlukija&utm_medium=referral"
+              },
               {
                 "approved": false,
                 "fit_score": 6,
-                "image_sha256": "1d36fb4598d2fac1ac37c67298e6e03acb9d9aec485ed07bad06a242ac4d35d8",
+                "image_sha256": "dee3f42caa4ab108ca4384ea4bf1c13452c3686c297ac6331080aeca3244374b",
                 "license": "Unsplash License",
-                "reason": "The barrier tape relates to the continuing cordon described in the article, but it has lettering rather than stripes, and the background does not clearly show open terrain. Readable lettering also conflicts with the selected concept. The pixels do not establish the reported location or incident. One or more required concept elements are not visible",
-                "source_url": "https://unsplash.com/photos/a-close-up-of-a-yellow-caution-tape-D7Fjd1-Jkbc?utm_source=uutistenlukija&utm_medium=referral"
-              }
-            ],
-            "concept_rank": 1,
-            "outcome": "no_qualifying_candidate",
-            "provider": "unsplash",
-            "queries": [
-              "poliisin eristysnauha",
-              "police barrier tape",
-              "eristysnauha maastossa"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 1,
-            "outcome": "no_qualifying_candidate",
-            "provider": "wikimedia",
-            "queries": [
-              "poliisin eristysnauha",
-              "police barrier tape",
-              "eristysnauha maastossa"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 1,
-            "outcome": "no_qualifying_candidate",
-            "provider": "google",
-            "queries": [
-              "poliisin eristysnauha",
-              "police barrier tape",
-              "eristysnauha maastossa"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
-            "provider": "pexels",
-            "queries": [
-              "suomalainen poliisiauto",
-              "Finnish police car",
-              "Oulun poliisilaitos poliisiauto"
-            ]
-          },
-          {
-            "candidates": [
+                "reason": "The empty room provides general context for the court decision, but its identity as a courtroom is unclear. The foreground desk does not clearly show the required long judge's bench, and no visible evidence connects this room to the case. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/an-empty-room-with-chairs-and-a-projector-screen-MJ6ZvtOr3ds?utm_source=uutistenlukija&utm_medium=referral"
+              },
               {
                 "approved": false,
-                "fit_score": 4,
-                "image_sha256": "5cbb0968ef0633e18147fb97ec113e02336fc849ede3ec2b820d514af7d45403",
+                "fit_score": 5,
+                "image_sha256": "c887db47da014d8a90cc981f1da8f7c0a175a5d536621500d6f8b4c33e0c4ce4",
                 "license": "Unsplash License",
-                "reason": "The vehicle has foreign police markings rather than clearly visible Finnish police identification. Roof lights are absent from the frame, so it fails the selected concept and provides only a broad police theme for the article about missile disposal and continuing restrictions in Pyhäjärvi. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/a-yellow-car-with-a-black-tire-XIxycwhEQzg?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The chamber provides only a broad institutional connection to the court decision. Its visible features do not establish a courtroom or a judge's bench, and nothing connects it to the court handling the Kouvola case. The mural also contains human figures, contrary to the selected concept's exclusions. One or more required concept elements are not vi",
+                "source_url": "https://unsplash.com/photos/brown-wooden-chairs-inside-building-m_-8_AhhJjE?utm_source=uutistenlukija&utm_medium=referral"
               }
             ],
-            "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
-            "provider": "unsplash",
-            "queries": [
-              "suomalainen poliisiauto",
-              "Finnish police car",
-              "Oulun poliisilaitos poliisiauto"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
-            "provider": "wikimedia",
-            "queries": [
-              "suomalainen poliisiauto",
-              "Finnish police car",
-              "Oulun poliisilaitos poliisiauto"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
-            "provider": "google",
-            "queries": [
-              "suomalainen poliisiauto",
-              "Finnish police car",
-              "Oulun poliisilaitos poliisiauto"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 3,
-            "outcome": "no_qualifying_candidate",
-            "provider": "pexels",
-            "queries": [
-              "Pyhäjärvi Pohjois-Pohjanmaa",
-              "Pyhäjärvi town Finland",
-              "Pyhäjärvi Northern Ostrobothnia lakeshore"
-            ]
-          },
-          {
-            "candidates": [],
             "concept_rank": 3,
             "outcome": "no_qualifying_candidate",
             "provider": "unsplash",
             "queries": [
-              "Pyhäjärvi Pohjois-Pohjanmaa",
-              "Pyhäjärvi town Finland",
-              "Pyhäjärvi Northern Ostrobothnia lakeshore"
+              "käräjäoikeus istuntosali",
+              "empty courtroom interior",
+              "wooden judge's bench"
             ]
           },
           {
@@ -6367,9 +6685,9 @@
             "outcome": "no_qualifying_candidate",
             "provider": "wikimedia",
             "queries": [
-              "Pyhäjärvi Pohjois-Pohjanmaa",
-              "Pyhäjärvi town Finland",
-              "Pyhäjärvi Northern Ostrobothnia lakeshore"
+              "käräjäoikeus istuntosali",
+              "empty courtroom interior",
+              "wooden judge's bench"
             ]
           },
           {
@@ -6378,38 +6696,51 @@
             "outcome": "no_qualifying_candidate",
             "provider": "google",
             "queries": [
-              "Pyhäjärvi Pohjois-Pohjanmaa",
-              "Pyhäjärvi town Finland",
-              "Pyhäjärvi Northern Ostrobothnia lakeshore"
+              "käräjäoikeus istuntosali",
+              "empty courtroom interior",
+              "wooden judge's bench"
             ]
           }
         ],
         "selected": {
-          "concept_rank": 1,
-          "fit_score": 9,
-          "image_sha256": "b7749c94b2273d410c8b476f7fafb95ed9c68ad87a8a1aeccb06f0b11d0b3e28",
-          "kind": "generated"
+          "concept_rank": 2,
+          "fit_score": 8,
+          "image_sha256": "bcdbf3f4554c326290a34635bfe27fceadb9ce92bc15400344ee912ffcf753df",
+          "kind": "real"
         },
         "version": "article-first-v1"
       },
-      "sha256": "b7749c94b2273d410c8b476f7fafb95ed9c68ad87a8a1aeccb06f0b11d0b3e28",
-      "source_url": "https://uutistenlukija.fi/ai-kuvat/",
-      "subject": "alueen eristys jatkuu",
-      "url": "https://uutistenlukija.fi/media/b7749c94b2273d410c8b476f7fafb95ed9c68ad87a8a1aeccb06f0b11d0b3e28.jpg"
+      "source_url": "https://unsplash.com/photos/a-blue-light-sitting-on-top-of-a-car-zF0JToEfmTQ?utm_source=uutistenlukija&utm_medium=referral",
+      "stock_provenance": {
+        "download_tracking": {
+          "successful": true,
+          "url": "https://api.unsplash.com/photos/zF0JToEfmTQ/download?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw5fHxwb2xpY2UlMjBjYXIlMjBibHVlJTIwbGlnaHR8ZW58MHwwfHx8MTc5ODMwODU4NHww"
+        },
+        "image_url": "https://images.unsplash.com/photo-1639865796267-b61a25aecc79?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw5fHxwb2xpY2UlMjBjYXIlMjBibHVlJTIwbGlnaHR8ZW58MHwwfHx8MTc5ODMwODU4NHww&w=1536&q=80&fm=jpg&fit=crop",
+        "photo_id": "zF0JToEfmTQ",
+        "photo_url": "https://unsplash.com/photos/a-blue-light-sitting-on-top-of-a-car-zF0JToEfmTQ?utm_source=uutistenlukija&utm_medium=referral",
+        "photographer": "(Augustin-Foto) Jonas Augustin",
+        "photographer_url": "https://unsplash.com/@augustinfoto?utm_source=uutistenlukija&utm_medium=referral",
+        "provider": "unsplash",
+        "query": "police car blue light",
+        "retrieved_at": "2026-12-26T18:09:46Z"
+      },
+      "stock_provenance_sha256": "1485b34a8040ca501178507b31c9155ed3b0489857a55759c4c37a9694e61c2e",
+      "url": "https://images.unsplash.com/photo-1639865796267-b61a25aecc79?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw5fHxwb2xpY2UlMjBjYXIlMjBibHVlJTIwbGlnaHR8ZW58MHwwfHx8MTc5ODMwODU4NHww&w=1536&q=80&fm=jpg&fit=crop"
     },
     "publication_basis": {
       "policy": "official-text-v1",
-      "policy_sha256": "0766c65b26576c3ca796497681dbb6bffded998ff86f6d593d2d372bdddd67d2",
-      "provider": "poliisi-oulu",
+      "policy_sha256": "e6e187c894b26bbafe14e2ba7f64b4f68d69be7673a929c4121d9b8e39e6e838",
+      "provider": "poliisi-kaakkois-suomi",
       "related_sources": 0,
-      "source_fields_sha256": "5da1594766e0d374a61617effa16491ecf8807c46c85a101b29795ba167add3b",
-      "source_sha256": "f2b728dd4b667e3c7f3eb5fc9846ee61b4379228c48e02ee3c683c212502b585"
+      "source_fields_sha256": "a4db2fed23b5a1efbd413562650e60cb8ca0bd1af0ae8ab4cab1de73d7173419",
+      "source_sha256": "c193d48dabaf47e0f39a0de5faeb84871914dfab68a3b7b73be50e8b1678067d"
     },
     "sources": [
       {
         "id": "A",
-        "published_at": "2026-12-25T18:28+0200",
-        "publisher": "Poliisi / Oulun poliisilaitos",
+        "published_at": "2026-12-26T11:37+0200",
+        "publisher": "Poliisi / Kaakkois-Suomen poliisilaitos",
         "reuse": {
           "changes": "Itsenäinen suomenkielinen uutisteksti; lähteen tietoja on tiivistetty.",
           "license": "Poliisi.fi-sivuston käyttöehdot: tekstiaineiston käyttö ja linkitys sallittu hyvän tavan mukaisissa asiayhteyksissä lähde mainiten; kaupallinen, poliittinen ja uskonnollinen käyttö kielletty; kuvien käyttö edellyttää lupaa",
@@ -6417,18 +6748,18 @@
           "notice": "Lähde: Poliisi. Vain tekstiaineistoa; poliisin kuvia ei käytetä.",
           "url": "https://poliisi.fi/tietoa-sivustosta"
         },
-        "text": "Puolustusvoimat räjäytti suunnitellusti alas ammutun ohjuksen.\nRäjäytys onnistui suunnitelmien mukaisesti ja siitä ei aiheutunut henkilö- tai omaisuusvahinkoja. Tekninen tutkinta alueella jatkuu edelleen, joten alueen eristys ja lentokielto ovat voimassa, kunnes toisin ilmoitetaan.\nOulun poliisilaitos johtaa toimintaa alueella, keskusrikospoliisi johtaa tapauksen tutkintaa.",
-        "title": "Pyhäjärvellä alas ammuttu ohjus raivattiin onnistuneesti",
-        "url": "https://poliisi.fi/-/pyhajarvella-alas-ammuttu-ohjus-raivattiin-onnistuneesti"
+        "text": "Poliisi on jatkanut Viertolantien kahden murhan yrityksen esitutkintaa. Käräjäoikeus vangitsi epäillyn joulupäivänä.\nKaakkois-Suomen poliisi on jatkanut Viertolantiellä 23.12. tapahtuneen ampumavälikohtauksen esitutkintaa.\nPoliisi otti kiinni yhden henkilön kiinni tapahtumapaikalta ja vaati epäiltyä vangittavaksi. Käräjäoikeus hyväksyi poliisin vaatimuksen ja hänet on vangittu todennäköisin syin kahdesta murhan yrityksestä.\nPoliisi ei tässä vaiheessa tiedota asiasta enempää esitutkinnan keskeneräisyyden vuoksi.",
+        "title": "Jatkotiedote Kouvolan ampumistapaukseen",
+        "url": "https://poliisi.fi/-/jatkotiedote-kouvolan-ampumistapaukseen"
       }
     ],
-    "story_key": "url:https://poliisi.fi/-/pyhajarvella-alas-ammuttu-ohjus-raivattiin-onnistuneesti",
+    "story_key": "url:https://poliisi.fi/-/jatkotiedote-kouvolan-ampumistapaukseen",
     "supporting_documents": [
       {
         "id": "RIGHTS",
         "purpose": "text reuse permission; not news or image evidence",
-        "retrieved_at": "2026-12-26T11:41:43.231375+00:00",
-        "sha256": "f25b950242a58dadb94c2856671b3d0e13600e7176b303dc585283e195a620db",
+        "retrieved_at": "2026-12-26T18:08:36.595210+00:00",
+        "sha256": "2e486d7fdf074a03f6b26b4835fc146c2a599449d84112fcee05ee68e6999e1f",
         "text": "Tekijänoikeudet tekstiin, kuviin ja muuhun sisältöön\nSivuston tekstiaineiston käyttö ja siihen linkitys on sallittu hyvän tavan mukaisissa asiayhteyksissä. Toivomme, että lähdetiedoksi merkitään Poliisi tai tarkemmin. Oikeudet sivustossa julkaistaviin teksti- ja kuva-aineistoihin ovat poliisilla. Sivuston kuvien käyttö edellyttää lupaa. Kuvia ei saa manipuloida tai muuttaa.\nAineiston tai kuvien käyttö on kielletty\nkaupalliseen, poliittiseen kuten vaalikampanja tai uskonnolliseen tarkoitukseen\nsopimattomalla tai hyvän tavan vastaisella tavalla.\nLisätietoja referenssioikeudesta poliisi.fi/referenssioikeus.\n",
         "url": "https://poliisi.fi/tietoa-sivustosta"
       }
@@ -6437,129 +6768,127 @@
   "draft": {
     "category": "Kotimaa",
     "image": {
-      "alt": "AI-generoitu kuva: Punavalkoinen eristysnauha kulkee kahden puutolpan välissä lumisen aukean edessä, ja taustalla näkyy metsää.",
-      "attempts": 1,
-      "caption": "AI-generoitu kuva. Ei valokuva tapahtumasta.",
+      "alt": "Kuvituskuva: Sininen hälytysvalo loistaa auton katolla ja heijastuu kattopintaan taustan valojen näkyessä epätarkkoina.",
+      "caption": "Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.",
       "classifier_output": {
         "category": "Kotimaa",
         "concepts": [
           {
-            "depictable_scene": "Raidallinen eristysnauha on pingotettu kahden pystytolpan väliin ulkona maastossa. Nauha kulkee vaakasuoraan kuvan etualalla terävänä, ja sen takana avautuu hiljainen, epätarkkana näkyvä maasto harmaassa talvipäivän valossa.",
+            "depictable_scene": "Kouvolan oikeustalon julkisivu ja sisäänkäynti kadulta päivänvalossa kuvattuna.",
+            "must_avoid": [
+              "identifiable suspects or victims",
+              "violence or weapons",
+              "courthouse in another city"
+            ],
+            "must_show": [
+              "courthouse building exterior"
+            ],
+            "rank": 1,
+            "safe_to_generate": false,
+            "search_queries": [
+              "Kouvola oikeustalo",
+              "Kouvola käräjäoikeus",
+              "Kouvola courthouse building",
+              "courthouse exterior Finland"
+            ],
+            "subject": "Käräjäoikeus Kouvolassa"
+          },
+          {
+            "depictable_scene": "Lähikuva pysäköidyn auton katolla olevasta sinisestä hälytysvalosta talvisena iltana. Valo heijastuu auton kattopintaan, ja taustalla näkyy epätarkkana luminen katu ja katuvaloja.",
             "must_avoid": [
               "people, faces, hands or other body parts",
-              "missile, wreckage, explosion, fire or smoke",
-              "weapons or military vehicles",
+              "weapons, blood, bullet holes or shell casings",
               "readable text, logos or police insignia",
+              "recognizable real street or building",
               "charts, graphs, bars and curves"
             ],
             "must_show": [
-              "striped barrier tape stretched across the foreground",
-              "open outdoor terrain behind the tape"
-            ],
-            "rank": 1,
-            "safe_to_generate": true,
-            "search_queries": [
-              "poliisin eristysnauha",
-              "police barrier tape",
-              "eristysnauha maastossa",
-              "striped cordon tape outdoors"
-            ],
-            "subject": "alueen eristys jatkuu"
-          },
-          {
-            "depictable_scene": "Suomalainen tunnusvärein maalattu poliisiauto seisoo pysäköitynä tien varressa ulkona, kuvattuna viistosti edestä niin, että auton kylki ja kattovalot näkyvät.",
-            "must_avoid": [
-              "foreign police vehicles",
-              "crash or arrest scenes",
-              "victims or violence",
-              "identifiable private persons"
-            ],
-            "must_show": [
-              "Finnish police car with roof lights"
+              "blue emergency light on car roof"
             ],
             "rank": 2,
-            "safe_to_generate": false,
+            "safe_to_generate": true,
             "search_queries": [
-              "suomalainen poliisiauto",
-              "Finnish police car",
-              "Oulun poliisilaitos poliisiauto",
-              "Finland police vehicle roadside"
+              "poliisi sininen hälytysvalo",
+              "police car blue light",
+              "blue emergency light closeup",
+              "poliisiauto hälytysvalo talvi"
             ],
-            "subject": "Oulun poliisilaitos johtaa toimintaa alueella"
+            "subject": "Poliisi ja sininen hälytysvalo"
           },
           {
-            "depictable_scene": "Todellinen valokuva Pohjois-Pohjanmaan Pyhäjärveltä: kaupungin rakennuksia tai järvenrantaa laajassa yleisnäkymässä.",
+            "depictable_scene": "Pelkistetty istuntosali, jossa on pitkä puinen tuomarinpöytä, sen takana korkeaselkäisiä tuoleja ja edessä vaaleat puupöydät. Pehmeä päivänvalo tulee sivuikkunasta.",
             "must_avoid": [
-              "other Finnish lakes or places named Pyhäjärvi",
-              "missile, explosion or smoke",
-              "implying the photo shows the detonation site"
+              "people, faces, hands or other body parts",
+              "readable text, logos or coats of arms",
+              "weapons or handcuffs",
+              "American-style courtroom with flags",
+              "charts, graphs, bars and curves"
             ],
             "must_show": [
-              "wide view of the town or lakeshore"
+              "long wooden judge's bench",
+              "row of vacant chairs"
             ],
             "rank": 3,
-            "safe_to_generate": false,
+            "safe_to_generate": true,
             "search_queries": [
-              "Pyhäjärvi Pohjois-Pohjanmaa",
-              "Pyhäjärvi town Finland",
-              "Pyhäjärvi Northern Ostrobothnia lakeshore",
-              "Pyhäjärven kaupunki maisema"
+              "käräjäoikeus istuntosali",
+              "empty courtroom interior",
+              "wooden judge's bench",
+              "oikeussali tuomarinpöytä"
             ],
-            "subject": "Pyhäjärven maisema"
+            "subject": "Oikeus ja istuntosali"
           }
         ],
         "version": "article-first-v1"
       },
-      "credit": "AI-kuvitus",
-      "depicted": "Red-and-white striped barrier tape stretches between two wooden posts across the foreground, with snow-covered open terrain and a blurred tree line behind it under a grey sky. No people or readable text are visible.",
-      "generated": true,
-      "license": "AI-generated image",
-      "license_url": "https://uutistenlukija.fi/ai-kuvat/",
-      "local_path": "media/b7749c94b2273d410c8b476f7fafb95ed9c68ad87a8a1aeccb06f0b11d0b3e28.jpg",
-      "model": "codex-oauth:gpt-image-2",
+      "credit": "Photo by (Augustin-Foto) Jonas Augustin on Unsplash",
+      "depicted": null,
+      "generated": false,
+      "hotlink": true,
+      "license": "Unsplash License",
+      "license_url": "https://unsplash.com/license",
       "pixel_review": {
-        "alt_fi": "Punavalkoinen eristysnauha kulkee kahden puutolpan välissä lumisen aukean edessä, ja taustalla näkyy metsää.",
+        "alt_fi": "Sininen hälytysvalo loistaa auton katolla ja heijastuu kattopintaan taustan valojen näkyessä epätarkkoina.",
         "approved": true,
-        "article_text_sha256": "a93c4671433294b7f24388bb71bce4fc6ee44285b4782e8791cbd9745a5975ef",
-        "concept_sha256": "8d12a13a407fa52b73d2517ec2eac9a0249721f776597bc486416f830ccf6e11",
-        "description": "Red-and-white striped barrier tape stretches between two wooden posts across the foreground, with snow-covered open terrain and a blurred tree line behind it under a grey sky. No people or readable text are visible.",
-        "fit_score": 9,
-        "image_sha256": "b7749c94b2273d410c8b476f7fafb95ed9c68ad87a8a1aeccb06f0b11d0b3e28",
+        "article_text_sha256": "d4a58020d898903e67188ed2cc2e0e85b35b1071f3cfb66f328e6701e8c37971",
+        "concept_sha256": "e53bf2b89ead3f9b8c7969aaabcdc0e90f80953d61dc5effdaa75658df893036",
+        "description": "A bright blue emergency beacon sits on a car roof, with blue light reflected on the roof and blurred warm lights in the background. No people are visible.",
+        "fit_score": 8,
+        "image_sha256": "bcdbf3f4554c326290a34635bfe27fceadb9ce92bc15400344ee912ffcf753df",
         "model": "codex-oauth:gpt-6.1-sol",
         "must_show_visible": [
-          true,
           true
         ],
         "no_people": true,
-        "reason": "The scene exactly matches the selected concept and concretely illustrates the continuing area cordon described in the article, without depicting a missile, explosion or claiming to document the actual site. No visible defects conflict with the concept.",
-        "reviewed_at": "2026-12-26T11:44:09.970611+00:00",
+        "reason": "The visible blue emergency light on a car roof matches the required concept and provides a concrete policing-related illustration for the ongoing shooting investigation. It does not document the specific incident or detention. Snow and a winter street are not visible.",
+        "reviewed_at": "2026-12-26T18:09:58.897397+00:00",
         "text_audit": {
           "examples": [],
           "readable_text_present": false
         }
       },
       "pixels": {
-        "height": 1024,
+        "height": 865,
         "mode": "RGB",
-        "variance": 6443.1,
+        "variance": 5726.3,
         "width": 1536
       },
-      "prompt_sha256": "1022ae0c380d504f9221a3e2eacd153bf6faaae1ed743869fa75c62141e24b69",
-      "prompt_version": "imagery-v4-article-first-exact-concept",
       "relevance_check": {
         "accepted": true,
-        "evidence": "Raidallinen eristysnauha on pingotettu kahden pystytolpan väliin ulkona maastossa. Nauha kulkee vaakasuoraan kuvan etualalla terävänä, ja sen takana avautuu hiljainen, epätarkkana näkyvä maasto harmaassa talvipäivän valossa.",
+        "evidence": "A bright blue emergency beacon sits on a car roof, with blue light reflected on the roof and blurred warm lights in the background. No people are visible.",
         "matched": [
-          "striped barrier tape stretched across the foreground",
-          "open outdoor terrain behind the tape"
+          "blue",
+          "car",
+          "emergency",
+          "light",
+          "roof"
         ],
-        "method": "generation",
-        "reason": "generated from the accepted scene"
+        "method": "vision",
+        "reason": "Exact-pixel full-article score meets the 8/10 threshold"
       },
-      "review_note": "Tekoälyn tuottama kuva vastaa valittua konkreettista aihetta. Artikkeli kertoo selvästi, ettei kuva ole valokuva tapahtumasta. Kuva ei esitä tunnistettavaa todellista henkilöä.",
       "selection_evidence": {
-        "article_text_sha256": "a93c4671433294b7f24388bb71bce4fc6ee44285b4782e8791cbd9745a5975ef",
-        "decision_sha256": "eadf9768eba14b0b9e239ed742171495238cd8cc07ef73d64901dea43bb785fa",
+        "article_text_sha256": "d4a58020d898903e67188ed2cc2e0e85b35b1071f3cfb66f328e6701e8c37971",
+        "decision_sha256": "a88fbef951efdecba69801edad596b2fb59592bf9fa7766913018dc78889763d",
         "minimum_real_fit": 8,
         "searches": [
           {
@@ -6568,126 +6897,136 @@
             "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "poliisin eristysnauha",
-              "police barrier tape",
-              "eristysnauha maastossa"
+              "Kouvola oikeustalo",
+              "Kouvola käräjäoikeus",
+              "Kouvola courthouse building"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 1,
+            "outcome": "no_qualifying_candidate",
+            "provider": "unsplash",
+            "queries": [
+              "Kouvola oikeustalo",
+              "Kouvola käräjäoikeus",
+              "Kouvola courthouse building"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 1,
+            "outcome": "no_qualifying_candidate",
+            "provider": "wikimedia",
+            "queries": [
+              "Kouvola oikeustalo",
+              "Kouvola käräjäoikeus",
+              "Kouvola courthouse building"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 1,
+            "outcome": "no_qualifying_candidate",
+            "provider": "google",
+            "queries": [
+              "Kouvola oikeustalo",
+              "Kouvola käräjäoikeus",
+              "Kouvola courthouse building"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 2,
+            "outcome": "no_qualifying_candidate",
+            "provider": "pexels",
+            "queries": [
+              "poliisi sininen hälytysvalo",
+              "police car blue light",
+              "blue emergency light closeup"
             ]
           },
           {
             "candidates": [
+              {
+                "approved": false,
+                "fit_score": 1,
+                "image_sha256": "7755bee99924df8593f7ef937deb665f5ecb53a2a20bf749dc1ef7dc1d4f1cef",
+                "license": "Unsplash License",
+                "reason": "The image shows a generic winter landscape with no visible connection to the shooting investigation or detention. No car or blue emergency light is visible, so the selected concept is absent. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/snowy-path-through-a-dark-blue-landscape-IDazBOjjmpE?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": true,
+                "fit_score": 8,
+                "image_sha256": "bcdbf3f4554c326290a34635bfe27fceadb9ce92bc15400344ee912ffcf753df",
+                "license": "Unsplash License",
+                "reason": "The visible blue emergency light on a car roof matches the required concept and provides a concrete policing-related illustration for the ongoing shooting investigation. It does not document the specific incident or detention. Snow and a winter street are not visible.",
+                "source_url": "https://unsplash.com/photos/a-blue-light-sitting-on-top-of-a-car-zF0JToEfmTQ?utm_source=uutistenlukija&utm_medium=referral"
+              }
+            ],
+            "concept_rank": 2,
+            "outcome": "accepted",
+            "provider": "unsplash",
+            "queries": [
+              "poliisi sininen hälytysvalo",
+              "police car blue light",
+              "blue emergency light closeup"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 3,
+            "outcome": "no_qualifying_candidate",
+            "provider": "pexels",
+            "queries": [
+              "käräjäoikeus istuntosali",
+              "empty courtroom interior",
+              "wooden judge's bench"
+            ]
+          },
+          {
+            "candidates": [
+              {
+                "approved": false,
+                "fit_score": 7,
+                "image_sha256": "1cabdd990d3cf78ccb452040199f3ffde5c7c0c9cc17e3ead8b209b41354d00c",
+                "license": "Unsplash License",
+                "reason": "The courtroom relates concretely to the article's detention decision and shows both required elements. However, the prominent emblem conflicts with the concept's prohibition on logos or coats of arms, and the ornate courtroom does not closely match the intended simple setting. Nothing visible establishes a connection to the court handling this case",
+                "source_url": "https://unsplash.com/photos/architectural-photography-of-trial-court-interior-view-HpmDAS1Dozs?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 7,
+                "image_sha256": "6cb82d1c1725363be10e239d0590832971086979876dfc616b4ae750d12e13a5",
+                "license": "Unsplash License",
+                "reason": "The courtroom illustrates the judicial setting of the detention decision and shows both required elements, but the prominent coat of arms violates the concept's explicit exclusion. The pixels do not establish any connection to the court handling the Kouvola case.",
+                "source_url": "https://unsplash.com/photos/a-room-filled-with-wooden-desks-and-chairs-k0Z9WDQTBEc?utm_source=uutistenlukija&utm_medium=referral"
+              },
               {
                 "approved": false,
                 "fit_score": 6,
-                "image_sha256": "1d36fb4598d2fac1ac37c67298e6e03acb9d9aec485ed07bad06a242ac4d35d8",
+                "image_sha256": "dee3f42caa4ab108ca4384ea4bf1c13452c3686c297ac6331080aeca3244374b",
                 "license": "Unsplash License",
-                "reason": "The barrier tape relates to the continuing cordon described in the article, but it has lettering rather than stripes, and the background does not clearly show open terrain. Readable lettering also conflicts with the selected concept. The pixels do not establish the reported location or incident. One or more required concept elements are not visible",
-                "source_url": "https://unsplash.com/photos/a-close-up-of-a-yellow-caution-tape-D7Fjd1-Jkbc?utm_source=uutistenlukija&utm_medium=referral"
-              }
-            ],
-            "concept_rank": 1,
-            "outcome": "no_qualifying_candidate",
-            "provider": "unsplash",
-            "queries": [
-              "poliisin eristysnauha",
-              "police barrier tape",
-              "eristysnauha maastossa"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 1,
-            "outcome": "no_qualifying_candidate",
-            "provider": "wikimedia",
-            "queries": [
-              "poliisin eristysnauha",
-              "police barrier tape",
-              "eristysnauha maastossa"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 1,
-            "outcome": "no_qualifying_candidate",
-            "provider": "google",
-            "queries": [
-              "poliisin eristysnauha",
-              "police barrier tape",
-              "eristysnauha maastossa"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
-            "provider": "pexels",
-            "queries": [
-              "suomalainen poliisiauto",
-              "Finnish police car",
-              "Oulun poliisilaitos poliisiauto"
-            ]
-          },
-          {
-            "candidates": [
+                "reason": "The empty room provides general context for the court decision, but its identity as a courtroom is unclear. The foreground desk does not clearly show the required long judge's bench, and no visible evidence connects this room to the case. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/an-empty-room-with-chairs-and-a-projector-screen-MJ6ZvtOr3ds?utm_source=uutistenlukija&utm_medium=referral"
+              },
               {
                 "approved": false,
-                "fit_score": 4,
-                "image_sha256": "5cbb0968ef0633e18147fb97ec113e02336fc849ede3ec2b820d514af7d45403",
+                "fit_score": 5,
+                "image_sha256": "c887db47da014d8a90cc981f1da8f7c0a175a5d536621500d6f8b4c33e0c4ce4",
                 "license": "Unsplash License",
-                "reason": "The vehicle has foreign police markings rather than clearly visible Finnish police identification. Roof lights are absent from the frame, so it fails the selected concept and provides only a broad police theme for the article about missile disposal and continuing restrictions in Pyhäjärvi. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/a-yellow-car-with-a-black-tire-XIxycwhEQzg?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The chamber provides only a broad institutional connection to the court decision. Its visible features do not establish a courtroom or a judge's bench, and nothing connects it to the court handling the Kouvola case. The mural also contains human figures, contrary to the selected concept's exclusions. One or more required concept elements are not vi",
+                "source_url": "https://unsplash.com/photos/brown-wooden-chairs-inside-building-m_-8_AhhJjE?utm_source=uutistenlukija&utm_medium=referral"
               }
             ],
-            "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
-            "provider": "unsplash",
-            "queries": [
-              "suomalainen poliisiauto",
-              "Finnish police car",
-              "Oulun poliisilaitos poliisiauto"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
-            "provider": "wikimedia",
-            "queries": [
-              "suomalainen poliisiauto",
-              "Finnish police car",
-              "Oulun poliisilaitos poliisiauto"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
-            "provider": "google",
-            "queries": [
-              "suomalainen poliisiauto",
-              "Finnish police car",
-              "Oulun poliisilaitos poliisiauto"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 3,
-            "outcome": "no_qualifying_candidate",
-            "provider": "pexels",
-            "queries": [
-              "Pyhäjärvi Pohjois-Pohjanmaa",
-              "Pyhäjärvi town Finland",
-              "Pyhäjärvi Northern Ostrobothnia lakeshore"
-            ]
-          },
-          {
-            "candidates": [],
             "concept_rank": 3,
             "outcome": "no_qualifying_candidate",
             "provider": "unsplash",
             "queries": [
-              "Pyhäjärvi Pohjois-Pohjanmaa",
-              "Pyhäjärvi town Finland",
-              "Pyhäjärvi Northern Ostrobothnia lakeshore"
+              "käräjäoikeus istuntosali",
+              "empty courtroom interior",
+              "wooden judge's bench"
             ]
           },
           {
@@ -6696,9 +7035,9 @@
             "outcome": "no_qualifying_candidate",
             "provider": "wikimedia",
             "queries": [
-              "Pyhäjärvi Pohjois-Pohjanmaa",
-              "Pyhäjärvi town Finland",
-              "Pyhäjärvi Northern Ostrobothnia lakeshore"
+              "käräjäoikeus istuntosali",
+              "empty courtroom interior",
+              "wooden judge's bench"
             ]
           },
           {
@@ -6707,64 +7046,77 @@
             "outcome": "no_qualifying_candidate",
             "provider": "google",
             "queries": [
-              "Pyhäjärvi Pohjois-Pohjanmaa",
-              "Pyhäjärvi town Finland",
-              "Pyhäjärvi Northern Ostrobothnia lakeshore"
+              "käräjäoikeus istuntosali",
+              "empty courtroom interior",
+              "wooden judge's bench"
             ]
           }
         ],
         "selected": {
-          "concept_rank": 1,
-          "fit_score": 9,
-          "image_sha256": "b7749c94b2273d410c8b476f7fafb95ed9c68ad87a8a1aeccb06f0b11d0b3e28",
-          "kind": "generated"
+          "concept_rank": 2,
+          "fit_score": 8,
+          "image_sha256": "bcdbf3f4554c326290a34635bfe27fceadb9ce92bc15400344ee912ffcf753df",
+          "kind": "real"
         },
         "version": "article-first-v1"
       },
-      "sha256": "b7749c94b2273d410c8b476f7fafb95ed9c68ad87a8a1aeccb06f0b11d0b3e28",
-      "source_url": "https://uutistenlukija.fi/ai-kuvat/",
-      "subject": "alueen eristys jatkuu",
-      "url": "https://uutistenlukija.fi/media/b7749c94b2273d410c8b476f7fafb95ed9c68ad87a8a1aeccb06f0b11d0b3e28.jpg"
+      "source_url": "https://unsplash.com/photos/a-blue-light-sitting-on-top-of-a-car-zF0JToEfmTQ?utm_source=uutistenlukija&utm_medium=referral",
+      "stock_provenance": {
+        "download_tracking": {
+          "successful": true,
+          "url": "https://api.unsplash.com/photos/zF0JToEfmTQ/download?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw5fHxwb2xpY2UlMjBjYXIlMjBibHVlJTIwbGlnaHR8ZW58MHwwfHx8MTc5ODMwODU4NHww"
+        },
+        "image_url": "https://images.unsplash.com/photo-1639865796267-b61a25aecc79?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw5fHxwb2xpY2UlMjBjYXIlMjBibHVlJTIwbGlnaHR8ZW58MHwwfHx8MTc5ODMwODU4NHww&w=1536&q=80&fm=jpg&fit=crop",
+        "photo_id": "zF0JToEfmTQ",
+        "photo_url": "https://unsplash.com/photos/a-blue-light-sitting-on-top-of-a-car-zF0JToEfmTQ?utm_source=uutistenlukija&utm_medium=referral",
+        "photographer": "(Augustin-Foto) Jonas Augustin",
+        "photographer_url": "https://unsplash.com/@augustinfoto?utm_source=uutistenlukija&utm_medium=referral",
+        "provider": "unsplash",
+        "query": "police car blue light",
+        "retrieved_at": "2026-12-26T18:09:46Z"
+      },
+      "stock_provenance_sha256": "1485b34a8040ca501178507b31c9155ed3b0489857a55759c4c37a9694e61c2e",
+      "url": "https://images.unsplash.com/photo-1639865796267-b61a25aecc79?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw5fHxwb2xpY2UlMjBjYXIlMjBibHVlJTIwbGlnaHR8ZW58MHwwfHx8MTc5ODMwODU4NHww&w=1536&q=80&fm=jpg&fit=crop"
     },
     "paragraphs": [
       {
         "source_ids": [
           "A"
         ],
-        "text": "Puolustusvoimat räjäytti ohjuksen suunnitellusti, Oulun poliisilaitos kertoi perjantaina 25. joulukuuta. Poliisin mukaan räjäytyksestä ei aiheutunut henkilö- tai omaisuusvahinkoja."
+        "text": "Ampuminen tapahtui Viertolantiellä Kouvolassa 23. joulukuuta. Poliisi otti tapahtumapaikalta kiinni yhden henkilön, ja vangitsemispäätös tuli kaksi päivää ampumisen jälkeen."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Rajoitukset jatkuvat, koska alueella tehdään edelleen teknistä tutkintaa. Poliisi ei ilmoittanut niille päättymisaikaa."
+        "text": "Oikeus hyväksyi päätöksellään poliisin vaatimuksen epäillyn vangitsemisesta."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Vastuu on jaettu kahdelle poliisiyksikölle. Oulun poliisilaitos johtaa toimintaa alueella, ja keskusrikospoliisi johtaa tapauksen tutkintaa."
+        "text": "Poliisi ei tässä vaiheessa kerro tapauksesta enempää, koska esitutkinta jatkuu."
       }
     ],
-    "summary": "Pyhäjärvellä alas ammutun ohjuksen raivaus ei vielä poistanut rajoituksia: alueen eristys ja lentokielto ovat poliisin mukaan voimassa, kunnes toisin ilmoitetaan.",
-    "title": "Pyhäjärven ohjus räjäytettiin, alueen eristys jatkuu"
+    "summary": "Käräjäoikeus vangitsi epäillyn todennäköisin syin kahdesta murhan yrityksestä, kertoo Kaakkois-Suomen poliisi. Rikosepäilyn tutkinta on kesken.",
+    "title": "Kouvolan ampumisesta epäilty vangittiin joulupäivänä"
   },
   "review": {
     "approved": true,
-    "draft_sha256": "c00ef33158bfae76c5a831655f4a3249b75af1f31c0255d6f77a6e93e293b494",
+    "draft_sha256": "70f00539ec9512b7de7d72df3414b89234c1448bc5e47691dc3a085432906d59",
     "fixable": false,
     "reasons": [
-      "Otsikko 'Pyhäjärven ohjus räjäytettiin, alueen eristys jatkuu' on noin 52 merkkiä eli alle 60 merkin tavoitteen. Paikka ja kohde ovat heti alussa, eikä otsikossa ole varoitusväriä tai jargonia. Lähde A tukee molempia osia: Puolustusvoimat räjäytti ohjuksen, ja alueen eristys on voimassa.",
-      "Ingressi on lähteen A mukainen. Pyhäjärvi ja alas ammuttu ohjus ilmenevät A:n otsikosta, ja leipäteksti kertoo eristyksen ja lentokiellon olevan voimassa, kunnes toisin ilmoitetaan. Ehto on säilytetty täsmällisesti, ja väite on merkitty poliisin kertomaksi.",
-      "Kappale 1 (A): Puolustusvoimien suunnitelmallinen räjäytys ja se, ettei henkilö- tai omaisuusvahinkoja aiheutunut, ovat lähteessä. Vahingottomuus on esitetty poliisin väitteenä, ei riippumattomasti vahvistettuna. Päiväys perjantai 25. joulukuuta vastaa A:n julkaisuaikaa 2026-12-25 klo 18.28.",
-      "Kappale 2 (A): syy-yhteys on lähteen oma, sillä A:n mukaan tekninen tutkinta jatkuu, 'joten' eristys ja lentokielto ovat voimassa. Kappale lisää ingressiin rajoitusten syyn. Maininta puuttuvasta päättymisajasta on yksittäinen, lukijalle olennainen käytännön tieto eikä puutteiden täyteluettelo.",
-      "Kappale 3 (A): Oulun poliisilaitos johtaa toimintaa alueella ja keskusrikospoliisi tapauksen tutkintaa, kuten lähteessä. Virke on lähellä lähteen sanamuotoa, mutta se on lyhyt tosiasiatieto. RIGHTS-asiakirja sallii tekstiaineiston käytön hyvän tavan mukaisesti, ja kaupallisen käytön kielto jää julkaisijan noudatettavaksi.",
-      "Uutisarvo ja käytännön apu: juttu ei ole pelkkä päättynyt häiriö, koska eristys ja lentokielto jatkuvat räjäytyksen jälkeen. Juttu jäsentää tiedotteen jatkuvien rajoitusten ympärille. Omaa vertailua siinä ei ole, eikä lähde tarjoa siihen lukuja.",
-      "Seuraava tarkistuspäivä ei ole tiedossa: lähde A sanoo vain 'kunnes toisin ilmoitetaan'. Luonnos ei arvaa päivää eikä lupaa seurantaa. Rajoitusten voimassaolo perustuu 25.12. tiedotteeseen, eikä myöhempää tilannetta voi todeta tästä aineistosta.",
-      "Lähteiden riittävyys: ainoa uutislähde A on toiminnasta alueella vastaavan viranomaisen tuore tiedote, ja se kantaa yksin otsikon, ingressin, avauksen ja ytimen. Related-lähteitä ei ole, joten muun median mukaelmaa, ristiriitaisia lukuja tai näennäistä kaksoisvahvistusta ei esiinny. Kaikki source_ids-merkinnät viittaavat oikein lähteeseen A.",
-      "Luonnos ei nimeä tai tee tunnistettavaksi yksityishenkilöitä. Se ei myöskään spekuloi ohjuksen alkuperällä, ampujalla tai tapahtuman syyllä, joista lähde ei kerro. Kieli on neutraalia ja ymmärrettävää, eikä tekstissä ole teknistä metadataa, raakoja verkko-osoitteita tai erillistä lähderiviä.",
-      "Kuva: AI-kuvitus vastaa korkeimmalle sijoitettua turvallista konseptia 'alueen eristys jatkuu' ja liittyy suoraan otsikkoon ja kappaleeseen 2. Haut on kirjattu kaikille kolmelle konseptille, ja löytyneet kuvat jäivät alle vähimmäispisteiden 8 (6 ja 4). Erillinen pikselitarkistus hyväksyi kuvan pistein 9, eikä siinä ole ihmisiä tai luettavaa tekstiä.",
-      "Kuvatiedot ovat yhtenevät luonnoksessa ja lähdepaketissa, ja kuvan tiiviste b7749c94b2273d410c8b476f7fafb95ed9c68ad87a8a1aeccb06f0b11d0b3e28 on sama kuvatietueessa, pikselitarkistuksessa ja valintanäytössä. Kuvateksti 'AI-generoitu kuva. Ei valokuva tapahtumasta.' ja merkintä AI-kuvitus ovat asianmukaiset. Poliisin omia kuvia ei käytetä."
+      "Otsikko 'Kouvolan ampumisesta epäilty vangittiin joulupäivänä' on noin 52 merkkiä eli alle 60 merkin tavoitteen. Paikka on heti alussa, ja ydin on täsmällinen. Lähde A tukee sitä: sen otsikossa mainitaan Kouvolan ampumistapaus, ja tekstin mukaan käräjäoikeus vangitsi epäillyn joulupäivänä.",
+      "Ingressin keskeinen väite vastaa lähdettä A: epäilty on vangittu todennäköisin syin kahdesta murhan yrityksestä. Tieto on merkitty Kaakkois-Suomen poliisin kertomaksi, epäilyn aste on säilytetty eikä syyllisyyttä väitetä todetuksi. Tutkinnan keskeneräisyys on myös lähteessä.",
+      "Kappale 1 on tuettu lähteestä A: Viertolantie, 23. joulukuuta ja yhden henkilön kiinniotto tapahtumapaikalta. Jutun oma aikavertailu 'kaksi päivää ampumisen jälkeen' on oikein, koska ampuminen tapahtui 23.12. ja vangitseminen joulupäivänä 25.12.",
+      "Kappaleet 2 ja 3 on tuettu lähteestä A: käräjäoikeus hyväksyi poliisin vangitsemisvaatimuksen, eikä poliisi tiedota enempää esitutkinnan keskeneräisyyden vuoksi. Molemmat tuovat ingressiin uuden tiedon, joten kyse ei ole pelkästä toistosta. Syy-yhteys on lähteen oma.",
+      "Uusi vaikutus on tuomioistuimen vangitsemispäätös, joka vie tutkinnan uuteen vaiheeseen. Kyse ei ole päättyneestä häiriöstä. Lähde on julkaistu 26.12.2026, joten juttu on ajankohtainen. Lähde ei ilmoita seuraavaa tarkistuspäivää, esimerkiksi syytteen nostamisen määräaikaa, eikä luonnos arvaa sellaista.",
+      "Juttu on lyhyt, mutta pituus vastaa niukkaa lähdettä. Luonnos ei lisää motiivia, tekotapaa, uhrien vammoja tai muita vahvistamattomia tietoja. Teksti on muotoiltu omin sanoin, neutraalisti ja ymmärrettävästi, ilman teknistä metadataa, puutelueteloa tai lähderiviä leipätekstissä.",
+      "Epäiltyä, uhreja tai todistajia ei nimetä, eikä heistä kerrota ikää, sukupuolta tai muita tunnistavia tietoja. Kadunnimi on poliisin itse julkaisema tapahtumapaikka.",
+      "Ainoa lähde A on asian tutkinnasta vastaavan poliisilaitoksen oma tiedote, ja se kantaa yksin otsikon, ingressin ja kaikki kappaleet. Käräjäoikeuden päätös tunnetaan paketissa vain poliisin kertomana, ja ingressi osoittaa tämän. Muita uutislähteitä ei ole, eikä luonnos väitä saaneensa riippumatonta vahvistusta. Kappaleiden source_ids-merkinnät ovat oikein.",
+      "RIGHTS-asiakirja sallii poliisi.fi-sivuston tekstiaineiston käytön hyvän tavan mukaisissa asiayhteyksissä ja toivoo lähteen mainitsemista. Poliisi mainitaan lähteenä ingressissä, eikä poliisin kuvia käytetä. Ehdot kieltävät kaupallisen käytön; paketti ei sisällä tietoa palvelun kaupallisuudesta, joten tämä arvio ei vahvista sitä ehtoa.",
+      "Kuva on todellinen Unsplash-valokuva, jonka tiedoissa ovat kuvaaja, lähdesivu, lisenssi ja onnistunut latausseuranta. Tarkan kuvan arvio on hyväksytty pistein 8/10: siinä näkyy sininen hälytysvalo auton katolla, mikä liittyy konkreettisesti poliisin tutkimaan ampumistapaukseen. Kuvassa ei havaittu ihmisiä, aseita eikä luettavaa tekstiä. Lumen ja talvikadun puuttuminen ei ole hylkäysperuste.",
+      "Kuvateksti ilmoittaa selvästi, että kyse on kuvituskuvasta, joka ei esitä uutisen tapahtumaa. Kolme järjestettyä kuvakonseptia ja niiden haut on kirjattu. Kuvatietue on luonnoksessa ja lähdepaketissa sama, ja kuvan sekä artikkelitekstin tunnisteet täsmäävät arvio- ja valintatiedoissa."
     ]
   },
   "hosting": {
@@ -6772,12 +7124,12 @@
       "usage": {
         "redirects": 1461,
         "dynamic_redirects": 0,
-        "files": 6084,
+        "files": 6085,
         "largest_file": 6430914,
         "header_rules": 4,
         "redirect_line_chars": 170,
         "header_line_chars": 52,
-        "total_size": 972935962
+        "total_size": 972965539
       },
       "limits": {
         "redirects": 2000,
