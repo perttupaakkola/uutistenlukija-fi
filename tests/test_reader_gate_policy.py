@@ -114,7 +114,10 @@ class DifferentialGate(unittest.TestCase):
         for entry in doc['entries']:
             self.assertTrue(entry['reason']);self.assertTrue(entry['selector']);self.assertTrue(entry['rules'])
             self.assertNotIn('expires',entry);self.assertNotIn('signature',entry)
-        self.assertEqual(len(doc['entries']),5)
+        self.assertEqual(len(doc['entries']),6)
+        # Only one entry may approve hidden text, and only for warning rows.
+        self.assertEqual([e['selector'] for e in doc['entries'] if 'hidden-text' in e['rules']],
+                         ['.portal-alert-row .portal-feed-item__body>p:not(.portal-feed-item__meta)'])
 
     def test_every_section_colour_of_the_lead_label_is_approved_and_nothing_else(self):
         # 23 Dec: a weather story led the front page and its blue label counted as a non-white area.

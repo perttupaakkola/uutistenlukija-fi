@@ -92,7 +92,8 @@ to emulate the fresh browser used by each release call.
 
 `reader_design.json` is the small reviewed design file. Exceptions require a
 component selector, rule and reason, with exact approved paint where applicable:
-dark footer, photo labels, small amber badge and navy pills/actions. They do not
+dark footer, photo labels, small amber badge, navy pills/actions and the headline-only
+warning rows in story lists. Approved elements do not count as opportunities. They do not
 waive contrast for solid surfaces, dark cream boxes or unreviewed content boxes.
 Responsive duplicates require visible identical text or a visible matching link
 target on the same page. Only short (at most four lines) card summaries using a

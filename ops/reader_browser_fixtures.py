@@ -335,6 +335,28 @@ class RevisedRenderedRules(unittest.TestCase):
         self.assertIn('nonwhite-light-surface',self.rules('<footer class="site-footer">Alatunniste</footer>','footer{background:#fffdf9}'))
         self.assertIn('nonwhite-light-surface',self.rules('<section>Laatikko</section>','section{background:rgb(16,17,20);color:white}'))
 
+    def test_warning_row_is_headline_only_by_design_but_other_rows_are_still_measured(self):
+        # 26 Dec 2026: the first warning among the newest stories woke the fixer; the page was fine.
+        warning=('<article class="portal-feed-item portal-feed-item--no-image portal-alert-row"><div class="portal-feed-item__body">'
+            '<p class="portal-feed-item__meta"><a href="/categories/kotimaa/">Kotimaa</a> 25.12.2026 klo 20.01</p>'
+            '<h2><span class="portal-alert-label">Sää</span> <a href="/uutiset/huonon-ajokelin-riski/">Huonon ajokelin riski 16 alueella maanantaista tiistaihin</a></h2>'
+            '<p>Lumi- tai räntäsade voi heikentää ajokeliä paikoin maan keski- ja pohjoisosassa joulun jälkeisen viikon alussa.</p></div></article>')
+        story=('<article class="portal-feed-item"><div class="portal-feed-item__body"><p class="portal-feed-item__meta">25.12.2026 klo 13.31</p>'
+            '<h2><a href="/uutiset/imatran-laskutustietoja/">Imatran laskutustietoja on voinut vuotaa</a></h2>'
+            '<p>Imatran kaupungin laskutustietoja on voinut päätyä ulkopuolisille.</p></div></article>')
+        css=(Path(reader.__file__).parents[1]/'static/styles/03-cards.css').read_text()
+        def hidden(body,extra='',width=1366):
+            return [f for f in self.measure(body,css+extra,width)['findings'] if f['rule']=='hidden-text']
+        self.assertEqual(hidden(warning+story),[])
+        self.assertFalse(self.cdp.evaluate("document.querySelector('.portal-alert-row h2+p').checkVisibility()"))
+        # An ordinary summary that disappears is a fault, and all of the ordinary rows share it.
+        lost=hidden(warning+story,'.portal-feed-item h2+p{display:none!important}')
+        self.assertEqual([(f['count'],f['opportunities'],f['samples'][0]['text'][:6]) for f in lost],[(1,1,'Imatra')])
+        # On phones summaries stay hidden; the share is the same with and without a warning in the list.
+        self.assertEqual([[(f['count'],f['opportunities']) for f in hidden(body,width=390)] for body in (story,warning+story)],[[(1,1)]]*2)
+        # A warning without its headline tells the reader nothing.
+        self.assertIn('Huonon ajokelin',' '.join(s['text'] for f in hidden(warning+story,'.portal-alert-row h2{display:none!important}') for s in f['samples']))
+
     def test_unreadable_main_refuses_but_visible_story_index_is_readable(self):
         self.assertIn('unreadable-page',self.rules('<h1>Uutinen</h1><p>'+('Piilotettu artikkeli. '*40)+'</p>','p{display:none}'))
         self.assertIn('unreadable-page',self.rules('<h1>Uutinen</h1><p>'+('Piilotettu artikkeli. '*40)+'</p>','p{font-size:0}'))

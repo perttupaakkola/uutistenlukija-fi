@@ -39,8 +39,11 @@
     for(let n=e.parentElement;(!r.width||!r.height)&&n;n=n.parentElement)r=n.getBoundingClientRect();
     return {x:r.x+scrollX,y:r.y+scrollY,width:r.width,height:r.height};
   }
+  const approved=new Map();
   function add(rule,e,message,details={}) {
-    if(accepted(rule,e,details))return;
+    if(accepted(rule,e,details)){
+      const key=rule+'|'+component(e);if(!approved.has(key))approved.set(key,new Set());approved.get(key).add(e);return;
+    }
     const name=component(e),row={selector:selector(e),component:name,message,box:box(e),...details};
     const identity=rule+'|'+name;if(!groups.has(identity))groups.set(identity,{rule,component:name,samples:[]});groups.get(identity).samples.push(row);
   }
@@ -345,7 +348,10 @@
   const opportunities={};for(const e of document.querySelectorAll('body *')){const c=component(e);opportunities[c]=(opportunities[c]||0)+1;}
   for(const {rule,component,samples} of groups.values()){
     const unique=[...new Map(samples.map(s=>[s.selector+'|'+(s.word||s.text||''),s])).values()];
-    findings.push({rule,component,message:unique[0].message,selector:unique[0].selector,box:unique[0].box,count:unique.length,opportunities:opportunities[component]||1,samples:unique});
+    // An approved element cannot fail, so it is no opportunity either. Otherwise the failure
+    // share would move with the number of warnings in the list instead of with the code.
+    const open=Math.max(1,(opportunities[component]||1)-(approved.get(rule+'|'+component)?.size||0));
+    findings.push({rule,component,message:unique[0].message,selector:unique[0].selector,box:unique[0].box,count:unique.length,opportunities:open,samples:unique});
   }
   window.__readerComponent=component;
   return {findings,tokens,dates,tables,links,images,unmeasuredContrast,title:document.title,

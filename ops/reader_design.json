@@ -62,6 +62,14 @@
         "rgb(8, 40, 103)"
       ],
       "reason": "Reviewed navy pills and action controls; this does not approve navy page or content-box backgrounds."
+    },
+    {
+      "component": "compact weather and road warning row",
+      "selector": ".portal-alert-row .portal-feed-item__body>p:not(.portal-feed-item__meta)",
+      "rules": [
+        "hidden-text"
+      ],
+      "reason": "In the latest and category lists a warning shows only its time, label and headline link (approved 22 December 2026). Its summary is on the story page. Other rows' summaries and every headline are still measured."
     }
   ]
 }
