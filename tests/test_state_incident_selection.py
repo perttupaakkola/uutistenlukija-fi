@@ -13,6 +13,28 @@ RELEASES = json.loads((Path(__file__).parent / 'fixtures' / 'official_sources'
                        / 'state_incidents_2026.json').read_text())
 
 
+# The same Russian aircraft off Porvoo, told by the ministry (published 26 Dec) and the Border Guard.
+AN124 = json.loads((Path(__file__).parent / 'fixtures' / 'official_sources'
+                    / 'same_incident_two_sources_20261226.json').read_text())
+
+
+def packet(provider, source):
+    key = 'url:' + source['url']
+    return {'sources': [source], 'fixture': False, 'story_key': key,
+            'publication_basis': {'policy': 'official-text-v1', 'provider': provider,
+                                  'source_sha256': digest(source['text']),
+                                  'source_fields_sha256': digest(source), 'story_key': key}}
+
+
+class Rows:
+    """The one query selection.inventory() makes."""
+    def __init__(self, *rows):
+        self.db, self.rows = self, rows
+
+    def execute(self, *_):
+        return self.rows
+
+
 def decide(source):
     key = 'url:' + source['url']
     packet = {'sources': [source], 'fixture': False, 'story_key': key,
@@ -56,6 +78,49 @@ class StateIncidentSelectionTests(unittest.TestCase):
                      'Epäilty alueloukkaus, miestä epäillään vakoilusta',
                      'Poliisi epäilee miestä drooni-iskusta'):
             self.assertEqual(consequence.hold(text), 'sensitive-or-unverified', text)
+
+    def test_every_inflection_of_a_suspected_violation_accuses_nobody(self):
+        """26 Dec 2026, 11:41 UTC: held for "vastaavankaltaisia epäiltyjä alueloukkauksia"."""
+        for text in ('Samalla alueella on tutkittu epäiltyjä alueloukkauksia myös aiemmin',
+                     'Rajavartiolaitos tutkii 23.12.2026 tapahtunutta epäiltyä alueloukkausta',
+                     'Hyökkäys oli epäilty drooni-isku',
+                     'Epäillyt alueloukkaukset lisääntyivät', 'Tutkinta epäillyistä ilmatilan loukkauksista',
+                     'Epäily alueloukkauksesta Suomenlahdella', 'Epäillyissä alueloukkauksissa oli kyse koneista',
+                     'Epäil\u00adtyjä alue\u00adlouk\u00adkauk\u00adsia tutkitaan',
+                     'Rajavartiolaitos epäilee venäläisen sotilaskoneen loukanneen Suomen ilmatilaa'):
+            self.assertEqual(consequence.hold(text), '', text)
+        for text in ('Epäillyt drooni-iskusta vangittiin', 'Poliisi etsii epäiltyä drooni-iskusta',
+                     'Epäillyn drooni-iskun tekijä vangittiin', 'Epäilty ilmatilan loukkauksesta on kuultu',
+                     'Rajavartiolaitos epäilee miehen loukanneen Suomen ilmatilaa'):
+            self.assertEqual(consequence.hold(text), 'sensitive-or-unverified', text)
+
+    def test_one_incident_from_two_authorities_is_one_story(self):
+        now = timestamp('2026-12-26T11:41:43Z')
+        first, second = packet('valtioneuvosto', AN124['valtioneuvosto']), packet('epressi', AN124['epressi'])
+        for item in (first, second):  # whichever is read first is picked at once
+            decision = consequence.assess(item, now)
+            self.assertEqual((decision.rejection, decision.total, decision.eligible), ('', 8, True))
+
+        def events(status, publication):
+            return selection.inventory(Rows((json.dumps(first), first['sources'][0]['url'], first['story_key'],
+                                             status, publication)))[1]
+        for state in (('rendered', 'deployed'), ('ready', None), ('approved', None)):
+            self.assertEqual(consequence.assess(second, now, events(*state)).rejection, 'duplicate-event', state)
+        for state in (('rejected', None), ('failed', None), ('rendered', 'failed')):
+            self.assertTrue(consequence.assess(second, now, events(*state)).eligible, state)
+
+    def test_news_about_a_told_incident_is_a_new_story(self):
+        now, source = timestamp('2026-12-26T12:00:00Z'), AN124['epressi']
+        events = {consequence.event_key(packet('valtioneuvosto', AN124['valtioneuvosto']))}
+        for change in ({'text': source['text'] + '\nTutkinnassa selvisi, että kone oli eksynyt.'},
+                       {'text': source['text'].replace('25.12.2026', '26.12.2026')},
+                       {'text': source['text'].replace('Porvoon', 'Hangon')},
+                       {'published_at': '2026-12-29T10:00:00+02:00'}):
+            changed = dict(source, **change)
+            self.assertNotEqual(changed, source)
+            self.assertEqual(consequence.assess(packet('epressi', changed), now, events).rejection, '', change)
+        for source in RELEASES.values():  # the missile of 23 Dec: every release told something new
+            self.assertIsNone(consequence.incident_key(source), source['title'])
 
     def test_an_incident_leads_the_front_page_over_a_mild_weather_advisory(self):
         """25 Dec 2026, 21.31: the lead was a yellow road-weather advisory for Monday."""

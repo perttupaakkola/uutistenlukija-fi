@@ -97,7 +97,9 @@ def inventory(store):
                                 and isinstance(source.get("text"), str)):
                             excluded.add("body:" + press_wire_body_key(source["text"]))
             key = consequence.event_key(packet)
-            if key:
+            # An incident whose first story never appeared may still be told from another source.
+            if key and not (key[1] == "state-incident" and
+                            (status in ("rejected", "failed") or publication == "failed")):
                 events.add(key)
         except (AttributeError, KeyError, TypeError, ValueError):
             continue

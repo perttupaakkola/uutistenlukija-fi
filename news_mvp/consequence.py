@@ -137,9 +137,14 @@ _STOPPED = re.compile(r"pois käytöstä|viiväst|viivet|estää|keskeyt|käytt�
 
 # The state's own wording for an incident ("epäilty alueloukkaus"). It accuses no person, so it
 # is taken out before the allegation check; the same words about a person stay held.
+# Every inflection counts (26 Dec 2026: "vastaavankaltaisia epäiltyjä alueloukkauksia"). Only "epäilty
+# drooni-iskusta" is a person: there the word for the act stands in another case than "epäilty".
+_STATE_ACT = r"(?:alueloukkau|ilmatilaloukkau|ilmatilan loukkau|drooni-?isku|drooni-?hyökkäy)(?!\w*\s+tekij)\w*"
 _STATE_SUSPICION = re.compile(
-    r"\bepäil(?:ty|tyä|tynä|lyn|lystä|tyyn)\s+(?:alueloukkau|ilmatilaloukkau|ilmatilan loukkau|"
-    r"drooni-?isku|drooni-?hyökkäy)\w*|"
+    r"\bepäil(?:lyi?stä|y(?:t|n|ä|jä|jen|stä|istä)?)\s+" + _STATE_ACT + r"|"
+    r"\bepäil[tl]y\w*\s+(?!(?:ilmatilan\s+)?[\w-]+(?:ks[ei]|skui?)st[aä]\b)" + _STATE_ACT + r"|"
+    r"\bepäil(?:lään|tiin|ee|evät)\s+(?:[\w-]+\s+){0,3}?[\w-]*(?:kone|aluks|droon|lennok|ohjuks)\w*\s+"
+    r"loukanneen \w*\s?(?:ilmatila|aluevesi|alue)\w*|"
     r"\bepäillään loukanneen \w*\s?(?:ilmatila|aluevesi|alue)\w*|"
     r"\bepäillä(?:än|\w*) (?:alueloukkau|ilmatilaloukkau)\w*", re.I)
 _STATE_INCIDENT = re.compile(
@@ -157,8 +162,35 @@ _STATE_BACKGROUND = re.compile(
 
 def state_incident(title, body):
     """An authority's report of an actual airspace, territorial or drone incident."""
+    title, body = title.replace("\u00ad", ""), body.replace("\u00ad", "")
     return bool(_STATE_INCIDENT.search(title) and _STATE_INCIDENT_HAPPENED.search(title + "\n" + body)
                 and not _STATE_BACKGROUND.search(title))
+
+
+_VIOLATED = re.compile(r"\bloukanneen\s+((?:Suomen\s+)?(?:ilmatila|aluevesi|alue)[^\n;]{5,160}?\b\d{1,2}\.\d{1,2}\.20\d\d)", re.I)
+_INCIDENT_STAGE = re.compile(
+    r"(?:tutkin\w*|selvity\w*) (?:on )?(?:valmistunut|valmistui|päättynyt|päättyi)|\bselvisi\b|\bselvinnyt\b|"
+    r"\bvahvist(?:ui|unut|aa|i)\b|syyttäj|syyteharkin|\balas\b|\bammut|\bpudon|\bloukkaantu|\bkuol", re.I)
+
+
+def incident_key(source):
+    """The place and time words of a first report, which the ministry and the Border Guard share.
+
+    Both tell the same violation ("loukanneen Suomen ilmatilaa Suomenlahdella, Porvoon edustalla
+    perjantai-iltana 25.12.2026"). A finding, a shoot-down or a report three days later is new.
+    """
+    text = (source.get("title", "") + "\n" + source.get("text", "")).replace("\u00ad", "")
+    if not state_incident(source.get("title", ""), source.get("text", "")) or _INCIDENT_STAGE.search(text):
+        return None
+    published = _event_day(source.get("published_at"))
+    told = {" ".join(re.findall(r"\w+", match[1].casefold())): match[1] for match in _VIOLATED.finditer(text)}
+    if not published or len(told) != 1:
+        return None
+    words, phrase = next(iter(told.items()))
+    days = {day for day, _ in _dates(phrase, published)}
+    if len(days) != 1 or not 0 <= (published - next(iter(days))).days <= 2:
+        return None
+    return (words, "state-incident", days.pop().isoformat())
 
 
 # A police force's own report of a serious local event. From 14 to 25 December 2026 every police
@@ -307,6 +339,7 @@ def wire_rank(title, lead=""):
 
 def hold(text):
     """Headlines are negative signals only, never evidence for publication."""
+    text = text.replace("\u00ad", "")  # ePressi hyphenates words
     if _RISK.search(_STATE_SUSPICION.sub(" ", text)):
         return "sensitive-or-unverified"
     if _ENDED.search(text) and not (
@@ -390,6 +423,9 @@ def _event_day(value):
 def event_key(packet):
     """Never use an issuer, fetch day or a shared place alone as event identity."""
     source = (packet.get("sources") or [{}])[0]
+    incident = incident_key(source)
+    if incident:
+        return incident
     title = source.get("title", "")
     text = source.get("text", "")
     subject = continuations.subject(packet, {"title": title})
