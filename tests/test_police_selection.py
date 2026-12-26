@@ -42,6 +42,15 @@ class PoliceSelectionTests(unittest.TestCase):
             with self.subTest(source['title']):
                 self.assertFalse(decide(source).eligible)
 
+    def test_a_crash_is_judged_by_its_text_not_by_its_headline(self):
+        title = 'Liikenneonnettomuus Nakkilassa'
+        self.assertEqual(consequence.police_event(title), 'event')  # opened
+        self.assertEqual(consequence.police_event(title, 'Kuljettaja menehtyi onnettomuudessa.'), 'grave')
+        self.assertEqual(consequence.police_event(title, 'Yksi ihminen loukkaantui vakavasti.'), 'event')
+        for text in ('Kukaan ei loukkaantunut vakavasti.', 'Peltivahingoilta ei vältytty.',
+                     'Vakavilta loukkaantumisilta vältyttiin.', 'Onnettomuudessa menehtyi kaksi nuorta.'):
+            self.assertEqual(consequence.police_event(title, text), '', text)
+
     def test_a_child_or_family_in_the_text_overrides_the_headline(self):
         source = RELEASES['pick'][3]
         for words in ('Autossa oli 12-vuotias lapsi.', 'Epäilty on uhrin puoliso.', 'Uhri oli alaikäinen.'):

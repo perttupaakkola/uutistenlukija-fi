@@ -198,7 +198,7 @@ def incident_key(source):
 # allegations. The writer and reviewer rules still forbid identifying anyone.
 _POLICE_GRAVE = re.compile(
     r"\bhenkiriko|\btapo(?:n|sta|ksi)\b|\btappo|\bmurha|puuko|teräase|ampuma-ase|ampumi|räjäh|"
-    r"\bkuol(?:i|lut|emaan|ettava)|\bmenehty|työtapaturma|vakava\w* (?:liikenne)?onnettomuu|"
+    r"\bkuol(?:i|lut|emaan|ettava)|\bmenehty|kuolonkolar|työtapaturma|vakava\w* (?:liikenne)?onnettomuu|"
     r"\bohju(?:s|ks)|risteilyohju|\balas am[mp]u|miehittämät\w* ilma-alu", re.I)
 _POLICE_EVENT = re.compile(
     _POLICE_GRAVE.pattern + r"|väkivalta(?:rikos|riko|teko|tilan)|väkivallante|ryöst(?!äytymi)|tulipalo|rakennuspalo|"
@@ -213,12 +213,27 @@ _POLICE_ROUTINE = re.compile(
 # automatically, whatever else the release says.
 _POLICE_PROTECTED = re.compile(
     r"seksuaal|raisk|sukuelim|paritu|ihmiskaup|itsemurh|itsetuho|\blaps(?!etta)|\blaste|alaikäi|"
-    r"\btyttö|\btytö|\bpoika|\bpojan|\bpojat|\bpoik(?:ia|ien)|\bnuor(?:i|en|et|ten|ia|uko|ehko)|"
+    r"\btyttö|\btytö|\bpoika|\bpojan|\bpojat|\bpoik(?:ia|ien)|\bnuor(?:i|en|et|ta|ten|ia|uko|ehko)|"
     r"\b(?:\d|1[0-7])(?:\s*[–-]\s*\d+)?[- ]vuoti|vauva|koulun|koulussa|koululla|päiväko|"
     r"lähisuh|parisuh|perhe|puoliso|avopuoli|avovaimo|avomie|vaimo|aviomie|äiti|isänsä|yksityisasun|"
     r"parvekke|junan alle|jäi junan|vainaj|kuolleena|hoivakot|vanhainkod|selviämishoi", re.I)
+# "Liikenneonnettomuus Nakkilassa" names a place, not the death of 26 Dec 2026: only the text tells
+# how a crash ended. About ten fatal ones were passed over unread from September to December.
+_POLICE_CRASH = re.compile(r"onnettomuu|kolar|ulosaj|törmä|suistu|yliaj|päälleaj", re.I)
+_CRASH_DEATH = re.compile(r"\bmenehty|\bkuol(?:i|lut|leet|ema)|\bkuolon|\bsurmansa", re.I)
+_CRASH_INJURY = re.compile(
+    r"\bvakav\w*\s+(?:\w+\s+)?(?:loukkaantu|vammo|henkilövahin)|loukkaantu\w*\s+(?:\w+\s+)?vakava|"
+    r"hengenvaaral", re.I)
+_CRASH_NOT = re.compile(r"\b(?:ei|eivät|ilman|välty\w*|olisi|vuosittain|vuodessa)\b", re.I)
 _POLICE_APPEAL = re.compile(
     r"pyytää (?:\w+ ){0,4}(?:havainto|vihje|yhteydeno|ottamaan|välttämään)|havain(?:toja|noista)|vihjee|varoittaa", re.I)
+
+
+def _crash_outcome(body):
+    told = [part for part in re.split(r"(?<=[.!?])\s+|\n", body) if not _CRASH_NOT.search(part)]
+    if any(_CRASH_DEATH.search(part) for part in told):
+        return "grave"
+    return "event" if any(_CRASH_INJURY.search(part) for part in told) else ""
 
 
 def police_event(title, body=""):
@@ -228,7 +243,9 @@ def police_event(title, body=""):
     if _POLICE_FOUND.search(title):
         return "found"
     if not _POLICE_EVENT.search(title):
-        return ""
+        if not _POLICE_CRASH.search(title):
+            return ""
+        return _crash_outcome(body) if body else "event"  # a bare headline is worth opening
     return "grave" if _POLICE_GRAVE.search(title) else "event"
 
 
