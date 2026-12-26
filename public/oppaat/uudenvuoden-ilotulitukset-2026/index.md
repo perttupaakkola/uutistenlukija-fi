@@ -1194,7 +1194,7 @@ Vantaan, Porvoon, Hyvinkään, Riihimäen, Salon, Kotkan, Haminan, Tuusulan ja N
 
 ## Jatka lukemista
 
-- [Joulu 2026 ja kauppojen aukioloajat](https://uutistenlukija.fi/oppaat/joulu-2026/)
+- [Kauppojen aukioloajat uutenavuotena](https://uutistenlukija.fi/oppaat/joulu-2026/)
 - [Arkipyhät 2027](https://uutistenlukija.fi/oppaat/pyhapaivat-2027/)
 - [Joulumarkkinat 2026](https://uutistenlukija.fi/oppaat/joulumarkkinat-2026/)
 - [Kauneimmat Joululaulut 2026](https://uutistenlukija.fi/oppaat/kauneimmat-joululaulut-2026/)

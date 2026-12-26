@@ -589,7 +589,7 @@ Tiedot on tarkistettu jäteyhtiöiden sivuilta 22.–26.12.2026. Taulukossa ovat
 
 ## Jatka lukemista
 
-- [Joulu 2026 ja kauppojen aukioloajat](https://uutistenlukija.fi/oppaat/joulu-2026/)
+- [Kauppojen aukioloajat uutenavuotena](https://uutistenlukija.fi/oppaat/joulu-2026/)
 - [Uudenvuoden ilotulitukset 2026](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/)
 - [Arkipyhät 2027](https://uutistenlukija.fi/oppaat/pyhapaivat-2027/)
 - [Kotimaan uutiset](https://uutistenlukija.fi/categories/kotimaa/)
