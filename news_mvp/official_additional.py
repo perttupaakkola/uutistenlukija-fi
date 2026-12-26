@@ -416,6 +416,10 @@ def press_wire_publisher_allowed(name,spec=None,*,provider=None):
  if re.search(r'\b(?:oyj?|ab)\b',folded):return False,'company'
  if provider=='epressi' and sports_federation(name):
   return True,'verified national sports federation'
+ if provider!='epressi':
+  # Bodies whose names do not say what they are (HSY, HSL, HUS, courts with bilingual names).
+  from .source_policy import BRANDED_PUBLIC_ISSUERS
+  if name in BRANDED_PUBLIC_ISSUERS:return True,'reviewed public body'
  shared=policy().get('press_wire_public_bodies',{})
  explicit={value.casefold() for value in shared.get('allowed_publishers',[])}
  explicit.update(value.casefold() for value in (spec or {}).get('allowed_publishers',[]))
@@ -547,7 +551,10 @@ def _sttinfo_parts(raw,url,now,*,archive=False):
   raise ValueError('Unreviewed STT Info item type: '+header[2])
  publisher=header[1].strip()
  meta_title=page.one('og:title')
- if title!=parse(raw,lambda t,a:t=='h1').text() or meta_title!=title+' | '+publisher:
+ # HSY writes hard spaces in headlines ("keitettävä\xa0Pohjois-Espoon"); the page text has plain ones.
+ plain=lambda value:' '.join(value.split())
+ if (plain(title)!=plain(parse(raw,lambda t,a:t=='h1').text()) or
+     plain(meta_title)!=plain(title+' | '+publisher)):
   raise ValueError('STT Info title or publisher mismatch')
  stamp,separator,zone=header[0].rpartition(' ')
  try:
@@ -661,7 +668,8 @@ def sttinfo_candidates(raw,spec,now,excluded,response,state_dir=None):
  def check():
   article=response(url,spec['hosts'])
   fields,page,publisher,reason=_sttinfo_parts(article,url,now)
-  if fields['title']!=feed_title:raise ValueError('STT Info feed/article title mismatch')
+  if ' '.join(fields['title'].split())!=' '.join(feed_title.split()):
+   raise ValueError('STT Info feed/article title mismatch')
   duplicate=_sttinfo_duplicate(feed_title,page,excluded,fields['text'])
   if duplicate:raise ValueError(duplicate)
   return article,publisher,reason

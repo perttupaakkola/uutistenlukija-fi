@@ -92,7 +92,25 @@ PUBLIC_ISSUERS = {
     "69821612": "Uudenmaan elinvoimakeskus",
     "1512": "VTV Valtiontalouden tarkastusvirasto",
     "69819818": "Vantaan ja Keravan hyvinvointialue",
+    "1865": "Suomen Pankki",  # central bank, under Parliament
+    "23980819": "HUS",  # joint municipal authority (HUS-yhtymä)
+    "3751": "Lääkealan turvallisuus- ja kehittämiskeskus Fimea",  # state agency
+    "3981": "Tasavallan presidentin kanslia",  # state office
+    "4346": "HSY",  # joint municipal authority (Helsingin seudun ympäristöpalvelut)
+    "4396": "HSL Helsingin seudun liikenne",  # joint municipal authority
+    "17712812": "Lapsiasiavaltuutettu",  # independent state authority
+    "69817948": "Helsingin hallinto-oikeus - Helsingfors förvaltningsdomstol",  # court
+    "69818512": "Korkein oikeus / Högsta domstolen",  # court
+    "69819223": "Valtion taloudellinen tutkimuskeskus VATT",  # state research institute
+    "69821084": "Helsingin työllisyyspalvelut",  # City of Helsinki service
+    "69821578": "Vanhusasiavaltuutettu/ Äldreombudsmannen",  # independent state authority
 }
+
+# Public bodies whose names pass no name rule, so the 22 December directory review never saw them
+# (26 December 2026: HSY could not have told its 1.2 million customers to boil their water).
+BRANDED_PUBLIC_ISSUERS = frozenset(PUBLIC_ISSUERS[key] for key in (
+    "1865", "23980819", "3751", "3981", "4346", "4396",
+    "17712812", "69817948", "69818512", "69819223", "69821084", "69821578"))
 
 # Pass the public-body name rule but were reviewed and declined (companies, associations,
 # foundations, abolished offices). Refused under their own label: a decision, not a gap.

@@ -222,6 +222,70 @@ def breach(title, body):
     return "disrupted" if _STOPPED.search(body) else ""
 
 
+# Danger to everyone in an area, told by the body responsible. On 10 Dec 2026 Huittinen told a
+# thousand residents to boil their tap water; no rule knew the words, so all six releases scored 0.
+_WATER = re.compile(
+    r"keittokehotu|(?:juoma|talous|hana|käyttö)?ve(?:si|ttä|den)\b.{0,30}\bkeitettävä|"
+    r"(?:juoma|talous|käyttö)ve(?:de|te|si|tt)\w*.{0,60}\b(?:saastu|bakteer|käyttökiel|kielletty|klooraus)|\bvedessä\b.{0,40}\bbakteer|"
+    r"veden ?käyttö.{0,40}\bkielletty", re.I)
+_WATER_TITLE = re.compile(r"ve(?:si|ttä|den|teen|dessä)|keittokehotu", re.I)
+_WATER_OVER = re.compile(
+    r"keittokehotu\w*.{0,60}\b(?:pur(?:etaan|ettiin|ettu|kanut|ku)|poist(?:etaan|ettu|unut)|päätty)|"
+    r"\bpurkanut\b.{0,30}keittokehotu|(?:käyttää|käytettävissä) (?:taas |jälleen )?normaalisti", re.I)
+_WATER_BACKGROUND = re.compile(
+    r"harjoitu|vuotta\b|verkosto\w* uusimi|hinna|hinnat|taksa|tutkimu|teknologia|liittouma|vinki|varautu|\bopas", re.I)
+_EMERGENCY = re.compile(
+    r"\b(?:suur)?(?:tuli|rakennus|teollisuushalli)pal(?:o|on|ossa|osta|oa)\b|\bpaloi\b|räjäh|kaasuvuo|"
+    r"\bsortu(?:i|nut|neen)|evakuoi|\bonnettomuu(?:s|den|dessa|desta)\b", re.I)
+_EMERGENCY_BACKGROUND = re.compile(
+    r"harjoitu|turvallisuu|varautu|ehkäi|kampanja|tilasto|vuosi\w*|tutkinta|tutkimu|koulutu|\bohje|opas|"
+    r"muistutta|valvon|tiedote$|kooste|yhteenveto|asiantuntij|suunnitelma|käräjäoikeu|syyte", re.I)
+_EMERGENCY_HAPPENED = re.compile(
+    r"\b(?:syttyi|syttynee|havaittiin|sattui|tapahtui|sortui|räjähti|evakuoitiin|evakuoitu|sammutet\w*|"
+    r"sammutti|siirrettiin|eristetty|rajattu|suljettu)", re.I)
+# "Raakavesikaivon epäillään saastuneen" suspects a well, not a person.
+_CAUSE_SUSPECTED = re.compile(
+    r"\bepäil(?:lään|tiin|ty)\b(?=[^.\n]{0,60}\b(?:saast|johtu|aiheutu|vuota|vuoto|vika|vian|saneeraus|kaivo|putk))|"
+    r"(?:lähteeksi|syyksi|syynä|aiheuttajaksi)\s+epäillään", re.I)
+_CRIME = re.compile(
+    r"poliisi|rikos|rikok|rikoks|tahalla|tuhotyö|ilkival|vahingonte|törkeä|saastutta|sabota|"
+    r"\bmie(?:s|stä|hen|het)\b|\bnai(?:nen|sta|sen)\b|\bhenkilö(?:ä|n)\b|\bepäilty\b", re.I)
+
+
+def public_danger(title, body=""):
+    """'water', 'water-over' or 'emergency' for a public body's own notice of a danger; '' otherwise."""
+    title, body = title.replace("\u00ad", ""), body.replace("\u00ad", "")
+    lead = title + "\n" + body[:900]
+    if _WATER_TITLE.search(title) and _WATER.search(lead) and not _WATER_BACKGROUND.search(title):
+        return "water-over" if _WATER_OVER.search(title) else "water"
+    if (_WATER_TITLE.search(title) and _WATER_OVER.search(title) and "keittokeho" in body[:900].casefold()):
+        return "water-over"
+    if (_EMERGENCY.search(title) and not _EMERGENCY_BACKGROUND.search(title)
+            and (not body or _EMERGENCY_HAPPENED.search(body))):
+        return "emergency"
+    return ""
+
+
+# A supreme or administrative court's ruling that reaches beyond its parties (who pays for a bank
+# scam, the Länsirata appeals). Criminal cases, leave to appeal and the court's own reports stay out.
+_COURT = re.compile(r"korkein oikeus|korkein hallinto-oikeus|hallinto-oikeus|markkinaoikeus|työtuomioistuin", re.I)
+_RULING = re.compile(
+    r"\b(?:kumosi|hylkäsi|hyväksyi|ratkaisi|ratkaissut|arvioi|linjasi|vahvisti|katsoi|määräsi|kielsi|"
+    r"antoi päätöksen)\b", re.I)
+_RULING_OUT = re.compile(
+    r"valituslu|toimintakertom|tutkimatta|rikos|rikok|rikoks|tuomittiin|tuomion|syyte|vangi|murha|tappo|"
+    r"kansanedustaj|entinen|\bns\.", re.I)
+
+
+def court_ruling(publisher, title):
+    return bool(_COURT.search(publisher) and _RULING.search(title) and not _RULING_OUT.search(title))
+
+
+def _danger_hold(text):
+    """The ordinary hold, except that a suspected cause without a crime accuses nobody."""
+    return hold(text if _CRIME.search(text) else _CAUSE_SUSPECTED.sub(" ", text))
+
+
 def wire_rank(title, lead=""):
     """How urgently a press-wire item must be opened: 5 state incident, 4 breach, 0 ordinary.
 
@@ -231,6 +295,8 @@ def wire_rank(title, lead=""):
     if hold(title):
         return 0
     if _STATE_INCIDENT.search(title) and not _STATE_BACKGROUND.search(title):
+        return 5
+    if public_danger(title, lead) in ("water", "emergency"):
         return 5
     if not _BREACH_BACKGROUND.search(title) and (
             _BREACH.search(title) or (_BREACH.search(lead) and _BREACH_HAPPENED.search(lead)
@@ -505,7 +571,7 @@ def preview(recipe):
     if _STATE_INCIDENT.search(title) and not _STATE_BACKGROUND.search(title):
         return 5
     if (_COST.search(title) or _DEADLINE.search(title) or _DECISION.search(title)
-            or _LOCAL_DECISION.search(title) or _BREACH.search(title)):
+            or _LOCAL_DECISION.search(title) or _BREACH.search(title) or public_danger(title)):
         return 4
     if provider == "fmi-warnings":
         if story_key.endswith((":Severe", ":Extreme")) or re.search(r"\b(?:oranssi|punai)", title, re.I):
@@ -570,7 +636,12 @@ def assess(packet, now, events=()):
     delay = (step.day - local_day).days if step else None
     deadline = step and step.kind == "deadline"
     police = police_event(title, body) if is_police(basis.get("provider")) else ""
-    danger = "" if police else hold(basis.get("topic_title", "")) or hold(text)
+    # Structured notices, sports and police have their own rules; a newsroom is never a primary.
+    hazard = ("" if police or is_police(basis.get("provider"))
+              or basis.get("provider") in ("fmi-warnings", "fintraffic-traffic", "stat", "earnings", "weekly-economy")
+              else public_danger(title, body))
+    danger = ("" if police else hold(basis.get("topic_title", ""))
+              or (_danger_hold(text) if hazard else hold(text)))
     if key and key in events:
         danger = "duplicate-event"
     elif packet.get("kind") == "explainer" and (
@@ -643,6 +714,21 @@ def assess(packet, now, events=()):
             if appeal:
                 action = (1, "Contact the police or avoid the area")
             consequence = "Police report a serious event or a resolved search in a named place"
+        elif provider == "sttinfo" and court_ruling(primary.get("publisher", ""), title):
+            audience = (2, "Everyone in the same position as the parties, or in the affected area")
+            pressure = (1, "New court ruling")
+            addition = (2, "State what the court decided, why, what follows and whether it can be appealed")
+            consequence = "A court settles a question that reaches beyond its parties"
+        elif hazard:
+            water = hazard != "emergency"
+            over = hazard == "water-over"
+            audience = (2, "Everyone who lives or works in the affected area")
+            pressure = (1, "The restriction ends") if over else (2, "Danger or restriction now")
+            addition = (2, "State the exact area, what to do, since when and when the next notice comes")
+            action = ((1, "Normal use again; follow any flushing advice") if over else
+                      (2, "Boil or fetch water as told") if water else (0, "No evidenced reader action"))
+            consequence = ("Tap water in a named area is unsafe or safe again" if water else
+                           "A fire, collapse or accident closes or empties a named place")
         elif breached == "exposed":
             audience = (2, "People whose personal data may be in the wrong hands")
             pressure = (2, "Data already exposed")

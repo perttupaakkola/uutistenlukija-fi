@@ -130,6 +130,25 @@ Until now an issuer was reviewed only after one of its releases had been refused
 
 The monitor compares the directory with `directory-ids.json` once a day and reports a new newsroom with a public-body name before its releases are due. After reviewing it, add its ID there too.
 
+## Names that do not look like a public body · 26 December 2026
+
+The directory review above opened only newsrooms whose name passes the public-body name rule. I read the other 527 names on 26 December and opened the newsroom and latest releases of those that are public bodies. These twelve were refused as `unknown publisher` until then:
+
+- Suomen Pankki (1865): central bank, under Parliament
+- HUS (23980819): joint municipal authority (HUS-yhtymä)
+- Lääkealan turvallisuus- ja kehittämiskeskus Fimea (3751): state agency
+- Tasavallan presidentin kanslia (3981): state office
+- HSY (4346): joint municipal authority (Helsingin seudun ympäristöpalvelut)
+- HSL Helsingin seudun liikenne (4396): joint municipal authority
+- Lapsiasiavaltuutettu (17712812): independent state authority
+- Helsingin hallinto-oikeus - Helsingfors förvaltningsdomstol (69817948): court
+- Korkein oikeus / Högsta domstolen (69818512): court
+- Valtion taloudellinen tutkimuskeskus VATT (69819223): state research institute
+- Helsingin työllisyyspalvelut (69821084): City of Helsinki service
+- Vanhusasiavaltuutettu/ Äldreombudsmannen (69821578): independent state authority
+
+Left out on purpose: municipal companies (Kaupunkiliikenne, Turku Energia), state enterprises and funds that sell or finance (Senaatti-kiinteistöt, Tesi, Sitra), museums, theatres, EU representations and Kuntaliitto (an association). `Yhdenvertaisuusvaltuutettu` waits: its name contains an invisible hyphen, so an exact match needs its own handling.
+
 ## Adding a new issuer
 
 A release from an issuer not listed here is refused with `Unverified STT Info public issuer: <name> (<id>)`. The monitor flags it on first sight. Check the body is a public authority, university, wellbeing county or municipality, add the exact header name and ID to `PUBLIC_ISSUERS` and this table, then update `source_policy_sha256` in the steady-state policy in the same locked change.
