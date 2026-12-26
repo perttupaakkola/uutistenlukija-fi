@@ -75,7 +75,7 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 | Lieksa | Klo 21.30 ilotulitus Kolin kylällä | Koli |
 | Lieto | Klo 20 lasten ilotulitus | Hyvättylänpuisto |
 | Lieto | Klo 18 alkaen ilotulitus | Liedon asema, Mannin Navetta |
-| Lohja | Klo 16–1.1. klo 00.00 torijuhla, 18–20 lasten ohjelmaa. Ilotulitusta ei ole ilmoitettu. | tori |
+| Lohja | Klo 16 alkaen torijuhla, 18–20 lasten ohjelmaa, 1.1. klo 00.00 ilotulitus | tori |
 | Lohja | Ilotulitus bileiden aikana. Tarkkaa kellonaikaa ei ole ilmoitettu. | Lohja Spa, Karjalohja |
 | Loppi | Klo 23.55–1.1. klo 00.00 ilotulitus | Läyliäinen |
 | Loviisa | Klo 17.45–20.15 valo- ja tanssiesitys. Ilotulitusta ei ole ilmoitettu. | Bastioni Ungern |
@@ -101,6 +101,7 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 | Posio | 1.1. klo 00.00 ilotulitus | Kirikeskus |
 | Pudasjärvi | Klo 20.30–20.45 ilotulitus | keskusta |
 | Pudasjärvi | Klo 19 alkaen ilmainen yömäki, 23.40 lamppulasku ja sen jälkeen ilotulitus | Iso-Syöte |
+| Pöytyä | Klo 19 ilotulitus | Yläneen yhtenäiskoulu |
 | Raahe | Juhla klo 18–20, ilotulitus klo 20.15 | Härkätori |
 | Raisio | Klo 19.30 tulishow Kuumotus. Ilotulitusta ei ole ilmoitettu. | Playa del Raisio (Hahdenniemi) |
 | Rantasalmi | 1.1. noin klo 00.00 ilotulitus | Järvisydän |
@@ -178,11 +179,6 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 
 - **Vihti, Nummela**: to 31.12.2026 – Nummelan Killan uudenvuoden ilotulitus klo 19, yhteistyössä Vihdin kunnan ja K-Citymarket Nummelan kanssa (Papulintie 5). Hyviä katselupaikkoja ovat Porintien Enäjärven puoli, K-Citymarketin piha ja kattoparkki, Tuusankaari ja linja-autoaseman ympäristö; autoa ei saa pysäyttää Porintien varteen. Maksuton. ([Vihdin tapahtumakalenteri](https://tapahtumat.vihti.fi/fi-FI/page/6afef5d9230f4c00071ef210))
 - **Vihti, kirkonkylä**: to 31.12.2026 – SuurVihdin Killan uudenvuoden vastaanotto Kyläaukiolla Vihdin museon edessä: glögitarjoilu klo 23.30 alkaen ja ilotulitus klo 24.00. ([Menoinfo / Vihdin kunta](https://hame.menoinfo.fi/fi-FI/page/6ab291df30c0870007fb0170))
-
-### Uudenvuoden ilotulitus Lohjalla 2026
-
-- **Lohja, tori**: to 31.12.2026 – kaupungin ja Lohjan Yrittäjien maksuton uudenvuodenaaton juhla torilla (Kalevankatu 3) klo 16–24: avaus ja trubaduurimusiikkia klo 16, lasten Tenavat Torilla klo 18–20 (Mölyapinat, Skidit-disko ja Rönni-Peikko, Taikuri Jari ja Valosirkus Spektrin LED-valoshow) ja Lohjan Yrittäjien aikuisempi ilta klo 20–24. Ilotulitusta kaupunki ei ole ohjelmassa ilmoittanut. Keskustan pysäköinti on pääosin maksutonta kiekkopaikoilla. ([Lohjan kaupunki](https://www.lohja.fi/muut-uutiset/uudenvuoden-karkelot-lohjan-torilla-to-31-12-2026), [Tenavat Torilla 2026](https://www.lohja.fi/kulttuuri-vapaa-aika-liikunta/yleinen-kulttuuri/uusivuosi-2026/))
-- **Lohja, Lohja Spa, Karjalohja**: to 31.12.2026 – kylpylän maksullisissa uudenvuoden bileissä on ilotulitus, Turmion Kätilöt ja Ruoska, 29 €, ikäraja 18. Ilotulituksen kellonaikaa järjestäjä ei ole ilmoittanut. ([Lohja Spa & Resort](https://www.lohjaspa.fi/tapahtumat/lohja-span-bileillat/))
 
 ### Uudenvuoden ilotulitus Keravalla 2026
 
@@ -546,6 +542,15 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 
 - **Sodankylä, Hotelli Sodankylä**: to 31.12.2026 – hotellin uudenvuoden bileissä on ilotulitus keskiyöllä klo 00.00. Bileet ovat klo 22–02, DJ Tuulia, vapaa pääsy, ikäraja 18; iltabuffet klo 18–21. ([Hotelli Sodankylä](https://sodankylahotel.fi/joulu-uusivuosi/))
 
+### Uudenvuoden ilotulitus Lohjalla 2026
+
+- **Lohja, tori**: to 31.12.2026 – kaupungin ja Lohjan Yrittäjien maksuton uudenvuodenaaton juhla torilla (Kalevankatu 3), ja sen päätteeksi ilotulitus keskiyöllä klo 00.00. Klo 16 avaus ja Kristian Meurman, klo 18–20 Tenavat Torilla (Mölyapinat, Skidit-disko ja Rönni-Peikko, Taikuri Jari ja LED-valoshow), klo 20.15 Mäki trio ja Ile Leppälä, klo 21.30 Dr. Shooter & The Big Bang ja klo 23 Chorale. Kaupungin mukaan ilta jatkuu klo 1 asti. Keskustan pysäköinti on pääosin maksutonta kiekkopaikoilla. ([Lohjan Yrittäjät](https://www.yrittajat.fi/tapahtumat/uudenvuoden-karkelot-2026/), [Lohjan kaupunki](https://www.lohja.fi/muut-uutiset/uudenvuoden-karkelot-lohjan-torilla-to-31-12-2026), [Tenavat Torilla 2026](https://www.lohja.fi/kulttuuri-vapaa-aika-liikunta/yleinen-kulttuuri/uusivuosi-2026/))
+- **Lohja, Lohja Spa, Karjalohja**: to 31.12.2026 – kylpylän maksullisissa uudenvuoden bileissä on ilotulitus, Turmion Kätilöt ja Ruoska, ikäraja 18. Ilotulituksen kellonaikaa järjestäjä ei ole ilmoittanut. ([Lohja Spa & Resort](https://www.lohjaspa.fi/tapahtumat/lohja-span-bileillat/))
+
+### Uudenvuoden ilotulitus Pöytyällä 2026
+
+- **Pöytyä, Yläneen yhtenäiskoulu**: to 31.12.2026 – MLL:n Yläneen yhdistyksen ilotulitus klo 19 Yläneen yhtenäiskoululla, kulku Liisantien kautta. Makkaraa, puuhastelua ja arpajaiset klo 18 alkaen. Järjestäjä pyytää jättämään omat raketit kotiin. ([MLL Yläneen yhdistys 23.12.2026](https://www.instagram.com/p/DhSdtxCt-kQ/))
+
 ## Saako ilotulitteita ampua uutenavuotena 2026? Kieltoalueet kunnittain
 
 Omia ilotulitteita saa ampua ilman ilmoitusta torstaina 31.12.2026 klo 18.00 – perjantaina 1.1.2027 klo 02.00, mutta ei kieltoalueilla. Muuna aikana käyttöön tarvitaan pelastuslaitoksen lupa. Ampujan on oltava 18-vuotias, eikä ilotulitteita saa antaa alaikäisille tai päihtyneille, ei myöskään tähtisädetikkuja. Ampuminen on kielletty kovalla tuulella ja maastopalovaroituksen aikana ([Pelastustoimi](https://pelastustoimi.fi/koti-ja-arki/tulen-kasittely/ilotulitus)).
@@ -826,7 +831,7 @@ Thursday 31 December 2026. All times are Finnish time (UTC+2) and come from the 
 - Laukaa: 21:00 (Peurunka); 19:00 (harbour park)
 - Lieksa: 19:00 (Vuonislahti)
 - Lieto: 20:00 (Hyvättylänpuisto); 18:00 (Liedon asema, Mannin Navetta)
-- Lohja: fireworks during the evening, no exact time given (Lohja Spa, Karjalohja)
+- Lohja: midnight (market square); fireworks during the evening, no exact time given (Lohja Spa, Karjalohja)
 - Loppi: 23:55 (Läyliäinen)
 - Luumäki: 19:45 (Taavetti fortress)
 - Mikkeli: 18:00 (Pankalampi)
@@ -839,6 +844,7 @@ Thursday 31 December 2026. All times are Finnish time (UTC+2) and come from the 
 - Pori: 18:30 (pyrotechnics or fire show) (Eteläranta riverside)
 - Posio: 21:00 (Himmerkki); midnight (Kirikeskus)
 - Pudasjärvi: 20:30 (town centre); fireworks during the evening, no exact time given (Iso-Syöte)
+- Pöytyä: 19:00 (Yläne school)
 - Raahe: 20:15 (Härkätori)
 - Rantasalmi: about midnight (Järvisydän)
 - Rauma: 18:00 (Kaaro school)
@@ -930,7 +936,7 @@ Torsdagen den 31 december 2026. Alla tider är finsk tid och kommer från städe
 - Lapinlahti: fyrverkeri under kvällen, exakt tid har inte meddelats (torget i Varpaisjärvi); fyrverkeri under kvällen, exakt tid har inte meddelats (kommunhuset)
 - Laukaa: kl. 21.00 (Peurunka); kl. 19.00 (hamnparken)
 - Lieksa: kl. 19.00 (Vuonislahti)
-- Lohja: fyrverkeri under kvällen, exakt tid har inte meddelats (Lohja Spa, Karjalohja)
+- Lohja: midnatt (torget); fyrverkeri under kvällen, exakt tid har inte meddelats (Lohja Spa, Karjalohja)
 - Loppi: kl. 23.55 (Läyliäinen)
 - Lundo: kl. 20.00 (Hyvättylänpuisto); kl. 18.00 (Lundo station, Mannin Navetta)
 - Luumäki: kl. 19.45 (fästningen i Taavetti)
@@ -943,6 +949,7 @@ Torsdagen den 31 december 2026. Alla tider är finsk tid och kommer från städe
 - Posio: kl. 21.00 (Himmerkki); midnatt (Kirikeskus)
 - Pudasjärvi: kl. 20.30 (centrum); fyrverkeri under kvällen, exakt tid har inte meddelats (Iso-Syöte)
 - Påmark: kl. 18.00 (centrum)
+- Pöytyä: kl. 19.00 (skolan i Yläne)
 - Rantasalmi: omkring midnatt (Järvisydän)
 - Raumo: kl. 18.00 (skolan i Kaaro)
 - Ristijärvi: kl. 19.00 (idrottsplanen)
@@ -1114,6 +1121,7 @@ Samat ilotulitukset maakunnan mukaan, jotta löydät lähimmän. Paikkakunnan ni
 - Järvenpää (Haarajoki): klo 17 ilotulitus, tapahtuma 17–19
 - Kerava (Aurinkomäki): klo 18 ilotulitus
 - Kirkkonummi (keskustan urheilupuisto): klo 18.00–18.10 musiikki-ilotulitus
+- Lohja (tori): klo 16 alkaen torijuhla, 18–20 lasten ohjelmaa, 1.1. klo 00.00 ilotulitus
 - Lohja (Lohja Spa, Karjalohja): ilotulitus bileiden aikana. Tarkkaa kellonaikaa ei ole ilmoitettu.
 - Nurmijärvi (Krannila): noin klo 21 ilotulitus
 - Sipoo (Nikkilä): klo 18 ilotulitus
@@ -1129,6 +1137,7 @@ Samat ilotulitukset maakunnan mukaan, jotta löydät lähimmän. Paikkakunnan ni
 - Naantali (Kylpylän edusta): 1.1. klo 00.00 ilotulitus
 - Oripää (Mahdollisuuksien aukio): klo 18.00–18.15 ilotulitus
 - Paimio (Jokipuisto): klo 18 ilotulitus
+- Pöytyä (Yläneen yhtenäiskoulu): klo 19 ilotulitus
 - Rusko (Vahto): klo 18.30 alkaen ilotulitus
 - Turku (Kupittaa): klo 18 lasten ilotulitus, ohjelmaa klo 15–17.30
 - Turku (Samppalinnanmäki): 1.1. klo 00.00 kaupungin ilotulitus
@@ -1142,7 +1151,7 @@ Näillä paikkakunnilla ilotulitus alkaa jo alkuillasta torstaina 31.12.2026, jo
 - **Klo 18.10**: Kittilä (kirkonkylä)
 - **Klo 18.15**: Kouvola (Kauppakeskus Veturi)
 - **Klo 18.30**: Joensuu (Hammaslahti), Pori (Raatihuone ja Eteläranta, pyroshow), Rusko (Vahto), Äänekoski (Monitoimiaukio ja Rantapuisto)
-- **Klo 19.00**: Kemi (Kontionkadun asukaspuisto), Kuopio (Kaislastenlahti), Laukaa (satamapuisto), Lieksa (Vuonislahti), Nurmes (Nurmeksen kauppatori), Ristijärvi (urheilukenttä), Vihti (Nummela)
+- **Klo 19.00**: Kemi (Kontionkadun asukaspuisto), Kuopio (Kaislastenlahti), Laukaa (satamapuisto), Lieksa (Vuonislahti), Nurmes (Nurmeksen kauppatori), Pöytyä (Yläneen yhtenäiskoulu), Ristijärvi (urheilukenttä), Vihti (Nummela)
 - **Klo 19.20**: Kiuruvesi (seurakuntatalon puistoalue) noin
 - **Klo 19.30**: Eurajoki (liikuntakeskus), Laitila (Wirvoitusjuomatehdas)
 - **Klo 19.45**: Luumäki (Taavetin linnoitus)

@@ -132,6 +132,7 @@ VENUES = {
     'Kirkonkylä, Kyläaukio': ('Kirkonkylä village square', 'byatorget i kyrkbyn'), 'Liikuntakeskus ja jäähalli': ('sports centre', 'idrottscentret'),
     'Monitoimiaukio ja Rantapuisto': ('Rantapuisto park', 'Rantapuisto'), 'Kontionkadun asukaspuisto': ('Kontionkatu park', 'parken på Kontionkatu'),
     'Sirkkalan puisto': ('Sirkkala park, by Hotel Kimmel', 'Sirkkalaparken, vid hotell Kimmel'),
+    'Yläneen yhtenäiskoulu': ('Yläne school', 'skolan i Yläne'),
     'Haapasaari': ('Haapasaari island', 'ön Haapasaari'), 'Kirkkoaukio': ('church square', 'kyrkplatsen'), 'Punkaharju, Kruunupuisto': ('Punkaharju, Kruunupuisto', 'Punkaharju, Kruunupuisto'),
 }
 _MIDNIGHT = {'en': 'midnight', 'sv': 'midnatt'}

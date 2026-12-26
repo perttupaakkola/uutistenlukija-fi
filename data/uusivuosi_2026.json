@@ -4757,6 +4757,88 @@
       }
     },
     {
+      "town": "Lohja",
+      "locative": "Lohjalla",
+      "venue": "tori",
+      "sessions": [
+        {
+          "label": "Torijuhla",
+          "start": "2026-12-31T16:00+02:00"
+        },
+        {
+          "label": "Tenavat Torilla",
+          "start": "2026-12-31T18:00+02:00",
+          "end": "2026-12-31T20:00+02:00"
+        },
+        {
+          "label": "Lohjan Yrittäjien ilta",
+          "start": "2026-12-31T20:00+02:00"
+        },
+        {
+          "label": "Ilotulitus",
+          "start": "2027-01-01T00:00+02:00"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.yrittajat.fi/tapahtumat/uudenvuoden-karkelot-2026/",
+          "credit": "Lohjan Yrittäjät"
+        },
+        {
+          "url": "https://www.lohja.fi/muut-uutiset/uudenvuoden-karkelot-lohjan-torilla-to-31-12-2026",
+          "credit": "Lohjan kaupunki"
+        },
+        {
+          "url": "https://www.lohja.fi/kulttuuri-vapaa-aika-liikunta/yleinen-kulttuuri/uusivuosi-2026/",
+          "credit": "Tenavat Torilla 2026"
+        }
+      ],
+      "id": "uv26-lohja-tori-ilotulitus",
+      "supersedes": "uv26-lohja-tori",
+      "status": "announced",
+      "issuer": "Lohjan Yrittäjät ja Lohjan kaupunki",
+      "expires_at": "2027-01-01T00:15+02:00",
+      "programme": "Klo ${s1} alkaen torijuhla, ${s2}–${e2} lasten ohjelmaa, 1.1. klo ${s4} ilotulitus",
+      "detail": "– kaupungin ja Lohjan Yrittäjien maksuton uudenvuodenaaton juhla torilla (Kalevankatu 3), ja sen päätteeksi ilotulitus keskiyöllä klo ${s4}. Klo ${s1} avaus ja Kristian Meurman, klo ${s2}–${e2} Tenavat Torilla (Mölyapinat, Skidit-disko ja Rönni-Peikko, Taikuri Jari ja LED-valoshow), klo 20.15 Mäki trio ja Ile Leppälä, klo 21.30 Dr. Shooter & The Big Bang ja klo 23 Chorale. Kaupungin mukaan ilta jatkuu klo 1 asti. Keskustan pysäköinti on pääosin maksutonta kiekkopaikoilla.",
+      "checked_at": "2026-12-26T09:57+02:00",
+      "revised_at": "2026-12-26T09:57+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 26.12.2026 against the entrepreneurs' own programme (00.00 fireworks) and the city's own page, which now lists the same.",
+        "review_sha256": "fb893199e999ba28554225f907df4c9122fc07e86d462974d343c4f667a7d55d"
+      }
+    },
+    {
+      "id": "uv26-poytya-ylane",
+      "town": "Pöytyä",
+      "locative": "Pöytyällä",
+      "venue": "Yläneen yhtenäiskoulu",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Ilotulitus",
+          "start": "2026-12-31T19:00+02:00"
+        }
+      ],
+      "programme": "Klo ${s1} ilotulitus",
+      "detail": "– MLL:n Yläneen yhdistyksen ilotulitus klo ${s1} Yläneen yhtenäiskoululla, kulku Liisantien kautta. Makkaraa, puuhastelua ja arpajaiset klo 18 alkaen. Järjestäjä pyytää jättämään omat raketit kotiin.",
+      "issuer": "MLL Yläneen yhdistys",
+      "expires_at": "2027-01-01T00:15+02:00",
+      "sources": [
+        {
+          "url": "https://www.instagram.com/p/DhSdtxCt-kQ/",
+          "credit": "MLL Yläneen yhdistys 23.12.2026"
+        }
+      ],
+      "checked_at": "2026-12-26T09:57+02:00",
+      "revised_at": "2026-12-26T09:57+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 26.12.2026 against the organiser's own post of 23.12.2026 (date, 19.00, place).",
+        "review_sha256": "d73bbf6d0cb3c79ba9ecad4c6961ebb28e4f2d28b02552d4dcdac27ec97f3fb7"
+      }
+    },
+    {
       "id": "uv26-lohja-spa",
       "town": "Lohja",
       "locative": "Lohjalla",
@@ -4764,7 +4846,7 @@
       "status": "programme-pending",
       "sessions": [],
       "programme": "Ilotulitus bileiden aikana. Tarkkaa kellonaikaa ei ole ilmoitettu.",
-      "detail": "– kylpylän maksullisissa uudenvuoden bileissä on ilotulitus, Turmion Kätilöt ja Ruoska, 29 €, ikäraja 18. Ilotulituksen kellonaikaa järjestäjä ei ole ilmoittanut.",
+      "detail": "– kylpylän maksullisissa uudenvuoden bileissä on ilotulitus, Turmion Kätilöt ja Ruoska, ikäraja 18. Ilotulituksen kellonaikaa järjestäjä ei ole ilmoittanut.",
       "issuer": "Lohja Spa & Resort",
       "expires_at": "2027-01-01T00:15+02:00",
       "sources": [
@@ -4773,12 +4855,12 @@
           "credit": "Lohja Spa & Resort"
         }
       ],
-      "checked_at": "2026-12-26T09:12+02:00",
-      "revised_at": "2026-12-26T09:12+02:00",
+      "checked_at": "2026-12-26T09:57+02:00",
+      "revised_at": "2026-12-26T09:57+02:00",
       "permission_evidence": {
         "basis": "reviewed-attribution",
-        "reference": "Checked 26.12.2026 against the spa's own event page (date; fireworks without a time).",
-        "review_sha256": "02adf76d7440871ad2407801dd5b27ff0ee45455c0173e3ce7a0a42e2f662f46"
+        "reference": "Checked 26.12.2026 against the spa's own event page and gig calendar (date; fireworks without a time).",
+        "review_sha256": "7626b3caca31aa27a8f2de022a33609115493c92c3050238f8488ad6cdb7bcf7"
       }
     }
   ],
