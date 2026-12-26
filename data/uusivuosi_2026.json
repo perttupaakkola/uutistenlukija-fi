@@ -4617,6 +4617,169 @@
         "reference": "Checked 24.12.2026 against the organiser's two calendar listings and Ruka's own New Year pages (dates, times, places, no resort fireworks).",
         "review_sha256": "ae95e684e1cdcdf3ec19b7921ae04502398eb2fca835379809deb22719bf5195"
       }
+    },
+    {
+      "town": "Joensuu",
+      "locative": "Joensuussa",
+      "venue": "keskusta",
+      "status": "no-fireworks",
+      "sessions": [
+        {
+          "label": "Light From Joensuu",
+          "start": "2026-12-31T18:00+02:00",
+          "end": "2027-01-01T01:00+02:00"
+        },
+        {
+          "label": "HALO",
+          "start": "2026-12-31T18:00+02:00"
+        },
+        {
+          "label": "HALO",
+          "start": "2026-12-31T20:00+02:00"
+        }
+      ],
+      "issuer": "Joensuun kaupunki",
+      "sources": [
+        {
+          "url": "https://www.joensuu.fi/ajankohtaista/tiedotteet/joensuussa-juhlitaan-uutta-vuotta-vihrean-taivaan-alla-kari-kola-toteuttaa-ainutlaatuisen-light-from-joensuu-teoksen/",
+          "credit": "Joensuun kaupunki 26.11.2026"
+        },
+        {
+          "url": "https://www.raflaamo.fi/fi/tapahtuma/2777/uudenvuoden-vastaanotto-kimmelissa",
+          "credit": "Sokos Hotel Kimmel"
+        }
+      ],
+      "expires_at": "2027-01-01T01:00+02:00",
+      "id": "uv26-joensuu-valotaide",
+      "supersedes": "uv26-joensuu-keskusta",
+      "programme": "Klo ${s1}–1.1. klo ${e1} valotaidetta, torilla klo ${s2} ja ${s3}. Ei kaupungin ilotulitusta.",
+      "detail": "– kaupunki ei järjestä perinteistä ilotulitusta: sen sijaan Kari Kolan Light From Joensuu -valotaideteos värjää keskustan taivaan vihreäksi klo ${s1_full}–${e1}, ja torilla on HALO-valotaideteos klo ${s2} ja ${s3}. Hotelli Kimmelin ilotulitus nähdään Sirkkalan puistossa klo 22.",
+      "checked_at": "2026-12-26T09:12+02:00",
+      "revised_at": "2026-12-26T09:12+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 26.12.2026: the city's release (no city fireworks, light works) and Hotel Kimmel's own programme (22.00 fireworks in Sirkkala park).",
+        "review_sha256": "331034706ec97a1ff9d5f81663e6a0a5ccce0c9275f42d5f432c18c6ae165da7"
+      }
+    },
+    {
+      "id": "uv26-joensuu-sirkkala",
+      "town": "Joensuu",
+      "locative": "Joensuussa",
+      "venue": "Sirkkalan puisto",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Ilotulitus",
+          "start": "2026-12-31T22:00+02:00"
+        }
+      ],
+      "programme": "Klo ${s1} hotelli Kimmelin ilotulitus",
+      "detail": "– Original Sokos Hotel Kimmelin perinteinen ilotulitus klo ${s1} Sirkkalan puistossa keskustassa. Se kuuluu hotellin maksullisen uudenvuoden vastaanoton ohjelmaan; vastaanotto alkaa klo 18, ikäraja on 18.",
+      "issuer": "Sokos Hotel Kimmel",
+      "sources": [
+        {
+          "url": "https://www.raflaamo.fi/fi/tapahtuma/2777/uudenvuoden-vastaanotto-kimmelissa",
+          "credit": "Sokos Hotel Kimmel"
+        }
+      ],
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-26T09:12+02:00",
+      "revised_at": "2026-12-26T09:12+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 26.12.2026 against the hotel's own programme (22.00 fireworks in Sirkkala park).",
+        "review_sha256": "93b916759ba3366653b03ed4dc68936a585ee83397a1af5eee86711852d38f61"
+      }
+    },
+    {
+      "id": "uv26-ristijarvi-urheilukentta",
+      "town": "Ristijärvi",
+      "locative": "Ristijärvellä",
+      "venue": "urheilukenttä",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Ilotulitus",
+          "start": "2026-12-31T19:00+02:00"
+        }
+      ],
+      "programme": "Klo ${s1} ilotulitus",
+      "detail": "– maksuton ilotulitus klo ${s1} kirkonkylän urheilukentällä (Urheilutie 21), makkaraa ja kaakaota klo 18 alkaen. Tapahtuman jälkeen karaoketanssit kylätalo Pyrylässä. Järjestäjinä Saukkovaaran Rinteet ja paikalliset yhdistykset.",
+      "issuer": "Ristijärven kunta",
+      "expires_at": "2027-01-01T00:15+02:00",
+      "sources": [
+        {
+          "url": "https://www.tapahtumienkainuu.fi/fi-FI/page/6b2d68355f55f300073b97b6",
+          "credit": "Tapahtumien Kainuu"
+        },
+        {
+          "url": "https://www.instagram.com/reel/Dg9rHibgk1x/",
+          "credit": "Ristijärven kunta"
+        }
+      ],
+      "checked_at": "2026-12-26T09:12+02:00",
+      "revised_at": "2026-12-26T09:12+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 26.12.2026 against the municipality's own post (19.00, from 18.00 food) and the organiser's calendar listing (date, address).",
+        "review_sha256": "490ab0e4c1eb836382850d35ef2cd82c6b15f94dcc77c0fdadee1ad0ce34fe95"
+      }
+    },
+    {
+      "id": "uv26-sodankyla-hotelli",
+      "town": "Sodankylä",
+      "locative": "Sodankylässä",
+      "venue": "Hotelli Sodankylä",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Ilotulitus",
+          "start": "2027-01-01T00:00+02:00"
+        }
+      ],
+      "programme": "1.1. klo ${s1} hotellin ilotulitus",
+      "detail": "– hotellin uudenvuoden bileissä on ilotulitus keskiyöllä klo ${s1}. Bileet ovat klo 22–02, DJ Tuulia, vapaa pääsy, ikäraja 18; iltabuffet klo 18–21.",
+      "issuer": "Hotelli Sodankylä",
+      "expires_at": "2027-01-01T00:15+02:00",
+      "sources": [
+        {
+          "url": "https://sodankylahotel.fi/joulu-uusivuosi/",
+          "credit": "Hotelli Sodankylä"
+        }
+      ],
+      "checked_at": "2026-12-26T09:12+02:00",
+      "revised_at": "2026-12-26T09:12+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 26.12.2026 against the hotel's own Christmas 2026 and New Year page.",
+        "review_sha256": "4c21a91a402def06a6828d7484da585f58fa11524c7785a40741d7d6c769387f"
+      }
+    },
+    {
+      "id": "uv26-lohja-spa",
+      "town": "Lohja",
+      "locative": "Lohjalla",
+      "venue": "Lohja Spa, Karjalohja",
+      "status": "programme-pending",
+      "sessions": [],
+      "programme": "Ilotulitus bileiden aikana. Tarkkaa kellonaikaa ei ole ilmoitettu.",
+      "detail": "– kylpylän maksullisissa uudenvuoden bileissä on ilotulitus, Turmion Kätilöt ja Ruoska, 29 €, ikäraja 18. Ilotulituksen kellonaikaa järjestäjä ei ole ilmoittanut.",
+      "issuer": "Lohja Spa & Resort",
+      "expires_at": "2027-01-01T00:15+02:00",
+      "sources": [
+        {
+          "url": "https://www.lohjaspa.fi/tapahtumat/lohja-span-bileillat/",
+          "credit": "Lohja Spa & Resort"
+        }
+      ],
+      "checked_at": "2026-12-26T09:12+02:00",
+      "revised_at": "2026-12-26T09:12+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 26.12.2026 against the spa's own event page (date; fireworks without a time).",
+        "review_sha256": "02adf76d7440871ad2407801dd5b27ff0ee45455c0173e3ce7a0a42e2f662f46"
+      }
     }
   ],
   "answer_revision": [
