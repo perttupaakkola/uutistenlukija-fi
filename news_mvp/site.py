@@ -2549,8 +2549,10 @@ def render_site(store, output_dir, state_dir=None, public=False, include_ids=Non
     guides_body += '<section class="portal-list-page" aria-labelledby="oppaat-saavaroitukset-title"><header class="portal-list-header"><p class="portal-list-header__eyebrow">Sää</p><div class="portal-list-header__title"><h2 id="oppaat-saavaroitukset-title">Tarkista säävaroituksen alue ja voimassaoloaika</h2></div><p>Valitse Ilmatieteen laitoksen varoituskartasta päivä, jota haluat tarkastella. Avaa kartan alapuolelta oman alueesi tekstilaatikko ja tarkista varoituksen voimassaoloaika sekä vaikutuskuvaus. Pelkkä kartan väri ei kerro kaikkia varoituksen tietoja.</p><p class="empty-recovery"><a href="https://www.ilmatieteenlaitos.fi/varoitukset" rel="noopener noreferrer">Ilmatieteen laitoksen ajantasaiset säävaroitukset</a></p><p class="empty-recovery"><a href="https://www.ilmatieteenlaitos.fi/tietoa-varoituksista" rel="noopener noreferrer">Näin luet varoituskarttaa</a></p></header></section>'
     atomic_write(output_dir / holiday_reference.PATH.strip('/') / 'index.html',
                  holiday_reference.render(guide_now, shell, public, snapshot))
+    guide_news = story_recommendations.guide_news(eligible, article_path, story_title_key, guide_now)
     for guide in guides:
-        guide = {**guide, "related": services.guide_links(guide, catalogue, reports)}
+        guide = {**guide, "related": services.guide_links(guide, catalogue, reports),
+                 "news": guide_news if services.in_season(catalogue[guide["path"]]) else ()}
         atomic_write(output_dir / guide['path'].strip('/') / 'index.html',
                      utility_guides.render_guide(guide, shell, public, snapshot, events=events[guide["path"]]))
         if public:

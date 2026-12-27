@@ -1722,6 +1722,19 @@ def _faq_schema(g):
     }
 
 
+def news_html(rows):
+    if not rows:
+        return ''
+    return ('<nav aria-label="Tuoreimmat uutiset"><h2>Tuoreimmat uutiset</h2><ul>'
+            + ''.join(f'<li><a href="{html.escape(path)}">{html.escape(title)}</a></li>' for path, title in rows)
+            + '</ul><p><a href="/tuoreimmat/">Kaikki tuoreimmat uutiset</a></p></nav>')
+
+
+def without_news(page):
+    """The guide itself, for change checks: a new headline under a guide is not a change in the guide."""
+    return re.sub(rb'<nav aria-label="Tuoreimmat uutiset">.*?</nav>', b'', page, flags=re.S)
+
+
 def render_guide(g, page, public, snapshot=None, *, events=None):
     e = html.escape
     if events is None:
@@ -1787,7 +1800,7 @@ def render_guide(g, page, public, snapshot=None, *, events=None):
             f'{jump}' + (f'<p class="guide-expired">{e(g["past_notice"])}</p>' if g.get('past_notice') else '') +
             f'<p class="lead">{e(g["answer"])}</p></header>'
             f'<div class="article-reading-grid"><div class="article-reading-main"><div class="content article-body"><p><a href="{e(g["source"])}" rel="noopener noreferrer">{e(g["source_label"])}</a></p>' +
-            event_html + editorial_sections +
+            event_html + editorial_sections + news_html(g.get('news')) +
             '<nav aria-label="Aiheeseen liittyvät ohjeet"><h2>Jatka lukemista</h2><ul>' +
             ''.join(f'<li><a href="{e(path)}">{e(label)}</a></li>' for path, label in g['related']) +
             '</ul><p><a href="/oppaat/">Kaikki oppaat</a></p>' +

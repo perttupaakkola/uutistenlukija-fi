@@ -10,6 +10,8 @@ from .editorial import timestamp
 LATEST_FILE = "latest-stories.json"
 SCRIPT_FILE = "article-news.js"
 LATEST_LIMIT = 10  # Five visible rows after excluding this story and three reading links.
+GUIDE_NEWS_LIMIT = 5
+GUIDE_NEWS_AGE = timedelta(days=7)
 _STOP = frozenset((
     "ja sekä tai on ovat oli ole ei joka kun kuin myös nyt uusi uuden mukaan kertoo sai saa "
     "suomen suomi vuonna vuoden uutinen uutiset kasvaa kasvoi nousee nousi laskee laski "
@@ -100,6 +102,27 @@ def rank(job, packet, draft, articles, subjects, title_key, excluded=()):
         if len(selected) == 3:
             break
     return selected
+
+
+def guide_news(articles, article_path, title_key, now):
+    """Newest stories for the lists in season: most readers land there, and no guide led on to the news.
+
+    Weather and traffic notices stay out: they expire within hours, a guide page is read for days.
+    Plain links in the page, because a reader without scripts and a search engine see only those.
+    """
+    rows, seen = [], set()
+    for job, packet, draft, _ in sorted(articles, key=lambda row: (timestamp(row[0]["created_at"]), row[0]["id"]), reverse=True):
+        created, key = timestamp(job["created_at"]), title_key(draft)
+        if created > now:
+            continue
+        if now - created > GUIDE_NEWS_AGE or len(rows) == GUIDE_NEWS_LIMIT:
+            break
+        if (key in seen or (packet.get("article_status") or {}).get("kind") == "withdrawn"
+                or alert_kind(packet, draft)):
+            continue
+        seen.add(key)
+        rows.append(("/" + article_path(job), draft["title"]))
+    return tuple(rows)
 
 
 def latest_data(articles, article_path, category_display, title_key, now, thumbnails=None):

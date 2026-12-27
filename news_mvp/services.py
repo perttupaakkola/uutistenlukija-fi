@@ -206,16 +206,18 @@ SEASON_DAYS = 100
 SEASON_LINKS = 4
 
 
+def in_season(entry):
+    window = entry.window
+    if not window:
+        return False
+    length = datetime.fromisoformat(window.end).date() - datetime.fromisoformat(window.start).date()
+    return entry.current and entry.evidence == "reviewed-guide" and length <= timedelta(days=SEASON_DAYS)
+
+
 def season_links(path, catalogue, taken):
     """This season's lists, best first, so a new list is linked from every guide on its first day."""
-    found = []
-    for entry in current(catalogue):
-        window = entry.window
-        length = datetime.fromisoformat(window.end).date() - datetime.fromisoformat(window.start).date()
-        if (entry.evidence == "reviewed-guide" and entry.path != path and entry.path not in taken
-                and length <= timedelta(days=SEASON_DAYS)):
-            found.append((entry.path, entry.name))
-    return found[:SEASON_LINKS]
+    return [(entry.path, entry.name) for entry in current(catalogue)
+            if in_season(entry) and entry.path != path and entry.path not in taken][:SEASON_LINKS]
 
 
 def guide_links(guide, catalogue, reports):

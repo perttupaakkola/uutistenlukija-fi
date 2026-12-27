@@ -204,6 +204,24 @@ class ServiceDiscovery(unittest.TestCase):
                 if route != NEW_YEAR:
                     self.assertIn(NEW_YEAR, paths, route)
 
+    def test_lists_in_season_lead_on_to_the_newest_stories(self):
+        """27 Dec 2026: most readers land on the New Year list, and no guide had one link to a story."""
+        jobs = [article(f"Kaupunki {n} avaa uuden kirjaston", created=f"2026-12-{20 + n}T10:00:00+02:00") for n in range(8)]
+        jobs.append(article("Kaupunki 9 perui kirjaston", withdrawn=True, created="2026-12-27T11:00:00+02:00"))
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            render(root, jobs, now="2026-12-27T12:00+02:00", day=None)
+            page = contents(root, NEW_YEAR)
+            block = page.split('<nav aria-label="Tuoreimmat uutiset">')[1].split("</nav>")[0]
+            titles = re.findall(r'<li><a href="/uutiset/[^"]+/">([^<]+)</a>', block)
+            self.assertEqual(titles, [f"Kaupunki {n} avaa uuden kirjaston" for n in (7, 6, 5, 4, 3)])
+            self.assertNotIn("Tuoreimmat uutiset</h2>", contents(root, LUCIA))
+            self.assertNotIn("Tuoreimmat uutiset</h2>", contents(root, TAX))
+            # A new headline alone is not a changed guide for the search-engine notice.
+            self.assertNotIn(b"Kaupunki 7", utility_guides.without_news(page.encode()))
+            render(root, [], now="2026-12-27T12:00+02:00", day=None)
+            self.assertNotIn("Tuoreimmat uutiset</h2>", contents(root, NEW_YEAR))
+
     def test_issue_or_verified_place_and_service_required(self):
         def score(left, right, packet=None, other=None):
             return site.related_story_score(packet or {}, {"title": left}, other or {}, {"title": right})

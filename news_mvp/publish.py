@@ -468,12 +468,13 @@ INDEXNOW_HUB_PATHS = (
 
 def guide_content_hashes(site):
     """Hashes for exactly the guide and public hub HTML shipped in this rendered bundle."""
-    from .utility_guides import GUIDE_PATHS
+    from .utility_guides import GUIDE_PATHS, without_news
     result = {}
     for path in (*GUIDE_PATHS, *INDEXNOW_HUB_PATHS):
         page_path = Path(site) / path.strip('/') / 'index.html'
         if page_path.is_file():
-            result['https://uutistenlukija.fi' + path] = hashlib.sha256(bundle_io.read_bytes(page_path)).hexdigest()
+            result['https://uutistenlukija.fi' + path] = hashlib.sha256(
+                without_news(bundle_io.read_bytes(page_path))).hexdigest()
     return result
 
 
