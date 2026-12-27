@@ -4,336 +4,28 @@
   "origin": "https://uutistenlukija.fi",
   "ga4_id": "G-35XERS8V6J",
   "source_commit": "9a3e9ea90b0f5b3ed10c78960b019f4cc3d2e392",
-  "job_id": "1fdf64717548941aacd3060a9fa248b61a901f2c0a684cb6616c2e43779ed01b",
-  "packet_sha256": "016c025c3066e35e729c4ae6d6a1cf92c8643c210dc564f3f66d110c59d57d78",
-  "draft_sha256": "70f00539ec9512b7de7d72df3414b89234c1448bc5e47691dc3a085432906d59",
+  "job_id": "b3c4f2662387477a83f93c5f054b4133d756e40d6d42d9e365ec30a2ad68cd23",
+  "packet_sha256": "1c1211cc4b9829f4d5102a18e28b974440a766058eee40f534b40ba606c6de55",
+  "draft_sha256": "903b7f604aa710a6a06427e34757a745e4ee8c411bf2af7566f2af5a24e29fa5",
   "image_sha256": null,
   "text_only": {
     "policy": "official-text-v1",
     "policy_sha256": "e6e187c894b26bbafe14e2ba7f64b4f68d69be7673a929c4121d9b8e39e6e838",
-    "provenance_sha256": "b426d37e626a769ba84a554c649d692ddff60719e6569d9a6786427c533a1cca"
+    "provenance_sha256": "451bc5d43cdbd6c0982d30c5f0e6f363e83bab6d05332ff650381ab4f14dcffb"
   },
-  "stock_image": {
-    "alt": "Kuvituskuva: Sininen hälytysvalo loistaa auton katolla ja heijastuu kattopintaan taustan valojen näkyessä epätarkkoina.",
-    "caption": "Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.",
-    "classifier_output": {
-      "category": "Kotimaa",
-      "concepts": [
-        {
-          "depictable_scene": "Kouvolan oikeustalon julkisivu ja sisäänkäynti kadulta päivänvalossa kuvattuna.",
-          "must_avoid": [
-            "identifiable suspects or victims",
-            "violence or weapons",
-            "courthouse in another city"
-          ],
-          "must_show": [
-            "courthouse building exterior"
-          ],
-          "rank": 1,
-          "safe_to_generate": false,
-          "search_queries": [
-            "Kouvola oikeustalo",
-            "Kouvola käräjäoikeus",
-            "Kouvola courthouse building",
-            "courthouse exterior Finland"
-          ],
-          "subject": "Käräjäoikeus Kouvolassa"
-        },
-        {
-          "depictable_scene": "Lähikuva pysäköidyn auton katolla olevasta sinisestä hälytysvalosta talvisena iltana. Valo heijastuu auton kattopintaan, ja taustalla näkyy epätarkkana luminen katu ja katuvaloja.",
-          "must_avoid": [
-            "people, faces, hands or other body parts",
-            "weapons, blood, bullet holes or shell casings",
-            "readable text, logos or police insignia",
-            "recognizable real street or building",
-            "charts, graphs, bars and curves"
-          ],
-          "must_show": [
-            "blue emergency light on car roof"
-          ],
-          "rank": 2,
-          "safe_to_generate": true,
-          "search_queries": [
-            "poliisi sininen hälytysvalo",
-            "police car blue light",
-            "blue emergency light closeup",
-            "poliisiauto hälytysvalo talvi"
-          ],
-          "subject": "Poliisi ja sininen hälytysvalo"
-        },
-        {
-          "depictable_scene": "Pelkistetty istuntosali, jossa on pitkä puinen tuomarinpöytä, sen takana korkeaselkäisiä tuoleja ja edessä vaaleat puupöydät. Pehmeä päivänvalo tulee sivuikkunasta.",
-          "must_avoid": [
-            "people, faces, hands or other body parts",
-            "readable text, logos or coats of arms",
-            "weapons or handcuffs",
-            "American-style courtroom with flags",
-            "charts, graphs, bars and curves"
-          ],
-          "must_show": [
-            "long wooden judge's bench",
-            "row of vacant chairs"
-          ],
-          "rank": 3,
-          "safe_to_generate": true,
-          "search_queries": [
-            "käräjäoikeus istuntosali",
-            "empty courtroom interior",
-            "wooden judge's bench",
-            "oikeussali tuomarinpöytä"
-          ],
-          "subject": "Oikeus ja istuntosali"
-        }
-      ],
-      "version": "article-first-v1"
-    },
-    "credit": "Photo by (Augustin-Foto) Jonas Augustin on Unsplash",
-    "depicted": null,
-    "generated": false,
-    "hotlink": true,
-    "license": "Unsplash License",
-    "license_url": "https://unsplash.com/license",
-    "pixel_review": {
-      "alt_fi": "Sininen hälytysvalo loistaa auton katolla ja heijastuu kattopintaan taustan valojen näkyessä epätarkkoina.",
-      "approved": true,
-      "article_text_sha256": "d4a58020d898903e67188ed2cc2e0e85b35b1071f3cfb66f328e6701e8c37971",
-      "concept_sha256": "e53bf2b89ead3f9b8c7969aaabcdc0e90f80953d61dc5effdaa75658df893036",
-      "description": "A bright blue emergency beacon sits on a car roof, with blue light reflected on the roof and blurred warm lights in the background. No people are visible.",
-      "fit_score": 8,
-      "image_sha256": "bcdbf3f4554c326290a34635bfe27fceadb9ce92bc15400344ee912ffcf753df",
-      "model": "codex-oauth:gpt-6.1-sol",
-      "must_show_visible": [
-        true
-      ],
-      "no_people": true,
-      "reason": "The visible blue emergency light on a car roof matches the required concept and provides a concrete policing-related illustration for the ongoing shooting investigation. It does not document the specific incident or detention. Snow and a winter street are not visible.",
-      "reviewed_at": "2026-12-26T18:09:58.897397+00:00",
-      "text_audit": {
-        "examples": [],
-        "readable_text_present": false
-      }
-    },
-    "pixels": {
-      "height": 865,
-      "mode": "RGB",
-      "variance": 5726.3,
-      "width": 1536
-    },
-    "relevance_check": {
-      "accepted": true,
-      "evidence": "A bright blue emergency beacon sits on a car roof, with blue light reflected on the roof and blurred warm lights in the background. No people are visible.",
-      "matched": [
-        "blue",
-        "car",
-        "emergency",
-        "light",
-        "roof"
-      ],
-      "method": "vision",
-      "reason": "Exact-pixel full-article score meets the 8/10 threshold"
-    },
-    "selection_evidence": {
-      "article_text_sha256": "d4a58020d898903e67188ed2cc2e0e85b35b1071f3cfb66f328e6701e8c37971",
-      "decision_sha256": "a88fbef951efdecba69801edad596b2fb59592bf9fa7766913018dc78889763d",
-      "minimum_real_fit": 8,
-      "searches": [
-        {
-          "candidates": [],
-          "concept_rank": 1,
-          "outcome": "no_qualifying_candidate",
-          "provider": "pexels",
-          "queries": [
-            "Kouvola oikeustalo",
-            "Kouvola käräjäoikeus",
-            "Kouvola courthouse building"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 1,
-          "outcome": "no_qualifying_candidate",
-          "provider": "unsplash",
-          "queries": [
-            "Kouvola oikeustalo",
-            "Kouvola käräjäoikeus",
-            "Kouvola courthouse building"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 1,
-          "outcome": "no_qualifying_candidate",
-          "provider": "wikimedia",
-          "queries": [
-            "Kouvola oikeustalo",
-            "Kouvola käräjäoikeus",
-            "Kouvola courthouse building"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 1,
-          "outcome": "no_qualifying_candidate",
-          "provider": "google",
-          "queries": [
-            "Kouvola oikeustalo",
-            "Kouvola käräjäoikeus",
-            "Kouvola courthouse building"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 2,
-          "outcome": "no_qualifying_candidate",
-          "provider": "pexels",
-          "queries": [
-            "poliisi sininen hälytysvalo",
-            "police car blue light",
-            "blue emergency light closeup"
-          ]
-        },
-        {
-          "candidates": [
-            {
-              "approved": false,
-              "fit_score": 1,
-              "image_sha256": "7755bee99924df8593f7ef937deb665f5ecb53a2a20bf749dc1ef7dc1d4f1cef",
-              "license": "Unsplash License",
-              "reason": "The image shows a generic winter landscape with no visible connection to the shooting investigation or detention. No car or blue emergency light is visible, so the selected concept is absent. One or more required concept elements are not visible.",
-              "source_url": "https://unsplash.com/photos/snowy-path-through-a-dark-blue-landscape-IDazBOjjmpE?utm_source=uutistenlukija&utm_medium=referral"
-            },
-            {
-              "approved": true,
-              "fit_score": 8,
-              "image_sha256": "bcdbf3f4554c326290a34635bfe27fceadb9ce92bc15400344ee912ffcf753df",
-              "license": "Unsplash License",
-              "reason": "The visible blue emergency light on a car roof matches the required concept and provides a concrete policing-related illustration for the ongoing shooting investigation. It does not document the specific incident or detention. Snow and a winter street are not visible.",
-              "source_url": "https://unsplash.com/photos/a-blue-light-sitting-on-top-of-a-car-zF0JToEfmTQ?utm_source=uutistenlukija&utm_medium=referral"
-            }
-          ],
-          "concept_rank": 2,
-          "outcome": "accepted",
-          "provider": "unsplash",
-          "queries": [
-            "poliisi sininen hälytysvalo",
-            "police car blue light",
-            "blue emergency light closeup"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 3,
-          "outcome": "no_qualifying_candidate",
-          "provider": "pexels",
-          "queries": [
-            "käräjäoikeus istuntosali",
-            "empty courtroom interior",
-            "wooden judge's bench"
-          ]
-        },
-        {
-          "candidates": [
-            {
-              "approved": false,
-              "fit_score": 7,
-              "image_sha256": "1cabdd990d3cf78ccb452040199f3ffde5c7c0c9cc17e3ead8b209b41354d00c",
-              "license": "Unsplash License",
-              "reason": "The courtroom relates concretely to the article's detention decision and shows both required elements. However, the prominent emblem conflicts with the concept's prohibition on logos or coats of arms, and the ornate courtroom does not closely match the intended simple setting. Nothing visible establishes a connection to the court handling this case",
-              "source_url": "https://unsplash.com/photos/architectural-photography-of-trial-court-interior-view-HpmDAS1Dozs?utm_source=uutistenlukija&utm_medium=referral"
-            },
-            {
-              "approved": false,
-              "fit_score": 7,
-              "image_sha256": "6cb82d1c1725363be10e239d0590832971086979876dfc616b4ae750d12e13a5",
-              "license": "Unsplash License",
-              "reason": "The courtroom illustrates the judicial setting of the detention decision and shows both required elements, but the prominent coat of arms violates the concept's explicit exclusion. The pixels do not establish any connection to the court handling the Kouvola case.",
-              "source_url": "https://unsplash.com/photos/a-room-filled-with-wooden-desks-and-chairs-k0Z9WDQTBEc?utm_source=uutistenlukija&utm_medium=referral"
-            },
-            {
-              "approved": false,
-              "fit_score": 6,
-              "image_sha256": "dee3f42caa4ab108ca4384ea4bf1c13452c3686c297ac6331080aeca3244374b",
-              "license": "Unsplash License",
-              "reason": "The empty room provides general context for the court decision, but its identity as a courtroom is unclear. The foreground desk does not clearly show the required long judge's bench, and no visible evidence connects this room to the case. One or more required concept elements are not visible.",
-              "source_url": "https://unsplash.com/photos/an-empty-room-with-chairs-and-a-projector-screen-MJ6ZvtOr3ds?utm_source=uutistenlukija&utm_medium=referral"
-            },
-            {
-              "approved": false,
-              "fit_score": 5,
-              "image_sha256": "c887db47da014d8a90cc981f1da8f7c0a175a5d536621500d6f8b4c33e0c4ce4",
-              "license": "Unsplash License",
-              "reason": "The chamber provides only a broad institutional connection to the court decision. Its visible features do not establish a courtroom or a judge's bench, and nothing connects it to the court handling the Kouvola case. The mural also contains human figures, contrary to the selected concept's exclusions. One or more required concept elements are not vi",
-              "source_url": "https://unsplash.com/photos/brown-wooden-chairs-inside-building-m_-8_AhhJjE?utm_source=uutistenlukija&utm_medium=referral"
-            }
-          ],
-          "concept_rank": 3,
-          "outcome": "no_qualifying_candidate",
-          "provider": "unsplash",
-          "queries": [
-            "käräjäoikeus istuntosali",
-            "empty courtroom interior",
-            "wooden judge's bench"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 3,
-          "outcome": "no_qualifying_candidate",
-          "provider": "wikimedia",
-          "queries": [
-            "käräjäoikeus istuntosali",
-            "empty courtroom interior",
-            "wooden judge's bench"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 3,
-          "outcome": "no_qualifying_candidate",
-          "provider": "google",
-          "queries": [
-            "käräjäoikeus istuntosali",
-            "empty courtroom interior",
-            "wooden judge's bench"
-          ]
-        }
-      ],
-      "selected": {
-        "concept_rank": 2,
-        "fit_score": 8,
-        "image_sha256": "bcdbf3f4554c326290a34635bfe27fceadb9ce92bc15400344ee912ffcf753df",
-        "kind": "real"
-      },
-      "version": "article-first-v1"
-    },
-    "source_url": "https://unsplash.com/photos/a-blue-light-sitting-on-top-of-a-car-zF0JToEfmTQ?utm_source=uutistenlukija&utm_medium=referral",
-    "stock_provenance": {
-      "download_tracking": {
-        "successful": true,
-        "url": "https://api.unsplash.com/photos/zF0JToEfmTQ/download?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw5fHxwb2xpY2UlMjBjYXIlMjBibHVlJTIwbGlnaHR8ZW58MHwwfHx8MTc5ODMwODU4NHww"
-      },
-      "image_url": "https://images.unsplash.com/photo-1639865796267-b61a25aecc79?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw5fHxwb2xpY2UlMjBjYXIlMjBibHVlJTIwbGlnaHR8ZW58MHwwfHx8MTc5ODMwODU4NHww&w=1536&q=80&fm=jpg&fit=crop",
-      "photo_id": "zF0JToEfmTQ",
-      "photo_url": "https://unsplash.com/photos/a-blue-light-sitting-on-top-of-a-car-zF0JToEfmTQ?utm_source=uutistenlukija&utm_medium=referral",
-      "photographer": "(Augustin-Foto) Jonas Augustin",
-      "photographer_url": "https://unsplash.com/@augustinfoto?utm_source=uutistenlukija&utm_medium=referral",
-      "provider": "unsplash",
-      "query": "police car blue light",
-      "retrieved_at": "2026-12-26T18:09:46Z"
-    },
-    "stock_provenance_sha256": "1485b34a8040ca501178507b31c9155ed3b0489857a55759c4c37a9694e61c2e",
-    "url": "https://images.unsplash.com/photo-1639865796267-b61a25aecc79?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw5fHxwb2xpY2UlMjBjYXIlMjBibHVlJTIwbGlnaHR8ZW58MHwwfHx8MTc5ODMwODU4NHww&w=1536&q=80&fm=jpg&fit=crop"
-  },
-  "new_article_files": [],
+  "text_only_review_sha256": "329d9975f03fb14e02f1648016793e756f67260358dd11334bd9879c3e332085",
+  "new_article_files": [
+    "uutiset/ajokeli-voi-huonontua-torstaina-seitsemassa-maakunnassa-b3c4f2662387/index.html"
+  ],
   "files": {
     "0bce47347326f83e8507a46c6b0c3bdb.txt": "f1a2b584ad8690f8447736e1c18c93360e63182fd2e6fe49ec7359a97c9b40c5",
     "404.html": "ebf619cb11834c2a1fe465980f5428befb3b5a7cf11e7370584f3f79794f30be",
     "_headers": "c65e248aebffe3b1e6da7873e604839612b4722ba24ba95c90bba8efeeadde90",
     "_redirects": "397d0ee9b2ad10f240cc61ea359c7b0b199e7c3a8aacb6a676f6b9648772be7a",
     "ai-kuvat/index.html": "f799677708be81bf3c1276688907ea9c1eaea6a26403e97d4e83d01bcb246274",
-    "assets/search-index.json": "6656afee3cf5d84bdb1f00f09f41b70f4ee0aa1dba3452ec9feec859158dc830",
-    "categories/kotimaa/index.html": "19b70f56301a9156c67735ad19f3e6a6f240077065d77f7f61b31e7d5b070fac",
-    "categories/kotimaa/rss.xml": "e19a1a25eadc947b29c3d1f8f70a8e754ec787c67fff44537a134b03bb76a9cb",
+    "assets/search-index.json": "e07f4849c1c1660d1af97b36d28328002a9ffab7d8f4011e29ecc4d747dd7800",
+    "categories/kotimaa/index.html": "a6ad07c9491ccf1f6ebeb38b8b69413680aea3c7e9433a35dd5a26f07d0e7cf7",
+    "categories/kotimaa/rss.xml": "a7356b4f4024912a2308482bb815dc7229a962548a70962a310452d9d9c8e623",
     "categories/kotimaa/sivu/10/index.html": "6cbe83beef0670d091741dc1d1697bfaca7838d67bb13a78329c088ec6f77f68",
     "categories/kotimaa/sivu/11/index.html": "edff96e1089aa0abc1ee244e11f699c13761fd1c1ca415f08a5ad302597b29ed",
     "categories/kotimaa/sivu/12/index.html": "92a47487e5fa48c62de61afd0546def1e9bf9991e2ee65556b0abcde7b39a021",
@@ -388,11 +80,11 @@
     "categories/ulkomaat/sivu/4/index.html": "fb1d965f0f50672ba51cedfc6b39c6bded61c45dfec24df5d6c8b093b7950428",
     "categories/urheilu/index.html": "8f2382a9067b2c034b692bd1d99abe0b1d5a52826d436d107116ac5a87cb1978",
     "categories/urheilu/rss.xml": "0197d355e01b8d5f310a20daa6aebcfc9e05be67706457b7a6521004be5fc87f",
-    "data/current-facts.json": "a6dba5a27de041c8b11a7da5a110ea4093684619b68afe34d637581dc0887825",
+    "data/current-facts.json": "5b39f522aa746a14f2834e36d41d906323ffb4d613e54f15d3d0aa0fc5178b35",
     "data/junavahti-history.json": "ac519af603a60a55cf6efc05382bb573b34ff1347ab480b34c69f0a3c42b866b",
     "favicon.ico": "a3e9191f39ad1a254e6e26137eb27fc6d897c45aab4d70c57aa3bfd30848be9f",
     "haku/index.html": "77de8059075bc53446230ce62376e3e310bf2f2e74e6d9b86e03a9018e90af6c",
-    "index.html": "6d07220d213ccbf734f946c1a4645d9a745c5aa7a6997983eb671621f6495595",
+    "index.html": "1d04963130ad725661f4aca5e9e65dc67f50f4724fec4ccd2cfa1594cd1ac8b1",
     "junavahti/index.html": "ecc1cfde1d641ebe64e287457534ff63261be390258f84a63c62553a7945ed17",
     "junavahti/junavahti.csv": "f41190be366642e870fc70b2461b7cc67c4a906c04d17f084ae481b4600bd39a",
     "kalenteri/kelan-maksupaivat-2027.ics": "eac5ebfe7c1a979a5635f7bb7170eecb403dffe6411628a96098fd911b516231",
@@ -1983,7 +1675,7 @@
     "mvp-assets/ffe1ad8b8cdf278f466f2f1d643cd6aea5028a774b62856acac2220d502d66da.jpg": "ffe1ad8b8cdf278f466f2f1d643cd6aea5028a774b62856acac2220d502d66da",
     "mvp-assets/fff5bba226ac75008c92d270c58cb9a1aa786cb9706b34fcea217b81add872c3.jpg": "fff5bba226ac75008c92d270c58cb9a1aa786cb9706b34fcea217b81add872c3",
     "mvp-assets/frontpage.js": "89ba3b8e4e0802afd4ef49ae2e7df4c461f7941279e2cb09a593d04bd165909e",
-    "mvp-assets/header-data.json": "64cc70de0a5429044988d4304c7f5c73a9e6e6cfe3f1c13051f8417383a9b937",
+    "mvp-assets/header-data.json": "7e228f0ed814d23015a63ac7c0abb7804ec5e45ef45e63d27b5a8769addbadbd",
     "mvp-assets/header.js": "fb06cc544a2ea64604fb921366cd4282ae9790ceccf61d3ddb61d4e31fa5981a",
     "mvp-assets/images/apple-touch-icon.png": "5fadb5f25ffc7825df52d47d65a79cba7e0d04f057a29c7e4d03262900aac2f7",
     "mvp-assets/images/categories/kotimaa.jpg": "b6c59392b7191645fe4686781c8ba119a308afba16fbae0980d9c49e5d02c623",
@@ -2008,9 +1700,9 @@
     "mvp-assets/images/og-ulkomaat.svg": "cf240120af161c2d7361c0fb6f2d8f6aaea6d59310965f345413d6a25f1f80cb",
     "mvp-assets/images/og-urheilu.svg": "797bb8b906724b791e08a0439c2cb6279a7689c69587ed249f87d5e6e9dfdb6f",
     "mvp-assets/images/publisher-logo.png": "d36ad588267df4482c916c646ea1ece5d2e29af5617660e246994dc0bdc46993",
-    "mvp-assets/latest-stories.json": "025cd096b848f48f26644e7988cfdc64c61fd04fe3f1da9b9c3d77afe6303bda",
+    "mvp-assets/latest-stories.json": "46faa398100fee4d782b49c2c879f3577e7c517db3da793185d47cafdc1d6283",
     "mvp-assets/oma-kunta.js": "2cce2e85747f77f6988c15601464fe2a7767c9acb36af5ed198c2842ef8c6115",
-    "mvp-assets/oma-kunta.json": "766cdaa7f1fc144212af28a0cb9d5f3b12b8824e972f555a4702338a133a5088",
+    "mvp-assets/oma-kunta.json": "c400eec931e5bdfee56b4282605bc52c9bc3918279f77b2ad063621ba330c878",
     "mvp-assets/portal.js": "87410e5bdcbcfdb8197168966f30dece5b24ec0dd6d4c39a267160b0e97235cc",
     "mvp-assets/responsive/0056f6edce98b04ee98f3ea449a874d0604c847ecf782d63d2bbdcbc5711bedd-160-d980025da4b565ce57586706852916e4d19b40a625caf63fb391d2389dc73559.jpg": "d980025da4b565ce57586706852916e4d19b40a625caf63fb391d2389dc73559",
     "mvp-assets/responsive/0056f6edce98b04ee98f3ea449a874d0604c847ecf782d63d2bbdcbc5711bedd-320-df20b806d6b76327b448dd40d1a7cdfbcbc4a32ddc5c18205942ffec07643ec8.jpg": "df20b806d6b76327b448dd40d1a7cdfbcbc4a32ddc5c18205942ffec07643ec8",
@@ -4828,7 +4520,7 @@
     "mvp-assets/versioned/bc05853eb599/css/category-hero.css": "bc05853eb599b7a3c3ea750467bc1f7ffe45865f4d329c93b61fc0d6ccf202a0",
     "mvp-assets/versioned/c9c2ed02b6b3/style-readability.css": "c9c2ed02b6b3c4594549af2e7937a4611e3987c5293f75233a4ef02bac881ada",
     "mvp-assets/versioned/fb06cc544a2e/header.js": "fb06cc544a2ea64604fb921366cd4282ae9790ceccf61d3ddb61d4e31fa5981a",
-    "oma-kunta/index.html": "a6cb71342f64c118c1ed809c97064fadbf9f501346b30737d9350ba78f247cd6",
+    "oma-kunta/index.html": "49f24fc321762bce29a50d5861bc536179d9af31fa0e59f839e6df24782618f0",
     "oppaat/adventti-2026/index.html": "ca0c092efa8a02baf373233244e157ce198e4aeebb8eda51d2343327e4870c4b",
     "oppaat/adventti-2026/index.md": "b49ba89aee6fc78314a81802673048f7031daefbbf75ea9fdb8ce2c783c8a1b7",
     "oppaat/black-friday-2026/index.html": "26d5b73a3f8a9aa4c2a2440e869efe269ade8a2e48ac164f5dcd3ce0586a28f1",
@@ -4907,16 +4599,16 @@
     "oppaat/veronpalautus-2026/index.html": "39b981e44811a3b5ec45d4a5af1c3720520a79dbabee5495864867631ac4c1ef",
     "oppaat/veronpalautus-2026/index.md": "67effedd55958e68c877b0aa900f48bc2e0d66ce0dc74800dd57a9e21687ef42",
     "robots.txt": "6dc23d5568c5bc8604aa1f40cc531e4ba269d6434cad28e660c4d327f2527a13",
-    "rss.xml": "8a59c02844a2c2f86b09e8f25236b8a4fad0f409adc52b55635f2f9dc32b86d1",
+    "rss.xml": "4aba004f0753d3c95d1a3140a393b48138ffab0b6c1aff7129e927e02aaa1ca6",
     "seuraa/index.html": "adcae6602d5cc6acc89fad961760ed95718cc279e234b9c7052b786a1a8041fb",
     "sitemap-poistuvat.xml": "c1ba197b6d1a14df969ea73ad255bb40080c9fa122bb9afbda3ba0b6e081b121",
-    "sitemap.xml": "c26b8aeb7dd7aec4ce8ce9b24414773469cdaff3e162ef8f100ed5c3e21a628a",
+    "sitemap.xml": "b9bd41a146f3c2bb7a768a962d25d9853c0f4b8dc4bb62f16913537842781131",
     "syysloma-2026/index.html": "9fa27135fa97df24cc2931e2b57c6a88f1e5680a70920dfa056c2abb9826f8ad",
     "talous/menetelma/index.html": "2cbef6aa2bc2079c73e5bd8914c537a2654ebdfd74f06aae00017667c22b2f5a",
-    "tanaan/index.html": "dcc4ae674fa2e8a8a21a15e8471541a3e4ec31916c1c62cbc2b7fcfa9e459053",
+    "tanaan/index.html": "7ab9d3faee8bb21e7d06450ea624920caf05bcae04bf304306551b4661cb8de1",
     "tietoja/index.html": "8c539bd43311b93e0ab5c0f1576630d9241a6ae40d2959ae9ae1806e8d98e965",
     "tietosuoja/index.html": "9fea4405c907bdb10c5e151809e38184b1909dcbaca3f10710afcf8b3a37be3c",
-    "tuoreimmat/index.html": "8cf863c61e16fd04968f12881b3b73981e84f02c5f04ec1bf85bf51ec8b7b155",
+    "tuoreimmat/index.html": "2a9f39126d9fa5026c4145ce3b57e6b2aebace853532242c7419f5c7f17865b4",
     "tuoreimmat/sivu/10/index.html": "1d5b1aa0f60f7e70d9c7e465813bf072f32cffb5e9b4f7fba57bb00ba1942249",
     "tuoreimmat/sivu/11/index.html": "c27920d6e1e1b3e94b9994136e62755210a55ac85d88369e98ebf82912d0e71f",
     "tuoreimmat/sivu/12/index.html": "d239e1023ee19b35c8e88b8060e2dd4b7823d9e809d23bc6a36e51e60210bc07",
@@ -4989,6 +4681,7 @@
     "uutiset/ahvenanmerelle-selkamerelle-oranssi-aallokkovaroitus-716b03d36840/index.html": "0085c4537a5081e2bf9865e41b718acee0aec6b45857630d42636db8cff9b56a",
     "uutiset/aineettomiin-panostavien-yritysten-rahoitus-vaikeutunut-afa8e50a9a6b/index.html": "09964f77cedc8a1cf066de45ef6e4f12ac77c934b70ff5e159989cfe10afb505",
     "uutiset/ajokeli-voi-huonontua-pohjoisessa-lauantai-illasta-alkaen-8a5590b62692/index.html": "dc06f9e7b857c87d0b569bbdca4e38d74cae1cec7b3e88f99b49aaafc1b96b9d",
+    "uutiset/ajokeli-voi-huonontua-torstaina-seitsemassa-maakunnassa-b3c4f2662387/index.html": "6b7125b24f0b4385071d8f4ee0d783774cd49c4a29383ca0006bb0c15168a50a",
     "uutiset/ajokeli-voi-huonontua-yolla-keski-lapissa-11-maakunnassa-b2b935be33a2/index.html": "f076b4567d7df5d8ebd819aed518bf0acde1ee987e45c041188e9e255014e87d",
     "uutiset/ajokeli-voi-olla-huono-paikoin-keski-pohjoisosassa-43171caf7918/index.html": "db5137a90940769e66fa0abcf567619038ea8f45d2b32dd1faaf1fd2797e4c79",
     "uutiset/ajokelivaroitus-maan-lansiosaan-lappiin-perjantaiksi-5b69bb4578c0/index.html": "af66794a9c3bf0d47d8c60d8537e4f87ffa47cca6b31141cfec6eaaa5f7822d8",
@@ -6412,713 +6105,103 @@
     "uutiset/zelenskyin-vierailu-katkaisee-liikennetta-helsingissa-6d2e6fa949b4/index.html": "e24ec0a425f3139e416753b5c97e30278bbbf58314fcdc63701943a34438316b",
     "uutiset/zelenskyin-vierailu-paattyi-liikenne-palautuu-normaaliksi-6fab564c2db2/index.html": "8366bf316d94e1ab714d2a9e76e0bab37bb4f51b1bf362ea353d72d025e45e67"
   },
-  "schema_version": 4,
-  "release_kind": "site_refresh",
-  "anchor_job_id": "1fdf64717548941aacd3060a9fa248b61a901f2c0a684cb6616c2e43779ed01b",
-  "anchor_article_file": "uutiset/kouvolan-ampumisesta-epailty-vangittiin-joulupaivana-1fdf64717548/index.html",
-  "style_sha256": "8eb4d1dd06021b8b79aee65968701c29ec30e001e7060888b52751d388b014d6",
+  "schema_version": 5,
   "packet": {
     "fixture": false,
-    "image": {
-      "alt": "Kuvituskuva: Sininen hälytysvalo loistaa auton katolla ja heijastuu kattopintaan taustan valojen näkyessä epätarkkoina.",
-      "caption": "Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.",
-      "classifier_output": {
-        "category": "Kotimaa",
-        "concepts": [
-          {
-            "depictable_scene": "Kouvolan oikeustalon julkisivu ja sisäänkäynti kadulta päivänvalossa kuvattuna.",
-            "must_avoid": [
-              "identifiable suspects or victims",
-              "violence or weapons",
-              "courthouse in another city"
-            ],
-            "must_show": [
-              "courthouse building exterior"
-            ],
-            "rank": 1,
-            "safe_to_generate": false,
-            "search_queries": [
-              "Kouvola oikeustalo",
-              "Kouvola käräjäoikeus",
-              "Kouvola courthouse building",
-              "courthouse exterior Finland"
-            ],
-            "subject": "Käräjäoikeus Kouvolassa"
-          },
-          {
-            "depictable_scene": "Lähikuva pysäköidyn auton katolla olevasta sinisestä hälytysvalosta talvisena iltana. Valo heijastuu auton kattopintaan, ja taustalla näkyy epätarkkana luminen katu ja katuvaloja.",
-            "must_avoid": [
-              "people, faces, hands or other body parts",
-              "weapons, blood, bullet holes or shell casings",
-              "readable text, logos or police insignia",
-              "recognizable real street or building",
-              "charts, graphs, bars and curves"
-            ],
-            "must_show": [
-              "blue emergency light on car roof"
-            ],
-            "rank": 2,
-            "safe_to_generate": true,
-            "search_queries": [
-              "poliisi sininen hälytysvalo",
-              "police car blue light",
-              "blue emergency light closeup",
-              "poliisiauto hälytysvalo talvi"
-            ],
-            "subject": "Poliisi ja sininen hälytysvalo"
-          },
-          {
-            "depictable_scene": "Pelkistetty istuntosali, jossa on pitkä puinen tuomarinpöytä, sen takana korkeaselkäisiä tuoleja ja edessä vaaleat puupöydät. Pehmeä päivänvalo tulee sivuikkunasta.",
-            "must_avoid": [
-              "people, faces, hands or other body parts",
-              "readable text, logos or coats of arms",
-              "weapons or handcuffs",
-              "American-style courtroom with flags",
-              "charts, graphs, bars and curves"
-            ],
-            "must_show": [
-              "long wooden judge's bench",
-              "row of vacant chairs"
-            ],
-            "rank": 3,
-            "safe_to_generate": true,
-            "search_queries": [
-              "käräjäoikeus istuntosali",
-              "empty courtroom interior",
-              "wooden judge's bench",
-              "oikeussali tuomarinpöytä"
-            ],
-            "subject": "Oikeus ja istuntosali"
-          }
-        ],
-        "version": "article-first-v1"
-      },
-      "credit": "Photo by (Augustin-Foto) Jonas Augustin on Unsplash",
-      "depicted": null,
-      "generated": false,
-      "hotlink": true,
-      "license": "Unsplash License",
-      "license_url": "https://unsplash.com/license",
-      "pixel_review": {
-        "alt_fi": "Sininen hälytysvalo loistaa auton katolla ja heijastuu kattopintaan taustan valojen näkyessä epätarkkoina.",
-        "approved": true,
-        "article_text_sha256": "d4a58020d898903e67188ed2cc2e0e85b35b1071f3cfb66f328e6701e8c37971",
-        "concept_sha256": "e53bf2b89ead3f9b8c7969aaabcdc0e90f80953d61dc5effdaa75658df893036",
-        "description": "A bright blue emergency beacon sits on a car roof, with blue light reflected on the roof and blurred warm lights in the background. No people are visible.",
-        "fit_score": 8,
-        "image_sha256": "bcdbf3f4554c326290a34635bfe27fceadb9ce92bc15400344ee912ffcf753df",
-        "model": "codex-oauth:gpt-6.1-sol",
-        "must_show_visible": [
-          true
-        ],
-        "no_people": true,
-        "reason": "The visible blue emergency light on a car roof matches the required concept and provides a concrete policing-related illustration for the ongoing shooting investigation. It does not document the specific incident or detention. Snow and a winter street are not visible.",
-        "reviewed_at": "2026-12-26T18:09:58.897397+00:00",
-        "text_audit": {
-          "examples": [],
-          "readable_text_present": false
-        }
-      },
-      "pixels": {
-        "height": 865,
-        "mode": "RGB",
-        "variance": 5726.3,
-        "width": 1536
-      },
-      "relevance_check": {
-        "accepted": true,
-        "evidence": "A bright blue emergency beacon sits on a car roof, with blue light reflected on the roof and blurred warm lights in the background. No people are visible.",
-        "matched": [
-          "blue",
-          "car",
-          "emergency",
-          "light",
-          "roof"
-        ],
-        "method": "vision",
-        "reason": "Exact-pixel full-article score meets the 8/10 threshold"
-      },
-      "selection_evidence": {
-        "article_text_sha256": "d4a58020d898903e67188ed2cc2e0e85b35b1071f3cfb66f328e6701e8c37971",
-        "decision_sha256": "a88fbef951efdecba69801edad596b2fb59592bf9fa7766913018dc78889763d",
-        "minimum_real_fit": 8,
-        "searches": [
-          {
-            "candidates": [],
-            "concept_rank": 1,
-            "outcome": "no_qualifying_candidate",
-            "provider": "pexels",
-            "queries": [
-              "Kouvola oikeustalo",
-              "Kouvola käräjäoikeus",
-              "Kouvola courthouse building"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 1,
-            "outcome": "no_qualifying_candidate",
-            "provider": "unsplash",
-            "queries": [
-              "Kouvola oikeustalo",
-              "Kouvola käräjäoikeus",
-              "Kouvola courthouse building"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 1,
-            "outcome": "no_qualifying_candidate",
-            "provider": "wikimedia",
-            "queries": [
-              "Kouvola oikeustalo",
-              "Kouvola käräjäoikeus",
-              "Kouvola courthouse building"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 1,
-            "outcome": "no_qualifying_candidate",
-            "provider": "google",
-            "queries": [
-              "Kouvola oikeustalo",
-              "Kouvola käräjäoikeus",
-              "Kouvola courthouse building"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
-            "provider": "pexels",
-            "queries": [
-              "poliisi sininen hälytysvalo",
-              "police car blue light",
-              "blue emergency light closeup"
-            ]
-          },
-          {
-            "candidates": [
-              {
-                "approved": false,
-                "fit_score": 1,
-                "image_sha256": "7755bee99924df8593f7ef937deb665f5ecb53a2a20bf749dc1ef7dc1d4f1cef",
-                "license": "Unsplash License",
-                "reason": "The image shows a generic winter landscape with no visible connection to the shooting investigation or detention. No car or blue emergency light is visible, so the selected concept is absent. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/snowy-path-through-a-dark-blue-landscape-IDazBOjjmpE?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": true,
-                "fit_score": 8,
-                "image_sha256": "bcdbf3f4554c326290a34635bfe27fceadb9ce92bc15400344ee912ffcf753df",
-                "license": "Unsplash License",
-                "reason": "The visible blue emergency light on a car roof matches the required concept and provides a concrete policing-related illustration for the ongoing shooting investigation. It does not document the specific incident or detention. Snow and a winter street are not visible.",
-                "source_url": "https://unsplash.com/photos/a-blue-light-sitting-on-top-of-a-car-zF0JToEfmTQ?utm_source=uutistenlukija&utm_medium=referral"
-              }
-            ],
-            "concept_rank": 2,
-            "outcome": "accepted",
-            "provider": "unsplash",
-            "queries": [
-              "poliisi sininen hälytysvalo",
-              "police car blue light",
-              "blue emergency light closeup"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 3,
-            "outcome": "no_qualifying_candidate",
-            "provider": "pexels",
-            "queries": [
-              "käräjäoikeus istuntosali",
-              "empty courtroom interior",
-              "wooden judge's bench"
-            ]
-          },
-          {
-            "candidates": [
-              {
-                "approved": false,
-                "fit_score": 7,
-                "image_sha256": "1cabdd990d3cf78ccb452040199f3ffde5c7c0c9cc17e3ead8b209b41354d00c",
-                "license": "Unsplash License",
-                "reason": "The courtroom relates concretely to the article's detention decision and shows both required elements. However, the prominent emblem conflicts with the concept's prohibition on logos or coats of arms, and the ornate courtroom does not closely match the intended simple setting. Nothing visible establishes a connection to the court handling this case",
-                "source_url": "https://unsplash.com/photos/architectural-photography-of-trial-court-interior-view-HpmDAS1Dozs?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 7,
-                "image_sha256": "6cb82d1c1725363be10e239d0590832971086979876dfc616b4ae750d12e13a5",
-                "license": "Unsplash License",
-                "reason": "The courtroom illustrates the judicial setting of the detention decision and shows both required elements, but the prominent coat of arms violates the concept's explicit exclusion. The pixels do not establish any connection to the court handling the Kouvola case.",
-                "source_url": "https://unsplash.com/photos/a-room-filled-with-wooden-desks-and-chairs-k0Z9WDQTBEc?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 6,
-                "image_sha256": "dee3f42caa4ab108ca4384ea4bf1c13452c3686c297ac6331080aeca3244374b",
-                "license": "Unsplash License",
-                "reason": "The empty room provides general context for the court decision, but its identity as a courtroom is unclear. The foreground desk does not clearly show the required long judge's bench, and no visible evidence connects this room to the case. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/an-empty-room-with-chairs-and-a-projector-screen-MJ6ZvtOr3ds?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 5,
-                "image_sha256": "c887db47da014d8a90cc981f1da8f7c0a175a5d536621500d6f8b4c33e0c4ce4",
-                "license": "Unsplash License",
-                "reason": "The chamber provides only a broad institutional connection to the court decision. Its visible features do not establish a courtroom or a judge's bench, and nothing connects it to the court handling the Kouvola case. The mural also contains human figures, contrary to the selected concept's exclusions. One or more required concept elements are not vi",
-                "source_url": "https://unsplash.com/photos/brown-wooden-chairs-inside-building-m_-8_AhhJjE?utm_source=uutistenlukija&utm_medium=referral"
-              }
-            ],
-            "concept_rank": 3,
-            "outcome": "no_qualifying_candidate",
-            "provider": "unsplash",
-            "queries": [
-              "käräjäoikeus istuntosali",
-              "empty courtroom interior",
-              "wooden judge's bench"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 3,
-            "outcome": "no_qualifying_candidate",
-            "provider": "wikimedia",
-            "queries": [
-              "käräjäoikeus istuntosali",
-              "empty courtroom interior",
-              "wooden judge's bench"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 3,
-            "outcome": "no_qualifying_candidate",
-            "provider": "google",
-            "queries": [
-              "käräjäoikeus istuntosali",
-              "empty courtroom interior",
-              "wooden judge's bench"
-            ]
-          }
-        ],
-        "selected": {
-          "concept_rank": 2,
-          "fit_score": 8,
-          "image_sha256": "bcdbf3f4554c326290a34635bfe27fceadb9ce92bc15400344ee912ffcf753df",
-          "kind": "real"
-        },
-        "version": "article-first-v1"
-      },
-      "source_url": "https://unsplash.com/photos/a-blue-light-sitting-on-top-of-a-car-zF0JToEfmTQ?utm_source=uutistenlukija&utm_medium=referral",
-      "stock_provenance": {
-        "download_tracking": {
-          "successful": true,
-          "url": "https://api.unsplash.com/photos/zF0JToEfmTQ/download?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw5fHxwb2xpY2UlMjBjYXIlMjBibHVlJTIwbGlnaHR8ZW58MHwwfHx8MTc5ODMwODU4NHww"
-        },
-        "image_url": "https://images.unsplash.com/photo-1639865796267-b61a25aecc79?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw5fHxwb2xpY2UlMjBjYXIlMjBibHVlJTIwbGlnaHR8ZW58MHwwfHx8MTc5ODMwODU4NHww&w=1536&q=80&fm=jpg&fit=crop",
-        "photo_id": "zF0JToEfmTQ",
-        "photo_url": "https://unsplash.com/photos/a-blue-light-sitting-on-top-of-a-car-zF0JToEfmTQ?utm_source=uutistenlukija&utm_medium=referral",
-        "photographer": "(Augustin-Foto) Jonas Augustin",
-        "photographer_url": "https://unsplash.com/@augustinfoto?utm_source=uutistenlukija&utm_medium=referral",
-        "provider": "unsplash",
-        "query": "police car blue light",
-        "retrieved_at": "2026-12-26T18:09:46Z"
-      },
-      "stock_provenance_sha256": "1485b34a8040ca501178507b31c9155ed3b0489857a55759c4c37a9694e61c2e",
-      "url": "https://images.unsplash.com/photo-1639865796267-b61a25aecc79?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw5fHxwb2xpY2UlMjBjYXIlMjBibHVlJTIwbGlnaHR8ZW58MHwwfHx8MTc5ODMwODU4NHww&w=1536&q=80&fm=jpg&fit=crop"
-    },
+    "image": null,
+    "image_note": "Ei lähdekuvaa: rakenteinen avoin data on tekstimuotoista. Kuvitus saatetaan liittää myöhemmin tekoälyllä tuotettuna.",
     "publication_basis": {
       "policy": "official-text-v1",
       "policy_sha256": "e6e187c894b26bbafe14e2ba7f64b4f68d69be7673a929c4121d9b8e39e6e838",
-      "provider": "poliisi-kaakkois-suomi",
+      "provider": "fmi-warnings",
       "related_sources": 0,
-      "source_fields_sha256": "a4db2fed23b5a1efbd413562650e60cb8ca0bd1af0ae8ab4cab1de73d7173419",
-      "source_sha256": "c193d48dabaf47e0f39a0de5faeb84871914dfab68a3b7b73be50e8b1678067d"
+      "source_endpoint": "https://alerts.fmi.fi/cap/feed/atom_fi-FI.xml",
+      "source_fields_sha256": "60e1f24ae94a823b34ff1f131b6371ca3c1bc24b236a7164fed33d9c8ba1f359",
+      "source_sha256": "5581c16980685631884bacc8a981d736ada3ef67edddcfc71088d5ce35a1022d",
+      "story_key": "fmi-warning:2026-12-31:trafficWeather:Moderate"
     },
     "sources": [
       {
         "id": "A",
-        "published_at": "2026-12-26T11:37+0200",
-        "publisher": "Poliisi / Kaakkois-Suomen poliisilaitos",
+        "published_at": "2026-12-27T06:17:00+00:00",
+        "publisher": "Ilmatieteen laitos",
         "reuse": {
           "changes": "Itsenäinen suomenkielinen uutisteksti; lähteen tietoja on tiivistetty.",
-          "license": "Poliisi.fi-sivuston käyttöehdot: tekstiaineiston käyttö ja linkitys sallittu hyvän tavan mukaisissa asiayhteyksissä lähde mainiten; kaupallinen, poliittinen ja uskonnollinen käyttö kielletty; kuvien käyttö edellyttää lupaa",
-          "license_url": "https://poliisi.fi/tietoa-sivustosta",
-          "notice": "Lähde: Poliisi. Vain tekstiaineistoa; poliisin kuvia ei käytetä.",
-          "url": "https://poliisi.fi/tietoa-sivustosta"
+          "license": "Creative Commons Nimeä 4.0 Kansainvälinen (CC BY 4.0)",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "notice": "Lähde: Ilmatieteen laitos, CC BY 4.0",
+          "url": "https://www.ilmatieteenlaitos.fi/avoin-data-lisenssi"
         },
-        "text": "Poliisi on jatkanut Viertolantien kahden murhan yrityksen esitutkintaa. Käräjäoikeus vangitsi epäillyn joulupäivänä.\nKaakkois-Suomen poliisi on jatkanut Viertolantiellä 23.12. tapahtuneen ampumavälikohtauksen esitutkintaa.\nPoliisi otti kiinni yhden henkilön kiinni tapahtumapaikalta ja vaati epäiltyä vangittavaksi. Käräjäoikeus hyväksyi poliisin vaatimuksen ja hänet on vangittu todennäköisin syin kahdesta murhan yrityksestä.\nPoliisi ei tässä vaiheessa tiedota asiasta enempää esitutkinnan keskeneräisyyden vuoksi.",
-        "title": "Jatkotiedote Kouvolan ampumistapaukseen",
-        "url": "https://poliisi.fi/-/jatkotiedote-kouvolan-ampumistapaukseen"
+        "text": "Ilmatieteen laitoksen CAP-varoituspäivitys julkaistiin 27.12.2026 klo 08.17 (Suomen aika).\nVaroitustyyppi: Liikennesää. Vakavuus: Moderate. Väri: yellow. Alueet: Etelä-Pohjanmaa, Pohjois-Karjala, Kainuu, Keski-Suomi, Keski-Pohjanmaa, Pohjanmaa ja Pohjois-Savo.\nKeltainen liikennesää: Kainuu sekä paikoin maan keskiosa, to 0.00 - 14.00 Alueet: Etelä-Pohjanmaa, Pohjois-Karjala, Kainuu, Keski-Suomi, Keski-Pohjanmaa, Pohjanmaa ja Pohjois-Savo. Voimassa 31.12.2026 klo 00.00 (Suomen aika)–31.12.2026 klo 14.00 (Suomen aika). Kuvaus: Liikennesää: Huonon ajokelin todennäköisyys on 20 % keskiviikon ja torstain välisestä yöstä torstaipäivään lumi- tai räntäsateen vuoksi. Varoituksessa ilmoitettu tyypillinen vaikutus: Liikenteen sujuvuus heikentyy ja keskinopeus laskee. Onnettomuusriski on kohonnut. Varmuus: Possible.",
+        "title": "Liikennesää torstaina: Etelä-Pohjanmaa ja Pohjois-Karjala sekä 5 muuta aluetta",
+        "url": "https://www.ilmatieteenlaitos.fi/varoitukset"
       }
     ],
-    "story_key": "url:https://poliisi.fi/-/jatkotiedote-kouvolan-ampumistapaukseen",
+    "story_key": "fmi-warning:2026-12-31:trafficWeather:Moderate",
     "supporting_documents": [
       {
         "id": "RIGHTS",
-        "purpose": "text reuse permission; not news or image evidence",
-        "retrieved_at": "2026-12-26T18:08:36.595210+00:00",
-        "sha256": "2e486d7fdf074a03f6b26b4835fc146c2a599449d84112fcee05ee68e6999e1f",
-        "text": "Tekijänoikeudet tekstiin, kuviin ja muuhun sisältöön\nSivuston tekstiaineiston käyttö ja siihen linkitys on sallittu hyvän tavan mukaisissa asiayhteyksissä. Toivomme, että lähdetiedoksi merkitään Poliisi tai tarkemmin. Oikeudet sivustossa julkaistaviin teksti- ja kuva-aineistoihin ovat poliisilla. Sivuston kuvien käyttö edellyttää lupaa. Kuvia ei saa manipuloida tai muuttaa.\nAineiston tai kuvien käyttö on kielletty\nkaupalliseen, poliittiseen kuten vaalikampanja tai uskonnolliseen tarkoitukseen\nsopimattomalla tai hyvän tavan vastaisella tavalla.\nLisätietoja referenssioikeudesta poliisi.fi/referenssioikeus.\n",
-        "url": "https://poliisi.fi/tietoa-sivustosta"
+        "purpose": "structured-data reuse permission; not news or image evidence",
+        "retrieved_at": "2026-12-27T07:50:41.869708+00:00",
+        "sha256": "7f0c45e3f1445a4083a19bfceb37bb80f0cb593629c6ca7140c59454740a5d8c",
+        "text": "Ilmatieteen laitoksen avoimen datan palvelussa sovelletaan Creative Commons Nimeä 4.0 Kansainvälinen -lisenssiä (CC BY 4.0).",
+        "url": "https://www.ilmatieteenlaitos.fi/avoin-data-lisenssi"
       }
     ]
   },
   "draft": {
     "category": "Kotimaa",
-    "image": {
-      "alt": "Kuvituskuva: Sininen hälytysvalo loistaa auton katolla ja heijastuu kattopintaan taustan valojen näkyessä epätarkkoina.",
-      "caption": "Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.",
-      "classifier_output": {
-        "category": "Kotimaa",
-        "concepts": [
-          {
-            "depictable_scene": "Kouvolan oikeustalon julkisivu ja sisäänkäynti kadulta päivänvalossa kuvattuna.",
-            "must_avoid": [
-              "identifiable suspects or victims",
-              "violence or weapons",
-              "courthouse in another city"
-            ],
-            "must_show": [
-              "courthouse building exterior"
-            ],
-            "rank": 1,
-            "safe_to_generate": false,
-            "search_queries": [
-              "Kouvola oikeustalo",
-              "Kouvola käräjäoikeus",
-              "Kouvola courthouse building",
-              "courthouse exterior Finland"
-            ],
-            "subject": "Käräjäoikeus Kouvolassa"
-          },
-          {
-            "depictable_scene": "Lähikuva pysäköidyn auton katolla olevasta sinisestä hälytysvalosta talvisena iltana. Valo heijastuu auton kattopintaan, ja taustalla näkyy epätarkkana luminen katu ja katuvaloja.",
-            "must_avoid": [
-              "people, faces, hands or other body parts",
-              "weapons, blood, bullet holes or shell casings",
-              "readable text, logos or police insignia",
-              "recognizable real street or building",
-              "charts, graphs, bars and curves"
-            ],
-            "must_show": [
-              "blue emergency light on car roof"
-            ],
-            "rank": 2,
-            "safe_to_generate": true,
-            "search_queries": [
-              "poliisi sininen hälytysvalo",
-              "police car blue light",
-              "blue emergency light closeup",
-              "poliisiauto hälytysvalo talvi"
-            ],
-            "subject": "Poliisi ja sininen hälytysvalo"
-          },
-          {
-            "depictable_scene": "Pelkistetty istuntosali, jossa on pitkä puinen tuomarinpöytä, sen takana korkeaselkäisiä tuoleja ja edessä vaaleat puupöydät. Pehmeä päivänvalo tulee sivuikkunasta.",
-            "must_avoid": [
-              "people, faces, hands or other body parts",
-              "readable text, logos or coats of arms",
-              "weapons or handcuffs",
-              "American-style courtroom with flags",
-              "charts, graphs, bars and curves"
-            ],
-            "must_show": [
-              "long wooden judge's bench",
-              "row of vacant chairs"
-            ],
-            "rank": 3,
-            "safe_to_generate": true,
-            "search_queries": [
-              "käräjäoikeus istuntosali",
-              "empty courtroom interior",
-              "wooden judge's bench",
-              "oikeussali tuomarinpöytä"
-            ],
-            "subject": "Oikeus ja istuntosali"
-          }
-        ],
-        "version": "article-first-v1"
-      },
-      "credit": "Photo by (Augustin-Foto) Jonas Augustin on Unsplash",
-      "depicted": null,
-      "generated": false,
-      "hotlink": true,
-      "license": "Unsplash License",
-      "license_url": "https://unsplash.com/license",
-      "pixel_review": {
-        "alt_fi": "Sininen hälytysvalo loistaa auton katolla ja heijastuu kattopintaan taustan valojen näkyessä epätarkkoina.",
-        "approved": true,
-        "article_text_sha256": "d4a58020d898903e67188ed2cc2e0e85b35b1071f3cfb66f328e6701e8c37971",
-        "concept_sha256": "e53bf2b89ead3f9b8c7969aaabcdc0e90f80953d61dc5effdaa75658df893036",
-        "description": "A bright blue emergency beacon sits on a car roof, with blue light reflected on the roof and blurred warm lights in the background. No people are visible.",
-        "fit_score": 8,
-        "image_sha256": "bcdbf3f4554c326290a34635bfe27fceadb9ce92bc15400344ee912ffcf753df",
-        "model": "codex-oauth:gpt-6.1-sol",
-        "must_show_visible": [
-          true
-        ],
-        "no_people": true,
-        "reason": "The visible blue emergency light on a car roof matches the required concept and provides a concrete policing-related illustration for the ongoing shooting investigation. It does not document the specific incident or detention. Snow and a winter street are not visible.",
-        "reviewed_at": "2026-12-26T18:09:58.897397+00:00",
-        "text_audit": {
-          "examples": [],
-          "readable_text_present": false
-        }
-      },
-      "pixels": {
-        "height": 865,
-        "mode": "RGB",
-        "variance": 5726.3,
-        "width": 1536
-      },
-      "relevance_check": {
-        "accepted": true,
-        "evidence": "A bright blue emergency beacon sits on a car roof, with blue light reflected on the roof and blurred warm lights in the background. No people are visible.",
-        "matched": [
-          "blue",
-          "car",
-          "emergency",
-          "light",
-          "roof"
-        ],
-        "method": "vision",
-        "reason": "Exact-pixel full-article score meets the 8/10 threshold"
-      },
-      "selection_evidence": {
-        "article_text_sha256": "d4a58020d898903e67188ed2cc2e0e85b35b1071f3cfb66f328e6701e8c37971",
-        "decision_sha256": "a88fbef951efdecba69801edad596b2fb59592bf9fa7766913018dc78889763d",
-        "minimum_real_fit": 8,
-        "searches": [
-          {
-            "candidates": [],
-            "concept_rank": 1,
-            "outcome": "no_qualifying_candidate",
-            "provider": "pexels",
-            "queries": [
-              "Kouvola oikeustalo",
-              "Kouvola käräjäoikeus",
-              "Kouvola courthouse building"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 1,
-            "outcome": "no_qualifying_candidate",
-            "provider": "unsplash",
-            "queries": [
-              "Kouvola oikeustalo",
-              "Kouvola käräjäoikeus",
-              "Kouvola courthouse building"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 1,
-            "outcome": "no_qualifying_candidate",
-            "provider": "wikimedia",
-            "queries": [
-              "Kouvola oikeustalo",
-              "Kouvola käräjäoikeus",
-              "Kouvola courthouse building"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 1,
-            "outcome": "no_qualifying_candidate",
-            "provider": "google",
-            "queries": [
-              "Kouvola oikeustalo",
-              "Kouvola käräjäoikeus",
-              "Kouvola courthouse building"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
-            "provider": "pexels",
-            "queries": [
-              "poliisi sininen hälytysvalo",
-              "police car blue light",
-              "blue emergency light closeup"
-            ]
-          },
-          {
-            "candidates": [
-              {
-                "approved": false,
-                "fit_score": 1,
-                "image_sha256": "7755bee99924df8593f7ef937deb665f5ecb53a2a20bf749dc1ef7dc1d4f1cef",
-                "license": "Unsplash License",
-                "reason": "The image shows a generic winter landscape with no visible connection to the shooting investigation or detention. No car or blue emergency light is visible, so the selected concept is absent. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/snowy-path-through-a-dark-blue-landscape-IDazBOjjmpE?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": true,
-                "fit_score": 8,
-                "image_sha256": "bcdbf3f4554c326290a34635bfe27fceadb9ce92bc15400344ee912ffcf753df",
-                "license": "Unsplash License",
-                "reason": "The visible blue emergency light on a car roof matches the required concept and provides a concrete policing-related illustration for the ongoing shooting investigation. It does not document the specific incident or detention. Snow and a winter street are not visible.",
-                "source_url": "https://unsplash.com/photos/a-blue-light-sitting-on-top-of-a-car-zF0JToEfmTQ?utm_source=uutistenlukija&utm_medium=referral"
-              }
-            ],
-            "concept_rank": 2,
-            "outcome": "accepted",
-            "provider": "unsplash",
-            "queries": [
-              "poliisi sininen hälytysvalo",
-              "police car blue light",
-              "blue emergency light closeup"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 3,
-            "outcome": "no_qualifying_candidate",
-            "provider": "pexels",
-            "queries": [
-              "käräjäoikeus istuntosali",
-              "empty courtroom interior",
-              "wooden judge's bench"
-            ]
-          },
-          {
-            "candidates": [
-              {
-                "approved": false,
-                "fit_score": 7,
-                "image_sha256": "1cabdd990d3cf78ccb452040199f3ffde5c7c0c9cc17e3ead8b209b41354d00c",
-                "license": "Unsplash License",
-                "reason": "The courtroom relates concretely to the article's detention decision and shows both required elements. However, the prominent emblem conflicts with the concept's prohibition on logos or coats of arms, and the ornate courtroom does not closely match the intended simple setting. Nothing visible establishes a connection to the court handling this case",
-                "source_url": "https://unsplash.com/photos/architectural-photography-of-trial-court-interior-view-HpmDAS1Dozs?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 7,
-                "image_sha256": "6cb82d1c1725363be10e239d0590832971086979876dfc616b4ae750d12e13a5",
-                "license": "Unsplash License",
-                "reason": "The courtroom illustrates the judicial setting of the detention decision and shows both required elements, but the prominent coat of arms violates the concept's explicit exclusion. The pixels do not establish any connection to the court handling the Kouvola case.",
-                "source_url": "https://unsplash.com/photos/a-room-filled-with-wooden-desks-and-chairs-k0Z9WDQTBEc?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 6,
-                "image_sha256": "dee3f42caa4ab108ca4384ea4bf1c13452c3686c297ac6331080aeca3244374b",
-                "license": "Unsplash License",
-                "reason": "The empty room provides general context for the court decision, but its identity as a courtroom is unclear. The foreground desk does not clearly show the required long judge's bench, and no visible evidence connects this room to the case. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/an-empty-room-with-chairs-and-a-projector-screen-MJ6ZvtOr3ds?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 5,
-                "image_sha256": "c887db47da014d8a90cc981f1da8f7c0a175a5d536621500d6f8b4c33e0c4ce4",
-                "license": "Unsplash License",
-                "reason": "The chamber provides only a broad institutional connection to the court decision. Its visible features do not establish a courtroom or a judge's bench, and nothing connects it to the court handling the Kouvola case. The mural also contains human figures, contrary to the selected concept's exclusions. One or more required concept elements are not vi",
-                "source_url": "https://unsplash.com/photos/brown-wooden-chairs-inside-building-m_-8_AhhJjE?utm_source=uutistenlukija&utm_medium=referral"
-              }
-            ],
-            "concept_rank": 3,
-            "outcome": "no_qualifying_candidate",
-            "provider": "unsplash",
-            "queries": [
-              "käräjäoikeus istuntosali",
-              "empty courtroom interior",
-              "wooden judge's bench"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 3,
-            "outcome": "no_qualifying_candidate",
-            "provider": "wikimedia",
-            "queries": [
-              "käräjäoikeus istuntosali",
-              "empty courtroom interior",
-              "wooden judge's bench"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 3,
-            "outcome": "no_qualifying_candidate",
-            "provider": "google",
-            "queries": [
-              "käräjäoikeus istuntosali",
-              "empty courtroom interior",
-              "wooden judge's bench"
-            ]
-          }
-        ],
-        "selected": {
-          "concept_rank": 2,
-          "fit_score": 8,
-          "image_sha256": "bcdbf3f4554c326290a34635bfe27fceadb9ce92bc15400344ee912ffcf753df",
-          "kind": "real"
-        },
-        "version": "article-first-v1"
-      },
-      "source_url": "https://unsplash.com/photos/a-blue-light-sitting-on-top-of-a-car-zF0JToEfmTQ?utm_source=uutistenlukija&utm_medium=referral",
-      "stock_provenance": {
-        "download_tracking": {
-          "successful": true,
-          "url": "https://api.unsplash.com/photos/zF0JToEfmTQ/download?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw5fHxwb2xpY2UlMjBjYXIlMjBibHVlJTIwbGlnaHR8ZW58MHwwfHx8MTc5ODMwODU4NHww"
-        },
-        "image_url": "https://images.unsplash.com/photo-1639865796267-b61a25aecc79?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw5fHxwb2xpY2UlMjBjYXIlMjBibHVlJTIwbGlnaHR8ZW58MHwwfHx8MTc5ODMwODU4NHww&w=1536&q=80&fm=jpg&fit=crop",
-        "photo_id": "zF0JToEfmTQ",
-        "photo_url": "https://unsplash.com/photos/a-blue-light-sitting-on-top-of-a-car-zF0JToEfmTQ?utm_source=uutistenlukija&utm_medium=referral",
-        "photographer": "(Augustin-Foto) Jonas Augustin",
-        "photographer_url": "https://unsplash.com/@augustinfoto?utm_source=uutistenlukija&utm_medium=referral",
-        "provider": "unsplash",
-        "query": "police car blue light",
-        "retrieved_at": "2026-12-26T18:09:46Z"
-      },
-      "stock_provenance_sha256": "1485b34a8040ca501178507b31c9155ed3b0489857a55759c4c37a9694e61c2e",
-      "url": "https://images.unsplash.com/photo-1639865796267-b61a25aecc79?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw5fHxwb2xpY2UlMjBjYXIlMjBibHVlJTIwbGlnaHR8ZW58MHwwfHx8MTc5ODMwODU4NHww&w=1536&q=80&fm=jpg&fit=crop"
-    },
+    "image": null,
     "paragraphs": [
       {
         "source_ids": [
           "A"
         ],
-        "text": "Ampuminen tapahtui Viertolantiellä Kouvolassa 23. joulukuuta. Poliisi otti tapahtumapaikalta kiinni yhden henkilön, ja vangitsemispäätös tuli kaksi päivää ampumisen jälkeen."
+        "text": "Liikennesäävaroitus on voimassa torstaina 31.12.2026 kello 00.00–14.00. Se kattaa siis keskiviikon ja torstain välisen yön, torstaiaamun ja alkuiltapäivän."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Oikeus hyväksyi päätöksellään poliisin vaatimuksen epäillyn vangitsemisesta."
+        "text": "Varoitusalueeseen kuuluvat Etelä-Pohjanmaa, Pohjois-Karjala, Kainuu, Keski-Suomi, Keski-Pohjanmaa, Pohjanmaa ja Pohjois-Savo. Kainuu mainitaan varoituksessa erikseen, mutta muualla maan keskiosassa huonoa keliä ennakoidaan vain paikoin."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Poliisi ei tässä vaiheessa kerro tapauksesta enempää, koska esitutkinta jatkuu."
+        "text": "Jos ajokeli huononee, liikenteen sujuvuus tyypillisesti heikkenee ja keskinopeus laskee. Myös onnettomuusriski on silloin kohonnut."
+      },
+      {
+        "source_ids": [
+          "A"
+        ],
+        "text": "Lähde: Ilmatieteen laitos, CC BY 4.0."
       }
     ],
-    "summary": "Käräjäoikeus vangitsi epäillyn todennäköisin syin kahdesta murhan yrityksestä, kertoo Kaakkois-Suomen poliisi. Rikosepäilyn tutkinta on kesken.",
-    "title": "Kouvolan ampumisesta epäilty vangittiin joulupäivänä"
+    "publication_variant": {
+      "mode": "text-only-v1",
+      "packet_sha256": "1c1211cc4b9829f4d5102a18e28b974440a766058eee40f534b40ba606c6de55"
+    },
+    "summary": "Lumi- tai räntäsade voi heikentää ajokeliä Kainuussa ja paikoin maan keskiosassa uudenvuodenaattona 31.12. Ilmatieteen laitos arvioi huonon ajokelin todennäköisyydeksi 20 prosenttia.",
+    "title": "Ajokeli voi huonontua torstaina seitsemässä maakunnassa"
   },
   "review": {
     "approved": true,
-    "draft_sha256": "70f00539ec9512b7de7d72df3414b89234c1448bc5e47691dc3a085432906d59",
+    "draft_sha256": "903b7f604aa710a6a06427e34757a745e4ee8c411bf2af7566f2af5a24e29fa5",
     "fixable": false,
+    "publication_variant": "text-only-v1",
     "reasons": [
-      "Otsikko 'Kouvolan ampumisesta epäilty vangittiin joulupäivänä' on noin 52 merkkiä eli alle 60 merkin tavoitteen. Paikka on heti alussa, ja ydin on täsmällinen. Lähde A tukee sitä: sen otsikossa mainitaan Kouvolan ampumistapaus, ja tekstin mukaan käräjäoikeus vangitsi epäillyn joulupäivänä.",
-      "Ingressin keskeinen väite vastaa lähdettä A: epäilty on vangittu todennäköisin syin kahdesta murhan yrityksestä. Tieto on merkitty Kaakkois-Suomen poliisin kertomaksi, epäilyn aste on säilytetty eikä syyllisyyttä väitetä todetuksi. Tutkinnan keskeneräisyys on myös lähteessä.",
-      "Kappale 1 on tuettu lähteestä A: Viertolantie, 23. joulukuuta ja yhden henkilön kiinniotto tapahtumapaikalta. Jutun oma aikavertailu 'kaksi päivää ampumisen jälkeen' on oikein, koska ampuminen tapahtui 23.12. ja vangitseminen joulupäivänä 25.12.",
-      "Kappaleet 2 ja 3 on tuettu lähteestä A: käräjäoikeus hyväksyi poliisin vangitsemisvaatimuksen, eikä poliisi tiedota enempää esitutkinnan keskeneräisyyden vuoksi. Molemmat tuovat ingressiin uuden tiedon, joten kyse ei ole pelkästä toistosta. Syy-yhteys on lähteen oma.",
-      "Uusi vaikutus on tuomioistuimen vangitsemispäätös, joka vie tutkinnan uuteen vaiheeseen. Kyse ei ole päättyneestä häiriöstä. Lähde on julkaistu 26.12.2026, joten juttu on ajankohtainen. Lähde ei ilmoita seuraavaa tarkistuspäivää, esimerkiksi syytteen nostamisen määräaikaa, eikä luonnos arvaa sellaista.",
-      "Juttu on lyhyt, mutta pituus vastaa niukkaa lähdettä. Luonnos ei lisää motiivia, tekotapaa, uhrien vammoja tai muita vahvistamattomia tietoja. Teksti on muotoiltu omin sanoin, neutraalisti ja ymmärrettävästi, ilman teknistä metadataa, puutelueteloa tai lähderiviä leipätekstissä.",
-      "Epäiltyä, uhreja tai todistajia ei nimetä, eikä heistä kerrota ikää, sukupuolta tai muita tunnistavia tietoja. Kadunnimi on poliisin itse julkaisema tapahtumapaikka.",
-      "Ainoa lähde A on asian tutkinnasta vastaavan poliisilaitoksen oma tiedote, ja se kantaa yksin otsikon, ingressin ja kaikki kappaleet. Käräjäoikeuden päätös tunnetaan paketissa vain poliisin kertomana, ja ingressi osoittaa tämän. Muita uutislähteitä ei ole, eikä luonnos väitä saaneensa riippumatonta vahvistusta. Kappaleiden source_ids-merkinnät ovat oikein.",
-      "RIGHTS-asiakirja sallii poliisi.fi-sivuston tekstiaineiston käytön hyvän tavan mukaisissa asiayhteyksissä ja toivoo lähteen mainitsemista. Poliisi mainitaan lähteenä ingressissä, eikä poliisin kuvia käytetä. Ehdot kieltävät kaupallisen käytön; paketti ei sisällä tietoa palvelun kaupallisuudesta, joten tämä arvio ei vahvista sitä ehtoa.",
-      "Kuva on todellinen Unsplash-valokuva, jonka tiedoissa ovat kuvaaja, lähdesivu, lisenssi ja onnistunut latausseuranta. Tarkan kuvan arvio on hyväksytty pistein 8/10: siinä näkyy sininen hälytysvalo auton katolla, mikä liittyy konkreettisesti poliisin tutkimaan ampumistapaukseen. Kuvassa ei havaittu ihmisiä, aseita eikä luettavaa tekstiä. Lumen ja talvikadun puuttuminen ei ole hylkäysperuste.",
-      "Kuvateksti ilmoittaa selvästi, että kyse on kuvituskuvasta, joka ei esitä uutisen tapahtumaa. Kolme järjestettyä kuvakonseptia ja niiden haut on kirjattu. Kuvatietue on luonnoksessa ja lähdepaketissa sama, ja kuvan sekä artikkelitekstin tunnisteet täsmäävät arvio- ja valintatiedoissa."
+      "Otsikko (lähde A): \"Ajokeli voi huonontua torstaina seitsemässä maakunnassa\" on noin 55 merkkiä eli alle 60 merkin tavoitteen. Se alkaa lukijavaikutuksella eikä varoitusvärillä tai järjestelmäjargonilla. Lähde A luettelee täsmälleen seitsemän aluetta, ja \"voi\" säilyttää ennusteen epävarmuuden.",
+      "Ingressi (lähde A): lumi- tai räntäsade, Kainuu ja paikoin maan keskiosa, päivä 31.12. sekä huonon ajokelin 20 prosentin todennäköisyys vastaavat lähdettä. Todennäköisyys on attribuoitu Ilmatieteen laitokselle, eikä sitä esitetä varmana tapahtumana.",
+      "Kappale 1 (lähde A): voimassaolo torstaina 31.12.2026 kello 00.00–14.00 vastaa lähteen Suomen ajassa ilmoittamaa väliä, ja viikonpäivä on oikein. Selitys yöstä, aamusta ja alkuiltapäivästä vastaa samaa aikaväliä ja lähteen kuvausta.",
+      "Kappale 2 (lähde A): Etelä-Pohjanmaa, Pohjois-Karjala, Kainuu, Keski-Suomi, Keski-Pohjanmaa, Pohjanmaa ja Pohjois-Savo vastaavat lähteen aluelistaa. Rajaus \"Kainuu sekä paikoin maan keskiosa\" on säilytetty, joten varoitusta ei laajenneta maantieteellisesti. Ingressin aluetieto toistuu osin, mutta kappale tuo uutena tietona täyden maakuntaluettelon.",
+      "Kappale 3 (lähde A): sujuvuuden heikkeneminen, keskinopeuden lasku ja kohonnut onnettomuusriski ovat lähteen ilmoittamia tyypillisiä vaikutuksia. Ne on esitetty ehdollisina, eikä vaikutuksia, neuvoja tai henkilövahinkoja ole lisätty.",
+      "Uutisarvo ja käytännön apu: juttu kertoo ennakkoon uudenvuodenaaton mahdollisesta huonosta ajokelistä, sen alueista, kellonajoista ja todennäköisyydestä. Kyse ei ole päättyneestä häiriöstä. Lähde on julkaistu 27.12.2026, joten tieto on ajankohtainen.",
+      "Seuraavaa tarkistus- tai päivityspäivää ei ole ilmoitettu lähteessä A. Luonnos ei arvaa sellaista eikä anna seurantalupausta. Tiedossa on vain varoituksen päättyminen 31.12.2026 kello 14.00.",
+      "Lähteet: A on varoituksen antaneen viranomaisen oma aineisto ja riittää rajattuun varoitusuutiseen. Kaikki kappaleiden source_ids-merkinnät viittaavat siihen oikein. Muiden medioiden lähteitä ei ole, eikä luonnos väitä saaneensa riippumatonta vahvistusta.",
+      "Käyttöoikeus ja attribuutio: lähteen A reuse-tiedot ja RIGHTS-asiakirja osoittavat CC BY 4.0 -lisenssin. Vaadittu merkintä \"Lähde: Ilmatieteen laitos, CC BY 4.0\" on mukana. RIGHTS-asiakirjaa ei käytetä uutisväitteen tukena.",
+      "Kieli: teksti on neutraalia, ymmärrettävää ja omin sanoin muotoiltua. Siinä ei selosteta CAP-julkaisuaikaa, versioita eikä mekaanisia vakavuus-, väri- tai varmuusluokkia. Yksityishenkilöitä tai arkaluonteisia tietoja ei ole.",
+      "Tekstiversio: mode on text-only-v1, packet_sha256 ja tekstin publication_basis ovat mukana, ja image on null sekä lähdepaketissa että luonnoksessa. Teksti ei viittaa puuttuvaan kuvaan. Tiivisteitä ei ole laskettu uudelleen, eikä syötteessä ole erillistä vertailuarvoa packet_sha256-arvolle; annetuissa arvoissa ei näy ristiriitaa."
     ]
   },
   "hosting": {
@@ -7126,12 +6209,12 @@
       "usage": {
         "redirects": 1461,
         "dynamic_redirects": 0,
-        "files": 6085,
+        "files": 6086,
         "largest_file": 6430914,
         "header_rules": 4,
         "redirect_line_chars": 170,
         "header_line_chars": 52,
-        "total_size": 972784106
+        "total_size": 972807418
       },
       "limits": {
         "redirects": 2000,
