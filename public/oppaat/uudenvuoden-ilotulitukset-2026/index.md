@@ -31,6 +31,7 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 | Iitti | Klo 19 vastaanottajaiset, noin 20 ilotulitus | Lyöttilä |
 | Imatra | Klo 20 koskinäytös ja ilotulitus | Imatrankoski |
 | Inari | Klo 18 lasten disco, 20 soihtulasku ja ilotulitus | Saariselkä |
+| Inari | 1.1. klo 00.00 ilotulitus | Hotelli Inari |
 | Isokyrö | Klo 17 perhetapahtuma, 18 ilotulitus | urheilukenttä |
 | Joensuu | Klo 18.30 ilotulitus | Hammaslahti |
 | Joensuu | Klo 20–21 vastaanottajaiset torilla, 21 ilotulitus | Eno |
@@ -83,6 +84,8 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 | Maarianhamina | 1.1. klo 00.00 musiikki-ilotulitus | Miramarpuisto |
 | Mikkeli | Klo 18 lasten ilotulitus | Pankalampi |
 | Mikkeli | Klo 22–24 valonäytös, 23.30 uudenvuoden vastaanotto | Maaherrankatu ja pääkirjasto |
+| Mikkeli | 1.1. klo 00.00 yrittäjien ilotulitus | Mikkelipuisto |
+| Mikkeli | Klo 18 ilotulitus Metsäpirtillä | Ristiina |
 | Muonio | Klo 17–19 koko perheen tapahtuma. Ilotulitusta ei ole ilmoitettu. | Kilpisjärventie 137 |
 | Mustasaari | Klo 18, 20, 22 ja 1.1. klo 00.00 valoshow sillalla | Raippaluodon silta |
 | Naantali | 1.1. klo 00.00 ilotulitus | Kylpylän edusta |
@@ -97,6 +100,7 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 | Pomarkku | Klo 18 ilotulitus | keskusta |
 | Pori | Klo 18–21 Valon Pori -valoinstallaatio | Promenadisali (Yrjönkatu 17) |
 | Pori | Klo 17.50 vastaanotto Raatihuoneella, 18.30 pyroshow Etelärannassa | Raatihuone ja Eteläranta |
+| Pori | Klo 22 ilotulitus | Kyläsaari |
 | Posio | Klo 17–18 juhla, 21 ilotulitus | Himmerkki |
 | Posio | 1.1. klo 00.00 ilotulitus | Kirikeskus |
 | Pudasjärvi | Klo 20.30–20.45 ilotulitus | keskusta |
@@ -305,6 +309,7 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 ### Uudenvuoden ilotulitus Inarissa 2026
 
 - **Inari, Saariselkä**: to 31.12.2026 – Saariselkä Ski & Sport Resortin uudenvuodenaatto: lasten ulkoilmadisco klo 18 ravintola Lieggâ Láávussa, soihtulasku ja ilotulitus klo 20.00 Kaunispään rinteessä (soihtulaskuun kokoontuminen klo 19.45 Service Centren vuokraamon edustalla; laskijoilta vaaditaan sinisen ja punaisen rinteen taidot). Hissit ja ravintola ovat auki klo 10–20. ([Saariselkä Ski & Sport Resort](https://skisaariselka.com/fi/joulu-ja-uusivuosi-saariselalla))
+- **Inari, Hotelli Inari**: to 31.12.2026 – Hotelli Inarin ilotulitus puoliltaöin. Ravintola Aurorassa on illallinen klo 17.30–19.30 ja 20–22 (78 €, lapset 4–12 v. 54,90 €, varaa pöytä), ja dj soittaa klo 02:een, vapaa pääsy. ([Visit Inari](https://visitinari.fi/fi/ravintola-aurora/))
 
 ### Uudenvuoden ilotulitus Kolarissa 2026
 
@@ -333,6 +338,7 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 
 - **Pori, Promenadisali (Yrjönkatu 17)**: to 31.12.2026 – kaupungin maksuton Valon Pori -valo- ja ääni-installaatio Promenadisalissa (Yrjönkatu 17) klo 18–21; noin 20 minuutin teos pyörii salin valkokankaalla tauotta, vapaa pääsy. ([Porin tapahtumakalenteri](https://tapahtumat.pori.fi/tapahtuma/systemmajyjm4khz/))
 - **Pori, Raatihuone ja Eteläranta**: to 31.12.2026 – kaupungin kaikille avoin uudenvuoden vastaanotto Raatihuoneen edustalla klo 17.50: Porin VPK:n soittokunta, Porilaisten marssi klo 18 ja Severi Koivusalon uudenvuodenpuhe. Sen jälkeen Porin palot -pyroshow Etelärannassa Taavi-sillan kohdalla klo 18.30. Raatihuoneen edusta ja Eteläranta on suljettu moottoriajoneuvoilta klo 17.15–19.15. ([Porin kaupunki 23.12.2026](https://www.pori.fi/uutinen/uutta-vuotta-juhlistetaan-porissa-alkuillasta-raatihuoneella-ja-etelarannassa-2/23/12/2026/))
+- **Pori, Kyläsaari**: to 31.12.2026 – K-Market Kyläsaaren ja Kyläsaaren kiinteistönomistajien ilotulitus klo 22 kaupan pihalla. Kaupan eteen ei saa pysäköidä, koska alue on katselupaikka. ([Kyläsaaren kiinteistönomistajat 22.12.2026](https://www.kylasaari.com/2026/12/22/uuden-vuoden-ilotulitus-2027/))
 
 ### Uudenvuoden ilotulitus Loviisassa 2026
 
@@ -410,6 +416,8 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 
 - **Mikkeli, Pankalampi**: to 31.12.2026 – kaupungin lasten ilotulitus klo 18 Pankalammen rannalla. Pysäköintitilaa on vähän, joten kaupunki suosittelee tulemaan kävellen tai kimppakyydillä. Kaupunki ei järjestä keskiyön ilotulitusta. ([Mikkelin kaupunki 15.12.2026](https://mikkeli.fi/2026/12/15/mikkeli-juhlii-uuttavuotta-lasten-ilotulituksella-ja-valonaytoksella/))
 - **Mikkeli, Maaherrankatu ja pääkirjasto**: to 31.12.2026 – valonäytös klo 22–24 entisen lääninhallituksen talon julkisivussa Maaherrankadulla ja kaupungin maksuton uudenvuoden vastaanotto klo 23.30 pääkirjaston edessä (Raatihuoneenkatu 6): Rakuunasoittokunta, Kari Kanto ja puheet. Kaupungintalon remontti siirsi molemmat uuteen paikkaan. ([Mikkelin kaupunki 15.12.2026](https://mikkeli.fi/2026/12/15/mikkeli-juhlii-uuttavuotta-lasten-ilotulituksella-ja-valonaytoksella/))
+- **Mikkeli, Mikkelipuisto**: to 31.12.2026 – paikallisten yrittäjien ilotulitus vuoden vaihtuessa klo 24.00. Ylen mukaan mukana on noin kymmenen yritystä, ja parhaat katselupaikat ovat Graaninranta ja Savilahden silta. ([Yle 15.12.2026](https://yle.fi/a/74-20258548))
+- **Mikkeli, Ristiina**: to 31.12.2026 – Ristiinan Urheilijoiden ja aluejohtokunnan ilotulitus klo 18 Metsäpirtillä. Ylen mukaan aika valittiin niin, että lapsiperheetkin pääsevät mukaan. ([Yle 15.12.2026](https://yle.fi/a/74-20258548))
 
 ### Uudenvuoden ilotulitus Kemijärvellä 2026
 
@@ -839,6 +847,7 @@ Thursday 31 December 2026. All times are Finnish time (UTC+2) and come from the 
 - Hämeenlinna: about 21:15 (Kalpalinna); fireworks during the evening, no exact time given (Nummen Niilo Warehouse)
 - Iisalmi: 18:00 (church square)
 - Iitti: fireworks during the evening, no exact time given (Kausala market square); about 20:00 (Lyöttilä)
+- Inari: midnight (Hotelli Inari)
 - Isokyrö: 18:00 (sports field)
 - Joensuu: 18:30 (Hammaslahti); 21:00 (Eno); 20:00 (Tuupovaara); 22:00 (Sirkkala park, by Hotel Kimmel)
 - Järvenpää: 17:00 (Haarajoki)
@@ -862,14 +871,14 @@ Thursday 31 December 2026. All times are Finnish time (UTC+2) and come from the 
 - Lohja: midnight (market square); fireworks during the evening, no exact time given (Lohja Spa, Karjalohja)
 - Loppi: 23:55 (Läyliäinen)
 - Luumäki: 19:45 (Taavetti fortress)
-- Mikkeli: 18:00 (Pankalampi)
+- Mikkeli: 18:00 (Pankalampi); midnight (Mikkelipuisto); 18:00 (Ristiina)
 - Nokia: 18:00 and midnight (Siuro bridge)
 - Nurmes: 19:00 (market square); 18:00 and midnight (Bomba)
 - Nurmijärvi: about 21:00 (Krannila)
 - Oripää: 18:00 (Mahdollisuuksien aukio)
 - Paimio: 18:00 (Jokipuisto)
 - Pomarkku: 18:00 (town centre)
-- Pori: 18:30 (pyrotechnics or fire show) (Eteläranta riverside)
+- Pori: 18:30 (pyrotechnics or fire show) (Eteläranta riverside); 22:00 (Kyläsaari)
 - Posio: 21:00 (Himmerkki); midnight (Kirikeskus)
 - Pudasjärvi: 20:30 (town centre); fireworks during the evening, no exact time given (Iso-Syöte)
 - Pöytyä: 19:00 (Yläne school)
@@ -944,13 +953,14 @@ Torsdagen den 31 december 2026. Alla tider är finsk tid och kommer från städe
 - Alajärvi: kl. 18.00 (badstranden i centrum)
 - Alavieska: midnatt (Anttilanranta)
 - Askola: kl. 17.00 (Korttia); kl. 20.00 (Askola-Areena)
-- Björneborg: kl. 18.30 (pyro- eller eldshow) (Eteläranta vid ån)
+- Björneborg: kl. 18.30 (pyro- eller eldshow) (Eteläranta vid ån); kl. 22.00 (Kyläsaari)
 - Brahestad: kl. 20.15 (Härkätori)
 - Euraåminne: kl. 19.30 (idrottscentret)
 - Heinola: kl. 18.00 (hamnen); kl. 21.00 (Vierumäki)
 - Hirvensalmi: kl. 18.00 (Lahnaniemi)
 - Huittinen: kl. 22.00 (Vampula)
 - Idensalmi: kl. 18.00 (kyrkplatsen)
+- Inari: midnatt (Hotelli Inari)
 - Itis: fyrverkeri under kvällen, exakt tid har inte meddelats (torget i Kausala); omkring kl. 20.00 (Lyöttilä)
 - Joensuu: kl. 18.30 (Hammaslahti); kl. 21.00 (Eno); kl. 20.00 (Tuupovaara); kl. 22.00 (Sirkkalaparken, vid hotell Kimmel)
 - Kajana: kl. 18.00 (pyro- eller eldshow) (slottsruinen)
@@ -987,7 +997,7 @@ Torsdagen den 31 december 2026. Alla tider är finsk tid och kommer från städe
 - Ristijärvi: kl. 19.00 (idrottsplanen)
 - Rusko: kl. 18.30 (Vahto)
 - S:t Karins: kl. 20.00 (centrum)
-- S:t Michel: kl. 18.00 (Pankalampi)
+- S:t Michel: kl. 18.00 (Pankalampi); midnatt (Mikkelipuisto); kl. 18.00 (Ristiina)
 - Seinäjoki: fyrverkeri under kvällen, exakt tid har inte meddelats (Lakeudenpuisto)
 - Siikajoki: kl. 20.00 (Paavola)
 - Siikalatva: omkring kl. 20.00 (Piippola)
@@ -1043,6 +1053,8 @@ Samat ilotulitukset maakunnan mukaan, jotta löydät lähimmän. Paikkakunnan ni
 
 - Hirvensalmi (Lahnaniemi): klo 16.30–18.30 perhejuhla, 18 ilotulitus
 - Mikkeli (Pankalampi): klo 18 lasten ilotulitus
+- Mikkeli (Mikkelipuisto): 1.1. klo 00.00 yrittäjien ilotulitus
+- Mikkeli (Ristiina): klo 18 ilotulitus Metsäpirtillä
 - Rantasalmi (Järvisydän): 1.1. noin klo 00.00 ilotulitus
 - Savonlinna (keskusta): klo 21.30–22 vastaanotto Waahdon terassilla, 22 ilotulitus
 - Savonlinna (Wanha Kasino): 1.1. klo 00.00 ilotulitus
@@ -1077,6 +1089,7 @@ Samat ilotulitukset maakunnan mukaan, jotta löydät lähimmän. Paikkakunnan ni
 ### Lappi
 
 - Inari (Saariselkä): klo 18 lasten disco, 20 soihtulasku ja ilotulitus
+- Inari (Hotelli Inari): 1.1. klo 00.00 ilotulitus
 - Kemi (Sisäsatama): klo 21 ilotulitus
 - Kemi (Kontionkadun asukaspuisto): klo 19 ilotulitus, tapahtuma 19–19.30
 - Kittilä (Levi): 1.1. klo 00.00 ilotulitus
@@ -1147,6 +1160,7 @@ Samat ilotulitukset maakunnan mukaan, jotta löydät lähimmän. Paikkakunnan ni
 - Huittinen (Vampula): klo 22 ilotulitus
 - Pomarkku (keskusta): klo 18 ilotulitus
 - Pori (Raatihuone ja Eteläranta): klo 17.50 vastaanotto Raatihuoneella, 18.30 pyroshow Etelärannassa
+- Pori (Kyläsaari): klo 22 ilotulitus
 - Rauma (Kaaron koulu): klo 18 koko perheen ilotulitus
 
 ### Uusimaa
@@ -1183,7 +1197,7 @@ Samat ilotulitukset maakunnan mukaan, jotta löydät lähimmän. Paikkakunnan ni
 Näillä paikkakunnilla ilotulitus alkaa jo alkuillasta torstaina 31.12.2026, joten pienetkin ehtivät mukaan. Merkintä ”noin” tarkoittaa, että järjestäjä on ilmoittanut ajan suunnilleen. Lähteet ja tarkemmat ohjeet ovat kunkin paikkakunnan kohdalla.
 
 - **Klo 17.00**: Askola (Korttia), Järvenpää (Haarajoki), Kuusamo (Ruka, Rukan Salonki)
-- **Klo 18.00**: Alajärvi (keskustan uimaranta), Heinola (satama), Hirvensalmi (Lahnaniemi), Iisalmi (Kirkkoaukio), Isokyrö (urheilukenttä), Kauhava (Härmän Kylpylä), Kerava (Aurinkomäki), Kirkkonummi (keskustan urheilupuisto), Lieto (Liedon asema, Mannin Navetta), Mikkeli (Pankalampi), Nokia (Siuro, Siuronkosken silta), Nurmes (Bomba), Oripää (Mahdollisuuksien aukio), Paimio (Jokipuisto), Pomarkku (keskusta), Rauma (Kaaron koulu), Sipoo (Nikkilä), Turku (Kupittaa)
+- **Klo 18.00**: Alajärvi (keskustan uimaranta), Heinola (satama), Hirvensalmi (Lahnaniemi), Iisalmi (Kirkkoaukio), Isokyrö (urheilukenttä), Kauhava (Härmän Kylpylä), Kerava (Aurinkomäki), Kirkkonummi (keskustan urheilupuisto), Lieto (Liedon asema, Mannin Navetta), Mikkeli (Pankalampi), Mikkeli (Ristiina), Nokia (Siuro, Siuronkosken silta), Nurmes (Bomba), Oripää (Mahdollisuuksien aukio), Paimio (Jokipuisto), Pomarkku (keskusta), Rauma (Kaaron koulu), Sipoo (Nikkilä), Turku (Kupittaa)
 - **Klo 18.10**: Kittilä (kirkonkylä)
 - **Klo 18.15**: Kouvola (Kauppakeskus Veturi)
 - **Klo 18.30**: Joensuu (Hammaslahti), Pori (Raatihuone ja Eteläranta, pyroshow), Rusko (Vahto), Äänekoski (Monitoimiaukio ja Rantapuisto)
