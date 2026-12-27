@@ -413,6 +413,9 @@ def _live_tick(config_path):
                 if not selection.sports_available(store, packet, now):
                     selection.record(store, job_id, failure_key, now, 'held', reason='sports-daily-limit')
                     continue
+                if not selection.weather_available(store, packet, now):
+                    selection.record(store, job_id, failure_key, now, 'held', reason='weather-daily-limit')
+                    continue
                 if not selection.police_available(store, packet, now):
                     selection.record(store, job_id, failure_key, now, 'held', reason='police-daily-limit')
                     continue

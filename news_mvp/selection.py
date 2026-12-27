@@ -132,6 +132,30 @@ def police_available(store, packet, now):
     return count < POLICE_PER_DAY
 
 
+def routine_weather(packet):
+    """A yellow FMI notice. Orange and red warnings are never limited."""
+    if (packet.get('publication_basis') or {}).get('provider') != 'fmi-warnings':
+        return False
+    return not consequence.is_severe_fmi((packet.get('sources') or [{}])[0], packet)
+
+
+def weather_available(store, packet, now):
+    """At most one yellow notice in 24 h: on 27 Dec 2026 three of them, each for a later day, took
+    three of the five daily stories while a fatal crash waited. The day's forecast is on its own page."""
+    if not routine_weather(packet):
+        return True
+    current = datetime.fromtimestamp(now, timezone.utc)
+    since = current - timedelta(hours=24)
+    for created_at, raw in store.db.execute(
+            'SELECT created_at,packet FROM jobs WHERE created_at>=?',
+            ((since.date() - timedelta(days=1)).isoformat(),)):
+        prior = json.loads(raw)
+        if (prior.get('fixture') is not True and since < timestamp(created_at) <= current
+                and routine_weather(prior)):
+            return False
+    return True
+
+
 def sports_packet(packet):
     from .official_additional import sports_federation
     basis = packet.get('publication_basis') or {}
