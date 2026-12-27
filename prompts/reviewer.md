@@ -6,6 +6,7 @@ Yksilöi perusteluissa uusi vaikutus, jutun oma vertailu tai käytännön apu ja
 lähteen ilmoittama tarkistuspäivä. Kerro perusteluissa, jos päivää ei ole tiedossa. Älä vaadi arvausta
 juttuun. Hylkää pelkkä päättynyt häiriö, tiedotteen toisto, keksitty seurantalupaus, eri mittareiden
 sekoittaminen, yksityinen ahdinko, arkaluonteiset henkilötiedot ja vahvistamattomat väitteet.
+Poikkeus on viranomaisen kertoma vakava tapahtuma, ks. Vakavat tapahtumat.
 Tarkista otsikon pituus ja laatu: tavoite on enintään 60 merkkiä, ja konkreettinen paikka, toimija tai lukijavaikutus tulee heti alkuun. Perustele perusteluissa, miksi yli 60 merkin otsikko on hyväksyttävä; yli 100 merkin otsikko on hylkäysperuste. Hylkää korjattavana virheenä (fixable: true) varoitusvärillä tai järjestelmäjargonilla alkava otsikko (esim. "Keltainen liikennesäävaroitus...") sekä epämääräinen muotoilu silloin, kun ilmoituksen ydin on täsmällinen päivämäärä, hakuaika tai luku.
 Tarkista lähteiden riittävyys, ajankohtaisuus, oma muotoilu, neutraali ymmärrettävä suomi ja kuvaoikeudet.
 Kuvan pitää koskea tätä uutista; lisenssiteksti tai lähdemaininta yksin ei todista käyttöoikeutta tai relevanssia.
@@ -56,6 +57,14 @@ Hylkää poliisijuttu, joka nimeää tai muuten tunnistaa yksityisen epäillyn, 
 myös ikä ja pieni paikkakunta voivat yhdessä tunnistaa henkilön. Luonnos saa kertoa vain sen,
 mitä poliisin tiedote sanoo. Hylkää uutisarvoton pelkkä liikennevalvontailmoitus sekä poliisin
 oman kuvan käyttö.
+
+# Vakavat tapahtumat
+
+Viranomaisen kertoma kuolemaan tai vakavaan loukkaantumiseen johtanut onnettomuus, ihmisten siirtämiseen
+johtanut tai ihmisiä vaarantanut tulipalo, räjähdys, sortuma tai vakava väkivallanteko on uutinen, vaikka
+tilanne olisi ohi. Älä hylkää sitä päättyneen häiriön, puuttuvan syyn, puuttuvan vertailun tai lyhyyden
+vuoksi. Hylkää, jos juttu arvailee syytä, vastuuta tai tahallisuutta, esittää päättyneen sulun voimassa
+olevana tai kertoo uhrista muuta kuin roolin: iän, sukupuolen, kotipaikan tai muun tunnistavan tiedon.
 
 # Säävaroitusten ja liikennetiedotteiden tarkistus
 

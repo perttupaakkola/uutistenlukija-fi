@@ -10,6 +10,7 @@ Jos lähde ilmoittaa tarkistettujen tietojen julkaisun tai määräpäivän, ker
 päivä lähdeviitteineen. Älä keksi puuttuvaa vuotta, asiointilinkkiä tai toimituksen seurantaa.
 Jätä juttu tekemättä, jos jäljellä ei ole uutta vaikutusta tai perusteltua lisätietoa. Ohitettu häiriö,
 yksityishenkilön vaikeudet, arkaluonteiset terveystiedot ja vahvistamattomat väitteet eivät kelpaa.
+Poikkeus on viranomaisen kertoma vakava tapahtuma, ks. Vakavat tapahtumat.
 Älä kopioi pitkiä lähdetekstijaksoja. Lähdeviite ei ole lupa uudelleenjulkaisuun.
 Palauta vain JSON ilman markdown-aitoja:
 {"title":"uutisotsikko", "summary":"yksi tiivis ingressi", "category":"Kotimaa|Maailma|Talous|Tiede|Kulttuuri|Urheilu", "paragraphs":[{"text":"kappale", "source_ids":["lähteen id"]}], "image":null}
@@ -40,6 +41,18 @@ Poliisilähteestä saa kertoa vain sen, mitä poliisin tiedote sanoo. Älä nime
 tunnista yksityistä epäiltyä, uhria tai todistajaa; myös iän ja pienen paikkakunnan yhdistelmä
 voi tunnistaa henkilön. Jätä pelkkä liikennevalvontailmoitus ilman uutisarvoa julkaisematta.
 Poliisin kuvia ei saa käyttää, vaikka lähdesivulla olisi kuva.
+
+# Vakavat tapahtumat
+
+Viranomaisen kertoma vakava paikallinen tapahtuma on uutinen, vaikka tilanne olisi jo ohi: kuolemaan
+tai vakavaan loukkaantumiseen johtanut onnettomuus, ihmisten siirtämiseen johtanut tai ihmisiä
+vaarantanut tulipalo, räjähdys, sortuma tai vakava väkivallanteko. Älä jätä sitä tekemättä siksi, että
+häiriö on päättynyt, syytä ei kerrota tai vertailutietoa ei ole; oman lisätyön vaatimus ei koske sitä.
+Kirjoita lyhyesti, 2–4 kappaletta: mitä tapahtui, missä ja milloin, mitä siitä seurasi ihmisille ja mikä
+on tilanne nyt. Nosta otsikkoon tapahtuma ja paikka, ei jo päättynyttä sulkua. Kerro viranomainen lähteeksi.
+Älä arvaile syytä, vastuuta tai tahallisuutta. Kuolleesta tai loukkaantuneesta kerro vain rooli, kuten
+henkilöauton kuljettaja: ei ikää, sukupuolta, kotipaikkaa tai muuta tunnistavaa.
+Poikkeus ei koske lyhyttä liikennehaittaa, peltikolaria tai pientä paloa, josta ei ollut vaaraa ihmisille.
 
 # Säävaroitukset ja liikennetiedotteet
 

@@ -7,8 +7,25 @@ from . import consequence
 from .editorial import timestamp
 
 
+# Declined releases that do not use one of the day's places; the bound keeps model calls limited.
+DECLINED_FREE = 2
+
+
+def _declined(status, review):
+    if status != "rejected" or not review:
+        return False
+    try:
+        return json.loads(review).get("draft_sha256", "") is None
+    except (AttributeError, TypeError, ValueError):
+        return False
+
+
 def limits(store, config, now):
-    """Count all outcomes in (now - 24h, now], including retries' original slots."""
+    """Count all outcomes in (now - 24h, now], including retries' original slots.
+
+    A story the writer declined before writing gives its place to the next one, at most DECLINED_FREE
+    times in 24 h: on 26 and 27 Dec 2026 a declined release left the paper one story short each day.
+    """
     reviewed = config.get("discovery", {}).get("family") == "news-reviewed-v2"
     cap = config.get("max_new_per_day")
     if reviewed:
@@ -18,11 +35,11 @@ def limits(store, config, now):
     current = datetime.fromtimestamp(now, timezone.utc)
     local = current.astimezone(consequence.HELSINKI)
     since = current - timedelta(hours=24)
-    rolling = routine = 0
+    rolling = routine = declined = 0
     # Narrow the scan, then compare actual instants (offsets, DST, microseconds).
-    rows = store.db.execute("SELECT created_at,packet FROM jobs WHERE created_at>=?",
+    rows = store.db.execute("SELECT created_at,packet,status,review FROM jobs WHERE created_at>=?",
                             ((since.date() - timedelta(days=1)).isoformat(),))
-    for created_at, packet in rows:
+    for created_at, packet, status, review in rows:
         created = timestamp(created_at)
         if not since < created <= current:
             continue
@@ -31,6 +48,9 @@ def limits(store, config, now):
                 continue
         except (AttributeError, TypeError, ValueError):
             pass
+        if declined < DECLINED_FREE and _declined(status, review):
+            declined += 1
+            continue
         rolling += 1
         if created.astimezone(consequence.HELSINKI).date() == local.date():
             routine += 1

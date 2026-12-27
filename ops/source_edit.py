@@ -27,6 +27,9 @@ def clean(repo, root, before):
         (folder / (str(time.time_ns()) + '.patch')).write_bytes(patch)
         for old in sorted(folder.glob('*.patch'))[:-20]:
             old.unlink()
+    # 28 Dec 2026: a cherry-pick of several commits that stopped on a conflict left its to-do list behind,
+    # and every later release failed with "cherry-pick is already in progress". The reset does not clear it.
+    git(repo, 'cherry-pick', '--quit')
     git(repo, 'reset', '-q', '--hard', before)
 
 

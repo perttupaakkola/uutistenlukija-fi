@@ -81,6 +81,22 @@ class AfterTheSwitch(unittest.TestCase):
         self.assertEqual(len(saved), 1)
         self.assertIn('new.txt', saved[0].read_text())
 
+    def test_a_cherry_pick_that_stopped_halfway_does_not_block_the_next_edit(self):
+        base_commit = release.git(self.repo, 'rev-parse', 'HEAD').strip()
+        main = release.git(self.repo, 'rev-parse', '--abbrev-ref', 'HEAD').strip()
+        release.git(self.repo, 'checkout', '-qb', 'work')
+        self.commit('code.py', 'v=2\n', 'one')
+        self.commit('code.py', 'v=3\n', 'two')
+        release.git(self.repo, 'checkout', '-qb', 'later', base_commit)
+        self.commit('later.txt', 'x', 'later')
+        release.git(self.repo, 'checkout', '-q', main)
+        self.commit('code.py', 'v=9\n', 'conflicts with work')
+        with self.assertRaises(RuntimeError):
+            source_edit.edit(self.repo, ['git', 'cherry-pick', base_commit + '..work'], root=self.root)
+        source_edit.edit(self.repo, ['git', 'cherry-pick', base_commit + '..later'], root=self.root)
+        source_edit.edit(self.repo, ['git', 'commit', '--allow-empty', '-qm', 'and another'], root=self.root)
+        self.assertEqual((self.repo / 'later.txt').read_text(), 'x')
+
     def test_slow_refresh_is_resumed_and_leaves_no_second_publisher(self):
         pid = self.base / 'pid'
         script = self.base / 'slow.py'

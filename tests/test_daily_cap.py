@@ -43,6 +43,28 @@ class DailyCapTest(unittest.TestCase):
         self._add(10, 1, fixture=True)
         self.assertFalse(daily_cap_reached(self.store, {"max_new_per_day": 5}))
 
+    def _decline(self, count, draft_sha256=None):
+        rows = self.store.db.execute("SELECT id FROM jobs ORDER BY id LIMIT ?", (count,)).fetchall()
+        for row in rows:
+            self.store.db.execute("UPDATE jobs SET status='rejected',review=? WHERE id=?",
+                                  (json.dumps({"approved": False, "reasons": ["x"], "draft_sha256": draft_sha256}), row[0]))
+        self.store.db.commit()
+
+    def test_a_release_the_writer_declined_gives_its_place_to_the_next(self):
+        self._add(5, 2)
+        self._decline(1)
+        self.assertFalse(daily_cap_reached(self.store, {"max_new_per_day": 5}))
+
+    def test_only_two_declined_releases_a_day_are_free(self):
+        self._add(7, 2)
+        self._decline(3)
+        self.assertTrue(daily_cap_reached(self.store, {"max_new_per_day": 5}))
+
+    def test_a_draft_the_reviewer_refused_still_uses_its_place(self):
+        self._add(5, 2)
+        self._decline(1, draft_sha256="a" * 64)
+        self.assertTrue(daily_cap_reached(self.store, {"max_new_per_day": 5}))
+
     def test_live_config_sets_cap_of_five(self):
         # Local deployment config is ignored by git and is not test evidence.
         path = Path(self.tmp.name) / 'config.json'

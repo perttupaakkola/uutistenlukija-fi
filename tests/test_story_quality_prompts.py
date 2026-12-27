@@ -130,6 +130,17 @@ class StoryQualityPromptContracts(unittest.TestCase):
                 self.assertIn("1.–10.1.", cf)
                 self.assertIn("tammikuussa", cf)
 
+    def test_7_a_grave_event_is_news_after_the_disruption_is_over(self):
+        # 26-27 Dec 2026: the writer declined a fatal crash and a hospital fire as "ended disruptions".
+        for name, text in (("writer.md", self.writer), ("reviewer.md", self.reviewer)):
+            cf = _norm(text)
+            with self.subTest(prompt=name):
+                self.assertIn("ks. vakavat tapahtumat", cf)
+                self.assertIn("kuolemaan tai vakavaan loukkaantumiseen johtanut onnettomuus", cf)
+                self.assertIn("arvail", cf)
+                self.assertIn("tahallisuutta", cf)
+                self.assertIn("kotipaik", cf)
+
     def test_preserves_existing_editorial_source_title_and_no_disclaimer_contracts(self):
         # Title budgets & output shape
         for name, text in (("writer.md", self.writer), ("reviewer.md", self.reviewer),
