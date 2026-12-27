@@ -591,6 +591,7 @@ Taulukossa ovat kieltoalueet, jotka löytyivät pelastuslaitosten, hyvinvointial
 | Raisio | Kartalla rajattu alue kaupungissa. ([Varsinais-Suomen pelastuslaitos 21.12.2026](https://pelastustoimi.fi/-/rajoitusalueet-ilotulitteille-varsinais-suomessa)) |
 | Rauma | Vanha Rauma ja satama. Hyvinvointialueen mukaan käyttö on niissä aina kielletty. ([Satakunnan hyvinvointialue 31.12.2024](https://satakunnanhyvinvointialue.fi/2024/12/31/ilotulitteilla-iloa-ei-harmia-toimi-vastuullisesti/)) |
 | Salo | Kartalla rajattu alue kaupungissa. ([Varsinais-Suomen pelastuslaitos 21.12.2026](https://pelastustoimi.fi/-/rajoitusalueet-ilotulitteille-varsinais-suomessa)) |
+| Seinäjoki | Keskusta ja useita muita alueita. Tarkat rajat voi kaupungin mukaan tarkistaa Etelä-Pohjanmaan pelastuslaitoksen sivuilta. ([Seinäjoen kaupunki 3.12.2026](https://www.seinajoki.fi/uuden-vuoden-ilotulitus-jarjestetaan-jalleen-seinajoella/)) |
 | Tampere | Ydinkeskusta, Messukylän vanhan kirkon alue (Kivikirkontie 2) ja Haiharan kartanon alue (Haiharankatu 30). ([Tampereen kaupunki 18.12.2026](https://www.tampere.fi/ajankohtaista/joulumuistio-2026)) |
 | Tornio | Suensaari. ([Lapin pelastuslaitos 21.12.2026](https://pelastustoimi.fi/-/uudenvuoden-ilotulituskiellot-lapissa)) |
 | Turku | Kartalla rajattu alue kaupungissa ja Turun lentokentän ympäristö. ([Varsinais-Suomen pelastuslaitos 21.12.2026](https://pelastustoimi.fi/-/rajoitusalueet-ilotulitteille-varsinais-suomessa)) |
@@ -600,11 +601,10 @@ Taulukossa ovat kieltoalueet, jotka löytyivät pelastuslaitosten, hyvinvointial
 | Vantaa | Kuninkaala Tikkurilan maalitehtaan ympäristössä: Keravanjoen, Jokiniementien, Heidehofintien, kevyen liikenteen väylän ja radan rajaama alue. Myös lentoaseman lähellä ampumista on rajoitettu. ([Keski-Uudenmaan pelastuslaitos, voimassa toistaiseksi](https://pelastustoimi.fi/keski-uusimaa/ohjeet-ja-lomakkeet)) |
 | Varkaus | Päiviönsaari. ([Pohjois-Savon pelastuslaitos](https://pelastustoimi.fi/pohjois-savo/lomakkeet-ja-ohjeet/ilotulitteet)) |
 
-### Kielto viime vuonna, vuoden 2026 päätöstä ei löytynyt 24.12.
+### Kielto viime vuonna, vuoden 2026 päätöstä ei löytynyt 27.12.
 
 - **Joensuu**: torin alue keskustassa ([Pohjois-Karjalan pelastuslaitos 29.12.2025](https://pelastustoimi.fi/-/vuosi-vaihtuu-ilotulitekieltoalue-joensuussa-sailyy))
 - **Jyväskylä**: katujen rajaama alue ydinkeskustassa ([Keski-Suomen pelastuslaitos 29.12.2025](https://pelastustoimi.fi/-/ilotulitteiden-kayttokielto-jyvaskylan-keskusta-alueella-2))
-- **Seinäjoki**: keskusta, sairaalanmäki ja teollisuusalue ([Etelä-Pohjanmaan hyvinvointialue 23.12.2025](https://hyvaep.fi/tiedote/ilotulitteiden-kayttokielto-seinajoella-31-12-2025-1-1-2026-rajatulla-alueella))
 
 ### Espoossa kieltoalueita vasta valmistellaan
 
@@ -1253,5 +1253,6 @@ Mämmen kylän suuri ilotulitusnäytös on maksullinen, ja järjestäjän mukaan
 - [Joulumarkkinat 2026](https://uutistenlukija.fi/oppaat/joulumarkkinat-2026/)
 - [Kauneimmat Joululaulut 2026](https://uutistenlukija.fi/oppaat/kauneimmat-joululaulut-2026/)
 - [Joulukuusen keräys 2027](https://uutistenlukija.fi/oppaat/joulukuusen-kerays-2027/)
+- [Koulut alkavat 4.–11.1.2027](https://uutistenlukija.fi/oppaat/koulujen-loma-ajat-2026-2027/)
 - [Laskettelukausi ja lumitilanne 2026–2027](https://uutistenlukija.fi/oppaat/laskettelukausi-2026-2027/)
 - [Kaikki oppaat](https://uutistenlukija.fi/oppaat/)

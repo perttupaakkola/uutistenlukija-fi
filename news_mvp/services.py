@@ -65,8 +65,8 @@ WINDOWS = {
         "holidays", "Arkipyhät 2027", "Pyhäpäivät ja pitkät viikonloput.",
         "2026-12-01", "2028-01-01", 100),
     "/oppaat/koulujen-loma-ajat-2026-2027/": Window(
-        "school-break", "Hiihtoloma 2027", "Koulujen lomaviikot 70 kunnassa ja ladattava taulukko.",
-        "2027-01-01", "2027-03-13", 110),
+        "school-break", "Hiihtoloma 2027", "Koulujen lomaviikot kunnittain ja ladattava taulukko.",
+        "2027-01-12", "2027-03-13", 110),
     "/oppaat/laskettelukausi-2026-2027/": Window(
         "ski-season", "Laskettelukausi ja lumitilanne 2026–2027",
         "Rinteet, lumitilanne, ajokeli ja hiihtolomaviikot.",
@@ -111,7 +111,15 @@ EPIPHANY = Window(
     "2027-01-02", loppiainen.OVER_FROM[:19], 5, places=tuple(sorted(loppiainen.towns())))
 
 
+SCHOOL_START = Window(
+    "school-break", "Koulut alkavat 4.–11.1.2027",
+    "Joululoman jälkeinen ensimmäinen koulupäivä ja hiihtolomaviikko kunnittain.",
+    "2026-12-28", "2027-01-12", 38)
+
+
 def _window(path, local):
+    if path == "/oppaat/koulujen-loma-ajat-2026-2027/" and SCHOOL_START.includes(local):
+        return SCHOOL_START
     if path == "/oppaat/joulu-2026/":
         for window in (NEW_YEAR_SHOPS, EPIPHANY):
             if window.includes(local):

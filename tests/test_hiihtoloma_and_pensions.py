@@ -1,5 +1,6 @@
 """Verification tests for /oppaat/koulujen-loma-ajat-2026-2027/ and /oppaat/elakkeet-2027/."""
 import csv
+import html
 import io
 import json
 import re
@@ -68,21 +69,26 @@ class HiihtolomaAndPensionsTests(unittest.TestCase):
             self.assertEqual(row['asukasluku'], ref['asukasluku'])
             self.assertIn(row['viikko'], (8, 9, 10))
             self.assertEqual(row['talviloma'], hiihtoloma.WEEK_DATES[row['viikko']])
-            self.assertEqual(row['lukuvuosi_paattyy'], '5.6.2027')
-            self.assertIn(row['kevat_alkaa'], ('4.1.2027', '7.1.2027', '11.1.2027'))
+            aland = row['maakuntanumero'] == 21
+            self.assertEqual(row['lukuvuosi_paattyy'], '8.6.2027' if aland else '5.6.2027')
+            self.assertIn(row['kevat_alkaa'], ('4.1.2027', '7.1.2027', '11.1.2027', *(('8.1.2027',) if aland else ())))
 
             parsed = urlsplit(row['lahde_url'])
             self.assertEqual(parsed.scheme, 'https', row['kunta'])
             hostname = (parsed.hostname or '').lower().rstrip('.')
-            self.assertTrue(hostname.endswith('.fi'), row['lahde_url'])
+            # A few towns publish on their own part of a shared service: a decision register and a school site.
+            own_elsewhere = ('perho.com', 'kemijarvi.oncloudos.com', 'karkola.oncloudos.com', 'rautavaara.oncloudos.com', 'dynastyjulkaisu.pohjoiskarjala.net',
+                             'kuhmoistenyhtenaiskoulu.fi.edukuhmoinen.net')
+            self.assertTrue(hostname.endswith(('.fi', '.ax', 'peda.net')) or hostname in own_elsewhere, row['lahde_url'])
             self.assertIsNone(
                 source_policy.domain_of(hostname, (*source_policy.DISTRIBUTORS, *source_policy.OUTLETS)),
                 row['lahde_url'],
             )
             lower_url = row['lahde_url'].lower()
-            for non_school in (
+            # "sivistys-ja-vapaa-aika/perusopetus" is the school department of a small town.
+            for non_school in () if '/perusopetus/' in lower_url else (
                 'kansalaisopisto', 'virtaopisto', 'musiikkiopisto',
-                'uimahalli', 'liikunta', 'vapaa-aika', 'kuvataide', 'taidekoulu',
+                'uimahalli', 'liikunta', 'eskari', '/esiopetus/', 'vapaa-aika', 'kuvataide', 'taidekoulu',
             ):
                 self.assertNotIn(non_school, lower_url, f'{row["kunta"]} cites non-school URL: {row["lahde_url"]}')
 
@@ -113,18 +119,34 @@ class HiihtolomaAndPensionsTests(unittest.TestCase):
         self.assertEqual(kanta_hame['Riihimäki'], 8)
         for peer in ('Forssa', 'Hämeenlinna', 'Janakkala'):
             self.assertEqual(kanta_hame[peer], 9)
-        self.assertIn('Riihimäki lomailee viikolla 8', self.hiihto_html)
+        self.assertIn('Hausjärvi, Loppi, Riihimäki ja Ypäjä lomailevat viikolla 8', self.hiihto_html)
+        self.assertIn('Karvia lomailee viikolla 9', self.hiihto_html)
 
-        # Tampereen seutu 11.1.2027 & Heinola/Hollola/Mikkeli 4.1.2027
-        tampere_area = sorted(r['kunta'] for r in self.hiihto_rows if r['kevat_alkaa'] == '11.1.2027')
-        self.assertEqual(
-            tampere_area,
-            ['Kangasala', 'Lempäälä', 'Nokia', 'Pirkkala', 'Tampere', 'Valkeakoski', 'Ylöjärvi'],
-        )
-        early_area = sorted(r['kunta'] for r in self.hiihto_rows if r['kevat_alkaa'] == '4.1.2027')
-        self.assertEqual(early_area, ['Heinola', 'Hollola', 'Mikkeli'])
-        self.assertIn('ma 11.1.2027', self.hiihto_html)
-        self.assertIn('ma 4.1.2027', self.hiihto_html)
+    def test_first_school_day_leads_until_the_last_schools_are_back(self):
+        build = lambda stamp: next(g for g in utility_guides.guides(datetime.fromisoformat(stamp)) if g['path'] == HIIHTOLOMA_PATH)
+        before, last, after = (build(s) for s in ('2026-12-28T08:00:00+02:00', '2027-01-11T08:00:00+02:00', '2027-01-12T08:00:00+02:00'))
+        self.assertIn('Koulut alkavat joululoman', before['answer'])
+        self.assertIn('Koulut alkoivat joululoman', last['answer'])
+        self.assertIn('Vasta maanantaina 11.1. ne alkavat Tampereella ja 12 muussa', last['answer'])
+        self.assertIn('sekä Luodossa Pohjanmaalla', last['answer'])
+        self.assertEqual(sum(r['kevat_alkaa'] == '11.1.2027' for r in self.hiihto_rows), 14)
+        self.assertEqual(before['sections'], last['sections'])
+        self.assertIn('torstaina 7.1.2027', before['answer'])
+        self.assertIn('milloin koulu alkaa', before['sections'][0][0])
+        self.assertTrue(after['answer'].startswith('Hiihtoloma on viikolla 8'))
+        self.assertNotIn('koulu 7.1.', after['sections'][0][1])
+        self.assertCountEqual([s for s, _ in before['sections']], [s for s, _ in after['sections']])
+        rows = {r['kunta']: r['kevat_alkaa'] for r in self.hiihto_rows}
+        # Read on the towns' own pages 27 Dec 2026. Palkane's preschool starts 7.1., its schools 11.1.
+        for town, day in {'Tampere': '11.1.2027', 'Pälkäne': '11.1.2027', 'Orivesi': '11.1.2027', 'Mikkeli': '4.1.2027',
+                          'Kankaanpää': '4.1.2027', 'Inari': '4.1.2027', 'Laihia': '4.1.2027', 'Maarianhamina': '8.1.2027',
+                          'Helsinki': '7.1.2027', 'Parikkala': '7.1.2027',
+                          'Luoto': '11.1.2027', 'Närpiö': '4.1.2027', 'Orimattila': '4.1.2027', 'Raasepori': '7.1.2027'}.items():
+            self.assertEqual(rows[town], day, town)
+        self.assertEqual({r['maakuntanumero'] for r in self.hiihto_rows if r['kevat_alkaa'] == '11.1.2027' and r['kunta'] != 'Luoto'}, {6})
+        entry = lambda stamp: services._window(HIIHTOLOMA_PATH, datetime.fromisoformat(stamp)).name
+        self.assertEqual(entry('2027-01-11T23:00:00+02:00'), 'Koulut alkavat 4.–11.1.2027')
+        self.assertEqual(entry('2027-01-12T00:30:00+02:00'), 'Hiihtoloma 2027')
 
     def test_csv_download_jsonld_lookup_tables_and_preserved_sections(self):
         self.assertIn(f'href="{HIIHTOLOMA_PATH}hiihtoloma-2027.csv"', self.hiihto_html)
@@ -179,7 +201,7 @@ class HiihtolomaAndPensionsTests(unittest.TestCase):
 
         # All 70 municipal sources linked directly in rendered HTML
         for row in self.hiihto_rows:
-            self.assertIn(f'href="{row["lahde_url"]}"', body)
+            self.assertIn(f'href="{html.escape(row["lahde_url"])}"', body)
 
         # Preserved calendar & editorial sections
         for phrase in (
@@ -190,14 +212,7 @@ class HiihtolomaAndPensionsTests(unittest.TestCase):
         ):
             self.assertIn(phrase, body)
 
-        # Stable across future dates (no build-clock drift)
-        future = next(
-            g for g in utility_guides.guides(datetime.fromisoformat('2027-02-01T12:00:00+00:00'))
-            if g['path'] == HIIHTOLOMA_PATH
-        )
-        self.assertEqual(self.hiihto_guide, future)
-
-    def test_services_exposes_all_70_places_dynamically(self):
+    def test_services_exposes_all_places_dynamically(self):
         self.assertCountEqual(hiihtoloma.places(), [r['kunta'] for r in self.hiihto_rows])
         winter = datetime.fromisoformat('2027-01-15T12:00:00+02:00')
         all_guides = utility_guides.guides(winter)

@@ -231,6 +231,7 @@ def police_feed(provider, spec, state_dir, now):
     """
     from urllib.error import HTTPError
     copy = Path(state_dir) / 'police-feeds' / (provider + '.xml') if state_dir else None
+    _note_police_asked(provider, state_dir, now)
     try:
         raw = response(spec['index'], spec['hosts'])
     except HTTPError as error:
@@ -267,15 +268,39 @@ def response(url, hosts, allow_pdf=False, allow_json=False):
     return raw
 
 
-def active_police_providers(now):
-    """Rotate the police feed budget in three-feed batches every scheduler interval."""
+def _police_asked(state_dir):
+    try:
+        data = json.loads((Path(state_dir) / 'police-asked.json').read_text(encoding='utf-8'))
+        return {p: float(data[p]) for p in POLICE_PROVIDERS if p in data}
+    except (OSError, ValueError, TypeError):
+        return {}
+
+
+def _note_police_asked(provider, state_dir, now):
+    if not state_dir:
+        return
+    path = Path(state_dir) / 'police-asked.json'
+    path.parent.mkdir(parents=True, exist_ok=True)
+    temporary = path.with_suffix('.tmp')
+    temporary.write_text(json.dumps({**_police_asked(state_dir), provider: now.timestamp()}, sort_keys=True), encoding='utf-8')
+    os.replace(temporary, path)
+
+
+def active_police_providers(now, state_dir=None, count=POLICE_FEEDS_PER_TICK):
+    """The police feeds that have waited longest; the clock only decides between equals.
+
+    27 Dec 2026: rounds come about every 15.7 minutes and some only finish a page refresh, so with the bare
+    clock the group holding Lounais-Suomi lost its turn twice in a row and a fatal crash stayed unread.
+    """
     # The last batch is filled up from the second one: every round reads the same number, and no
     # feed is asked twice in a row.
     ring = POLICE_PROVIDERS + POLICE_PROVIDERS[POLICE_FEEDS_PER_TICK:2 * POLICE_FEEDS_PER_TICK]
     batches = [ring[i:i + POLICE_FEEDS_PER_TICK]
                for i in range(0, len(POLICE_PROVIDERS), POLICE_FEEDS_PER_TICK)]
     from .wire_memory import turn
-    return set(batches[turn(now, len(batches))])
+    group = batches[turn(now, len(batches))]
+    asked = _police_asked(state_dir) if state_dir else {}
+    return set(sorted(POLICE_PROVIDERS, key=lambda p: (asked.get(p, 0), p not in group))[:count])
 
 
 def html_index_candidates(raw, spec, provider, excluded):
@@ -361,7 +386,7 @@ def rss_candidates(raw, spec, provider, now, excluded):
     return rows
 
 
-POLICE_WAITING_HOURS = 6  # quiet rounds refresh one of the eleven copies every half hour
+POLICE_WAITING_HOURS = 6  # quiet rounds refresh two of the eleven copies every half hour or so
 
 
 def police_waiting(provider, state_dir, now, excluded):
@@ -389,7 +414,7 @@ def discover(config, now=None, excluded=(), errors=None, provider_only=None):
         raise ValueError('Discovery limit must be 1–5')
     now = now or datetime.now(timezone.utc)
     active_police = (set(POLICE_PROVIDERS) if provider_only in POLICE_PROVIDERS
-                     else active_police_providers(now))
+                     else active_police_providers(now, config.get('state_dir')))
     pools = []
     for provider, spec in policy()['providers'].items():
         if provider_only is not None and provider != provider_only:continue

@@ -1,10 +1,16 @@
-"""School winter break (hiihtoloma) 2027 guide and CSV projected from verified official data."""
+"""School term start in January and winter break (hiihtoloma) 2027 by municipality.
+
+Data: data/hiihtoloma_2027.json, one row per town from its own page. Until the last schools are back
+(START_ENDS) the guide answers "when does school start again"; after that it leads with the winter break.
+Reread the pages with the engine's lomat_recheck.py; lomat_collect.py finds towns that are missing.
+"""
 import csv
 import html
 import io
 import json
 import re
 import unicodedata
+from datetime import date
 from decimal import Decimal, ROUND_HALF_UP
 from pathlib import Path
 
@@ -12,9 +18,10 @@ from . import kunnallisvero
 from .guide_ui import table_roles
 
 DATA_PATH = Path(__file__).resolve().parents[1] / 'data/hiihtoloma_2027.json'
-UPDATED = '2026-12-18'
+UPDATED = '2026-12-27'
 CSV_NAME = 'hiihtoloma-2027.csv'
 OPH_SOURCE = 'https://www.oph.fi/fi/uutiset/2026/koulujen-tyo-ja-loma-ajat-lukuvuonna-2026-2027'
+START_ENDS = date(2027, 1, 11)
 WEEK_DATES = {
     8: '22.–26.2.2027',
     9: '1.–5.3.2027',
@@ -75,11 +82,16 @@ def _source_link(row):
             f'{html.escape(row["lahde_nimi"])}</a>')
 
 
-def _lookup(rows, path):
+def _day(value):
+    return re.sub(r'\.2027$', '.', value)
+
+
+def _lookup(rows, path, starting):
     ordered = sorted(rows, key=_name_key)
     options = ''.join(
         f'<option value="{_anchor(row["kunta"])}">'
-        f'{html.escape(row["kunta"])} (vko {row["viikko"]})</option>'
+        f'{html.escape(row["kunta"])} ('
+        + (f'koulu {_day(row["kevat_alkaa"])}, loma ' if starting else '') + f'vko {row["viikko"]})</option>'
         for row in ordered)
     links = ''.join(
         f'<li><a href="#{_anchor(row["kunta"])}">{html.escape(row["kunta"])}</a></li>'
@@ -130,25 +142,35 @@ def _summary_table(total_count, covered_pop, weeks):
     )
 
 
-def _week_table(week, rows):
-    headers = ('Kunta', 'Maakunta', 'Kevätlukukausi alkaa', 'Lähde')
-    body = []
-    for row in rows:
-        region = kunnallisvero.REGIONS[row['maakuntanumero']]
-        body.append(
-            f'<tr><th scope="row">{html.escape(row["kunta"])}</th>'
-            f'<td>{html.escape(region)}</td>'
-            f'<td>{html.escape(row["kevat_alkaa"])}</td>'
-            f'<td>{_source_link(row)}</td></tr>'
-        )
-    caption = f'Viikon {week} ({WEEK_DATES[week]}) talvilomakunnat ({len(rows)} kuntaa)'
-    return (
-        '<div class="guide-summary-table pair-table" tabindex="0" role="region" '
-        f'aria-label="{html.escape(caption)}">'
-        + table_roles(f'<table><caption>{html.escape(caption)}</caption>'
-                      '<thead><tr>' + ''.join(f'<th scope="col">{h}</th>' for h in headers) +
-                      '</tr></thead><tbody>' + ''.join(body) + '</tbody></table>') + '</div>'
-    )
+def _region_names(rows):
+    """"Uusimaa: Askola, Espoo ..." one line per region; every town's source link is in the A-Z table."""
+    regions = {}
+    for row in sorted(rows, key=_name_key):
+        regions.setdefault(row['maakuntanumero'], []).append(row['kunta'])
+    return '<ul>' + ''.join(
+        f'<li><strong>{html.escape(kunnallisvero.REGIONS[number])}</strong>: {html.escape(", ".join(names))}</li>'
+        for number, names in sorted(regions.items())) + '</ul>'
+
+
+def _join(names):
+    return names[0] if len(names) == 1 else ', '.join(names[:-1]) + ' ja ' + names[-1]
+
+
+def _different_week(rows):
+    """Towns whose winter break is in another week than most of their region's."""
+    regions = {}
+    for row in sorted(rows, key=_name_key):
+        regions.setdefault(row['maakuntanumero'], []).append(row)
+    items = ''
+    for number, towns in sorted(regions.items()):
+        usual = max((8, 9, 10), key=lambda w: sum(r['viikko'] == w for r in towns))
+        for week in (8, 9, 10):
+            names = [r['kunta'] for r in towns if r['viikko'] == week]
+            if week != usual and names:
+                items += (f'<li><strong>{html.escape(kunnallisvero.REGIONS[number])}</strong>: {html.escape(_join(names))} '
+                          f'{"lomailee" if len(names) == 1 else "lomailevat"} viikolla {week} ({WEEK_DATES[week]}), '
+                          f'muut maakunnan tarkistetut kunnat viikolla {usual}.</li>')
+    return f'<ul>{items}</ul>'
 
 
 def _full_table(rows):
@@ -198,104 +220,81 @@ def csv_data(rows):
     return output.getvalue()
 
 
-def guide(path, origin):
+def guide(path, origin, now):
     rows = load_data()
+    starting = now.date() <= START_ENDS
     total_finland, covered_pop, weeks = _population_stats(rows)
     covered_share = _pct(covered_pop, total_finland)
     w8, w9, w10 = weeks[8], weeks[9], weeks[10]
-
-    standard_spring = [r for r in rows if r['kevat_alkaa'] == '7.1.2027']
-    tampere_spring = sorted((r for r in rows if r['kevat_alkaa'] == '11.1.2027'), key=_name_key)
-    early_spring = sorted((r for r in rows if r['kevat_alkaa'] == '4.1.2027'), key=_name_key)
-    tampere_pop = sum(r['asukasluku'] for r in tampere_spring)
-    early_pop = sum(r['asukasluku'] for r in early_spring)
-    tampere_names = ', '.join(r['kunta'] for r in tampere_spring)
-    early_names = ', '.join(r['kunta'] for r in early_spring)
+    starts = {day: [r['kunta'] for r in sorted(rows, key=_name_key) if r['kevat_alkaa'] == day]
+              for day in ('4.1.2027', '7.1.2027', '8.1.2027', '11.1.2027')}
+    if sum(map(len, starts.values())) != len(rows):
+        raise ValueError('Unlisted first school day')
+    early = _join(starts['4.1.2027'])
+    region = {r['kunta']: r['maakuntanumero'] for r in rows}
+    late = _join([t for t in starts['11.1.2027'] if region[t] == 6])  # Pirkanmaa
+    late_elsewhere = [t for t in starts['11.1.2027'] if region[t] != 6]
+    if late_elsewhere != ['Luoto']:
+        raise ValueError('Name every town outside Pirkanmaa that starts on 11 January')
 
     title = (f'Hiihtoloma 2027 kunnittain: Helsinki, Tampere, Oulu ja '
              f'{len(rows) - 3} muuta kuntaa – viikko 8, 9 vai 10?')
-    description = (
-        f'Tarkistetut hiihtolomat 2027 {len(rows)} kunnasta ({_integer(covered_pop)} asukasta, '
-        f'{covered_share} % Suomen väestöstä). Vko 8 (22.–26.2.) {w8["share"]} %, '
-        f'vko 9 (1.–5.3.) {w9["share"]} %, vko 10 (8.–12.3.) {w10["share"]} %. '
-        'Kuntahaku, poikkeukset ja CSV.'
-    )
-    answer = (
-        f'Hiihtoloma 2027 jakautuu viikoille 8, 9 ja 10. Aineistossa on {len(rows)} virallisista '
-        f'lähteistä tarkistettua kuntaa, joissa asuu {_integer(covered_pop)} suomalaista '
-        f'({covered_share} % Suomen {_integer(total_finland)} asukkaasta). '
-        f'Yli puolet aineiston väestöstä ({_integer(w8["population"])} asukasta, {w8["share"]} %) '
-        f'lomailee jo viikolla 8 (22.–26.2.2027): muun muassa Helsinki, Espoo, Vantaa, Turku, Pori '
-        f'ja Riihimäki. Viikolla 9 (1.–5.3.2027) lomailee {w9["count"]} kuntaa ja '
-        f'{_integer(w9["population"])} asukasta ({w9["share"]} %), mukaan lukien Tampere, Jyväskylä, '
-        f'Lahti, Hämeenlinna, Vaasa ja Mikkeli. Viikolla 10 (8.–12.3.2027) lomailee {w10["count"]} '
-        f'kuntaa ja {_integer(w10["population"])} asukasta ({w10["share"]} %), muun muassa Oulu, '
-        'Kuopio, Joensuu, Kajaani ja Rovaniemi. Kevätlukukauden alku useimmissa kunnissa: torstai '
-        '7.1.2027. Lukuvuoden viimeinen koulupäivä: lauantai 5.6.2027.'
-    )
+    breaks = (f'Hiihtoloma on viikolla 8 (22.–26.2.2027) muun muassa Helsingissä, Espoossa, Vantaalla, Turussa ja Porissa, '
+              'viikolla 9 (1.–5.3.2027) Tampereella, Jyväskylässä, Lahdessa ja Vaasassa ja viikolla 10 (8.–12.3.2027) '
+              'Oulussa, Kuopiossa, Joensuussa ja Rovaniemellä.')
+    begin = lambda day: 'alkavat' if now.date() <= date(2027, 1, day) else 'alkoivat'
+    if starting:
+        description = (
+            'Ensimmäinen koulupäivä joululoman jälkeen: useimmissa kunnissa to 7.1.2027, Tampereen seudulla ma 11.1., '
+            f'Mikkelissä ma 4.1. Päivät ja hiihtolomaviikot {len(rows)} kunnasta kuntien omilta sivuilta.')
+        answer = (
+            f'Koulut {begin(7)} joululoman jälkeen useimmissa kunnissa torstaina 7.1.2027, loppiaisen jälkeisenä päivänä. '
+            f'Maanantaina 4.1. koulut {begin(4)} jo näissä kunnissa: {early}. '
+            f'Vasta maanantaina 11.1. ne {begin(11)} Tampereella ja 12 muussa Pirkanmaan kunnassa ({late.replace("Tampere, ", "")}) sekä Luodossa Pohjanmaalla. {breaks}')
+    else:
+        description = (
+            f'Tarkistetut hiihtolomat 2027 {len(rows)} kunnasta ({covered_share} % suomalaisista). '
+            'Vko 8 (22.–26.2.): Helsinki, Espoo, Turku. Vko 9 (1.–5.3.): Tampere, Jyväskylä, Lahti. '
+            'Vko 10 (8.–12.3.): Oulu, Kuopio, Rovaniemi. Kuntahaku ja CSV.')
+        answer = (f'{breaks} Listalla on {len(rows)} kuntaa, joissa asuu {covered_share} % suomalaisista. '
+                  'Lukuvuoden viimeinen koulupäivä: lauantai 5.6.2027.')
 
     distribution_html = (
-        f'<p>Kun {len(rows)} tarkistetun kunnan hiihtolomaviikot yhdistetään kuntien väestötietoihin '
-        f'({_integer(covered_pop)} asukasta eli {covered_share} % Suomen {_integer(total_finland)} '
-        'asukkaasta), lomakuormitus painottuu selvästi ensimmäiselle viikolle: yli puolet '
-        f'({w8["share"]} %) aineiston väestöstä pitää talviloman jo viikolla 8. '
-        f'Viikolla 9 lomailee {w9["share"]} % ja viikolla 10 enää {w10["share"]} % aineiston '
-        'väestöstä. Siksi Lapin yöjunat, lennot ja eteläisimmät hiihtokeskukset ruuhkautuvat '
-        'voimakkaimmin jo helmikuun lopulla.</p>' +
+        f'<p>{len(rows)} tarkistetussa kunnassa asuu {_integer(covered_pop)} ihmistä eli {covered_share} % '
+        f'Suomen {_integer(total_finland)} asukkaasta. Heistä {w8["share"]} % asuu kunnissa, joiden koulut '
+        f'lomailevat viikolla 8, {w9["share"]} % viikon 9 kunnissa ja {w10["share"]} % viikon 10 kunnissa.</p>' +
         _summary_table(len(rows), covered_pop, weeks)
     )
 
-    exceptions_html = (
-        '<ul>'
-        '<li><strong>Riihimäki lomailee viikolla 8 (22.–26.2.2027)</strong>, vaikka muut '
-        'tarkistetut Kanta-Hämeen kunnat (Forssa, Hämeenlinna ja Janakkala) pitävät talviloman '
-        'viikolla 9 (1.–5.3.2027).</li>'
-        f'<li><strong>Tampereen seutu aloittaa kevätlukukauden ma 11.1.2027</strong>: '
-        f'{len(tampere_spring)} kuntaa ({html.escape(tampere_names)}; yhteensä '
-        f'{_integer(tampere_pop)} asukasta) jatkaa joululomaa loppiaisen yli sunnuntaihin '
-        '10.1.2027 asti tavallisen torstain 7.1.2027 sijaan.</li>'
-        f'<li><strong>Mikkeli, Heinola ja Hollola aloittavat jo ma 4.1.2027</strong>: '
-        f'{len(early_spring)} kuntaa ({html.escape(early_names)}; yhteensä '
-        f'{_integer(early_pop)} asukasta) palaa kouluun ennen loppiaista, jolloin loppiainen '
-        'ke 6.1.2027 jää yksittäiseksi vapaapäiväksi keskelle viikkoa.</li>'
-        '</ul>'
-    )
-
     week_blocks = []
-    week_notes = {
-        8: ('Pääkaupunkiseutu, Uusimaa, Varsinais-Suomi, Satakunta sekä Kanta-Hämeestä Riihimäki. '
-            'Viikko 8 on väestöltään ylivoimaisesti suurin lomaviikko.'),
-        9: ('Pirkanmaa, Keski-Suomi, Päijät-Häme, Kymenlaakso, Etelä-Karjala, Etelä-Savo, '
-            'Pohjanmaa, Etelä-Pohjanmaa, Keski-Pohjanmaa sekä Kanta-Hämeestä Forssa, Hämeenlinna '
-            'ja Janakkala.'),
-        10: ('Pohjois-Pohjanmaa, Pohjois-Savo, Pohjois-Karjala, Kainuu ja Lappi. '
-             'Viikon 10 jälkeen pääsiäiseen (26.–29.3.2027) on enää kaksi viikkoa.'),
-    }
     for week in (8, 9, 10):
         info = weeks[week]
         heading = (f'Viikko {week} ({WEEK_DATES[week]}) – {info["count"]} kuntaa, '
                    f'{_integer(info["population"])} asukasta ({info["share"]} %)')
+        note = ('<p>Viikon 10 jälkeen pääsiäiseen (26.–29.3.2027) on enää kaksi viikkoa.</p>' if week == 10 else '')
         week_blocks.append(
-            f'<section><h3 id="viikko-{week}">{html.escape(heading)}</h3>'
-            f'<p>{week_notes[week]}</p>' +
-            _week_table(week, info['rows']) + '</section>'
+            f'<section><h3 id="viikko-{week}">{html.escape(heading)}</h3>{note}' +
+            _region_names(info['rows']) + '</section>'
         )
 
     full_html = (
         f'<p>Kaikki {len(rows)} tarkistettua kuntaa aakkosjärjestyksessä (A–Ö). '
-        'Lähde-sarakkeen linkki vie suoraan kunnan omaan viralliseen lukuvuosisivuun tai '
-        'Opetushallituksen koosteeseen.</p>' +
+        'Lähde-sarakkeen linkki vie kunnan tai koulun omalle sivulle tai Opetushallituksen koosteeseen.</p>' +
         _full_table(rows)
     )
 
     christmas_html = (
-        '<p>Joulu osuu vuonna 2026 torstaille: jouluaatto on to 24.12., joulupäivä pe 25.12. ja '
-        'tapaninpäivä la 26.12. Useimmissa kunnissa viimeinen koulupäivä ennen joulua on perjantai '
-        '18.12. tai tiistai 22.12. Loppiainen ke 6.1.2027 on kaikille kouluille yhteinen '
-        f'vapaapäivä.</p><p>Aineiston {len(rows)} kunnasta {len(standard_spring)} aloittaa '
-        f'kevätlukukauden torstaina 7.1.2027, {len(tampere_spring)} Tampereen seudun kuntaa '
-        f'({html.escape(tampere_names)}) maanantaina 11.1.2027 ja {len(early_spring)} kuntaa '
-        f'({html.escape(early_names)}) jo maanantaina 4.1.2027.</p>'
+        '<ul>'
+        f'<li><strong>Ma 4.1.2027</strong> ({len(starts["4.1.2027"])} kuntaa): {html.escape(early)}. '
+        'Loppiainen ke 6.1.2027: vapaapäivä.</li>'
+        f'<li><strong>To 7.1.2027</strong> ({len(starts["7.1.2027"])} kuntaa): muun muassa Helsinki, Espoo, Vantaa, Oulu, '
+        'Turku, Jyväskylä, Kuopio, Lahti, Pori, Joensuu, Lappeenranta, Vaasa, Seinäjoki ja Rovaniemi.</li>'
+        f'<li><strong>Pe 8.1.2027</strong>: {html.escape(_join(starts["8.1.2027"]))}. Torstai 7.1.: opettajien koulutuspäivä.</li>'
+        f'<li><strong>Ma 11.1.2027</strong> ({len(starts["11.1.2027"])} kuntaa): Pirkanmaalla {html.escape(late)}, Pohjanmaalla Luoto.</li>'
+        '</ul>'
+        '<p>Päivät koskevat peruskouluja. Lukion, ammattioppilaitoksen tai esiopetuksen alku voi olla eri päivänä '
+        '(esimerkiksi Pälkäne: esiopetus to 7.1., koulut ma 11.1.). '
+        '<a href="#kaikki-kunnat">Kaikkien kuntien alkamispäivät</a> ovat A–Ö-taulukossa.</p>'
     )
 
     spring_holidays_html = (
@@ -304,7 +303,7 @@ def guide(path, origin):
         '<li><strong>Pääsiäinen</strong>: pitkäperjantai 26.3. ja 2. pääsiäispäivä ma 29.3.2027</li>'
         '<li><strong>Vappu</strong>: la 1.5.2027</li>'
         '<li><strong>Helatorstai</strong>: to 6.5.2027</li>'
-        '<li><strong>Lukuvuoden päätös</strong>: la 5.6.2027</li>'
+        '<li><strong>Lukuvuoden päätös</strong>: la 5.6.2027 (Ahvenanmaalla ti 8.6.)</li>'
         '</ul>'
         '<p>Lukuvuodessa 2026–2027 on Opetushallituksen mukaan 189 koulupäivää. '
         'Monet kunnat antavat helatorstain jälkeisen perjantain (7.5.2027) vapaaksi, mutta '
@@ -312,9 +311,9 @@ def guide(path, origin):
     )
 
     sources_html = (
-        f'<p>Tiedot on tarkistettu 18.12.2026 suoraan <a href="{OPH_SOURCE}" '
+        f'<p>Tiedot on luettu 18.–27.12.2026 <a href="{OPH_SOURCE}" '
         'rel="noopener noreferrer">Opetushallituksen lukuvuoden 2026–2027 koosteesta</a> '
-        'sekä kuntien omilta virallisilta .fi-verkkosivuilta. Kunkin kunnan oma lähdelinkki '
+        'ja kuntien ja koulujen omilta verkkosivuilta. Kunkin kunnan oma lähdelinkki '
         'on taulukoissa kunnan rivillä. Väestöosuudet on laskettu yhdistämällä kunnat '
         'kuntien väestövertailuaineistoon (<a href="/oppaat/kunnallisvero-2027/">kunnallisvero '
         '2027 -aineiston</a> asukasluvut, 308 kuntaa, yhteensä '
@@ -334,13 +333,15 @@ def guide(path, origin):
         'kysyä lomaviikkojen hoidontarpeesta etukäteen.</p>'
     )
 
+    term_start = ('Joululoma 2026 ja kevätlukukauden alku: milloin koulu alkaa tammikuussa 2027?', christmas_html)
+    lookup = ('Hae oma kunta', _lookup(rows, path, starting))
     sections = (
-        ('Hae oma kunta', _lookup(rows, path)),
-        ('Millä viikolla useimmat suomalaiset pitävät hiihtoloman 2027?', distribution_html),
-        ('Mitkä kunnat poikkeavat oman alueensa hiihtolomasta tai joululomasta?', exceptions_html),
+        *((term_start, lookup) if starting else (lookup,)),
         ('Hiihtoloma 2027 viikoittain', ''.join(week_blocks)),
+        ('Mitkä kunnat poikkeavat oman alueensa hiihtolomasta?', _different_week(rows)),
+        ('Millä viikolla useimmat suomalaiset pitävät hiihtoloman 2027?', distribution_html),
         (f'Kaikkien {len(rows)} kunnan hiihtolomat 2027 (A–Ö)', full_html),
-        ('Joululoma 2026 ja kevätlukukauden alku: milloin koulu alkaa tammikuussa 2027?', christmas_html),
+        *(() if starting else (term_start,)),
         ('Mitkä muut vapaapäivät kouluissa on keväällä 2027?', spring_holidays_html),
         ('Lähteet ja ladattava aineisto', sources_html),
         ('Mitä tästä ei voi päätellä?', limits_html),

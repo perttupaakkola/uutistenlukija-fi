@@ -71,10 +71,10 @@ class PoliceFeedCopy(unittest.TestCase):
 
     def test_quiet_rounds_keep_a_copy_of_every_feed(self):
         with patch.object(official, 'fetch', self.fetch), patch('time.sleep'):
-            for i in range(len(official.POLICE_PROVIDERS)):
+            for i in range(6):  # eleven feeds, two a round
                 self.asked.clear()
                 wire_memory.watch(self.config, NOW - timedelta(minutes=30 * (6 - i)))
-                self.assertEqual(sum('poliisi.fi' in url for url in self.asked), 1)
+                self.assertEqual(sum('poliisi.fi' in url for url in self.asked), 2)
         self.assertEqual({path.stem for path in (Path(self.state) / 'police-feeds').iterdir()},
                          set(official.POLICE_PROVIDERS))
         self.code = 429
@@ -103,6 +103,31 @@ class PoliceFeedCopy(unittest.TestCase):
             self.assertEqual(len(turn), official.POLICE_FEEDS_PER_TICK)
             asked |= turn
         self.assertEqual(asked, set(official.POLICE_PROVIDERS))
+
+    def test_lost_rounds_never_cost_a_feed_its_turn(self):
+        """27 Dec 2026: these were the real rounds after a place opened at 18:08 UTC. Two of the group's turns
+        fell between rounds or in one that only finished a page refresh; the Nakkila crash was not read."""
+        rounds = [datetime(2026, 12, 27, 18, m, tzinfo=timezone.utc) for m in (27, 44)] + [
+            datetime(2026, 12, 27, 19, m, tzinfo=timezone.utc) for m in (0, 34)]
+        by_clock = set().union(*(official.active_police_providers(now) for now in rounds))
+        self.assertNotIn('poliisi-lounais-suomi', by_clock)
+        read = []
+        with patch.object(official, 'fetch', self.fetch), patch('time.sleep'):
+            for now in rounds:
+                group = official.active_police_providers(now, self.state)
+                self.assertEqual(len(group), official.POLICE_FEEDS_PER_TICK)
+                self.assertFalse(group & set(read[-3:]))
+                for name in group:
+                    official.police_feed(name, official.policy()['providers'][name], self.state, now)
+                read += group
+        self.assertEqual(set(read), set(official.POLICE_PROVIDERS))
+        (Path(self.state) / 'police-asked.json').write_text('{broken')
+        self.assertEqual(len(official.active_police_providers(NOW, self.state)), official.POLICE_FEEDS_PER_TICK)
+
+    def test_a_refused_feed_also_loses_its_place_in_the_queue(self):
+        self.code = 429
+        self.discover()
+        self.assertNotIn('poliisi-oulu', official.active_police_providers(NOW + timedelta(minutes=15), self.state))
 
     def test_a_serious_event_waits_in_the_copy_until_the_slot_is_free(self):
         def item(slug, title, hours):

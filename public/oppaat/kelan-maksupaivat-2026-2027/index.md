@@ -112,5 +112,5 @@ Sivu kertoo säännölliset maksupäivät. Oma maksupäiväsi voi poiketa, jos t
 - [Uudenvuoden ilotulitukset 2026](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/)
 - [Joulumarkkinat 2026](https://uutistenlukija.fi/oppaat/joulumarkkinat-2026/)
 - [Joulukuusen keräys 2027](https://uutistenlukija.fi/oppaat/joulukuusen-kerays-2027/)
-- [Kauneimmat Joululaulut 2026](https://uutistenlukija.fi/oppaat/kauneimmat-joululaulut-2026/)
+- [Koulut alkavat 4.–11.1.2027](https://uutistenlukija.fi/oppaat/koulujen-loma-ajat-2026-2027/)
 - [Kaikki oppaat](https://uutistenlukija.fi/oppaat/)

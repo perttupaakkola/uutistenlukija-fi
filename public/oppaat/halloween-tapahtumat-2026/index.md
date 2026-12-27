@@ -216,5 +216,5 @@ Tiedot on koottu järjestäjien omilta sivuilta 17.–18.10.2026, ja yhteenveto 
 - [Uudenvuoden ilotulitukset 2026](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/)
 - [Kauppojen aukioloajat uutenavuotena](https://uutistenlukija.fi/oppaat/joulu-2026/)
 - [Joulukuusen keräys 2027](https://uutistenlukija.fi/oppaat/joulukuusen-kerays-2027/)
-- [Kauneimmat Joululaulut 2026](https://uutistenlukija.fi/oppaat/kauneimmat-joululaulut-2026/)
+- [Koulut alkavat 4.–11.1.2027](https://uutistenlukija.fi/oppaat/koulujen-loma-ajat-2026-2027/)
 - [Kaikki oppaat](https://uutistenlukija.fi/oppaat/)

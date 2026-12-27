@@ -27,7 +27,7 @@ existing selector rather than introducing a second calendar algorithm.
 | pyhainpaiva-halloween-2026, halloween-tapahtumat-2026 | Existing event-end/lead rollover; year-relative municipal copy expires at New Year. Attributed local dates remain historical. |
 | isanpaiva-2026, isanpaiva-tervehdykset-2026 | Existing 9 November archival lead. Next-year Father's Day is computed calendar reference. Quoted greeting examples saying today are reusable messages, not today's date. |
 | pikkujoulut-2026 | Existing last-weekend notice/lead. Explicit 2026 weekend list is historical calendar. |
-| koulujen-loma-ajat-2026-2027 | `hiihtoloma.py` + `data/hiihtoloma_2027.json`: 70 dated municipal schedules, population counts and CSV; fixed reference rows. The lead uses explicit calendar labels for term start and the last school day, staying correct and identical across clocks. |
+| koulujen-loma-ajat-2026-2027 | `hiihtoloma.py` + `data/hiihtoloma_2027.json`: municipal schedules, population counts and CSV; fixed reference rows. Two editions: until `START_ENDS` (11.1.2027) the first school day in January leads, after it the winter break. `services.SCHOOL_START` changes the front-page entrance on the same day. |
 | veronpalautus-2026 | Existing December payment lead rollover. Added separate September/October taxation-ending tense transitions used in both payment and residual-tax lists. |
 | eduskuntavaalit-2027 | Explicit statutory election calendar. Advance voting (foreign/domestic) and election-day opening promise expire separately. The lead also becomes past tense after voting closes; no inferred next candidate list. |
 | pyhapaivat-2027 | Explicit annual calendar/counts; week 52 ending claim expires after 2 January 2028. |

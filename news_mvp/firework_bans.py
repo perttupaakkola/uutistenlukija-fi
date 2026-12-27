@@ -64,6 +64,9 @@ ROWS = (
     ('Raisio', _MAP, _VARSINAIS),
     ('Rauma', 'Vanha Rauma ja satama. Hyvinvointialueen mukaan käyttö on niissä aina kielletty.', _SATA),
     ('Salo', _MAP, _VARSINAIS),
+    ('Seinäjoki', 'Keskusta ja useita muita alueita. Tarkat rajat voi kaupungin mukaan tarkistaa Etelä-Pohjanmaan '
+                  'pelastuslaitoksen sivuilta.',
+     ('https://www.seinajoki.fi/uuden-vuoden-ilotulitus-jarjestetaan-jalleen-seinajoella/', 'Seinäjoen kaupunki 3.12.2026')),
     ('Tampere', 'Ydinkeskusta, Messukylän vanhan kirkon alue (Kivikirkontie 2) ja Haiharan kartanon alue '
                 '(Haiharankatu 30).',
      ('https://www.tampere.fi/ajankohtaista/joulumuistio-2026', 'Tampereen kaupunki 18.12.2026')),
@@ -86,9 +89,6 @@ LAST_YEAR = (
     ('Jyväskylä', 'katujen rajaama alue ydinkeskustassa',
      ('https://pelastustoimi.fi/-/ilotulitteiden-kayttokielto-jyvaskylan-keskusta-alueella-2',
       'Keski-Suomen pelastuslaitos 29.12.2025')),
-    ('Seinäjoki', 'keskusta, sairaalanmäki ja teollisuusalue',
-     ('https://hyvaep.fi/tiedote/ilotulitteiden-kayttokielto-seinajoella-31-12-2025-1-1-2026-rajatulla-alueella',
-      'Etelä-Pohjanmaan hyvinvointialue 23.12.2025')),
 )
 
 ESPOO = ('https://espoo.oncloudos.com/cgi/DREQUEST.PHP?id=20261775-19&page=meetingitem', 'Espoon kaupunginhallitus 21.12.2026')
@@ -124,7 +124,7 @@ def section():
         '<div class="guide-summary-table tree-table"><table><caption>Ilotulitteiden kieltoalueet uutenavuotena 2026–2027'
         '</caption><thead><tr><th scope="col">Kunta</th><th scope="col">Missä omia ilotulitteita ei saa ampua</th></tr>'
         f'</thead><tbody>{rows}</tbody></table></div>'
-        '<h3>Kielto viime vuonna, vuoden 2026 päätöstä ei löytynyt 24.12.</h3>'
+        '<h3>Kielto viime vuonna, vuoden 2026 päätöstä ei löytynyt 27.12.</h3>'
         f'<ul>{last}</ul>'
         '<h3>Espoossa kieltoalueita vasta valmistellaan</h3>'
         '<p>Espoon kaupunginhallitus päätti 21.12.2026 valmistella aloitteen, jossa pelastusviranomaista pyydetään '

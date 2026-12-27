@@ -3430,6 +3430,7 @@ Sivu kertoo Suomen virallisen kalenterin päivät. Oman työpaikkasi vapaat ja j
 - [Kuopion työllisyyspalvelu kiinni joulupyhinä ja loppiaisena](https://uutistenlukija.fi/uutiset/kuopion-tyollisyyspalvelu-kiinni-joulupyhina-loppiaisena-15ca9fb77b8f/)
 - [Uudenvuoden ilotulitukset 2026](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/)
 - [Kelan maksupäivät 2026–2027](https://uutistenlukija.fi/oppaat/kelan-maksupaivat-2026-2027/)
+- [Koulut alkavat 4.–11.1.2027](https://uutistenlukija.fi/oppaat/koulujen-loma-ajat-2026-2027/)
 - [Arkipyhät 2027](https://uutistenlukija.fi/oppaat/pyhapaivat-2027/)
 - [Joulumarkkinat 2026](https://uutistenlukija.fi/oppaat/joulumarkkinat-2026/)
 - [Joulukuusen keräys 2027](https://uutistenlukija.fi/oppaat/joulukuusen-kerays-2027/)

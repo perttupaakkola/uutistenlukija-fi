@@ -69,6 +69,7 @@ Syksyn 2026 avauspäivät ja alustavat avaustavoitteet koottiin hiihtokeskusten 
 
 ## Jatka lukemista
 
+- [Koulut alkavat 4.–11.1.2027](https://uutistenlukija.fi/oppaat/koulujen-loma-ajat-2026-2027/)
 - [Talvirenkaat 2026–2027](https://uutistenlukija.fi/oppaat/talvirenkaat-2026/)
 - [Kauppojen aukioloajat uutenavuotena](https://uutistenlukija.fi/oppaat/joulu-2026/)
 - [Kotimaan uutiset](https://uutistenlukija.fi/categories/kotimaa/)

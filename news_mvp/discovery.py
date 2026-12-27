@@ -171,7 +171,7 @@ def discover_mixed(config,now=None,excluded=(),errors=None,after_provider=None,r
     if after_provider in order:
         i=order.index(after_provider)+1;order=order[i:]+order[:i]
     pools={}
-    active_police=active_police_providers(now)
+    active_police=active_police_providers(now,config.get('state_dir'))
     for provider in order:
         if provider in POLICE_PROVIDERS and provider not in active_police:
             pools[provider]=police_waiting(provider,config.get('state_dir'),now,excluded)

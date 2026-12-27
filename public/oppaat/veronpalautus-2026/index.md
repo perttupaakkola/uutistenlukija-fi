@@ -52,6 +52,7 @@ Sivu kertoo Verohallinnon yleiset maksupäivät henkilöasiakkaille. Oman palaut
 
 - [Verokortti 2027](https://uutistenlukija.fi/oppaat/verokortti-2027/)
 - [Kunnallisvero 2027](https://uutistenlukija.fi/oppaat/kunnallisvero-2027/)
+- [Koulut alkavat 4.–11.1.2027](https://uutistenlukija.fi/oppaat/koulujen-loma-ajat-2026-2027/)
 - [Kotimaan uutiset](https://uutistenlukija.fi/categories/kotimaa/)
 - [Uudenvuoden ilotulitukset 2026](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/)
 - [Kauppojen aukioloajat uutenavuotena](https://uutistenlukija.fi/oppaat/joulu-2026/)
