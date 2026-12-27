@@ -438,6 +438,26 @@ class EarlyDisplays(unittest.TestCase):
         self.assertEqual(rendered.count(f'id="{firework_bans.ANCHOR}"'), 1)
         self.assertLess(rendered.index(f'id="{firework_bans.ANCHOR}"'), rendered.index(f'id="{new_year_events.ANCHOR}"'))
 
+    def test_a_show_told_by_a_newsroom_is_attributed_registered_and_absent_from_earlier_editions(self):
+        # 22.12. Mikkeli's midnight show was dropped because the city's permit went offline; the organisers had told Yle.
+        from datetime import datetime
+        from news_mvp import utility_guides
+        path = '/oppaat/uudenvuoden-ilotulitukset-2026/'
+        def built(value):
+            return next(g for g in utility_guides.guides(datetime.fromisoformat(value)) if g['path'] == path)
+        yle = 'https://yle.fi/a/74-20258548'
+        def rows(guide):
+            return {row['id'] for row in guide['events'] if any(s['url'] == yle for s in row['sources'])}
+        self.assertEqual(rows(built('2026-12-27T05:00:00+02:00')), set())
+        guide = built('2026-12-27T09:00:00+02:00')
+        self.assertEqual(rows(guide), {'uv26-mikkeli-mikkelipuisto', 'uv26-mikkeli-ristiina'})
+        now = datetime.fromisoformat('2026-12-27T09:00:00+02:00')
+        lost = {**guide, 'events': [row for row in guide['events'] if row['id'] != 'uv26-mikkeli-ristiina']}
+        changed = {**guide, 'events': [{**row, 'html': row['html'].replace('klo 18', 'klo 19')} for row in guide['events']]}
+        for bad in (lost, changed):
+            with self.assertRaises(ValueError):
+                guide_evidence.validate_guide(bad, now)
+
     def test_night_transport_stands_above_the_town_details_with_the_operator_behind_each_row(self):
         from datetime import datetime
         from news_mvp import firework_bans, new_year, new_year_events, new_year_transport as rides, utility_guides

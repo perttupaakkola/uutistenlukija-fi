@@ -553,7 +553,7 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 
 ## Saako ilotulitteita ampua uutenavuotena 2026? Kieltoalueet kunnittain
 
-Omia ilotulitteita saa ampua ilman ilmoitusta torstaina 31.12.2026 klo 18.00 – perjantaina 1.1.2027 klo 02.00, mutta ei kieltoalueilla. Muuna aikana käyttöön tarvitaan pelastuslaitoksen lupa. Ampujan on oltava 18-vuotias, eikä ilotulitteita saa antaa alaikäisille tai päihtyneille, ei myöskään tähtisädetikkuja. Ampuminen on kielletty kovalla tuulella ja maastopalovaroituksen aikana ([Pelastustoimi](https://pelastustoimi.fi/koti-ja-arki/tulen-kasittely/ilotulitus)).
+Omia ilotulitteita saa ampua ilman ilmoitusta torstaina 31.12.2026 klo 18.00 – perjantaina 1.1.2027 klo 02.00, mutta ei kieltoalueilla. Muuna aikana käyttöön tarvitaan pelastuslaitoksen lupa. Ampujan on oltava 18-vuotias, eikä ilotulitteita saa antaa alaikäisille tai päihtyneille, ei myöskään tähtisädetikkuja. Kaupat saavat myydä ilotulitteita kuluttajille 27.12. alkaen, sillä myynti on kielletty 1.–26.12. ([Tukes](https://tukes.fi/tuotteet-ja-palvelut/rajahteet-ilotulitteet-patruunat-ja-ruuti/ohjeita-ilotulitteiden-myyntiin-ja-varastointiin)). Ampuminen on kielletty kovalla tuulella ja maastopalovaroituksen aikana ([Pelastustoimi](https://pelastustoimi.fi/koti-ja-arki/tulen-kasittely/ilotulitus)).
 
 Taulukossa ovat kieltoalueet, jotka löytyivät pelastuslaitosten, hyvinvointialueiden, kaupunkien ja matkailukeskusten sivuilta 24.12.2026 mennessä. Tarkat rajat näkyvät lähteen kartasta. Kiellot eivät yleensä koske poliisille ilmoitettuja ilotulitusnäytöksiä. Jos kuntaasi ei ole listalla, tarkista asia vielä omalta pelastuslaitokselta, sillä uusia kieltoja annetaan vuoden viimeisiin päiviin asti.
 
@@ -577,6 +577,7 @@ Taulukossa ovat kieltoalueet, jotka löytyivät pelastuslaitosten, hyvinvointial
 | Naantali | Kartalla rajattu alue kaupungissa. ([Varsinais-Suomen pelastuslaitos 21.12.2026](https://pelastustoimi.fi/-/rajoitusalueet-ilotulitteille-varsinais-suomessa)) |
 | Närpiö | Kartalla rajattu alue kaupungissa. ([Pohjanmaan pelastuslaitos](https://pohjanmaanhyvinvointi.fi/palvelumme/pelastuslaitos/onnettomuuksien-ehkaisy/vaaralliset-kemikaalit/ilotulitteet-ja-rajahteet/)) |
 | Parainen | Kartalla rajattu alue kaupungissa. ([Varsinais-Suomen pelastuslaitos 21.12.2026](https://pelastustoimi.fi/-/rajoitusalueet-ilotulitteille-varsinais-suomessa)) |
+| Pelkosenniemi, Pyhä | Koko hiihtokeskuksen alue, myös rinteet. ([Pyhätunturi](https://pyha.fi/fi/tapahtumat/pyhan-uusivuosi-2026-2027)) |
 | Pori | Kaupunginosat 1–6, Uudenkoiviston alue ja satamat. Hyvinvointialueen mukaan käyttö on niissä aina kielletty. ([Satakunnan hyvinvointialue 31.12.2024](https://satakunnanhyvinvointialue.fi/2024/12/31/ilotulitteilla-iloa-ei-harmia-toimi-vastuullisesti/)) |
 | Porvoo | Keskustassa Vanha Porvoo, Linnamäki, empirekaupunginosa ja tori ympäri vuoden, lisäksi Kilpilahden yritysalue. ([Itä-Uudenmaan pelastuslaitos](https://pelastustoimi.fi/ita-uusimaa/lomakkeet-ja-ohjeet/ilotulitteet-tehosteet-tulenteko)) |
 | Raisio | Kartalla rajattu alue kaupungissa. ([Varsinais-Suomen pelastuslaitos 21.12.2026](https://pelastustoimi.fi/-/rajoitusalueet-ilotulitteille-varsinais-suomessa)) |
@@ -1222,6 +1223,10 @@ Lahden kaupunki ei järjestä uudenvuodenaattona 31.12.2026 ilotulitusta, valon�
 ## Kaupungit, jotka eivät ole ilmoittaneet ilotulituksesta
 
 Vantaan, Porvoon, Hyvinkään, Riihimäen, Salon, Kotkan, Haminan, Tuusulan ja Nokian omilta sivuilta ei löytynyt 22.12.2026 tietoa kaupungin tai kunnan järjestämästä uudenvuoden ilotulituksesta. Asukasyhdistykset ja yritykset voivat silti järjestää omiaan. Vantaalta ja Tuusulasta lähimpiä listan tapahtumia ovat Helsingin Kansalaistori, Keravan Aurinkomäki klo 18 ja Järvenpään Haarajoki klo 17, Porvoosta Askola klo 17 ja 20 sekä Sipoon Nikkilä klo 18 ja Salosta Paimion Jokipuisto klo 18.
+
+## Mämmen ilotulitus on loppuunmyyty
+
+Mämmen kylän suuri ilotulitusnäytös on maksullinen, ja järjestäjän mukaan kaikki liput on myyty. Tarkka aika ja paikka lähetetään lipun maksaneille tekstiviestillä, joten ilman lippua kylälle ei kannata lähteä. Kaikille avoin ilotulitus on Äänekosken Rantapuistossa. [Mämmen ilotulitus ry 22.12.2026](https://www.facebook.com/Mammenilotulitus).
 
 ## Ladattavat tiedostot
 

@@ -1109,7 +1109,7 @@ def guides(now) -> tuple[dict, ...]:
     from .guide_dates import apply_dates
     for guide in result:
         # Validate attributed editorial input before the shared tense projection.
-        validate_guide(guide)
+        validate_guide(guide, now)
         apply_dates(guide, now)
     return result
 

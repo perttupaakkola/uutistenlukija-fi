@@ -248,6 +248,18 @@
       "heading": "Mitä tästä ei voi päätellä?",
       "text": "Tiedot on koottu kaupunkien, kuntien ja tapahtumajärjestäjien julkaisuista ja lupapäätöksistä 28.11.–23.12.2026. Kaikki kunnat eivät ole vielä julkaisseet uudenvuoden ohjelmaa, ja osa kaupungeista on luopunut ilotulituksesta. Järjestäjä voi siirtää tai perua ilotulituksen esimerkiksi kovan tuulen takia, joten tarkista tilanne järjestäjän sivulta vielä aattona. Lemmikit kannattaa ulkoiluttaa hyvissä ajoin ennen klo 18.",
       "revised_at": "2026-12-23T09:01:00+02:00"
+    },
+    {
+      "heading": "Mämmen ilotulitus on loppuunmyyty",
+      "text": "Mämmen kylän suuri ilotulitusnäytös on maksullinen, ja järjestäjän mukaan kaikki liput on myyty. Tarkka aika ja paikka lähetetään lipun maksaneille tekstiviestillä, joten ilman lippua kylälle ei kannata lähteä. Kaikille avoin ilotulitus on Äänekosken Rantapuistossa.",
+      "source": {
+        "url": "https://www.facebook.com/Mammenilotulitus",
+        "credit": "Mämmen ilotulitus ry 22.12.2026"
+      },
+      "revised_at": "2026-12-27T01:45:00+02:00",
+      "towns": [
+        "Äänekoski"
+      ]
     }
   ],
   "events": [
@@ -4861,6 +4873,126 @@
         "basis": "reviewed-attribution",
         "reference": "Checked 26.12.2026 against the spa's own event page and gig calendar (date; fireworks without a time).",
         "review_sha256": "7626b3caca31aa27a8f2de022a33609115493c92c3050238f8488ad6cdb7bcf7"
+      }
+    },
+    {
+      "id": "uv26-mikkeli-mikkelipuisto",
+      "town": "Mikkeli",
+      "locative": "Mikkelissä",
+      "venue": "Mikkelipuisto",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Ilotulitus",
+          "start": "2027-01-01T00:00+02:00"
+        }
+      ],
+      "programme": "1.1. klo ${s1} yrittäjien ilotulitus",
+      "detail": "– paikallisten yrittäjien ilotulitus vuoden vaihtuessa klo ${s1_eve_full}. Ylen mukaan mukana on noin kymmenen yritystä, ja parhaat katselupaikat ovat Graaninranta ja Savilahden silta.",
+      "issuer": "Mikkeliläiset yrittäjät",
+      "expires_at": "2027-01-01T00:15+02:00",
+      "sources": [
+        {
+          "url": "https://yle.fi/a/74-20258548",
+          "credit": "Yle 15.12.2026"
+        }
+      ],
+      "checked_at": "2026-12-27T05:20:00+02:00",
+      "revised_at": "2026-12-27T05:20:00+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 27.12.2026: Yle article updated 15.12.2026 (organisers interviewed: midnight, Mikkelipuisto). The city permit of 23.11. that the withheld row uv26-mikkeli-kaihu-checked rested on is offline.",
+        "review_sha256": "6692de3888e079a77ca7e40b522f37f8b395adf70889a5f50daa9cd8803b1d5d"
+      }
+    },
+    {
+      "id": "uv26-mikkeli-ristiina",
+      "town": "Mikkeli",
+      "locative": "Mikkelissä",
+      "venue": "Ristiina",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Ilotulitus",
+          "start": "2026-12-31T18:00+02:00"
+        }
+      ],
+      "programme": "Klo ${s1} ilotulitus Metsäpirtillä",
+      "detail": "– Ristiinan Urheilijoiden ja aluejohtokunnan ilotulitus klo ${s1} Metsäpirtillä. Ylen mukaan aika valittiin niin, että lapsiperheetkin pääsevät mukaan.",
+      "issuer": "Ristiinan Urheilijat ja Ristiinan aluejohtokunta",
+      "expires_at": "2027-01-01T00:15+02:00",
+      "sources": [
+        {
+          "url": "https://yle.fi/a/74-20258548",
+          "credit": "Yle 15.12.2026"
+        }
+      ],
+      "checked_at": "2026-12-27T05:20:00+02:00",
+      "revised_at": "2026-12-27T05:20:00+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 27.12.2026: Yle article updated 15.12.2026 (chair of the area board interviewed: 18.00, Metsäpirtti).",
+        "review_sha256": "6be2e0f5e794da734cd7989353043de135a54c398884bcffb040fd07d976324d"
+      }
+    },
+    {
+      "id": "uv26-pori-kylasaari",
+      "town": "Pori",
+      "locative": "Porissa",
+      "venue": "Kyläsaari",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Ilotulitus",
+          "start": "2026-12-31T22:00+02:00"
+        }
+      ],
+      "programme": "Klo ${s1} ilotulitus",
+      "detail": "– K-Market Kyläsaaren ja Kyläsaaren kiinteistönomistajien ilotulitus klo ${s1} kaupan pihalla. Kaupan eteen ei saa pysäköidä, koska alue on katselupaikka.",
+      "issuer": "Kyläsaaren kiinteistönomistajat",
+      "expires_at": "2027-01-01T00:15+02:00",
+      "sources": [
+        {
+          "url": "https://www.kylasaari.com/2026/12/22/uuden-vuoden-ilotulitus-2027/",
+          "credit": "Kyläsaaren kiinteistönomistajat 22.12.2026"
+        }
+      ],
+      "checked_at": "2026-12-27T05:20:00+02:00",
+      "revised_at": "2026-12-27T05:20:00+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 27.12.2026 against the organiser's own notice of 22.12.2026 (22.00, shop yard, parking).",
+        "review_sha256": "2344e6b45f8400a7c327576b006a4ece52b9202abfef691f36e3310cb0350182"
+      }
+    },
+    {
+      "id": "uv26-inari-hotelli",
+      "town": "Inari",
+      "locative": "Inarissa",
+      "venue": "Hotelli Inari",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Ilotulitus",
+          "start": "2027-01-01T00:00+02:00"
+        }
+      ],
+      "programme": "1.1. klo ${s1} ilotulitus",
+      "detail": "– Hotelli Inarin ilotulitus puoliltaöin. Ravintola Aurorassa on illallinen klo 17.30–19.30 ja 20–22 (78 €, lapset 4–12 v. 54,90 €, varaa pöytä), ja dj soittaa klo 02:een, vapaa pääsy.",
+      "issuer": "Hotelli Inari",
+      "expires_at": "2027-01-01T00:15+02:00",
+      "sources": [
+        {
+          "url": "https://visitinari.fi/fi/ravintola-aurora/",
+          "credit": "Visit Inari"
+        }
+      ],
+      "checked_at": "2026-12-27T05:20:00+02:00",
+      "revised_at": "2026-12-27T05:20:00+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 27.12.2026 on the hotel's live page (dated 31.12.2026; midnight, prices, free entry).",
+        "review_sha256": "1e7ca64baebf94696f2dcf50d16d6856808d4b5c62b7d8b9c04bfc6f52e1c3a4"
       }
     }
   ],

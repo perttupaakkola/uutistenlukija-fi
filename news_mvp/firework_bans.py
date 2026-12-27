@@ -55,6 +55,8 @@ ROWS = (
     ('Naantali', _MAP, _VARSINAIS),
     ('Närpiö', _MAP, _POHJANMAA),
     ('Parainen', _MAP, _VARSINAIS),
+    ('Pelkosenniemi, Pyhä', 'Koko hiihtokeskuksen alue, myös rinteet.',
+     ('https://pyha.fi/fi/tapahtumat/pyhan-uusivuosi-2026-2027', 'Pyhätunturi')),
     ('Pori', 'Kaupunginosat 1–6, Uudenkoiviston alue ja satamat. Hyvinvointialueen mukaan käyttö on niissä aina kielletty.',
      _SATA),
     ('Porvoo', 'Keskustassa Vanha Porvoo, Linnamäki, empirekaupunginosa ja tori ympäri vuoden, lisäksi Kilpilahden '
@@ -90,6 +92,8 @@ LAST_YEAR = (
 )
 
 ESPOO = ('https://espoo.oncloudos.com/cgi/DREQUEST.PHP?id=20261775-19&page=meetingitem', 'Espoon kaupunginhallitus 21.12.2026')
+SALES = ('https://tukes.fi/tuotteet-ja-palvelut/rajahteet-ilotulitteet-patruunat-ja-ruuti/ohjeita-ilotulitteiden-myyntiin-ja-varastointiin',
+         'Tukes')
 RULES = ('https://pelastustoimi.fi/koti-ja-arki/tulen-kasittely/ilotulitus', 'Pelastustoimi')
 
 
@@ -110,6 +114,7 @@ def section():
         '<p>Omia ilotulitteita saa ampua ilman ilmoitusta torstaina 31.12.2026 klo 18.00 – perjantaina 1.1.2027 '
         'klo 02.00, mutta ei kieltoalueilla. Muuna aikana käyttöön tarvitaan pelastuslaitoksen lupa. Ampujan on oltava '
         '18-vuotias, eikä ilotulitteita saa antaa alaikäisille tai päihtyneille, ei myöskään tähtisädetikkuja. '
+        f'Kaupat saavat myydä ilotulitteita kuluttajille 27.12. alkaen, sillä myynti on kielletty 1.–26.12. ({_link(SALES)}). '
         f'Ampuminen on kielletty kovalla tuulella ja maastopalovaroituksen aikana ({_link(RULES)}).</p>'
         '<p>Taulukossa ovat kieltoalueet, jotka löytyivät pelastuslaitosten, hyvinvointialueiden, kaupunkien ja '
         'matkailukeskusten sivuilta 24.12.2026 mennessä. Tarkat rajat näkyvät lähteen kartasta. Kiellot eivät yleensä '

@@ -18,3 +18,7 @@ The only changed guide text and update date are Lucia’s. Preserve the original
 ## THL
 
 [THL’s own terms](https://thl.fi/tietoa-sivustosta), under *Tekijänoikeudet ja linkittäminen*, updated 13 July 2026 and checked 14 December 2026, allow quotations from text and links with source attribution. THL reserves copyright unless otherwise stated. Images and other graphics need separate permission. Retain the named direct links for the two guides above. Do not treat this as a general licence for rewriting releases, reusing illustrations or republishing an entire page.
+
+## New Year list: Mikkeli · 27 December 2026
+
+`/oppaat/uudenvuoden-ilotulitukset-2026/` cites [Yle 74-20258548](https://yle.fi/a/74-20258548) (10 December, updated 15 December 2026) for two dated local facts, each attributed in the text and linked: local businesses' midnight display at Mikkelipuisto, told by one of the organisers, and the 18.00 display at Metsäpirtti in Ristiina, told by the chair of the area board. No organiser page was found; the city permit for the midnight display is offline. Facts only, own wording, no quotation. The entries carry `reviewed_at`, so an edition built for an earlier moment is still compared with the register of that moment.

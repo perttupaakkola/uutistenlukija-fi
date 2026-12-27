@@ -1,4 +1,5 @@
 """Public evidence review for hand-authored guides, before any projection."""
+from datetime import datetime, timezone
 from functools import lru_cache
 import html
 import json
@@ -57,11 +58,15 @@ def reviewed_links(guide):
                    "item_sha256": digest(html.unescape(item))}
 
 
-def validate_guide(guide):
+def validate_guide(guide, now=None):
+    """`now` is the clock the guide was built for: an item reviewed later is not in that edition yet."""
     if domain_of(host(guide["source"]), (*DISTRIBUTORS, *OUTLETS)):
         raise ValueError("Guide requires independent primary evidence")
     reject_wire(guide["title"] + " " + guide["answer"] + " " + guide["source_label"])
-    expected = [item for item in approved() if item["guide"] == guide["path"]]
+    built = now or datetime.now(timezone.utc)
+    expected = [{key: value for key, value in item.items() if key != "reviewed_at"}
+                for item in approved() if item["guide"] == guide["path"]
+                and ("reviewed_at" not in item or datetime.fromisoformat(item["reviewed_at"]) <= built)]
     # Check losses as well as additions. A deleted anchor must not leave the fact behind.
     if sorted(map(digest, reviewed_links(guide))) != sorted(map(digest, expected)):
         raise ValueError("Changed or unreviewed guide evidence: " + guide["path"])
