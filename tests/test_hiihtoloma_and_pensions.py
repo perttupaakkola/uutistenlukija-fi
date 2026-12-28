@@ -318,7 +318,7 @@ class HiihtolomaAndPensionsTests(unittest.TestCase):
             for q in questions:
                 self.assertTrue(q.endswith('?'), q)
                 self.assertNotEqual(q, 'Mitä tästä ei voi päätellä?')
-                self.assertIn(f'<h2>{q}</h2>', rendered)
+                self.assertIn(f'<h2>{q}</h2>', rendered.replace('&shy;', ''))  # long words carry soft hyphens
 
         # llms.txt & llms-full.txt expose both guides, markdown mirrors, and hiihtoloma CSV
         llms_text = llms_exports.llms_txt(NOW)

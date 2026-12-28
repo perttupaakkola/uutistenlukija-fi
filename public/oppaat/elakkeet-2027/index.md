@@ -1,10 +1,10 @@
 # Takuueläke ja työeläke 2027: työeläkkeet nousevat 2,58 %, takuueläke 1 013,39 €/kk
 
 - Kanoninen sivu: https://uutistenlukija.fi/oppaat/elakkeet-2027/
-- Päivitetty: 2026-12-17
+- Päivitetty: 2026-12-29
 - Ensisijainen lähde: [Kela ja STM: vahvistetut eläkeindeksit ja etuuksien euromäärät 1.1.2027](https://www.kela.fi/kansanelakeindeksi)
 
-Maksussa olevat työeläkkeet nousevat 1.1.2027 sosiaali- ja terveysministeriön vahvistaman työeläkeindeksin (3184) mukaan 2,58 prosenttia. Kela korottaa kansaneläkettä, takuueläkettä, perhe-eläkkeitä, vammaisetuuksia ja toimeentulotuen perusosaa 2,3 prosenttia: täysi takuueläke on 1 013,39 euroa (+22,49 €) ja yksin asuvan täysi kansaneläke 804,93 euroa kuukaudessa. Palkkakerroin vuodelle 2027 on 1,773 (+3,56 %) ja elinaikakerroin 0,94453. Korotuksia ei tarvitse hakea.
+Maksussa olevat työeläkkeet nousevat 1.1.2027 sosiaali- ja terveysministeriön vahvistaman työeläkeindeksin (3184) mukaan 2,58 prosenttia. Kela korottaa kansaneläkettä, takuueläkettä, perhe-eläkkeitä, vammaisetuuksia ja toimeentulotuen perusosaa 2,3 prosenttia: täysi takuueläke on 1 013,39 euroa (+22,49 €) ja yksin asuvan täysi kansaneläke 804,93 euroa kuukaudessa. Palkkakerroin vuodelle 2027 on 1,773 (+3,56 %) ja elinaikakerroin 0,94453. Korotuksia ei tarvitse hakea. Terveyskeskuslääkärin käynti maksaa 1.1. alkaen 31 euroa lähes kaikilla hyvinvointialueilla; Helsingissä se on maksuton.
 
 ## Takuueläke 2027: paljonko takuueläke nousee?
 
@@ -15,6 +15,55 @@ Maksussa olevat työeläkkeet nousevat 1.1.2027 sosiaali- ja terveysministeriön
 - **Korotus**: +22,49 €/kk eli noin 270 € vuodessa
 
 Takuueläke täydentää pienintä eläketuloa: Kela maksaa erotuksen, jos kaikki eläkkeesi yhteensä jäävät alle täyden määrän. Siksi oma takuueläkkeesi on täysi määrä vähennettynä muilla eläkkeilläsi. Jos esimerkiksi työ- ja kansaneläkkeesi ovat yhteensä 900 €/kk, takuueläkettä maksetaan noin 113 €/kk – mutta jos työeläkkeesi nousee tammikuussa, takuueläkkeen osuus pienenee saman verran. Korotus tulee automaattisesti tammikuun maksuun; sitä ei tarvitse hakea.
+
+## Terveyskeskusmaksu 2027: paljonko lääkärikäynti maksaa hyvinvointialueittain?
+
+Terveyskeskuslääkärin käynti maksaa 1.1.2027 alkaen **31,00 euroa** lähes kaikilla hyvinvointialueilla (vuonna 2026: 30,20 €). **Helsingissä käynti on maksuton**, ja Vantaalla ja Keravalla hinta on helmikuun loppuun 30,20 euroa. Maksu peritään enintään kolmelta käynniltä vuodessa, eikä alle 18-vuotiailta peritä mitään.
+
+**Maaliskuussa erot kasvavat.** Eduskunta [hyväksyi asiakasmaksulain muutoksen](https://eduskunta.fi/asiat-ja-aanestykset/valtiopaivaasiat/HE%20185%2F2026%20vp) joulukuussa 2026, ja käynnin enimmäishinnan on määrä nousta 1.3.2027 37,20 euroon ([STM:n taulukko](https://stm.fi/documents/1271139/1373796/Terveydenhuollon_asiakasmaksuihin_ehdotetut_muutokset.pdf/78533b4a-c98f-c546-edc3-25a7936a4585)). Alue saa periä vähemmän: Vantaalla ja Keravalla hinta laskee 28 euroon, Pirkanmaalla ja Kanta-Hämeessä se jää 31 euroon ja Länsi-Uudellamaalla valtuusto linjasi 33,20 euroa. Täyteen 37,20 euroon nousevat Etelä-Pohjanmaa, Etelä-Savo, Keski-Pohjanmaa, Keski-Suomi, Keski-Uusimaa, Pohjanmaa, Pohjois-Karjala, Pohjois-Savo ja Päijät-Häme.
+
+**Terveyskeskuslääkärin käyntimaksu 2027 hyvinvointialueittain**
+
+| Alue | 1.1.2027 alkaen | 1.3.2027 alkaen |
+| --- | --- | --- |
+| [Etelä-Karjala](https://www.ekhva.fi/2026/12/aluevaltuusto-hyvaksyi-vuoden-2027-talousarvion-ja-asiakasmaksut/) | 31,00 € | selviää 4.1. |
+| [Etelä-Pohjanmaa](https://www.hyvaep.fi/uploads/2026/12/etela-pohjanmaan-hyvinvointialueen-sosiaali-ja-terveydenhuollon-asiakasmaksuasiakirja-1.1.2027.pdf) | 31,00 € | 37,20 € |
+| [Etelä-Savo](https://etela-savonhva.oncloudos.com/cgi/DREQUEST.PHP?id=7E70D867XBC36X4628X8181X560D4862D330-6&page=meetingitem) | 31,00 € | 37,20 € |
+| [Helsinki](https://www.hel.fi/fi/uutiset/asiakasmaksuihin-korotuksia-vuoden-2027-alusta) | maksuton | maksuton |
+| [Itä-Uusimaa](https://itauusimaa.fi/wp-content/uploads/2026/12/Asiakasmaksut-2027-1.pdf) | 31,00 € | ei vielä kerrottu |
+| [Kainuu](https://kainuunhyvinvointialue.cloudnc.fi/download/noname/%7B3f6db2f7-063d-4f1b-91be-7c45bf25a947%7D/212964) | 31,00 € | ei vielä kerrottu |
+| [Kanta-Häme](https://omahame.fi/w/asiakasmaksut-nousevat-vuoden-2027-alussa) | 31,00 € | 31,00 € |
+| [Keski-Pohjanmaa](https://soite.fi/wp-content/uploads/2026/12/Asiakas_ja_potilasmaksuhinnasto_2027_final_nettisivuversio.pdf) | 31,00 € | 37,20 € |
+| [Keski-Suomi](https://hyvaks-d10julk.oncloudos.com/kokous/2026369-8-148678.PDF) | 31,00 € | 37,20 € |
+| [Keski-Uusimaa](https://www.keusote.fi/aluevaltuuston-paatoksia-17-12-2026/) | 31,00 € | 37,20 € |
+| [Kymenlaakso](https://kymenhva.fi/wp-content/uploads/2026/12/Terveydenhuollon_asiakasmaksut_2027.pdf) | 31,00 € | ei vielä kerrottu |
+| [Lappi](https://lapha.fi/w/aluehallituksen-kokoustiedote-14-12-2026-kokouksesta) | 31,00 € | kesken |
+| [Länsi-Uusimaa](https://www.luvn.fi/fi/uutiset/2026/12/aluevaltuusto-hyvaksyi-2027-talousarvion-ja-2027-2029-taloussuunnitelman) | 31,00 € | 33,20 € |
+| [Pirkanmaa](https://www.pirha.fi/w/aluevaltuusto-hyvaksyi-ensi-vuoden-talousarvion-ja-asiakasmaksut) | 31,00 € | 31,00 € |
+| [Pohjanmaa](https://pohjanmaanhyvinvointi.fi/wp-content/uploads/2026/12/OVPH-Sosiaali-ja-terveydenhuollon-asiakasmaksut-2027.pdf) | 31,00 € | 37,20 € |
+| [Pohjois-Karjala](https://dynastyjulkaisu.pohjoiskarjala.net/VateJulk/kokous/2026100895-8-271292.PDF) | 31,00 € | 37,20 € |
+| [Pohjois-Pohjanmaa](https://pohde.fi/ajankohtaista/uutiset/sosiaali-ja-terveydenhuollon-asiakasmaksuihin-tulee-muutoksia-vuoden-2027-alussa/) | 31,00 € | kesken |
+| [Pohjois-Savo](https://pshyvinvointialue.fi/wp-content/uploads/2026/12/Sosiaali-ja-terveydenhuollon-asiakasmaksut-Pohjois-Savon-hyvinvointialueella-1.1.2027-alkaen.pdf) | 31,00 € | 37,20 € |
+| [Päijät-Häme](https://paijatha.fi/tiedote/aluevaltuusto-paatti-vuoden-2027-talousarviosta-ja-asiakasmaksuista/) | 31,00 € | 37,20 € |
+| [Satakunta](https://sataha.ims.fi/spring/public/bfa9bb59-d6a3-465d-b514-1e217a53a6fd/fi) | 31,00 € | ei vielä kerrottu |
+| [Vantaa ja Kerava](https://vakehyva.cloudnc.fi/fi-FI/Toimielimet/Aluevaltuusto/Kokous_8122026/Sosiaali_ja_terveydenhuollon_asiakasmaks(31149)) | 30,20 € | 28,00 € |
+| [Varsinais-Suomi](https://www.varha.fi/fi/ajankohtaista/varhan-asiakasmaksuihin-muutoksia-vuodelle-2027) | 31,00 € | ei vielä kerrottu |
+
+Hinnat on luettu alueiden omista hinnastoista, päätöksistä ja tiedotteista 28.12.2026; alueen nimestä pääsee lähteeseen. Maaliskuun hinta puuttui vielä 8 alueelta: osa ei ole kertonut sitä, ja Lapissa ja Pohjois-Pohjanmaalla aluehallitus päättää siitä myöhemmin.
+
+### Takuueläkkeen saaja voi päästä lääkäriin ilmaiseksi
+
+Ainakin kolme aluetta on päättänyt, ettei takuueläkkeen saaja maksa terveyskeskuslääkäristä:
+
+- **Länsi-Uusimaa**: käynnit muuttuvat maksuttomiksi 1.1.2027 ([Länsi-Uudenmaan hyvinvointialue 18.12.2026](https://www.luvn.fi/fi/uutiset/2026/12/asiakasmaksuihin-muutoksia-112027-alkaen)).
+- **Päijät-Häme**: lasku hyvitetään, kun ilmoitat siitä 30 päivän kuluessa eräpäivästä ja toimitat takuueläketodistuksen ([Päijät-Hämeen hyvinvointialue](https://paijatha.fi/tiedote/takuuelakkeen-saajat-ja-vahavaraiset-asiakkaat-voivat-hakea-vapautusta-tasasuuruisista-asiakasmaksuista)).
+- **Keski-Pohjanmaa**: lääkärikäynnit, poliklinikkamaksut ja hammashoidon maksut ovat maksuttomia Kelan takuueläkepäätöksellä ([Soiten hinnasto 2027](https://soite.fi/wp-content/uploads/2026/12/Asiakas_ja_potilasmaksuhinnasto_2027_final_nettisivuversio.pdf)).
+
+### Sairaalan poliklinikka, peruuttamaton aika ja maksukatto
+
+- **Poliklinikkamaksu** on 1.1.2027 alkaen enintään 73,20 euroa ja 1.3. alkaen enintään 80,50 euroa. Pirkanmaalla se nousee maaliskuussa 76,70 euroon, ja Kanta-Häme pitää sen 73,20 eurossa.
+- **Peruuttamatta jätetty aika** maksaa enintään 75,70 euroa, Helsingissä 62,20 euroa. Maksun voi saada myös käynnistä, joka olisi ollut maksuton.
+- **Maksukatto** pysyy 815 eurossa ([STM 20.11.2026](https://valtioneuvosto.fi/-/1271139/sote-asiakasmaksuihin-indeksitarkistuksia-vuoden-2027-alussa-maksukatto-pysyy-ennallaan)). Kun se täyttyy, useimmat terveydenhuollon käynnit ovat loppuvuoden maksuttomia. Peruuttamattoman ajan maksu ei kerrytä kattoa.
 
 ## Työeläke 2027: vahvistettu 2,58 % korotus ja eurotaulukko
 

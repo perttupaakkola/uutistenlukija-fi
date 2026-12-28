@@ -30,6 +30,10 @@ ROWS = (
      ('https://suomenlinna.fi/tutustu/tapahtumatilat/hinnat-ehdot-ja-luvat/', 'Suomenlinnan hoitokunta')),
     ('Hämeenlinna', 'Keskusta ja linnan alue. Kaupunki ei järjestä omaa ilotulitusta.',
      ('https://www.hameenlinna.fi/tiedotteet/joulun-ja-uudenvuoden-ajan-aukioloajat/', 'Hämeenlinnan kaupunki 9.12.2026')),
+    ('Jyväskylä', 'Ydinkeskusta: Yliopistonkadun, Harjukadun, Tapionkadun, Puutarhakadun, Tourukadun, Heikinkadun, '
+                  'Rantaväylän, Hannikaisenkadun, Haarakadun, Seminaarinkadun ja Vaasankadun rajaama alue.',
+     ('https://pelastustoimi.fi/-/ilotulitteiden-kayttokielto-jyvaskylan-keskusta-alueella-3',
+      'Keski-Suomen pelastuslaitos 28.12.2026')),
     ('Kajaani', 'Keskusta-alue ja Kajaaninjoen ympäristö.',
      ('https://kajaani.fi/tiedotteet/vuodenvaihteen-ilotulituskielto-kaupungin-keskusta-alueella-ja-kajaaninjoen-ymparistossa/',
       'Kajaanin kaupunki 21.12.2026')),
@@ -85,9 +89,6 @@ LAST_YEAR = (
     ('Joensuu', 'torin alue keskustassa',
      ('https://pelastustoimi.fi/-/vuosi-vaihtuu-ilotulitekieltoalue-joensuussa-sailyy',
       'Pohjois-Karjalan pelastuslaitos 29.12.2025')),
-    ('Jyväskylä', 'katujen rajaama alue ydinkeskustassa',
-     ('https://pelastustoimi.fi/-/ilotulitteiden-kayttokielto-jyvaskylan-keskusta-alueella-2',
-      'Keski-Suomen pelastuslaitos 29.12.2025')),
     # The wellbeing county's notice of 31.12.2024 (always banned here) has left the web; seen gone 28.12.2026.
     ('Pori', 'kaupunginosat 1–6, Uudenkoiviston alue ja satamat hyvinvointialueen aiemman ohjeen mukaan. Ohje on poistunut '
              'verkosta, joten varmista asia pelastuslaitokselta',

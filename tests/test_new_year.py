@@ -430,7 +430,7 @@ class EarlyDisplays(unittest.TestCase):
                      'Loviisa', 'Uusikaarlepyy', 'Vaasa', 'Närpiö', 'Kaskinen', 'Kristiinankaupunki', 'Seinäjoki'):
             self.assertIn(f'<th scope="row">{town}</th>', table)
         # Their only 2026-valid notice left the web 28.12.: named below the table, not as a confirmed ban.
-        for town in ('Pori', 'Rauma', 'Joensuu', 'Jyväskylä'):
+        for town in ('Pori', 'Rauma', 'Joensuu'):
             self.assertIn(f'<strong>{town}</strong>', after[firework_bans.TITLE].split('</table>')[1])
         towns = [row[0] for row in firework_bans.ROWS]
         self.assertEqual(len(set(towns)), len(towns))

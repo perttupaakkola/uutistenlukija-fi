@@ -1,7 +1,7 @@
 # Kelan maksupäivät 2026–2027: joulukuun loppu, tammikuu 2027 ja koko vuoden taulukko
 
 - Kanoninen sivu: https://uutistenlukija.fi/oppaat/kelan-maksupaivat-2026-2027/
-- Päivitetty: 2026-12-22
+- Päivitetty: 2026-12-29
 - Ensisijainen lähde: [Kela: maksupäivät (tukien maksusäännöt)](https://www.kela.fi/maksupaivat)
 
 Joulukuun 2026 lopun maksupäivät: takuueläke maksettiin tiistaina 22.12. ja lapsilisä pyhien vuoksi etukäteen keskiviikkona 23.12. Tammikuussa 2027 uudenvuodenpäivä (pe 1.1.) siirtää kuukauden alun maksut maanantaille 4.1.2027, jolloin maksetaan yleinen asumistuki, opintoraha, toimeentulotuki, useimmat työeläkkeet sekä eläkkeensaajan asumistuki. Kelan kansaneläke tulee loppiaisen (ke 6.1.) jälkeen torstaina 7.1., elatustuki etukäteen perjantaina 8.1. (10.1. on sunnuntai), takuueläke perjantaina 22.1. ja lapsilisä tiistaina 26.1.2027. Jos maksupäivä osuu viikonloppuun tai pyhään, Kela maksaa asumistuen ja opintorahan seuraavana pankkipäivänä, mutta eläkkeet, elatustuen ja lapsilisän edeltävänä pankkipäivänä.
@@ -15,6 +15,8 @@ Vuodenvaihteen arkipyhät muuttavat heti vuoden 2027 ensimmäisiä maksupäiviä
 - **Pe 8.1.2027**: elatustuki (10.1. on sunnuntai, joten maksu aikaistuu edeltävälle pankkipäivälle).
 - **Pe 22.1.2027**: takuueläke.
 - **Ti 26.1.2027**: lapsilisä.
+
+**Kunnan vauvaraha haetaan monessa kunnassa tammikuussa.** Summat ja hakuajat kunnittain ovat tällä sivulla lapsilisän jälkeen.
 
 Tammikuun 2027 maksuissa näkyvät myös vuodenvaihteen indeksitarkistukset ja uusi verokortti:
 
@@ -63,6 +65,99 @@ Päivät on laskettu Kelan maksusäännöistä ja pankkien aukiolopäivistä. La
 **2027:** ti 26.1., pe 26.2., to 25.3., pe 23.4., ke 26.5., pe 25.6., pe 23.7., to 26.8., pe 24.9., ti 26.10., pe 26.11., to 23.12.
 
 Lapsilisä ei nouse vuonna 2027, koska indeksijäädytys jatkuu. Ensimmäisestä vähintään 3-vuotiaasta lapsesta maksetaan 94,88 euroa kuukaudessa. Maksu alkaa lapsen syntymää seuraavan kuukauden alusta.
+
+## Vauvaraha 2027: mitkä kunnat maksavat ja paljonko?
+
+Löysimme **47 kuntaa**, jotka maksavat vauvarahaa, ja 11 kuntaa, jotka antavat lahjakortin, palvelua tai tavaralahjan. Eniten maksaa **Luhanka, 10 000 euroa** kymmenessä vuodessa. Tervola ja Vesanto maksavat 6 000 euroa, Miehikkälä ja Simo 5 000 euroa. Vimpeli maksaa 1 000 euroa joka vuosi, kunnes lapsi täyttää viisi. Vauvaraha tulee kunnalta, ei Kelalta, ja sitä pitää useimmiten hakea itse.
+
+### Vauvarahan haku tammikuussa 2027
+
+Monessa kunnassa edellisenä vuonna syntyneen lapsen raha haetaan heti vuoden alussa:
+
+- **[Vimpeli](https://www.vimpeli.fi/node/1324)**: viimeistään su 10.1.2027
+- **[Sotkamo](https://www.sotkamo.fi/kunta-ja-hallinto-2/tietoa-kunnasta/vauvaraha/)**: viimeistään ma 11.1.2027
+- **[Salla](https://www.salla.fi/info/avustukset/)**: tammikuun viimeiseen arkipäivään eli pe 29.1.2027 mennessä
+- **[Posio](https://www.posio.fi/vauvaraha/), [Sodankylä](https://www.sodankyla.fi/vapaa-aika-ja-hyvinvointi/sodankylan-perhekeskus/vauvaraha/), [Outokumpu](https://www.outokummunkaupunki.fi/kasvatus-ja-koulutus/vauvaraha/) ja [Vesanto](https://vesanto.fi/kasvatus-ja-koulutus/varhaiskasvatus/vauvaraha/)**: tammikuun loppuun mennessä
+- **[Veteli](https://veteli.fi/wp-content/uploads/2026/12/Tiedote-vauvalahja-2027.pdf)**: tammi–maaliskuussa
+- **[Saarijärvi](https://saarijarvi.fi/asuminen-ja-ymparisto/saarijarvelle-syntyvien-lasten-tuki/)**: hakulomake julkaistaan vuoden 2027 alussa
+
+### Mikä muuttuu vuonna 2027?
+
+- **[Soini](https://kunta.soini.fi/sites/default/files/2026-12/Talousarvio%202027.pdf)** kaksinkertaistaa vauvarahan: 1 000 euroa vuodessa, yhteensä 3 000 euroa.
+- **[Alavieska](https://www.alavieska.fi/kunnan-palvelut/alavieskan-kunta-tukee-lapsiperheita-500-euron-kertakorvauksella)** aloitti 500 euron tuen 1.12.2026. Saman summan saa kuntaan muuttavasta lapsesta.
+- **[Jämijärvi](https://jamijarvi.fi/ajankohtaista/jamijarvelainen-yrittaja-osallistu-vauvarahakokeiluun/)** valmistelee 1 000 euron kokeilua vuosille 2027–2028.
+- **[Nousiainen](https://nousiainen.fi/vapaa-aika-ja-hyvinvointi/terveyden-ja-hyvinvoinnin-edistaminen/vauvaraha-nousiaisten-kunnassa/)**: 200 euron vauvaraha koski vuosina 2023–2026 syntyneitä, eikä sitä ole vuonna 2027 syntyville.
+- **[Savitaipale](https://savitaipale.fi/media/talousarvio-2027-taloussuunnitelma-2028-2029.pdf)**: vauvaraha poistuu vuoden 2027 alusta. Vuonna 2026 syntyneet saavat sen vanhoin ehdoin.
+- **[Ähtäri](https://peda.net/ahtari/varhaiskasvatus2/vauvabonus-2021)** ei maksa vuonna 2025 tai sen jälkeen syntyneistä.
+
+### Näytä kaikki 58 kuntaa (A–Ö)
+
+**Vauvarahat ja vauvalahjat kunnittain**
+
+| Kunta | Summa yhteensä ja ehdot |
+| --- | --- |
+| [Alavieska](https://www.alavieska.fi/kunnan-palvelut/alavieskan-kunta-tukee-lapsiperheita-500-euron-kertakorvauksella) | 500 €. 1.12.2026 alkaen syntyneille, maksetaan vuoden kuluttua syntymästä. Sama summa kuntaan muuttavasta 0–15-vuotiaasta. |
+| [Alavus](https://www.alavus.fi/fi/asuminen-ja-ymparisto/asuminen/vauvalahja.html) | 200 €. Neljä 50 euron lahjakorttia alavutelaisiin yrityksiin. |
+| [Hailuoto](https://hailuoto.fi/download/hailuodon-hyvinvointisuunnitelma-2026-2027/?wpdmdl=47605) | 2 000 €. Vuosina 2025–2027 syntyville. |
+| [Hausjärvi](https://www.hausjarvi.fi/ajankohtaista/tiedotteet/vauvaraha-2026-lahja-hausjarvelaiselle-vauvalle/) | 150 €. Vuonna 2026 syntyneille. |
+| [Hyrynsalmi](https://hyrynsalmi.fi/lapset-ja-nuoret/varhaiskasvatus/) | 500 €. Kertakorvaus. |
+| [Iitti](https://www.iitti.fi/asuminen-ja-ymparisto/tontit-ja-asuminen/vauvaraha/) | 300 €. Vuonna 2026 syntyneille. |
+| [Isojoki](https://isojoki.fi/kunta-ja-asiointi/avustukset/vauvaraha/) | 1 000 €. Syntymävuotta seuraavana vuonna ilman hakemusta. |
+| [Jämijärvi](https://jamijarvi.fi/ajankohtaista/jamijarvelainen-yrittaja-osallistu-vauvarahakokeiluun/) | 1 000 €. Kokeilu 2027–2028: lahjakortteja tai arvoseteleitä kahdessa 500 euron erässä. |
+| [Kangasniemi](https://www.kangasniemi.fi/kunta-ja-hallinto/asiointi/avustukset/) | 300 €. Haettava vuoden kuluessa syntymästä. |
+| [Karijoki](https://karijoki.fi/wp-content/uploads/Talousarvio-2026-ja-taloussuunnitelma-2027-2028_kv.pdf) | 1 500 €. 500 € vuodessa kolmen vuoden ajan. Päätös kattaa vuoden 2026 loppuun. |
+| [Keitele](https://keitele.fi/ajankohtaista/tiedote/vuonna-2026-syntyvien-keitelelaisten-muistaminen/) | 150 €. Vuonna 2026 syntyneille: lahjakortti, neljä tuntia hoitoapua ja käsityö. |
+| [Kemiönsaari](https://www.kemionsaari.fi/kasvatus-ja-koulutus/vauvaraha/) | 400 €. 1.1.2025 tai sen jälkeen syntyneille. |
+| [Kittilä](https://kittila.fi/odotus-ja-vauva-aika) | 1 000 €. Maksetaan syntymävuotta seuraavana keväänä. |
+| [Kivijärvi](https://kivijarvi.fi/sites/default/files/liitetiedostot/Talous-%20ja%20toimintasuunnitelma%202026.pdf) | 250 €. Vuoden 2026 taso, nousi sadasta eurosta. |
+| [Kurikka](https://kurikka.fi/paatoksenteko-ja-vaikuttaminen/avustukset-yhteisoille-ja-yksityishenkiloille/vauvaraha/) | 200 €. 1.1.2025 tai sen jälkeen syntyneille ja alle vuoden ikäisenä muuttaneille. |
+| [Kustavi](https://asiakirjat.kustavi.fi/djulkaisu/cgi/DREQUEST.PHP?page=meetingitem&id=2026393-9) | 1 000 €. Jatkuu vuonna 2027: 500 € syntymän jälkeen ja 500 € vuoden iässä. |
+| [Kuusamo](https://www.kuusamo.fi/tiedotteet/tukea-perheille-hae-vauvarahaa/) | 350 €. Lomakkeen saa neuvolasta. |
+| [Laihia](https://laihia.fi/2026/02/09/vauvapaketti-2026-syntyneille/) | 100 €. Vuonna 2026 syntyneille vauvapaketti, joka korvasi rahan. |
+| [Luhanka](https://www.luhanka.fi/lapsiperheet/) | 10 000 €. 1 000 € vuodessa kymmenen vuoden ajan ja lisäksi kotiapua ensimmäisenä vuonna. |
+| [Merikarvia](https://merikarvia.fi/asuminen-ja-ymparisto/lomakkeet/vauvaraha/) | 500 €. Haetaan lomakkeella. |
+| [Miehikkälä](https://www.miehikkala.fi/asuminen/lainat-ja-avustukset/lahja-lapselle/) | 5 000 €. 1 000 € vuodessa viiden vuoden ajan 1.1.2026 tai sen jälkeen syntyneille. Aiemmin syntyneillä enintään 10 000 €. |
+| [Muonio](https://www.muonio.fi/kasvatus-ja-koulutus/varhaiskasvatus/vauvalahja.html) | potkukelkka. 1.1.2026 tai sen jälkeen syntyneille, haku on jatkuva. |
+| [Outokumpu](https://www.outokummunkaupunki.fi/kasvatus-ja-koulutus/vauvaraha/) | 900 €. 300 € vuodessa kolmen vuoden ajan, haetaan joka tammikuu. |
+| [Parikkala](https://parikkala.fi/lapsiperheet/) | 300 €. Vuonna 2025 syntyneiden raha maksettiin maaliskuussa 2026. |
+| [Parkano](https://parkano.fi/vauvaraha-v-2026/) | 1 000 €. Vuoden 2026 päätös: 500 € kahdesti, erien väli 12 kuukautta. |
+| [Pielavesi](https://pielavesi.fi/kuntatietoa/talous/avustukset/) | 250 €. Paikallisten yritysten palveluihin, ei tarvitse hakea. |
+| [Polvijärvi](https://www.polvijarvi.fi/etusivu/-/asset_publisher/YbwiJ0n7iJZc/content/polvijarvi-kaantaa-taloutensa-suuntaa-tavoitteena-alijaamien-kattaminen-vuonna-2029) | 150 €. Vain juhlavuonna 2026 syntyneille. |
+| [Posio](https://www.posio.fi/vauvaraha/) | 2 000 €. 1 000 € syntymävuodelta ja 500 € kahdelta seuraavalta vuodelta. |
+| [Pudasjärvi](https://www.pudasjarvi.fi/asuminen-ja-ymparisto/asuminen/vauvaraha/) | 300 €. Maksetaan neuvolan ilmoituksesta. |
+| [Puolanka](https://www.suomi.fi/palvelut/vauvaraha-puolangan-kunta/7a451323-fe90-4359-ae39-b825e3a6a75e) | 1 000 €. Kahdessa erässä: syntymän jälkeen ja vuoden iässä. |
+| [Puumala](https://puumala.fi/vauvalahjakortti/) | 200 €. Lastentarvikkeisiin, voimassa vuoden. |
+| [Pyhäjoki](https://pyhajoki.fi/haikararaha) | 1 000 €. ”Haikararaha” vuonna 2026 syntyneille. |
+| [Pyhäntä](https://www.pyhanta.fi/kunta-ja-hallinto/avustukset/vauvaraha) | 150 €. Lomakkeen saa neuvolasta. |
+| [Rautavaara](https://www.rautavaara.fi/asukkaille/kuntani-rautavaara/vauvaraha/) | 1 000 €. Maksetaan syntymävuotta seuraavana vuonna Tuttijuhlassa. |
+| [Ristijärvi](https://www.ristijarvi.fi/media/vauvarahahakemus.pdf) | 500 €. Maksetaan syntymävuotta seuraavan vuoden alussa. |
+| [Ruovesi](https://ruovesi.fi/elinvoimapaketti) | 500 €. Vuonna 2024 tai sen jälkeen syntyneille. |
+| [Saarijärvi](https://saarijarvi.fi/asuminen-ja-ymparisto/saarijarvelle-syntyvien-lasten-tuki/) | 1 000 €. Vuosina 2026 ja 2027 syntyville, haetaan seuraavan vuoden alussa. |
+| [Salla](https://www.salla.fi/info/avustukset/) | 500 €. Haetaan syntymävuotta seuraavana tammikuuna. |
+| [Siikalatva](https://siikalatva.fi/ajankohtaista/siikalatvan-kunta-korotti-vauvarahaa/) | 300 €. Palveluseteli paikallisiin yrityksiin. |
+| [Simo](https://www.simo.fi/ajankohtaista/vauvaraha/) | 5 000 €. 1 000 € vuodessa viiden vuoden ajan. |
+| [Sodankylä](https://www.sodankyla.fi/vapaa-aika-ja-hyvinvointi/sodankylan-perhekeskus/vauvaraha/) | 2 000 €. Vuonna 2026 syntyneille. Perusteet päätetään vuosittain. |
+| [Soini](https://kunta.soini.fi/sites/default/files/2026-12/Talousarvio%202027.pdf) | 3 000 €. 1 000 € vuodessa kolmen vuoden ajan. Vuosisumma kaksinkertaistuu vuodeksi 2027. |
+| [Sonkajärvi](https://www.sonkajarvi.fi/fi/ajankohtaista/avustukset) | 1 000 €. Kertakorvaus. |
+| [Sotkamo](https://www.sotkamo.fi/kunta-ja-hallinto-2/tietoa-kunnasta/vauvaraha/) | 379 €. Vuonna 2026 syntyneille. |
+| [Suonenjoki](https://suonenjoki.fi/suonenjoki-hemmottelee-uusia-vauvaperheita) | 200–250 €. Vuosina 2027–2028 syntyville: kaksi tuntia kotiapua ja kymmenen lounasta. |
+| [Sysmä](https://sysma.fi/varhaiskasvatuksen-sahkoinen-asiointi/) | 1 442 €. Vuosina 2025–2028 syntyville. |
+| [Taivalkoski](https://taivalkoski.fi/ohjaus-ja-neuvonta/perheille/) | 500 €. Myös alle 4-vuotiaana adoptoidusta lapsesta. |
+| [Tervola](https://tervola.fi/varhaiskasvatus-ja-koulutus/tervolan-kunnan-vauvaraha/) | 6 000 €. 2 000 € syntymävuonna ja 1 000 € neljänä seuraavana vuonna. |
+| [Tohmajärvi](https://www.tohmajarvi.fi/kasvatus-ja-koulutus/vauvaperhetuki/) | 500 €. Kotiin ostettavaa palvelua, esimerkiksi siivousta tai hoitoapua. |
+| [Urjala](https://www.urjala.fi/kasva-ja-opi/vauvaraha/) | 300 €. 1.1.2024 tai sen jälkeen syntyneille, ei tarvitse hakea. |
+| [Vehmaa](https://www.vehmaa.fi/hyvinvointi-ja-vapaa-aika/hyvinvoinnin-ja-terveyden-edistaminen/vauvaraha/) | 350 €. Haetaan verkkolomakkeella. |
+| [Vesanto](https://vesanto.fi/kasvatus-ja-koulutus/varhaiskasvatus/vauvaraha/) | 6 000 €. 1 000 € vuodessa kuuden vuoden ajan. |
+| [Veteli](https://veteli.fi/wp-content/uploads/2026/12/Tiedote-vauvalahja-2027.pdf) | 2 400 €. 600 € vuodessa neljän vuoden ajan 1.1.2026 jälkeen syntyneille. Vuosina 2022–2025 syntyneillä 5 000 €. |
+| [Vieremä](https://vierema.fi/vauvaraha/) | 1 000 €. Kertakorvaus. |
+| [Vimpeli](https://www.vimpeli.fi/node/1324) | 1 000 €/vuosi. Joka vuosi, kunnes lapsi täyttää viisi. |
+| [Virrat](https://www.virrat.fi/elinkeinot-ja-tyollisyys/onnistu-virroilla/elinvoimapaketti-2026/) | 4 000 €. 500 € vuodessa kahdeksan vuoden ajan. Jatkuu vuonna 2027. |
+| [Ylitornio](https://ylitornio.fi/asuminen-ja-ymparisto/asuminen-ja-yhteisollisyys/vauvaraha/) | 2 500 €. 500 € vuodessa viiden vuoden ajan. |
+| [Äänekoski](https://aanekoski.fi/uudet-asukkaat/aanekoskelaisen-edut) | 100 €. Annetaan neuvolassa, ei tarvitse hakea. |
+
+Summat on luettu kuntien omilta sivuilta, päätöksistä ja talousarvioista 28.12.2026; kunnan nimestä pääsee lähteeseen. Jos rivillä lukee vain vuosi 2026, kunta ei ollut vielä kertonut vuonna 2027 syntyvien summaa. [Kuntaliiton vuoden 2025 selvityksen](https://www.kuntaliitto.fi/tiedotteet/2025/vauvarahaa-maksavien-kuntien-maara-kasvussa) mukaan vauvarahaa maksoivat myös Karvia, Kolari, Kuhmoinen, Pello ja Perho, mutta niiden omilta sivuilta emme löytäneet ajantasaista summaa.
+
+**Verotus:** useimmat kunnat ilmoittavat vauvarahan veronalaiseksi tuloksi, ja hakemukseen tarvitaan usein [etuusverokortti](https://uutistenlukija.fi/oppaat/verokortti-2027/) OmaVerosta ([Kittilän ohje](https://kittila.fi/odotus-ja-vauva-aika)). Miehikkälän lahjaraha ei ole kunnan mukaan veronalaista tuloa ([Miehikkälä](https://www.miehikkala.fi/asuminen/lainat-ja-avustukset/lahja-lapselle/)).
 
 ## Eläkkeen maksupäivät 2027
 

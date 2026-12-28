@@ -13,7 +13,7 @@ from html.parser import HTMLParser
 from zoneinfo import ZoneInfo
 
 from .seo import meta_description
-from . import boxing_day, calendar_feed, christmas_english, firework_bans, hiihtoloma, joulukuusi, kunnallisvero, loppiainen, new_year, new_year_events, new_year_hours, new_year_languages, new_year_transport, new_year_weather, verokortti
+from . import boxing_day, calendar_feed, christmas_english, firework_bans, hiihtoloma, joulukuusi, kunnallisvero, loppiainen, new_year, new_year_events, new_year_hours, new_year_languages, new_year_transport, new_year_weather, terveysmaksut, vauvaraha, verokortti
 from .christmas_lidl import LIDL_CHECKED, LIDL_ROWS
 from .christmas_smarket import SMARKET_CHECKED, SMARKET_ROWS
 from .christmas_sale_alepa import SALE_ALEPA_CHECKED, SALE_ALEPA_ROWS
@@ -42,7 +42,7 @@ STM_PENSION_INDEX_SOURCE = 'https://valtioneuvosto.fi/-/1271139/tyoelakeindeksi-
 STM_LIFE_EXPECTANCY_SOURCE = 'https://valtioneuvosto.fi/-/1271139/stm-vahvisti-tyoelakkeiden-elinaikakertoimen-vuodelle-2027-seka-elakeiat-1965-syntyneille'
 KAAMOS_SOURCE = 'https://www.ilmatieteenlaitos.fi/tahtitieteelliset-vuodenajat'
 KELA_PAY_SOURCE = 'https://www.kela.fi/maksupaivat'
-KELA_UPDATED = '2026-12-22'
+KELA_UPDATED = '2026-12-29'
 KELA_CSV_NAME = 'kelan-maksupaivat-2027.csv'
 _FINNISH_WEEKDAYS = (
     'maanantai', 'tiistai', 'keskiviikko', 'torstai', 'perjantai', 'lauantai', 'sunnuntai',
@@ -66,7 +66,7 @@ GUIDE_UPDATED = (
     '2026-10-19', '2026-10-15', '2026-10-12', '2026-10-16', '2026-10-18',
     '2026-10-14', '2026-10-12', '2026-10-27', '2026-11-06', '2026-10-13',
     hiihtoloma.UPDATED, '2026-10-15', '2026-10-15', '2026-10-20', '2026-10-15',
-    '2026-10-14', '2026-12-17', '2026-10-15', '2026-12-22', KELA_UPDATED,
+    '2026-10-14', terveysmaksut.UPDATED, '2026-10-15', '2026-12-22', KELA_UPDATED,
     '2026-12-22', '2026-12-27', '2026-11-19', '2026-12-11', '2026-11-01',
     '2026-12-18', '2026-12-22', '2026-11-17', '2026-11-02', '2026-12-14', '2026-11-18',
     None, kunnallisvero.UPDATED, verokortti.UPDATED, joulukuusi.UPDATED,  # New Year carries its own reviewed revision.
@@ -158,6 +158,7 @@ def _kela_payments_guide():
              '<li><strong>Pe 22.1.2027</strong>: takuueläke.</li>'
              '<li><strong>Ti 26.1.2027</strong>: lapsilisä.</li>'
              '</ul>'
+             '<p><strong>Kunnan vauvaraha haetaan monessa kunnassa tammikuussa.</strong> Summat ja hakuajat kunnittain ovat tällä sivulla lapsilisän jälkeen.</p>'
              '<p>Tammikuun 2027 maksuissa näkyvät myös vuodenvaihteen indeksitarkistukset ja uusi verokortti:</p>'
              '<ul>'
              '<li><strong>Kansaneläkeindeksin +2,3 % korotus 1.1.2027</strong>: täysi takuueläke nousee <strong>1 013,39 €/kk</strong>, '
@@ -203,6 +204,7 @@ def _kela_payments_guide():
              '<p><strong>2026:</strong> pe 23.1., to 26.2., to 26.3., pe 24.4., ti 26.5., pe 26.6., pe 24.7., ke 26.8., pe 25.9., pe 23.10., to 26.11., ke 23.12.</p>'
              '<p><strong>2027:</strong> ti 26.1., pe 26.2., to 25.3., pe 23.4., ke 26.5., pe 25.6., pe 23.7., to 26.8., pe 24.9., ti 26.10., pe 26.11., to 23.12.</p>'
              '<p>Lapsilisä ei nouse vuonna 2027, koska indeksijäädytys jatkuu. Ensimmäisestä vähintään 3-vuotiaasta lapsesta maksetaan 94,88 euroa kuukaudessa. Maksu alkaa lapsen syntymää seuraavan kuukauden alusta.</p>'),
+            (vauvaraha.SECTION, vauvaraha.section()),
             ('Eläkkeen maksupäivät 2027',
              '<p><strong>Työeläke</strong> (Elo, Varma, Ilmarinen, Veritas ja muut yksityiset eläkelaitokset, kuun 1. pankkipäivä): ma 4.1., ma 1.2., ma 1.3., to 1.4., ma 3.5., ti 1.6., to 1.7., ma 2.8., ke 1.9., pe 1.10., ma 1.11., ke 1.12.</p>'
              '<p><strong>Kelan kansaneläke</strong>: to 7.1., pe 5.2., pe 5.3., ke 7.4., pe 7.5., ma 7.6., ke 7.7., pe 6.8., ti 7.9., to 7.10., pe 5.11., ti 7.12.</p>'
@@ -727,10 +729,11 @@ def guides(now) -> tuple[dict, ...]:
              related=(('/oppaat/pikkujoulut-2026/', 'Pikkujoulut 2026: päivät ja ideat'), ('/oppaat/adventti-2026/', 'Adventti 2026: 1. adventti su 29.11.'), ('/oppaat/isanpaiva-2026/', 'Isänpäivä 2026'), ('/oppaat/veronpalautus-2026/', 'Veronpalautus 2026'), ('/categories/talous/', 'Talousuutiset'))),
         dict(path=GUIDE_PATHS[16], title='Takuueläke ja työeläke 2027: työeläkkeet nousevat 2,58 %, takuueläke 1 013,39 €/kk',
              description='Vahvistetut eläkkeet 1.1.2027: työeläkkeet nousevat 2,58 % (työeläkeindeksi 3184), palkkakerroin 3,56 % (1,773), takuueläke 1 013,39 €/kk (+22,49 €) ja kansaneläke 804,93 €/kk (+2,3 %). Elinaikakerroin 0,94453, 1965 syntyneiden eläkeikä 65 v sekä eurotaulukko.',
-             answer='Maksussa olevat työeläkkeet nousevat 1.1.2027 sosiaali- ja terveysministeriön vahvistaman työeläkeindeksin (3184) mukaan 2,58 prosenttia. Kela korottaa kansaneläkettä, takuueläkettä, perhe-eläkkeitä, vammaisetuuksia ja toimeentulotuen perusosaa 2,3 prosenttia: täysi takuueläke on 1 013,39 euroa (+22,49 €) ja yksin asuvan täysi kansaneläke 804,93 euroa kuukaudessa. Palkkakerroin vuodelle 2027 on 1,773 (+3,56 %) ja elinaikakerroin 0,94453. Korotuksia ei tarvitse hakea.',
+             answer='Maksussa olevat työeläkkeet nousevat 1.1.2027 sosiaali- ja terveysministeriön vahvistaman työeläkeindeksin (3184) mukaan 2,58 prosenttia. Kela korottaa kansaneläkettä, takuueläkettä, perhe-eläkkeitä, vammaisetuuksia ja toimeentulotuen perusosaa 2,3 prosenttia: täysi takuueläke on 1 013,39 euroa (+22,49 €) ja yksin asuvan täysi kansaneläke 804,93 euroa kuukaudessa. Palkkakerroin vuodelle 2027 on 1,773 (+3,56 %) ja elinaikakerroin 0,94453. Korotuksia ei tarvitse hakea. Terveyskeskuslääkärin käynti maksaa 1.1. alkaen 31 euroa lähes kaikilla hyvinvointialueilla; Helsingissä se on maksuton.',
              source=PENSION_SOURCE, source_label='Kela ja STM: vahvistetut eläkeindeksit ja etuuksien euromäärät 1.1.2027',
              sections=(
                  ('Takuueläke 2027: paljonko takuueläke nousee?', '<p><strong>Nouseeko takuueläke 2027?</strong> Kyllä. Takuueläke kuuluu niihin Kelan etuuksiin, joihin kansaneläkeindeksin 2,3 prosentin korotus tehdään 1.1.2027, vaikka monen muun etuuden indeksijäädytys jatkuu.</p><ul><li><strong>Takuueläkkeen täysi määrä 2026</strong>: 990,90 €/kk</li><li><strong>Takuueläkkeen täysi määrä 2027</strong>: 1 013,39 €/kk</li><li><strong>Korotus</strong>: +22,49 €/kk eli noin 270 € vuodessa</li></ul><p>Takuueläke täydentää pienintä eläketuloa: Kela maksaa erotuksen, jos kaikki eläkkeesi yhteensä jäävät alle täyden määrän. Siksi oma takuueläkkeesi on täysi määrä vähennettynä muilla eläkkeilläsi. Jos esimerkiksi työ- ja kansaneläkkeesi ovat yhteensä 900 €/kk, takuueläkettä maksetaan noin 113 €/kk – mutta jos työeläkkeesi nousee tammikuussa, takuueläkkeen osuus pienenee saman verran. Korotus tulee automaattisesti tammikuun maksuun; sitä ei tarvitse hakea.</p>'),
+                 (terveysmaksut.SECTION, terveysmaksut.section()),
                  ('Työeläke 2027: vahvistettu 2,58 % korotus ja eurotaulukko',
                   f'<p><a href="{STM_PENSION_INDEX_SOURCE}" rel="noopener noreferrer">Sosiaali- ja terveysministeriö vahvisti 23.10.2026</a> vuoden 2027 työeläkeindeksiksi <strong>3184</strong> (vuonna 2026: 3104). Maksussa olevat työeläkkeet nousevat 1.1.2027 alkaen <strong>2,58 prosenttia</strong>. Työeläkeindeksissä hintojen muutoksen paino on 80 prosenttia ja palkkojen muutoksen 20 prosenttia.</p>'
                   '<p>Vuoden 2027 korotus on selvästi suurempi kuin edellisvuosina: 1,70 prosenttiyksikköä suurempi kuin vuoden 2026 korotus (<strong>0,88 prosenttia</strong>) ja 1,27 prosenttiyksikköä suurempi kuin vuoden 2025 korotus (<strong>1,31 prosenttia</strong>). Esimerkiksi 2 000 euron kuukausieläkkeellä 2,58 prosentin korotus on <strong>+51,60 €/kk</strong> (+619,20 €/vuosi), kun se vuonna 2026 oli +17,60 €/kk (+211,20 €/v) ja vuonna 2025 +26,20 €/kk (+314,40 €/v).</p>'

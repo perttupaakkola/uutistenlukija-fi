@@ -115,6 +115,9 @@ FACTS = {
         until('työeläkkeet nousevat 2,58 %', '2027-01-01T00:00', 'työeläkkeet nousivat 2,58 %'),
         until('prosentin korotus tehdään 1.1.2027', '2027-01-01T00:00',
               'prosentin korotus tehtiin 1.1.2027'),
+        until('hinta on helmikuun loppuun 30,20 euroa', '2027-03-01T00:00', 'hinta oli helmikuun loppuun 30,20 euroa'),
+        until('käynnin enimmäishinnan on määrä nousta 1.3.2027 37,20 euroon', '2027-03-01T00:00',
+              'käynnin enimmäishinta nousi 1.3.2027 37,20 euroon'),
     ),
     'itsenaisyyspaiva-2026': (
         until('Seuraava arkipäivä</strong>: maanantai 7.12.2026 on tavallinen työpäivä',
@@ -216,6 +219,10 @@ FACTS = {
               'Tammikuun maksu tuli maanantaina 4.1.2027, koska 1.1. oli uudenvuodenpäivä'),
         until('Kelan kansaneläke tulee loppiaisen (ke 6.1.) jälkeen torstaina 7.1., elatustuki etukäteen perjantaina 8.1. (10.1. on sunnuntai), takuueläke perjantaina 22.1. ja lapsilisä tiistaina 26.1.2027.', '2027-01-27T00:00',
               'Kelan kansaneläke tuli loppiaisen (ke 6.1.) jälkeen torstaina 7.1., elatustuki etukäteen perjantaina 8.1. (10.1. oli sunnuntai), takuueläke perjantaina 22.1. ja lapsilisä tiistaina 26.1.2027. Kaikki vuoden 2027 maksupäivät ovat tämän sivun taulukossa.'),
+        until('Kunnan vauvaraha haetaan monessa kunnassa tammikuussa.', '2027-02-01T00:00',
+              'Kunnan vauvaraha haetaan monessa kunnassa heti vuoden alussa.'),
+        until('raha haetaan heti vuoden alussa:', '2027-02-01T00:00', 'raha haettiin heti vuoden alussa:'),
+        until('hakulomake julkaistaan vuoden 2027 alussa', '2027-02-01T00:00', 'hakulomake julkaistiin vuoden 2027 alussa'),
     ),
 }
 
