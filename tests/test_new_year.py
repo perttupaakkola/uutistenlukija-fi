@@ -485,6 +485,34 @@ class EarlyDisplays(unittest.TestCase):
                 self.assertIn(clock.replace('.', mark), body)
                 self.assertIn(clock, rides.section())
 
+    def test_the_forecast_covers_every_listed_town_and_leaves_the_page_when_it_is_old(self):
+        from datetime import datetime, timedelta
+        from news_mvp import firework_bans, new_year, new_year_weather as weather, utility_guides
+        path = '/oppaat/uudenvuoden-ilotulitukset-2026/'
+        issued = datetime.fromisoformat(json.loads(weather.DATA_PATH.read_text())['issued'].replace('Z', '+00:00'))
+        def built(now):
+            return new_year.guide(path, 'https://uutistenlukija.fi', utility_guides._anchor, now)
+        self.assertNotIn(weather.TITLE, dict(built(issued - timedelta(minutes=1))['sections']))
+        self.assertNotIn(weather.TITLE, dict(built(issued + weather.MAX_AGE)['sections']), 'an old forecast must not stay')
+        self.assertIsNone(weather.load(datetime.fromisoformat(weather.UNTIL)))
+        now = issued + timedelta(hours=1)
+        data = weather.load(now)
+        rows = {row['town']: row for row in data['rows']}
+        self.assertFalse({event['town'] for event in built(now)['events']} - set(rows), 'a listed town has no forecast')
+        for row in data['rows']:
+            for point in (row['klo18'], row['klo24']):
+                self.assertTrue(-45 <= point['temperature'] <= 12 and point['wind'] <= point['gust'] <= 45, row)
+        # "Mustasaari" is also an island in Helsinki: the forecast must be for the municipality next to Vaasa.
+        self.assertLessEqual(abs(rows['Mustasaari']['klo18']['temperature'] - rows['Vaasa']['klo18']['temperature']), 2)
+        guide = next(g for g in utility_guides.guides(now) if g['path'] == path)
+        rendered = utility_guides.render_guide(guide, lambda _title, body, *_args, **_kw: body, False)
+        self.assertEqual(rendered.count(f'id="{weather.ANCHOR}"'), 1)
+        self.assertLess(rendered.index(f'href="#{weather.ANCHOR}"'), rendered.index(f'id="{weather.ANCHOR}"'))
+        self.assertLess(rendered.index(f'id="{weather.ANCHOR}"'), rendered.index(f'id="{firework_bans.ANCHOR}"'))
+        for code in ('en', 'sv'):
+            self.assertEqual(rendered.count(weather.ABROAD[code][0]), 1)
+        self.assertIn('avoin data, CC BY 4.0', rendered)
+
     def test_english_and_swedish_lists_hold_every_display_and_follow_the_approved_clocks(self):
         import copy
         from datetime import datetime

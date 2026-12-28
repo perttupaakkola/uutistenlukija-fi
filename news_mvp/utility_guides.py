@@ -13,7 +13,7 @@ from html.parser import HTMLParser
 from zoneinfo import ZoneInfo
 
 from .seo import meta_description
-from . import boxing_day, calendar_feed, christmas_english, firework_bans, hiihtoloma, joulukuusi, kunnallisvero, loppiainen, new_year, new_year_events, new_year_hours, new_year_languages, new_year_transport, verokortti
+from . import boxing_day, calendar_feed, christmas_english, firework_bans, hiihtoloma, joulukuusi, kunnallisvero, loppiainen, new_year, new_year_events, new_year_hours, new_year_languages, new_year_transport, new_year_weather, verokortti
 from .christmas_lidl import LIDL_CHECKED, LIDL_ROWS
 from .christmas_smarket import SMARKET_CHECKED, SMARKET_ROWS
 from .christmas_sale_alepa import SALE_ALEPA_CHECKED, SALE_ALEPA_ROWS
@@ -1533,10 +1533,14 @@ def _event_guide_html(g, events):
             by_region = ('<p><a href="#maakunnittain">Katso ilotulitukset maakunnittain</a></p>'
                          if any(title == new_year.REGION_HEADING for title, _ in g['sections']) else '')
             # Before the town details: search engines did not find lists deep in a long guide.
+            forecast = dict(g['sections']).get(new_year_weather.TITLE)
+            if forecast:
+                by_region += f'<p><a href="#{new_year_weather.ANCHOR}">{e(new_year_weather.JUMP)}</a></p>'
+                extra = f'<section id="{new_year_weather.ANCHOR}"><h2>{e(new_year_weather.TITLE)}</h2>{forecast}</section>'
             bans = dict(g['sections']).get(firework_bans.TITLE)
             if bans:
                 by_region += f'<p><a href="#{firework_bans.ANCHOR}">Kieltoalueet: missä omia ilotulitteita ei saa ampua</a></p>'
-                extra = f'<section id="{firework_bans.ANCHOR}"><h2>{e(firework_bans.TITLE)}</h2>{bans}</section>'
+                extra += f'<section id="{firework_bans.ANCHOR}"><h2>{e(firework_bans.TITLE)}</h2>{bans}</section>'
             rides = dict(g['sections']).get(new_year_transport.TITLE)
             if rides:
                 by_region += f'<p><a href="#{new_year_transport.ANCHOR}">{e(new_year_transport.JUMP)}</a></p>'
@@ -1765,7 +1769,7 @@ def render_guide(g, page, public, snapshot=None, *, events=None):
     contents = []
     for index, (title, text) in enumerate(g['sections']):
         if index in g.get('event_sections', ()) or title in (
-                new_year_events.TITLE, new_year_transport.TITLE, firework_bans.TITLE, *new_year_languages.TITLES.values()):
+                new_year_events.TITLE, new_year_transport.TITLE, new_year_weather.TITLE, firework_bans.TITLE, *new_year_languages.TITLES.values()):
             continue
         anchor = ('aukioloajat' if hours and title == STORE_HOURS_TITLE else
                   new_year_anchor if title == new_year_hours.TITLE else
