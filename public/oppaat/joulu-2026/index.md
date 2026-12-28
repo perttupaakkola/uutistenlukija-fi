@@ -3427,7 +3427,6 @@ Sivu kertoo Suomen virallisen kalenterin päivät. Oman työpaikkasi vapaat ja j
 ## Jatka lukemista
 
 - [Vantaan uimahallit ja kuntosalit kiinni joulupyhinä](https://uutistenlukija.fi/uutiset/vantaan-uimahallit-kuntosalit-kiinni-joulupyhina-7e1dc3e74a0c/)
-- [Kuopion työllisyyspalvelu kiinni joulupyhinä ja loppiaisena](https://uutistenlukija.fi/uutiset/kuopion-tyollisyyspalvelu-kiinni-joulupyhina-loppiaisena-15ca9fb77b8f/)
 - [Uudenvuoden ilotulitukset 2026](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/)
 - [Kelan maksupäivät 2026–2027](https://uutistenlukija.fi/oppaat/kelan-maksupaivat-2026-2027/)
 - [Koulut alkavat 4.–11.1.2027](https://uutistenlukija.fi/oppaat/koulujen-loma-ajat-2026-2027/)
