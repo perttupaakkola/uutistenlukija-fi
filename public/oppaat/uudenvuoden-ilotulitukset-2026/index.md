@@ -582,7 +582,7 @@ Ilotulituksen voi peittää myös matala pilvi tai sumu, ja kova tuuli voi perua
 | Joensuu | Klo 18: +2 °C, räntäsadetta, puuskat 11 m/s Klo 24: +2 °C, heikkoa vesisadetta, puuskat 11 m/s |
 | Rovaniemi | Klo 18: −2 °C, heikkoa lumisadetta, puuskat 7 m/s Klo 24: −1 °C, heikkoa lumisadetta, puuskat 6 m/s |
 
-### Muut 91 paikkakuntaa aakkosjärjestyksessä
+### Näytä muut 91 paikkakuntaa
 
 **Sääennuste 31.12.2026: muut paikkakunnat**
 
@@ -680,13 +680,13 @@ Ilotulituksen voi peittää myös matala pilvi tai sumu, ja kova tuuli voi perua
 | Ylöjärvi | Klo 18: +2 °C, vesisadetta, puuskat 7 m/s Klo 24: +2 °C, vesisadetta, puuskat 6 m/s |
 | Äänekoski | Klo 18: +1 °C, heikkoa räntäsadetta, puuskat 7 m/s Klo 24: +1 °C, heikkoa räntäsadetta, puuskat 8 m/s |
 
-Ennuste on tehty 28.12.2026 klo 04.44, ja se voi vielä muuttua. Lähde: [Ilmatieteen laitos](https://www.ilmatieteenlaitos.fi/paikallissaa), [avoin data, CC BY 4.0](https://www.ilmatieteenlaitos.fi/avoin-data-lisenssi). Lukemat on pyöristetty, ja ne koskevat kunnan keskustaa.
+Ennuste on tehty 28.12.2026 klo 08.46, ja se voi vielä muuttua. Lähde: [Ilmatieteen laitos](https://www.ilmatieteenlaitos.fi/paikallissaa), [avoin data, CC BY 4.0](https://www.ilmatieteenlaitos.fi/avoin-data-lisenssi). Lukemat on pyöristetty, ja ne koskevat kunnan keskustaa.
 
 ## Saako ilotulitteita ampua uutenavuotena 2026? Kieltoalueet kunnittain
 
 Omia ilotulitteita saa ampua ilman ilmoitusta torstaina 31.12.2026 klo 18.00 – perjantaina 1.1.2027 klo 02.00, mutta ei kieltoalueilla. Muuna aikana käyttöön tarvitaan pelastuslaitoksen lupa. Ampujan on oltava 18-vuotias, eikä ilotulitteita saa antaa alaikäisille tai päihtyneille, ei myöskään tähtisädetikkuja. Kaupat saavat myydä ilotulitteita kuluttajille 27.12. alkaen, sillä myynti on kielletty 1.–26.12. ([Tukes](https://tukes.fi/tuotteet-ja-palvelut/rajahteet-ilotulitteet-patruunat-ja-ruuti/ohjeita-ilotulitteiden-myyntiin-ja-varastointiin)). Ampuminen on kielletty kovalla tuulella ja maastopalovaroituksen aikana ([Pelastustoimi](https://pelastustoimi.fi/koti-ja-arki/tulen-kasittely/ilotulitus)).
 
-Taulukossa ovat kieltoalueet, jotka löytyivät pelastuslaitosten, hyvinvointialueiden, kaupunkien ja matkailukeskusten sivuilta 24.12.2026 mennessä. Tarkat rajat näkyvät lähteen kartasta. Kiellot eivät yleensä koske poliisille ilmoitettuja ilotulitusnäytöksiä. Jos kuntaasi ei ole listalla, tarkista asia vielä omalta pelastuslaitokselta, sillä uusia kieltoja annetaan vuoden viimeisiin päiviin asti.
+Taulukossa ovat kieltoalueet, jotka löytyivät pelastuslaitosten, hyvinvointialueiden, kaupunkien ja matkailukeskusten sivuilta 28.12.2026 mennessä. Tarkat rajat näkyvät lähteen kartasta. Kiellot eivät yleensä koske poliisille ilmoitettuja ilotulitusnäytöksiä. Jos kuntaasi ei ole listalla, tarkista asia vielä omalta pelastuslaitokselta, sillä uusia kieltoja annetaan vuoden viimeisiin päiviin asti.
 
 **Ilotulitteiden kieltoalueet uutenavuotena 2026–2027**
 
@@ -705,29 +705,29 @@ Taulukossa ovat kieltoalueet, jotka löytyivät pelastuslaitosten, hyvinvointial
 | Lahti | Kieltoalue keskustassa. Kielto on pysyvä. ([Päijät-Hämeen pelastuslaitos](https://pelastustoimi.fi/paijat-hame/palvelut/neuvonta-ja-valvonta/ilotulitteet)) |
 | Lappeenranta | Päätöksen karttaan rajattu alue: vain tähtisädetikut on sallittu, eikä ilotulitteita saa suunnata aluetta kohti. ([Etelä-Karjalan pelastuslaitoksen päätös 20.11.2026](https://lappeenranta.fi/MFiles/MFFiles/Open?fileId=173824&objectId=126269&objectTypeId=0)) |
 | Loviisa | Voimalaitoksen alue. ([Itä-Uudenmaan pelastuslaitos](https://pelastustoimi.fi/ita-uusimaa/lomakkeet-ja-ohjeet/ilotulitteet-tehosteet-tulenteko)) |
-| Naantali | Kartalla rajattu alue kaupungissa. ([Varsinais-Suomen pelastuslaitos 21.12.2026](https://pelastustoimi.fi/-/rajoitusalueet-ilotulitteille-varsinais-suomessa)) |
+| Naantali | Kartan mukaan Vanhakaupunki ja sen eteläpuoli Kuparivuorenkadulle asti. ([Varsinais-Suomen pelastuslaitos 21.12.2026](https://pelastustoimi.fi/-/rajoitusalueet-ilotulitteille-varsinais-suomessa)) |
 | Närpiö | Kartalla rajattu alue kaupungissa. ([Pohjanmaan pelastuslaitos](https://pohjanmaanhyvinvointi.fi/palvelumme/pelastuslaitos/onnettomuuksien-ehkaisy/vaaralliset-kemikaalit/ilotulitteet-ja-rajahteet/)) |
-| Parainen | Kartalla rajattu alue kaupungissa. ([Varsinais-Suomen pelastuslaitos 21.12.2026](https://pelastustoimi.fi/-/rajoitusalueet-ilotulitteille-varsinais-suomessa)) |
+| Parainen | Kartan mukaan keskustassa Malmin ja Kirkkomalmin alue kirkon ympärillä. ([Varsinais-Suomen pelastuslaitos 21.12.2026](https://pelastustoimi.fi/-/rajoitusalueet-ilotulitteille-varsinais-suomessa)) |
 | Pelkosenniemi, Pyhä | Koko hiihtokeskuksen alue, myös rinteet. ([Pyhätunturi](https://pyha.fi/fi/tapahtumat/pyhan-uusivuosi-2026-2027)) |
-| Pori | Kaupunginosat 1–6, Uudenkoiviston alue ja satamat. Hyvinvointialueen mukaan käyttö on niissä aina kielletty. ([Satakunnan hyvinvointialue 31.12.2024](https://satakunnanhyvinvointialue.fi/2024/12/31/ilotulitteilla-iloa-ei-harmia-toimi-vastuullisesti/)) |
 | Porvoo | Keskustassa Vanha Porvoo, Linnamäki, empirekaupunginosa ja tori ympäri vuoden, lisäksi Kilpilahden yritysalue. ([Itä-Uudenmaan pelastuslaitos](https://pelastustoimi.fi/ita-uusimaa/lomakkeet-ja-ohjeet/ilotulitteet-tehosteet-tulenteko)) |
-| Raisio | Kartalla rajattu alue kaupungissa. ([Varsinais-Suomen pelastuslaitos 21.12.2026](https://pelastustoimi.fi/-/rajoitusalueet-ilotulitteille-varsinais-suomessa)) |
-| Rauma | Vanha Rauma ja satama. Hyvinvointialueen mukaan käyttö on niissä aina kielletty. ([Satakunnan hyvinvointialue 31.12.2024](https://satakunnanhyvinvointialue.fi/2024/12/31/ilotulitteilla-iloa-ei-harmia-toimi-vastuullisesti/)) |
-| Salo | Kartalla rajattu alue kaupungissa. ([Varsinais-Suomen pelastuslaitos 21.12.2026](https://pelastustoimi.fi/-/rajoitusalueet-ilotulitteille-varsinais-suomessa)) |
-| Seinäjoki | Keskusta ja useita muita alueita. Tarkat rajat voi kaupungin mukaan tarkistaa Etelä-Pohjanmaan pelastuslaitoksen sivuilta. ([Seinäjoen kaupunki 3.12.2026](https://www.seinajoki.fi/uuden-vuoden-ilotulitus-jarjestetaan-jalleen-seinajoella/)) |
+| Raisio | Kartan mukaan keskustan alue Raisiontien molemmin puolin, Nesteentien risteyksestä länteen. ([Varsinais-Suomen pelastuslaitos 21.12.2026](https://pelastustoimi.fi/-/rajoitusalueet-ilotulitteille-varsinais-suomessa)) |
+| Salo | Kartan mukaan keskusta joen molemmin puolin sekä Lukkarinmäki ja Uskelan kirkon ympäristö. ([Varsinais-Suomen pelastuslaitos 21.12.2026](https://pelastustoimi.fi/-/rajoitusalueet-ilotulitteille-varsinais-suomessa)) |
+| Seinäjoki | Keskusta, keskussairaalan ympäristö ja teollisuusalue. Kartalla alueeseen kuuluvat muun muassa Marttila, Uppa, Jouppi, Huhtala, Kapernaumi, Roves ja Lellunneva. ([Etelä-Pohjanmaan pelastuslaitos 28.12.2026](https://pelastustoimi.fi/-/ilotulitteiden-kayttokielto-seinajoen-kaupungissa)) |
 | Tampere | Ydinkeskusta, Messukylän vanhan kirkon alue (Kivikirkontie 2) ja Haiharan kartanon alue (Haiharankatu 30). ([Tampereen kaupunki 18.12.2026](https://www.tampere.fi/ajankohtaista/joulumuistio-2026)) |
 | Tornio | Suensaari. ([Lapin pelastuslaitos 21.12.2026](https://pelastustoimi.fi/-/uudenvuoden-ilotulituskiellot-lapissa)) |
-| Turku | Kartalla rajattu alue kaupungissa ja Turun lentokentän ympäristö. ([Varsinais-Suomen pelastuslaitos 21.12.2026](https://pelastustoimi.fi/-/rajoitusalueet-ilotulitteille-varsinais-suomessa)) |
+| Turku | Kartan mukaan ydinkeskusta Aurajoen molemmin puolin, satama ja rantaa siitä Pansion suuntaan, alue Kupittaan ja Nummenmäen välissä sekä Turun lentokentän ympäristö. ([Varsinais-Suomen pelastuslaitos 21.12.2026](https://pelastustoimi.fi/-/rajoitusalueet-ilotulitteille-varsinais-suomessa)) |
 | Uusikaarlepyy | Kartalla rajattu alue kaupungissa. ([Pohjanmaan pelastuslaitos](https://pohjanmaanhyvinvointi.fi/palvelumme/pelastuslaitos/onnettomuuksien-ehkaisy/vaaralliset-kemikaalit/ilotulitteet-ja-rajahteet/)) |
-| Uusikaupunki | Kartalla rajattu alue kaupungissa. ([Varsinais-Suomen pelastuslaitos 21.12.2026](https://pelastustoimi.fi/-/rajoitusalueet-ilotulitteille-varsinais-suomessa)) |
-| Vaasa | Kartalla rajattu alue kaupungissa. ([Pohjanmaan pelastuslaitos](https://pohjanmaanhyvinvointi.fi/palvelumme/pelastuslaitos/onnettomuuksien-ehkaisy/vaaralliset-kemikaalit/ilotulitteet-ja-rajahteet/)) |
+| Uusikaupunki | Kartan mukaan keskusta Pietolanlahdelta Itätulliin, myös Myllymäki. ([Uudenkaupungin kaupunki 28.12.2026](https://uusikaupunki.fi/fi/uutiset/ilotulitteiden-kayttoa-rajoitetaan-uudenkaupungin-keskusta-alueella-uutena-vuotena-1)) |
+| Vaasa | Kartan mukaan ydinkeskusta, Palosaari ja Vaskiluodon lounaisosa. ([Pohjanmaan pelastuslaitos](https://pohjanmaanhyvinvointi.fi/palvelumme/pelastuslaitos/onnettomuuksien-ehkaisy/vaaralliset-kemikaalit/ilotulitteet-ja-rajahteet/)) |
 | Vantaa | Kuninkaala Tikkurilan maalitehtaan ympäristössä: Keravanjoen, Jokiniementien, Heidehofintien, kevyen liikenteen väylän ja radan rajaama alue. Myös lentoaseman lähellä ampumista on rajoitettu. ([Keski-Uudenmaan pelastuslaitos, voimassa toistaiseksi](https://pelastustoimi.fi/keski-uusimaa/ohjeet-ja-lomakkeet)) |
 | Varkaus | Päiviönsaari. ([Pohjois-Savon pelastuslaitos](https://pelastustoimi.fi/pohjois-savo/lomakkeet-ja-ohjeet/ilotulitteet)) |
 
-### Kielto viime vuonna, vuoden 2026 päätöstä ei löytynyt 27.12.
+### Kielto aiempina vuosina, vuoden 2026 päätöstä ei löytynyt 28.12.
 
 - **Joensuu**: torin alue keskustassa ([Pohjois-Karjalan pelastuslaitos 29.12.2025](https://pelastustoimi.fi/-/vuosi-vaihtuu-ilotulitekieltoalue-joensuussa-sailyy))
 - **Jyväskylä**: katujen rajaama alue ydinkeskustassa ([Keski-Suomen pelastuslaitos 29.12.2025](https://pelastustoimi.fi/-/ilotulitteiden-kayttokielto-jyvaskylan-keskusta-alueella-2))
+- **Pori**: kaupunginosat 1–6, Uudenkoiviston alue ja satamat hyvinvointialueen aiemman ohjeen mukaan. Ohje on poistunut verkosta, joten varmista asia pelastuslaitokselta ([Satakunnan pelastuslaitoksen yhteystiedot](https://pelastustoimi.fi/satakunta/ota-yhteytta))
+- **Rauma**: Vanha Rauma ja sataman alue ([Rauman kaupunki 30.12.2025](https://www.rauma.fi/ajankohtaista/sata-alue-turvallisesti-uuteen-vuoteen-ilotulita-vastuullisesti-valta-vammat-ja-roskispalot/))
 
 ### Espoossa kieltoalueita vasta valmistellaan
 

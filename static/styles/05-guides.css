@@ -254,6 +254,20 @@
   min-height: 44px;
   padding-block: var(--space-_4rem);
 }
+/* inline-flex above removes the browser's own arrow: without one a folded list looks like plain text. */
+.guide-page .guide-lookup summary::before,.guide-page .guide-shop-hours>summary::before {
+  content: "";
+  flex: none;
+  width: .5rem;
+  height: .5rem;
+  margin-right: .65rem;
+  border-right: 2px solid;
+  border-bottom: 2px solid;
+  transform: rotate(-45deg);
+}
+.guide-page .guide-lookup[open]>summary::before,.guide-page .guide-lookup details[open]>summary::before,.guide-page .guide-shop-hours[open]>summary::before {
+  transform: rotate(45deg);
+}
 
 .single-article.guide-page a,.guide-index-content a,.guide-directory a {
   color: var(--portal-blue,var(--action-navy));

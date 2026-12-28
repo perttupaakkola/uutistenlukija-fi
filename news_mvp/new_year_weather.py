@@ -126,7 +126,7 @@ def section(data):
         '<p>Ilotulituksen voi peittää myös matala pilvi tai sumu, ja kova tuuli voi perua sen kokonaan. Tarkista tilanne '
         'järjestäjän sivulta ennen lähtöä.</p>'
         + _table([rows[town] for town in MAIN], 'Sääennuste 31.12.2026: suurimmat kaupungit ja Rovaniemi')
-        + f'<details class="guide-lookup"><summary>Muut {len(others)} paikkakuntaa aakkosjärjestyksessä</summary>'
+        + f'<details class="guide-lookup"><summary>Näytä muut {len(others)} paikkakuntaa</summary>'
         + _table(others, 'Sääennuste 31.12.2026: muut paikkakunnat') + '</details>'
         + f'<p>Ennuste on tehty {made}, ja se voi vielä muuttua. Lähde: '
         + LINK.format('www.ilmatieteenlaitos.fi/paikallissaa', 'Ilmatieteen laitos') + ', '
