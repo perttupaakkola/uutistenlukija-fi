@@ -921,6 +921,22 @@
   line-height: 1.35;
 }
 
+.article-context__fact {
+  font-size: var(--type-_94rem);
+  line-height: 1.45;
+}
+
+.article-context__note {
+  margin: 0 0 var(--space-10px);
+  font-size: var(--type-1rem);
+  line-height: 1.5;
+}
+
+.article-context__note a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 :root[data-theme="dark"] .article-actions .article-share,:root[data-theme="dark"] .article-corrections {
   color: var(--link-on-dark);
 }

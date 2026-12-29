@@ -797,6 +797,9 @@ section.portal-feed-item a{color:var(--portal-blue,var(--action-navy));text-deco
 .article-context li>a:hover .article-context__title{text-decoration:underline;text-underline-offset:3px}
 .article-context__title{font-weight:700;line-height:1.3}
 .article-context__meta{color:var(--portal-muted,var(--ink-muted));font-size:var(--type-_75rem);line-height:1.35}
+.article-context__fact{font-size:var(--type-_94rem);line-height:1.45}
+.article-context__note{margin:0 0 var(--space-10px);font-size:var(--type-1rem);line-height:1.5}
+.article-context__note a{text-decoration:underline;text-underline-offset:3px}
 :root[data-theme="dark"] .article-actions .article-share,:root[data-theme="dark"] .article-corrections{color:var(--link-on-dark)}
 :root[data-theme="dark"] .article-context li>a{color:var(--portal-ink,var(--ink-on-dark))}
 .article-kicker{margin:var(--space-1_1rem) 0 var(--space-_35rem);color:var(--portal-blue,var(--action-navy));font:800 var(--type-_76rem)/1.2 var(--font-sans,system-ui,sans-serif);letter-spacing:.08em;text-transform:uppercase}
