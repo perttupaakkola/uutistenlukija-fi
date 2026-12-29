@@ -311,6 +311,17 @@ class NewYear(unittest.TestCase):
                       for event in guide['events']]
             self.assertTrue(new_year._advertises_cancelled(data[name], datetime.fromisoformat('2026-12-29T12:00:00+02:00'), events))
 
+    def test_a_withheld_show_returns_when_the_organiser_announces_it(self):
+        # Kuopio Rahusenkangas was left out 22.12. because the permit page went offline; the organisers had posted 10.12.
+        from datetime import datetime
+        def ids(value):
+            return {event['id'] for event in new_year.guide(guides.GUIDE_PATHS[31], guides.ORIGIN, guides._anchor,
+                                                            datetime.fromisoformat(value))['events']}
+        new = 'uv26-kuopio-rahusenkangas-vahvistettu'
+        self.assertNotIn(new, ids('2026-12-29T13:00:00+02:00'))
+        self.assertIn(new, ids('2026-12-29T14:00:00+02:00'))
+        self.assertNotIn('uv26-kuopio-rahusenkangas', ids('2026-12-29T14:00:00+02:00'))
+
     def test_held_new_rows_and_new_town_require_no_python_town_mapping(self):
         row = deepcopy(self.rows['uv26-tampere-ratina'])
         row.update(id='uv26-koekyla-tori', town='Koekylä', locative='Koekylässä', venue='Tori',
@@ -450,11 +461,11 @@ class EarlyDisplays(unittest.TestCase):
         table = after[firework_bans.TITLE].split('</table>')[0].replace('&shy;', '')
         for town in ('Helsinki', 'Vantaa', 'Tampere', 'Hämeenlinna', 'Lappeenranta', 'Kuopio', 'Varkaus', 'Turku', 'Naantali',
                      'Raisio', 'Parainen', 'Salo', 'Uusikaupunki', 'Kajaani', 'Kittilä, Levi', 'Kemi', 'Tornio', 'Lahti', 'Laihia', 'Porvoo',
-                     'Loviisa', 'Uusikaarlepyy', 'Vaasa', 'Närpiö', 'Kaskinen', 'Kristiinankaupunki', 'Seinäjoki'):
+                     'Loviisa', 'Uusikaarlepyy', 'Vaasa', 'Närpiö', 'Kaskinen', 'Kristiinankaupunki', 'Seinäjoki', 'Joensuu', 'Pori', 'Rauma'):
             self.assertIn(f'<th scope="row">{town}</th>', table)
-        # Their only 2026-valid notice left the web 28.12.: named below the table, not as a confirmed ban.
-        for town in ('Pori', 'Rauma', 'Joensuu'):
-            self.assertIn(f'<strong>{town}</strong>', after[firework_bans.TITLE].split('</table>')[1])
+        # 28.-29.12. the last three confirmed: no empty 'earlier years' list may stay behind.
+        self.assertNotIn('aiempina vuosina', after[firework_bans.TITLE])
+        self.assertNotIn('<ul></ul>', after[firework_bans.TITLE])
         towns = [row[0] for row in firework_bans.ROWS]
         self.assertEqual(len(set(towns)), len(towns))
         self.assertEqual(table.count('<tr>'), len(towns) + 1)

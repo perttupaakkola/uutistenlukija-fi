@@ -59,6 +59,7 @@ Ilotulitus tai pyroshow on ilmoitettu 83 kunnassa. Lahden, Jyväskylän ja Joens
 | [Kuopio](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#kuopio) | Klo 22 ilotulitus | Bellanranta |
 | [Kuopio](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#kuopio) | Klo 18 tapahtuma alkaa, 19 ilotulitus | Kaislastenlahti |
 | [Kuopio](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#kuopio) | Klo 21 ilotulitus järven rannalla | Kivennapa |
+| [Kuopio](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#kuopio) | Klo 21 ilotulitus | Rahusenkangas, Pitkälammen ranta |
 | [Kurikka](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#kurikka) | Klo 20 alkaen ilotulitus | Kiuaskallio |
 | [Kuusamo](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#kuusamo) | Klo 17–18 lasten juhla ja ilotulitus, toinen ilotulitus 1.1. klo 00.00 | Ruka, Rukan Salonki |
 | [Laitila](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#laitila) | Klo 18–20 juhla, 19.30 ilotulitus | Wirvoitusjuomatehdas |

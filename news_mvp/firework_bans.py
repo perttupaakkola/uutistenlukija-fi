@@ -20,6 +20,7 @@ _POHJANMAA = ('https://pohjanmaanhyvinvointi.fi/palvelumme/pelastuslaitos/onnett
 _SAVO = ('https://pelastustoimi.fi/pohjois-savo/lomakkeet-ja-ohjeet/ilotulitteet', 'Pohjois-Savon pelastuslaitos')
 _ITA = ('https://pelastustoimi.fi/ita-uusimaa/lomakkeet-ja-ohjeet/ilotulitteet-tehosteet-tulenteko',
         'Itä-Uudenmaan pelastuslaitos')
+_SATAKUNTA = ('https://pelastustoimi.fi/-/turvallisesti-uuteen-vuoteen-', 'Satakunnan pelastuslaitos 29.12.2026')
 _MAP = 'Kartalla rajattu alue kaupungissa.'
 
 ROWS = (
@@ -30,13 +31,17 @@ ROWS = (
      ('https://suomenlinna.fi/tutustu/tapahtumatilat/hinnat-ehdot-ja-luvat/', 'Suomenlinnan hoitokunta')),
     ('Hämeenlinna', 'Keskusta ja linnan alue. Kaupunki ei järjestä omaa ilotulitusta.',
      ('https://www.hameenlinna.fi/tiedotteet/joulun-ja-uudenvuoden-ajan-aukioloajat/', 'Hämeenlinnan kaupunki 9.12.2026')),
+    ('Joensuu', 'Kartan mukaan tori, Vapaudenpuisto ja kaupungintalon ympäristö, lännessä Koulukatuun ja etelässä osin '
+                'Suvantokatuun asti. Kielto on voimassa aina.',
+     ('https://pelastustoimi.fi/-/ilotulitteiden-kaytto-on-kielletty-joensuun-keskustan-torialueella',
+      'Pohjois-Karjalan pelastuslaitos 28.12.2026')),
     ('Jyväskylä', 'Ydinkeskusta: Yliopistonkadun, Harjukadun, Tapionkadun, Puutarhakadun, Tourukadun, Heikinkadun, '
                   'Rantaväylän, Hannikaisenkadun, Haarakadun, Seminaarinkadun ja Vaasankadun rajaama alue.',
      ('https://pelastustoimi.fi/-/ilotulitteiden-kayttokielto-jyvaskylan-keskusta-alueella-3',
       'Keski-Suomen pelastuslaitos 28.12.2026')),
-    ('Kajaani', 'Keskusta-alue ja Kajaaninjoen ympäristö.',
-     ('https://kajaani.fi/tiedotteet/vuodenvaihteen-ilotulituskielto-kaupungin-keskusta-alueella-ja-kajaaninjoen-ymparistossa/',
-      'Kajaanin kaupunki 21.12.2026')),
+    ('Kajaani', 'Keskusta ja Kajaaninjoen ympäristö. Raja kulkee muun muassa Pohjolankadun, Brahenkadun, Ahontien, '
+                'Linnantaustien ja Jokikadun kautta.',
+     ('https://pelastustoimi.fi/-/vuosittainen-ilotulituskielto-vuodenvaihteessa', 'Kainuun pelastuslaitos 28.12.2026')),
     ('Kaskinen', _MAP, _POHJANMAA),
     ('Kemi', 'Sauvosaari.', _LAPPI),
     ('Kittilä, Levi', 'Levikeskuksen eturinteiden alue.',
@@ -63,9 +68,11 @@ ROWS = (
     ('Parainen', 'Kartan mukaan keskustassa Malmin ja Kirkkomalmin alue kirkon ympärillä.', _VARSINAIS),
     ('Pelkosenniemi, Pyhä', 'Koko hiihtokeskuksen alue, myös rinteet.',
      ('https://pyha.fi/fi/tapahtumat/pyhan-uusivuosi-2026-2027', 'Pyhätunturi')),
+    ('Pori', 'Kaupunginosat 1–6, Uudenkoiviston alue ja sataman alue.', _SATAKUNTA),
     ('Porvoo', 'Keskustassa Vanha Porvoo, Linnamäki, empirekaupunginosa ja tori ympäri vuoden, lisäksi Kilpilahden '
                'yritysalue.', _ITA),
     ('Raisio', 'Kartan mukaan keskustan alue Raisiontien molemmin puolin, Nesteentien risteyksestä länteen.', _VARSINAIS),
+    ('Rauma', 'Vanha Rauma ja sataman alue.', _SATAKUNTA),
     ('Salo', 'Kartan mukaan keskusta joen molemmin puolin sekä Lukkarinmäki ja Uskelan kirkon ympäristö.', _VARSINAIS),
     ('Seinäjoki', 'Keskusta, keskussairaalan ympäristö ja teollisuusalue. Kartalla alueeseen kuuluvat muun muassa Marttila, '
                   'Uppa, Jouppi, Huhtala, Kapernaumi, Roves ja Lellunneva.',
@@ -89,18 +96,8 @@ ROWS = (
     ('Varkaus', 'Päiviönsaari.', _SAVO),
 )
 
-LAST_YEAR = (
-    ('Joensuu', 'torin alue keskustassa',
-     ('https://pelastustoimi.fi/-/vuosi-vaihtuu-ilotulitekieltoalue-joensuussa-sailyy',
-      'Pohjois-Karjalan pelastuslaitos 29.12.2025')),
-    # The wellbeing county's notice of 31.12.2024 (always banned here) has left the web; seen gone 28.12.2026.
-    ('Pori', 'kaupunginosat 1–6, Uudenkoiviston alue ja satamat hyvinvointialueen aiemman ohjeen mukaan. Ohje on poistunut '
-             'verkosta, joten varmista asia pelastuslaitokselta',
-     ('https://pelastustoimi.fi/satakunta/ota-yhteytta', 'Satakunnan pelastuslaitoksen yhteystiedot')),
-    ('Rauma', 'Vanha Rauma ja sataman alue',
-     ('https://www.rauma.fi/ajankohtaista/sata-alue-turvallisesti-uuteen-vuoteen-ilotulita-vastuullisesti-valta-vammat-ja-roskispalot/',
-      'Rauman kaupunki 30.12.2025')),
-)
+# Towns whose 2026 notice is not out yet: (town, last year's area, (url, credit)). All were confirmed by 29.12.2026.
+LAST_YEAR = ()
 
 ESPOO = ('https://espoo.oncloudos.com/cgi/DREQUEST.PHP?id=20261775-19&page=meetingitem', 'Espoon kaupunginhallitus 21.12.2026')
 SALES = ('https://tukes.fi/tuotteet-ja-palvelut/rajahteet-ilotulitteet-patruunat-ja-ruuti/ohjeita-ilotulitteiden-myyntiin-ja-varastointiin',
@@ -135,8 +132,7 @@ def section():
         '<div class="guide-summary-table tree-table"><table><caption>Ilotulitteiden kieltoalueet uutenavuotena 2026–2027'
         '</caption><thead><tr><th scope="col">Kunta</th><th scope="col">Missä omia ilotulitteita ei saa ampua</th></tr>'
         f'</thead><tbody>{rows}</tbody></table></div>'
-        '<h3>Kielto aiempina vuosina, vuoden 2026 päätöstä ei löytynyt 28.12.</h3>'
-        f'<ul>{last}</ul>'
+        + (f'<h3>Kielto aiempina vuosina, vuoden 2026 päätöstä ei löytynyt</h3><ul>{last}</ul>' if last else '') +
         '<h3>Espoossa kieltoalueita vasta valmistellaan</h3>'
         '<p>Espoon kaupunginhallitus päätti 21.12.2026 valmistella aloitteen, jossa pelastusviranomaista pyydetään '
         f'määrittämään kieltoalueet ensisijaisesti kaupunkikeskuksiin ({_link(ESPOO)}). Länsi-Uudenmaan pelastuslaitoksen '

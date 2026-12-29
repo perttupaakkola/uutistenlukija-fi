@@ -994,6 +994,41 @@
       "expires_at": "2027-01-01T00:00+02:00"
     },
     {
+      "id": "uv26-imatra-imatrankoski-ohjelma",
+      "town": "Imatra",
+      "locative": "Imatralla",
+      "venue": "Imatrankoski",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Koskinäytös ja ilotulitus",
+          "start": "2026-12-31T20:00+02:00"
+        }
+      ],
+      "programme": "Klo ${s1} koskinäytös ja ilotulitus",
+      "detail": "– kaupungin uudenvuoden koskinäytös ja musiikkiin sovitettu ilotulitus klo ${s1}, musiikkina Finlandia. Sitä ennen jääsoitinkonsertti klo 17 ja juhla Koskenpartaan lavalla klo 19. Paras esteetön katselupaikka on Alapaviljonki (Imatrankoskentie 3). Koskisilta on suljettu liikenteeltä klo 19.30–20.30. Uusi koskinäytös on pe 1.1. klo 14.",
+      "issuer": "Imatran kaupunki / Kansallisihme",
+      "sources": [
+        {
+          "url": "https://www.imatra.fi/uutinen/2026-12/tervetuloa-vastaanottamaan-uusivuosi-imatrankoskelle",
+          "credit": "Imatran kaupunki 28.12.2026"
+        },
+        {
+          "url": "https://kansallisihme.fi/fi/imatrankoski",
+          "credit": "Imatran kaupunki / Kansallisihme"
+        }
+      ],
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 29.12.2026 on the city's own release of 28.12.2026: programme from 17, stage 19, show 20, bridge closed 19.30-20.30.",
+        "review_sha256": "5b0cbc312d2f1191bcaf0109362437559e0f9687e07ac0475e82218d5a7c2f2a"
+      },
+      "checked_at": "2026-12-29T13:20+02:00",
+      "revised_at": "2026-12-29T13:20+02:00",
+      "expires_at": "2027-01-01T00:00+02:00",
+      "supersedes": "uv26-imatra-imatrankoski"
+    },
+    {
       "id": "uv26-mikkeli-kaihu",
       "town": "Mikkeli",
       "locative": "Mikkelissä",
@@ -3929,6 +3964,36 @@
       "revised_at": "2026-12-22T22:36:00+02:00",
       "expires_at": "2027-01-01T00:00+02:00",
       "supersedes": "uv26-kuopio-rahusenkangas"
+    },
+    {
+      "id": "uv26-kuopio-rahusenkangas-vahvistettu",
+      "town": "Kuopio",
+      "locative": "Kuopiossa",
+      "venue": "Rahusenkangas, Pitkälammen ranta",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Ilotulitus",
+          "start": "2026-12-31T21:00+02:00"
+        }
+      ],
+      "programme": "Klo ${s1} ilotulitus",
+      "detail": "– Rahusenkankaan asukasyhdistyksen perinteinen ilotulitus klo ${s1} Pitkälammen rannassa, mukana K-Market Pihlajalaakso.",
+      "issuer": "Rahusenkankaan asukasyhdistys",
+      "sources": [
+        {
+          "url": "https://www.facebook.com/RakAsYhd/posts/1616944120475264",
+          "credit": "Rahusenkankaan asukasyhdistys 10.12.2026"
+        }
+      ],
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 29.12.2026: the association's own post of 10.12.2026 announces the show on New Year's Eve at Pitkalampi; its page text gives klo 21, as did the city decision of 16.11.2026 (18-23 permit). The withheld row uv26-kuopio-rahusenkangas-checked rested on that decision, whose page has left the web.",
+        "review_sha256": "1144680dda9eb63fbb1b000c19b9831648cb6bce709527f38338c871fced2efd"
+      },
+      "checked_at": "2026-12-29T13:20+02:00",
+      "revised_at": "2026-12-29T13:20+02:00",
+      "expires_at": "2027-01-01T00:00+02:00"
     },
     {
       "id": "uv26-maarianhamina-miramarpuisto-checked",
