@@ -69,7 +69,8 @@ class BreachSelectionTests(unittest.TestCase):
     def test_denied_leak_is_not_reported_as_exposed_data(self):
         body = ('Kaupungin järjestelmässä havaittiin tietoturvaloukkaus. '
                 'Henkilötietoja ei ole vuotanut. Aineistot eivät ole vaarantuneet.')
-        self.assertEqual(consequence.breach('Tietoturvaloukkaus kaupungin järjestelmässä', body), '')
+        # Since 29 Dec the breach itself is still news; only the leak is denied.
+        self.assertEqual(consequence.breach('Tietoturvaloukkaus kaupungin järjestelmässä', body), 'reported')
 
     def test_downloaded_personal_data_is_exposed_not_an_outage(self):
         # 25 Dec 07:34 UTC: Soite's release scored 5 as an outage and lost the slot to Helsinki's 5.
@@ -85,8 +86,8 @@ class BreachSelectionTests(unittest.TestCase):
         for sentence, expected in (
                 ('Asiakkaiden henkilötiedot on varastettu.', 'exposed'),
                 ('Murtautuja on kopioinut hen\u00adki\u00adlö\u00adtie\u00adto\u00adja.', 'exposed'),
-                ('Murtautuja ei ole ladannut tietoja.', ''),
-                ('Jos olet ladannut lomakkeelta tietoja, vaihda salasana.', '')):
+                ('Murtautuja ei ole ladannut tietoja.', 'reported'),
+                ('Jos olet ladannut lomakkeelta tietoja, vaihda salasana.', 'reported')):
             with self.subTest(sentence):
                 self.assertEqual(consequence.breach(title, start + sentence), expected)
 

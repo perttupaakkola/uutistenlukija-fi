@@ -152,6 +152,26 @@ def police_available(store, packet, now):
     return count < POLICE_PER_DAY
 
 
+BREACH_PER_DAY = 2
+
+
+def breach_available(store, packet, now):
+    """At most two breach stories in 24 h. In December 2026 one supplier's breach (Basware) was reported
+    by a dozen cities and welfare areas, each in a release of its own that is news where it lives."""
+    if not consequence.breach_story(packet):
+        return True
+    current = datetime.fromtimestamp(now, timezone.utc)
+    since = current - timedelta(hours=24)
+    count = 0
+    for created_at, raw in store.db.execute(
+            'SELECT created_at,packet FROM jobs WHERE created_at>=?',
+            ((since.date() - timedelta(days=1)).isoformat(),)):
+        prior = json.loads(raw)
+        count += (prior.get('fixture') is not True and since < timestamp(created_at) <= current and
+                  bool(consequence.breach_story(prior)))
+    return count < BREACH_PER_DAY
+
+
 def routine_weather(packet):
     """A yellow FMI notice. Orange and red warnings are never limited."""
     if (packet.get('publication_basis') or {}).get('provider') != 'fmi-warnings':

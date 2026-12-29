@@ -419,6 +419,9 @@ def _live_tick(config_path):
                 if not selection.police_available(store, packet, now):
                     selection.record(store, job_id, failure_key, now, 'held', reason='police-daily-limit')
                     continue
+                if not selection.breach_available(store, packet, now):
+                    selection.record(store, job_id, failure_key, now, 'held', reason='breach-daily-limit')
+                    continue
                 provider = (packet.get('publication_basis') or {}).get('provider', 'explicit')
                 try:
                     if packet.get('kind') == 'explainer':

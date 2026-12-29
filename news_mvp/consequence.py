@@ -112,13 +112,27 @@ _MULTIDAY_CLOSURE = re.compile(
 _TRANSPORT_START_OR_VERSION = re.compile(
     r"(?:viimeisin versio |Tilanne alkaa )(\d+\.\d+\.20\d\d klo \d\d\.\d\d) \(Suomen aika\)")
 _OPEN_TRAFFIC_TTL = timedelta(hours=4)
-_BREACH = re.compile(r"tietoturva(?:loukkau|poikkeam|hyökkäy)|tietomur|tietovuo|kyberhyökkäy", re.I)
-_BREACH_HAPPENED = re.compile(
+_BREACH = re.compile(r"tietoturva(?:loukkau|poikkeam|hyökkäy)|tietosuojaloukkau|tietomur|tietovuo|kyberhyökkäy", re.I)
+_BREACH_TOLD = re.compile(  # for a release whose headline does not name the breach
     r"\b(?:havait(?:tu|tiin|un)|tapahtu(?:nut|i)\b|ilmoitt(?:anut|i)\b|kohdistu(?:nut|i)\b|"
     r"päätynyt|pääs(?:syt|tä) käsiksi|vuotan(?:ut|ee)|joutun(?:ut|ee)|epäillyn (?:tieto|kyber))", re.I)
+# Signs of an actual event, not a list of the known ways to tell one: what was noticed, who was hit,
+# who was told, what is being looked into.
+_BREACH_HAPPENED = re.compile(
+    r"\b(?:havai(?:t(?:tu|tiin|un|si|sivat)|nnut|nneet)|todet(?:tu|tiin)|tapahtu(?:nut|nee\w*|i)\b|"
+    r"ilmoitt(?:anut|i)\b|kohdistu(?:nut|nee\w*|i)\b|kohtee(?:na|ksi)\b|kosk(?:ee|i|enut)\b|"
+    r"aiheut(?:ti|tanut|unut|ui)\b|pää(?:tynyt|tyi|dy)|pääs(?:syt|tä) käsiksi|vuotan(?:ut|ee)|joutu(?:nut|nee|i\b)|"
+    r"tietoon(?:sa|mme)?\b|sai tiedon|saanut tiedon|selvitetään|selvittää|tutkitaan|tutkintapyyn|rikosilmoitu|"
+    r"tietosuojavaltuutetulle|epäillyn (?:tieto|kyber))", re.I)
 _BREACH_BACKGROUND = re.compile(
-    r"harjoitu|webinaar|koulutu|\bopas|vinki|varautu|varaudu|viikko|kysely|hank(?:e|kee)|strateg|"
-    r"tilasto|katsau|rapor|tutkimu|palkin|palaut(?:et|u)", re.I)
+    # Not "koulutuksen toimiala", "raportointijärjestelmä" or "tutkimustulokset": those are where it happened.
+    r"harjoitu|webinaar|koulutu(?!skuntayht|ksen toimial)|\bopas|vinki|varautu|varaudu|viikko|kysely|hank(?:e|kee)|"
+    r"strateg|tilasto|katsau|rapor(?!tointi)|tutkimu(?!stulo)|palkin|tunnustus|palaut(?:et|u)|"
+    r"väitös|seminaar|kutsu\b|\bohje|toimintaohje|\bneuvo(?:t|ja|a)?\b|\bKKO\b|\bKHO\b|toimi näin|\bnäin\b|\?|\buhka|\buhat|lakimuutos|lakiesity|"
+    r"hallituksen esity|valtuutettu:|kirjallinen kysymys|oikeus\b|oikeuden\b|valitu[sk]|syyte|rikosvahin|"
+    # Several breaches at once are a phenomenon: "Tietomurrot yleistyvät", "kyberhyökkäysten määrä".
+    r"tietomur(?:rot|to(?:ja|jen|ihin)|roi)|tietovuo(?:dot|to(?:ja|jen|ihin)|doi)|"
+    r"(?:loukkau|hyökkäy)(?:kset|ksi|sten|ksien)|tietoturvapoikkeam(?:at|ia|ien|ista)\b", re.I)
 _EXPOSED = re.compile(
     r"(?:tieto(?:ja|jen|nsa)?|tiedot|aineisto\w*|henkilötunnu\w*)\b.{0,90}\b(?:päätynyt|vuotan\w*|vaarantu\w*)|"
     r"pääs(?:syt|tä) käsiksi|\bvuotan(?:ut|eet|ee\w*)\b.{0,60}(?:tieto|aineisto|henkilötunnu)", re.I)
@@ -129,10 +143,30 @@ _TAKEN = re.compile(
     r".{0,60}\b(?:\w*tieto(?:ja|jen|nsa|jaan)?|\w*tiedot|aineisto\w*|henkilötunnu\w*)\b|"
     r"\b(?:\w*tieto(?:ja|jen)|\w*tiedot|aineisto\w*|henkilötunnu\w*)\b.{0,60}"
     r"\b(?:varastet(?:tu|tiin)|on (?:ladattu|kopioitu|viety))\b", re.I)
+# "Tietomurto koski Varhan toimittajatietoja", "työntekijä on katsellut henkilötietoja": data that was
+# hit, seen or lost is exposed data, whichever verb the issuer picks.
+_HELD_DATA = (r"(?:\w*tieto(?:ja|jen|nsa|jaan|jensa|ihin)|\w*tie(?:dot|toihinsa|doista|doissa)|aineisto\w*|"
+              r"henkilötunnu\w*|\w*tilinumero\w*|asiakirj\w*|potilaskirj\w*|tiedosto\w*)")
+_BREACH_ACT = r"(?:tietoturva(?:loukkau|poikkeam|hyökkäy)|tietosuojaloukkau|tietomur|tietovuo|kyberhyökkäy)\w*"
+_HIT = re.compile(
+    r"\b" + _HELD_DATA + r"\b.{0,90}\b(?:joutu(?:nut|neet|nee\w*|i|ivat|a)|pääty(?:i|ivät|ä|nee\w*|neet)|altistu\w*|"
+    r"vuoti(?:vat)?|vuotaa|näkyvi(?:llä|in|ssä)|nähtävi(?:llä|lle)|kats(?:el|o)\w*|kadon(?:nut|neet)|kadoksissa|varastet\w*)\b|"
+    r"\b(?:kats(?:el|o)(?:nut|neet|ut|lut|lleet|ltu|ttu|i|ivat)|kats(?:ellut|elleet|eltu|ottu|eli|elivat))\b.{0,90}\b" + _HELD_DATA + r"\b|"
+    r"\b" + _BREACH_ACT + r"\b.{0,40}\b(?:kosk(?:ee|i|enut)|kohdistu\w*|kohtee(?:na|ksi))\b.{0,90}\b" + _HELD_DATA + r"\b|"
+    r"\b" + _HELD_DATA + r"\b.{0,40}\bkohdistu\w*\b.{0,40}\b" + _BREACH_ACT + r"|"
+    r"\b(?:joutu|pääty|pääs)\w*\b.{0,60}\b(?:vääriin käsiin|(?:ulkopuolis|sivullis)\w* (?:haltuun|käsiin|tietoon))", re.I)
 _IF = re.compile(r"^\W*(?:jos|mikäli)\b", re.I)
-_NEGATED = re.compile(r"\b(?:ei|eivät|eikä)\b", re.I)
-_STOPPED = re.compile(r"pois käytöstä|viiväst|viivet|estää|keskeyt|käyttökatko|suljet|"
+_NEGATED = re.compile(r"\b(?:ei|eivät|eikä|epätodennäköis\w*)\b", re.I)
+_STOPPED = re.compile(r"pois käytöstä|viiväst|viivet|estää|estänyt|keskeyt|käyttökatko|suljet|"
+                      r"rajan(?:nut|neet)\b.{0,40}käyttö|käyttö\w*\b.{0,30}\brajoitet|"
                       r"\bei(?:vät)? ole käytettävissä", re.I)
+# "Hyvinvointialueella epäillään tietoturvaloukkausta", "tietomurtoepäily": an organisation's own
+# suspicion of an event. A person is suspected "tietomurrosta", and "poliisi epäilee" stays held.
+_BREACH_SUSPICION = re.compile(
+    r"\bepäillään\s+(?:[\w-]+\s+){0,2}?(?:tietoturvaloukkausta|tietoturvapoikkeamaa|tietosuojaloukkausta|"
+    r"tietomurtoa|tietovuotoa|kyberhyökkäystä|tietomurroksi|tietoturvaloukkaukseksi|kyberhyökkäykseksi)\b|"
+    r"\bon syytä epäillä\s+(?:tietomurtoa|tietoturvaloukkausta|tietovuotoa|kyberhyökkäystä)\b|"
+    r"\b(?:tietomurto|tietovuoto|tietoturvaloukkaus|kyberhyökkäys)epäily\w*", re.I)
 
 
 # The state's own wording for an incident ("epäilty alueloukkaus"). It accuses no person, so it
@@ -254,21 +288,28 @@ def is_police(provider):
 
 
 def breach(title, body):
-    """A breach the issuer reports as its own event: 'exposed', 'disrupted' or ''.
+    """A breach the issuer reports as its own event: 'exposed', 'disrupted', 'reported' or ''.
 
     Guidance, exercises, statistics and restored services are not new breaches, and a sentence that
     denies a leak ("tietoja ei ole vuotanut") never counts as exposure.
+
+    The words only grade the event. On 29 Dec 2026 Varha's and Kuopio's releases passed for no news
+    at all, because neither used a known wording for a leak or an outage. Of 48 real releases by public
+    bodies since 2020 it missed 29. A breach in the headline is now news by itself.
     """
     title, body = title.replace("\u00ad", ""), body.replace("\u00ad", "")  # ePressi hyphenates words
     lead = title + "\n" + body[:700]
-    if (not _BREACH.search(lead) or not _BREACH_HAPPENED.search(body)
-            or _BREACH_BACKGROUND.search(title)):
+    named = _BREACH.search(title)
+    if (not _BREACH.search(lead) or _BREACH_BACKGROUND.search(title)
+            or not (_BREACH_HAPPENED.search(title + "\n" + body) if named else _BREACH_TOLD.search(body))):
         return ""
     sentences = re.split(r"(?<=[.!?])\s+|\n", title + "\n" + body)
-    if any((_EXPOSED.search(part) or (_TAKEN.search(part) and not _IF.search(part)))
+    if any((_EXPOSED.search(part) or ((_TAKEN.search(part) or _HIT.search(part)) and not _IF.search(part)))
            and not _NEGATED.search(part) for part in sentences):
         return "exposed"
-    return "disrupted" if _STOPPED.search(body) else ""
+    if _STOPPED.search(body):
+        return "disrupted"
+    return "reported" if named else ""
 
 
 # Danger to everyone in an area, told by the body responsible. On 10 Dec 2026 Huittinen told a
@@ -335,6 +376,29 @@ def _danger_hold(text):
     return hold(text if _CRIME.search(text) else _CAUSE_SUSPECTED.sub(" ", text))
 
 
+# In a release about a breach "epäillä" is mostly advice ("Jos epäilee tietojensa väärinkäyttöä") or
+# the breach itself. It is an allegation when the sentence also has somebody to accuse.
+_ACCUSED = re.compile(
+    r"\b(?:\w*(?:j|kk)(?:aa|ää)|\w*mies(?:tä|ten)|naista|henkilöä|lääkäriä|virkamiestä)\b|poliis\w* (?:\w+ ){0,2}epäil|syyttäj|"
+    r"\bepäil(?:ty(?:ä|jä|nä)?|lyn|lylle|lyt)\b|vangit|vangin|pidätet|kiinni otet|otettu kiinni", re.I)
+
+
+def _breach_hold(text):
+    """The ordinary hold, without the doubts in a breach release that accuse nobody."""
+    parts = re.split(r"(?<=[.!?])\s+|\n", text)
+    return hold("\n".join(part if _ACCUSED.search(part) and not _IF.search(part) else re.sub(r"\bepäil\w*", " ", part, flags=re.I)
+                          for part in parts))
+
+
+def breach_story(packet):
+    """What breach() says of a packet's primary; '' for sources with rules of their own."""
+    primary = (packet.get("sources") or [{}])[0]
+    provider = (packet.get("publication_basis") or {}).get("provider")
+    if is_police(provider) or provider in ("fmi-warnings", "fintraffic-traffic", "stat", "earnings", "weekly-economy"):
+        return ""
+    return breach(primary.get("title", ""), primary.get("text", ""))
+
+
 def wire_rank(title, lead=""):
     """How urgently a press-wire item must be opened: 5 state incident, 4 breach, 0 ordinary.
 
@@ -348,7 +412,7 @@ def wire_rank(title, lead=""):
     if public_danger(title, lead) in ("water", "emergency"):
         return 5
     if not _BREACH_BACKGROUND.search(title) and (
-            _BREACH.search(title) or (_BREACH.search(lead) and _BREACH_HAPPENED.search(lead)
+            _BREACH.search(title) or (_BREACH.search(lead) and _BREACH_TOLD.search(lead)
                                       and not re.search(r"muistutta|neuvo|ohje", title, re.I))):
         return 4
     return 0
@@ -357,7 +421,7 @@ def wire_rank(title, lead=""):
 def hold(text):
     """Headlines are negative signals only, never evidence for publication."""
     text = text.replace("\u00ad", "")  # ePressi hyphenates words
-    if _RISK.search(_STATE_SUSPICION.sub(" ", text)):
+    if _RISK.search(_BREACH_SUSPICION.sub(" ", _STATE_SUSPICION.sub(" ", text))):
         return "sensitive-or-unverified"
     if _ENDED.search(text) and not (
             _ONGOING_OUTAGE.search(text)
@@ -694,7 +758,7 @@ def assess(packet, now, events=()):
               or basis.get("provider") in ("fmi-warnings", "fintraffic-traffic", "stat", "earnings", "weekly-economy")
               else public_danger(title, body))
     danger = ("" if police else hold(basis.get("topic_title", ""))
-              or (_danger_hold(text) if hazard else hold(text)))
+              or (_danger_hold(text) if hazard else _breach_hold(text) if breach_story(packet) else hold(text)))
     if key and key in events:
         danger = "duplicate-event"
     elif packet.get("kind") == "explainer" and (
@@ -783,11 +847,16 @@ def assess(packet, now, events=()):
             consequence = ("Tap water in a named area is unsafe or safe again" if water else
                            "A fire, collapse or accident closes or empties a named place")
         elif breached == "exposed":
-            audience = (2, "People whose personal data may be in the wrong hands")
+            audience = (2, "People or companies whose data may be in the wrong hands")
             pressure = (2, "Data already exposed")
             addition = (2, "State whose data, what data and what is still being investigated")
             action = (1, "Watch for misuse of the exposed data")
-            consequence = "Personal data held by a public body has leaked"
+            consequence = "Data held by a public body has been exposed"
+        elif breached == "reported":
+            audience = (1, "Users, customers or partners of the public body")
+            pressure = (2, "Security breach under investigation")
+            addition = (2, "State which system, since when, what is ruled out and what is still unknown")
+            consequence = "A public body reports a security breach in its own or a supplier's system"
         elif breached:
             audience = (1, "Payees, customers or partners of the public body")
             pressure = (2, "Service interrupted")
