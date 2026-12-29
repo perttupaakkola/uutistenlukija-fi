@@ -70,7 +70,7 @@ class GuideRenderCache(unittest.TestCase):
     def test_changed_formatter_is_used_after_a_warm_render(self):
         body = '<h2>Paikkakunta</h2>'
         guide_ui.readable_tables(body)
-        with patch.object(site, 'headline_html', side_effect=lambda text: text.upper()):
+        with patch.object(site, 'esc', side_effect=lambda text: text.upper()):
             self.assertIn('<h2>PAIKKAKUNTA</h2>', guide_ui.readable_tables(body))
         self.assertIn('<h2>Paikkakunta</h2>', guide_ui.readable_tables(body))
 

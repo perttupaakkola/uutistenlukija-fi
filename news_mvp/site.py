@@ -1651,6 +1651,7 @@ def page(title, body, canonical_path=None, head_meta="", readability_present=Tru
     if guide_surface:
         # Print classes live in the shared stylesheet, outside print media.
         guide_script = '<script data-reader-module="guide-print">' + bundle_io.read_text(ROOT / 'static/guide-print.js') + '</script>'
+        guide_script += '<script data-reader-module="guide-hyphens">' + bundle_io.read_text(ROOT / 'static/guide-hyphens.js') + '</script>'
     banner = "" if public else '<div class="preview">Yksityinen esikatselu · ei julkaistu</div>'
     consent = (bundle_io.read_text(ROOT / "static/consent.html") if public else "")
     if public:
