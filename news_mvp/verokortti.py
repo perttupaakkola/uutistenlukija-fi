@@ -762,7 +762,6 @@ def guide(path, origin):
         'name': 'Verokortti 2027: tuloveroasteikko, palkansaajan maksut ja eurolaskelmat (2026–2027)',
         'description': description, 'url': origin + path, 'dateModified': UPDATED, 'inLanguage': 'fi',
         'creator': {'@type': 'Organization', 'name': 'Verohallinto', 'url': 'https://www.vero.fi/'},
-        'license': 'Julkista viranomaistietoa.',
         'isBasedOn': [
             VERO_CARD_SOURCE, VERO_BASIS_SOURCE, VERO_SCALE_2027_SOURCE,
             FINLEX_SCALE_2026_SOURCE, VERO_SOCIAL_SOURCE, STM_UNEMPLOYMENT_SOURCE,

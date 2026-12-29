@@ -18,7 +18,7 @@ from . import kunnallisvero, wanhat
 from .guide_ui import table_roles
 
 DATA_PATH = Path(__file__).resolve().parents[1] / 'data/hiihtoloma_2027.json'
-UPDATED = '2026-12-29'
+UPDATED = '2026-12-30'
 CSV_NAME = 'hiihtoloma-2027.csv'
 OPH_SOURCE = 'https://www.oph.fi/fi/uutiset/2026/koulujen-tyo-ja-loma-ajat-lukuvuonna-2026-2027'
 START_ENDS = date(2027, 1, 11)
@@ -369,12 +369,8 @@ def guide(path, origin, now):
         'url': origin + path,
         'dateModified': UPDATED,
         'inLanguage': 'fi',
-        'creator': {
-            '@type': 'Organization',
-            'name': 'Opetushallitus ja Suomen kunnat',
-            'url': 'https://www.oph.fi/',
-        },
-        'license': 'Julkista viranomaistietoa.',
+        # We compiled the table; the municipalities' own pages are its sources (isBasedOn).
+        'creator': {'@type': 'Organization', 'name': 'Uutistenlukija', 'url': origin + '/'},
         'isBasedOn': source_urls,
         'temporalCoverage': '2026/2027',
         'spatialCoverage': 'Suomi',

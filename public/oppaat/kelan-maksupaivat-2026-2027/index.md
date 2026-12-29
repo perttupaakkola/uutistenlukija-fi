@@ -155,7 +155,7 @@ Monessa kunnassa edellisenä vuonna syntyneen lapsen raha haetaan heti vuoden al
 | [Ylitornio](https://ylitornio.fi/asuminen-ja-ymparisto/asuminen-ja-yhteisollisyys/vauvaraha/) | 2 500 €. 500 € vuodessa viiden vuoden ajan. |
 | [Äänekoski](https://aanekoski.fi/uudet-asukkaat/aanekoskelaisen-edut) | 100 €. Annetaan neuvolassa, ei tarvitse hakea. |
 
-Summat on luettu kuntien omilta sivuilta, päätöksistä ja talousarvioista 28.12.2026; kunnan nimestä pääsee lähteeseen. Jos rivillä lukee vain vuosi 2026, kunta ei ollut vielä kertonut vuonna 2027 syntyvien summaa. [Kuntaliiton vuoden 2025 selvityksen](https://www.kuntaliitto.fi/tiedotteet/2025/vauvarahaa-maksavien-kuntien-maara-kasvussa) mukaan vauvarahaa maksoivat myös Karvia, Kolari, Kuhmoinen, Pello ja Perho, mutta niiden omilta sivuilta emme löytäneet ajantasaista summaa.
+Summat on luettu kuntien omilta sivuilta, päätöksistä ja talousarvioista 28.12.2026; kunnan nimestä pääsee lähteeseen. Jos rivillä lukee vain vuosi 2026, kunta ei ollut vielä kertonut vuonna 2027 syntyvien summaa. [Kuntaliiton vuoden 2025 selvityksen](https://www.kuntaliitto.fi/tiedotteet/2025/vauvarahaa-maksavien-kuntien-maara-kasvussa) mukaan vauvarahaa maksoivat myös Karvia, Kolari, Kuhmoinen, Pello ja Perho, mutta niiden omilta sivuilta emme löytäneet ajantasaista summaa. [Lataa taulukko (CSV)](https://uutistenlukija.fi/oppaat/kelan-maksupaivat-2026-2027/vauvaraha-2027.csv)
 
 **Verotus:** useimmat kunnat ilmoittavat vauvarahan veronalaiseksi tuloksi, ja hakemukseen tarvitaan usein [etuusverokortti](https://uutistenlukija.fi/oppaat/verokortti-2027/) OmaVerosta ([Kittilän ohje](https://kittila.fi/odotus-ja-vauva-aika)). Miehikkälän lahjaraha ei ole kunnan mukaan veronalaista tuloa ([Miehikkälä](https://www.miehikkala.fi/asuminen/lainat-ja-avustukset/lahja-lapselle/)).
 
@@ -194,6 +194,7 @@ Sivu kertoo säännölliset maksupäivät. Oma maksupäiväsi voi poiketa, jos t
 ## Ladattavat tiedostot
 
 - [Lataa CSV (kelan-maksupaivat-2027.csv)](https://uutistenlukija.fi/oppaat/kelan-maksupaivat-2026-2027/kelan-maksupaivat-2027.csv)
+- [Lataa CSV (vauvaraha-2027.csv)](https://uutistenlukija.fi/oppaat/kelan-maksupaivat-2026-2027/vauvaraha-2027.csv)
 - [Kelan maksupäivät 2027 (iCalendar)](https://uutistenlukija.fi/kalenteri/kelan-maksupaivat-2027.ics)
 
 ## Jatka lukemista
@@ -206,6 +207,6 @@ Sivu kertoo säännölliset maksupäivät. Oma maksupäiväsi voi poiketa, jos t
 - [Talousuutiset](https://uutistenlukija.fi/categories/talous/)
 - [Uudenvuoden ilotulitukset 2026](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/)
 - [Joulumarkkinat 2026](https://uutistenlukija.fi/oppaat/joulumarkkinat-2026/)
+- [Avoimet ovet 2027](https://uutistenlukija.fi/oppaat/avoimet-ovet-2027/)
 - [Joulukuusen keräys 2027](https://uutistenlukija.fi/oppaat/joulukuusen-kerays-2027/)
-- [Koulut alkavat 4.–11.1.2027](https://uutistenlukija.fi/oppaat/koulujen-loma-ajat-2026-2027/)
 - [Kaikki oppaat](https://uutistenlukija.fi/oppaat/)

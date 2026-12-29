@@ -9,7 +9,6 @@ from datetime import date
 from pathlib import Path
 
 DATA_PATH = Path(__file__).resolve().parents[1] / 'data/wanhat_2027.json'
-UPDATED = '2026-12-29'
 LAST_DAY = date(2027, 2, 25)  # Sonkajärvi's penkkarit; the section leaves the guide after this day
 SECTION = 'Wanhojen tanssit ja penkkarit 2027: päivät ja kellonajat paikkakunnittain'
 HELSINKI_PARADE = 'https://myhelsinki.fi/fi/events/penkkarit-2027'
@@ -103,7 +102,9 @@ def _other_bench_days(rows):
     days = {}
     for row in rows:
         if row['penkkarit'] and row['penkkarit']['pvm'] != PENKKARIT.isoformat():
-            days.setdefault(row['penkkarit']['pvm'], []).append(row['kunta'])
+            # one school of many: name it, the other schools of the city may keep 11 February
+            town = 'Jyväskylä (normaalikoulu)' if row['koulu'] == 'Jyväskylän normaalikoulu' else row['kunta']
+            days.setdefault(row['penkkarit']['pvm'], []).append(town)
     return ', '.join(f'{_join(sorted(set(towns), key=_name_key))} {_day(day)}' for day, towns in sorted(days.items()))
 
 

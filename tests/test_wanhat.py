@@ -21,7 +21,7 @@ class Wanhat(unittest.TestCase):
 
     def test_every_school_has_a_real_town_a_source_and_a_school_day(self):
         towns = {row['kunta'] for row in kunnallisvero.load_data()}
-        self.assertGreaterEqual(len(self.rows), 110)
+        self.assertGreaterEqual(len(self.rows), 122)
         self.assertEqual(len({(r['kunta'], r['koulu']) for r in self.rows}), len(self.rows))
         for row in self.rows:
             self.assertIn(row['kunta'], towns)
@@ -49,6 +49,7 @@ class Wanhat(unittest.TestCase):
             self.assertIn(town, some)
         self.assertIn('Kaustinen to 4.2.', self.text)
         self.assertIn('Sonkajärvi to 25.2.', self.text)
+        self.assertIn('Jyväskylä (normaalikoulu) pe 5.2.', self.text)
 
     def test_one_line_tells_day_clock_audience_and_place(self):
         self.assertIn('Kallion lukio: penkkarit to 11.2., tanssit pe 19.2. klo 14.00 koululle (Paasitorni); '

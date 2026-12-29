@@ -49,7 +49,7 @@ Terveyskeskuslääkärin käynti maksaa 1.1.2027 alkaen **31,00 euroa** lähes k
 | [Vantaa ja Kerava](https://vakehyva.cloudnc.fi/fi-FI/Toimielimet/Aluevaltuusto/Kokous_8122026/Sosiaali_ja_terveydenhuollon_asiakasmaks(31149)) | 30,20 € | 28,00 € |
 | [Varsinais-Suomi](https://www.varha.fi/fi/ajankohtaista/varhan-asiakasmaksuihin-muutoksia-vuodelle-2027) | 31,00 € | ei vielä kerrottu |
 
-Hinnat on luettu alueiden omista hinnastoista, päätöksistä ja tiedotteista 28.12.2026; alueen nimestä pääsee lähteeseen. Maaliskuun hinta puuttui vielä 8 alueelta: osa ei ole kertonut sitä, ja Lapissa ja Pohjois-Pohjanmaalla aluehallitus päättää siitä myöhemmin.
+Hinnat on luettu alueiden omista hinnastoista, päätöksistä ja tiedotteista 28.12.2026; alueen nimestä pääsee lähteeseen. Maaliskuun hinta puuttui vielä 8 alueelta: osa ei ole kertonut sitä, ja Lapissa ja Pohjois-Pohjanmaalla aluehallitus päättää siitä myöhemmin. [Lataa taulukko (CSV)](https://uutistenlukija.fi/oppaat/elakkeet-2027/terveyskeskusmaksut-2027.csv)
 
 ### Takuueläkkeen saaja voi päästä lääkäriin ilmaiseksi
 
@@ -136,6 +136,10 @@ Ei. Kela ja työeläkelaitokset tekevät indeksikorotukset automaattisesti tammi
 
 Sivu kertoo sosiaali- ja terveysministeriön sekä Kelan vahvistamat vuoden 2027 indeksit, ikärajat ja täydet euromäärät bruttona ennen veroja. Oma kansaneläke, asumistuki tai toimeentulotuki riippuu muista tuloista ja asumisesta, ja käteen jäävä summa määräytyy oman veroprosentin mukaan. Tarkat henkilökohtaiset euromäärät selviävät Kelan ja oman työeläkelaitoksen päätöksistä.
 
+## Ladattavat tiedostot
+
+- [Lataa CSV (terveyskeskusmaksut-2027.csv)](https://uutistenlukija.fi/oppaat/elakkeet-2027/terveyskeskusmaksut-2027.csv)
+
 ## Jatka lukemista
 
 - [Verokortti 2027](https://uutistenlukija.fi/oppaat/verokortti-2027/)
@@ -147,5 +151,5 @@ Sivu kertoo sosiaali- ja terveysministeriön sekä Kelan vahvistamat vuoden 2027
 - [Uudenvuoden ilotulitukset 2026](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/)
 - [Kauppojen aukioloajat uutenavuotena](https://uutistenlukija.fi/oppaat/joulu-2026/)
 - [Joulumarkkinat 2026](https://uutistenlukija.fi/oppaat/joulumarkkinat-2026/)
-- [Joulukuusen keräys 2027](https://uutistenlukija.fi/oppaat/joulukuusen-kerays-2027/)
+- [Avoimet ovet 2027](https://uutistenlukija.fi/oppaat/avoimet-ovet-2027/)
 - [Kaikki oppaat](https://uutistenlukija.fi/oppaat/)

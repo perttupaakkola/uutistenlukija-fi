@@ -461,6 +461,11 @@ def discover(config, now=None, excluded=(), errors=None, provider_only=None):
                 rows = []
         elif provider in RSS_PROVIDERS:
             rows = rss_candidates(raw, spec, provider, now, excluded)
+            if provider not in POLICE_PROVIDERS:
+                # Only the first three are opened, and slots can be a day apart: a breach, an incident, a
+                # danger or a dated change must not wait behind three newer notices. The rest keep feed order.
+                from .consequence import preview
+                rows.sort(key=lambda row: -max(preview(row), 3))
             if provider in POLICE_PROVIDERS:
                 # Only the first three are opened: a killing must not wait behind three newer advisories.
                 from .consequence import police_event

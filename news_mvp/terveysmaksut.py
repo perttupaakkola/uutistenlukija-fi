@@ -1,10 +1,13 @@
 """Health-centre fees 2027 by wellbeing services county, from each county's own price list or decision."""
+import csv
 import html
+import io
 import json
 from pathlib import Path
 
 DATA = Path(__file__).resolve().parents[1] / 'data/terveysmaksut_2027.json'
 UPDATED = '2026-12-29'
+CSV_NAME = 'terveyskeskusmaksut-2027.csv'
 SECTION = 'Terveyskeskusmaksu 2027: paljonko lääkärikäynti maksaa hyvinvointialueittain?'
 STM = 'https://valtioneuvosto.fi/-/1271139/sote-asiakasmaksuihin-indeksitarkistuksia-vuoden-2027-alussa-maksukatto-pysyy-ennallaan'
 STM_MARCH = ('https://stm.fi/documents/1271139/1373796/Terveydenhuollon_asiakasmaksuihin_ehdotetut_muutokset.pdf/'
@@ -17,8 +20,24 @@ SOITE = 'https://soite.fi/wp-content/uploads/2026/12/Asiakas_ja_potilasmaksuhinn
 JANUARY_MAX, MARCH_MAX = '31,00', '37,20'
 
 
+def _data():
+    return json.loads(DATA.read_text(encoding='utf-8'))
+
+
 def areas():
-    return json.loads(DATA.read_text(encoding='utf-8'))['areas']
+    return _data()['areas']
+
+
+def csv_data():
+    """One row per county. An untold March price stays empty and its reason is in the note."""
+    value = _data()
+    output = io.StringIO(newline='')
+    writer = csv.writer(output, delimiter=';', lineterminator='\n')
+    writer.writerow(('hyvinvointialue', 'laakarikaynti_1_1_2027_eur', 'laakarikaynti_1_3_2027_eur',
+                     'huomautus', 'lahde_url', 'tarkistettu'))
+    for row in value['areas']:
+        writer.writerow((row['alue'], row['tammi'], row['maalis'] or '', row['huom'], row['lahde'], value['checked']))
+    return output.getvalue()
 
 
 def _price(value):
@@ -63,7 +82,8 @@ def section():
         f'<th scope="col">1.3.2027 alkaen</th></tr></thead><tbody>{body}</tbody></table></div>'
         '<p>Hinnat on luettu alueiden omista hinnastoista, päätöksistä ja tiedotteista 28.12.2026; alueen nimestä pääsee '
         f'lähteeseen. Maaliskuun hinta puuttui vielä {len(pending)} alueelta: osa ei ole kertonut sitä, ja Lapissa ja '
-        'Pohjois-Pohjanmaalla aluehallitus päättää siitä myöhemmin.</p>'
+        'Pohjois-Pohjanmaalla aluehallitus päättää siitä myöhemmin. '
+        f'<a href="/oppaat/elakkeet-2027/{CSV_NAME}" download>Lataa taulukko (CSV)</a></p>'
         '<h3>Takuueläkkeen saaja voi päästä lääkäriin ilmaiseksi</h3>'
         '<p>Ainakin kolme aluetta on päättänyt, ettei takuueläkkeen saaja maksa terveyskeskuslääkäristä:</p><ul>'
         f'<li><strong>Länsi-Uusimaa</strong>: käynnit muuttuvat maksuttomiksi 1.1.2027 ({_link(LUVN, "Länsi-Uudenmaan hyvinvointialue 18.12.2026")}).</li>'

@@ -205,7 +205,6 @@ def guide(path, origin):
         'name': 'Kuntien tuloveroprosentit 2026–2027', 'description': description,
         'url': origin + path, 'dateModified': UPDATED, 'inLanguage': 'fi',
         'creator': {'@type': 'Organization', 'name': 'Verohallinto', 'url': 'https://www.vero.fi/'},
-        'license': 'Julkista viranomaistietoa.',
         'isBasedOn': [VERO_SOURCE, FINLEX_SOURCE, KUNTALIITTO_SOURCE],
         'temporalCoverage': '2026/2027', 'spatialCoverage': 'Suomi',
         'distribution': {'@type': 'DataDownload', 'encodingFormat': 'text/csv',

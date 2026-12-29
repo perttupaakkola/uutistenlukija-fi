@@ -131,7 +131,7 @@ class KunnallisveroGuide(unittest.TestCase):
             self.assertEqual(schemas[kind]['dateModified'], kunnallisvero.UPDATED)
         dataset = schemas['Dataset']
         self.assertEqual(dataset['creator']['name'], 'Verohallinto')
-        self.assertEqual(dataset['license'], 'Julkista viranomaistietoa.')
+        self.assertNotIn('license', dataset)  # An address or nothing: dataset search refuses plain text.
         self.assertEqual(dataset['distribution']['contentUrl'],
                          utility_guides.ORIGIN + PATH + 'kunnallisvero-2027.csv')
         self.assertIn(expected_time, self.rendered)

@@ -52,6 +52,9 @@ WINDOWS = {
     "/oppaat/joulukuusen-kerays-2027/": Window(
         "tree-collection", "Joulukuusen keräys 2027", "Milloin kuusi haetaan ja mitä se maksaa, kunnittain.",
         "2026-12-24", "2027-02-01", 35),
+    "/oppaat/avoimet-ovet-2027/": Window(
+        "school-open-days", "Avoimet ovet 2027", "Lukioiden ja ammattikoulujen esittelypäivät kunnittain.",
+        "2026-12-30", "2027-02-17", 33),
     "/oppaat/joulupaketit-2026/": Window(
         "parcels", "Joulupaketit 2026", "Viimeiset lähetyspäivät kuljetusyhtiöittäin.",
         "2026-12-01", "2026-12-19", 70),

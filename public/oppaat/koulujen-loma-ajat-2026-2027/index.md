@@ -1,7 +1,7 @@
 # Hiihtoloma 2027 kunnittain: Helsinki, Tampere, Oulu ja 284 muuta kuntaa – viikko 8, 9 vai 10?
 
 - Kanoninen sivu: https://uutistenlukija.fi/oppaat/koulujen-loma-ajat-2026-2027/
-- Päivitetty: 2026-12-29
+- Päivitetty: 2026-12-30
 - Ensisijainen lähde: [Opetushallitus ja 287 kuntaa: koulujen työ- ja loma-ajat 2026–2027](https://www.oph.fi/fi/uutiset/2026/koulujen-tyo-ja-loma-ajat-lukuvuonna-2026-2027)
 
 Koulut alkavat joululoman jälkeen useimmissa kunnissa torstaina 7.1.2027, loppiaisen jälkeisenä päivänä. Maanantaina 4.1. koulut alkavat jo näissä kunnissa: Hartola, Heinola, Hirvensalmi, Hollola, Inari, Kankaanpää, Kärkölä, Laihia, Mikkeli, Närpiö, Orimattila, Padasjoki, Pedersören kunta ja Utsjoki. Vasta maanantaina 11.1. ne alkavat Tampereella ja 12 muussa Pirkanmaan kunnassa (Hämeenkyrö, Ikaalinen, Juupajoki, Kangasala, Lempäälä, Nokia, Orivesi, Pirkkala, Pälkäne, Valkeakoski, Vesilahti ja Ylöjärvi) sekä Luodossa Pohjanmaalla. Hiihtoloma on viikolla 8 (22.–26.2.2027) muun muassa Helsingissä, Espoossa, Vantaalla, Turussa ja Porissa, viikolla 9 (1.–5.3.2027) Tampereella, Jyväskylässä, Lahdessa ja Vaasassa ja viikolla 10 (8.–12.3.2027) Oulussa, Kuopiossa, Joensuussa ja Rovaniemellä.
@@ -55,9 +55,9 @@ Viikon 10 jälkeen pääsiäiseen (26.–29.3.2027) on enää kaksi viikkoa.
 
 ## Wanhojen tanssit ja penkkarit 2027: päivät ja kellonajat paikkakunnittain
 
-Lukioiden **penkkarit ovat useimmissa kunnissa torstaina 11.2.2027 ja wanhojen tanssit perjantaina 12.2.2027**. Päivät eivät silti ole kaikkialla samat. Viikkoa myöhemmin, 18.–19.2., tanssitaan ainakin näissä kunnissa: Joensuu, Kokkola, Koski Tl, Kuhmo, Kurikka, Laukaa, Lieto, Naantali, Nousiainen, Paimio, Porvoo ja Sotkamo. Osa lukioista tanssii silloin myös näissä: Helsinki, Turku ja Tuusula. Kaustisen musiikkilukiossa tanssit ovat jo pe 5.2.
+Lukioiden **penkkarit ovat useimmissa kunnissa torstaina 11.2.2027 ja wanhojen tanssit perjantaina 12.2.2027**. Päivät eivät silti ole kaikkialla samat. Viikkoa myöhemmin, 18.–19.2., tanssitaan ainakin näissä kunnissa: Huittinen, Ilmajoki, Joensuu, Kokkola, Koski Tl, Kuhmo, Kurikka, Laukaa, Lieto, Naantali, Nousiainen, Paimio, Porvoo, Pöytyä, Rautalampi, Savitaipale ja Sotkamo. Osa lukioista tanssii silloin myös näissä: Helsinki, Turku ja Tuusula. Kaustisen musiikkilukiossa tanssit ovat jo pe 5.2.
 
-Penkkarit ovat muuna päivänä kuin 11.2. ainakin täällä: Kaustinen to 4.2., Laukaa pe 12.2., Kokkola, Koski Tl, Kurikka ja Paimio to 18.2., Sonkajärvi to 25.2.
+Penkkarit ovat muuna päivänä kuin 11.2. ainakin täällä: Kaustinen to 4.2., Jyväskylä (normaalikoulu) pe 5.2., Hattula ja Huittinen ke 10.2., Laukaa pe 12.2., Ilmajoki, Kokkola, Koski Tl, Kurikka, Paimio, Pöytyä ja Savitaipale to 18.2., Sonkajärvi to 25.2.
 
 ### Missä ja mihin aikaan penkkariajelut kulkevat?
 
@@ -81,7 +81,7 @@ Iltanäytös on useimmiten tanssijoiden läheisille, ja paikan saa kutsulla tai 
 
 Suorana verkossa näytetään ainakin Jyväskylän yhteinen iltaesitys (pe 12.2. klo 18), Lohjan yhteislyseon, Varkauden lukion ja Kokkolan (pe 19.2. klo 18) näytökset.
 
-### Wanhojen tanssit ja penkkarit: 110 lukiota, 64 kuntaa
+### Wanhojen tanssit ja penkkarit: 122 lukiota, 74 kuntaa
 
 Tiedot on luettu lukioiden omilta sivuilta ja lukuvuosikalentereista 29.12.2026; koulun nimestä pääsee lähteeseen. Kellonaika on mukana, jos koulu on sen kertonut. Tarkista aika koululta vielä ennen lähtöä.
 
@@ -102,6 +102,8 @@ penkkarit to 11.2., tanssit to 11.2. illalla sekä pe 12.2. päivällä koululle
 penkkarit to 11.2., tanssit pe 12.2.
 - **Haapajärvi**, [Haapajärven lukio](https://peda.net/haapajarvi/haapajarvenlukio/tto/lukuvuoden-2026-2027-tyoajat-lukio.pdf2:file/download/3403e206cd5e70d42816ba8a0e4fec6442ff58ec/Lukuvuoden%202026-2027%20ty%C3%B6ajat%2C%20lukio.pdf)
 penkkarit to 11.2., tanssit pe 12.2.
+- **Hattula**, [Parolan lukio](https://aineisto.kktavastia.fi/opinto-opas/2026-2027/Parola/4)
+penkkarit ke 10.2., tanssit to 11.2. myös illalla
 - **Helsinki**
   - [Alppilan lukio](https://www.hel.fi/fi/kasvatus-ja-koulutus/alppilan-lukio/opiskelu/lukuvuosikalenteri), [Helsingin kielilukio](https://www.hel.fi/fi/kasvatus-ja-koulutus/helsingin-kielilukio/opiskelu/kalenteri), [Konepajan lukio](https://hel.fi/fi/kasvatus-ja-koulutus/konepajan-lukio/opiskelu/konepajan-lukion-opinto-opas-2026-2027/arjen-kaytanteet) ja [Suomalais-venäläinen koulu](https://svk-edu.fi/lukio/lukuvuosikalenteri)
 penkkarit to 11.2., tanssit pe 12.2.
@@ -129,6 +131,10 @@ penkkarit to 11.2., tanssit to 18.2. klo 14.00 lukioiden yhteistanssit (Helsingi
 penkkarit to 11.2. klo 11.30, tanssit pe 12.2. klo 13.10 koululle; klo 17.00 kutsuvieraille
   - [Rudolf Steinerskolan i Helsingfors](https://steiner.fi/rudolf-steinerskolan-i-helsingfors/handelsekalender)
 penkkarit to 11.2. klo 8.30, tanssit to 18.2. klo 18.30 iltaesitys sekä pe 19.2. klo 11.15 ja 13.15 koululle
+  - [Töölön yhteiskoulu](https://tyk.fi/images/uploads/yhteiskoulu/lukio/lukuvuosikalenteri/Lukuvuosikalenteri_2026-2027_lukio.pdf)
+penkkarit to 11.2., tanssit to 18.2. klo 12.30 koululle
+- **Huittinen**, [Lauttakylän lukio](https://www.huittinen.fi/kasvatus-ja-opetus/lukiokoulutus/ilmoitustaulu/)
+penkkarit ke 10.2., tanssit pe 19.2.
 - **Hyvinkää**, [Hyvinkään lukio](https://www.hyvinkaa.fi/hyvinkaan-lukio/ajankohtaista/Tanssit)
 [penkkarit](https://www.hyvinkaa.fi/hyvinkaan-lukio/ajankohtaista/ajankohtaista-opetusjarjestelyissa/) to 11.2., tanssit pe 12.2. klo 16.30 ja 18.30 liput tanssijoiden kautta 6,50 € (Martin liikuntahalli)
 - **Hämeenlinna**, [Lammin lukio](https://www.kktavastia.fi/media/sites/7/paivyri_26-27_opiskelijat.pdf)
@@ -137,6 +143,8 @@ penkkarit to 11.2. klo 8.00
 penkkarit to 11.2., tanssit pe 12.2.
 - **Ikaalinen**, [Ikaalisten lukio](https://sasky.fi/oppilaitokset/ikaalisten-lukio/lukuvuosi/)
 penkkarit to 11.2., tanssit pe 12.2.
+- **Ilmajoki**, [Ilmajoen lukio](https://ilmajoki.fi/kasvatus-ja-opetus/ilmajoen-lukio/aikataulut/)
+penkkarit to 18.2., tanssit pe 19.2.
 - **Imatra**, [Imatran yhteislukio](https://www.imatra.fi/iyl/opiskelu/tarkeita-paivamaaria-lukuvuonna-2026-2027)
 penkkarit to 11.2., tanssit pe 12.2.
 - **Joensuu**
@@ -146,10 +154,15 @@ penkkarit to 11.2., tanssit pe 19.2.
 penkkarit to 11.2. klo 12.30 (ajelu lähtee raviradalta), tanssit pe 19.2. klo 12.45 ja 18.00 (Joensuun areena)
 - **Juva**, [Juvan lukio](https://peda.net/juva/juvan-lukio/lukuvuosi-2018-2019)
 penkkarit to 11.2., tanssit pe 12.2.
-- **Jyväskylä**, [Schildtin lukio](https://www.gradia.fi/sites/default/files/media/files/Schildtin-lukion-huoltajien-ilta_lukuvuosi-2026%E2%80%932027_04112026.pdf)
+- **Jyväskylä**
+  - [Schildtin lukio](https://www.gradia.fi/sites/default/files/media/files/Schildtin-lukion-huoltajien-ilta_lukuvuosi-2026%E2%80%932027_04112026.pdf)
 tanssit pe 12.2. klo 12.00 ilmainen, yleisöä ei rajattu (Hipposhalli); klo 18.00 kaikki Jyväskylän tanssijat, 2 lippua tanssijaa kohti, suora lähetys (Hipposhalli)
+  - [Jyväskylän normaalikoulu](https://norssi.jyu.fi/fi/lukio/lukion-aikataulut)
+penkkarit pe 5.2., tanssit pe 12.2.
 - **Järvenpää**, [Järvenpään lukio](https://xn--jkenopk-5wa.org/penkkarit)
 penkkarit to 11.2. klo 12.00 (ajelu koulujen kautta, paluu noin 13.55)
+- **Kannus**, [Kannuksen lukio](https://peda.net/kannus/kannuksen-lukio)
+penkkarit to 11.2., tanssit pe 12.2.
 - **Karstula**, [Karstulan lukio](https://peda.net/karstula/lukio)
 penkkarit to 11.2., tanssit pe 12.2.
 - **Kauniainen**, [Kauniaisten lukio](https://www.kauniaistenlukio.fi/opiskelu/lukuvuosi-2026-2027/)
@@ -206,12 +219,16 @@ penkkarit to 11.2., tanssit pe 19.2.
 penkkarit to 11.2., tanssit pe 12.2.
 - **Muhos**, [Muhoksen lukio](https://peda.net/muhos/muhoksen-lukio/ota2/kalenteri-lv-2025-2026)
 penkkarit to 11.2., tanssit pe 12.2.
+- **Muonio**, [Muonion lukio](https://muonio.fi/media/lukio/muonion-lukion-opinto-opas-2026-27.pdf)
+penkkarit to 11.2., tanssit pe 12.2.
 - **Mäntsälä**, [Mäntsälän lukio](https://www.mantsalanlukio.fi/)
 penkkarit to 11.2., tanssit pe 12.2. klo 18.00 vanhemmille (monitoimitalo)
 - **Mäntyharju**, [Mäntyharjun lukio](https://mantyharju.fi/wp-content/uploads/2026/10/opinto-opas_2026-2027-1.pdf)
 penkkarit to 11.2., tanssit pe 12.2.
 - **Naantali**, [Naantalin lukio](https://www.naantali.fi/fi/kasvatus-ja-koulutus/naantalin-lukio/tapahtumia)
 penkkarit to 11.2., tanssit pe 19.2.
+- **Nokia**, [Nokian lukio](https://nokiankaupunki.fi/wp-content/uploads/sites/2/2026/08/Opinto-opas-26-27_paivitetty050826.pdf)
+penkkarit to 11.2., tanssit pe 12.2.
 - **Nousiainen**, [Nousiaisten lukio](https://static1.squarespace.com/static/5a94369685ede1bd7a905038/t/6a7ad2836752ce2fd6df24b2/1786434179376/Opiskelijan+opas+26-27.pdf)
 penkkarit to 11.2., tanssit pe 19.2.
 - **Oulu**, [Kastellin lukio](https://www.ouka.fi/kastellin-lukio/lukuvuoden-tarkeat), [Madetojan musiikkilukio](https://www.ouka.fi/media/19641/download), [Oulun Suomalaisen Yhteiskoulun lukio](https://www.ouka.fi/osyk/lukuvuoden-2026-2027-tapahtumia), [Oulunsalon lukio](https://www.ouka.fi/media/19673/download) ja [Raksilan lukio](https://www.ouka.fi/media/19273/download)
@@ -228,6 +245,14 @@ penkkarit to 11.2., tanssit to 18.2. iltatanssit sekä pe 19.2.
 penkkarit to 11.2.
 - **Pälkäne**, [Pälkäneen lukio](https://www.palkane.fi/lapset-ja-nuoret/palkaneen-lukio/opiskelijalle)
 penkkarit to 11.2., tanssit pe 12.2.
+- **Pöytyä**, [Elisenvaaran lukio](https://www.poytya.fi/client/poytya/userfiles/lukuvuoden-kalenteri-2026-27-1786420543.pdf)
+penkkarit to 18.2., tanssit pe 19.2.
+- **Rautalampi**, [Rautalammin lukio](https://rautalampi.cloudnc.fi/download/noname/%7Bb5a251d5-07cd-40be-96a5-8b2d04a7038d%7D/64249)
+penkkarit to 11.2., tanssit pe 19.2.
+- **Savitaipale**, [Savitaipaleen lukio](https://savitaipale.fi/media/tiedotelehtinen-lv-2026-2027.pdf?v=ctsmYX0G_VTDs4MBYthYJp_DsODaAYrIIv93qr841Tc)
+penkkarit to 18.2., tanssit pe 19.2.
+- **Sievi**, [Sievin lukio](https://peda.net/sievi/sievin-lukio/kanslia-arkisto/syystiedote/sly:infotv)
+tanssit pe 12.2. alustava
 - **Siilinjärvi**, [Siilinjärven lukio](https://peda.net/siilinjarvi/siilinjarvenlukio/tyopaivat2:file/download/757c06ade50b664ba380ae41576f708bd24bd365/Siilinj%C3%A4rven%20lukion%20ty%C3%B6p%C3%A4iv%C3%A4t%20lv%2026-27.pdf)
 penkkarit to 11.2., tanssit pe 12.2.
 - **Sonkajärvi**, [Sonkajärven lukio](https://sonkajarvi.fi/media/sivistys-ja-kulttuuri/koulutoimi/sonkajarven-lukion-lukuvuosisuunnitelma-2026-2027.pdf)
@@ -630,5 +655,5 @@ Taulukot koskevat peruskouluja 287 tarkistetussa kunnassa (99,3 % Suomen väest�
 - [Uudenvuoden ilotulitukset 2026](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/)
 - [Kauppojen aukioloajat uutenavuotena](https://uutistenlukija.fi/oppaat/joulu-2026/)
 - [Joulumarkkinat 2026](https://uutistenlukija.fi/oppaat/joulumarkkinat-2026/)
-- [Joulukuusen keräys 2027](https://uutistenlukija.fi/oppaat/joulukuusen-kerays-2027/)
+- [Avoimet ovet 2027](https://uutistenlukija.fi/oppaat/avoimet-ovet-2027/)
 - [Kaikki oppaat](https://uutistenlukija.fi/oppaat/)

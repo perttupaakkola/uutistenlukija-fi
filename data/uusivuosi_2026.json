@@ -1816,6 +1816,36 @@
       "expires_at": "2027-01-01T00:00+02:00"
     },
     {
+      "id": "uv26-loppi-hovi",
+      "town": "Loppi",
+      "locative": "Lopella",
+      "venue": "Loppi Hovi",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Ilotulitus",
+          "start": "2026-12-31T23:55+02:00"
+        }
+      ],
+      "programme": "Klo ${s1} ilotulitus",
+      "detail": "– ravintola Loppi Hovin ilotulitus klo ${s1} ravintolan parkkipaikalla kirkonkylässä (Yhdystie 8).",
+      "issuer": "Ravintola Loppi Hovi",
+      "sources": [
+        {
+          "url": "https://www.facebook.com/events/3340093402842433/",
+          "credit": "Ravintola Loppi Hovi"
+        }
+      ],
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-29T17:30+02:00",
+      "revised_at": "2026-12-29T17:30+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 29.12.2026 on the organiser's own linked page (31.12.2026, time and place).",
+        "review_sha256": "8c21f3cdd1d9c250fad9ca4fd488049fce7b39decaed403517c16412b9788468"
+      }
+    },
+    {
       "id": "uv26-hameenlinna-kalpalinna",
       "town": "Hämeenlinna",
       "locative": "Hämeenlinnassa",
@@ -3131,7 +3161,7 @@
         }
       ],
       "programme": "1.1. klo ${s1_full} ilotulitus",
-      "detail": "– kunnan mukaan keskiyön ilotulitusta Kirikeskuksen hotellilla ei järjestetä.",
+      "detail": "– Kunnan mukaan keskiyön ilotulitusta Kirikeskuksen hotellilla ei järjestetä.",
       "issuer": "Posion kunta",
       "sources": [
         {
@@ -3145,7 +3175,7 @@
       "permission_evidence": {
         "basis": "reviewed-attribution",
         "reference": "Checked 29.12.2026 on the municipality's own page, edited 28.12.2026: 'PERUTTU: Ilotulitus Himmerkissä klo 21 ja ilotulitus Kirikeskuksen hotellilla klo 24'; the party 17-18 stays.",
-        "review_sha256": "48d7640400dda9cabddaf62846c4b758c1e1d06224b373a733ef40bdb34bb8dc"
+        "review_sha256": "40b7b089a4c3b506a6fc800433655d360c74b960f4deffd1d1b35408eb1ccfc0"
       }
     },
     {
@@ -5178,6 +5208,67 @@
         "basis": "reviewed-attribution",
         "reference": "Checked 27.12.2026 on the hotel's live page (dated 31.12.2026; midnight, prices, free entry).",
         "review_sha256": "1e7ca64baebf94696f2dcf50d16d6856808d4b5c62b7d8b9c04bfc6f52e1c3a4"
+      }
+    },
+    {
+      "id": "uv26-forssa-elavienkuvienteatteri",
+      "town": "Forssa",
+      "locative": "Forssassa",
+      "venue": "Elävienkuvien Teatteri",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Lasten ilotulitus",
+          "start": "2026-12-31T18:00+02:00",
+          "end": "2026-12-31T18:20+02:00"
+        }
+      ],
+      "programme": "Klo ${s1_full}–${e1_full} lasten ilotulitus",
+      "detail": "– lasten ilotulitus klo ${s1_full}–${e1_full} Elävienkuvien Teatterilla (Keskuskatu 1), vapaa pääsy. Mukana Autokeidas ja Hotelli Fabrik.",
+      "issuer": "Forssan Elävienkuvien Teatteri",
+      "sources": [
+        {
+          "url": "https://www.elavienkuvienteatteri.fi/ohjelmisto/lasten-ilotulitus-31122026-klo-1800/",
+          "credit": "Forssan Elävienkuvien Teatteri"
+        }
+      ],
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-29T17:30+02:00",
+      "revised_at": "2026-12-29T17:30+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 29.12.2026 on the organiser's own linked page (31.12.2026, time and place).",
+        "review_sha256": "912d17017507beb329e8f6c7b220a866033d14ca3ee7b03e6a8e0fa6c2eacb1d"
+      }
+    },
+    {
+      "id": "uv26-sastamala-ellivuori",
+      "town": "Sastamala",
+      "locative": "Sastamalassa",
+      "venue": "Ellivuori",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Ilotulitus",
+          "start": "2027-01-01T00:00+02:00"
+        }
+      ],
+      "programme": "1.1. klo ${s1} ilotulitus",
+      "detail": "– Ellivuori Resortin ilotulitus keskiyöllä Rautaveden rannalla (Ellivuorentie 131). Illalla on buffet klo 18–21, karaoke klo 21–01 ja yökerho klo 22–04.",
+      "issuer": "Ellivuori Resort",
+      "sources": [
+        {
+          "url": "https://www.ellivuoriresort.fi/event-details/ellivuoren-uusivuosi-1",
+          "credit": "Ellivuori Resort"
+        }
+      ],
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-29T17:30+02:00",
+      "revised_at": "2026-12-29T17:30+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 29.12.2026 on the organiser's own linked page (31.12.2026, time and place).",
+        "review_sha256": "40c5f6fd5dd651763cf94839ba83d81097a7623ec03ada273a9e3bced52e1634"
       }
     }
   ],

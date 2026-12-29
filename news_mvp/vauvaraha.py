@@ -1,9 +1,12 @@
 """Municipal baby bonus (vauvaraha) by town, every row read from the town's own page or decision."""
+import csv
 import html
+import io
 import json
 from pathlib import Path
 
 DATA = Path(__file__).resolve().parents[1] / 'data/vauvaraha_2027.json'
+CSV_NAME = 'vauvaraha-2027.csv'
 SECTION = 'Vauvaraha 2027: mitkä kunnat maksavat ja paljonko?'
 SURVEY = 'https://www.kuntaliitto.fi/tiedotteet/2025/vauvarahaa-maksavien-kuntien-maara-kasvussa'
 TAX_CARD = 'https://kittila.fi/odotus-ja-vauva-aika'
@@ -11,6 +14,22 @@ TAX_CARD = 'https://kittila.fi/odotus-ja-vauva-aika'
 
 def data():
     return json.loads(DATA.read_text(encoding='utf-8'))
+
+
+def csv_data():
+    """Paying towns first, then the towns that stop; municipality codes join it to other tables."""
+    from . import kunnallisvero
+    codes = {r['kunta']: r for r in kunnallisvero.load_data()}
+    value = data()
+    output = io.StringIO(newline='')
+    writer = csv.writer(output, delimiter=';', lineterminator='\n')
+    writer.writerow(('kunta', 'kuntanumero', 'maakunta', 'tilanne', 'muoto', 'summa', 'ehdot', 'lahde_url', 'tarkistettu'))
+    for state, rows in (('kaytossa', value['kunnat']), ('paattyy', value['loppuu'])):
+        for row in rows:
+            town = codes[row['kunta']]
+            writer.writerow((row['kunta'], f'{town["kuntanumero"]:03d}', kunnallisvero.REGIONS[town['maakuntanumero']],
+                             state, row.get('laji', ''), row['summa'], row.get('miten', ''), row['lahde'], value['checked']))
+    return output.getvalue()
 
 
 def _link(url, text):
@@ -55,7 +74,8 @@ def section():
         '<p>Summat on luettu kuntien omilta sivuilta, päätöksistä ja talousarvioista 28.12.2026; kunnan nimestä pääsee lähteeseen. '
         'Jos rivillä lukee vain vuosi 2026, kunta ei ollut vielä kertonut vuonna 2027 syntyvien summaa. '
         f'{_link(SURVEY, "Kuntaliiton vuoden 2025 selvityksen")} mukaan vauvarahaa maksoivat myös Karvia, Kolari, Kuhmoinen, Pello ja Perho, '
-        'mutta niiden omilta sivuilta emme löytäneet ajantasaista summaa.</p>'
+        'mutta niiden omilta sivuilta emme löytäneet ajantasaista summaa. '
+        f'<a href="/oppaat/kelan-maksupaivat-2026-2027/{CSV_NAME}" download>Lataa taulukko (CSV)</a></p>'
         '<p><strong>Verotus:</strong> useimmat kunnat ilmoittavat vauvarahan veronalaiseksi tuloksi, ja hakemukseen tarvitaan usein '
         f'<a href="/oppaat/verokortti-2027/">etuusverokortti</a> OmaVerosta ({_link(TAX_CARD, "Kittilän ohje")}). '
         f'Miehikkälän lahjaraha ei ole kunnan mukaan veronalaista tuloa ({town("Miehikkälä")}).</p>')

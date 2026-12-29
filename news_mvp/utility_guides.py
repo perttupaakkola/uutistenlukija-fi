@@ -13,7 +13,7 @@ from html.parser import HTMLParser
 from zoneinfo import ZoneInfo
 
 from .seo import meta_description
-from . import boxing_day, calendar_feed, christmas_english, firework_bans, hiihtoloma, joulukuusi, kunnallisvero, loppiainen, new_year, new_year_events, new_year_hours, new_year_languages, new_year_transport, new_year_weather, terveysmaksut, vauvaraha, verokortti
+from . import avoimet_ovet, boxing_day, calendar_feed, christmas_english, firework_bans, hiihtoloma, joulukuusi, kunnallisvero, loppiainen, new_year, new_year_events, new_year_hours, new_year_languages, new_year_transport, new_year_weather, terveysmaksut, vauvaraha, verokortti
 from .christmas_lidl import LIDL_CHECKED, LIDL_ROWS
 from .christmas_smarket import SMARKET_CHECKED, SMARKET_ROWS
 from .christmas_sale_alepa import SALE_ALEPA_CHECKED, SALE_ALEPA_ROWS
@@ -57,7 +57,7 @@ XMAS_POST_SOURCE = 'https://www.matkahuolto.fi/joulu/paketit'
 LUCIA_SOURCE = 'https://www.folkhalsan.fi/fi/uutisia/2026/november/suomen-lucia-2026'
 CAROLS_SOURCE = 'https://www.helsinginseurakunnat.fi/artikkelit/kauneimmatjoululaulutkutsuukirkkoihin-katsotaaltatapahtumienajatjapaikat'
 TAX_SOURCE = 'https://www.vero.fi/henkiloasiakkaat/maksaminen/veronpalautukset/veronpalautuksen-maara-ja-maksupaivat/'
-GUIDE_PATHS = ('/oppaat/kellojen-siirto-2026/', '/oppaat/talvirenkaat-2026/', '/oppaat/palovaroittimen-tarkistus/', '/oppaat/liputuspaivat-2026/', '/oppaat/influenssarokotus-2026/', '/oppaat/koronarokotus-2026/', '/oppaat/sahkokatko/', '/oppaat/pyhainpaiva-halloween-2026/', '/oppaat/isanpaiva-2026/', '/oppaat/pikkujoulut-2026/', '/oppaat/koulujen-loma-ajat-2026-2027/', '/oppaat/veronpalautus-2026/', '/oppaat/eduskuntavaalit-2027/', '/oppaat/pyhapaivat-2027/', '/oppaat/adventti-2026/', '/oppaat/black-friday-2026/', '/oppaat/elakkeet-2027/', '/oppaat/kaamos-2026/', '/oppaat/taysikuu-2026-2027/', '/oppaat/kelan-maksupaivat-2026-2027/', '/oppaat/paasiainen-2027/', '/oppaat/joulu-2026/', '/oppaat/itsenaisyyspaiva-2026/', '/oppaat/joulumarkkinat-2026/', '/oppaat/halloween-tapahtumat-2026/', '/oppaat/laskettelukausi-2026-2027/', '/oppaat/joulupaketit-2026/', '/oppaat/kauneimmat-joululaulut-2026/', '/oppaat/isanpaiva-tervehdykset-2026/', '/oppaat/lucian-paiva-2026/', '/oppaat/valityspalkkiot-2026/', '/oppaat/uudenvuoden-ilotulitukset-2026/', '/oppaat/kunnallisvero-2027/', '/oppaat/verokortti-2027/', '/oppaat/joulukuusen-kerays-2027/')
+GUIDE_PATHS = ('/oppaat/kellojen-siirto-2026/', '/oppaat/talvirenkaat-2026/', '/oppaat/palovaroittimen-tarkistus/', '/oppaat/liputuspaivat-2026/', '/oppaat/influenssarokotus-2026/', '/oppaat/koronarokotus-2026/', '/oppaat/sahkokatko/', '/oppaat/pyhainpaiva-halloween-2026/', '/oppaat/isanpaiva-2026/', '/oppaat/pikkujoulut-2026/', '/oppaat/koulujen-loma-ajat-2026-2027/', '/oppaat/veronpalautus-2026/', '/oppaat/eduskuntavaalit-2027/', '/oppaat/pyhapaivat-2027/', '/oppaat/adventti-2026/', '/oppaat/black-friday-2026/', '/oppaat/elakkeet-2027/', '/oppaat/kaamos-2026/', '/oppaat/taysikuu-2026-2027/', '/oppaat/kelan-maksupaivat-2026-2027/', '/oppaat/paasiainen-2027/', '/oppaat/joulu-2026/', '/oppaat/itsenaisyyspaiva-2026/', '/oppaat/joulumarkkinat-2026/', '/oppaat/halloween-tapahtumat-2026/', '/oppaat/laskettelukausi-2026-2027/', '/oppaat/joulupaketit-2026/', '/oppaat/kauneimmat-joululaulut-2026/', '/oppaat/isanpaiva-tervehdykset-2026/', '/oppaat/lucian-paiva-2026/', '/oppaat/valityspalkkiot-2026/', '/oppaat/uudenvuoden-ilotulitukset-2026/', '/oppaat/kunnallisvero-2027/', '/oppaat/verokortti-2027/', '/oppaat/joulukuusen-kerays-2027/', '/oppaat/avoimet-ovet-2027/')
 
 # These dates are the latest authored changes in each guide's data block, taken
 # from repository history.  They are deliberately data, not datetime.now(): a
@@ -69,7 +69,7 @@ GUIDE_UPDATED = (
     '2026-10-14', terveysmaksut.UPDATED, '2026-10-15', '2026-12-22', KELA_UPDATED,
     '2026-12-22', '2026-12-27', '2026-11-19', '2026-12-11', '2026-11-01',
     '2026-12-18', '2026-12-22', '2026-11-17', '2026-11-02', '2026-12-14', '2026-11-18',
-    None, kunnallisvero.UPDATED, verokortti.UPDATED, joulukuusi.UPDATED,  # New Year carries its own reviewed revision.
+    None, kunnallisvero.UPDATED, verokortti.UPDATED, joulukuusi.UPDATED, avoimet_ovet.UPDATED,  # New Year carries its own reviewed revision.
 )
 
 
@@ -126,7 +126,6 @@ def _kela_payments_guide():
         'dateModified': KELA_UPDATED,
         'inLanguage': 'fi',
         'creator': {'@type': 'Organization', 'name': 'Kela', 'url': 'https://www.kela.fi/'},
-        'license': 'Julkista viranomaistietoa.',
         'isBasedOn': [KELA_PAY_SOURCE, PENSION_SOURCE],
         'temporalCoverage': '2027-01-01/2027-12-31',
         'spatialCoverage': 'Suomi',
@@ -143,7 +142,7 @@ def _kela_payments_guide():
         answer=answer,
         source=KELA_PAY_SOURCE,
         source_label='Kela: maksupäivät (tukien maksusäännöt)',
-        downloads={KELA_CSV_NAME: kela_payments_csv()},
+        downloads={KELA_CSV_NAME: kela_payments_csv(), vauvaraha.CSV_NAME: vauvaraha.csv_data()},
         structured_data=(article, dataset),
         sections=(
             ('Tammikuu 2027: mitkä maksut muuttuvat pyhien ja indeksien vuoksi?',
@@ -731,6 +730,7 @@ def guides(now) -> tuple[dict, ...]:
              description='Vahvistetut eläkkeet 1.1.2027: työeläkkeet nousevat 2,58 % (työeläkeindeksi 3184), palkkakerroin 3,56 % (1,773), takuueläke 1 013,39 €/kk (+22,49 €) ja kansaneläke 804,93 €/kk (+2,3 %). Elinaikakerroin 0,94453, 1965 syntyneiden eläkeikä 65 v sekä eurotaulukko.',
              answer='Maksussa olevat työeläkkeet nousevat 1.1.2027 sosiaali- ja terveysministeriön vahvistaman työeläkeindeksin (3184) mukaan 2,58 prosenttia. Kela korottaa kansaneläkettä, takuueläkettä, perhe-eläkkeitä, vammaisetuuksia ja toimeentulotuen perusosaa 2,3 prosenttia: täysi takuueläke on 1 013,39 euroa (+22,49 €) ja yksin asuvan täysi kansaneläke 804,93 euroa kuukaudessa. Palkkakerroin vuodelle 2027 on 1,773 (+3,56 %) ja elinaikakerroin 0,94453. Korotuksia ei tarvitse hakea. Terveyskeskuslääkärin käynti maksaa 1.1. alkaen 31 euroa lähes kaikilla hyvinvointialueilla; Helsingissä se on maksuton.',
              source=PENSION_SOURCE, source_label='Kela ja STM: vahvistetut eläkeindeksit ja etuuksien euromäärät 1.1.2027',
+             downloads={terveysmaksut.CSV_NAME: terveysmaksut.csv_data()},
              sections=(
                  ('Takuueläke 2027: paljonko takuueläke nousee?', '<p><strong>Nouseeko takuueläke 2027?</strong> Kyllä. Takuueläke kuuluu niihin Kelan etuuksiin, joihin kansaneläkeindeksin 2,3 prosentin korotus tehdään 1.1.2027, vaikka monen muun etuuden indeksijäädytys jatkuu.</p><ul><li><strong>Takuueläkkeen täysi määrä 2026</strong>: 990,90 €/kk</li><li><strong>Takuueläkkeen täysi määrä 2027</strong>: 1 013,39 €/kk</li><li><strong>Korotus</strong>: +22,49 €/kk eli noin 270 € vuodessa</li></ul><p>Takuueläke täydentää pienintä eläketuloa: Kela maksaa erotuksen, jos kaikki eläkkeesi yhteensä jäävät alle täyden määrän. Siksi oma takuueläkkeesi on täysi määrä vähennettynä muilla eläkkeilläsi. Jos esimerkiksi työ- ja kansaneläkkeesi ovat yhteensä 900 €/kk, takuueläkettä maksetaan noin 113 €/kk – mutta jos työeläkkeesi nousee tammikuussa, takuueläkkeen osuus pienenee saman verran. Korotus tulee automaattisesti tammikuun maksuun; sitä ei tarvitse hakea.</p>'),
                  (terveysmaksut.SECTION, terveysmaksut.section()),
@@ -1041,6 +1041,7 @@ def guides(now) -> tuple[dict, ...]:
         kunnallisvero.guide(GUIDE_PATHS[32], ORIGIN),
         verokortti.guide(GUIDE_PATHS[33], ORIGIN),
         joulukuusi.guide(GUIDE_PATHS[34], ORIGIN),
+        avoimet_ovet.guide(GUIDE_PATHS[35], ORIGIN, now.astimezone(ZoneInfo('Europe/Helsinki'))),
     )
     if len(result) != len(GUIDE_UPDATED):
         raise ValueError('Every utility guide needs a real editorial update date')
