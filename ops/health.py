@@ -20,7 +20,8 @@ POLICY = re.compile(r'(?:policy|authorization).*(?:refus|not .*approv|mismatch|c
 
 
 # Cloudflare serves a mix of old and new files for up to a minute after a deploy.
-SETTLING = re.compile(r'^ValueError: Live (?:current facts differ|warning/header asset differs|Junavahti differs) from release')
+SETTLING = re.compile(r'^ValueError: Live (?:(?:current facts differ|warning/header asset differs|Junavahti differs) from release'
+                      r'|stylesheet differs from site refresh bundle)')
 
 
 def settling(receipt):

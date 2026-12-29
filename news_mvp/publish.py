@@ -1842,6 +1842,24 @@ def _read_live(url):
         return response.read()
 
 
+# Cloudflare serves a mix of old and new files for up to a minute after a deploy. All 18 mismatches
+# of 14-29 Dec 2026 were gone 28-65 s later; one of them had already undone a good release.
+SETTLE_SECONDS, SETTLE_PAUSE = 120, 10
+_SETTLING = re.compile('Live .* differs? from ')
+
+
+def _settled(verify):
+    """Read the live site back; look again while the edge servers are still changing over."""
+    deadline = time.monotonic() + SETTLE_SECONDS
+    while True:
+        try:
+            return verify()
+        except ValueError as error:
+            if not _SETTLING.match(str(error)) or time.monotonic() + SETTLE_PAUSE > deadline:
+                raise
+            time.sleep(SETTLE_PAUSE)
+
+
 def _read_article(job, binding, read):
     """New articles have one address. Only frozen history may use old readback."""
     path = '/' + article_path(job)
@@ -2164,16 +2182,19 @@ def site_refresh(config, config_path):
             if text_only.REVIEW_SHA in binding:
                 url = 'https://uutistenlukija.fi/' + article_path(job)
                 from . import current_facts
-                facts = current_facts.verify_live(live, _read_live)
+                facts = _settled(lambda: current_facts.verify_live(live, _read_live))
                 html = _read_live(url).decode()
                 projected = current_facts.article_packet(json.loads(job['packet']), html, facts)
                 check_article(html, json.loads(job['packet']), json.loads(job['draft']), canonical=url,
                               status_projection=projected.get('article_status') if projected != json.loads(job['packet']) else None)
-            home = _read_live('https://uutistenlukija.fi/')
-            style = _read_live('https://uutistenlukija.fi/mvp-assets/style.css')
-            if hashlib.sha256(style).hexdigest() != row['style_sha256']:
-                raise ValueError('Live stylesheet differs from site refresh bundle')
-            junavahti_release.verify_live(live, _read_live, row)
+            def read_site():
+                home = _read_live('https://uutistenlukija.fi/')
+                style = _read_live('https://uutistenlukija.fi/mvp-assets/style.css')
+                if hashlib.sha256(style).hexdigest() != row['style_sha256']:
+                    raise ValueError('Live stylesheet differs from site refresh bundle')
+                junavahti_release.verify_live(live, _read_live, row)
+                return home, style
+            home, style = _settled(read_site)
             live.update(live_home_sha256=hashlib.sha256(home).hexdigest(),
                         live_style_sha256=hashlib.sha256(style).hexdigest())
             atomic_write(receipt_dir/'live-readback.json',json.dumps(live,indent=2)+'\n')
@@ -2489,7 +2510,7 @@ def publish(store,job,state,config_path):
             image_sha=hashlib.sha256(image).hexdigest()
             assert image_sha==row['image_sha']
         check_article(html.decode(),packet,draft,canonical=url)
-        junavahti_release.verify_live(live, _read_live, confirmed=junavahti_release.published(state))
+        _settled(lambda: junavahti_release.verify_live(live, _read_live, confirmed=junavahti_release.published(state)))
         if text_only.REVIEW_SHA in binding:
             text_only.check_state(store, job, packet, draft, remote_commit=row['remote_commit'])
         complete_backfill(store,job['id'],row['remote_commit'],run['databaseId'],read)

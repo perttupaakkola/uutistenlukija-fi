@@ -29,6 +29,10 @@ class TickSettling(unittest.TestCase):
     def test_the_next_round_decides_after_a_changeover_mismatch(self):
         self.assertEqual(self.watch(mismatch(), {'status': 'idle'})['finished'], 1001)
 
+    def test_a_stylesheet_mismatch_is_the_same_changeover(self):  # seen 17 and 25 Dec 2026
+        message = 'ValueError: Live stylesheet differs from site refresh bundle'
+        self.assertEqual(self.watch(mismatch(message), {'status': 'idle'})['finished'], 1001)
+
     def test_a_mismatch_that_lasts_two_rounds_is_refused(self):
         with self.assertRaisesRegex(RuntimeError, 'failed health gate'):
             self.watch(mismatch(), mismatch())
