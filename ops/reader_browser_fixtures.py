@@ -330,6 +330,29 @@ class RevisedRenderedRules(unittest.TestCase):
         self.assertIn('small-target',self.rules('<nav>'+data+'</nav>','a{display:inline-block;width:24px;height:24px}'))
         self.assertIn('small-target',self.rules(data,'li{display:inline}a{font-size:8px}'))
 
+    def test_tap_size_is_a_screen_matter_not_a_paper_one(self):
+        # 29 Dec 2026: four towns in one row of the Kela guide; on paper their web addresses wrap and the
+        # stretched link boxes came too close. On screen the same row is spaced well.
+        def link(address,name):
+            return '<a href="https://'+address+'" rel="noopener noreferrer">'+name+'</a>'
+        row=('<div class="content"><section><ul><li><strong>'
+            +link('www.posio.fi/vauvaraha/','Posio')+', '
+            +link('www.sodankyla.fi/vapaa-aika-ja-hyvinvointi/sodankylan-perhekeskus/vauvaraha/','Sodankylä')+', '
+            +link('www.outokummunkaupunki.fi/kasvatus-ja-koulutus/vauvaraha/','Outokumpu')+' ja '
+            +link('vesanto.fi/kasvatus-ja-koulutus/varhaiskasvatus/vauvaraha/','Vesanto')
+            +'</strong>: tammikuun loppuun mennessä</li></ul></section></div>')
+        styles=Path(reader.__file__).parents[1]/'static/styles'
+        css=(styles/'01-base.css').read_text()+(styles/'05-guides.css').read_text()+'main{max-width:680px}'
+        self.assertNotIn('small-target',self.rules(row,css,1366,media='print'))
+        # The addresses really are on the paper; otherwise this proves nothing.
+        self.assertIn('posio.fi',self.cdp.evaluate("getComputedStyle(document.querySelector('main a'),'::after').content"))
+        for width in (1366,390):
+            self.assertNotIn('small-target',self.rules(row,css,width))
+        crowded='main li{line-height:1!important}main a{font-size:9px!important;display:inline-block;width:14px;overflow:hidden}'
+        self.assertIn('small-target',self.rules(row,css+crowded,390))
+        # The other checks on controls still look at paper.
+        self.assertIn('contrast',self.rules('<button>Tulosta</button>','button{color:#ccc!important;background:#fff!important}',media='print'))
+
     def test_reviewed_footer_has_exact_colors_and_scope(self):
         self.assertNotIn('nonwhite-light-surface',self.rules('<footer class="site-footer">Alatunniste</footer>','footer{background:rgb(16,17,20);color:white}'))
         self.assertIn('nonwhite-light-surface',self.rules('<footer class="site-footer">Alatunniste</footer>','footer{background:#fffdf9}'))

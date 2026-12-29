@@ -99,7 +99,8 @@ Responsive duplicates require visible identical text or a visible matching link
 target on the same page. Only short (at most four lines) card summaries using a
 real line clamp are exempt from clipped-text. Other clipping still refuses.
 Table/list data links use WCAG 2.2 24 px or nonintersecting 24 px spacing circles;
-buttons, forms, search, menus and standalone navigation retain 44 px.
+buttons, forms, search, menus and standalone navigation retain 44 px. Tap size is
+measured on screen only: paper has no pointer, and printed web addresses stretch links.
 
 Unknown paint still reports contrast/surface uncertainty. Measurements cover
 rendered fragments, backgrounds, contrast, overflow, images, dates, counts and

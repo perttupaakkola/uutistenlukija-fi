@@ -230,7 +230,8 @@
       const b=targetRects.get(other),x=r.x+r.width/2,y=r.y+r.height/2;
       if(b.width<24||b.height<24)return Math.hypot(x-(b.x+b.width/2),y-(b.y+b.height/2))<24;
       return Math.hypot(x-Math.max(b.left,Math.min(x,b.right)),y-Math.max(b.top,Math.min(y,b.bottom)))<12;});
-    if((r.width<minimum||r.height<minimum)&&!spaced)add('small-target',e,'Pointer target fails '+minimum+' px size/spacing',{width:r.width,height:r.height,minimum,layout:[s.display,s.minWidth,s.minHeight,s.fontSize,s.lineHeight,s.padding,s.borderWidth].join('|'),text:e.textContent.trim().slice(0,100)});
+    // Nobody taps paper; there the printed web addresses also stretch and wrap the link boxes.
+    if(media!=='print'&&(r.width<minimum||r.height<minimum)&&!spaced)add('small-target',e,'Pointer target fails '+minimum+' px size/spacing',{width:r.width,height:r.height,minimum,layout:[s.display,s.minWidth,s.minHeight,s.fontSize,s.lineHeight,s.padding,s.borderWidth].join('|'),text:e.textContent.trim().slice(0,100)});
     if((e.tagName==='BUTTON'||e.tagName==='INPUT'&&/button|submit|reset/.test(e.type))&&e.scrollWidth>e.clientWidth+2)
       add('clipped-control',e,'Control label does not fit');
     let label='',inkStyle=s,placeholder=false;
