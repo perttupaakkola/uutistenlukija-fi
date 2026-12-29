@@ -19,6 +19,20 @@ POLICY = re.compile(r'(?:policy|authorization).*(?:refus|not .*approv|mismatch|c
                     r'(?:missing exact|not explicitly approved|unauthori[sz]ed).*policy', re.I)
 
 
+# Cloudflare serves a mix of old and new files for up to a minute after a deploy.
+SETTLING = re.compile(r'^ValueError: Live (?:current facts differ|warning/header asset differs|Junavahti differs) from release')
+
+
+def settling(receipt):
+    """True when a round only compared the site while the edge was still changing over (29 Dec 2026: a good
+    release was undone 8 seconds after its deploy; the same check passed 29 seconds later)."""
+    result = receipt.get('result') if isinstance(receipt, dict) else None
+    while isinstance(result, dict) and result.get('status') in WRAPPERS:
+        result = result.get('result')
+    return (isinstance(result, dict) and result.get('status') == 'site_refresh_error'
+            and bool(SETTLING.match(str(result.get('error')))))
+
+
 def tick_ok(receipt, baseline=None):
     if not isinstance(receipt, dict) or type(receipt.get('exit_code')) is not int:
         raise RuntimeError('invalid publisher receipt')

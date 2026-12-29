@@ -139,9 +139,9 @@ def test_candidate(tree, short, log):
 
 
 try:
-    from .health import BUG, POLICY, tick_ok, working_sources
+    from .health import BUG, POLICY, settling, tick_ok, working_sources
 except ImportError:
-    from health import BUG, POLICY, tick_ok, working_sources
+    from health import BUG, POLICY, settling, tick_ok, working_sources
 
 
 def watch_tick(root, commit, after, timeout=5400):
@@ -159,7 +159,7 @@ def watch_tick(root, commit, after, timeout=5400):
             receipt = json.loads(path.read_text())
             if (receipt.get('source_commit') == commit and receipt.get('command') == 'live-tick'
                     and receipt.get('started', 0) >= after):
-                if receipt.get('exit_code') and not receipt.get('code_error') and not failed:
+                if (receipt.get('exit_code') or settling(receipt)) and not receipt.get('code_error') and not failed:
                     failed += 1  # One round can fail on an outside hiccup; the next one decides.
                     continue
                 verdict = tick_ok(receipt, baseline=baseline)
