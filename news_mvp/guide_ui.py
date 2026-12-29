@@ -55,22 +55,9 @@ class _Tables(HTMLParser):
         self.parts.append('&#' + name + ';')
 
 
-_SOFT = re.compile(r'[^\W\d_]+(?:(?:&shy;|\u00ad)[^\W\d_]+)+')
-
-
 def readable_tables(body):
-    """Readable tables, and long words left whole: static/guide-hyphens.js hyphenates them in the browser.
-
-    ChatGPT's search stores a soft hyphen as a letter and then misses the word (29 Dec 2026).
-    A hand-written break in a short word of a narrow column heading stays.
-    """
-    from .site import esc
-    return _SOFT.sub(_whole_word, _readable_tables(body, esc))
-
-
-def _whole_word(match):
-    word = match[0].replace('&shy;', '').replace('\u00ad', '')
-    return word if len(word) >= 16 else match[0]
+    from .site import headline_html
+    return _readable_tables(body, headline_html)
 
 
 @lru_cache(maxsize=64)
