@@ -14,11 +14,11 @@ from datetime import date
 from decimal import Decimal, ROUND_HALF_UP
 from pathlib import Path
 
-from . import kunnallisvero
+from . import kunnallisvero, wanhat
 from .guide_ui import table_roles
 
 DATA_PATH = Path(__file__).resolve().parents[1] / 'data/hiihtoloma_2027.json'
-UPDATED = '2026-12-27'
+UPDATED = '2026-12-29'
 CSV_NAME = 'hiihtoloma-2027.csv'
 OPH_SOURCE = 'https://www.oph.fi/fi/uutiset/2026/koulujen-tyo-ja-loma-ajat-lukuvuonna-2026-2027'
 START_ENDS = date(2027, 1, 11)
@@ -86,7 +86,7 @@ def _day(value):
     return re.sub(r'\.2027$', '.', value)
 
 
-def _lookup(rows, path, starting):
+def _lookup(rows, path, starting, dances):
     ordered = sorted(rows, key=_name_key)
     options = ''.join(
         f'<option value="{_anchor(row["kunta"])}">'
@@ -108,6 +108,7 @@ def _lookup(rows, path, starting):
         '<li><a href="#viikko-9">Viikko 9 (1.–5.3.)</a></li>'
         '<li><a href="#viikko-10">Viikko 10 (8.–12.3.)</a></li>'
         f'<li><a href="#kaikki-kunnat">Kaikki {len(ordered)} kuntaa (A–Ö)</a></li>'
+        + ('<li><a href="#wanhojen-tanssit">Wanhojen tanssit ja penkkarit 2027</a></li>' if dances else '') +
         '</ul>'
         f'<details><summary>Kaikki {len(ordered)} kuntaa (A–Ö)</summary>'
         f'<ul>{links}</ul></details>'
@@ -223,6 +224,7 @@ def csv_data(rows):
 def guide(path, origin, now):
     rows = load_data()
     starting = now.date() <= START_ENDS
+    dances = now.date() <= wanhat.LAST_DAY
     total_finland, covered_pop, weeks = _population_stats(rows)
     covered_share = _pct(covered_pop, total_finland)
     w8, w9, w10 = weeks[8], weeks[9], weeks[10]
@@ -334,10 +336,11 @@ def guide(path, origin, now):
     )
 
     term_start = ('Joululoma 2026 ja kevätlukukauden alku: milloin koulu alkaa tammikuussa 2027?', christmas_html)
-    lookup = ('Hae oma kunta', _lookup(rows, path, starting))
+    lookup = ('Hae oma kunta', _lookup(rows, path, starting, dances))
     sections = (
         *((term_start, lookup) if starting else (lookup,)),
         ('Hiihtoloma 2027 viikoittain', ''.join(week_blocks)),
+        *(((wanhat.SECTION, wanhat.section()),) if dances else ()),
         ('Mitkä kunnat poikkeavat oman alueensa hiihtolomasta?', _different_week(rows)),
         ('Millä viikolla useimmat suomalaiset pitävät hiihtoloman 2027?', distribution_html),
         (f'Kaikkien {len(rows)} kunnan hiihtolomat 2027 (A–Ö)', full_html),

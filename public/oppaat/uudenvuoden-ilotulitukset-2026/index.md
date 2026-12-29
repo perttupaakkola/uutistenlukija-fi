@@ -1,7 +1,7 @@
 # Uudenvuoden ilotulitukset 2026 kaupungeittain: ajat ja paikat to 31.12.
 
 - Kanoninen sivu: https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/
-- Päivitetty: 2026-12-28
+- Päivitetty: 2026-12-29
 - Ensisijainen lähde: [Kaupunkien ja järjestäjien ilmoitukset; lähde jokaisen kohdan lopussa](https://tapahtumat.hel.fi/fi/tapahtumat/helsinki:agqnqjjfku)
 
 Tampereen ilotulitus on Ratinan suvannossa klo 22 ja Turun kaupungin ilotulitus Samppalinnanmäellä keskiyöllä. Helsingin Kansalaistorilla nähdään pyro- ja lasershow keskiyöllä. Lahden ja Jyväskylän kaupungit eivät järjestä ilotulitusta. Omia ilotulitteita saa ampua klo 18–02, mutta monen kaupungin keskusta on kieltoaluetta. Taulukossa ovat muiden paikkakuntien ajat ja paikat. Tarkista mahdolliset muutokset järjestäjän sivulta.
@@ -604,12 +604,12 @@ Ilotulituksen voi peittää myös matala pilvi tai sumu, ja kova tuuli voi perua
 | Imatra | Klo 18: +1 °C, heikkoa räntäsadetta, puuskat 8 m/s Klo 24: +2 °C, vesisadetta, puuskat 10 m/s |
 | Inari | Klo 18: −6 °C, pilvistä, puuskat 5 m/s Klo 24: −8 °C, pilvistä, puuskat 4 m/s |
 | Isokyrö | Klo 18: 0 °C, pilvistä, puuskat 5 m/s Klo 24: 0 °C, heikkoa lumisadetta, puuskat 6 m/s |
-| Jämsä | Klo 18: +2 °C, pilvistä, puuskat 6 m/s Klo 24: +1 °C, vesisadetta, puuskat 9 m/s |
+| Jämsä | Klo 18: +2 °C, pilvistä, puuskat 6 m/s Klo 24: +1 °C, räntäsadetta, puuskat 9 m/s |
 | Järvenpää | Klo 18: +3 °C, heikkoa vesisadetta, puuskat 8 m/s Klo 24: +3 °C, vesisadetta, puuskat 11 m/s |
 | Kaarina | Klo 18: +3 °C, heikkoa vesisadetta, puuskat 7 m/s Klo 24: +3 °C, vesisadetta, puuskat 9 m/s |
 | Kajaani | Klo 18: +1 °C, heikkoa lumisadetta, puuskat 10 m/s Klo 24: 0 °C, pilvistä, puuskat 8 m/s |
 | Kangasala | Klo 18: +2 °C, pilvistä, puuskat 7 m/s Klo 24: +1 °C, räntäsadetta, puuskat 9 m/s |
-| Kauhava | Klo 18: +1 °C, pilvistä, puuskat 6 m/s Klo 24: +1 °C, heikkoa vesisadetta, puuskat 6 m/s |
+| Kauhava | Klo 18: +1 °C, pilvistä, puuskat 6 m/s Klo 24: +1 °C, heikkoa räntäsadetta, puuskat 6 m/s |
 | Kemi | Klo 18: −2 °C, lumisadetta, puuskat 7 m/s Klo 24: +1 °C, heikkoa räntäsadetta, puuskat 8 m/s |
 | Kemijärvi | Klo 18: −4 °C, heikkoa lumisadetta, puuskat 6 m/s Klo 24: −2 °C, heikkoa lumisadetta, puuskat 7 m/s |
 | Kerava | Klo 18: +3 °C, heikkoa vesisadetta, puuskat 8 m/s Klo 24: +4 °C, vesisadetta, puuskat 11 m/s |
@@ -627,7 +627,7 @@ Ilotulituksen voi peittää myös matala pilvi tai sumu, ja kova tuuli voi perua
 | Laitila | Klo 18: +2 °C, pilvistä, puuskat 6 m/s Klo 24: +2 °C, räntäsadetta, puuskat 7 m/s |
 | Lapinlahti | Klo 18: +1 °C, heikkoa lumisadetta, puuskat 9 m/s Klo 24: 0 °C, pilvistä, puuskat 8 m/s |
 | Lappeenranta | Klo 18: +2 °C, heikkoa räntäsadetta, puuskat 8 m/s Klo 24: +2 °C, vesisadetta, puuskat 10 m/s |
-| Laukaa | Klo 18: +1 °C, pilvistä, puuskat 7 m/s Klo 24: +1 °C, räntäsadetta, puuskat 8 m/s |
+| Laukaa | Klo 18: +1 °C, pilvistä, puuskat 7 m/s Klo 24: +1 °C, vesisadetta, puuskat 8 m/s |
 | Lieksa | Klo 18: +1 °C, heikkoa vesisadetta, puuskat 10 m/s Klo 24: +1 °C, heikkoa lumisadetta, puuskat 9 m/s |
 | Lieto | Klo 18: +3 °C, heikkoa vesisadetta, puuskat 7 m/s Klo 24: +3 °C, vesisadetta, puuskat 9 m/s |
 | Lohja | Klo 18: +3 °C, vesisadetta, puuskat 8 m/s Klo 24: +4 °C, vesisadetta, puuskat 11 m/s |
@@ -667,7 +667,7 @@ Ilotulituksen voi peittää myös matala pilvi tai sumu, ja kova tuuli voi perua
 | Sipoo | Klo 18: +3 °C, heikkoa vesisadetta, puuskat 8 m/s Klo 24: +4 °C, vesisadetta, puuskat 12 m/s |
 | Sodankylä | Klo 18: −6 °C, heikkoa vesisadetta, puuskat 5 m/s Klo 24: −4 °C, heikkoa lumisadetta, puuskat 6 m/s |
 | Sotkamo | Klo 18: 0 °C, heikkoa lumisadetta, puuskat 10 m/s Klo 24: 0 °C, pilvistä, puuskat 7 m/s |
-| Sulkava | Klo 18: +1 °C, pilvistä, puuskat 8 m/s Klo 24: +1 °C, räntäsadetta, puuskat 9 m/s |
+| Sulkava | Klo 18: +1 °C, pilvistä, puuskat 8 m/s Klo 24: +1 °C, vesisadetta, puuskat 9 m/s |
 | Taipalsaari | Klo 18: +2 °C, heikkoa räntäsadetta, puuskat 8 m/s Klo 24: +2 °C, vesisadetta, puuskat 10 m/s |
 | Taivalkoski | Klo 18: −2 °C, heikkoa lumisadetta, puuskat 9 m/s Klo 24: 0 °C, heikkoa vesisadetta, puuskat 7 m/s |
 | Tammela | Klo 18: +2 °C, pilvistä, puuskat 7 m/s Klo 24: +2 °C, heikkoa räntäsadetta, puuskat 10 m/s |
@@ -680,7 +680,7 @@ Ilotulituksen voi peittää myös matala pilvi tai sumu, ja kova tuuli voi perua
 | Ylöjärvi | Klo 18: +1 °C, heikkoa vesisadetta, puuskat 5 m/s Klo 24: +1 °C, räntäsadetta, puuskat 9 m/s |
 | Äänekoski | Klo 18: +1 °C, pilvistä, puuskat 7 m/s Klo 24: +1 °C, heikkoa räntäsadetta, puuskat 8 m/s |
 
-Ennuste on tehty 28.12.2026 klo 23.49, ja se voi vielä muuttua. Lähde: [Ilmatieteen laitos](https://www.ilmatieteenlaitos.fi/paikallissaa), [avoin data, CC BY 4.0](https://www.ilmatieteenlaitos.fi/avoin-data-lisenssi). Lukemat on pyöristetty, ja ne koskevat kunnan keskustaa.
+Ennuste on tehty 29.12.2026 klo 04.44, ja se voi vielä muuttua. Lähde: [Ilmatieteen laitos](https://www.ilmatieteenlaitos.fi/paikallissaa), [avoin data, CC BY 4.0](https://www.ilmatieteenlaitos.fi/avoin-data-lisenssi). Lukemat on pyöristetty, ja ne koskevat kunnan keskustaa.
 
 ## Saako ilotulitteita ampua uutenavuotena 2026? Kieltoalueet kunnittain
 
@@ -1046,7 +1046,7 @@ In the Helsinki region the last metro trains leave the Central Railway Station a
 - **Kittilä (Levi)**: −6 °C, light snow, gusts 5 m/s
 - **Kuusamo (Ruka)**: −2 °C, light snow, gusts 8 m/s
 
-[Finnish Meteorological Institute, forecast of 28.12.2026](https://en.ilmatieteenlaitos.fi/local-weather), CC BY 4.0.
+[Finnish Meteorological Institute, forecast of 29.12.2026](https://en.ilmatieteenlaitos.fi/local-weather), CC BY 4.0.
 
 ## Nyårsfyrverkerier i Finland 2026: tider och platser ort för ort
 
@@ -1171,7 +1171,7 @@ I Helsingforsregionen går de sista metrotågen från Järnvägstorget kl. 1.36 
 - **Mariehamn**: +1 °C, snöblandat regn, byar 7 m/s
 - **Rovaniemi**: −1 °C, snöfall, byar 6 m/s
 
-[Meteorologiska institutet, prognos 28.12.2026](https://sv.ilmatieteenlaitos.fi/lokalvadret), CC BY 4.0.
+[Meteorologiska institutet, prognos 29.12.2026](https://sv.ilmatieteenlaitos.fi/lokalvadret), CC BY 4.0.
 
 ## Uudenvuoden ilotulitukset maakunnittain 31.12.2026
 
