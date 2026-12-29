@@ -1662,10 +1662,15 @@ RUN_LOOKUP_RECENT = 30
 # held the concurrency group, no GitHub status incident). The refresh process sat in an
 # unbounded `gh run watch`, holding the publisher lock, so the 23:05 and 23:20 ticks were
 # 'busy' and no article could publish. A cancel + rerun started the run in seconds.
-# A run queued this long is rescued once (cancel, then rerun the same run: same commit,
-# idempotent deploy, serialised by the concurrency group); rerun makes run_attempt 2, so
-# the rescue cannot loop. The watch is bounded so a slow run never holds the lock.
-QUEUED_STALL_SECONDS = 15*60
+# 29 Dec 2026 second real case: site refresh f6560231, run 52471241539. 'queued' with no job
+# from 07:15:49 UTC; GitHub answered cancel and force-cancel with HTTP 409 "Cannot cancel a
+# workflow run that has not been queued yet.", so the rescue raised every 35 s and the rerun
+# never came. A fresh dispatch of the same commit started in seconds beside that ghost run.
+# So: cancel + rerun when GitHub allows it, else a fresh run. Deploying one commit twice is
+# idempotent, the newest run decides, and fresh runs are bounded by QUEUED_REDISPATCH_LIMIT.
+# Of 500 deploys (4-29 Dec) no healthy one took over 164 s from dispatch to finish.
+QUEUED_STALL_SECONDS = 4*60
+QUEUED_REDISPATCH_LIMIT = 3
 WATCH_TIMEOUT_SECONDS = 240
 
 
@@ -1679,32 +1684,92 @@ def _run_jobs_never_ran(run_id):
                                                      for step in job.get('steps') or []) for job in jobs)
 
 
-def rescue_queued_run(run, now=None, sleep=time.sleep):
-    """Cancel and rerun a first-attempt deploy run GitHub never started.
+def _refused(*args):
+    """Run one gh command; GitHub's own words when it refuses, else None."""
+    try:
+        cmd(*args)
+    except subprocess.CalledProcessError as error:
+        return (error.stderr or error.output or '').strip()[-200:] or f'exit {error.returncode}'
+    return None
 
-    Returns None (nothing to do), 'cancelling' (cancel sent, rerun next tick) or 'rerun'.
-    Also reruns a first-attempt run that ended 'cancelled' before any job ran (our own
-    cancel whose rerun did not go through, or a stall GitHub cancelled itself).
+
+def rescue_queued_run(run, now=None, sleep=time.sleep, previous_error=None):
+    """Get a deploy run that GitHub never started going again.
+
+    None: nothing to do. 'cancelling': cancel accepted, rerun next tick. 'rerun': done.
+    'redispatch': the caller must start a fresh run. 'wait': that fresh run was started
+    and is not visible yet. Never raises for a GitHub refusal: an article whose rescue
+    raised would be parked as 'unknown' and wait for the ghost run forever.
     """
     if not run or (run.get('status')!='queued' and run.get('conclusion')!='cancelled'):return None
-    info=_run_info(run['databaseId'])
-    if int(info.get('run_attempt') or 1)!=1:return None
-    now=now or datetime.now(timezone.utc)
+    try:
+        return _rescue_queued_run(run, now or datetime.now(timezone.utc), sleep, previous_error)
+    except (subprocess.CalledProcessError, ValueError):
+        return None  # GitHub could not be read; the next tick looks again.
+
+
+def _rescue_queued_run(run, now, sleep, previous_error):
+    run_id=run['databaseId']
+    parse=lambda text:datetime.fromisoformat(text.replace('Z','+00:00'))
+    marker=_DISPATCHED.match(previous_error or '')
+    answered=bool(marker and marker.group(3)==str(run_id))
+    if answered and (now-parse(marker.group(1))).total_seconds()<QUEUED_STALL_SECONDS:return 'wait'
+    fresh=None if marker and int(marker.group(2))>=QUEUED_REDISPATCH_LIMIT else 'redispatch'
+    info=_run_info(run_id)
+    first=int(info.get('run_attempt') or 1)==1
     if info.get('status')=='queued':
-        created=datetime.fromisoformat(info['created_at'].replace('Z','+00:00'))
-        if (now-created).total_seconds()<QUEUED_STALL_SECONDS:return None
-        if not _run_jobs_never_ran(run['databaseId']):return None
-        cmd('gh','run','cancel',str(run['databaseId']),'--repo',REPO)
-        for _ in range(12):
-            sleep(5)
-            info=_run_info(run['databaseId'])
+        since=parse(info['created_at'] if first else info.get('run_started_at') or info['created_at'])
+        if (now-since).total_seconds()<QUEUED_STALL_SECONDS:return None
+        if not _run_jobs_never_ran(run_id):return None
+        if answered or not first:return fresh
+        refusal=_refused('gh','run','cancel',str(run_id),'--repo',REPO)
+        for _ in range(1 if refusal else 12):
+            if not refusal:sleep(5)
+            info=_run_info(run_id)
             if info.get('status')=='completed':break
-        else:
-            return 'cancelling'
-    if info.get('status')!='completed' or info.get('conclusion')!='cancelled':return None
-    if not _run_jobs_never_ran(run['databaseId']):return None
-    cmd('gh','run','rerun',str(run['databaseId']),'--repo',REPO)
-    return 'rerun'
+        if info.get('status')=='queued':
+            print(f'Deploy run {run_id} never started at GitHub and cannot be cancelled'
+                  f' ({refusal or "cancel had no effect"}); fresh run: {fresh or "limit reached"}',file=sys.stderr)
+            return fresh
+        if info.get('status')!='completed':return None if refusal else 'cancelling'
+    if not first or info.get('status')!='completed' or info.get('conclusion')!='cancelled':return None
+    if not _run_jobs_never_ran(run_id):return None
+    refusal=_refused('gh','run','rerun',str(run_id),'--repo',REPO)
+    return fresh if refusal else 'rerun'
+
+
+def rescue_result(store, row, run, permit):
+    """Act on a stalled deploy run for an article or a site refresh; None when it is healthy.
+
+    `permit` holds the caller's own release checks; they run before anything is dispatched.
+    """
+    row.update(run_id=run['databaseId'],status='dispatched')
+    rescued=rescue_queued_run(run,previous_error=row.get('error'))
+    if not rescued:return None
+    article='job_id' in row
+    table,key=('publications','job_id') if article else ('site_refreshes','id')
+    result={('job_id' if article else 'site_refresh_id'):row[key],'run_id':run['databaseId'],
+            'remote_commit':row['remote_commit']}
+    stuck='deploy run stuck queued at GitHub; '
+    if rescued=='wait':return dict(result,status='awaiting_dispatch_visibility',reason=stuck+'fresh run started')
+    if rescued!='redispatch':return dict(result,status='deploying',reason=stuck+rescued)
+    marker=_DISPATCHED.match(row.get('error') or '')
+    count=int(marker.group(2))+1 if marker else 1
+    permit()
+    cmd('gh','workflow','enable',WORKFLOW,'--repo',REPO)
+    try:
+        release_state.dispatch(store.db,row,dispatch_deploy,answered=run['databaseId'])
+    except DispatchRefused as refused:
+        refusals=refused_dispatch_count(row.get('error'))
+        if refusals is None:raise
+        with release_state.record(store.db,row):
+            store.db.execute(f"UPDATE {table} SET status='prepared',error=? WHERE {key}=?",
+                             (f'DispatchRefused {refusals}: '+safe_error(refused),row[key]))
+        return dict(result,status='dispatch_retry',reason=safe_error(refused))
+    with release_state.record(store.db,row):
+        store.db.execute(f"UPDATE {table} SET status='dispatched',error=? WHERE {key}=?",
+                         (dispatched_marker(count,run['databaseId']),row[key]))
+    return dict(result,status='dispatched',reason=stuck+'fresh run dispatched')
 
 
 def watch_run(run_id, timeout=WATCH_TIMEOUT_SECONDS):
@@ -2060,10 +2125,9 @@ def site_refresh(config, config_path):
                 with release_state.record(store.db, row):
                     store.db.execute("UPDATE site_refreshes SET run_id=?,status='dispatched' WHERE id=?",
                                      (run['databaseId'],row['id']))
-            rescued = rescue_queued_run(run)
+            rescued = rescue_result(store, row, run, lambda: guard(config_path))
             if rescued:
-                return {'status':'deploying','site_refresh_id':row['id'],'run_id':run['databaseId'],
-                        'remote_commit':row['remote_commit'],'reason':'deploy run stuck queued at GitHub; '+rescued}
+                return rescued
             if run['status'] != 'completed':
                 watch_run(run['databaseId'])
                 visible = [candidate for candidate in matching_runs(row['remote_commit'])
@@ -2378,9 +2442,8 @@ def publish(store,job,state,config_path):
             with release_state.record(store.db, row):
                 store.db.execute("UPDATE publications SET run_id=?,status='dispatched' WHERE job_id=?",
                                  (run['databaseId'], job['id']))
-        rescued=rescue_queued_run(run)
-        if rescued:return {'status':'deploying','job_id':job['id'],'run_id':run['databaseId'],
-                           'reason':'deploy run stuck queued at GitHub; '+rescued}
+        rescued=rescue_result(store,row,run,lambda:(guard(config_path),guard_text_dispatch()))
+        if rescued:return rescued
         if run['status']!='completed':return {'status':'deploying','job_id':job['id'],'run_id':run['databaseId']}
         if run['conclusion']!='success':
             with release_state.record(store.db, row):store.db.execute("UPDATE publications SET status='failed',error='ConfirmedCompletedRunFailure' WHERE job_id=?",(job['id'],))

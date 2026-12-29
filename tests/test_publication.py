@@ -143,6 +143,38 @@ class Publication(unittest.TestCase):
             self.assertEqual(store.db.execute('SELECT status FROM publications').fetchone()[0],'failed')
             self.assertEqual(sum(a[:3]==('gh','workflow','run') for a in calls),pub.STARTUP_FAILURE_LIMIT-1)
 
+    def test_ghost_deploy_run_gets_one_fresh_dispatch(self):
+        # 29 Dec 2026 real case: run 52471241539 stayed 'queued' with no job and GitHub
+        # refused to cancel it (HTTP 409); a fresh dispatch started within seconds.
+        import subprocess
+        commit='52a4a933e65f105cd78f42a1769e7410af0fe36d'
+        draft=FixtureModel().call('writer',self.packet);draft['image']={'sha256':'a'*64,'local_path':'media/'+('a'*64)+'.jpg','url':'https://example.invalid/image.jpg','source_url':'https://example.invalid/story','license_url':'https://example.invalid/rights','license':'isolated test rights','alt':'Test','credit':'Test'}
+        packet=municipal_packet(self.packet, draft)
+        job={'id':self.job,'packet':json.dumps(packet),'draft':json.dumps(draft),'review':json.dumps({'approved':True,'draft_sha256':digest(draft),'reasons':['isolated test']})}
+        runs=[{'databaseId':52471241539,'status':'queued','conclusion':'','headSha':commit}]
+        calls=[]
+        def github(*args):
+            calls.append(args)
+            if args[:2]==('gh','api'):
+                return json.dumps({'total_count':0,'jobs':[]} if args[2].endswith('/jobs') else
+                                  {'status':'queued','conclusion':None,'run_attempt':1,'created_at':'2026-09-01T07:15:49Z'})
+            if args[:3]==('gh','run','cancel'):
+                raise subprocess.CalledProcessError(1,args,stderr='Cannot cancel a workflow run that has not been queued yet. (HTTP 409)')
+            return 'source'
+        with database(self.config['state_dir']) as store:
+            ensure_table(store)
+            store.db.execute('INSERT INTO publications(job_id,packet_sha,draft_sha,image_sha,source_commit,remote_commit,status) VALUES(?,?,?,?,?,?,?)',
+                (self.job,digest(packet),digest(draft),'a'*64,'source',commit,'dispatched'));store.db.commit()
+            tick=lambda:publish(store,job,self.config['state_dir'],self.config_path)['status']
+            with patch('news_mvp.publish.guard'),patch('news_mvp.publish.cmd',side_effect=github),patch('news_mvp.publish.api',return_value={'object':{'sha':commit}}),patch('news_mvp.publish.matching_runs',side_effect=lambda _c:[dict(r) for r in reversed(runs)]):
+                self.assertEqual(tick(),'dispatched')
+                self.assertEqual(tick(),'awaiting_dispatch_visibility')
+                runs.append({'databaseId':52474406215,'status':'in_progress','conclusion':'','headSha':commit})
+                self.assertEqual(tick(),'deploying')
+            row=store.db.execute('SELECT status,run_id FROM publications').fetchone()
+            self.assertEqual((row['status'],row['run_id']),('dispatched',52474406215))
+            self.assertEqual(sum(c[:3]==('gh','workflow','run') for c in calls),1)
+
     def test_lost_dispatch_redispatched_after_wait_bounded(self):
         # 11 Nov 2026 real case: article f2b1b20b, commit 62137a85 pushed 21:30:56 UTC;
         # dispatch accepted 21:31:01 but GitHub ran it on the previous main f73cd97f

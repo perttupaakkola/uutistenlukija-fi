@@ -128,6 +128,53 @@ class SiteRefreshTests(unittest.TestCase):
             row=store.db.execute('SELECT * FROM site_refreshes').fetchone()
             self.assertEqual((row['status'],row['remote_commit']),('dispatching',REMOTE))
 
+    def test_ghost_deploy_run_is_replaced_by_one_fresh_dispatch(self):
+        """29 Dec 2026, run 52471241539: queued, no job, cancel refused with HTTP 409."""
+        import subprocess
+        calls=[]
+        self.assertEqual(self.dispatch(calls)['status'],'dispatched')
+        ghost={'databaseId':52471241539,'status':'queued','conclusion':'','headSha':REMOTE}
+        shell=self.shell(calls)
+
+        def github(*args):
+            if args[:2] == ('gh','api') and args[2].endswith('/jobs'):
+                return json.dumps({'total_count':0,'jobs':[]})
+            if args[:2] == ('gh','api'):
+                return json.dumps({'status':'queued','conclusion':None,'run_attempt':1,
+                                   'created_at':'2026-12-29T07:15:49Z','run_started_at':'2026-12-29T07:15:49Z'})
+            if args[:3] == ('gh','run','cancel'):
+                calls.append(args)
+                raise subprocess.CalledProcessError(
+                    1,args,stderr='Cannot cancel a workflow run that has not been queued yet. (HTTP 409)')
+            return shell(*args)
+
+        def tick():
+            from datetime import datetime, timezone
+            class Clock(datetime):
+                @classmethod
+                def now(cls, tz=None):
+                    return max(datetime.now(tz), datetime(2026,12,29,7,33,tzinfo=timezone.utc))
+            with patch('news_mvp.publish.guard') as guard, \
+                    patch('news_mvp.publish.datetime',Clock), \
+                    patch('news_mvp.publish.cmd',side_effect=github), \
+                    patch('news_mvp.publish.api',side_effect=self.api), \
+                    patch('news_mvp.publish.watch_run') as watch, \
+                    patch('news_mvp.publish.matching_runs',return_value=[ghost]):
+                result=site_refresh(self.case.config,self.case.cfg)
+            watch.assert_not_called()
+            self.assertTrue(guard.called)
+            return result
+
+        first=tick()
+        self.assertEqual((first['status'],first['run_id']),('dispatched',ghost['databaseId']))
+        self.assertIn('fresh run dispatched',first['reason'])
+        with database(self.case.state) as store:
+            row=store.db.execute('SELECT * FROM site_refreshes').fetchone()
+            self.assertEqual(row['status'],'dispatched')
+            self.assertRegex(row['error'],r'lost=1 startup=52471241539$')
+        self.assertEqual(tick()['status'],'awaiting_dispatch_visibility')
+        self.assertEqual(sum(call[:3] == ('gh','workflow','run') for call in calls),2)
+
     def test_completed_run_artifact_and_live_stylesheet_are_reconciled(self):
         calls=[]
         self.assertEqual(self.dispatch(calls)['status'],'dispatched')
