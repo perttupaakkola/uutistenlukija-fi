@@ -271,10 +271,27 @@ def timetable(guide):
 def _copy_at(released, revisions, now):
     """The text live at `now`. Add a revision to the list, never replace an older one: a
     render for the time in between would fall back to copy citing superseded rows."""
+    current = _revision_at(revisions, now)
+    return current['text'] if current else released
+
+
+def _revision_at(revisions, now):
     if isinstance(revisions, dict):
         revisions = [revisions]
     live = [r for r in revisions or () if timestamp(r['revised_at']) <= now]
-    return max(live, key=lambda r: timestamp(r['revised_at']))['text'] if live else released
+    return max(live, key=lambda r: timestamp(r['revised_at'])) if live else None
+
+
+def _advertises_cancelled(revisions, now, events):
+    """One small town calling its display off must not take the lead away from every other reader. A revision
+    may list the rows it names in `cites`; text without that list is withdrawn after any cancellation."""
+    cancelled = {event['id'] for event in events if event['status'] == 'cancelled'}
+    current = _revision_at(revisions, now)
+    if not current or 'cites' not in current:
+        return bool(cancelled)
+    live = {event['id'] for event in events}
+    # A replaced row also counts: the text still describes the old one.
+    return bool(cancelled & set(current['cites'])) or not set(current['cites']) <= live
 
 
 def guide(path, origin, anchor, now):
@@ -391,12 +408,13 @@ def guide(path, origin, anchor, now):
     title = _copy(data['title'])
     # The released introduction and metadata highlight specific acts.
     # Avoid advertising a cancelled performance there.
-    cancelled = any(event['status'] == 'cancelled' for event in events)
     description_copy = _copy_at(data['description'], data.get('description_revision'), now)
-    description = service['summary'] if cancelled else Template(_copy(description_copy)).substitute(clocks)
+    description = service['summary'] if _advertises_cancelled(
+        data.get('description_revision'), now, events) else Template(_copy(description_copy)).substitute(clocks)
     # A rewritten lead applies from its revision time; earlier renders keep the released one.
     lead = _copy_at(data['answer'], data.get('answer_revision'), now)
-    answer = service['summary'] if cancelled else Template(_copy(lead)).substitute(clocks)
+    answer = service['summary'] if _advertises_cancelled(
+        data.get('answer_revision'), now, events) else Template(_copy(lead)).substitute(clocks)
     return dict(path=path, title=title, service=service, updated=updated.isoformat(),
                 description=description, answer=answer,
                 source=data['source'], source_label=_copy(data['source_label']),

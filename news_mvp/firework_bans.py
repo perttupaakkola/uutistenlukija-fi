@@ -47,8 +47,12 @@ ROWS = (
     ('Kuusamo, Ruka', 'Rukan kylä 300 metrin säteellä ja rinnealue. Omia ilotulitteita saa ampua vain Kaltiolammen '
                       'eteläpään aidatulla alueella.',
      ('https://www.ruka.fi/fi/tapahtumat/uusivuosi', 'Ruka')),
-    ('Lahti', 'Kieltoalue keskustassa. Kielto on pysyvä.',
-     ('https://pelastustoimi.fi/paijat-hame/palvelut/neuvonta-ja-valvonta/ilotulitteet', 'Päijät-Hämeen pelastuslaitos')),
+    ('Lahti', 'Keskusta: Mannerheiminkadun, Lahdenkadun, Hollolankadun, Saimaankadun ja Vuoksenkadun rajaama alue.',
+     ('https://paijatha.fi/tiedote/seka-ilotulitteiden-myynti-etta-kaytto-vaatii-tarkkuutta-muistuttaa-pelastuslaitos',
+      'Päijät-Hämeen hyvinvointialue')),
+    ('Laihia', 'Taajamien keskustat, asuinalueet ja rakennusten lähialueet. Kunnan mukaan ehto koskee koko Pohjanmaan '
+               'pelastuslaitoksen aluetta.',
+     ('https://laihia.fi/2026/12/28/ilotulitteiden-kaytto', 'Laihian kunta 28.12.2026')),
     ('Lappeenranta', 'Päätöksen karttaan rajattu alue: vain tähtisädetikut on sallittu, eikä ilotulitteita saa suunnata '
                      'aluetta kohti.',
      ('https://lappeenranta.fi/MFiles/MFFiles/Open?fileId=173824&objectId=126269&objectTypeId=0',
@@ -124,7 +128,7 @@ def section():
         f'Kaupat saavat myydä ilotulitteita kuluttajille 27.12. alkaen, sillä myynti on kielletty 1.–26.12. ({_link(SALES)}). '
         f'Ampuminen on kielletty kovalla tuulella ja maastopalovaroituksen aikana ({_link(RULES)}).</p>'
         '<p>Taulukossa ovat kieltoalueet, jotka löytyivät pelastuslaitosten, hyvinvointialueiden, kaupunkien ja '
-        'matkailukeskusten sivuilta 28.12.2026 mennessä. Tarkat rajat näkyvät lähteen kartasta. Kiellot eivät yleensä '
+        'matkailukeskusten sivuilta 29.12.2026 mennessä. Tarkat rajat näkyvät lähteen kartasta. Kiellot eivät yleensä '
         'koske poliisille ilmoitettuja ilotulitusnäytöksiä. Jos kuntaasi ei ole '
         'listalla, tarkista asia vielä omalta pelastuslaitokselta, sillä uusia kieltoja annetaan vuoden viimeisiin '
         'päiviin asti.</p>'

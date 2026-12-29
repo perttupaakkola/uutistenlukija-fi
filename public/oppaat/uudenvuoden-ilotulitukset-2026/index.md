@@ -4,7 +4,7 @@
 - Päivitetty: 2026-12-29
 - Ensisijainen lähde: [Kaupunkien ja järjestäjien ilmoitukset; lähde jokaisen kohdan lopussa](https://tapahtumat.hel.fi/fi/tapahtumat/helsinki:agqnqjjfku)
 
-Tampereen ilotulitus on Ratinan suvannossa klo 22 ja Turun kaupungin ilotulitus Samppalinnanmäellä keskiyöllä. Helsingin Kansalaistorilla nähdään pyro- ja lasershow keskiyöllä. Lahden ja Jyväskylän kaupungit eivät järjestä ilotulitusta. Omia ilotulitteita saa ampua klo 18–02, mutta monen kaupungin keskusta on kieltoaluetta. Taulukossa ovat muiden paikkakuntien ajat ja paikat. Tarkista mahdolliset muutokset järjestäjän sivulta.
+Tampereen ilotulitus on Ratinan suvannossa klo 22 ja Turun kaupungin ilotulitus Samppalinnanmäellä keskiyöllä. Helsingin Kansalaistorilla nähdään pyro- ja lasershow keskiyöllä. Lahden ja Jyväskylän kaupungit eivät järjestä ilotulitusta. Hämeenlinnan Kalpalinnan ja Posion ilotulitukset on peruttu. Omia ilotulitteita saa ampua klo 18–02, mutta monen kaupungin keskusta on kieltoaluetta. Taulukossa ovat muiden paikkakuntien ajat ja paikat. Tarkista mahdolliset muutokset järjestäjän sivulta.
 
 ## Tapahtumat lyhyesti
 
@@ -24,7 +24,7 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 | Helsinki | Klo 17–18 lasten juhla, 22.15–1.1. klo 00.15 konsertti, vuodenvaihteessa pyro- ja lasershow | Kansalaistori |
 | Hirvensalmi | Klo 16.30–18.30 perhejuhla, 18 ilotulitus | Lahnaniemi |
 | Huittinen | Klo 22 ilotulitus | Vampula |
-| Hämeenlinna | Noin klo 21.15 ilotulitus | Kalpalinna |
+| Hämeenlinna | Peruttu. Noin klo 21.15 ilotulitus | Kalpalinna |
 | Hämeenlinna | Ilotulitus bileiden aikana. Tarkkaa kellonaikaa ei ole ilmoitettu. | Nummen Niilo Warehouse |
 | Iisalmi | Klo 17–18 juhla, 18 kirkonkellot ja ilotulitus | Kirkkoaukio |
 | Iitti | Klo 19 vastaanotto alkaa, päätteeksi ilotulitus | Kausalan tori |
@@ -101,8 +101,8 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 | Pori | Klo 18–21 Valon Pori -valoinstallaatio | Promenadisali (Yrjönkatu 17) |
 | Pori | Klo 17.50 vastaanotto Raatihuoneella, 18.30 pyroshow Etelärannassa | Raatihuone ja Eteläranta |
 | Pori | Klo 22 ilotulitus | Kyläsaari |
-| Posio | Klo 17–18 juhla, 21 ilotulitus | Himmerkki |
-| Posio | 1.1. klo 00.00 ilotulitus | Kirikeskus |
+| Posio | Klo 17–18 juhla. Ilotulitus on peruttu. | Himmerkki |
+| Posio | Peruttu. 1.1. klo 00.00 ilotulitus | Kirikeskus |
 | Pudasjärvi | Klo 20.30–20.45 ilotulitus | keskusta |
 | Pudasjärvi | Klo 19 alkaen ilmainen yömäki, 23.40 lamppulasku ja sen jälkeen ilotulitus | Iso-Syöte |
 | Pöytyä | Klo 19 ilotulitus | Yläneen yhtenäiskoulu |
@@ -125,7 +125,7 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 | Sodankylä | 1.1. klo 00.00 hotellin ilotulitus | Hotelli Sodankylä |
 | Sotkamo | Klo 21 ilotulitus | Vuokatti |
 | Sulkava | Klo 18 vastaanotto ja ilotulitus | tori |
-| Taipalsaari | Ilotulitus. Kellonaikaa ei ole vielä ilmoitettu. | kirkonkylän ranta |
+| Taipalsaari | Klo 21 musiikki-ilotulitus | kirkonkylän venesatama |
 | Taivalkoski | Tapahtuma klo 19–21.10, ohjelmassa ilotulitus | Taivalvaaran hiihtokeskus |
 | Tammela | Klo 19 juhla alkaa, 21 ilotulitus | Liesjärvi |
 | Tampere | Klo 22 ilotulitus | Ratinan suvanto |
@@ -281,7 +281,7 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 
 ### Uudenvuoden ilotulitus Hämeenlinnassa 2026
 
-- **Hämeenlinna, Kalpalinna**: to 31.12.2026 – uudenvuoden ilotulitus noin klo 21.15 Kilparinteessä, kun iltalaskettelu (klo 16–21) ja ilmainen pulkkamäki ovat päättyneet; parhaat katselupaikat Ravintola Kalpalinnan edustalla. ([Kalpalinna](https://kalpalinna.fi/2026-27-uusi-vuosi-ilotulitus-ja-iltalaskettelu-2026-27-new-year-fireworks-and-night-skiing-tervetuloa-kalpalinnaan-uutta-vuotta-viettamaan/))
+- **Hämeenlinna, Kalpalinna**: to 31.12.2026 – Peruttu. Kalpalinna perui noin klo 21.15 aiotun ilotulituksen sääsyistä. Rinteet ovat silti auki uudenvuodenaattona klo 16–20.30 ja ravintola klo 21 asti. ([Kalpalinna, tarkistettu 29.12.2026](https://kalpalinna.fi/2026-27-uusi-vuosi-ilotulitus-ja-iltalaskettelu-2026-27-new-year-fireworks-and-night-skiing-tervetuloa-kalpalinnaan-uutta-vuotta-viettamaan/))
 - **Hämeenlinna, Nummen Niilo Warehouse**: to 31.12.2026 – maksulliset uudenvuoden bileet klo 21–03 (Sammontie 4): ilotulitus, bingo ja Semiperfeckt. Ilotulituksen kellonaikaa järjestäjä ei ole ilmoittanut. ([Hämeenlinnan tapahtumakalenteri](https://www.hameenlinna.fi/tapahtumat/uudenvuoden-bileet/))
 
 ### Uudenvuoden ilotulitus Kurikassa 2026
@@ -405,8 +405,8 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 
 ### Uudenvuoden ilotulitus Posiolla 2026
 
-- **Posio, Himmerkki**: to 31.12.2026 – kunnan 100-vuotisjuhlavuoden päättävä uudenvuodenjuhla klo 17–18: makkaranpaistoa, yhteislaulua ja tietovisa. Ilotulitus Himmerkissä klo 21. ([Posion kunta 18.12.2026](https://www.posio.fi/tapahtumat/uusivuosi2027))
-- **Posio, Kirikeskus**: to 31.12.2026 – keskiyön ilotulitus klo 24 Kirikeskuksen hotellilla. ([Posion kunta 18.12.2026](https://www.posio.fi/tapahtumat/uusivuosi2027))
+- **Posio, Himmerkki**: to 31.12.2026 – kunnan 100-vuotisjuhlavuoden päättävä uudenvuodenjuhla klo 17–18: makkaranpaistoa, yhteislaulua ja tietovisa. Kunta on perunut Himmerkin klo 21:n ilotulituksen. ([Posion kunta 28.12.2026](https://www.posio.fi/tapahtumat/uusivuosi2027))
+- **Posio, Kirikeskus**: to 31.12.2026 – Peruttu. kunnan mukaan keskiyön ilotulitusta Kirikeskuksen hotellilla ei järjestetä. ([Posion kunta 28.12.2026](https://www.posio.fi/tapahtumat/uusivuosi2027))
 
 ### Uudenvuoden ilotulitus Simossa 2026
 
@@ -507,7 +507,7 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 
 ### Uudenvuoden ilotulitus Taipalsaarella 2026
 
-- **Taipalsaari, kirkonkylän ranta**: to 31.12.2026 – ilotulitus kirkonkylän rannassa. Kunta myönsi käyttöluvan 16.12.2026, mutta kellonaikaa päätöksessä ei kerrota. Pappilanniemen ulkoilualueelle ei pääse kahteen tuntiin ennen ilotulitusta. ([Taipalsaaren kunta, päätös 16.12.2026](https://dynastyjulkaisu.taipalsaari.fi/vhp/202616928.PDF))
+- **Taipalsaari, kirkonkylän venesatama**: to 31.12.2026 – maksuton, musiikkiin ajoitettu ilotulitus klo 21.00 kirkonkylän venesatamassa, toteuttaja Pyrokratia. Pysäköintitilaa on vähän, joten järjestäjä suosittelee kimppakyytejä tai bussia Saimaanharjulta. Pappilanniemen ulkoilualueelle ei pääse kahteen tuntiin ennen ilotulitusta. ([Taipalsaarelta Kajahtaa](https://www.instagram.com/p/DgvHO9DNkzq/), [Taipalsaaren kunta, päätös 16.12.2026](https://dynastyjulkaisu.taipalsaari.fi/vhp/202616928.PDF))
 
 ### Uudenvuoden ilotulitus Tuusniemellä 2026
 
@@ -686,7 +686,7 @@ Ennuste on tehty 29.12.2026 klo 04.44, ja se voi vielä muuttua. Lähde: [Ilmati
 
 Omia ilotulitteita saa ampua ilman ilmoitusta torstaina 31.12.2026 klo 18.00 – perjantaina 1.1.2027 klo 02.00, mutta ei kieltoalueilla. Muuna aikana käyttöön tarvitaan pelastuslaitoksen lupa. Ampujan on oltava 18-vuotias, eikä ilotulitteita saa antaa alaikäisille tai päihtyneille, ei myöskään tähtisädetikkuja. Kaupat saavat myydä ilotulitteita kuluttajille 27.12. alkaen, sillä myynti on kielletty 1.–26.12. ([Tukes](https://tukes.fi/tuotteet-ja-palvelut/rajahteet-ilotulitteet-patruunat-ja-ruuti/ohjeita-ilotulitteiden-myyntiin-ja-varastointiin)). Ampuminen on kielletty kovalla tuulella ja maastopalovaroituksen aikana ([Pelastustoimi](https://pelastustoimi.fi/koti-ja-arki/tulen-kasittely/ilotulitus)).
 
-Taulukossa ovat kieltoalueet, jotka löytyivät pelastuslaitosten, hyvinvointialueiden, kaupunkien ja matkailukeskusten sivuilta 28.12.2026 mennessä. Tarkat rajat näkyvät lähteen kartasta. Kiellot eivät yleensä koske poliisille ilmoitettuja ilotulitusnäytöksiä. Jos kuntaasi ei ole listalla, tarkista asia vielä omalta pelastuslaitokselta, sillä uusia kieltoja annetaan vuoden viimeisiin päiviin asti.
+Taulukossa ovat kieltoalueet, jotka löytyivät pelastuslaitosten, hyvinvointialueiden, kaupunkien ja matkailukeskusten sivuilta 29.12.2026 mennessä. Tarkat rajat näkyvät lähteen kartasta. Kiellot eivät yleensä koske poliisille ilmoitettuja ilotulitusnäytöksiä. Jos kuntaasi ei ole listalla, tarkista asia vielä omalta pelastuslaitokselta, sillä uusia kieltoja annetaan vuoden viimeisiin päiviin asti.
 
 **Ilotulitteiden kieltoalueet uutenavuotena 2026–2027**
 
@@ -703,7 +703,8 @@ Taulukossa ovat kieltoalueet, jotka löytyivät pelastuslaitosten, hyvinvointial
 | Kris­tii­nan­kau­pun­ki | Kartalla rajattu alue kaupungissa. ([Pohjanmaan pelastuslaitos](https://pohjanmaanhyvinvointi.fi/palvelumme/pelastuslaitos/onnettomuuksien-ehkaisy/vaaralliset-kemikaalit/ilotulitteet-ja-rajahteet/)) |
 | Kuopio | Ydinkeskusta, Petosen keskusta ja Nilsiän Tahko. ([Pohjois-Savon pelastuslaitos](https://pelastustoimi.fi/pohjois-savo/lomakkeet-ja-ohjeet/ilotulitteet)) |
 | Kuusamo, Ruka | Rukan kylä 300 metrin säteellä ja rinnealue. Omia ilotulitteita saa ampua vain Kaltiolammen eteläpään aidatulla alueella. ([Ruka](https://www.ruka.fi/fi/tapahtumat/uusivuosi)) |
-| Lahti | Kieltoalue keskustassa. Kielto on pysyvä. ([Päijät-Hämeen pelastuslaitos](https://pelastustoimi.fi/paijat-hame/palvelut/neuvonta-ja-valvonta/ilotulitteet)) |
+| Lahti | Keskusta: Mannerheiminkadun, Lahdenkadun, Hollolankadun, Saimaankadun ja Vuoksenkadun rajaama alue. ([Päijät-Hämeen hyvinvointialue](https://paijatha.fi/tiedote/seka-ilotulitteiden-myynti-etta-kaytto-vaatii-tarkkuutta-muistuttaa-pelastuslaitos)) |
+| Laihia | Taajamien keskustat, asuinalueet ja rakennusten lähialueet. Kunnan mukaan ehto koskee koko Pohjanmaan pelastuslaitoksen aluetta. ([Laihian kunta 28.12.2026](https://laihia.fi/2026/12/28/ilotulitteiden-kaytto)) |
 | Lappeenranta | Päätöksen karttaan rajattu alue: vain tähtisädetikut on sallittu, eikä ilotulitteita saa suunnata aluetta kohti. ([Etelä-Karjalan pelastuslaitoksen päätös 20.11.2026](https://lappeenranta.fi/MFiles/MFFiles/Open?fileId=173824&objectId=126269&objectTypeId=0)) |
 | Loviisa | Voimalaitoksen alue. ([Itä-Uudenmaan pelastuslaitos](https://pelastustoimi.fi/ita-uusimaa/lomakkeet-ja-ohjeet/ilotulitteet-tehosteet-tulenteko)) |
 | Naantali | Kartan mukaan Vanhakaupunki ja sen eteläpuoli Kuparivuorenkadulle asti. ([Varsinais-Suomen pelastuslaitos 21.12.2026](https://pelastustoimi.fi/-/rajoitusalueet-ilotulitteille-varsinais-suomessa)) |
@@ -967,7 +968,7 @@ Thursday 31 December 2026. All times are Finnish time (UTC+2) and come from the 
 - Heinola: 18:00 (harbour); 21:00 (Vierumäki)
 - Hirvensalmi: 18:00 (Lahnaniemi)
 - Huittinen: 22:00 (Vampula)
-- Hämeenlinna: about 21:15 (Kalpalinna); fireworks during the evening, no exact time given (Nummen Niilo Warehouse)
+- Hämeenlinna: fireworks during the evening, no exact time given (Nummen Niilo Warehouse)
 - Iisalmi: 18:00 (church square)
 - Iitti: fireworks during the evening, no exact time given (Kausala market square); about 20:00 (Lyöttilä)
 - Inari: midnight (Hotelli Inari)
@@ -1002,7 +1003,6 @@ Thursday 31 December 2026. All times are Finnish time (UTC+2) and come from the 
 - Paimio: 18:00 (Jokipuisto)
 - Pomarkku: 18:00 (town centre)
 - Pori: 18:30 (pyrotechnics or fire show) (Eteläranta riverside); 22:00 (Kyläsaari)
-- Posio: 21:00 (Himmerkki); midnight (Kirikeskus)
 - Pudasjärvi: 20:30 (town centre); fireworks during the evening, no exact time given (Iso-Syöte)
 - Pöytyä: 19:00 (Yläne school)
 - Raahe: 20:15 (Härkätori)
@@ -1018,7 +1018,7 @@ Thursday 31 December 2026. All times are Finnish time (UTC+2) and come from the 
 - Simo: fireworks during the evening, no exact time given (Simoniemi shore)
 - Sodankylä: midnight (Hotelli Sodankylä)
 - Sulkava: fireworks during the evening, no exact time given (market square)
-- Taipalsaari: fireworks during the evening, no exact time given (village shore)
+- Taipalsaari: 21:00 (kirkonkylän venesatama)
 - Taivalkoski: fireworks during the evening, no exact time given (Taivalvaara ski centre)
 - Tammela: 21:00 (Liesjärvi)
 - Tuusniemi: about 20:00 (harbour)
@@ -1123,7 +1123,6 @@ Torsdagen den 31 december 2026. Alla tider är finsk tid och kommer från städe
 - Nyslott: kl. 22.00 (centrum); midnatt (Wanha Kasino)
 - Oripää: kl. 18.00 (Mahdollisuuksien aukio)
 - Pemar: kl. 18.00 (Jokipuisto)
-- Posio: kl. 21.00 (Himmerkki); midnatt (Kirikeskus)
 - Pudasjärvi: kl. 20.30 (centrum); fyrverkeri under kvällen, exakt tid har inte meddelats (Iso-Syöte)
 - Påmark: kl. 18.00 (centrum)
 - Pöytyä: kl. 19.00 (skolan i Yläne)
@@ -1141,10 +1140,10 @@ Torsdagen den 31 december 2026. Alla tider är finsk tid och kommer från städe
 - Sodankylä: midnatt (Hotelli Sodankylä)
 - Storkyro: kl. 18.00 (idrottsplanen)
 - Sulkava: fyrverkeri under kvällen, exakt tid har inte meddelats (torget)
-- Taipalsaari: fyrverkeri under kvällen, exakt tid har inte meddelats (stranden i kyrkbyn)
+- Taipalsaari: kl. 21.00 (kirkonkylän venesatama)
 - Taivalkoski: fyrverkeri under kvällen, exakt tid har inte meddelats (skidcentret Taivalvaara)
 - Tammela: kl. 21.00 (Liesjärvi)
-- Tavastehus: omkring kl. 21.15 (Kalpalinna); fyrverkeri under kvällen, exakt tid har inte meddelats (Nummen Niilo Warehouse)
+- Tavastehus: fyrverkeri under kvällen, exakt tid har inte meddelats (Nummen Niilo Warehouse)
 - Träskända: kl. 17.00 (Haarajoki)
 - Tuusniemi: omkring kl. 20.00 (hamnen)
 - Varkaus: kl. 21.00 (Huruslahti)
@@ -1186,7 +1185,7 @@ Samat ilotulitukset maakunnan mukaan, jotta löydät lähimmän. Paikkakunnan ni
 - Imatra (Imatrankoski): klo 20 koskinäytös ja ilotulitus
 - Lappeenranta (Satamatori): klo 20 ja 1.1. klo 00.00 ilotulitukset
 - Luumäki (Taavetin linnoitus): tapahtuma klo 18–20, ilotulitus klo 19.45
-- Taipalsaari (kirkonkylän ranta): ilotulitus. Kellonaikaa ei ole vielä ilmoitettu.
+- Taipalsaari (kirkonkylän venesatama): klo 21 musiikki-ilotulitus
 
 ### Etelä-Pohjanmaa
 
@@ -1216,7 +1215,6 @@ Samat ilotulitukset maakunnan mukaan, jotta löydät lähimmän. Paikkakunnan ni
 
 ### Kanta-Häme
 
-- Hämeenlinna (Kalpalinna): noin klo 21.15 ilotulitus
 - Hämeenlinna (Nummen Niilo Warehouse): ilotulitus bileiden aikana. Tarkkaa kellonaikaa ei ole ilmoitettu.
 - Loppi (Läyliäinen): klo 23.55–1.1. klo 00.00 ilotulitus
 - Tammela (Liesjärvi): klo 19 juhla alkaa, 21 ilotulitus
@@ -1242,8 +1240,6 @@ Samat ilotulitukset maakunnan mukaan, jotta löydät lähimmän. Paikkakunnan ni
 - Kittilä (Levi): 1.1. klo 00.00 ilotulitus
 - Kittilä (kirkonkylä): klo 18.10 ilotulitus
 - Kolari (Ylläs): 1.1. noin klo 00.00 ilotulitus
-- Posio (Himmerkki): klo 17–18 juhla, 21 ilotulitus
-- Posio (Kirikeskus): 1.1. klo 00.00 ilotulitus
 - Rovaniemi (Kemijoen ranta): klo 17–18.30 koko perheen juhla Aalto-keskuksessa, 1.1. klo 00.00 ilotulitus
 - Simo (Simoniemen ranta): klo 19 alkaen, pienimuotoinen ilotulitus
 - Sodankylä (Hotelli Sodankylä): 1.1. klo 00.00 hotellin ilotulitus
@@ -1356,7 +1352,7 @@ Näillä paikkakunnilla ilotulitus alkaa jo alkuillasta torstaina 31.12.2026, jo
 - **Klo 20.00**: Askola (Askola-Areena), Iitti (Lyöttilä) noin, Imatra (Imatrankoski), Inari (Saariselkä), Joensuu (Tuupovaara), Kaarina (keskusta), Kuhmo (Kuhmo-talo), Kurikka (Kiuaskallio), Lappeenranta (Satamatori), Lieto (Hyvättylänpuisto), Siikajoki (Paavola), Siikalatva (Piippola) noin, Siilinjärvi (Kunnonpaikka), Tuusniemi (satama) noin, Vesilahti (Narva), Ylöjärvi (Liikuntakeskus ja jäähalli)
 - **Klo 20.15**: Raahe (Härkätori)
 - **Klo 20.30**: Pudasjärvi (keskusta)
-- **Klo 21.00**: Heinola (Vierumäki), Joensuu (Eno), Kangasala (Kuhmalahti), Kemi (Sisäsatama), Kuopio (Kivennapa), Kuopio (Tahko), Laukaa (Peurunka), Nurmijärvi (Krannila) noin, Posio (Himmerkki), Sotkamo (Vuokatti), Tammela (Liesjärvi), Varkaus (Huruslahti)
+- **Klo 21.00**: Heinola (Vierumäki), Joensuu (Eno), Kangasala (Kuhmalahti), Kemi (Sisäsatama), Kuopio (Kivennapa), Kuopio (Tahko), Laukaa (Peurunka), Nurmijärvi (Krannila) noin, Sotkamo (Vuokatti), Taipalsaari (kirkonkylän venesatama), Tammela (Liesjärvi), Varkaus (Huruslahti)
 
 Tarkkaa kellonaikaa ei ole ilmoitettu:
 
@@ -1368,6 +1364,10 @@ Tarkkaa kellonaikaa ei ole ilmoitettu:
 - Lapinlahti (kunnantalo): puhe klo 20.50, sen jälkeen ilotulitus
 - Taivalkoski (Taivalvaara): ohjelmaa klo 19–21.10, mukana ilotulitus
 - Simo (Simoniemen ranta): klo 19 alkaen, pienimuotoinen ilotulitus
+
+## Perutut uudenvuoden ilotulitukset 2026
+
+Järjestäjät ovat peruneet 29.12.2026 mennessä nämä aiemmin ilmoitetut ilotulitukset: Hämeenlinnan Kalpalinna (syynä sää) sekä Posion Himmerkki ja Kirikeskus. Kalpalinnassa voi silti lasketella klo 16–20.30, ja Himmerkissä on juhla klo 17–18.
 
 ## Jyväskylä: ei kaupungin ilotulitusta 2026
 

@@ -36,6 +36,11 @@
   "calendar_note": "Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa.",
   "notes": [
     {
+      "heading": "Perutut uudenvuoden ilotulitukset 2026",
+      "text": "Järjestäjät ovat peruneet 29.12.2026 mennessä nämä aiemmin ilmoitetut ilotulitukset: Hämeenlinnan Kalpalinna (syynä sää) sekä Posion Himmerkki ja Kirikeskus. Kalpalinnassa voi silti lasketella klo 16–20.30, ja Himmerkissä on juhla klo 17–18.",
+      "revised_at": "2026-12-29T09:05+02:00"
+    },
+    {
       "heading": "Lahti: ei kaupungin ilotulitusta 2026",
       "text": "Lahden kaupunki ei järjestä uudenvuodenaattona 31.12.2026 ilotulitusta, valonäytöstä eikä uudenvuodenjuhlaa. Kaupunki kertoi 21.12.2026, että syynä ovat talouden sopeuttamistoimet. Radiomastot, vesitorni ja Aleksanterinkadun talvivalot ovat valaistuina myös vuodenvaihteessa.",
       "source": {
@@ -1790,6 +1795,38 @@
       "expires_at": "2027-01-01T00:00+02:00"
     },
     {
+      "id": "uv26-hameenlinna-kalpalinna-peruttu",
+      "town": "Hämeenlinna",
+      "locative": "Hämeenlinnassa",
+      "venue": "Kalpalinna",
+      "status": "cancelled",
+      "sessions": [
+        {
+          "label": "Ilotulitus",
+          "start": "2026-12-31T21:15+02:00",
+          "approximate": true
+        }
+      ],
+      "programme": "Noin klo ${s1} ilotulitus",
+      "detail": "– Kalpalinna perui noin klo ${s1} aiotun ilotulituksen sääsyistä. Rinteet ovat silti auki uudenvuodenaattona klo 16–20.30 ja ravintola klo 21 asti.",
+      "issuer": "Kalpalinna",
+      "sources": [
+        {
+          "url": "https://kalpalinna.fi/2026-27-uusi-vuosi-ilotulitus-ja-iltalaskettelu-2026-27-new-year-fireworks-and-night-skiing-tervetuloa-kalpalinnaan-uutta-vuotta-viettamaan/",
+          "credit": "Kalpalinna, tarkistettu 29.12.2026"
+        }
+      ],
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 29.12.2026 on Kalpalinna's own event page and front page: fireworks cancelled because of the weather, slopes 16-20.30.",
+        "review_sha256": "0b3889f099d37581af2af9474f0e0a5346e8f747184c75ff1f03bc1aed863537"
+      },
+      "checked_at": "2026-12-29T09:05+02:00",
+      "revised_at": "2026-12-29T09:05+02:00",
+      "expires_at": "2027-01-01T00:15+02:00",
+      "supersedes": "uv26-hameenlinna-kalpalinna"
+    },
+    {
       "id": "uv26-kurikka-kiuaskallio",
       "town": "Kurikka",
       "locative": "Kurikassa",
@@ -3004,34 +3041,30 @@
       "town": "Posio",
       "locative": "Posiolla",
       "venue": "Himmerkki",
-      "status": "announced",
+      "status": "no-fireworks",
       "sessions": [
         {
           "label": "Uudenvuodenjuhla",
           "start": "2026-12-31T17:00+02:00",
           "end": "2026-12-31T18:00+02:00"
-        },
-        {
-          "label": "Ilotulitus",
-          "start": "2026-12-31T21:00+02:00"
         }
       ],
-      "programme": "Klo ${s1}–${e1} juhla, ${s2} ilotulitus",
-      "detail": "– kunnan 100-vuotisjuhlavuoden päättävä uudenvuodenjuhla klo ${s1}–${e1}: makkaranpaistoa, yhteislaulua ja tietovisa. Ilotulitus Himmerkissä klo ${s2}.",
+      "programme": "Klo ${s1}–${e1} juhla. Ilotulitus on peruttu.",
+      "detail": "– kunnan 100-vuotisjuhlavuoden päättävä uudenvuodenjuhla klo ${s1}–${e1}: makkaranpaistoa, yhteislaulua ja tietovisa. Kunta on perunut Himmerkin klo 21:n ilotulituksen.",
       "issuer": "Posion kunta",
       "sources": [
         {
           "url": "https://www.posio.fi/tapahtumat/uusivuosi2027",
-          "credit": "Posion kunta 18.12.2026"
+          "credit": "Posion kunta 28.12.2026"
         }
       ],
       "expires_at": "2027-01-01T00:15+02:00",
-      "checked_at": "2026-12-22T09:02+02:00",
-      "revised_at": "2026-12-22T09:02+02:00",
+      "checked_at": "2026-12-29T09:05+02:00",
+      "revised_at": "2026-12-29T09:05+02:00",
       "permission_evidence": {
         "basis": "reviewed-attribution",
-        "reference": "Checked 22.12.2026 against the linked organiser or municipal page (date 31.12.2026, time and place).",
-        "review_sha256": "f8e4a44b04bc2df51eb9ee0c8425e43bb9455395fa30337e72cb9ffc3b901af7"
+        "reference": "Checked 29.12.2026 on the municipality's own page, edited 28.12.2026: 'PERUTTU: Ilotulitus Himmerkissä klo 21 ja ilotulitus Kirikeskuksen hotellilla klo 24'; the party 17-18 stays.",
+        "review_sha256": "812a5e1a88f62afc8ac7f6e4c7d4e518bce17b1054431cf01c2d5298f24bb140"
       }
     },
     {
@@ -3039,7 +3072,7 @@
       "town": "Posio",
       "locative": "Posiolla",
       "venue": "Kirikeskus",
-      "status": "announced",
+      "status": "cancelled",
       "sessions": [
         {
           "label": "Ilotulitus",
@@ -3047,21 +3080,21 @@
         }
       ],
       "programme": "1.1. klo ${s1_full} ilotulitus",
-      "detail": "– keskiyön ilotulitus klo ${s1_eve} Kirikeskuksen hotellilla.",
+      "detail": "– kunnan mukaan keskiyön ilotulitusta Kirikeskuksen hotellilla ei järjestetä.",
       "issuer": "Posion kunta",
       "sources": [
         {
           "url": "https://www.posio.fi/tapahtumat/uusivuosi2027",
-          "credit": "Posion kunta 18.12.2026"
+          "credit": "Posion kunta 28.12.2026"
         }
       ],
       "expires_at": "2027-01-01T00:15+02:00",
-      "checked_at": "2026-12-22T09:02+02:00",
-      "revised_at": "2026-12-22T09:02+02:00",
+      "checked_at": "2026-12-29T09:05+02:00",
+      "revised_at": "2026-12-29T09:05+02:00",
       "permission_evidence": {
         "basis": "reviewed-attribution",
-        "reference": "Checked 22.12.2026 against the linked organiser or municipal page (date 31.12.2026, time and place).",
-        "review_sha256": "090517ebe97d8931dc9732bbc1520be1ca3100e4ddb364a5977ad53528871f2a"
+        "reference": "Checked 29.12.2026 on the municipality's own page, edited 28.12.2026: 'PERUTTU: Ilotulitus Himmerkissä klo 21 ja ilotulitus Kirikeskuksen hotellilla klo 24'; the party 17-18 stays.",
+        "review_sha256": "48d7640400dda9cabddaf62846c4b758c1e1d06224b373a733ef40bdb34bb8dc"
       }
     },
     {
@@ -4225,25 +4258,34 @@
       "id": "uv26-taipalsaari-kirkonkyla",
       "town": "Taipalsaari",
       "locative": "Taipalsaarella",
-      "venue": "kirkonkylän ranta",
-      "status": "programme-pending",
-      "sessions": [],
-      "programme": "Ilotulitus. Kellonaikaa ei ole vielä ilmoitettu.",
-      "detail": "– ilotulitus kirkonkylän rannassa. Kunta myönsi käyttöluvan 16.12.2026, mutta kellonaikaa päätöksessä ei kerrota. Pappilanniemen ulkoilualueelle ei pääse kahteen tuntiin ennen ilotulitusta.",
-      "issuer": "Taipalsaaren kunta",
+      "venue": "kirkonkylän venesatama",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Musiikki-ilotulitus",
+          "start": "2026-12-31T21:00+02:00"
+        }
+      ],
+      "programme": "Klo ${s1} musiikki-ilotulitus",
+      "detail": "– maksuton, musiikkiin ajoitettu ilotulitus klo ${s1_full} kirkonkylän venesatamassa, toteuttaja Pyrokratia. Pysäköintitilaa on vähän, joten järjestäjä suosittelee kimppakyytejä tai bussia Saimaanharjulta. Pappilanniemen ulkoilualueelle ei pääse kahteen tuntiin ennen ilotulitusta.",
+      "issuer": "Taipalsaarelta Kajahtaa",
       "sources": [
+        {
+          "url": "https://www.instagram.com/p/DgvHO9DNkzq/",
+          "credit": "Taipalsaarelta Kajahtaa"
+        },
         {
           "url": "https://dynastyjulkaisu.taipalsaari.fi/vhp/202616928.PDF",
           "credit": "Taipalsaaren kunta, päätös 16.12.2026"
         }
       ],
       "expires_at": "2027-01-01T00:15+02:00",
-      "checked_at": "2026-12-23T09:01+02:00",
-      "revised_at": "2026-12-23T09:01+02:00",
+      "checked_at": "2026-12-29T09:05+02:00",
+      "revised_at": "2026-12-29T09:05+02:00",
       "permission_evidence": {
         "basis": "reviewed-attribution",
-        "reference": "Checked 23.12.2026 against the linked municipal decision of 16.12.2026 (date and place; no time).",
-        "review_sha256": "7b988e73b4880176512c08a0d45cbe66b3091d742da2aee2b011b557bbbd0ed8"
+        "reference": "Checked 29.12.2026 on the organiser's own posts (Thursday 31.12.2026 klo 21.00, village boat harbour, free; buses from Saimaanharju) and the municipal decision of 16.12.2026.",
+        "review_sha256": "fdf8396e1ef3c1649e0f3f67e8e548274687a7e1526f3d09e12779a06db400ca"
       }
     },
     {
@@ -5004,6 +5046,15 @@
     {
       "revised_at": "2026-12-24T01:00:00+02:00",
       "text": "Tampereen ilotulitus on Ratinan suvannossa klo ${tampere_ratina_s1} ja Turun kaupungin ilotulitus Samppalinnanmäellä keskiyöllä. Helsingin Kansalaistorilla nähdään pyro- ja lasershow keskiyöllä. Lahden ja Jyväskylän kaupungit eivät järjestä ilotulitusta. Omia ilotulitteita saa ampua klo 18–02, mutta monen kaupungin keskusta on kieltoaluetta. Taulukossa ovat muiden paikkakuntien ajat ja paikat. Tarkista mahdolliset muutokset järjestäjän sivulta."
+    },
+    {
+      "revised_at": "2026-12-29T09:05+02:00",
+      "text": "Tampereen ilotulitus on Ratinan suvannossa klo ${tampere_ratina_s1} ja Turun kaupungin ilotulitus Samppalinnanmäellä keskiyöllä. Helsingin Kansalaistorilla nähdään pyro- ja lasershow keskiyöllä. Lahden ja Jyväskylän kaupungit eivät järjestä ilotulitusta. Hämeenlinnan Kalpalinnan ja Posion ilotulitukset on peruttu. Omia ilotulitteita saa ampua klo 18–02, mutta monen kaupungin keskusta on kieltoaluetta. Taulukossa ovat muiden paikkakuntien ajat ja paikat. Tarkista mahdolliset muutokset järjestäjän sivulta.",
+      "cites": [
+        "uv26-tampere-ratina",
+        "uv26-turku-samppalinnanmaki",
+        "uv26-helsinki-kansalaistori"
+      ]
     }
   ],
   "description_revision": [
@@ -5013,7 +5064,16 @@
     },
     {
       "revised_at": "2026-12-23T01:06:00+02:00",
-      "text": "Missä ja mihin aikaan uudenvuoden ilotulitus on 31.12.2026? Tampere Ratina klo ${tampere_ratina_s1}, Lappeenranta klo ${lappeenranta_satamatori_s1} ja ${lappeenranta_satamatori_s2_eve}, Kemi klo ${kemi_sisasatama_s1}, Kirkkonummi klo ${kirkkonummi_urheilupuisto_s1}, Kaarina klo ${kaarina_keskusta_s1}, Levi klo ${kittila_levi_s1_eve}, Tornio kahdesti. Kaupunkien ja järjestäjien ilmoitukset sekä lupapäätökset."
+      "text": "Missä ja mihin aikaan uudenvuoden ilotulitus on 31.12.2026? Tampere Ratina klo ${tampere_ratina_s1}, Lappeenranta klo ${lappeenranta_satamatori_s1} ja ${lappeenranta_satamatori_s2_eve}, Kemi klo ${kemi_sisasatama_s1}, Kirkkonummi klo ${kirkkonummi_urheilupuisto_s1}, Kaarina klo ${kaarina_keskusta_s1}, Levi klo ${kittila_levi_s1_eve}, Tornio kahdesti. Kaupunkien ja järjestäjien ilmoitukset sekä lupapäätökset.",
+      "cites": [
+        "uv26-tampere-ratina",
+        "uv26-lappeenranta-satamatori",
+        "uv26-kemi-sisasatama",
+        "uv26-kirkkonummi-urheilupuisto",
+        "uv26-kaarina-keskusta",
+        "uv26-kittila-levi",
+        "uv26-tornio-victoriantori"
+      ]
     }
   ]
 }

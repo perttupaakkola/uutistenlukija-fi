@@ -288,6 +288,29 @@ class NewYear(unittest.TestCase):
         self.assertIn('id="tampere"', body)
         self.assertIn('href="' + row['sources'][0]['url'] + '"', body)
 
+    def test_a_small_towns_cancellation_keeps_the_lead_for_everyone_else(self):
+        # 28.12.2026: Posio and Kalpalinna called their displays off; the lead names neither as an event to attend.
+        from datetime import datetime
+        guide = new_year.guide(guides.GUIDE_PATHS[31], guides.ORIGIN, guides._anchor,
+                               datetime.fromisoformat('2026-12-29T12:00:00+02:00'))
+        status = {event['id']: event['status'] for event in guide['events']}
+        self.assertEqual([status['uv26-posio-kirikeskus'], status['uv26-hameenlinna-kalpalinna-peruttu']], ['cancelled'] * 2)
+        self.assertNotIn('uv26-hameenlinna-kalpalinna', status)
+        self.assertIn('Tampereen ilotulitus on Ratinan suvannossa klo 22', guide['answer'])
+        self.assertIn('Posion ilotulitukset on peruttu', guide['answer'])
+        self.assertIn('Tampere Ratina klo 22', guide['description'])
+        body = dict(guide['sections'])
+        for heading in (new_year.EARLY_HEADING, new_year.REGION_HEADING):
+            self.assertNotIn('Posio', body[heading])
+            self.assertNotIn('Kalpalinna', body[heading])
+        self.assertIn('Taipalsaari (kirkonkylän venesatama', body[new_year.EARLY_HEADING].split('Klo 21.00')[1])
+        for name in ('answer_revision', 'description_revision'):
+            data = json.loads(new_year.DATA_PATH.read_text(encoding='utf-8'))
+            self.assertLessEqual(set(data[name][-1]['cites']), set(status))
+            events = [{**event, 'status': 'cancelled'} if event['id'] == 'uv26-tampere-ratina' else event
+                      for event in guide['events']]
+            self.assertTrue(new_year._advertises_cancelled(data[name], datetime.fromisoformat('2026-12-29T12:00:00+02:00'), events))
+
     def test_held_new_rows_and_new_town_require_no_python_town_mapping(self):
         row = deepcopy(self.rows['uv26-tampere-ratina'])
         row.update(id='uv26-koekyla-tori', town='Koekylä', locative='Koekylässä', venue='Tori',
@@ -426,7 +449,7 @@ class EarlyDisplays(unittest.TestCase):
         self.assertFalse([title for title in after if title.startswith('Kieltoalue')])
         table = after[firework_bans.TITLE].split('</table>')[0].replace('&shy;', '')
         for town in ('Helsinki', 'Vantaa', 'Tampere', 'Hämeenlinna', 'Lappeenranta', 'Kuopio', 'Varkaus', 'Turku', 'Naantali',
-                     'Raisio', 'Parainen', 'Salo', 'Uusikaupunki', 'Kajaani', 'Kittilä, Levi', 'Kemi', 'Tornio', 'Lahti', 'Porvoo',
+                     'Raisio', 'Parainen', 'Salo', 'Uusikaupunki', 'Kajaani', 'Kittilä, Levi', 'Kemi', 'Tornio', 'Lahti', 'Laihia', 'Porvoo',
                      'Loviisa', 'Uusikaarlepyy', 'Vaasa', 'Närpiö', 'Kaskinen', 'Kristiinankaupunki', 'Seinäjoki'):
             self.assertIn(f'<th scope="row">{town}</th>', table)
         # Their only 2026-valid notice left the web 28.12.: named below the table, not as a confirmed ban.
