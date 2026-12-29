@@ -151,6 +151,12 @@ class StateIncidentSelectionTests(unittest.TestCase):
                       'Porin keskustaan lentokielto paraativiikonlopuksi', 'Huonon ajokelin riski 16 alueella'):
             self.assertNotIn('airspace', continuations.subject({}, {'title': title}).issues, title)
 
+    def test_a_named_incident_needs_no_known_verb(self):
+        self.assertTrue(consequence.state_incident('Mahdollinen ilmatilaloukkaus Torniossa', 'Asiaa selvitellään.'))
+        for title in ('Yhtenäinen vastaus Venäjän ilmatilaloukkauksiin', 'Alueloukkaukset ja kansainvälinen oikeus',
+                      'Drooni-iskujen torjunta kaupungeissa'):
+            self.assertFalse(consequence.state_incident(title, 'Asiasta keskusteltiin.'), title)
+
     def test_policy_and_exercises_are_not_incidents(self):
         for title in ('Hallituksen esitys: alueloukkauksiin voidaan puuttua nopeammin',
                       'Harjoituksessa torjuttiin drooni-isku', 'Harjoitus: ohjus ammutaan alas Lohtajalla',

@@ -192,13 +192,19 @@ _STATE_INCIDENT_HAPPENED = re.compile(
 _STATE_BACKGROUND = re.compile(
     r"harjoitu|lakiesity|hallituksen esity|lausun|asetu(?:s|kse)|selvityshenki|kehittämi|yhteistyö|"
     r"tilasto|katsau|raport|tutkimushan|webinaar|seminaar", re.I)
+_STATE_MANY = re.compile(r"(?:loukkau|hyökkäy)(?:kset|ksi[aeis]|sten|ksien)|drooni-?isku(?:t\b|j|i[lsnh])", re.I)
 
 
 def state_incident(title, body):
-    """An authority's report of an actual airspace, territorial or drone incident."""
+    """An authority's report of an actual airspace, territorial or drone incident.
+
+    One named in the headline is an event by itself; only a headline about several ("ilmatilaloukkauksiin
+    varaudutaan") must also say what happened. On 29 Dec 2026 "TP-UTVA käsitteli venäläisen risteilyohjuksen
+    tapausta", which told that Russia had admitted responsibility, scored 0: it used none of the known verbs.
+    """
     title, body = title.replace("\u00ad", ""), body.replace("\u00ad", "")
-    return bool(_STATE_INCIDENT.search(title) and _STATE_INCIDENT_HAPPENED.search(title + "\n" + body)
-                and not _STATE_BACKGROUND.search(title))
+    return bool(_STATE_INCIDENT.search(title) and not _STATE_BACKGROUND.search(title)
+                and (not _STATE_MANY.search(title) or _STATE_INCIDENT_HAPPENED.search(title + "\n" + body)))
 
 
 _VIOLATED = re.compile(r"\bloukanneen\s+((?:Suomen\s+)?(?:ilmatila|aluevesi|alue)[^\n;]{5,160}?\b\d{1,2}\.\d{1,2}\.20\d\d)", re.I)
