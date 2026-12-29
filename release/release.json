@@ -4,26 +4,357 @@
   "origin": "https://uutistenlukija.fi",
   "ga4_id": "G-35XERS8V6J",
   "source_commit": "67ba4b28442b9eb4b4b472e779b6203af46cbbb8",
-  "job_id": "92cd804637c656497ed03404948702be8eaf633f0fcd3af9afc730db6db73c81",
-  "packet_sha256": "1cbfb8020647cdc777bad455c9e2da27724a0c3aeed636cd86efe726353afb45",
-  "draft_sha256": "ccfb617c3103d02babb1145bb3979c30bf735f8a9973a758ec741aaf7b08d047",
+  "job_id": "8e9d9d4a790a4f41f8cb2e6b70111e778a11df4e9d35d003647a1c79e0765479",
+  "packet_sha256": "3d0283e43573b956d1b34a6b041f396f2a8b63a9fa7610494a0033e27e66157f",
+  "draft_sha256": "bb2bb4da86aedf6d4cd089100aa7e628ab64ae7b95d031652ff673c07010ffbc",
   "image_sha256": null,
   "text_only": {
     "policy": "official-text-v1",
     "policy_sha256": "e6e187c894b26bbafe14e2ba7f64b4f68d69be7673a929c4121d9b8e39e6e838",
-    "provenance_sha256": "c489645ec16489ae9a0bd9812e970fe71689825c3fa301e23a90e8fec4a9ab04"
+    "provenance_sha256": "72ca2d3646ef397be62731733e2d5637a2d4ccabdc68375b523144365280013d"
   },
-  "text_only_review_sha256": "10d45d0e34672e9b6cde345ab422fdb78064331bcd9677a342c2ee5084d783f1",
-  "new_article_files": [],
+  "stock_image": {
+    "alt": "Kuvituskuva: Laitekaapin verkkolaitteisiin on kytketty runsaasti kaapeleita vihreässä valaistuksessa.",
+    "caption": "Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.",
+    "classifier_output": {
+      "category": "Kotimaa",
+      "concepts": [
+        {
+          "depictable_scene": "Lahden kaupungintalon punatiilinen julkisivu ja torni ulkoa päivänvalossa kuvattuna.",
+          "must_avoid": [
+            "other cities' town halls",
+            "identifiable people as main subject",
+            "generated imitation of the real building"
+          ],
+          "must_show": [
+            "Lahti City Hall exterior",
+            "red brick facade with tower"
+          ],
+          "rank": 1,
+          "safe_to_generate": false,
+          "search_queries": [
+            "Lahden kaupungintalo",
+            "Lahti City Hall",
+            "Lahti town hall Finland exterior",
+            "Lahti kaupungintalo torni"
+          ],
+          "subject": "Lahden kaupungin kaupungintalo"
+        },
+        {
+          "depictable_scene": "Pino taitettuja paperiarkkeja ja avattuja kirjekuoria toimistopöydällä suljetun kannettavan tietokoneen vieressä, pehmeä luonnonvalo ikkunasta. Paperien pinnat näkyvät viistosti ja epätarkkoina.",
+          "must_avoid": [
+            "people, faces, hands or other body parts",
+            "readable text, numbers or logos",
+            "charts, graphs, bars and curves",
+            "hooded hacker imagery",
+            "cash or banknotes"
+          ],
+          "must_show": [
+            "stack of folded papers and envelopes",
+            "closed laptop on desk"
+          ],
+          "rank": 2,
+          "safe_to_generate": true,
+          "search_queries": [
+            "stack of invoices desk",
+            "envelopes and laptop",
+            "paper stack office desk",
+            "laskut kirjekuoret pöydällä"
+          ],
+          "subject": "Ostolaskut ja laskuja pinossa toimistopöydällä"
+        },
+        {
+          "depictable_scene": "Lähikuva metallisesta palvelinkaapista, jonka laitteisiin on kytketty verkkokaapeleita. Laitteiden pienet merkkivalot hehkuvat hillitysti konesalin neutraalissa valaistuksessa.",
+          "must_avoid": [
+            "people, faces, hands or other body parts",
+            "readable text, labels or logos",
+            "charts, graphs, bars and curves",
+            "hooded hacker imagery",
+            "skulls or padlock symbols"
+          ],
+          "must_show": [
+            "server rack",
+            "network cables plugged into equipment"
+          ],
+          "rank": 3,
+          "safe_to_generate": true,
+          "search_queries": [
+            "server rack cables",
+            "network cables closeup",
+            "data center server rack",
+            "palvelinkaappi verkkokaapelit"
+          ],
+          "subject": "tietomurto ja järjestelmän palvelinlaitteet"
+        }
+      ],
+      "version": "article-first-v1"
+    },
+    "credit": "Photo by Tyler on Unsplash",
+    "depicted": null,
+    "generated": false,
+    "hotlink": true,
+    "license": "Unsplash License",
+    "license_url": "https://unsplash.com/license",
+    "pixel_review": {
+      "alt_fi": "Laitekaapin verkkolaitteisiin on kytketty runsaasti kaapeleita vihreässä valaistuksessa.",
+      "approved": true,
+      "article_text_sha256": "33531f14abe40bb70b8d1551f58f2818221263465c7e2e95a5b1b77ece9ff131",
+      "concept_sha256": "125035d0916061ae93b1f8dff5646a0c12066fae35537243edcfc8c50af3b66a",
+      "description": "A dark equipment rack contains rows of ports with numerous network cables plugged in, small indicator lights, and strong green lighting. No people are visible.",
+      "fit_score": 8,
+      "image_sha256": "39f0cd56911f53a0c9d29401a8f399bca304f21c9cad1325fc738fdfbe05b8b5",
+      "model": "codex-oauth:gpt-6.1-sol",
+      "must_show_visible": [
+        true,
+        true
+      ],
+      "no_people": true,
+      "reason": "The rack and connected network cables clearly match the selected concept and illustrate the technical infrastructure associated with the breached information system. The image does not establish that this equipment belongs to Lahti or its provider. Strong green lighting differs from the intended neutral lighting, and small equipment labels are visible.",
+      "reviewed_at": "2026-12-29T20:35:54.048728+00:00",
+      "text_audit": {
+        "examples": [],
+        "readable_text_present": false
+      }
+    },
+    "pixels": {
+      "height": 864,
+      "mode": "RGB",
+      "variance": 2612.6,
+      "width": 1536
+    },
+    "relevance_check": {
+      "accepted": true,
+      "evidence": "A dark equipment rack contains rows of ports with numerous network cables plugged in, small indicator lights, and strong green lighting. No people are visible.",
+      "matched": [
+        "cables",
+        "equipment",
+        "network",
+        "plugged",
+        "rack"
+      ],
+      "method": "vision",
+      "reason": "Exact-pixel full-article score meets the 8/10 threshold"
+    },
+    "selection_evidence": {
+      "article_text_sha256": "33531f14abe40bb70b8d1551f58f2818221263465c7e2e95a5b1b77ece9ff131",
+      "decision_sha256": "42aa46230648ca179d0687dc0b0bf2328453430a96c5f308ed7397f265f18bf6",
+      "minimum_real_fit": 8,
+      "searches": [
+        {
+          "candidates": [],
+          "concept_rank": 1,
+          "outcome": "no_qualifying_candidate",
+          "provider": "pexels",
+          "queries": [
+            "Lahden kaupungintalo",
+            "Lahti City Hall",
+            "Lahti town hall Finland exterior"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 1,
+          "outcome": "no_qualifying_candidate",
+          "provider": "unsplash",
+          "queries": [
+            "Lahden kaupungintalo",
+            "Lahti City Hall",
+            "Lahti town hall Finland exterior"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 1,
+          "outcome": "no_qualifying_candidate",
+          "provider": "wikimedia",
+          "queries": [
+            "Lahden kaupungintalo",
+            "Lahti City Hall",
+            "Lahti town hall Finland exterior"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 1,
+          "outcome": "no_qualifying_candidate",
+          "provider": "google",
+          "queries": [
+            "Lahden kaupungintalo",
+            "Lahti City Hall",
+            "Lahti town hall Finland exterior"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 2,
+          "outcome": "no_qualifying_candidate",
+          "provider": "pexels",
+          "queries": [
+            "stack of invoices desk",
+            "envelopes and laptop",
+            "paper stack office desk"
+          ]
+        },
+        {
+          "candidates": [
+            {
+              "approved": false,
+              "fit_score": 6,
+              "image_sha256": "6369563086b6d9ef331277f0c2dac18c6725194d9a80558f17e1da4bb0d9dfe7",
+              "license": "Unsplash License",
+              "reason": "The paper stack provides context for the article's invoices, but the selected scene requires a closed laptop on a desk, which is absent. The blurred documents cannot be verified as invoices or connected to the reported data breach. One or more required concept elements are not visible.",
+              "source_url": "https://unsplash.com/photos/a-close-up-of-a-stack-of-papers-3CLPBgNuX40?utm_source=uutistenlukija&utm_medium=referral"
+            },
+            {
+              "approved": false,
+              "fit_score": 4,
+              "image_sha256": "c3498dcb34e3b42018e7f047281f49bc846659d7966d8eede81b994475e78543",
+              "license": "Unsplash License",
+              "reason": "The paper stack has only a broad connection to billing paperwork; nothing visible identifies invoices or a financial system. Neither folded papers with envelopes nor a closed laptop is clearly present, so the selected scene is not depicted. One or more required concept elements are not visible.",
+              "source_url": "https://unsplash.com/photos/stack-of-papers-V29UWcALNko?utm_source=uutistenlukija&utm_medium=referral"
+            },
+            {
+              "approved": false,
+              "fit_score": 5,
+              "image_sha256": "41c3e874eca6e9fe22f35185247b1d3be0212def89b3f0561c2141aa59379d5c",
+              "license": "Unsplash License",
+              "reason": "The papers broadly relate to administrative paperwork, but nothing visible identifies them as purchase invoices or connects them concretely to the data breach. The selected scene is incomplete: folded papers and envelopes are not clearly present, and the required closed laptop is absent. One or more required concept elements are not visible.",
+              "source_url": "https://unsplash.com/photos/stack-of-papers-marked-with-colorful-sticky-tabs-81ikZZG7_AA?utm_source=uutistenlukija&utm_medium=referral"
+            },
+            {
+              "approved": false,
+              "fit_score": 4,
+              "image_sha256": "2e196f4b595622dbbd771a630c3e1c686e9ca25d9b8ae35d76ccad1f7675c1e6",
+              "license": "Unsplash License",
+              "reason": "The desk provides only broad office context for the article about leaked municipal invoice data. The main visible stack consists of books rather than folded papers and envelopes, and the required closed laptop is absent. Visible printed text also conflicts with the selected concept. One or more required concept elements are not visible.",
+              "source_url": "https://unsplash.com/photos/desk-with-books-papers-and-calculator-in-tray-rBpTZ6msfgs?utm_source=uutistenlukija&utm_medium=referral"
+            }
+          ],
+          "concept_rank": 2,
+          "outcome": "no_qualifying_candidate",
+          "provider": "unsplash",
+          "queries": [
+            "stack of invoices desk",
+            "envelopes and laptop",
+            "paper stack office desk"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 2,
+          "outcome": "no_qualifying_candidate",
+          "provider": "wikimedia",
+          "queries": [
+            "stack of invoices desk",
+            "envelopes and laptop",
+            "paper stack office desk"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 2,
+          "outcome": "no_qualifying_candidate",
+          "provider": "google",
+          "queries": [
+            "stack of invoices desk",
+            "envelopes and laptop",
+            "paper stack office desk"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 3,
+          "outcome": "no_qualifying_candidate",
+          "provider": "pexels",
+          "queries": [
+            "server rack cables",
+            "network cables closeup",
+            "data center server rack"
+          ]
+        },
+        {
+          "candidates": [
+            {
+              "approved": false,
+              "fit_score": 6,
+              "image_sha256": "b27b5f63d99c8dbd23f148da5e20a28f566e6c18c19da30e7813ac3aeee57e7d",
+              "license": "Unsplash License",
+              "reason": "The rack and connected cables match the selected scene, but the photograph shows generic network infrastructure with no visible connection to the affected financial administration system or data breach. Its relationship to the article is contextual. Readable equipment labels also conflict with the concept's exclusions.",
+              "source_url": "https://unsplash.com/photos/fiber-optic-cables-in-network-switch-eVWWr6nmDf8?utm_source=uutistenlukija&utm_medium=referral"
+            },
+            {
+              "approved": false,
+              "fit_score": 7,
+              "image_sha256": "81541c31a5fd76c37fd9dddefc11276bd5b2b736aa3689e8f0cfd4031701b66b",
+              "license": "Unsplash License",
+              "reason": "The image clearly depicts the selected server rack and connected network cables, but offers only generic context for the breach affecting Lahti's financial administration provider. Nothing visible connects this equipment to the affected system. Visible labels and logos also conflict with the concept's exclusions.",
+              "source_url": "https://unsplash.com/photos/a-rack-of-servers-in-a-server-room-2JJ3wBHu4_0?utm_source=uutistenlukija&utm_medium=referral"
+            },
+            {
+              "approved": false,
+              "fit_score": 7,
+              "image_sha256": "7129331655da11ae904aac9dee2643c72d57311470dfbe46eab4e338127eedb9",
+              "license": "Unsplash License",
+              "reason": "The rack and connected cables match the selected scene, but provide only general context for the breach affecting Lahti's financial administration provider. Nothing visible connects the equipment to that provider or the affected system. Strong green lighting also differs from the concept's neutral lighting.",
+              "source_url": "https://unsplash.com/photos/a-rack-of-electronic-equipment-in-a-dark-room-OnI_TNcIv9U?utm_source=uutistenlukija&utm_medium=referral"
+            },
+            {
+              "approved": true,
+              "fit_score": 8,
+              "image_sha256": "39f0cd56911f53a0c9d29401a8f399bca304f21c9cad1325fc738fdfbe05b8b5",
+              "license": "Unsplash License",
+              "reason": "The rack and connected network cables clearly match the selected concept and illustrate the technical infrastructure associated with the breached information system. The image does not establish that this equipment belongs to Lahti or its provider. Strong green lighting differs from the intended neutral lighting, and small equipment labels are visi",
+              "source_url": "https://unsplash.com/photos/a-close-up-of-a-rack-of-computer-equipment-eqd0f78u9nI?utm_source=uutistenlukija&utm_medium=referral"
+            }
+          ],
+          "concept_rank": 3,
+          "outcome": "accepted",
+          "provider": "unsplash",
+          "queries": [
+            "server rack cables",
+            "network cables closeup",
+            "data center server rack"
+          ]
+        }
+      ],
+      "selected": {
+        "concept_rank": 3,
+        "fit_score": 8,
+        "image_sha256": "39f0cd56911f53a0c9d29401a8f399bca304f21c9cad1325fc738fdfbe05b8b5",
+        "kind": "real"
+      },
+      "version": "article-first-v1"
+    },
+    "source_url": "https://unsplash.com/photos/a-close-up-of-a-rack-of-computer-equipment-eqd0f78u9nI?utm_source=uutistenlukija&utm_medium=referral",
+    "stock_provenance": {
+      "download_tracking": {
+        "successful": true,
+        "url": "https://api.unsplash.com/photos/eqd0f78u9nI/download?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxMHx8c2VydmVyJTIwcmFjayUyMGNhYmxlc3xlbnwwfDB8fHwxNzk4NDU1OTM3fDA"
+      },
+      "image_url": "https://images.unsplash.com/photo-1680992046615-065f58bcb4d8?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxMHx8c2VydmVyJTIwcmFjayUyMGNhYmxlc3xlbnwwfDB8fHwxNzk4NDU1OTM3fDA&w=1536&q=80&fm=jpg&fit=crop",
+      "photo_id": "eqd0f78u9nI",
+      "photo_url": "https://unsplash.com/photos/a-close-up-of-a-rack-of-computer-equipment-eqd0f78u9nI?utm_source=uutistenlukija&utm_medium=referral",
+      "photographer": "Tyler",
+      "photographer_url": "https://unsplash.com/@tylergm?utm_source=uutistenlukija&utm_medium=referral",
+      "provider": "unsplash",
+      "query": "server rack cables",
+      "retrieved_at": "2026-12-29T20:35:35Z"
+    },
+    "stock_provenance_sha256": "305b023255a84ad1abefa5a2eacfa9967fe21d341b9abb71e54f36ec365838d6",
+    "url": "https://images.unsplash.com/photo-1680992046615-065f58bcb4d8?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxMHx8c2VydmVyJTIwcmFjayUyMGNhYmxlc3xlbnwwfDB8fHwxNzk4NDU1OTM3fDA&w=1536&q=80&fm=jpg&fit=crop"
+  },
+  "new_article_files": [
+    "uutiset/lahden-laskutietoja-voinut-vuotaa-tietomurrossa-8e9d9d4a790a/index.html"
+  ],
   "files": {
     "0bce47347326f83e8507a46c6b0c3bdb.txt": "f1a2b584ad8690f8447736e1c18c93360e63182fd2e6fe49ec7359a97c9b40c5",
     "404.html": "31b319a58a234936895eb260f8d1fca9c9c4b6ec94d74dcd30700d55e91f27d4",
     "_headers": "c65e248aebffe3b1e6da7873e604839612b4722ba24ba95c90bba8efeeadde90",
     "_redirects": "397d0ee9b2ad10f240cc61ea359c7b0b199e7c3a8aacb6a676f6b9648772be7a",
     "ai-kuvat/index.html": "ad35f031d60cec44f8a6ad5c33359068fb0e8e5322eb8df532d5eb44c0fcfb1d",
-    "assets/search-index.json": "29fa0610355d4650c335ced94f137f161b7b674722e386d8a8b8bf7ee879f49d",
-    "categories/kotimaa/index.html": "ad5511f409c72057f2c735dbac8391c3da0bc1906cda7870843b0b2f308fac74",
-    "categories/kotimaa/rss.xml": "aedfebc99035eae539b52e7d9a9fea8683627dbbabd2c1a18b369a1501c080a2",
+    "assets/search-index.json": "47b77c398c732595dd00cf41940d37a758abfa683e8b5265e36b5c8c9f620d2a",
+    "categories/kotimaa/index.html": "98ef81c2030c2d89bed9fbc5e23d975d533b81503280eb5b6124f6a7331e271f",
+    "categories/kotimaa/rss.xml": "9fe0bb42ed23ef383b22e18e0c7112f03742c459e3fa98da7980d32996fee18b",
     "categories/kotimaa/sivu/10/index.html": "0e06c700c378938f2e176364da459f6b2e99b356aea11b65d9b93fdc8709a97a",
     "categories/kotimaa/sivu/11/index.html": "4c82b7b4353c50081e71e388d074b1371bcfc7c307c31e254d9396e0fceb776c",
     "categories/kotimaa/sivu/12/index.html": "d614fed9a053bd72b62ab32b0bee5b6ae9368bde7a5d5e05987dc8fef89da9f2",
@@ -79,11 +410,11 @@
     "categories/ulkomaat/sivu/4/index.html": "2c07c56fd448886796e2f0b3e5cd5712b3566f13592daf2828cbfc9c297c4bb2",
     "categories/urheilu/index.html": "47b07540b5bae3353a2736df7b240b789cd63f4ae5cc53f3c5388ea227289ac2",
     "categories/urheilu/rss.xml": "0197d355e01b8d5f310a20daa6aebcfc9e05be67706457b7a6521004be5fc87f",
-    "data/current-facts.json": "ea22dd035cb1f27bd841a980a5b0baa5bf79bc15fb71f50c4fc9d59f7819a94b",
+    "data/current-facts.json": "24cb68e7972a5192dc611984252e84ff4043205f90cd9952a4746e819dbb2801",
     "data/junavahti-history.json": "c5ee90704b936205b26ae17167cca513f5f063627d2ce0499d13df7e1dc6373c",
     "favicon.ico": "a3e9191f39ad1a254e6e26137eb27fc6d897c45aab4d70c57aa3bfd30848be9f",
     "haku/index.html": "20c617958ba8e10ed87f104b95f1e30a0b367c83297e3f4d362abd42ab39e09e",
-    "index.html": "c7bb3a019e0e049c4c72006fad7d76f9220e0b2bd54d055820d608ed98fc9a32",
+    "index.html": "a483bbe9c7288dd4800aae87d0e2eaa0f7233c9974392f55dde327e90589b0cf",
     "junavahti/index.html": "09ec3e49f952860366045b348f2739ac3dec0e16243cc471cab622b910fc7878",
     "junavahti/junavahti.csv": "aa5359578fd0b985252d864b6bf22caf5ec57599f75916d13bd9b9c6c43960d5",
     "kalenteri/kelan-maksupaivat-2027.ics": "e7fc1c156ff404d38bd8d0c89438c8de26e0090a2186b236806b1b7012132fb0",
@@ -1681,7 +2012,7 @@
     "mvp-assets/ffe1ad8b8cdf278f466f2f1d643cd6aea5028a774b62856acac2220d502d66da.jpg": "ffe1ad8b8cdf278f466f2f1d643cd6aea5028a774b62856acac2220d502d66da",
     "mvp-assets/fff5bba226ac75008c92d270c58cb9a1aa786cb9706b34fcea217b81add872c3.jpg": "fff5bba226ac75008c92d270c58cb9a1aa786cb9706b34fcea217b81add872c3",
     "mvp-assets/frontpage.js": "89ba3b8e4e0802afd4ef49ae2e7df4c461f7941279e2cb09a593d04bd165909e",
-    "mvp-assets/header-data.json": "0c6b39d5ed0a9bdafbd70de5de17d09987baee857a35bce0d24d4fdcfe35a2f1",
+    "mvp-assets/header-data.json": "1f598c236ce328847b90156101f85c249c3f06b081963b5b7dacccaaddb5fbdc",
     "mvp-assets/header.js": "fb06cc544a2ea64604fb921366cd4282ae9790ceccf61d3ddb61d4e31fa5981a",
     "mvp-assets/images/apple-touch-icon.png": "5fadb5f25ffc7825df52d47d65a79cba7e0d04f057a29c7e4d03262900aac2f7",
     "mvp-assets/images/categories/kotimaa.jpg": "b6c59392b7191645fe4686781c8ba119a308afba16fbae0980d9c49e5d02c623",
@@ -1706,9 +2037,9 @@
     "mvp-assets/images/og-ulkomaat.svg": "cf240120af161c2d7361c0fb6f2d8f6aaea6d59310965f345413d6a25f1f80cb",
     "mvp-assets/images/og-urheilu.svg": "797bb8b906724b791e08a0439c2cb6279a7689c69587ed249f87d5e6e9dfdb6f",
     "mvp-assets/images/publisher-logo.png": "d36ad588267df4482c916c646ea1ece5d2e29af5617660e246994dc0bdc46993",
-    "mvp-assets/latest-stories.json": "7b70dd0745b25fed912d45488da6427ae64349de3cb5fa2643ee8e758bd96894",
+    "mvp-assets/latest-stories.json": "d88b439036981afc4a1790d39e36ec758f0d3b1e4d07ff028e4456580b53e95b",
     "mvp-assets/oma-kunta.js": "2cce2e85747f77f6988c15601464fe2a7767c9acb36af5ed198c2842ef8c6115",
-    "mvp-assets/oma-kunta.json": "13ad1c3582aa9cfbe6cbe271e0ebde40c65a2e14462c9d7a282750cbfce272af",
+    "mvp-assets/oma-kunta.json": "6ae43c9deab8ba03cd53899a166c5090841136d82af5965864aa675dec93f22b",
     "mvp-assets/portal.js": "87410e5bdcbcfdb8197168966f30dece5b24ec0dd6d4c39a267160b0e97235cc",
     "mvp-assets/responsive/0056f6edce98b04ee98f3ea449a874d0604c847ecf782d63d2bbdcbc5711bedd-160-d980025da4b565ce57586706852916e4d19b40a625caf63fb391d2389dc73559.jpg": "d980025da4b565ce57586706852916e4d19b40a625caf63fb391d2389dc73559",
     "mvp-assets/responsive/0056f6edce98b04ee98f3ea449a874d0604c847ecf782d63d2bbdcbc5711bedd-320-df20b806d6b76327b448dd40d1a7cdfbcbc4a32ddc5c18205942ffec07643ec8.jpg": "df20b806d6b76327b448dd40d1a7cdfbcbc4a32ddc5c18205942ffec07643ec8",
@@ -4548,7 +4879,7 @@
     "mvp-assets/versioned/bc05853eb599/css/category-hero.css": "bc05853eb599b7a3c3ea750467bc1f7ffe45865f4d329c93b61fc0d6ccf202a0",
     "mvp-assets/versioned/c9c2ed02b6b3/style-readability.css": "c9c2ed02b6b3c4594549af2e7937a4611e3987c5293f75233a4ef02bac881ada",
     "mvp-assets/versioned/fb06cc544a2e/header.js": "fb06cc544a2ea64604fb921366cd4282ae9790ceccf61d3ddb61d4e31fa5981a",
-    "oma-kunta/index.html": "9c0ca753ec8556b6f84f079797bc0424b4ae7246cb0e4ad3e1657d710c37bc76",
+    "oma-kunta/index.html": "4ffad9380f96791b3d72421b26b74d58252f1d54dd2257f191919b3ec9245d77",
     "oppaat/adventti-2026/index.html": "bc756a73c7a93cc505912f3bdff45be84f4b004031ef87406ceff458f7c77b78",
     "oppaat/adventti-2026/index.md": "1a1753e739b53bb15d9a6c4d84bce51fe8fbbcc6af0354c12bd7556c7f1f5c6b",
     "oppaat/black-friday-2026/index.html": "de25fe64abb880ddff551d14b03b1736d438d513dee70a1f14d667055bb2720d",
@@ -4568,18 +4899,18 @@
     "oppaat/isanpaiva-tervehdykset-2026/index.md": "039197e516ac3c3a290387531f5568ae5c8b84e307c92d9b0bb8a32adc42351d",
     "oppaat/itsenaisyyspaiva-2026/index.html": "f13e41b4cf691bf0afa340e387840c2f43a3db2653071ced4de567264427ffec",
     "oppaat/itsenaisyyspaiva-2026/index.md": "c4d99c54034254e80846142f1b246cdce997f0deb9f9fd4512ff5ec513f70e4a",
-    "oppaat/joulu-2026/index.html": "e12ab5b1e6a2983474a0898a5c8dfb1a8db978e69cfad45dcec12b6570b70aa1",
+    "oppaat/joulu-2026/index.html": "fc2279f8ad40d93796b2d4ab5133f815d9d49798b7e9d7a403c47267410bfc71",
     "oppaat/joulu-2026/index.md": "2a3b1b0d48d00feccd2b22351f6dee23363f07cfe4bdbab5a2cca67667d7183f",
-    "oppaat/joulukuusen-kerays-2027/index.html": "b351472cfa0f0a02c1152fb0d8b2c9c0df3bf2ff382dea6b7c776b008bf8b47b",
+    "oppaat/joulukuusen-kerays-2027/index.html": "6600aa8c95cb9464c436d5b6402829d8b69c67c4f8474ab740b02cf17b8ae3dc",
     "oppaat/joulukuusen-kerays-2027/index.md": "453ea7a4d8e6f7b726d24de6a8014de97f23b15246adb3f267eb2bf9d8aad6ad",
     "oppaat/joulukuusen-kerays-2027/joulukuusen-kerays-2027.csv": "870cda93f86b0e966286aba4128ff95b937bea10a529e1e1e949a5014c93d87b",
-    "oppaat/joulumarkkinat-2026/index.html": "4e923bdeee6dafd36086b2cda64aea579c81a280a988857375a492812aecdb9a",
+    "oppaat/joulumarkkinat-2026/index.html": "1e62f47dc1cc3dd6559eff4af5079abc0566126ca81ab40b9d498fc82cf5a364",
     "oppaat/joulumarkkinat-2026/index.md": "a4e13c8c5d910b91782fc10bb7f924e6aed083364fae76021d43ef9afaa634d5",
     "oppaat/joulupaketit-2026/index.html": "c0988992b2faf4647c5d605025fdc035dc1f8da2501f3dc935df26a9386636a4",
     "oppaat/joulupaketit-2026/index.md": "385c94cf26b0eb9576fb533209442ccfe9ca39d7e879592391d130ee687d9613",
     "oppaat/kaamos-2026/index.html": "ffc43337e1a8ebf4d8f72b21c0ff81a362122d0692f00a558e4665ad9e69a94e",
     "oppaat/kaamos-2026/index.md": "c572a5af4aaee96cce3b9e10c86ffab6acb52a791c0651d09f57deab82d4fa91",
-    "oppaat/kauneimmat-joululaulut-2026/index.html": "90630197a7f75415ede254bdb4575d3fa44543d03c90dfa866813d71dad96ece",
+    "oppaat/kauneimmat-joululaulut-2026/index.html": "409a801ca2f9113136898c0f77519e2484732c9382bc431ca5a6229c4ef2dafb",
     "oppaat/kauneimmat-joululaulut-2026/index.md": "625cf0fa79b64579dea9e2e14eff7ed407d87d759689b3138ca76fb2ceb350bc",
     "oppaat/kelan-maksupaivat-2026-2027/index.html": "d6216e4025ab6e4ba183e983982913471cba89e36d15b144956d145d7dce4da5",
     "oppaat/kelan-maksupaivat-2026-2027/index.md": "2dae73d207ccc2528b25d5bac80842e7237c2eaa45001e97d2652eb15f76dcef",
@@ -4589,12 +4920,12 @@
     "oppaat/koronarokotus-2026/index.html": "0b743cdc8c2a103a41aaada88af69a8639e642b03538c65931c3766a2512714e",
     "oppaat/koronarokotus-2026/index.md": "5b1c09ce2d1bfaf9b7265c4757629797d9a28750bec7c2d0f9024300f23a1945",
     "oppaat/koulujen-loma-ajat-2026-2027/hiihtoloma-2027.csv": "62a3f92cad4f811cf2491ab8847094ce9b6f8473628abf7e1a6e45f80db5a291",
-    "oppaat/koulujen-loma-ajat-2026-2027/index.html": "1374d85ee834f143b6c8df48f5871564ca5e69f02368c3613f0aafbfcb91c448",
+    "oppaat/koulujen-loma-ajat-2026-2027/index.html": "013039f048e5df85dce5a0ceb311f795a54b7de9253219ceffb5fc0abf403b93",
     "oppaat/koulujen-loma-ajat-2026-2027/index.md": "c65555f8a08fbf8711dd0021627d8eca12e48c7ae9e5cb0fb0b52a16988ba144",
     "oppaat/kunnallisvero-2027/index.html": "9a8ee54dd875fe70267841ed4bd586967d91586879f322de5afecc5ed2130954",
     "oppaat/kunnallisvero-2027/index.md": "28670e0d669dfbf19e0a27530bc8df462c6fdc187b91ce29f0bc30bc2cf79572",
     "oppaat/kunnallisvero-2027/kunnallisvero-2027.csv": "a989f10dc4acb870c8ac4e3984dbfcaa32015f13f7dad8b66be8734cb0a78485",
-    "oppaat/laskettelukausi-2026-2027/index.html": "28fc6afa520a7f272bcca2c7a44b2edf48910b183c50c5de83bc79b419310ef6",
+    "oppaat/laskettelukausi-2026-2027/index.html": "8971ed43d9f6aa62a26a1459c8de55f13f9dee3978ad743068cf38acb9dd75f0",
     "oppaat/laskettelukausi-2026-2027/index.md": "fc9d1a9cff32de779b7dbb913b2f703c2e775c9476604e39a03f2958ae03bc1a",
     "oppaat/liputuspaivat-2026/index.html": "d9fb3cea5b4ccbc0097a4ad378c1c15bdba92fff53a81fa28489f1a7c235d963",
     "oppaat/liputuspaivat-2026/index.md": "5f668fcf040b696a270dadb11f9a2c1a66404c848f3601389f50381a25eacc87",
@@ -4616,7 +4947,7 @@
     "oppaat/talvirenkaat-2026/index.md": "0b63f70ded032b3fc0cbad4344a429b92b5294440d0b8dfba7c4c11dc17c449e",
     "oppaat/taysikuu-2026-2027/index.html": "19c5ee974cd92b9c5cff084c48962dfbe05dd8748e81b04ae3e8b68d57505f0f",
     "oppaat/taysikuu-2026-2027/index.md": "25289f5f9c8a543d1c1c24a2c07f17449bbaceec5091785dc3f5ee5e519e3290",
-    "oppaat/uudenvuoden-ilotulitukset-2026/index.html": "e349eb43b3c5f0955dffd771564b28de97f410681324464b9154710fe1e7c0ed",
+    "oppaat/uudenvuoden-ilotulitukset-2026/index.html": "fffc75c86eabcc51528d5d3644c774c1c4787b8a01af227615456bb3ee1181b2",
     "oppaat/uudenvuoden-ilotulitukset-2026/index.md": "6d3f80cf20b88ac46c76fe5d5358247654b591cb4868f62302ab99e2b876045c",
     "oppaat/uudenvuoden-ilotulitukset-2026/muutokset.xml": "807d9505235caa6e419c4a83d2da5d31aaa75287ea02f475704757a89e77d748",
     "oppaat/valityspalkkiot-2026/index.html": "96bb210c7317281043467e667c585ae0fa5f033e3728fa9ae824ab4f86d3b093",
@@ -4627,16 +4958,16 @@
     "oppaat/veronpalautus-2026/index.html": "c2a39ff063c6e91c08cf2dd3d1248b23b354b6406d0bd0fb50b66416edd05f2e",
     "oppaat/veronpalautus-2026/index.md": "f3a96d90669e3894fbb16891ff874babae7f3874b22fb5882d429dbfcb6be55b",
     "robots.txt": "6dc23d5568c5bc8604aa1f40cc531e4ba269d6434cad28e660c4d327f2527a13",
-    "rss.xml": "f393509c1dc119acf42eee14ae52a5049e2b680b461d133a34498b4ab589e010",
+    "rss.xml": "341e6e1029d78830ca1f63565a2904fa6e7b8175df65fbd5ff623484ca659a0d",
     "seuraa/index.html": "c14aa8a6c98fe3699dca43119602441acae2879c7eb661bd4f7bfe146bb86fa0",
     "sitemap-poistuvat.xml": "c1ba197b6d1a14df969ea73ad255bb40080c9fa122bb9afbda3ba0b6e081b121",
-    "sitemap.xml": "95103668ac5efc11a5fc199d57d44168b4b33d5ba97a10f69ac9c03c36aabde2",
+    "sitemap.xml": "85b24a8f99a68af02d3dd9f9abf15569c1a64edb9370583656596fc9500889f3",
     "syysloma-2026/index.html": "8a89cb7448af7a5957ec94f4fdbec4750a91c6373df745cbacf4dc628e813b58",
     "talous/menetelma/index.html": "0fe212fde5c5adb4740ea7235b1f8138c92b87304876d0359c3d05f61de76148",
-    "tanaan/index.html": "f4e1bea90f4fab6edcfd59ca8376b52dafdfcbf00ce403a8cafb445e02f292e4",
+    "tanaan/index.html": "d8fa15f613c7e4a601017fa6ab16d26810314389e641251da07439505b975a62",
     "tietoja/index.html": "bfaf709c916e76bae51e0155eb6f22f8d3179cfd0d526749b599a3aa55ebf78e",
     "tietosuoja/index.html": "631145c324fe5a595a91e6bc94b18112704301ffcf149938a7b7060674fca8bc",
-    "tuoreimmat/index.html": "11fa269d5baaf79dfcee87a473b25ad2b308cb986c4b9a23e80cc7bd21129a19",
+    "tuoreimmat/index.html": "8b8e7f20bbbd3411b2b1f183fc2bfd40b270d61eebf9bf95f3f76f827657395f",
     "tuoreimmat/sivu/10/index.html": "e3745e2c74f390dd741f7fc24525a46f5bcc98389a03b4157fc4909bddba579d",
     "tuoreimmat/sivu/11/index.html": "b59be0001513f13140c0e603f56159f37cf3c3212cc2a26aec70558ebff6f5ef",
     "tuoreimmat/sivu/12/index.html": "90c25e829c1558a9b1668df28440dd95a2d3ad0b0686dfc3d9bb4e3db3047758",
@@ -5306,6 +5637,7 @@
     "uutiset/lahden-kaksikielinen-opetus-taytti-30-vuotta-a839b2445c37/index.html": "d6006b3054df9bfa499e5d25c7f218ebc6e5fb368395fe0bd6e9008bf9ab160d",
     "uutiset/lahden-kisapuiston-tekojaan-pohjatyot-alkoivat-2f68ec51be3b/index.html": "fcbca9463c2038d1ed6b40b457cfe5dfd010c86eee56e95f799ab7dc124f42bc",
     "uutiset/lahden-kultainen-mitali-tuomas-kinbergille-7e81113a2a02/index.html": "43d681639a35a1efaa0d6691865169e28a732e8e9710b1134253b925c23b611b",
+    "uutiset/lahden-laskutietoja-voinut-vuotaa-tietomurrossa-8e9d9d4a790a/index.html": "e3b7b9e53b93e2199a281fd6b338376ea44f800a71f32f1d61cf918212e6914c",
     "uutiset/lahden-nuorten-lounaskahvila-siirtyy-paakirjastolle-d5ee07cea958/index.html": "b7d5055261b4c725a9e5f189d2d97ec0346fa88a9855b3b29016674a2cf29b6e",
     "uutiset/lahdenvaylan-kaista-suljettu-keravan-jarvenpaan-valilla-037b2ba687b8/index.html": "fcd3229c73c537bf20fe7927eff22c91805ce71b5933c02a7a71d3d795b19857",
     "uutiset/lahti-kaavailee-ruolan-ostoskeskuksen-tilalle-ruokakauppaa-e2521e2a1f51/index.html": "b6a21a5a4c2a0003c706309b299f4e9e4e08dcbe3cc9b12aebb5bbeed749458f",
@@ -6145,101 +6477,753 @@
     "uutiset/zelenskyin-vierailu-katkaisee-liikennetta-helsingissa-6d2e6fa949b4/index.html": "36bdfb49d07fb28ceb23f29ab5f4ae0722705d4400003e18a7196093e3198f33",
     "uutiset/zelenskyin-vierailu-paattyi-liikenne-palautuu-normaaliksi-6fab564c2db2/index.html": "757bb75b9a9b86d2f013c1e4a1b72c67493481a8fca9d77aa80a88a2bd1aa958"
   },
-  "schema_version": 4,
-  "release_kind": "site_refresh",
-  "anchor_job_id": "92cd804637c656497ed03404948702be8eaf633f0fcd3af9afc730db6db73c81",
-  "anchor_article_file": "uutiset/tie-4-suljettu-inarissa-onnettomuuden-vuoksi-92cd804637c6/index.html",
-  "style_sha256": "5ccf8dce42e3f19988efd3eeac87a7f2ac613d0e13da2bb575f63ca03b8d82ba",
+  "schema_version": 2,
   "packet": {
     "fixture": false,
-    "image": null,
-    "image_note": "Ei lähdekuvaa: rakenteinen avoin data on tekstimuotoista. Kuvitus saatetaan liittää myöhemmin tekoälyllä tuotettuna.",
+    "image": {
+      "alt": "Kuvituskuva: Laitekaapin verkkolaitteisiin on kytketty runsaasti kaapeleita vihreässä valaistuksessa.",
+      "caption": "Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.",
+      "classifier_output": {
+        "category": "Kotimaa",
+        "concepts": [
+          {
+            "depictable_scene": "Lahden kaupungintalon punatiilinen julkisivu ja torni ulkoa päivänvalossa kuvattuna.",
+            "must_avoid": [
+              "other cities' town halls",
+              "identifiable people as main subject",
+              "generated imitation of the real building"
+            ],
+            "must_show": [
+              "Lahti City Hall exterior",
+              "red brick facade with tower"
+            ],
+            "rank": 1,
+            "safe_to_generate": false,
+            "search_queries": [
+              "Lahden kaupungintalo",
+              "Lahti City Hall",
+              "Lahti town hall Finland exterior",
+              "Lahti kaupungintalo torni"
+            ],
+            "subject": "Lahden kaupungin kaupungintalo"
+          },
+          {
+            "depictable_scene": "Pino taitettuja paperiarkkeja ja avattuja kirjekuoria toimistopöydällä suljetun kannettavan tietokoneen vieressä, pehmeä luonnonvalo ikkunasta. Paperien pinnat näkyvät viistosti ja epätarkkoina.",
+            "must_avoid": [
+              "people, faces, hands or other body parts",
+              "readable text, numbers or logos",
+              "charts, graphs, bars and curves",
+              "hooded hacker imagery",
+              "cash or banknotes"
+            ],
+            "must_show": [
+              "stack of folded papers and envelopes",
+              "closed laptop on desk"
+            ],
+            "rank": 2,
+            "safe_to_generate": true,
+            "search_queries": [
+              "stack of invoices desk",
+              "envelopes and laptop",
+              "paper stack office desk",
+              "laskut kirjekuoret pöydällä"
+            ],
+            "subject": "Ostolaskut ja laskuja pinossa toimistopöydällä"
+          },
+          {
+            "depictable_scene": "Lähikuva metallisesta palvelinkaapista, jonka laitteisiin on kytketty verkkokaapeleita. Laitteiden pienet merkkivalot hehkuvat hillitysti konesalin neutraalissa valaistuksessa.",
+            "must_avoid": [
+              "people, faces, hands or other body parts",
+              "readable text, labels or logos",
+              "charts, graphs, bars and curves",
+              "hooded hacker imagery",
+              "skulls or padlock symbols"
+            ],
+            "must_show": [
+              "server rack",
+              "network cables plugged into equipment"
+            ],
+            "rank": 3,
+            "safe_to_generate": true,
+            "search_queries": [
+              "server rack cables",
+              "network cables closeup",
+              "data center server rack",
+              "palvelinkaappi verkkokaapelit"
+            ],
+            "subject": "tietomurto ja järjestelmän palvelinlaitteet"
+          }
+        ],
+        "version": "article-first-v1"
+      },
+      "credit": "Photo by Tyler on Unsplash",
+      "depicted": null,
+      "generated": false,
+      "hotlink": true,
+      "license": "Unsplash License",
+      "license_url": "https://unsplash.com/license",
+      "pixel_review": {
+        "alt_fi": "Laitekaapin verkkolaitteisiin on kytketty runsaasti kaapeleita vihreässä valaistuksessa.",
+        "approved": true,
+        "article_text_sha256": "33531f14abe40bb70b8d1551f58f2818221263465c7e2e95a5b1b77ece9ff131",
+        "concept_sha256": "125035d0916061ae93b1f8dff5646a0c12066fae35537243edcfc8c50af3b66a",
+        "description": "A dark equipment rack contains rows of ports with numerous network cables plugged in, small indicator lights, and strong green lighting. No people are visible.",
+        "fit_score": 8,
+        "image_sha256": "39f0cd56911f53a0c9d29401a8f399bca304f21c9cad1325fc738fdfbe05b8b5",
+        "model": "codex-oauth:gpt-6.1-sol",
+        "must_show_visible": [
+          true,
+          true
+        ],
+        "no_people": true,
+        "reason": "The rack and connected network cables clearly match the selected concept and illustrate the technical infrastructure associated with the breached information system. The image does not establish that this equipment belongs to Lahti or its provider. Strong green lighting differs from the intended neutral lighting, and small equipment labels are visible.",
+        "reviewed_at": "2026-12-29T20:35:54.048728+00:00",
+        "text_audit": {
+          "examples": [],
+          "readable_text_present": false
+        }
+      },
+      "pixels": {
+        "height": 864,
+        "mode": "RGB",
+        "variance": 2612.6,
+        "width": 1536
+      },
+      "relevance_check": {
+        "accepted": true,
+        "evidence": "A dark equipment rack contains rows of ports with numerous network cables plugged in, small indicator lights, and strong green lighting. No people are visible.",
+        "matched": [
+          "cables",
+          "equipment",
+          "network",
+          "plugged",
+          "rack"
+        ],
+        "method": "vision",
+        "reason": "Exact-pixel full-article score meets the 8/10 threshold"
+      },
+      "selection_evidence": {
+        "article_text_sha256": "33531f14abe40bb70b8d1551f58f2818221263465c7e2e95a5b1b77ece9ff131",
+        "decision_sha256": "42aa46230648ca179d0687dc0b0bf2328453430a96c5f308ed7397f265f18bf6",
+        "minimum_real_fit": 8,
+        "searches": [
+          {
+            "candidates": [],
+            "concept_rank": 1,
+            "outcome": "no_qualifying_candidate",
+            "provider": "pexels",
+            "queries": [
+              "Lahden kaupungintalo",
+              "Lahti City Hall",
+              "Lahti town hall Finland exterior"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 1,
+            "outcome": "no_qualifying_candidate",
+            "provider": "unsplash",
+            "queries": [
+              "Lahden kaupungintalo",
+              "Lahti City Hall",
+              "Lahti town hall Finland exterior"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 1,
+            "outcome": "no_qualifying_candidate",
+            "provider": "wikimedia",
+            "queries": [
+              "Lahden kaupungintalo",
+              "Lahti City Hall",
+              "Lahti town hall Finland exterior"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 1,
+            "outcome": "no_qualifying_candidate",
+            "provider": "google",
+            "queries": [
+              "Lahden kaupungintalo",
+              "Lahti City Hall",
+              "Lahti town hall Finland exterior"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 2,
+            "outcome": "no_qualifying_candidate",
+            "provider": "pexels",
+            "queries": [
+              "stack of invoices desk",
+              "envelopes and laptop",
+              "paper stack office desk"
+            ]
+          },
+          {
+            "candidates": [
+              {
+                "approved": false,
+                "fit_score": 6,
+                "image_sha256": "6369563086b6d9ef331277f0c2dac18c6725194d9a80558f17e1da4bb0d9dfe7",
+                "license": "Unsplash License",
+                "reason": "The paper stack provides context for the article's invoices, but the selected scene requires a closed laptop on a desk, which is absent. The blurred documents cannot be verified as invoices or connected to the reported data breach. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/a-close-up-of-a-stack-of-papers-3CLPBgNuX40?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 4,
+                "image_sha256": "c3498dcb34e3b42018e7f047281f49bc846659d7966d8eede81b994475e78543",
+                "license": "Unsplash License",
+                "reason": "The paper stack has only a broad connection to billing paperwork; nothing visible identifies invoices or a financial system. Neither folded papers with envelopes nor a closed laptop is clearly present, so the selected scene is not depicted. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/stack-of-papers-V29UWcALNko?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 5,
+                "image_sha256": "41c3e874eca6e9fe22f35185247b1d3be0212def89b3f0561c2141aa59379d5c",
+                "license": "Unsplash License",
+                "reason": "The papers broadly relate to administrative paperwork, but nothing visible identifies them as purchase invoices or connects them concretely to the data breach. The selected scene is incomplete: folded papers and envelopes are not clearly present, and the required closed laptop is absent. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/stack-of-papers-marked-with-colorful-sticky-tabs-81ikZZG7_AA?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 4,
+                "image_sha256": "2e196f4b595622dbbd771a630c3e1c686e9ca25d9b8ae35d76ccad1f7675c1e6",
+                "license": "Unsplash License",
+                "reason": "The desk provides only broad office context for the article about leaked municipal invoice data. The main visible stack consists of books rather than folded papers and envelopes, and the required closed laptop is absent. Visible printed text also conflicts with the selected concept. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/desk-with-books-papers-and-calculator-in-tray-rBpTZ6msfgs?utm_source=uutistenlukija&utm_medium=referral"
+              }
+            ],
+            "concept_rank": 2,
+            "outcome": "no_qualifying_candidate",
+            "provider": "unsplash",
+            "queries": [
+              "stack of invoices desk",
+              "envelopes and laptop",
+              "paper stack office desk"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 2,
+            "outcome": "no_qualifying_candidate",
+            "provider": "wikimedia",
+            "queries": [
+              "stack of invoices desk",
+              "envelopes and laptop",
+              "paper stack office desk"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 2,
+            "outcome": "no_qualifying_candidate",
+            "provider": "google",
+            "queries": [
+              "stack of invoices desk",
+              "envelopes and laptop",
+              "paper stack office desk"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 3,
+            "outcome": "no_qualifying_candidate",
+            "provider": "pexels",
+            "queries": [
+              "server rack cables",
+              "network cables closeup",
+              "data center server rack"
+            ]
+          },
+          {
+            "candidates": [
+              {
+                "approved": false,
+                "fit_score": 6,
+                "image_sha256": "b27b5f63d99c8dbd23f148da5e20a28f566e6c18c19da30e7813ac3aeee57e7d",
+                "license": "Unsplash License",
+                "reason": "The rack and connected cables match the selected scene, but the photograph shows generic network infrastructure with no visible connection to the affected financial administration system or data breach. Its relationship to the article is contextual. Readable equipment labels also conflict with the concept's exclusions.",
+                "source_url": "https://unsplash.com/photos/fiber-optic-cables-in-network-switch-eVWWr6nmDf8?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 7,
+                "image_sha256": "81541c31a5fd76c37fd9dddefc11276bd5b2b736aa3689e8f0cfd4031701b66b",
+                "license": "Unsplash License",
+                "reason": "The image clearly depicts the selected server rack and connected network cables, but offers only generic context for the breach affecting Lahti's financial administration provider. Nothing visible connects this equipment to the affected system. Visible labels and logos also conflict with the concept's exclusions.",
+                "source_url": "https://unsplash.com/photos/a-rack-of-servers-in-a-server-room-2JJ3wBHu4_0?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 7,
+                "image_sha256": "7129331655da11ae904aac9dee2643c72d57311470dfbe46eab4e338127eedb9",
+                "license": "Unsplash License",
+                "reason": "The rack and connected cables match the selected scene, but provide only general context for the breach affecting Lahti's financial administration provider. Nothing visible connects the equipment to that provider or the affected system. Strong green lighting also differs from the concept's neutral lighting.",
+                "source_url": "https://unsplash.com/photos/a-rack-of-electronic-equipment-in-a-dark-room-OnI_TNcIv9U?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": true,
+                "fit_score": 8,
+                "image_sha256": "39f0cd56911f53a0c9d29401a8f399bca304f21c9cad1325fc738fdfbe05b8b5",
+                "license": "Unsplash License",
+                "reason": "The rack and connected network cables clearly match the selected concept and illustrate the technical infrastructure associated with the breached information system. The image does not establish that this equipment belongs to Lahti or its provider. Strong green lighting differs from the intended neutral lighting, and small equipment labels are visi",
+                "source_url": "https://unsplash.com/photos/a-close-up-of-a-rack-of-computer-equipment-eqd0f78u9nI?utm_source=uutistenlukija&utm_medium=referral"
+              }
+            ],
+            "concept_rank": 3,
+            "outcome": "accepted",
+            "provider": "unsplash",
+            "queries": [
+              "server rack cables",
+              "network cables closeup",
+              "data center server rack"
+            ]
+          }
+        ],
+        "selected": {
+          "concept_rank": 3,
+          "fit_score": 8,
+          "image_sha256": "39f0cd56911f53a0c9d29401a8f399bca304f21c9cad1325fc738fdfbe05b8b5",
+          "kind": "real"
+        },
+        "version": "article-first-v1"
+      },
+      "source_url": "https://unsplash.com/photos/a-close-up-of-a-rack-of-computer-equipment-eqd0f78u9nI?utm_source=uutistenlukija&utm_medium=referral",
+      "stock_provenance": {
+        "download_tracking": {
+          "successful": true,
+          "url": "https://api.unsplash.com/photos/eqd0f78u9nI/download?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxMHx8c2VydmVyJTIwcmFjayUyMGNhYmxlc3xlbnwwfDB8fHwxNzk4NDU1OTM3fDA"
+        },
+        "image_url": "https://images.unsplash.com/photo-1680992046615-065f58bcb4d8?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxMHx8c2VydmVyJTIwcmFjayUyMGNhYmxlc3xlbnwwfDB8fHwxNzk4NDU1OTM3fDA&w=1536&q=80&fm=jpg&fit=crop",
+        "photo_id": "eqd0f78u9nI",
+        "photo_url": "https://unsplash.com/photos/a-close-up-of-a-rack-of-computer-equipment-eqd0f78u9nI?utm_source=uutistenlukija&utm_medium=referral",
+        "photographer": "Tyler",
+        "photographer_url": "https://unsplash.com/@tylergm?utm_source=uutistenlukija&utm_medium=referral",
+        "provider": "unsplash",
+        "query": "server rack cables",
+        "retrieved_at": "2026-12-29T20:35:35Z"
+      },
+      "stock_provenance_sha256": "305b023255a84ad1abefa5a2eacfa9967fe21d341b9abb71e54f36ec365838d6",
+      "url": "https://images.unsplash.com/photo-1680992046615-065f58bcb4d8?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxMHx8c2VydmVyJTIwcmFjayUyMGNhYmxlc3xlbnwwfDB8fHwxNzk4NDU1OTM3fDA&w=1536&q=80&fm=jpg&fit=crop"
+    },
     "publication_basis": {
       "policy": "official-text-v1",
       "policy_sha256": "e6e187c894b26bbafe14e2ba7f64b4f68d69be7673a929c4121d9b8e39e6e838",
-      "provider": "fintraffic-traffic",
+      "provider": "epressi",
       "related_sources": 0,
-      "source_endpoint": "https://tie.digitraffic.fi/api/traffic-message/v1/messages?situationType=TRAFFIC_ANNOUNCEMENT&inactiveHours=0",
-      "source_fields_sha256": "438a8412536b46754cc66b75fc597fc246067c1a3b312a4f8d6c0271c7526bc9",
-      "source_sha256": "324d61bc96b28d7f86222cfc7c0d42d8cad8c1c73a10c481fd8d77d72dc0106a",
-      "story_key": "fintraffic-traffic:GUID50475234"
+      "source_fields_sha256": "cd7e62818f1b08f0f7ede2a72f10699faa777966104e82fa1234f486a79ab410",
+      "source_sha256": "8b079f2c79425e9aec7450b5d038635b1927d1952c69f87b45a80308c38924db"
     },
     "sources": [
       {
         "id": "A",
-        "published_at": "2026-12-29T12:33:00.916000+00:00",
-        "publisher": "Fintraffic / Digitraffic",
+        "published_at": "2026-12-29T13:49:00+02:00",
+        "publisher": "Lahden kaupunki / ePressi",
         "reuse": {
           "changes": "Itsenäinen suomenkielinen uutisteksti; lähteen tietoja on tiivistetty.",
-          "license": "Creative Commons 4.0 Nimeä (CC BY 4.0)",
-          "license_url": "https://creativecommons.org/licenses/by/4.0/",
-          "notice": "Liikennetietojen lähde Fintraffic / digitraffic.fi, lisenssi CC 4.0 BY",
-          "url": "https://www.digitraffic.fi/kayttoehdot/"
+          "license": "Owner-approved 2026-10-22 publication basis: press releases distributed via ePressi to media for publication; ePressi states no explicit reuse grant; release-specific restrictions are checked and images are excluded",
+          "notice": "Lähde: <julkaisija> / ePressi",
+          "url": "https://www.epressi.com/"
         },
-        "text": "Tie 4, eli Ivalontie, Inari. Liikennetiedote onnettomuudesta.\nSijainti: Tie 4, eli Ivalontie, Inari.\nTarkempi paikka: Välillä Lato-ojanvaara - Saariselkä.\nTiedotteen versio: 8. Tiedotetyyppi: ACCIDENT_REPORT. Lähettäjä: Fintraffic Tieliikennekeskus.\nJulkaistu 29.12.2026 klo 14.16 (Suomen aika); viimeisin versio 29.12.2026 klo 14.33 (Suomen aika).\nTilanne alkaa 29.12.2026 klo 14.16 (Suomen aika).\nLiikennevaikutukset: Onnettomuus; Onnettomuuspaikan pelastus- ja raivaustyöt käynnissä; Tie on suljettu liikenteeltä.\nLisätieto: Liikenne- ja kelitiedot verkossa: https://liikennetilanne.fintraffic.fi/",
-        "title": "Tie 4, eli Ivalontie, Inari. Liikennetiedote onnettomuudesta.",
-        "url": "https://tie.digitraffic.fi/api/traffic-message/v1/messages/GUID50475234"
+        "text": "Lahden kaupungin ostolaskujen käsittelyssä ja maksamisessa esiintyy edelleen viivästyksiä taloushallinnon järjestelmätoimittajaan kohdistuneen tietomurron vuoksi.\nTämänhetkinen arvio on, että ostolaskujen käsittelyjärjestelmä saadaan takaisin käyttöön tämän viikon aikana. Osa laskuista on saatu maksettua poikkeusjärjestelyjen avulla. Viivästyneet maksut pyritään saamaan toimittajille mahdollisimman pikaisesti.\nAlustavien tietojen mukaan tietomurron yhteydessä ulkopuolisten haltuun on saattanut päätyä myös Lahden kaupungin lasku-, toimittaja-, ostotilaus- ja käyttäjätietoja. Toistaiseksi ei ole voitu yksilöidä, mitä tietoja ulkopuolisten haltuun on mahdollisesti päätynyt.\nLahden kaupunki jatkaa tietomurron vaikutusten selvittämistä yhteistyössä taloushallinnon palveluntarjoajan kanssa. Tiedotamme tilanteesta lisää verkkosivuillamme, kun uutta, vahvistettua tietoa on saatavilla.\nLahden kaupunki on tehnyt asiasta ilmoituksen tietosuojavaltuutetulle.\nPahoittelemme tilanteesta aiheutuvaa haittaa ja mahdollisia viivästyksiä.\nLisätietoja:\nLahden kaupungin talousjohtaja Tiina Wahlman, p. 050 383 6502, sähköposti etunimi.sukunimi (at) lahti.fi",
+        "title": "Lahden kaupungin ostolaskujen maksamisessa edelleen viivettä",
+        "url": "https://www.epressi.com/tiedotteet/kaupungit-ja-kunnat/lahden-kaupungin-ostolaskujen-maksamisessa-edelleen-viivetta.html"
       }
     ],
-    "story_key": "fintraffic-traffic:GUID50475234",
+    "story_key": "url:https://www.epressi.com/tiedotteet/kaupungit-ja-kunnat/lahden-kaupungin-ostolaskujen-maksamisessa-edelleen-viivetta.html",
     "supporting_documents": [
       {
         "id": "RIGHTS",
-        "purpose": "structured-data reuse permission; not news or image evidence",
-        "retrieved_at": "2026-12-29T13:04:27.821780+00:00",
-        "sha256": "a395d736def74844c9a059da409501be314a5c3ce4fd582c4bddb58a1c710bd0",
-        "text": "Fintrafficin avoimen datan aineistoja koskee Creative Commons 4.0 Nimeä -käyttölupa.",
-        "url": "https://www.digitraffic.fi/kayttoehdot/"
+        "purpose": "owner-approved press-wire publication basis; not a platform grant, news or image evidence",
+        "retrieved_at": "2026-12-29T20:33:44.911634+00:00",
+        "sha256": "f5c20062b1050660bba049efe747512fec54b77ceb24ecf019619388f1934bbf",
+        "text": "owner-approved 2026-10-22: press releases distributed via ePressi to media for publication",
+        "url": "https://www.epressi.com/"
       }
     ]
   },
   "draft": {
     "category": "Kotimaa",
-    "image": null,
+    "image": {
+      "alt": "Kuvituskuva: Laitekaapin verkkolaitteisiin on kytketty runsaasti kaapeleita vihreässä valaistuksessa.",
+      "caption": "Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.",
+      "classifier_output": {
+        "category": "Kotimaa",
+        "concepts": [
+          {
+            "depictable_scene": "Lahden kaupungintalon punatiilinen julkisivu ja torni ulkoa päivänvalossa kuvattuna.",
+            "must_avoid": [
+              "other cities' town halls",
+              "identifiable people as main subject",
+              "generated imitation of the real building"
+            ],
+            "must_show": [
+              "Lahti City Hall exterior",
+              "red brick facade with tower"
+            ],
+            "rank": 1,
+            "safe_to_generate": false,
+            "search_queries": [
+              "Lahden kaupungintalo",
+              "Lahti City Hall",
+              "Lahti town hall Finland exterior",
+              "Lahti kaupungintalo torni"
+            ],
+            "subject": "Lahden kaupungin kaupungintalo"
+          },
+          {
+            "depictable_scene": "Pino taitettuja paperiarkkeja ja avattuja kirjekuoria toimistopöydällä suljetun kannettavan tietokoneen vieressä, pehmeä luonnonvalo ikkunasta. Paperien pinnat näkyvät viistosti ja epätarkkoina.",
+            "must_avoid": [
+              "people, faces, hands or other body parts",
+              "readable text, numbers or logos",
+              "charts, graphs, bars and curves",
+              "hooded hacker imagery",
+              "cash or banknotes"
+            ],
+            "must_show": [
+              "stack of folded papers and envelopes",
+              "closed laptop on desk"
+            ],
+            "rank": 2,
+            "safe_to_generate": true,
+            "search_queries": [
+              "stack of invoices desk",
+              "envelopes and laptop",
+              "paper stack office desk",
+              "laskut kirjekuoret pöydällä"
+            ],
+            "subject": "Ostolaskut ja laskuja pinossa toimistopöydällä"
+          },
+          {
+            "depictable_scene": "Lähikuva metallisesta palvelinkaapista, jonka laitteisiin on kytketty verkkokaapeleita. Laitteiden pienet merkkivalot hehkuvat hillitysti konesalin neutraalissa valaistuksessa.",
+            "must_avoid": [
+              "people, faces, hands or other body parts",
+              "readable text, labels or logos",
+              "charts, graphs, bars and curves",
+              "hooded hacker imagery",
+              "skulls or padlock symbols"
+            ],
+            "must_show": [
+              "server rack",
+              "network cables plugged into equipment"
+            ],
+            "rank": 3,
+            "safe_to_generate": true,
+            "search_queries": [
+              "server rack cables",
+              "network cables closeup",
+              "data center server rack",
+              "palvelinkaappi verkkokaapelit"
+            ],
+            "subject": "tietomurto ja järjestelmän palvelinlaitteet"
+          }
+        ],
+        "version": "article-first-v1"
+      },
+      "credit": "Photo by Tyler on Unsplash",
+      "depicted": null,
+      "generated": false,
+      "hotlink": true,
+      "license": "Unsplash License",
+      "license_url": "https://unsplash.com/license",
+      "pixel_review": {
+        "alt_fi": "Laitekaapin verkkolaitteisiin on kytketty runsaasti kaapeleita vihreässä valaistuksessa.",
+        "approved": true,
+        "article_text_sha256": "33531f14abe40bb70b8d1551f58f2818221263465c7e2e95a5b1b77ece9ff131",
+        "concept_sha256": "125035d0916061ae93b1f8dff5646a0c12066fae35537243edcfc8c50af3b66a",
+        "description": "A dark equipment rack contains rows of ports with numerous network cables plugged in, small indicator lights, and strong green lighting. No people are visible.",
+        "fit_score": 8,
+        "image_sha256": "39f0cd56911f53a0c9d29401a8f399bca304f21c9cad1325fc738fdfbe05b8b5",
+        "model": "codex-oauth:gpt-6.1-sol",
+        "must_show_visible": [
+          true,
+          true
+        ],
+        "no_people": true,
+        "reason": "The rack and connected network cables clearly match the selected concept and illustrate the technical infrastructure associated with the breached information system. The image does not establish that this equipment belongs to Lahti or its provider. Strong green lighting differs from the intended neutral lighting, and small equipment labels are visible.",
+        "reviewed_at": "2026-12-29T20:35:54.048728+00:00",
+        "text_audit": {
+          "examples": [],
+          "readable_text_present": false
+        }
+      },
+      "pixels": {
+        "height": 864,
+        "mode": "RGB",
+        "variance": 2612.6,
+        "width": 1536
+      },
+      "relevance_check": {
+        "accepted": true,
+        "evidence": "A dark equipment rack contains rows of ports with numerous network cables plugged in, small indicator lights, and strong green lighting. No people are visible.",
+        "matched": [
+          "cables",
+          "equipment",
+          "network",
+          "plugged",
+          "rack"
+        ],
+        "method": "vision",
+        "reason": "Exact-pixel full-article score meets the 8/10 threshold"
+      },
+      "selection_evidence": {
+        "article_text_sha256": "33531f14abe40bb70b8d1551f58f2818221263465c7e2e95a5b1b77ece9ff131",
+        "decision_sha256": "42aa46230648ca179d0687dc0b0bf2328453430a96c5f308ed7397f265f18bf6",
+        "minimum_real_fit": 8,
+        "searches": [
+          {
+            "candidates": [],
+            "concept_rank": 1,
+            "outcome": "no_qualifying_candidate",
+            "provider": "pexels",
+            "queries": [
+              "Lahden kaupungintalo",
+              "Lahti City Hall",
+              "Lahti town hall Finland exterior"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 1,
+            "outcome": "no_qualifying_candidate",
+            "provider": "unsplash",
+            "queries": [
+              "Lahden kaupungintalo",
+              "Lahti City Hall",
+              "Lahti town hall Finland exterior"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 1,
+            "outcome": "no_qualifying_candidate",
+            "provider": "wikimedia",
+            "queries": [
+              "Lahden kaupungintalo",
+              "Lahti City Hall",
+              "Lahti town hall Finland exterior"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 1,
+            "outcome": "no_qualifying_candidate",
+            "provider": "google",
+            "queries": [
+              "Lahden kaupungintalo",
+              "Lahti City Hall",
+              "Lahti town hall Finland exterior"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 2,
+            "outcome": "no_qualifying_candidate",
+            "provider": "pexels",
+            "queries": [
+              "stack of invoices desk",
+              "envelopes and laptop",
+              "paper stack office desk"
+            ]
+          },
+          {
+            "candidates": [
+              {
+                "approved": false,
+                "fit_score": 6,
+                "image_sha256": "6369563086b6d9ef331277f0c2dac18c6725194d9a80558f17e1da4bb0d9dfe7",
+                "license": "Unsplash License",
+                "reason": "The paper stack provides context for the article's invoices, but the selected scene requires a closed laptop on a desk, which is absent. The blurred documents cannot be verified as invoices or connected to the reported data breach. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/a-close-up-of-a-stack-of-papers-3CLPBgNuX40?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 4,
+                "image_sha256": "c3498dcb34e3b42018e7f047281f49bc846659d7966d8eede81b994475e78543",
+                "license": "Unsplash License",
+                "reason": "The paper stack has only a broad connection to billing paperwork; nothing visible identifies invoices or a financial system. Neither folded papers with envelopes nor a closed laptop is clearly present, so the selected scene is not depicted. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/stack-of-papers-V29UWcALNko?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 5,
+                "image_sha256": "41c3e874eca6e9fe22f35185247b1d3be0212def89b3f0561c2141aa59379d5c",
+                "license": "Unsplash License",
+                "reason": "The papers broadly relate to administrative paperwork, but nothing visible identifies them as purchase invoices or connects them concretely to the data breach. The selected scene is incomplete: folded papers and envelopes are not clearly present, and the required closed laptop is absent. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/stack-of-papers-marked-with-colorful-sticky-tabs-81ikZZG7_AA?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 4,
+                "image_sha256": "2e196f4b595622dbbd771a630c3e1c686e9ca25d9b8ae35d76ccad1f7675c1e6",
+                "license": "Unsplash License",
+                "reason": "The desk provides only broad office context for the article about leaked municipal invoice data. The main visible stack consists of books rather than folded papers and envelopes, and the required closed laptop is absent. Visible printed text also conflicts with the selected concept. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/desk-with-books-papers-and-calculator-in-tray-rBpTZ6msfgs?utm_source=uutistenlukija&utm_medium=referral"
+              }
+            ],
+            "concept_rank": 2,
+            "outcome": "no_qualifying_candidate",
+            "provider": "unsplash",
+            "queries": [
+              "stack of invoices desk",
+              "envelopes and laptop",
+              "paper stack office desk"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 2,
+            "outcome": "no_qualifying_candidate",
+            "provider": "wikimedia",
+            "queries": [
+              "stack of invoices desk",
+              "envelopes and laptop",
+              "paper stack office desk"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 2,
+            "outcome": "no_qualifying_candidate",
+            "provider": "google",
+            "queries": [
+              "stack of invoices desk",
+              "envelopes and laptop",
+              "paper stack office desk"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 3,
+            "outcome": "no_qualifying_candidate",
+            "provider": "pexels",
+            "queries": [
+              "server rack cables",
+              "network cables closeup",
+              "data center server rack"
+            ]
+          },
+          {
+            "candidates": [
+              {
+                "approved": false,
+                "fit_score": 6,
+                "image_sha256": "b27b5f63d99c8dbd23f148da5e20a28f566e6c18c19da30e7813ac3aeee57e7d",
+                "license": "Unsplash License",
+                "reason": "The rack and connected cables match the selected scene, but the photograph shows generic network infrastructure with no visible connection to the affected financial administration system or data breach. Its relationship to the article is contextual. Readable equipment labels also conflict with the concept's exclusions.",
+                "source_url": "https://unsplash.com/photos/fiber-optic-cables-in-network-switch-eVWWr6nmDf8?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 7,
+                "image_sha256": "81541c31a5fd76c37fd9dddefc11276bd5b2b736aa3689e8f0cfd4031701b66b",
+                "license": "Unsplash License",
+                "reason": "The image clearly depicts the selected server rack and connected network cables, but offers only generic context for the breach affecting Lahti's financial administration provider. Nothing visible connects this equipment to the affected system. Visible labels and logos also conflict with the concept's exclusions.",
+                "source_url": "https://unsplash.com/photos/a-rack-of-servers-in-a-server-room-2JJ3wBHu4_0?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 7,
+                "image_sha256": "7129331655da11ae904aac9dee2643c72d57311470dfbe46eab4e338127eedb9",
+                "license": "Unsplash License",
+                "reason": "The rack and connected cables match the selected scene, but provide only general context for the breach affecting Lahti's financial administration provider. Nothing visible connects the equipment to that provider or the affected system. Strong green lighting also differs from the concept's neutral lighting.",
+                "source_url": "https://unsplash.com/photos/a-rack-of-electronic-equipment-in-a-dark-room-OnI_TNcIv9U?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": true,
+                "fit_score": 8,
+                "image_sha256": "39f0cd56911f53a0c9d29401a8f399bca304f21c9cad1325fc738fdfbe05b8b5",
+                "license": "Unsplash License",
+                "reason": "The rack and connected network cables clearly match the selected concept and illustrate the technical infrastructure associated with the breached information system. The image does not establish that this equipment belongs to Lahti or its provider. Strong green lighting differs from the intended neutral lighting, and small equipment labels are visi",
+                "source_url": "https://unsplash.com/photos/a-close-up-of-a-rack-of-computer-equipment-eqd0f78u9nI?utm_source=uutistenlukija&utm_medium=referral"
+              }
+            ],
+            "concept_rank": 3,
+            "outcome": "accepted",
+            "provider": "unsplash",
+            "queries": [
+              "server rack cables",
+              "network cables closeup",
+              "data center server rack"
+            ]
+          }
+        ],
+        "selected": {
+          "concept_rank": 3,
+          "fit_score": 8,
+          "image_sha256": "39f0cd56911f53a0c9d29401a8f399bca304f21c9cad1325fc738fdfbe05b8b5",
+          "kind": "real"
+        },
+        "version": "article-first-v1"
+      },
+      "source_url": "https://unsplash.com/photos/a-close-up-of-a-rack-of-computer-equipment-eqd0f78u9nI?utm_source=uutistenlukija&utm_medium=referral",
+      "stock_provenance": {
+        "download_tracking": {
+          "successful": true,
+          "url": "https://api.unsplash.com/photos/eqd0f78u9nI/download?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxMHx8c2VydmVyJTIwcmFjayUyMGNhYmxlc3xlbnwwfDB8fHwxNzk4NDU1OTM3fDA"
+        },
+        "image_url": "https://images.unsplash.com/photo-1680992046615-065f58bcb4d8?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxMHx8c2VydmVyJTIwcmFjayUyMGNhYmxlc3xlbnwwfDB8fHwxNzk4NDU1OTM3fDA&w=1536&q=80&fm=jpg&fit=crop",
+        "photo_id": "eqd0f78u9nI",
+        "photo_url": "https://unsplash.com/photos/a-close-up-of-a-rack-of-computer-equipment-eqd0f78u9nI?utm_source=uutistenlukija&utm_medium=referral",
+        "photographer": "Tyler",
+        "photographer_url": "https://unsplash.com/@tylergm?utm_source=uutistenlukija&utm_medium=referral",
+        "provider": "unsplash",
+        "query": "server rack cables",
+        "retrieved_at": "2026-12-29T20:35:35Z"
+      },
+      "stock_provenance_sha256": "305b023255a84ad1abefa5a2eacfa9967fe21d341b9abb71e54f36ec365838d6",
+      "url": "https://images.unsplash.com/photo-1680992046615-065f58bcb4d8?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxMHx8c2VydmVyJTIwcmFjayUyMGNhYmxlc3xlbnwwfDB8fHwxNzk4NDU1OTM3fDA&w=1536&q=80&fm=jpg&fit=crop"
+    },
     "paragraphs": [
       {
         "source_ids": [
           "A"
         ],
-        "text": "Onnettomuuspaikalla on käynnissä pelastus- ja raivaustyö, kertoo Fintrafficin tieliikennekeskus. Tilanne alkoi tiedotteen mukaan kello 14.16, ja tie oli suljettuna viimeisimmän, kello 14.33 annetun tiedon mukaan."
+        "text": "Mahdollisesti vuotaneet tiedot koskevat laskuja, toimittajia, ostotilauksia ja järjestelmän käyttäjiä. Kaupunki ei ole vielä pystynyt yksilöimään, mitä tietoja ulkopuolisilla mahdollisesti on."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Tien avautumisajasta ei ole vielä arviota. Ajantasaiset liikenne- ja kelitiedot voi tarkistaa ennen matkaa Fintrafficin Liikennetilanne-palvelusta."
+        "text": "Ostolaskut ovat laskuja, joita yritykset ja muut toimittajat lähettävät kaupungille. Kaupunki arvioi saavansa niiden käsittelyjärjestelmän takaisin käyttöön tämän viikon aikana. Arvio on annettu tiistaina 29. joulukuuta, joten kyseinen viikko päättyy sunnuntaina 3. tammikuuta."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Liikennetietojen lähde Fintraffic / digitraffic.fi, lisenssi CC 4.0 BY."
+        "text": "Osa laskuista on maksettu poikkeusjärjestelyin. Loput viivästyneet maksut kaupunki pyrkii hoitamaan mahdollisimman pian, mutta tarkkaa maksupäivää se ei ole luvannut."
+      },
+      {
+        "source_ids": [
+          "A"
+        ],
+        "text": "Kaupunki on ilmoittanut asiasta tietosuojavaltuutetulle, joka valvoo henkilötietojen käsittelyä. Murron vaikutuksia selvitetään yhdessä taloushallinnon palveluntarjoajan kanssa, ja kaupunki kertoo vahvistetuista uusista tiedoista verkkosivuillaan."
       }
     ],
-    "publication_variant": {
-      "mode": "text-only-v1",
-      "packet_sha256": "1cbfb8020647cdc777bad455c9e2da27724a0c3aeed636cd86efe726353afb45"
-    },
-    "summary": "Tie 4 eli Ivalontie on suljettu liikenteeltä Inarissa Lato-ojanvaaran ja Saariselän välillä tiistaina 29. joulukuuta onnettomuuden vuoksi.",
-    "title": "Tie 4 suljettu Inarissa onnettomuuden vuoksi"
+    "summary": "Lahden kaupungin tavarantoimittajat joutuvat yhä odottamaan maksujaan, koska kaupungin taloushallinnon järjestelmätoimittajaan on kohdistunut tietomurto. Kaupungin alustavien tietojen mukaan ulkopuolisille on saattanut päätyä myös sen omia tietoja.",
+    "title": "Lahden laskutietoja on voinut vuotaa tietomurrossa"
   },
   "review": {
     "approved": true,
-    "draft_sha256": "ccfb617c3103d02babb1145bb3979c30bf735f8a9973a758ec741aaf7b08d047",
+    "draft_sha256": "bb2bb4da86aedf6d4cd089100aa7e628ab64ae7b95d031652ff673c07010ffbc",
     "fixable": false,
-    "publication_variant": "text-only-v1",
     "reasons": [
-      "Otsikko 'Tie 4 suljettu Inarissa onnettomuuden vuoksi' on alle 60 merkkiä ja alkaa konkreettisella paikalla ja lukijavaikutuksella. Lähde A tukee sitä: tiedote koskee onnettomuutta tiellä 4 Inarissa, ja vaikutuksiin on kirjattu 'Onnettomuus' ja 'Tie on suljettu liikenteeltä'. Onnettomuuden omaa syytä ei arvailla.",
-      "Ingressin tiedot vastaavat lähdettä A: tie 4 eli Ivalontie, Inari, väli Lato-ojanvaara - Saariselkä ja päivä 29.12.2026, joka on tiistai. Sulun aluetta ei ole laajennettu.",
-      "Ensimmäinen kappale vastaa lähdettä A: pelastus- ja raivaustyöt ovat käynnissä, lähettäjä on Fintraffic Tieliikennekeskus, tilanne alkoi klo 14.16 ja viimeisin tieto on klo 14.33 Suomen aikaa. Kellonaika 14.33 rajaa sulkutiedon ajankohtaan eikä ole versiohistorian selostamista; versionumeroa ei mainita.",
-      "Toisen kappaleen maininta puuttuvasta avautumisarviosta sopii lähteeseen A, jossa ei ole päättymisaikaa eikä arviota kestosta. Se on yksittäinen, lukijalle olennainen ja ohjeessa sallittu puute. Kehotus tarkistaa liikenne- ja kelitiedot Liikennetilanne-palvelusta perustuu lähteen lisätietoon, eikä tekstissä ole raakaa verkko-osoitetta.",
-      "Uusi vaikutus on tien 4 sulku nimetyllä välillä, ja käytännön apu on ohjaus ajantasaisiin liikennetietoihin. Lähde ei ilmoita seuraavaa tarkistuspäivää tai -aikaa, eikä juttu keksi sellaista. Omaa vertailua ei ole, mikä ei ole este näin rajatussa liikennetiedotteessa.",
-      "Lähteen viimeisimmän tiedon mukaan sulku on voimassa eikä kyse ole päättyneestä häiriöstä. Paketti ei osoita tilannetta klo 14.33 jälkeen, mutta juttu kertoo tiedon ajankohdan avoimesti.",
-      "Juttu ei väitä mitään henkilövahingoista, vakavuudesta, osallisista, vastuusta tai kiertoteistä, joista lähde A ei kerro. Henkilötietoja ei ole.",
-      "Ainoa lähde on viranomaislähde A, ja kaikkien kappaleiden source_ids-merkinnät ovat oikein. Related-lähteitä ei ole, eikä juttu väitä saaneensa riippumatonta vahvistusta.",
-      "Vaadittu maininta 'Liikennetietojen lähde Fintraffic / digitraffic.fi, lisenssi CC 4.0 BY' on mukana täsmällisenä. Lähteen reuse-tiedot ja RIGHTS-asiakirja tukevat tekstiaineiston käyttölupaa; RIGHTS-asiakirjaa ei ole käytetty uutisväitteen tukena.",
-      "Tekstiversion ehdot täyttyvät: mode on text-only-v1, packet_sha256 ja tekstin publication_basis ovat mukana ja image on null sekä lähdepaketissa että luonnoksessa. Teksti ei viittaa kuvaan eikä sen puuttumiseen. Tiivisteitä ei ole laskettu uudelleen, mutta aineistossa ei näy ristiriitaa.",
-      "Kieli on neutraalia ja ymmärrettävää, paikannimet on taivutettu oikein, eikä ingressin sisältöä toisteta kappaleissa sellaisenaan. Kategoria Kotimaa sopii aiheeseen."
+      "Otsikko on 50 merkkiä, alkaa paikalla ja säilyttää epävarmuuden (\"on voinut vuotaa\"). Lähde A: ulkopuolisten haltuun \"on saattanut päätyä\" Lahden kaupungin lasku-, toimittaja-, ostotilaus- ja käyttäjätietoja.",
+      "Ingressin tiedot saavat tuen lähteestä A: maksamisessa on edelleen viivästyksiä taloushallinnon järjestelmätoimittajaan kohdistuneen tietomurron vuoksi, ja tietojen päätyminen ulkopuolisille perustuu alustaviin tietoihin. Syy-yhteys on lähteen oma. \"Tavarantoimittajat\" on hieman suppeampi sana kuin lähteen \"toimittajat\", ja ingressi on yleistävä, mutta 2. ja 3. kappale täsmentävät, että toimittajia ovat yritykset ja muut laskuttajat ja että osa laskuista on jo maksettu. Tämä ei ole hylkäysperuste.",
+      "1. kappale vastaa lähdettä A: neljä tietoryhmää on lueteltu oikein, ja jutussa kerrotaan, ettei tietoja ole vielä voitu yksilöidä. \"Järjestelmän käyttäjiä\" on kohtuullinen tulkinta lähteen sanasta \"käyttäjätietoja\".",
+      "2. kappaleen arvio järjestelmän palautumisesta tämän viikon aikana on lähteestä A ja esitetty kaupungin arviona. Tiedote on julkaistu tiistaina 29.12.2026, joten viikon päättyminen sunnuntaina 3. tammikuuta on laskettu oikein. Ostolaskun selitys on neutraali yleistieto.",
+      "3. kappale vastaa lähdettä A: osa laskuista on maksettu poikkeusjärjestelyin, ja viivästyneet maksut pyritään hoitamaan mahdollisimman pikaisesti. Maininta puuttuvasta maksupäivästä on yksittäinen, lukijalle olennainen puute, ei seurantalupaus.",
+      "4. kappaleen ilmoitus tietosuojavaltuutetulle, selvitystyö palveluntarjoajan kanssa ja tiedottaminen verkkosivuilla ovat lähteessä A. Valtuutetun tehtävän lyhyt kuvaus on yleistietoa eikä lisää väitettä murrosta.",
+      "Uusi vaikutus on toimittajien maksujen jatkuva viivästyminen ja kaupungin tietojen mahdollinen päätyminen ulkopuolisille. Käytännön apua ovat järjestelmän arvioitu palautumisaika kalenteripäivään sidottuna, ostolaskun selitys ja tieto siitä, missä kaupunki tiedottaa. Vertailulukua ei ole, eikä sellaista ole keksitty.",
+      "Lähde ei ilmoita täsmällistä seuraavaa tarkistuspäivää. Ainoa ajallinen kiintopiste on arvio järjestelmän palautumisesta kuluvan viikon aikana, eikä luonnos esitä sitä varmana.",
+      "Ainoa uutislähde A on Lahden kaupungin oma ePressi-tiedote, joka riittää kaupungin omiin tietoihin. Alustavat tiedot ja arviot on esitetty kaupungin tietoina, eikä riippumatonta vahvistusta väitetä olevan. Related-lähteitä ei ole, source_ids-merkinnät ovat oikein ja RIGHTS-asiakirjaa on käytetty vain julkaisuperusteena.",
+      "Tilanne on kesken ja tiedote saman päivän, joten kyse ei ole päättyneestä häiriöstä. Kategoria Kotimaa ja rajaus Lahden kaupunkiin ovat oikeat. Teksti on omin sanoin jäsennelty, tiivis ja neutraali, eikä siinä ole yksityishenkilöiden tietoja, arvailua tekijästä tai lähderiviä leipätekstissä.",
+      "Kuvan laitekaappi ja verkkokaapelit liittyvät jutun ytimeen eli tietojärjestelmään kohdistuneeseen murtoon. Yhteys on kuvituksellinen, ja kuvateksti kertoo selvästi, ettei kuva esitä uutisen tapahtumaa. Kuvassa ei ole ihmisiä. Pikselitarkastus mainitsee pieniä laitemerkintöjä, mutta sen tekstitarkistus ei havainnut luettavaa tekstiä. Vihreä valaistus poikkeaa ehdotetusta sommittelusta, mikä ei yksin ole hylkäysperuste.",
+      "Kuvatietue on luonnoksessa ja lähdepaketissa sama. Unsplash License, kuvaajamerkintä, kuvasivun osoite ja onnistunut latausseuranta on kirjattu. Kolmelle konseptille on hakutulokset, ja valitun kuvan sovituspisteet ovat 8/10 eli vaaditulla vähimmäistasolla. Kuvan ja artikkelitekstin tiivisteet täsmäävät tietueen sisällä; niitä ei ole laskettu tässä arviossa uudelleen."
     ]
   },
   "hosting": {
@@ -6247,12 +7231,12 @@
       "usage": {
         "redirects": 1461,
         "dynamic_redirects": 0,
-        "files": 6128,
+        "files": 6129,
         "largest_file": 6430914,
         "header_rules": 4,
         "redirect_line_chars": 170,
         "header_line_chars": 52,
-        "total_size": 977303698
+        "total_size": 977337207
       },
       "limits": {
         "redirects": 2000,
@@ -6272,6 +7256,5 @@
     },
     "omitted_aliases": [],
     "missing_previous_assets": []
-  },
-  "refresh_request": "83e1d805e565bb59d5fa5343897056976d7e5d5a0a46033674d0b9db7e05db63"
+  }
 }
