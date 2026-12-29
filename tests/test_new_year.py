@@ -306,7 +306,8 @@ class NewYear(unittest.TestCase):
         self.assertIn('Taipalsaari (kirkonkylän venesatama', body[new_year.EARLY_HEADING].split('Klo 21.00')[1])
         for name in ('answer_revision', 'description_revision'):
             data = json.loads(new_year.DATA_PATH.read_text(encoding='utf-8'))
-            self.assertLessEqual(set(data[name][-1]['cites']), set(status))
+            then = new_year._revision_at(data[name], datetime.fromisoformat('2026-12-29T12:00:00+02:00'))
+            self.assertLessEqual(set(then['cites']), set(status))
             events = [{**event, 'status': 'cancelled'} if event['id'] == 'uv26-tampere-ratina' else event
                       for event in guide['events']]
             self.assertTrue(new_year._advertises_cancelled(data[name], datetime.fromisoformat('2026-12-29T12:00:00+02:00'), events))
@@ -321,6 +322,18 @@ class NewYear(unittest.TestCase):
         self.assertNotIn(new, ids('2026-12-29T13:00:00+02:00'))
         self.assertIn(new, ids('2026-12-29T14:00:00+02:00'))
         self.assertNotIn('uv26-kuopio-rahusenkangas', ids('2026-12-29T14:00:00+02:00'))
+
+    def test_a_show_moved_forward_ten_minutes_changes_everywhere(self):
+        # 29.12.2026: Kirkkonummi moved a ten-minute show from 18 to 17.50; Vantaa's first public display came the same day.
+        from datetime import datetime
+        guide = new_year.guide(guides.GUIDE_PATHS[31], guides.ORIGIN, guides._anchor,
+                               datetime.fromisoformat('2026-12-29T18:00:00+02:00'))
+        towns = {event['town']: event for event in guide['events'] if event['town'] in ('Kirkkonummi', 'Vantaa')}
+        self.assertEqual({town: event['sessions'][0]['start'][11:16] for town, event in towns.items()}, {'Kirkkonummi': '17:50', 'Vantaa': '19:00'})
+        self.assertIn('Kirkkonummi klo 17.50', guide['description'])
+        body = dict(guide['sections'])
+        self.assertNotIn('Kirkkonummi', body[new_year.EARLY_HEADING].split('Klo 18.00')[1].split('Klo 18.30')[0])
+        self.assertIn('Vantaa (Nikinmäki, Vihervimma)', body[new_year.EARLY_HEADING].split('Klo 19.00')[1])
 
     def test_held_new_rows_and_new_town_require_no_python_town_mapping(self):
         row = deepcopy(self.rows['uv26-tampere-ratina'])

@@ -309,13 +309,14 @@ def guide(path, origin, anchor, now):
     # A reviewed row may instead name it in `supersedes`; from the new row's revision
     # time onward the old row is left out, before that the old row still renders.
     superseded = set()
+    replaceable = set(release) | {row['id'] for row in data['events'] if row.get('revised_at')}
     for row in data['events']:
         old = row.get('supersedes')
         if old is None:
             continue
-        if (old not in release or not row.get('revised_at')
+        if (old not in replaceable or not row.get('revised_at')
                 or (row.get('permission_evidence') or {}).get('basis') != 'reviewed-attribution'):
-            raise ValueError('Only a reviewed row may supersede a released row')
+            raise ValueError('Only a reviewed row may supersede a released or reviewed row')
         if timestamp(row['revised_at']) <= now:
             superseded.add(old)
     for row in data['events']:

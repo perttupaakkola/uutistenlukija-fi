@@ -75,6 +75,22 @@
         "Hamina",
         "Tuusula",
         "Nokia"
+      ],
+      "superseded_at": "2026-12-29T17:10+02:00"
+    },
+    {
+      "heading": "Kaupungit, jotka eivät ole ilmoittaneet ilotulituksesta",
+      "text": "Vantaan, Porvoon, Hyvinkään, Riihimäen, Salon, Kotkan, Haminan, Tuusulan ja Nokian omilta sivuilta ei löytynyt 22.12.2026 tietoa kaupungin tai kunnan järjestämästä uudenvuoden ilotulituksesta. Asukasyhdistykset ja yritykset voivat silti järjestää omiaan. Vantaan Nikinmäessä puutarhamyymälä Vihervimma järjestää ilotulituksen klo 19. Vantaalta ja Tuusulasta lähimpiä muita ovat Helsingin Kansalaistori, Keravan Aurinkomäki klo 18 ja Järvenpään Haarajoki klo 17, Porvoosta Askola klo 17 ja 20 sekä Sipoon Nikkilä klo 18 ja Salosta Paimion Jokipuisto klo 18.",
+      "revised_at": "2026-12-29T17:10+02:00",
+      "towns": [
+        "Porvoo",
+        "Hyvinkää",
+        "Riihimäki",
+        "Salo",
+        "Kotka",
+        "Hamina",
+        "Tuusula",
+        "Nokia"
       ]
     },
     {
@@ -4059,6 +4075,68 @@
       }
     },
     {
+      "id": "uv26-kirkkonummi-klo1750",
+      "supersedes": "uv26-kirkkonummi-urheilupuisto",
+      "town": "Kirkkonummi",
+      "locative": "Kirkkonummella",
+      "venue": "keskustan urheilupuisto",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Musiikki-ilotulitus",
+          "start": "2026-12-31T17:50+02:00",
+          "end": "2026-12-31T18:00+02:00"
+        }
+      ],
+      "programme": "Klo ${s1_full}–${e1_full} musiikki-ilotulitus",
+      "detail": "– musiikin tahtiin ajoitettu ilotulitus klo ${s1_full}–${e1_full} keskustan urheilupuistossa (Vanha Rantatie 8), maksuton ja kaikille avoin. Kunta ilmoitti aiemmin alkuajaksi klo 18, nyt alku on kymmenen minuuttia aiemmin. Järjestäjinä kunta, Kirkkonummen Ilotulitustaideyhdistys ja paikalliset toimijat. Lähialueella voi olla ajoneuvojen siirtokehotuksia.",
+      "issuer": "Kirkkonummen kunta",
+      "sources": [
+        {
+          "url": "https://kirkkonummi.fi/kirkkonummella-jarjestetaan-jalleen-perinteinen-uudenvuoden-ilotulitus/",
+          "credit": "Kirkkonummen kunta, tarkistettu 29.12.2026"
+        }
+      ],
+      "expires_at": "2027-01-01T00:00+02:00",
+      "checked_at": "2026-12-29T17:10+02:00",
+      "revised_at": "2026-12-29T17:10+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 29.12.2026 on the municipality's own page (now klo 17.50 in two places, about 10 minutes) and its event calendar (17.50-18.10); on 23.12.2026 the same page said klo 18.",
+        "review_sha256": "eab5e6a01035bcd1b79685bcf3e90aa9055f0d8f801fd9295eae4adcfab9c20a"
+      }
+    },
+    {
+      "id": "uv26-vantaa-vihervimma",
+      "town": "Vantaa",
+      "locative": "Vantaalla",
+      "venue": "Nikinmäki, Vihervimma",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Ilotulitus",
+          "start": "2026-12-31T19:00+02:00"
+        }
+      ],
+      "programme": "Klo ${s1} ilotulitus",
+      "detail": "– puutarhamyymälä Vihervimman uudenvuodenjuhla (Ravuntie 1): ilotulitus klo ${s1}. Kodassa on tulet klo 15 alkaen, ja klo 17 esitellään työkoneita ja 400 ensimmäistä saa ilmaisen makkaran.",
+      "issuer": "Vihervimma",
+      "sources": [
+        {
+          "url": "https://www.vihervimma.fi/news/33/tervetuloa-vihervimman-uuden-vuoden-juhliin",
+          "credit": "Vihervimma 29.12.2026"
+        }
+      ],
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-29T17:10+02:00",
+      "revised_at": "2026-12-29T17:10+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 29.12.2026 on the organiser's own page published 29.12.2026: 'Aika: 31.12.2026 ... Klo 19 ILOTULITUSNÄYTÖS', Ravuntie 1.",
+        "review_sha256": "7f01fdc51e735ccacafa531da4cfe7e7a1549cdd5771258d402b3f4b9458c700"
+      }
+    },
+    {
       "id": "uv26-alajarvi-uimaranta",
       "town": "Alajärvi",
       "locative": "Alajärvellä",
@@ -5135,6 +5213,19 @@
         "uv26-lappeenranta-satamatori",
         "uv26-kemi-sisasatama",
         "uv26-kirkkonummi-urheilupuisto",
+        "uv26-kaarina-keskusta",
+        "uv26-kittila-levi",
+        "uv26-tornio-victoriantori"
+      ]
+    },
+    {
+      "revised_at": "2026-12-29T17:10+02:00",
+      "text": "Missä ja mihin aikaan uudenvuoden ilotulitus on 31.12.2026? Tampere Ratina klo ${tampere_ratina_s1}, Lappeenranta klo ${lappeenranta_satamatori_s1} ja ${lappeenranta_satamatori_s2_eve}, Kemi klo ${kemi_sisasatama_s1}, Kirkkonummi klo ${kirkkonummi_klo1750_s1}, Kaarina klo ${kaarina_keskusta_s1}, Levi klo ${kittila_levi_s1_eve}, Tornio kahdesti. Kaupunkien ja järjestäjien ilmoitukset sekä lupapäätökset.",
+      "cites": [
+        "uv26-tampere-ratina",
+        "uv26-lappeenranta-satamatori",
+        "uv26-kemi-sisasatama",
+        "uv26-kirkkonummi-klo1750",
         "uv26-kaarina-keskusta",
         "uv26-kittila-levi",
         "uv26-tornio-victoriantori"

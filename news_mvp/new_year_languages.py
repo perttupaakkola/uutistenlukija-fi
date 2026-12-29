@@ -110,12 +110,14 @@ MAIN = (
 
 SV_TOWNS = {
     'Askola': 'Askola', 'Eurajoki': 'Euraåminne', 'Hämeenlinna': 'Tavastehus', 'Iisalmi': 'Idensalmi', 'Iitti': 'Itis',
-    'Isokyrö': 'Storkyro', 'Järvenpää': 'Träskända', 'Kaarina': 'S:t Karins', 'Kajaani': 'Kajana', 'Kerava': 'Kervo',
+    'Isokyrö': 'Storkyro', 'Järvenpää': 'Träskända', 'Kaarina': 'S:t Karins', 'Kajaani': 'Kajana', 'Kerava': 'Kervo', 'Kirkkonummi': 'Kyrkslätt', 'Vantaa': 'Vanda',
     'Lieto': 'Lundo', 'Mikkeli': 'S:t Michel', 'Nurmijärvi': 'Nurmijärvi', 'Paimio': 'Pemar', 'Pomarkku': 'Påmark',
     'Pori': 'Björneborg', 'Raahe': 'Brahestad', 'Rauma': 'Raumo', 'Savonlinna': 'Nyslott', 'Vihti': 'Vichtis',
 }
 # Venues that are ordinary Finnish words. Proper names stay as they are on the signs.
 VENUES = {
+    'keskustan urheilupuisto': ('sports park in the centre', 'idrottsparken i centrum'),
+    'Nikinmäki, Vihervimma': ('Vihervimma garden centre, Nikinmäki', 'trädgårdsbutiken Vihervimma i Nissbacka'),
     'keskustan uimaranta': ('beach in the centre', 'badstranden i centrum'), 'liikuntakeskus': ('sports centre', 'idrottscentret'),
     'satama': ('harbour', 'hamnen'), 'urheilukenttä': ('sports field', 'idrottsplanen'), 'keskusta': ('town centre', 'centrum'),
     'linnanrauniot': ('castle ruins', 'slottsruinen'), 'Sisäsatama': ('inner harbour', 'inre hamnen'),
