@@ -6,7 +6,7 @@ import json
 import unittest
 from pathlib import Path
 
-from news_mvp import consequence, continuations, editions, official, selection
+from news_mvp import consequence, continuations, editions, official, selection, story_recommendations
 from news_mvp.editorial import digest, timestamp
 
 RELEASES = json.loads((Path(__file__).parent / 'fixtures' / 'official_sources'
@@ -150,6 +150,34 @@ class StateIncidentSelectionTests(unittest.TestCase):
         for title in ('Suomi liittyy Naton ohjuspuolustukseen', 'Suomen ohjuspuolustus vahvistuu',
                       'Porin keskustaan lentokielto paraativiikonlopuksi', 'Huonon ajokelin riski 16 alueella'):
             self.assertNotIn('airspace', continuations.subject({}, {'title': title}).issues, title)
+
+    def test_the_source_tells_the_event_when_the_headline_has_no_known_word(self):
+        """30 Dec 2026: the story of Russia admitting the missile led to a car chase and a town's invoices."""
+        now = {'title': 'TP-UTVA käsitteli venäläisen risteilyohjuksen tapausta sekä Kuuban tilannetta',
+               'text': 'Puhelussa Venäjä myönsi vastuunsa.', 'url': 'https://valtioneuvosto.fi/-/a'}
+        breach = {'title': 'Tietomurto koski kaupungin laskuja', 'text': 'Tietoja on päätynyt ulkopuolisten haltuun.',
+                  'url': 'https://www.sttinfo.fi/tiedote/1/a'}
+        def article(ident, day, title, source):
+            return ({'id': ident, 'created_at': f'2026-{day}T08:00:00+00:00'},
+                    {'sources': [source], 'publication_basis': {'provider': 'x'}},
+                    {'title': title, 'category': 'Kotimaa'}, None)
+        rows = [article('admits', '12-30', 'Presidentti: Venäjä myönsi vastuunsa risteilyohjuksesta', now),
+                article('chase', '12-28', 'Huittisten liikennepaon epäilty myönsi epäillyt rikokset',
+                        {'title': 'Epäilty myönsi', 'text': '', 'url': 'https://poliisi.fi/-/b'}),
+                article('missile', '12-25', 'Suomen aluetta loukkasi todennäköisesti venäläisohjus', RELEASES['missile']),
+                article('old', '11-20', 'Kohde ammuttiin alas', RELEASES['missile']),
+                article('lahti', '12-29', 'Lahden laskutietoja on voinut vuotaa', breach),
+                article('stadium', '12-28', 'Lahden stadionin kaava etenee', {'title': 'Kaava', 'text': '', 'url': 'https://lahti.fi/c'}),
+                article('imatra', '12-24', 'Imatran laskuista vietiin tietoja', breach)]
+        subjects = {job['id']: continuations.subject(packet, draft) for job, packet, draft, _ in rows}
+        def first(ident):
+            job, packet, draft, _ = next(row for row in rows if row[0]['id'] == ident)
+            return [pick[2]['id'] for pick in story_recommendations.rank(
+                job, packet, draft, rows, subjects, lambda item: item['title'])]
+        self.assertEqual(first('admits')[0], 'missile')
+        self.assertEqual(first('lahti')[:2], ['imatra', 'stadium'])
+        self.assertEqual(first('stadium'), ['missile', 'imatra', 'old'])  # no event of its own: desk order, newest first
+        self.assertEqual(continuations.subject({}, {'title': 'Kaava etenee'}).issues, frozenset())
 
     def test_a_named_incident_needs_no_known_verb(self):
         self.assertTrue(consequence.state_incident('Mahdollinen ilmatilaloukkaus Torniossa', 'Asiaa selvitellään.'))

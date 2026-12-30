@@ -4,7 +4,7 @@ from functools import lru_cache
 import re
 from datetime import timedelta
 
-from . import consequence, listing_alerts
+from . import consequence, continuations, listing_alerts
 from .editorial import timestamp
 
 LATEST_FILE = "latest-stories.json"
@@ -62,7 +62,8 @@ def _title_terms(title, stop, generic):
 def rank(job, packet, draft, articles, subjects, title_key, excluded=()):
     """Never consult newer rows or the render clock when choosing reading links.
 
-    Locality wins, then explicit topics/entities, then the desk. Within each tier
+    Reports of the same serious event within 30 days come first. Then locality wins,
+    then explicit topics/entities, then the desk. Within each tier
     prefer the preceding 30 days. Unrelated archive rows only supply a two-link
     minimum; they never fill all three slots. Withdrawal/correction is an explicit
     editorial change and may remove an otherwise stable recommendation.
@@ -86,9 +87,11 @@ def rank(job, packet, draft, articles, subjects, title_key, excluded=()):
         other = subjects[candidate_job["id"]]
         shared = len(current_terms & terms(candidate_draft))
         topic = bool(current.issues & other.issues or current.services & other.services or shared)
-        tier = (3 if current.places & other.places else 2 if topic else
+        recent = anchor - created <= timedelta(days=30)
+        event = recent and current.issues & other.issues & continuations.EVENTS
+        tier = (4 if event else 3 if current.places & other.places else 2 if topic else
                 1 if draft.get("category", "").casefold() == candidate_draft.get("category", "").casefold() else 0)
-        candidates.append((tier, anchor - created <= timedelta(days=30), shared, created,
+        candidates.append((tier, recent, shared, created,
                            candidate_job["id"], candidate_job, candidate_draft))
     candidates.sort(key=lambda row: (row[0], row[1], row[2], row[3], row[4]), reverse=True)
     seen = {title_key(draft)}

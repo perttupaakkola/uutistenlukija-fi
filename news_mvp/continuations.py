@@ -59,6 +59,25 @@ def _places(text):
     return {_PLACES[word] for word in re.findall(r"[\w-]+", text.casefold()) if word in _PLACES}
 
 
+EVENTS = frozenset({"airspace", "breach"})
+
+
+def _events(packet):
+    """The story picker's own reading of the source, so that links need no known headline word.
+
+    On 30 Dec 2026 "Venäjä myönsi vastuunsa risteilyohjuksesta" led to a car chase ("myönsi") and to none
+    of the six earlier reports of the missile: its headline had no word pair the list above knows.
+    """
+    from . import consequence  # consequence imports this module
+    primary = (packet.get("sources") or [{}])[0]
+    found = set()
+    if consequence.state_incident(str(primary.get("title") or ""), str(primary.get("text") or "")):
+        found.add("airspace")
+    if consequence.breach_story(packet):
+        found.add("breach")
+    return found
+
+
 def subject(packet, draft):
     title = str(draft.get("title") or "").casefold()
     places = _places(title)
@@ -74,6 +93,7 @@ def subject(packet, draft):
     issue_id = packet.get("issue_id")
     if isinstance(issue_id, str) and issue_id.strip():
         issues.add("issue:" + issue_id.strip())
+    issues |= _events(packet)
     topics = {key for key, pattern in _SERVICES.items() if re.search(pattern, title)}
     if re.search(r"\bjoulu|tapaninpäiv", title) and re.search(r"\baukiolo|\bauki\b|\bkiinni\b", title):
         topics.add("hours")
