@@ -67,7 +67,7 @@ GUIDE_UPDATED = (
     '2026-10-14', vaestonsuojat.UPDATED, '2026-10-27', '2026-11-06', '2026-10-13',
     hiihtoloma.UPDATED, '2026-10-15', '2026-10-15', '2026-10-20', '2026-10-15',
     '2026-10-14', terveysmaksut.UPDATED, '2026-10-15', '2026-12-22', KELA_UPDATED,
-    '2026-12-22', '2026-12-30', '2026-11-19', '2026-12-11', '2026-11-01',
+    '2026-12-22', '2026-12-31', '2026-11-19', '2026-12-11', '2026-11-01',
     '2026-12-18', '2026-12-22', '2026-11-17', '2026-11-02', '2026-12-14', '2026-11-18',
     None, kunnallisvero.UPDATED, verokortti.UPDATED, joulukuusi.UPDATED, avoimet_ovet.UPDATED,  # New Year carries its own reviewed revision.
 )

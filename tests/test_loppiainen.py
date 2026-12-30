@@ -29,6 +29,18 @@ class Epiphany(unittest.TestCase):
         self.assertGreater(len(epiphany.HOURS['shops']), 300)
         self.assertTrue(all(len(row) == 4 and all(row) for row in epiphany.HOURS['centres']))
 
+    def test_buses_and_both_grocery_chains_are_answered(self):
+        body = epiphany.section()
+        self.assertIn(f'{epiphany.BUSES}</h3>', body)
+        # Read 31.12.2026: Seinajoki lists 6.1. among the days without city buses; everyone else runs a Sunday.
+        self.assertIn('Seinäjoki:</strong> kaupunkiliikenne ei aja', body)
+        for city, url in epiphany.SUNDAY:
+            self.assertIn(f'href="{url}"', body, city)
+        lidl = sum(row[1].startswith('Lidl') for row in epiphany.HOURS['shops'])
+        self.assertGreater(lidl, 150)
+        self.assertIn(f'{lidl} myymälää', body)
+        self.assertIn(f"{len(epiphany.HOURS['shops']) - lidl} Prismaa", body)
+
     def test_place_in_the_guide_follows_the_calendar(self):
         self.assertNotIn(epiphany.TITLE, self.titles('2026-12-26T23:30:00+02:00'))
         self.assertEqual(self.titles('2026-12-27T08:00:00+02:00')[3], new_year_hours.TITLE)
