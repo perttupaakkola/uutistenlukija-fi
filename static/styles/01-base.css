@@ -253,6 +253,13 @@ figcaption {
 }
 }
 
+/* The printed address below becomes a flex item in links laid out as buttons: let it take its own line. */
+@media print {
+a[href^="http"] {
+  flex-wrap: wrap;
+}
+}
+
 @media print {
 a[href^="http"]::after,a[href^="https"]::after {
   content: " (" attr(href) ")";

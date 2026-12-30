@@ -52,8 +52,10 @@
   padding-block: var(--space-_5rem);
 }
 
+@media screen {
 .guide-lookup a {
   display: inline-block;
+}
 }
 
 .guide-lookup summary,.guide-lookup button {
@@ -381,10 +383,14 @@
 }
 }
 
+/* Tap size is for screens. On paper each link prints its address after itself, and in a flex box a long
+   address squeezes the link's own words into two-letter pieces. */
+@media screen {
 .guide-page .content p>a,.guide-page .content li>a {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
+}
 }
 
 .single-article .content .guide-summary-table table>thead {

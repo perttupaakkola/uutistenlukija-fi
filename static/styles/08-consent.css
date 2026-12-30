@@ -68,7 +68,7 @@
 
 @media print {
 /* important: Print must override screen layout and inline table dimensions in Chromium. */
-#cookie-banner,#cookie-modal,#cookie-overlay {
+#cookie-banner,#cookie-modal,#cookie-overlay,#consent-dialog,#consent-dialog::backdrop {
   display: none !important;
 }
 }
