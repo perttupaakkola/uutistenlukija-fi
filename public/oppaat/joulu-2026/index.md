@@ -1,7 +1,7 @@
 # Joulu 2026: jouluaatto to 24.12. – välipäivät, arkipyhät ja uusivuosi pe 1.1.2027
 
 - Kanoninen sivu: https://uutistenlukija.fi/oppaat/joulu-2026/
-- Päivitetty: 2026-12-27
+- Päivitetty: 2026-12-30
 - Ensisijainen lähde: [Helsingin yliopiston almanakkatoimisto: almanakka, pyhä- ja liputuspäivät](https://almanakka.helsinki.fi/)
 
 Joulupyhät päättyivät 26.12.2026.
@@ -214,7 +214,7 @@ Times are from the shops’ own pages, checked in December 2026; S-group shops (
 
 Uudenvuodenaatto on torstai 31.12.2026. Se ei ole pyhäpäivä, mutta moni kauppa ja kauppakeskus sulkee tavallista aiemmin, usein klo 18–21. Uudenvuodenpäivä on perjantai 1.1.2027 ja arkipyhä: useimmat ruokakaupat ovat auki, mutta moni kauppakeskus on kiinni.
 
-- **S-ryhmä:** 654 Prismaa, S-markettia, Salea ja Alepaa on ilmoittanut uudenvuodenpäivän ajan, ja niistä 652 on auki. Pääkaupunkiseudun S-marketit ja Alepat palvelevat 1.1. sunnuntain ajoin, ja Sokos Helsinki, Sokos Kaari ja Food Market Herkku ovat kiinni ([HOK-Elanto](https://hok-elanto.fi/artikkeli/joulun-ja-uuden-vuoden-aukioloajat-2026)).
+- **S-ryhmä:** 655 Prismaa, S-markettia, Salea ja Alepaa on ilmoittanut uudenvuodenpäivän ajan, ja niistä 653 on auki. Pääkaupunkiseudun S-marketit ja Alepat palvelevat 1.1. sunnuntain ajoin, ja Sokos Helsinki, Sokos Kaari ja Food Market Herkku ovat kiinni ([HOK-Elanto](https://hok-elanto.fi/artikkeli/joulun-ja-uuden-vuoden-aukioloajat-2026)).
 - **Lidl:** 208 myymälää 209:stä on auki uudenvuodenpäivänä, useimmat klo 10–22 tai 10–21. Uudenvuodenaattona useimmat sulkevat klo 20, 21 tai 22.
 - **Alko:** uudenvuodenaattona myymälän lauantain ajoin, kuitenkin vähintään klo 18 asti. Uudenvuodenpäivänä auki ovat vain myymälät, jotka palvelevat myös sunnuntaisin ([Alko](https://www.alko.fi/fi/palvelut/asiointi-myymalassa/aukioloajat)).
 - **Auki ympäri vuorokauden molempina päivinä:** Espoo: Prisma Olari; Helsinki: Prisma Itäkeskus, Prisma Kaari, Prisma Tripla, K-Citymarket Ruoholahti; Kaarina: Prisma Piispanristi; Kerava: Prisma Kerava; Pirkkala: K-Citymarket; Salo: Prisma Halikko; Tampere: K-Citymarket Turtola, Prisma Kaleva, Prisma Lielahti, Prisma Linnainmaa; Turku: K-Citymarket Kupittaa, K-Citymarket Länsikeskus, Prisma Tampereentie; Vantaa: K-Citymarket Tammisto.
@@ -600,7 +600,7 @@ Ruokakauppojen ja ravintoloiden omat ajat voivat olla pidemmät. ”Osa auki” 
 | [S-market Itälahdenkatu](https://www.s-kaupat.fi/myymala/s-market-italahdenkatu/513927723) | 6.30–22 | 9–22 |
 | [S-market Jakomäki](https://www.s-kaupat.fi/myymala/s-market-jakomaki/517608857) | 6.30–23 | 9–23 |
 | [S-market Kasarmitori](https://www.s-kaupat.fi/myymala/s-market-kasarmitori/590781902) | 6.30–22 | 9–22 |
-| [S-market Konala](https://www.s-kaupat.fi/myymala/s-market-konala/725704258) | 7–23 | 9–23 |
+| [S-market Konala](https://www.s-kaupat.fi/myymala/s-market-konala/725704258) | 7–23 | 9–22 |
 | [S-market Kontula](https://www.s-kaupat.fi/myymala/s-market-kontula/513931329) | 7–22 | 9–22 |
 | [S-market Laajasalo](https://www.s-kaupat.fi/myymala/s-market-laajasalo/725903166) | 6.30–23 | 8–23 |
 | [S-market Lassila](https://www.s-kaupat.fi/myymala/s-market-lassila/697942191) | 7–22 | 9–22 |
@@ -2326,6 +2326,14 @@ Ruokakauppojen ja ravintoloiden omat ajat voivat olla pidemmät. ”Osa auki” 
 | [S-market Törnävä](https://www.s-kaupat.fi/myymala/s-market-tornava/501583652) | 7–22 | 9–22 |
 | [S-market Ylistaro](https://www.s-kaupat.fi/myymala/s-market-ylistaro/501585608) | 7–22 | 9–22 |
 
+### Siikajoki
+
+**Siikajoki: uudenvuoden aukioloajat**
+
+| Myymälä | 31.12. | 1.1. |
+| --- | --- | --- |
+| [Sale Ruukki](https://www.s-kaupat.fi/myymala/sale-ruukki/726014023) | 7–21 | 9–21 |
+
 ### Siikalatva
 
 **Siikalatva: uudenvuoden aukioloajat**
@@ -2872,7 +2880,7 @@ Ruokakauppojen ja ravintoloiden omat ajat voivat olla pidemmät. ”Osa auki” 
 | --- | --- | --- |
 | [Lidl Kuhnamontie 5a](https://www.lidl.fi/s/fi-FI/myymaelaet/aeaenekoski/kuhnamontie-5a/) | 7–19 | 10–20 |
 
-Kauppakeskusten, S-ryhmän ja Lidlin ajat on luettu niiden omilta sivuilta 24.12.2026 ja K-kauppojen ajat 2.–17.12.2026. ”Ei tietoa” tarkoittaa, ettei aikaa ollut vielä ilmoitettu. Tarkista aika kaupan nimen linkistä.
+Kauppakeskusten, S-ryhmän ja Lidlin ajat on luettu niiden omilta sivuilta 30.12.2026 (Matkus 24.12.) ja K-kauppojen ajat 2.–17.12.2026. ”Ei tietoa” tarkoittaa, ettei aikaa ollut vielä ilmoitettu. Tarkista aika kaupan nimen linkistä.
 
 ## Loppiaisen tapahtumat 6.1.2027 paikkakunnittain
 

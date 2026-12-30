@@ -111,6 +111,6 @@ def section(town_lookup, anchor, full):
                      + ''.join(f'<section id="{anchor(town)}"><h3>{html.escape(town)}</h3>'
                                + _table(town + ': uudenvuoden aukioloajat', 'Myymälä', _rows(by_town[town])) + '</section>'
                                for town in names) + '</details>')
-    parts.append('<p>Kauppakeskusten, S-ryhmän ja Lidlin ajat on luettu niiden omilta sivuilta 24.12.2026 ja K-kauppojen ajat '
-                 '2.–17.12.2026. ”Ei tietoa” tarkoittaa, ettei aikaa ollut vielä ilmoitettu. Tarkista aika kaupan nimen linkistä.</p>')
+    parts.append('<p>Kauppakeskusten, S-ryhmän ja Lidlin ajat on luettu niiden omilta sivuilta 30.12.2026 (Matkus 24.12.) ja '
+                 'K-kauppojen ajat 2.–17.12.2026. ”Ei tietoa” tarkoittaa, ettei aikaa ollut vielä ilmoitettu. Tarkista aika kaupan nimen linkistä.</p>')
     return ''.join(parts)

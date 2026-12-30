@@ -11,6 +11,8 @@ from pathlib import Path
 
 DATA = Path(__file__).resolve().parents[1] / 'data/basware_2026.json'
 GUIDE = 'https://www.suomi.fi/oppaat/tietovuoto'
+PROVINCIA = 'https://provincia.fi/basware-p2p-jarjestelma-on-jalleen-kaytettavissa/'
+LAHTI = 'https://www.lahti.fi/uutiset/lahden-kaupungin-ostolaskujen-maksamisessa-esiintynyt-virhetilanne-on-korjattu/'
 BREACH = re.compile(r'(?i)tietomur|tietoturvaloukka|tietoturvapoikke')
 
 
@@ -48,8 +50,12 @@ def blocks():
         f'<a href="{GUIDE}" rel="noopener noreferrer">Suomi.fi: ohjeet, jos omia tietoja on vuotanut</a>.</p>'
         '<p class="article-context__note">Alla on kunkin tahon viimeisin tieto. '
         f'Luettelo on tarkistettu {checked.day}.{checked.month}.{checked.year}. '
-        'Myös Helsinki, Lahti ja HSY ovat kertoneet saapuvien laskujen järjestelmän tietoturvaloukkauksesta, mutta '
-        'niiden tiedotteissa ei nimetä järjestelmän toimittajaa.</p></section>']
+        f'Taloushallinnon palveluyhtiö Provincia kertoi 30.12., että sen <a href="{PROVINCIA}" rel="noopener noreferrer">järjestelmä on '
+        'taas käytössä</a>. Sen palveluja käyttävät muun muassa Heinola, Hämeenlinna ja Oma Häme.</p>'
+        '<p class="article-context__note">Myös Helsinki, Lahti ja HSY ovat kertoneet saapuvien laskujen järjestelmän tietoturvaloukkauksesta, '
+        'mutta niiden tiedotteissa ei nimetä järjestelmän toimittajaa. Lahti maksaa laskuja taas 30.12. alkaen. '
+        f'<a href="{LAHTI}" rel="noopener noreferrer">Lahden mukaan</a> kaupungin lasku-, toimittaja-, tilaus- ja käyttäjätietoja on voinut '
+        'päätyä ulkopuolisille.</p></section>']
     for group in value['groups']:
         rows = ''.join(
             f'<li><a href="{html.escape(row["url"])}" rel="noopener noreferrer">'

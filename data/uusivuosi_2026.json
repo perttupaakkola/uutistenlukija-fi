@@ -3137,6 +3137,47 @@
       }
     },
     {
+      "id": "uv26-pudasjarvi-isosyote-disco2230",
+      "town": "Pudasjärvi",
+      "locative": "Pudasjärvellä",
+      "venue": "Iso-Syöte",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Yömäki",
+          "start": "2026-12-31T19:00+02:00",
+          "end": "2026-12-31T23:30+02:00"
+        },
+        {
+          "label": "Rinnedisco",
+          "start": "2026-12-31T22:30+02:00",
+          "end": "2027-01-01T00:05+02:00"
+        },
+        {
+          "label": "Lamppulasku",
+          "start": "2026-12-31T23:40+02:00"
+        }
+      ],
+      "programme": "Klo ${s1} alkaen ilmainen yömäki, ${s3} lamppulasku ja sen jälkeen ilotulitus",
+      "detail": "– hiihtokeskuksen uusivuosi eturinteillä: ilmainen yömäki klo ${s1} alkaen ja rinnedisco klo ${s2}–00.05. Yhteiseen lamppulaskuun kokoonnutaan klo ${s3} eturinteen keinulle (oma lamppu mukaan). Ilotulitus heti lamppulaskun jälkeen.",
+      "issuer": "Iso-Syöte",
+      "sources": [
+        {
+          "url": "https://www.isosyote.fi/fi/uusivuosi-rinnedisco-lamppulasku-yomaki-ja-ilotulitus",
+          "credit": "Iso-Syöte, tarkistettu 30.12.2026"
+        }
+      ],
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-30T13:20+02:00",
+      "revised_at": "2026-12-30T13:20+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 30.12.2026 on the ski centre's own page: disco 22:30-00:05 (22.15-22.45 on 22.12.2026), lantern run 23.40, then fireworks.",
+        "review_sha256": "eb199e1b3d118cb845d70c33614610a38c6ba91f3d82f6c1ef2408272f7249f8"
+      },
+      "supersedes": "uv26-pudasjarvi-isosyote"
+    },
+    {
       "id": "uv26-taivalkoski-taivalvaara",
       "town": "Taivalkoski",
       "locative": "Taivalkoskella",
