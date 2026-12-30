@@ -221,7 +221,10 @@ def sports_available(store, packet, now):
 
 
 def rank(candidates):
-    # Stable ties preserve reviewed source rotation. An explainer has no priority
+    # Equal scores go to the story with more time pressure: on 30 Dec 2026 a breach that had closed a
+    # town's service (2) lost to a finished search (1) only because of the feed order. Stable ties
+    # after that preserve reviewed source rotation. An explainer has no priority
     # over a stronger ordinary packet and can never bypass the same threshold.
     return sorted(candidates, key=lambda row: (-(row[0].total if row[0] else 0),
-                                                sports_packet(row[1])))
+                                                sports_packet(row[1]),
+                                                -(row[0].pressure[0] if row[0] else 0)))

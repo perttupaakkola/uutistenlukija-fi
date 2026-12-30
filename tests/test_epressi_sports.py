@@ -80,9 +80,9 @@ class SportsSources(unittest.TestCase):
             decision=consequence.assess(sports,NOW)
         self.assertTrue(decision.eligible);self.assertEqual(decision.total,5)
         domestic=self.packet('Tampereen kaupunki')
-        rows=[(SimpleNamespace(total=5),sports,'s','s'),(SimpleNamespace(total=6),domestic,'d','d')]
+        rows=[(SimpleNamespace(total=5,pressure=(1,"")),sports,'s','s'),(SimpleNamespace(total=6,pressure=(1,"")),domestic,'d','d')]
         self.assertEqual(selection.rank(rows)[0][2],'d')
-        rows[1]=(SimpleNamespace(total=5),domestic,'d','d')
+        rows[1]=(SimpleNamespace(total=5,pressure=(1,"")),domestic,'d','d')
         self.assertEqual(selection.rank(rows)[0][2],'d')
         sports['sources'][0]['text']+=' Sponsoriyhteistyö alkaa.'
         with patch.object(consequence,'evidence',return_value=True):

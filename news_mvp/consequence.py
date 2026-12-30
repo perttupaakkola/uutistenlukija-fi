@@ -245,6 +245,7 @@ _POLICE_EVENT = re.compile(
     r"loukkaantu|siltaonnettomuu|linja-auto kyljellään|poliisioperaatio|poliisitehtävä|"
     r"usean partion tehtävä|uhkau|taskuvar|asuntomur|poliisi varoittaa", re.I)
 _POLICE_FOUND = re.compile(r"\b(?:kado(?:nnut|nneeksi|nneen)|kateissa)\b.*\blöyty", re.I)
+_POLICE_KILLING = re.compile(r"henkiriko|\btapo(?:n|sta|ksi)\b|\btappo|\bmurha", re.I)
 _POLICE_ROUTINE = re.compile(
     r"rattijuop|liikennejuop|päihtyn|valvo|valvont|harjoit|poliisilaitoksen|poliisilla rauhalli|aukiolo|huutokaup|"
     r"oikaisu|syyteharkin|esitutkin|käräjäoikeu|vangi|mielenosoitu|vuosi\w* sitten|(?:tammi|helmi|maalis|huhti|touko|"
@@ -277,11 +278,16 @@ def _crash_outcome(body):
 
 
 def police_event(title, body=""):
-    """'grave', 'event' or 'found' for a police report worth a story; '' keeps the ordinary hold."""
+    """'grave' or 'event' for a police report worth a story; '' keeps the ordinary hold.
+
+    "Kadonnut mies on löytynyt" is one private person's trouble, already over. The writer must decline
+    it, so it is not picked: on 29 and 30 Dec 2026 two of them took a round each, the second ahead of a
+    town's own data breach. A killing named in the headline still counts.
+    """
     if _POLICE_ROUTINE.search(title) or _POLICE_PROTECTED.search(title + "\n" + body):
         return ""
-    if _POLICE_FOUND.search(title):
-        return "found"
+    if _POLICE_FOUND.search(title) and not _POLICE_KILLING.search(title):
+        return ""
     if not _POLICE_EVENT.search(title):
         if not _POLICE_CRASH.search(title):
             return ""
@@ -690,7 +696,7 @@ def preview(recipe):
     provider = recipe.get("provider")
     story_key = str(recipe.get("story_key") or "")
     if is_police(provider):
-        return {"grave": 5, "event": 4, "found": 4}.get(police_event(title), 0)
+        return {"grave": 5, "event": 4}.get(police_event(title), 0)
     if _STATE_INCIDENT.search(title) and not _STATE_BACKGROUND.search(title):
         return 5
     if (_COST.search(title) or _DEADLINE.search(title) or _DECISION.search(title)
@@ -836,7 +842,7 @@ def assess(packet, now, events=()):
             addition = (2, "State what police confirm, where and when, and what is still open; identify nobody")
             if appeal:
                 action = (1, "Contact the police or avoid the area")
-            consequence = "Police report a serious event or a resolved search in a named place"
+            consequence = "Police report a serious event in a named place"
         elif provider == "sttinfo" and court_ruling(primary.get("publisher", ""), title):
             audience = (2, "Everyone in the same position as the parties, or in the affected area")
             pressure = (1, "New court ruling")

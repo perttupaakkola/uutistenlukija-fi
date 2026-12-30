@@ -469,7 +469,7 @@ def discover(config, now=None, excluded=(), errors=None, provider_only=None):
             if provider in POLICE_PROVIDERS:
                 # Only the first three are opened: a killing must not wait behind three newer advisories.
                 from .consequence import police_event
-                rank = {'grave': 0, 'event': 1, 'found': 1}
+                rank = {'grave': 0, 'event': 1}
                 rows.sort(key=lambda row: rank.get(police_event(row.get('_headline', '')), 2))
         elif provider == 'kuntaliitto':
             rows = kuntaliitto_candidates(raw, spec, now, excluded)
