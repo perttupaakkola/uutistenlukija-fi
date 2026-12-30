@@ -98,7 +98,7 @@ Ilotulitus tai pyroshow on ilmoitettu 90 kunnassa. Lahden, Jyväskylän ja Joens
 | [Pori](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#pori) | Klo 22 ilotulitus | Kyläsaari |
 | [Porvoo](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#porvoo) | Klo 21 ilotulitus | Hamari |
 | [Pudasjärvi](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#pudasjarvi) | Klo 20.30–20.45 ilotulitus | keskusta |
-| [Pudasjärvi](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#pudasjarvi) | Klo 19 alkaen ilmainen yömäki, 23.40 lamppulasku ja sen jälkeen ilotulitus | Iso-Syöte |
+| [Pudasjärvi](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#pudasjarvi) | Klo 19 alkaen ilmainen yömäki, 23.40 lamppulasku, 1.1. klo 00.00 ilotulitus | Iso-Syöte |
 | [Pöytyä](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#poytya) | Klo 19 ilotulitus | Yläneen yhtenäiskoulu |
 | [Raahe](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#raahe) | Juhla klo 18–20, ilotulitus klo 20.15 | Härkätori |
 | [Rantasalmi](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#rantasalmi) | 1.1. noin klo 00.00 ilotulitus | Järvisydän |

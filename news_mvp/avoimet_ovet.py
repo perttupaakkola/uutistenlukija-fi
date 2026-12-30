@@ -20,6 +20,7 @@ DATES = 'https://opintopolku.fi/konfo/fi/sivu/tarkeita-paivamaaria-perusopetukse
 WEEKDAYS = ('ma', 'ti', 'ke', 'to', 'pe', 'la', 'su')
 KINDS = {'lukio': 'Lukiot', 'ammatillinen': 'Ammatillinen koulutus', 'messut': 'Koulutusmessut'}
 PEAK_ENDS = date(2027, 1, 28)
+EVERYONE = re.compile(r'avoimet ovet|ilta\b|info')  # open to every applicant, not one field's visit
 MANY = 8  # A school with more visits than this gets one line; the fields and clocks are on its own page.
 
 
@@ -67,10 +68,19 @@ def upcoming_towns(today):
 def _school(row):
     events = row['tilaisuudet']
     name = f'<strong>{_link(row["url"], row["koulu"])}</strong>'
-    if len(events) > MANY:
-        signup = ' Paikka varataan etukäteen.' if all('ilmoittautuminen' in e.get('huom', '') for e in events) else ''
-        return (f'<li>{name}: {len(events)} alakohtaista tutustumista {_short(events[0]["pvm"])}–{_short(events[-1]["pvm"])} '
-                f'Alat ja kellonajat ovat oppilaitoksen sivulla.{signup}</li>')
+    tail = ''
+    if len(events) > MANY and row['laji'] == 'ammatillinen' and not all(EVERYONE.search(e['nimi']) for e in events):  # An evening for every applicant must not vanish into the summary.
+        fields = [e for e in events if not EVERYONE.search(e['nimi'])]
+        events = [e for e in events if EVERYONE.search(e['nimi'])]
+        signup = ' Paikka varataan etukäteen.' if all('ilmoittautuminen' in e.get('huom', '') for e in fields) else ''
+        tail = (f'{len(fields)} alakohtaista tutustumista {_short(fields[0]["pvm"])}–{_short(fields[-1]["pvm"])} '
+                f'Alat ja kellonajat ovat oppilaitoksen sivulla.{signup}')
+        if not events:
+            return f'<li>{name}: {tail}</li>'
+        tail = '. Lisäksi ' + tail
+    elif len(events) > MANY:
+        return (f'<li>{name}: {len(events)} esittelyä {_short(events[0]["pvm"])}–{_short(events[-1]["pvm"])} '
+                'Kellonajat ovat koulun sivulla.</li>')
     groups = {}
     for event in events:  # The same event on several days is one entry: "avoimet ovet ke 13.1. klo 13 ja la 23.1. klo 10".
         groups.setdefault((event['nimi'], event.get('kenelle'), event.get('huom'), event.get('url')), []).append(event)
@@ -81,7 +91,7 @@ def _school(row):
         label = _link(url, title) if url else html.escape(title)
         extra = '; '.join(filter(None, (audience, note)))
         parts.append(f'{when} {label}' + (f' ({html.escape(extra)})' if extra else ''))
-    return f'<li>{name}: ' + '; '.join(parts) + '</li>'
+    return f'<li>{name}: ' + '; '.join(parts) + tail + '</li>'
 
 
 def _towns(current):

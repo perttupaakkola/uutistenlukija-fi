@@ -53,6 +53,15 @@ class OpenDayGuide(unittest.TestCase):
                     for e in r['tilaisuudet'] if e['pvm'] == '2027-01-23' and e['nimi'] == 'avoimet ovet'}
         self.assertGreaterEqual(len(saturday), 4)
 
+    def test_an_evening_for_everyone_is_not_hidden_among_many_visits(self):
+        # 30.12.2026: Vamia's information evening and Forssa's open day were only counted in "14 alakohtaista tutustumista".
+        page = self.body[TITLE]
+        for text in ('ke 20.1. klo 17–19 <a href="https://vamia.fi/yhteishaun-infoilta', 'to 28.1. klo 11–15 avoimet ovet (yhteishakuinfo'):
+            self.assertIn(text, page)
+        self.assertIn('Lisäksi 14 alakohtaista tutustumista', page)
+        later = dict(guide_module.guide(PATH, 'https://uutistenlukija.fi', at('2027-01-21'))['sections'])[TITLE]
+        self.assertNotIn('Sepänkyläntie', later)
+
     def test_passed_days_leave_the_page(self):
         later = dict(guide_module.guide(PATH, 'https://uutistenlukija.fi', at('2027-01-21'))['sections'])[TITLE]
         self.assertIn('Kalevan lukio', self.body[TITLE])

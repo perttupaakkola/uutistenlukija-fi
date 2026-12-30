@@ -1,14 +1,14 @@
 # Lukioiden ja ammattikoulujen avoimet ovet 2027 kunnittain
 
 - Kanoninen sivu: https://uutistenlukija.fi/oppaat/avoimet-ovet-2027/
-- Päivitetty: 2026-12-29
+- Päivitetty: 2026-12-30
 - Ensisijainen lähde: [Opintopolku: yhteishaun päivät 2027](https://opintopolku.fi/konfo/fi/sivu/tarkeita-paivamaaria-perusopetuksen-jalkeisen-koulutuksen-yhteishaussa)
 
 Useimmat lukiot ja ammattioppilaitokset esittäytyvät ysiluokkalaisille ja huoltajille 12.–28.1.2027. Espoon kaupungin lukioihin voi tutustua to 14.1. ja ti 19.1. klo 13.30 alkaen, Tampereella usealla lukiolla on avoimet ovet la 23.1., ja Turun lukioiden esittelyillat ovat 12.–26.1. Yhteishaku on 16.2.–16.3.2027.
 
 ## Avoimet ovet ja esittelyillat kunnittain
 
-Listalla on 310 oppilaitosta tai toimipistettä. Koulun nimi on linkki sivulle, jolta päivät on luettu. Ajat ovat vuotta 2027, ja menneet päivät poistuvat listalta. [Lataa kaikki päivät taulukkona (CSV)](https://uutistenlukija.fi/oppaat/avoimet-ovet-2027/avoimet-ovet-2027.csv)
+Listalla on 313 oppilaitosta tai toimipistettä. Koulun nimi on linkki sivulle, jolta päivät on luettu. Ajat ovat vuotta 2027, ja menneet päivät poistuvat listalta. [Lataa kaikki päivät taulukkona (CSV)](https://uutistenlukija.fi/oppaat/avoimet-ovet-2027/avoimet-ovet-2027.csv)
 
 ### Akaa
 
@@ -60,7 +60,7 @@ Ammatillinen koulutus
 
 Ammatillinen koulutus
 
-- **[Forssan ammatti-instituutti](https://fai.fi/hakijalle/yhteishaku/)**: 13 alakohtaista tutustumista ti 12.1.–to 11.3. Alat ja kellonajat ovat oppilaitoksen sivulla.
+- **[Forssan ammatti-instituutti](https://fai.fi/hakijalle/yhteishaku/)**: to 28.1. klo 11–15 avoimet ovet (yhteishakuinfo A-rakennuksessa klo 12.30); ke 3.2. klo 17.30 yhteishakuinfo (hakijat ja huoltajat; Teams, kesto noin 30 minuuttia, ei ennakkoilmoittautumista). Lisäksi 11 alakohtaista tutustumista ti 12.1.–to 11.3. Alat ja kellonajat ovat oppilaitoksen sivulla. Paikka varataan etukäteen.
 
 ### Haapavesi
 
@@ -111,7 +111,7 @@ Lukiot
 - **[Lauttasaaren yhteiskoulu, lukio](https://lauttasaarenyhteiskoulu.fi/hae-lukioon/)**: to 28.1. klo 13.30 avoimet ovet (ysiluokkalaiset); to 28.1. klo 18 avoimien ovien ilta (ysiluokkalaiset ja huoltajat)
 - **[Maunulan yhteiskoulu ja Helsingin matematiikkalukio](https://www.mayk.fi/tietoa-meista/hakuohjeet-lukio/)**: ti 19.1. klo 14–15 esittelytilaisuus (yleislinja); to 21.1. klo 14–15 esittelytilaisuus (matematiikkalukio); ke 27.1. klo 17.30–19.30 esittelyilta (molemmat linjat)
 - **[Munkkiniemen yhteiskoulu, lukio](https://www.munkka.fi/)**: to 14.1. klo 18 lukioilta (ysiluokkalaiset ja huoltajat; koulukierroksia ennen esittelyä, oppiainemessut)
-- **[Mäkelänrinteen lukio](https://www.hel.fi/fi/kasvatus-ja-koulutus/makelanrinteen-lukio/tutustu-ja-hae/makelanrinteen-lukion-esittelyt)**: 9 alakohtaista tutustumista to 7.1.–ti 9.2. Alat ja kellonajat ovat oppilaitoksen sivulla.
+- **[Mäkelänrinteen lukio](https://www.hel.fi/fi/kasvatus-ja-koulutus/makelanrinteen-lukio/tutustu-ja-hae/makelanrinteen-lukion-esittelyt)**: 9 esittelyä to 7.1.–ti 9.2. Kellonajat ovat koulun sivulla.
 - **[Oulunkylän yhteiskoulu, lukio](https://oulunkylanyhteiskoulu.fi/hae-kouluumme/hae-opiskelijaksi-lukioon/)**: to 14.1. klo 12.30–14 ja ti 19.1. klo 12.30–14 avoimet ovet; ti 19.1. klo 18–20 avoimien ovien ilta
 - **[Pohjois-Haagan yhteiskoulu, lukio](https://www.phyk.fi/lukio/hakeminen/)**: ti 12.1. klo 13.30, ti 19.1. klo 13.30 ja ma 1.2. klo 13.30 avoimet ovet; to 14.1. klo 8.15 lajiesittely (Pirkkolahalli); ti 19.1. klo 17.30 huoltajien ilta (ysiluokkalaiset ja huoltajat)
 - **[Ressun lukio](https://www.hel.fi/fi/kasvatus-ja-koulutus/ressun-lukio/tutustu-ja-hae)**: ke 13.1. klo 14, ma 18.1. klo 14, ti 26.1. klo 14 ja ke 27.1. klo 14 esittelytilaisuus (ysiluokkalaiset ja huoltajat; juhlasali); ke 20.1. klo 14 esittelytilaisuus (ysiluokkalaiset ja huoltajat; liikuntasali)
@@ -389,6 +389,10 @@ Lukiot
 - **[Kuopion lyseon lukio](https://kuopionlyseo.fi/hakijalle/)**: ma 25.1. klo 9–12 sovittavat tutustumiset (hakijat; vain sopimalla etukäteen vähintään kaksi viikkoa ennen; tarkoitettu esimerkiksi muualta Kuopioon muuttaville)
 - **[Kuopion taidelukio Lumit](https://lumit.fi/hakijalle/)**: ma 25.1. klo 9–12 sovittavat tutustumiset (hakijat; vain sopimalla etukäteen vähintään kaksi viikkoa ennen; niille, jotka eivät päässeet avoimiin oviin)
 
+Ammatillinen koulutus
+
+- **[Savon ammattiopisto Sakky, Kuopio](https://sakky.fi/hae-meille/tutustumiset-aloille)**: 25 alakohtaista tutustumista ma 11.1.–to 4.3. Alat ja kellonajat ovat oppilaitoksen sivulla. Paikka varataan etukäteen.
+
 ### Lahti
 
 Lukiot
@@ -414,6 +418,7 @@ Lukiot
 Lukiot
 
 - **[Lappeenrannan steinerlukio](https://lprsteinerkoulu.fi/steinerlukioon-syksylla-2027/)**: ke 27.1. klo 18 infoilta (avoin kaikille)
+- **[Itä-Suomen suomalais-venäläinen koulu](https://itasuomenkoulu.fi/meista/tyo-ja-loma-ajat)**: la 23.1. avoimien ovien päivä (koko koulu; kellonaika ei ole vielä tiedossa)
 
 Ammatillinen koulutus
 
@@ -606,6 +611,7 @@ Lukiot
 Ammatillinen koulutus
 
 - **[Ammattiopisto Luovi, Pori](https://luovi.fi/tutustu-ja-hae-luoviin/tapahtumakalenteri/)**: ke 13.1. klo 9–9.30 etäesittely (kiinteistönhoitaja; Teams; erityisammattiopisto); ke 20.1. klo 9–9.30 etäesittely (kodinhuoltaja ja toimitilahuoltaja; Teams; erityisammattiopisto); ti 26.1. klo 12–12.30 etäesittely (TUVA; Teams; erityisammattiopisto)
+- **[WinNova, Pori](https://www.winnova.fi/hakijalle/tutustumismahdollisuudet/)**: ke 27.1. klo 9 tutustumisaamupäivä (ilmoittautuminen 17.1. mennessä); to 11.2. klo 9 tutustumisaamupäivä (ilmoittautuminen etukäteen)
 
 ### Porvoo
 
@@ -652,7 +658,7 @@ Ammatillinen koulutus
 
 Ammatillinen koulutus
 
-- **[WinNova](https://www.winnova.fi/hakijalle/tutustumismahdollisuudet/)**: to 21.1. tutustumisaamupäivä (ysiluokkalaiset; ilmoittautuminen oman opinto-ohjaajan kautta; paikka sovitaan samalla)
+- **[WinNova](https://www.winnova.fi/hakijalle/tutustumismahdollisuudet/)**: to 21.1. tutustumisaamupäivä (ysiluokkalaiset; ilmoittautuminen oman opinto-ohjaajan kautta; paikka sovitaan samalla); ke 27.1. klo 9 tutustumisaamupäivä (ilmoittautuminen 17.1. mennessä); to 11.2. klo 9 tutustumisaamupäivä (ilmoittautuminen etukäteen)
 
 ### Riihimäki
 
@@ -800,7 +806,7 @@ Ammatillinen koulutus
 - **[Axxell, Turku](https://www.axxell.fi/sv/oppet-hus)**: ke 20.1. klo 16–19 avoimet ovet (matkailuala, liiketoiminta, merenkulku; Auriga Business Center; merenkulun info klo 17.30)
 - **[Linnasmäen opisto](https://linnas.fi/ajankohtaista/tutustumispaivat-kasvatus-ja-ohjausalan-perustutkintoon-linnasmaen-opistossa/)**: ke 13.1. klo 8.45 ja ti 26.1. klo 8.45 tutustumispäivä (kasvatus- ja ohjausala; Lustokatu 7; ilmoittautuminen etukäteen)
 - **[Turun Ammattiopistosäätiö (TAO)](https://www.taos.fi/opoille)**: ke 27.1. klo 11–18 avoimet ovet (Teijonkatu 5)
-- **[Turun ammatti-instituutti (TAI)](https://tai.fi/avoimet-ovet-ja-tutustumispaivat/)**: 21 alakohtaista tutustumista ti 12.1.–ke 10.2. Alat ja kellonajat ovat oppilaitoksen sivulla. Paikka varataan etukäteen.
+- **[Turun ammatti-instituutti (TAI)](https://tai.fi/avoimet-ovet-ja-tutustumispaivat/)**: to 28.1. klo 17.30 [urheilulinjan esittelyilta](https://www.urheiluakatemia.fi/turun-ammatti-instituutti-3) (Peltola, Hamppukatu 2). Lisäksi 21 alakohtaista tutustumista ti 12.1.–ke 10.2. Alat ja kellonajat ovat oppilaitoksen sivulla. Paikka varataan etukäteen.
 
 ### Tuusula
 
@@ -849,7 +855,7 @@ Lukiot
 Ammatillinen koulutus
 
 - **[Optima, Vaasa](https://optimaedu.fi/sv/nyheter/oppet-hus-inom-telma-och-kravande-sarskilt-stod/)**: ke 27.1. klo 13–16 avoimet ovet (ruotsinkielinen; TELMA; Kungsgårdsvägen 21 A); la 6.2. klo 10–13 avoimet ovet (ruotsinkielinen; kiinteistönhoitaja, vaativa erityinen tuki; Kungsgårdsvägen 30 E)
-- **[Vamia](https://vamia.fi/tasmapaivat-2026-2027/)**: 14 alakohtaista tutustumista pe 8.1.–ke 3.2. Alat ja kellonajat ovat oppilaitoksen sivulla. Paikka varataan etukäteen.
+- **[Vamia](https://vamia.fi/tasmapaivat-2026-2027/)**: ke 20.1. klo 17–19 [yhteishaun infoilta](https://vamia.fi/yhteishaun-infoilta-huoltajille-ja-9-luokkalaisille/) (hakijat ja huoltajat; Sepänkyläntie 16; voi tulla milloin vain illan aikana). Lisäksi 14 alakohtaista tutustumista pe 8.1.–ke 3.2. Alat ja kellonajat ovat oppilaitoksen sivulla. Paikka varataan etukäteen.
 
 ### Valkeakoski
 
@@ -942,7 +948,7 @@ Kellonaika on tilaisuuden alku. Kohderyhmä ja ilmoittautuminen ovat kunnan kohd
 - **ke 20.1.** Espoo: Etelä-Tapiolan lukio klo 17.30, Matinkylän lukio klo 18; Helsinki: Brändö gymnasium klo 18, Englantilainen koulu, lukio klo 17, Helsingin kielilukio klo 17.30, Helsingin normaalilyseo, lukio klo 17.30, Helsingin ranskalais-suomalainen koulu, lukio klo 18, Helsingin yhteislyseo, lukio klo 13, Ressun lukio klo 14, Rudolf Steinerskolan i Helsingfors, lukio klo 18, Suomalais-venäläinen koulu, lukio klo 10; Hämeenkyrö: F. E. Sillanpään lukio klo 17.30; Jyväskylä: Jyväskylän normaalikoulun lukio klo 18; Kerava: Keravan lukio klo 12; Lahti: Lahden lukio Gaudia klo 9; Lapinlahti: Lapinlahden lukio ja kuvataidelukio klo 18; Orivesi: Oriveden lukio; Oulu: Oulun lyseon lukio klo 18; Raasepori: Karis-Billnäs gymnasium klo 19.15; Ruovesi: Ruoveden lukio klo 17; Savitaipale: Savitaipaleen lukio klo 18.30; Seinäjoki: Seinäjoen lukio; Sipoo: Sipoon lukio klo 9.30 ja 18; Tampere: Kalevan lukio klo 18, Pyynikin lukio klo 9.45; Turku: Kerttulin lukio klo 18.30; Urjala: Väinö Linnan lukio klo 8.30
 - **to 21.1.** Espoo: Espoon steinerkoulu, lukio klo 18, Matinkylän lukio klo 18; Helsinki: Apollon yhteiskoulu, lukio klo 13.30, Helsingin Uusi yhteiskoulu, lukio klo 14, Herttoniemen yhteiskoulu, lukio klo 8.30, Konepajan lukio klo 13, Maunulan yhteiskoulu ja Helsingin matematiikkalukio klo 14, Ressun lukio, IB-linja klo 14, Sibelius-lukio klo 13 ja 16.30, Vuosaaren lukio klo 14; Ikaalinen: Ikaalisten lukio klo 18; Kemi: Kemin lyseon lukio; Kotka: Kotkan lyseo klo 18; Parikkala: Parikkalan lukio klo 11; Seinäjoki: Seinäjoen lukio; Tampere: Pyynikin lukio klo 9.45, Tampereen klassillinen lukio klo 18, Tampereen yhteiskoulun lukio klo 18; Turku: Luostarivuoren Lyseon lukio klo 18; Tuusula: Tuusulan lukio, Jokela klo 12.30; Vaasa: Vasa övningsskolas gymnasium klo 18
 - **pe 22.1.** Joensuu: Pyhäselän lukio klo 10
-- **la 23.1.** Helsinki: Helsingin kuvataidelukio klo 10, Helsingin medialukio klo 10.15 ja 12.15 ja 13.45, Herttoniemen yhteiskoulu, lukio klo 10, Kallion lukio klo 10; Oulu: Madetojan musiikkilukio klo 10; Tampere: Pyynikin lukio klo 9, Sammon keskuslukio klo 9.30, Sammon keskuslukio, Hakametsän toimipiste klo 10.30, Tammerkosken lukio klo 9, Tampereen steinerkoulun lukio klo 9
+- **la 23.1.** Helsinki: Helsingin kuvataidelukio klo 10, Helsingin medialukio klo 10.15 ja 12.15 ja 13.45, Herttoniemen yhteiskoulu, lukio klo 10, Kallion lukio klo 10; Lappeenranta: Itä-Suomen suomalais-venäläinen koulu; Oulu: Madetojan musiikkilukio klo 10; Tampere: Pyynikin lukio klo 9, Sammon keskuslukio klo 9.30, Sammon keskuslukio, Hakametsän toimipiste klo 10.30, Tammerkosken lukio klo 9, Tampereen steinerkoulun lukio klo 9
 - **ma 25.1.** Espoo: Espoonlahden lukio klo 18; Hankasalmi: Hankasalmen lukio klo 12; Helsinki: Helsingin luonnontiedelukio klo 14, Sibelius-lukio klo 13; Kauniainen: Kauniaisten lukio klo 18; Koski Tl: Kosken lukio klo 9; Kuopio: Kallaveden lukio klo 9, Kuopion lyseon lukio klo 9, Kuopion taidelukio Lumit klo 9; Oulu: Raksilan lukio klo 18; Turku: Turun kansainvälinen lukio klo 18; Vaasa: Vasa övningsskola, IB-linja; Vantaa: Tikkurilan lukio klo 13 ja 14 ja 15 ja 18, Tikkurilan lukio, IB-linja klo 15 ja 18
 - **ti 26.1.** Asikkala: Vääksyn yhteiskoulun lukio klo 17; Espoo: Otaniemen lukio klo 18, Viherlaakson lukio klo 18; Helsinki: Alppilan lukio klo 13 ja 18, Helsingin Rudolf Steiner -koulu, lukio klo 12 ja 18, Helsingin Suomalainen Yhteiskoulu (SYK), lukio klo 17.30 ja 18.30, Helsingin Uusi yhteiskoulu, lukio klo 17.30, Helsingin medialukio klo 13.45, Herttoniemen yhteiskoulu, lukio klo 8.30, Kulosaaren yhteiskoulu, lukio klo 15, Ressun lukio klo 14, Ressun lukio, IB-linja klo 15.30; Kirkkonummi: Kyrkslätts gymnasium klo 18; Oulu: Oulun steinerkoulun lukio klo 18; Seinäjoki: Seinäjoen lukio; Turku: Turun normaalikoulun lukio klo 17
 - **ke 27.1.** Espoo: Leppävaaran lukio klo 18, Otaniemen lukio klo 18; Helsinki: Maunulan yhteiskoulu ja Helsingin matematiikkalukio klo 17.30, Ressun lukio klo 14, Suomalais-venäläinen koulu, lukio klo 10; Ikaalinen: Ikaalisten lukio klo 9; Lappeenranta: Lappeenrannan steinerlukio klo 18; Oulu: Kiimingin lukio klo 17; Savitaipale: Savitaipaleen lukio; Seinäjoki: Nurmon lukio klo 18, Seinäjoen lukio klo 18; Turku: Turun Suomalaisen Yhteiskoulun lukio (TSYK) klo 13.30; Vaasa: Vaasan lyseon lukio klo 17.30; Vantaa: Vaskivuoren lukio klo 14 ja 18
@@ -968,7 +974,7 @@ Päivät ovat [Opintopolun](https://opintopolku.fi/konfo/fi/sivu/tarkeita-paivam
 
 ## Mitä jos oma koulu puuttuu?
 
-Päivät on luettu koulujen ja kuntien omilta sivuilta 29.12.2026. Osa kouluista julkaisee päivänsä vasta tammikuussa, ja osa piti avoimet ovet jo marras–joulukuussa. Silloin koulun opinto-ohjaajalta voi kysyä omaa tutustumisaikaa. Moni tilaisuus vaatii ilmoittautumisen, ja sen hoitaa usein oma opinto-ohjaaja. Tarkista aika koulun sivulta ennen lähtöä.
+Päivät on luettu koulujen ja kuntien omilta sivuilta 30.12.2026. Osa kouluista julkaisee päivänsä vasta tammikuussa, ja osa piti avoimet ovet jo marras–joulukuussa. Silloin koulun opinto-ohjaajalta voi kysyä omaa tutustumisaikaa. Moni tilaisuus vaatii ilmoittautumisen, ja sen hoitaa usein oma opinto-ohjaaja. Tarkista aika koulun sivulta ennen lähtöä.
 
 ## Ladattavat tiedostot
 
