@@ -13,7 +13,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo
 
-from . import basware, consequence, continuations, editions, frontpage, index_policy, indexing, seo, services, slugs
+from . import basware, consequence, continuations, editions, frontpage, index_policy, indexing, seo, services, slugs, vaestonsuojat
 from . import holiday_reference, junavahti, kunnallisvero, llms_exports, oma_kunta, seuraa, tanaan, utility_guides
 from . import listing_alerts, responsive, story_recommendations, text_only
 
@@ -805,6 +805,8 @@ def latest_stories_html(assets):
 def article_context_html(job, draft, articles, *, service=None, now=None, primary=None, municipalities=()):
     """Stable archive routes and at most one matching service, even on a lone story."""
     blocks = basware.blocks() if basware.matches(job, primary, draft) else []
+    if vaestonsuojat.matches(job, draft):
+        blocks += vaestonsuojat.blocks()
     if job.get("id") in GUIDES_JOB_IDS:
         archived = holiday_reference.archived(now or ClockDateTime.now(timezone.utc))
         label = ("Syysloma 2026: maksuttoman tekemisen arkisto" if archived

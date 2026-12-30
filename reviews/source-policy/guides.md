@@ -22,3 +22,7 @@ The only changed guide text and update date are Lucia’s. Preserve the original
 ## New Year list: Mikkeli · 27 December 2026
 
 `/oppaat/uudenvuoden-ilotulitukset-2026/` cites [Yle 74-20258548](https://yle.fi/a/74-20258548) (10 December, updated 15 December 2026) for two dated local facts, each attributed in the text and linked: local businesses' midnight display at Mikkelipuisto, told by one of the organisers, and the 18.00 display at Metsäpirtti in Ristiina, told by the chair of the area board. No organiser page was found; the city permit for the midnight display is offline. Facts only, own wording, no quotation. The entries carry `reviewed_at`, so an edition built for an earlier moment is still compared with the register of that moment.
+
+## Public shelters in the power-cut guide · 30 December 2026
+
+`/oppaat/sahkokatko/` lists public civil defence shelters from the rescue services' and towns' own pages. Three facts rest on newsrooms because no current official page gives them. Each is attributed in the text, dated and linked: [Yle 3-12342936](https://yle.fi/a/3-12342936) (4 March 2022) for Santa Park, told by the Lapland rescue service's preparedness chief; [Ilta-Sanomat 2000008657534](https://www.is.fi/kotimaa/art-2000008657534.html) (6 March 2022) for Kainuu, Pohjois-Savo and Satakunta having none, collected from the rescue services; and [Etelä-Suomen Sanomat 4514634](https://www.ess.fi/paikalliset/4514634) (22 March 2022) for the number in Lahti. Facts only, own wording, no quotation. Replace each when the rescue service publishes its own list.
