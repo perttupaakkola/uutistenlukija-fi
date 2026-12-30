@@ -4,140 +4,140 @@
   "origin": "https://uutistenlukija.fi",
   "ga4_id": "G-35XERS8V6J",
   "source_commit": "ed1935c9b227839a351c49756c2bae38e2a99b8f",
-  "job_id": "8e9d9d4a790a4f41f8cb2e6b70111e778a11df4e9d35d003647a1c79e0765479",
-  "packet_sha256": "3d0283e43573b956d1b34a6b041f396f2a8b63a9fa7610494a0033e27e66157f",
-  "draft_sha256": "bb2bb4da86aedf6d4cd089100aa7e628ab64ae7b95d031652ff673c07010ffbc",
-  "image_sha256": null,
+  "job_id": "ae8530e87d0147b585ea12dfe0a6e170d73b6827dc6a571f2745ea5d04a0940e",
+  "packet_sha256": "c62bab0f57c120162f6c07dc892d8c87df37bd555dce806642eda6d30ede597c",
+  "draft_sha256": "4a39e6c382032a4fd15e561fa8063535557b98cc350a5880c6da3c2c38af4db1",
+  "image_sha256": "0c5261a905e8f6b823ef240cfc14cffcd8d6b298f5441e07001b39aac6ebaee7",
   "text_only": {
     "policy": "official-text-v1",
     "policy_sha256": "e6e187c894b26bbafe14e2ba7f64b4f68d69be7673a929c4121d9b8e39e6e838",
-    "provenance_sha256": "72ca2d3646ef397be62731733e2d5637a2d4ccabdc68375b523144365280013d"
+    "provenance_sha256": "bdbb88a267b64a3e2abb7fe25cb91e355821e697f3f7a59aef9263164f4e342e"
   },
   "stock_image": {
-    "alt": "Kuvituskuva: Laitekaapin verkkolaitteisiin on kytketty runsaasti kaapeleita vihreässä valaistuksessa.",
+    "alt": "Kuvituskuva: Vaalea uusklassinen rakennus valkoisine pylväineen ja kolmiopäätyineen sijaitsee rantakadun varrella.",
     "caption": "Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.",
     "classifier_output": {
       "category": "Kotimaa",
       "concepts": [
         {
-          "depictable_scene": "Lahden kaupungintalon punatiilinen julkisivu ja torni ulkoa päivänvalossa kuvattuna.",
+          "depictable_scene": "Presidentinlinnan vaalea uusklassinen julkisivu pylväineen Helsingin Kauppatorin laidalla päivänvalossa, kuvattuna kadun tai meren puolelta.",
           "must_avoid": [
-            "other cities' town halls",
-            "identifiable people as main subject",
-            "generated imitation of the real building"
+            "other palaces or foreign government buildings",
+            "missiles, explosions or destruction",
+            "festive crowds or parades"
           ],
           "must_show": [
-            "Lahti City Hall exterior",
-            "red brick facade with tower"
+            "pale neoclassical palace facade with columns"
           ],
           "rank": 1,
           "safe_to_generate": false,
           "search_queries": [
-            "Lahden kaupungintalo",
-            "Lahti City Hall",
-            "Lahti town hall Finland exterior",
-            "Lahti kaupungintalo torni"
+            "Presidentinlinna Helsinki",
+            "Presidential Palace Helsinki",
+            "Helsinki Presidential Palace facade",
+            "Presidentinlinna Kauppatori julkisivu"
           ],
-          "subject": "Lahden kaupungin kaupungintalo"
+          "subject": "Presidentti ja Presidentinlinna Helsingissä"
         },
         {
-          "depictable_scene": "Pino taitettuja paperiarkkeja ja avattuja kirjekuoria toimistopöydällä suljetun kannettavan tietokoneen vieressä, pehmeä luonnonvalo ikkunasta. Paperien pinnat näkyvät viistosti ja epätarkkoina.",
+          "depictable_scene": "Valtioneuvoston linnan pitkä keltainen uusklassinen julkisivu, valkoiset pylväät ja kupoli Helsingin Senaatintorin reunalla.",
           "must_avoid": [
-            "people, faces, hands or other body parts",
-            "readable text, numbers or logos",
-            "charts, graphs, bars and curves",
-            "hooded hacker imagery",
-            "cash or banknotes"
+            "Helsinki Cathedral as the main subject",
+            "missiles, explosions or destruction",
+            "demonstrations or crowds"
           ],
           "must_show": [
-            "stack of folded papers and envelopes",
-            "closed laptop on desk"
+            "long yellow neoclassical facade with white columns"
           ],
           "rank": 2,
-          "safe_to_generate": true,
+          "safe_to_generate": false,
           "search_queries": [
-            "stack of invoices desk",
-            "envelopes and laptop",
-            "paper stack office desk",
-            "laskut kirjekuoret pöydällä"
+            "Valtioneuvoston linna Helsinki",
+            "Government Palace Helsinki",
+            "Valtioneuvoston linna Senaatintori",
+            "Helsinki Government Palace facade"
           ],
-          "subject": "Ostolaskut ja laskuja pinossa toimistopöydällä"
+          "subject": "Valtioneuvoston kanslia ja Valtioneuvoston linna"
         },
         {
-          "depictable_scene": "Lähikuva metallisesta palvelinkaapista, jonka laitteisiin on kytketty verkkokaapeleita. Laitteiden pienet merkkivalot hehkuvat hillitysti konesalin neutraalissa valaistuksessa.",
+          "depictable_scene": "Tumma pöytäpuhelin, jonka luuri lepää paikallaan ja kierrejohto kaartuu kiillotetulla puisella työpöydällä. Pehmeä talvinen päivänvalo tulee sivulta, ja taustalla näkyy epäterävänä tyhjä nahkatuoli.",
           "must_avoid": [
             "people, faces, hands or other body parts",
-            "readable text, labels or logos",
-            "charts, graphs, bars and curves",
-            "hooded hacker imagery",
-            "skulls or padlock symbols"
+            "readable text, logos, flags or emblems",
+            "missiles, weapons or explosions",
+            "charts, graphs, bars and curves"
           ],
           "must_show": [
-            "server rack",
-            "network cables plugged into equipment"
+            "corded desk telephone with handset",
+            "polished wooden desk"
           ],
           "rank": 3,
           "safe_to_generate": true,
           "search_queries": [
-            "server rack cables",
-            "network cables closeup",
-            "data center server rack",
-            "palvelinkaappi verkkokaapelit"
+            "corded desk telephone",
+            "black telephone wooden desk",
+            "lankapuhelin työpöydällä",
+            "office telephone handset closeup"
           ],
-          "subject": "tietomurto ja järjestelmän palvelinlaitteet"
+          "subject": "Venäjä vakuutti puhelussa: lankapuhelin työpöydällä"
         }
       ],
       "version": "article-first-v1"
     },
-    "credit": "Photo by Tyler on Unsplash",
+    "credit": "Photo by Matthew Ross ( Matthewross ) on Wikimedia Commons",
     "depicted": null,
     "generated": false,
-    "hotlink": true,
-    "license": "Unsplash License",
-    "license_url": "https://unsplash.com/license",
+    "hotlink": false,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "local_path": "media/0c5261a905e8f6b823ef240cfc14cffcd8d6b298f5441e07001b39aac6ebaee7.jpg",
     "pixel_review": {
-      "alt_fi": "Laitekaapin verkkolaitteisiin on kytketty runsaasti kaapeleita vihreässä valaistuksessa.",
+      "alt_fi": "Vaalea uusklassinen rakennus valkoisine pylväineen ja kolmiopäätyineen sijaitsee rantakadun varrella.",
       "approved": true,
-      "article_text_sha256": "33531f14abe40bb70b8d1551f58f2818221263465c7e2e95a5b1b77ece9ff131",
-      "concept_sha256": "125035d0916061ae93b1f8dff5646a0c12066fae35537243edcfc8c50af3b66a",
-      "description": "A dark equipment rack contains rows of ports with numerous network cables plugged in, small indicator lights, and strong green lighting. No people are visible.",
+      "article_text_sha256": "b0bfe1ed889a21c97da24c29f8fcc9eabe99f36260f7907e96c0fecc9bf4aaa9",
+      "concept_sha256": "7b5379ed6355dc3cf30a85ead176db24abd575961353c927148de8e8210f7537",
+      "description": "A pale neoclassical building with tall white columns and a triangular pediment stands behind an iron fence beside a waterfront street. Cars and a few people are visible.",
       "fit_score": 8,
-      "image_sha256": "39f0cd56911f53a0c9d29401a8f399bca304f21c9cad1325fc738fdfbe05b8b5",
+      "image_sha256": "0c5261a905e8f6b823ef240cfc14cffcd8d6b298f5441e07001b39aac6ebaee7",
       "model": "codex-oauth:gpt-6.1-sol",
       "must_show_visible": [
-        true,
         true
       ],
-      "no_people": true,
-      "reason": "The rack and connected network cables clearly match the selected concept and illustrate the technical infrastructure associated with the breached information system. The image does not establish that this equipment belongs to Lahti or its provider. Strong green lighting differs from the intended neutral lighting, and small equipment labels are visible.",
-      "reviewed_at": "2026-12-29T20:35:54.048728+00:00",
-      "text_audit": {
-        "examples": [],
-        "readable_text_present": false
-      }
+      "no_people": false,
+      "reason": "The visible facade matches the selected palace concept, and the supplied institutional context connects it concretely to the president discussed in the article. It provides institutional context without documenting the call, meeting or missile incident.",
+      "reviewed_at": "2026-12-30T06:05:36.705831+00:00",
+      "source_context": {
+        "image_sha256": "0c5261a905e8f6b823ef240cfc14cffcd8d6b298f5441e07001b39aac6ebaee7",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "photo_id": "wikimedia-2981670",
+        "photo_url": "https://commons.wikimedia.org/wiki/File:PresidentialPalaceHelsinkiApr2007.JPG",
+        "photographer": "Matthew Ross ( Matthewross )",
+        "provider": "wikimedia",
+        "title": "PresidentialPalaceHelsinkiApr2007.JPG"
+      },
+      "source_context_sha256": "8e3fc966213fb92673412f207316bbf792a1fef971464a3eccb0cae0e1a5889a"
     },
     "pixels": {
-      "height": 864,
+      "height": 1445,
       "mode": "RGB",
-      "variance": 2612.6,
-      "width": 1536
+      "variance": 4355.8,
+      "width": 1920
     },
     "relevance_check": {
       "accepted": true,
-      "evidence": "A dark equipment rack contains rows of ports with numerous network cables plugged in, small indicator lights, and strong green lighting. No people are visible.",
+      "evidence": "A pale neoclassical building with tall white columns and a triangular pediment stands behind an iron fence beside a waterfront street. Cars and a few people are visible.",
       "matched": [
-        "cables",
-        "equipment",
-        "network",
-        "plugged",
-        "rack"
+        "columns",
+        "neoclassical",
+        "pale"
       ],
       "method": "vision",
       "reason": "Exact-pixel full-article score meets the 8/10 threshold"
     },
     "selection_evidence": {
-      "article_text_sha256": "33531f14abe40bb70b8d1551f58f2818221263465c7e2e95a5b1b77ece9ff131",
-      "decision_sha256": "42aa46230648ca179d0687dc0b0bf2328453430a96c5f308ed7397f265f18bf6",
+      "article_text_sha256": "b0bfe1ed889a21c97da24c29f8fcc9eabe99f36260f7907e96c0fecc9bf4aaa9",
+      "decision_sha256": "cee41865ab8d4d9b290795d5a6dd973a758247210c0b84d66abacfbbfa02163e",
       "minimum_real_fit": 8,
       "searches": [
         {
@@ -146,9 +146,9 @@
           "outcome": "no_qualifying_candidate",
           "provider": "pexels",
           "queries": [
-            "Lahden kaupungintalo",
-            "Lahti City Hall",
-            "Lahti town hall Finland exterior"
+            "Presidentinlinna Helsinki",
+            "Presidential Palace Helsinki",
+            "Helsinki Presidential Palace facade"
           ]
         },
         {
@@ -157,31 +157,29 @@
           "outcome": "no_qualifying_candidate",
           "provider": "unsplash",
           "queries": [
-            "Lahden kaupungintalo",
-            "Lahti City Hall",
-            "Lahti town hall Finland exterior"
+            "Presidentinlinna Helsinki",
+            "Presidential Palace Helsinki",
+            "Helsinki Presidential Palace facade"
           ]
         },
         {
-          "candidates": [],
+          "candidates": [
+            {
+              "approved": true,
+              "fit_score": 8,
+              "image_sha256": "0c5261a905e8f6b823ef240cfc14cffcd8d6b298f5441e07001b39aac6ebaee7",
+              "license": "CC BY-SA 3.0",
+              "reason": "The visible facade matches the selected palace concept, and the supplied institutional context connects it concretely to the president discussed in the article. It provides institutional context without documenting the call, meeting or missile incident.",
+              "source_url": "https://commons.wikimedia.org/wiki/File:PresidentialPalaceHelsinkiApr2007.JPG"
+            }
+          ],
           "concept_rank": 1,
-          "outcome": "no_qualifying_candidate",
+          "outcome": "accepted",
           "provider": "wikimedia",
           "queries": [
-            "Lahden kaupungintalo",
-            "Lahti City Hall",
-            "Lahti town hall Finland exterior"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 1,
-          "outcome": "no_qualifying_candidate",
-          "provider": "google",
-          "queries": [
-            "Lahden kaupungintalo",
-            "Lahti City Hall",
-            "Lahti town hall Finland exterior"
+            "Presidentinlinna Helsinki",
+            "Presidential Palace Helsinki",
+            "Helsinki Presidential Palace facade"
           ]
         },
         {
@@ -190,9 +188,86 @@
           "outcome": "no_qualifying_candidate",
           "provider": "pexels",
           "queries": [
-            "stack of invoices desk",
-            "envelopes and laptop",
-            "paper stack office desk"
+            "Valtioneuvoston linna Helsinki",
+            "Government Palace Helsinki",
+            "Valtioneuvoston linna Senaatintori"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 2,
+          "outcome": "no_qualifying_candidate",
+          "provider": "unsplash",
+          "queries": [
+            "Valtioneuvoston linna Helsinki",
+            "Government Palace Helsinki",
+            "Valtioneuvoston linna Senaatintori"
+          ]
+        },
+        {
+          "candidates": [
+            {
+              "approved": false,
+              "fit_score": 5,
+              "image_sha256": "125b4c3d86604cae279e6c64a2b694b993c0b7a5463de864707602f6e9a1b2a9",
+              "license": "CC BY 4.0",
+              "reason": "The photograph provides historical civic-square context, but does not establish the selected Government Palace scene or concretely illustrate the presidential call or security-policy meeting. The required yellow facade is not visibly verifiable in monochrome, and the building's identity is not established by the supplied square-level metadata. One ",
+              "source_url": "https://commons.wikimedia.org/wiki/File:Senaatintori%20-%20ser850220%20-%20hkm.HKMS000005-km0000nuzh.jpg"
+            },
+            {
+              "approved": false,
+              "fit_score": 7,
+              "image_sha256": "ca82029393f27cad3aff31fed1d503d76a460de1b02d9e67a36b7c8870646212",
+              "license": "CC BY 4.0",
+              "reason": "The visible architecture is compatible with the identified Government Palace, giving concrete institutional context to the government statement in the article. However, the monochrome photograph cannot establish the required yellow facade with white columns, and it does not document the call or meeting. One or more required concept elements are not",
+              "source_url": "https://commons.wikimedia.org/wiki/File:Valtioneuvoston%20linna%20(Snellmaninkatu%201)%20Tuomiokirkon%20portailta%20n%C3%A4htyn%C3%A4%20-%20N212518%20-%20hkm.HKMS000005-00000zkb.jpg"
+            },
+            {
+              "approved": false,
+              "fit_score": 7,
+              "image_sha256": "ad876b80fe7820c52800f57ebbd930e561aeff4bcb2655c490117053b6119207",
+              "license": "CC BY 4.0",
+              "reason": "The visible building is compatible with the supplied Government Palace identity and provides institutional context for the article's government statement. However, the monochrome pixels cannot establish the required yellow facade and white columns, and the historical scene does not document the reported call or meeting. One or more required concept",
+              "source_url": "https://commons.wikimedia.org/wiki/File:Senaatintalo%20(%3D%20Valtioneuvoston%20linna)%20-%20N87668%20-%20hkm.HKMS000005-km0033j4.jpg"
+            },
+            {
+              "approved": false,
+              "fit_score": 6,
+              "image_sha256": "8c7fcf7499940b3308a38067c1dc4c7c367401c69c0fce853f22d6f45c10b677",
+              "license": "CC BY 4.0",
+              "reason": "The background building is compatible with the selected institutional setting, but the main subject is a crowd, which the concept explicitly excludes. The monochrome pixels cannot establish the required yellow facade, and the gathering does not visibly illustrate the article's phone call, security meeting or missile investigation. One or more requi",
+              "source_url": "https://commons.wikimedia.org/wiki/File:Senaatintori%20-%20ser530312%20-%20hkm.HKMS000005-km0000np3p.jpg"
+            }
+          ],
+          "concept_rank": 2,
+          "outcome": "unavailable",
+          "provider": "wikimedia",
+          "queries": [
+            "Valtioneuvoston linna Helsinki",
+            "Government Palace Helsinki",
+            "Valtioneuvoston linna Senaatintori"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 2,
+          "outcome": "no_qualifying_candidate",
+          "provider": "google",
+          "queries": [
+            "Valtioneuvoston linna Helsinki",
+            "Government Palace Helsinki",
+            "Valtioneuvoston linna Senaatintori"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 3,
+          "outcome": "no_qualifying_candidate",
+          "provider": "pexels",
+          "queries": [
+            "corded desk telephone",
+            "black telephone wooden desk",
+            "lankapuhelin työpöydällä"
           ]
         },
         {
@@ -200,159 +275,109 @@
             {
               "approved": false,
               "fit_score": 6,
-              "image_sha256": "6369563086b6d9ef331277f0c2dac18c6725194d9a80558f17e1da4bb0d9dfe7",
+              "image_sha256": "53b0e280d27a578c9014618a0409e7f8a79d7c8734ac0d7ef4e6f25f9d562525",
               "license": "Unsplash License",
-              "reason": "The paper stack provides context for the article's invoices, but the selected scene requires a closed laptop on a desk, which is absent. The blurred documents cannot be verified as invoices or connected to the reported data breach. One or more required concept elements are not visible.",
-              "source_url": "https://unsplash.com/photos/a-close-up-of-a-stack-of-papers-3CLPBgNuX40?utm_source=uutistenlukija&utm_medium=referral"
-            },
-            {
-              "approved": false,
-              "fit_score": 4,
-              "image_sha256": "c3498dcb34e3b42018e7f047281f49bc846659d7966d8eede81b994475e78543",
-              "license": "Unsplash License",
-              "reason": "The paper stack has only a broad connection to billing paperwork; nothing visible identifies invoices or a financial system. Neither folded papers with envelopes nor a closed laptop is clearly present, so the selected scene is not depicted. One or more required concept elements are not visible.",
-              "source_url": "https://unsplash.com/photos/stack-of-papers-V29UWcALNko?utm_source=uutistenlukija&utm_medium=referral"
+              "reason": "The telephone provides contextual relevance to the reported presidential call but does not establish a connection to that call. The desk surface is dark and smooth, with no clearly visible wood grain, so the required polished wooden desk is not demonstrated. One or more required concept elements are not visible.",
+              "source_url": "https://unsplash.com/photos/black-ip-desk-phone-on-black-wooden-table-Dkn8-zPIbwo?utm_source=uutistenlukija&utm_medium=referral"
             },
             {
               "approved": false,
               "fit_score": 5,
-              "image_sha256": "41c3e874eca6e9fe22f35185247b1d3be0212def89b3f0561c2141aa59379d5c",
+              "image_sha256": "a0f59df81f1422885b1f802e7af43635a52cb283188a52b5392dd7baa7ec5369",
               "license": "Unsplash License",
-              "reason": "The papers broadly relate to administrative paperwork, but nothing visible identifies them as purchase invoices or connects them concretely to the data breach. The selected scene is incomplete: folded papers and envelopes are not clearly present, and the required closed laptop is absent. One or more required concept elements are not visible.",
-              "source_url": "https://unsplash.com/photos/stack-of-papers-marked-with-colorful-sticky-tabs-81ikZZG7_AA?utm_source=uutistenlukija&utm_medium=referral"
+              "reason": "The handset loosely relates to the presidential phone call mentioned in the article, but it is only a generic communication object. The selected scene requires a complete corded desk telephone and a polished wooden desk; neither is visible. One or more required concept elements are not visible.",
+              "source_url": "https://unsplash.com/photos/black-corded-telephone-4SNUcHPiC8c?utm_source=uutistenlukija&utm_medium=referral"
             },
             {
               "approved": false,
-              "fit_score": 4,
-              "image_sha256": "2e196f4b595622dbbd771a630c3e1c686e9ca25d9b8ae35d76ccad1f7675c1e6",
+              "fit_score": 5,
+              "image_sha256": "b4d04e41dbad89825f2c0aa2cdb7ce98cee1fc1686ff742b79df860d34e9ca91",
               "license": "Unsplash License",
-              "reason": "The desk provides only broad office context for the article about leaked municipal invoice data. The main visible stack consists of books rather than folded papers and envelopes, and the required closed laptop is absent. Visible printed text also conflicts with the selected concept. One or more required concept elements are not visible.",
-              "source_url": "https://unsplash.com/photos/desk-with-books-papers-and-calculator-in-tray-rBpTZ6msfgs?utm_source=uutistenlukija&utm_medium=referral"
+              "reason": "The telephone broadly relates to the presidential phone call, but it does not establish a concrete connection to that call or the missile incident. The wooden surface is visibly worn rather than a polished desk, so the selected concept is only partially present. One or more required concept elements are not visible.",
+              "source_url": "https://unsplash.com/photos/brown-rotary-dial-telephone-in-gray-painted-room-goholCAVTRs?utm_source=uutistenlukija&utm_medium=referral"
+            },
+            {
+              "approved": false,
+              "fit_score": 5,
+              "image_sha256": "2d27868b3a8ec42dd6e7612dcc42a2e07f9bb6cf0f89430e297c40018f877a6f",
+              "license": "Unsplash License",
+              "reason": "The telephone broadly relates to the presidential phone call mentioned in the article, but does not establish a concrete connection to that call. The selected concept requires a polished wooden desk, which is absent; the handset also lies off the telephone base. One or more required concept elements are not visible.",
+              "source_url": "https://unsplash.com/photos/red-corded-home-phone-Jdpvhn6xA0w?utm_source=uutistenlukija&utm_medium=referral"
             }
           ],
-          "concept_rank": 2,
+          "concept_rank": 3,
           "outcome": "no_qualifying_candidate",
           "provider": "unsplash",
           "queries": [
-            "stack of invoices desk",
-            "envelopes and laptop",
-            "paper stack office desk"
+            "corded desk telephone",
+            "black telephone wooden desk",
+            "lankapuhelin työpöydällä"
           ]
         },
         {
           "candidates": [],
-          "concept_rank": 2,
+          "concept_rank": 3,
           "outcome": "no_qualifying_candidate",
           "provider": "wikimedia",
           "queries": [
-            "stack of invoices desk",
-            "envelopes and laptop",
-            "paper stack office desk"
+            "corded desk telephone",
+            "black telephone wooden desk",
+            "lankapuhelin työpöydällä"
           ]
         },
         {
           "candidates": [],
-          "concept_rank": 2,
+          "concept_rank": 3,
           "outcome": "no_qualifying_candidate",
           "provider": "google",
           "queries": [
-            "stack of invoices desk",
-            "envelopes and laptop",
-            "paper stack office desk"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 3,
-          "outcome": "no_qualifying_candidate",
-          "provider": "pexels",
-          "queries": [
-            "server rack cables",
-            "network cables closeup",
-            "data center server rack"
-          ]
-        },
-        {
-          "candidates": [
-            {
-              "approved": false,
-              "fit_score": 6,
-              "image_sha256": "b27b5f63d99c8dbd23f148da5e20a28f566e6c18c19da30e7813ac3aeee57e7d",
-              "license": "Unsplash License",
-              "reason": "The rack and connected cables match the selected scene, but the photograph shows generic network infrastructure with no visible connection to the affected financial administration system or data breach. Its relationship to the article is contextual. Readable equipment labels also conflict with the concept's exclusions.",
-              "source_url": "https://unsplash.com/photos/fiber-optic-cables-in-network-switch-eVWWr6nmDf8?utm_source=uutistenlukija&utm_medium=referral"
-            },
-            {
-              "approved": false,
-              "fit_score": 7,
-              "image_sha256": "81541c31a5fd76c37fd9dddefc11276bd5b2b736aa3689e8f0cfd4031701b66b",
-              "license": "Unsplash License",
-              "reason": "The image clearly depicts the selected server rack and connected network cables, but offers only generic context for the breach affecting Lahti's financial administration provider. Nothing visible connects this equipment to the affected system. Visible labels and logos also conflict with the concept's exclusions.",
-              "source_url": "https://unsplash.com/photos/a-rack-of-servers-in-a-server-room-2JJ3wBHu4_0?utm_source=uutistenlukija&utm_medium=referral"
-            },
-            {
-              "approved": false,
-              "fit_score": 7,
-              "image_sha256": "7129331655da11ae904aac9dee2643c72d57311470dfbe46eab4e338127eedb9",
-              "license": "Unsplash License",
-              "reason": "The rack and connected cables match the selected scene, but provide only general context for the breach affecting Lahti's financial administration provider. Nothing visible connects the equipment to that provider or the affected system. Strong green lighting also differs from the concept's neutral lighting.",
-              "source_url": "https://unsplash.com/photos/a-rack-of-electronic-equipment-in-a-dark-room-OnI_TNcIv9U?utm_source=uutistenlukija&utm_medium=referral"
-            },
-            {
-              "approved": true,
-              "fit_score": 8,
-              "image_sha256": "39f0cd56911f53a0c9d29401a8f399bca304f21c9cad1325fc738fdfbe05b8b5",
-              "license": "Unsplash License",
-              "reason": "The rack and connected network cables clearly match the selected concept and illustrate the technical infrastructure associated with the breached information system. The image does not establish that this equipment belongs to Lahti or its provider. Strong green lighting differs from the intended neutral lighting, and small equipment labels are visi",
-              "source_url": "https://unsplash.com/photos/a-close-up-of-a-rack-of-computer-equipment-eqd0f78u9nI?utm_source=uutistenlukija&utm_medium=referral"
-            }
-          ],
-          "concept_rank": 3,
-          "outcome": "accepted",
-          "provider": "unsplash",
-          "queries": [
-            "server rack cables",
-            "network cables closeup",
-            "data center server rack"
+            "corded desk telephone",
+            "black telephone wooden desk",
+            "lankapuhelin työpöydällä"
           ]
         }
       ],
       "selected": {
-        "concept_rank": 3,
+        "concept_rank": 1,
         "fit_score": 8,
-        "image_sha256": "39f0cd56911f53a0c9d29401a8f399bca304f21c9cad1325fc738fdfbe05b8b5",
+        "image_sha256": "0c5261a905e8f6b823ef240cfc14cffcd8d6b298f5441e07001b39aac6ebaee7",
         "kind": "real"
       },
       "version": "article-first-v1"
     },
-    "source_url": "https://unsplash.com/photos/a-close-up-of-a-rack-of-computer-equipment-eqd0f78u9nI?utm_source=uutistenlukija&utm_medium=referral",
+    "sha256": "0c5261a905e8f6b823ef240cfc14cffcd8d6b298f5441e07001b39aac6ebaee7",
+    "source_url": "https://commons.wikimedia.org/wiki/File:PresidentialPalaceHelsinkiApr2007.JPG",
     "stock_provenance": {
-      "download_tracking": {
-        "successful": true,
-        "url": "https://api.unsplash.com/photos/eqd0f78u9nI/download?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxMHx8c2VydmVyJTIwcmFjayUyMGNhYmxlc3xlbnwwfDB8fHwxNzk4NDU1OTM3fDA"
+      "attribution": {
+        "changes": "Tallennettu JPEG-muodossa; kuvan sisältöä ei muokattu.",
+        "title": "PresidentialPalaceHelsinkiApr2007.JPG"
       },
-      "image_url": "https://images.unsplash.com/photo-1680992046615-065f58bcb4d8?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxMHx8c2VydmVyJTIwcmFjayUyMGNhYmxlc3xlbnwwfDB8fHwxNzk4NDU1OTM3fDA&w=1536&q=80&fm=jpg&fit=crop",
-      "photo_id": "eqd0f78u9nI",
-      "photo_url": "https://unsplash.com/photos/a-close-up-of-a-rack-of-computer-equipment-eqd0f78u9nI?utm_source=uutistenlukija&utm_medium=referral",
-      "photographer": "Tyler",
-      "photographer_url": "https://unsplash.com/@tylergm?utm_source=uutistenlukija&utm_medium=referral",
-      "provider": "unsplash",
-      "query": "server rack cables",
-      "retrieved_at": "2026-12-29T20:35:35Z"
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/PresidentialPalaceHelsinkiApr2007.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "photo_id": "wikimedia-2981670",
+      "photo_url": "https://commons.wikimedia.org/wiki/File:PresidentialPalaceHelsinkiApr2007.JPG",
+      "photographer": "Matthew Ross ( Matthewross )",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:PresidentialPalaceHelsinkiApr2007.JPG",
+      "provider": "wikimedia",
+      "query": "Presidential Palace Helsinki",
+      "retrieved_at": "2026-12-30T06:05:28Z"
     },
-    "stock_provenance_sha256": "305b023255a84ad1abefa5a2eacfa9967fe21d341b9abb71e54f36ec365838d6",
-    "url": "https://images.unsplash.com/photo-1680992046615-065f58bcb4d8?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxMHx8c2VydmVyJTIwcmFjayUyMGNhYmxlc3xlbnwwfDB8fHwxNzk4NDU1OTM3fDA&w=1536&q=80&fm=jpg&fit=crop"
+    "stock_provenance_sha256": "f0c8fc6285013f564e27c9980df3ba010853b409a05fe0d15559208f0ee606de",
+    "url": "https://uutistenlukija.fi/media/0c5261a905e8f6b823ef240cfc14cffcd8d6b298f5441e07001b39aac6ebaee7.jpg"
   },
-  "new_article_files": [],
+  "new_article_files": [
+    "uutiset/presidentti-venaja-myonsi-vastuunsa-risteilyohjuksesta-ae8530e87d01/index.html"
+  ],
   "files": {
     "0bce47347326f83e8507a46c6b0c3bdb.txt": "f1a2b584ad8690f8447736e1c18c93360e63182fd2e6fe49ec7359a97c9b40c5",
     "404.html": "3b652e89d3270e20fbdf2ea768373b098549ccbe9d3e73980d30deb76860dddd",
     "_headers": "c65e248aebffe3b1e6da7873e604839612b4722ba24ba95c90bba8efeeadde90",
     "_redirects": "397d0ee9b2ad10f240cc61ea359c7b0b199e7c3a8aacb6a676f6b9648772be7a",
     "ai-kuvat/index.html": "dfca937d8a8837da7ee728cfd5a7a73e5407aa974236e1dc1101a6d9de310749",
-    "assets/search-index.json": "61fca09ba2af2e91009dd79ebe3e8cefd43be60b63f527bc335d4b6279a4a1b9",
-    "categories/kotimaa/index.html": "af02b5d409d9bffcb833275794e4da70f6121159d8beb130d768bdfdbfa451c8",
-    "categories/kotimaa/rss.xml": "9fe0bb42ed23ef383b22e18e0c7112f03742c459e3fa98da7980d32996fee18b",
+    "assets/search-index.json": "c3cd54e6e1ae1c538da79f609b2919d6a8793581e7796b2e2026ff0fecf5a6b2",
+    "categories/kotimaa/index.html": "4c2d373363d35a3c55724871205d25da9900431e09f1300d7e039a20e68d2465",
+    "categories/kotimaa/rss.xml": "83252d6f77f1fe36ed6a8939e09b5d2871fee99afbd2c53602a87a1291955671",
     "categories/kotimaa/sivu/10/index.html": "743a5f71198275c5b12686706fa227a2e004267862954a4de05ed70cdc3f7d2c",
     "categories/kotimaa/sivu/11/index.html": "5f6274f66a27ef0048cd1a075843abcae078ce14a02db8d3c50d247c1dcee2f9",
     "categories/kotimaa/sivu/12/index.html": "d3a6d8ec5aa14c513871d9969b9baf638cc34f81a005d4b098920f2727bee346",
@@ -408,11 +433,11 @@
     "categories/ulkomaat/sivu/4/index.html": "0b12c686dfd307dfae62c877050fc08603cd0a9c53a38482e66182e097bd45b9",
     "categories/urheilu/index.html": "bdbda125b81880a957de461bf377ce5f5f76498b34e650bc036857c1a5d2c892",
     "categories/urheilu/rss.xml": "0197d355e01b8d5f310a20daa6aebcfc9e05be67706457b7a6521004be5fc87f",
-    "data/current-facts.json": "31464f91130cbb15621521ff2782c5db0102710a4414687107db77a51d0274cd",
+    "data/current-facts.json": "6ae68da2a22fc113c5cb40fcf418ab330c3fcca5888bb67ab59ae6995e5d6341",
     "data/junavahti-history.json": "c5ee90704b936205b26ae17167cca513f5f063627d2ce0499d13df7e1dc6373c",
     "favicon.ico": "a3e9191f39ad1a254e6e26137eb27fc6d897c45aab4d70c57aa3bfd30848be9f",
     "haku/index.html": "0cf0d9279afa384e6883143d9299c0aec4a014e4861fdc18cd30aa8d4d8aba3b",
-    "index.html": "bf100a04cdc6190b2ea3213850464adf8b397dbd6f3e0b0f04446901fb1740fa",
+    "index.html": "b7a9eb563b97eefee3c9d3619d320eb45934094c8c3c40607826eabc1ecdf243",
     "junavahti/index.html": "e73bccb338994c3eb412163df39c041e31d096d12450a4a39d45fb4a54ae90b0",
     "junavahti/junavahti.csv": "aa5359578fd0b985252d864b6bf22caf5ec57599f75916d13bd9b9c6c43960d5",
     "kalenteri/kelan-maksupaivat-2027.ics": "8d49356817b3fd86b6a477e72b9286e4bde3ae7564edfa7d1594269a0aea89df",
@@ -491,6 +516,7 @@
     "mvp-assets/0bc32471f4c147e72608ddcf82ff25ad42cc7031adc7a8adbaed7613b5673bb6.jpg": "0bc32471f4c147e72608ddcf82ff25ad42cc7031adc7a8adbaed7613b5673bb6",
     "mvp-assets/0c26aad27708beda9a3899341aa41d770089f414cd1847006fd5beab51e30773.jpg": "0c26aad27708beda9a3899341aa41d770089f414cd1847006fd5beab51e30773",
     "mvp-assets/0c2f94243e78ab89f25f56e8de2c9c8865a424267968e0058ec00fe3d72a9ead.jpg": "0c2f94243e78ab89f25f56e8de2c9c8865a424267968e0058ec00fe3d72a9ead",
+    "mvp-assets/0c5261a905e8f6b823ef240cfc14cffcd8d6b298f5441e07001b39aac6ebaee7.jpg": "0c5261a905e8f6b823ef240cfc14cffcd8d6b298f5441e07001b39aac6ebaee7",
     "mvp-assets/0c5a8a14c3b7d9c5bdc2266b73d11bb5df9eaf222aa38fb697182eea81ff9164.jpg": "0c5a8a14c3b7d9c5bdc2266b73d11bb5df9eaf222aa38fb697182eea81ff9164",
     "mvp-assets/0c5c1a49438599484a8444ecd1b8aaeef393a13554f0e37233535b9eea78e820.jpg": "0c5c1a49438599484a8444ecd1b8aaeef393a13554f0e37233535b9eea78e820",
     "mvp-assets/0c6ce8797cc3db3106263ec48bfb2bdcf6ed5583da0973c47ea05e533ad426ae.jpg": "0c6ce8797cc3db3106263ec48bfb2bdcf6ed5583da0973c47ea05e533ad426ae",
@@ -1472,7 +1498,7 @@
     "mvp-assets/analytics.js": "63a498b0ba3b97e6c692ca1b83b8771fad49c730916aa9eccd9904184040138b",
     "mvp-assets/archive-pages.json": "75a6cd861d29abfda0a26b60b31f2c03720ca8b4297a935f77937862c3b0782f",
     "mvp-assets/article-news.js": "5d246f2de55a5f34591df79695609548b191825fd3c34728b0565bd1552d522b",
-    "mvp-assets/asset-retention.json": "2bdb4d77c987d520d911d3e6aa7437627fff269962a7eda146192756027e7092",
+    "mvp-assets/asset-retention.json": "89b8ebf0a3b661586d1e8655b4f9f5cb3a6a1076f23661073bb5c85ea9230ff0",
     "mvp-assets/b01f91afc1c26198c04628db1607adacd88d2e48b4545999cbf63fb0c2d9d379.jpg": "b01f91afc1c26198c04628db1607adacd88d2e48b4545999cbf63fb0c2d9d379",
     "mvp-assets/b062616a5820d106f657844d4c81f16b95ba5290c562c49ad52339e4073ec3de.jpg": "b062616a5820d106f657844d4c81f16b95ba5290c562c49ad52339e4073ec3de",
     "mvp-assets/b08421aaeb3d7c0b1b24f701e145184760507aea7f421b08eb81319fb0377693.jpg": "b08421aaeb3d7c0b1b24f701e145184760507aea7f421b08eb81319fb0377693",
@@ -2010,7 +2036,7 @@
     "mvp-assets/ffe1ad8b8cdf278f466f2f1d643cd6aea5028a774b62856acac2220d502d66da.jpg": "ffe1ad8b8cdf278f466f2f1d643cd6aea5028a774b62856acac2220d502d66da",
     "mvp-assets/fff5bba226ac75008c92d270c58cb9a1aa786cb9706b34fcea217b81add872c3.jpg": "fff5bba226ac75008c92d270c58cb9a1aa786cb9706b34fcea217b81add872c3",
     "mvp-assets/frontpage.js": "89ba3b8e4e0802afd4ef49ae2e7df4c461f7941279e2cb09a593d04bd165909e",
-    "mvp-assets/header-data.json": "d7e8dd3f4ecfd4e83f647fc6e452f9647366b31f05066fe7602e5815a0617538",
+    "mvp-assets/header-data.json": "18c4e0d14cef7118f3765b276db03d83b430a6df9758c99bd448b5f56f56298d",
     "mvp-assets/header.js": "fb06cc544a2ea64604fb921366cd4282ae9790ceccf61d3ddb61d4e31fa5981a",
     "mvp-assets/images/apple-touch-icon.png": "5fadb5f25ffc7825df52d47d65a79cba7e0d04f057a29c7e4d03262900aac2f7",
     "mvp-assets/images/categories/kotimaa.jpg": "b6c59392b7191645fe4686781c8ba119a308afba16fbae0980d9c49e5d02c623",
@@ -2035,7 +2061,7 @@
     "mvp-assets/images/og-ulkomaat.svg": "cf240120af161c2d7361c0fb6f2d8f6aaea6d59310965f345413d6a25f1f80cb",
     "mvp-assets/images/og-urheilu.svg": "797bb8b906724b791e08a0439c2cb6279a7689c69587ed249f87d5e6e9dfdb6f",
     "mvp-assets/images/publisher-logo.png": "d36ad588267df4482c916c646ea1ece5d2e29af5617660e246994dc0bdc46993",
-    "mvp-assets/latest-stories.json": "363db2804fd527aa5a623f94bcd07e4f21b62973b1ba045521581a0c725bce5d",
+    "mvp-assets/latest-stories.json": "0249820e2b94fba979f055dacb357ad0f3b0cc97b6938721daa5d6be62d7e1f2",
     "mvp-assets/oma-kunta.js": "2cce2e85747f77f6988c15601464fe2a7767c9acb36af5ed198c2842ef8c6115",
     "mvp-assets/oma-kunta.json": "509d66a68e250de6923c49c0860e54fc48c9e72f369124c2920212396fdf8d48",
     "mvp-assets/portal.js": "87410e5bdcbcfdb8197168966f30dece5b24ec0dd6d4c39a267160b0e97235cc",
@@ -2155,6 +2181,9 @@
     "mvp-assets/responsive/0c26aad27708beda9a3899341aa41d770089f414cd1847006fd5beab51e30773-320-5e1d1353e9542a215dfab888b643bdcf70edb53e41cdd1d91888f34fde7f13d3.jpg": "5e1d1353e9542a215dfab888b643bdcf70edb53e41cdd1d91888f34fde7f13d3",
     "mvp-assets/responsive/0c2f94243e78ab89f25f56e8de2c9c8865a424267968e0058ec00fe3d72a9ead-160-1794b2af5c76dec75f6f7c176bfb2824af344ed35d2caa797854046b59e3aec4.jpg": "1794b2af5c76dec75f6f7c176bfb2824af344ed35d2caa797854046b59e3aec4",
     "mvp-assets/responsive/0c2f94243e78ab89f25f56e8de2c9c8865a424267968e0058ec00fe3d72a9ead-320-e5e6396f39083955fd4aafa243aaaf2981d1ea14d07ebe118d734c0d57ac6a2d.jpg": "e5e6396f39083955fd4aafa243aaaf2981d1ea14d07ebe118d734c0d57ac6a2d",
+    "mvp-assets/responsive/0c5261a905e8f6b823ef240cfc14cffcd8d6b298f5441e07001b39aac6ebaee7-1280-99f1726e1c9dbe368e4096f42dff68cdbc690218f1f9fe8bc5ed110ef0acce75.jpg": "99f1726e1c9dbe368e4096f42dff68cdbc690218f1f9fe8bc5ed110ef0acce75",
+    "mvp-assets/responsive/0c5261a905e8f6b823ef240cfc14cffcd8d6b298f5441e07001b39aac6ebaee7-320-248a3f242d94660dbed88976060b1d127ccf8bc34796194eb60fc4ac4f0570eb.jpg": "248a3f242d94660dbed88976060b1d127ccf8bc34796194eb60fc4ac4f0570eb",
+    "mvp-assets/responsive/0c5261a905e8f6b823ef240cfc14cffcd8d6b298f5441e07001b39aac6ebaee7-800-757a8bda4a6577107656f6e00673e3165151762bd60fc362123b2ffe044fbd59.jpg": "757a8bda4a6577107656f6e00673e3165151762bd60fc362123b2ffe044fbd59",
     "mvp-assets/responsive/0c6ce8797cc3db3106263ec48bfb2bdcf6ed5583da0973c47ea05e533ad426ae-1280-8b2fcf0f339661a339b92d9a81ede87e8d2c3b8a20ce092ad00f0ba6d88c6154.jpg": "8b2fcf0f339661a339b92d9a81ede87e8d2c3b8a20ce092ad00f0ba6d88c6154",
     "mvp-assets/responsive/0c6ce8797cc3db3106263ec48bfb2bdcf6ed5583da0973c47ea05e533ad426ae-160-54b5c558c7b0de586e5eae650af8505df853011c9be3b2fb4785e566a77380e0.jpg": "54b5c558c7b0de586e5eae650af8505df853011c9be3b2fb4785e566a77380e0",
     "mvp-assets/responsive/0c6ce8797cc3db3106263ec48bfb2bdcf6ed5583da0973c47ea05e533ad426ae-320-8ba5626ef218f955edfd61dc811694a773f218016b57aee1af0557c703918037.jpg": "8ba5626ef218f955edfd61dc811694a773f218016b57aee1af0557c703918037",
@@ -4844,7 +4873,7 @@
     "mvp-assets/responsive/ffe1ad8b8cdf278f466f2f1d643cd6aea5028a774b62856acac2220d502d66da-320-43a1578c826bc400338495acb6d436d434f9d1c7beb5ad9b6fa69a0bdf1b4623.jpg": "43a1578c826bc400338495acb6d436d434f9d1c7beb5ad9b6fa69a0bdf1b4623",
     "mvp-assets/responsive/fff5bba226ac75008c92d270c58cb9a1aa786cb9706b34fcea217b81add872c3-160-3902e6f5f39221fa90c763a1d9a0798bbf35d020eba6717cf71109aec6fced22.jpg": "3902e6f5f39221fa90c763a1d9a0798bbf35d020eba6717cf71109aec6fced22",
     "mvp-assets/responsive/fff5bba226ac75008c92d270c58cb9a1aa786cb9706b34fcea217b81add872c3-320-e5a452e8d9baf8a9a0ad892b683e3186f7289501fac631f9c7f22832c0281248.jpg": "e5a452e8d9baf8a9a0ad892b683e3186f7289501fac631f9c7f22832c0281248",
-    "mvp-assets/responsive-progress.json": "845082f9fdbaa6547e1d4802b73b962543dda67b08395c5f6771fc53f0a8a9d8",
+    "mvp-assets/responsive-progress.json": "6d322b8ac8f322577acf0a88c9fec47c33541256ce5937d71a4722d5cdba4bbc",
     "mvp-assets/search.js": "9d5f88622e55df56c233c3750f944634289e3e46ef19e79b86556624b34f99a1",
     "mvp-assets/style-readability.css": "2a5ffd4019fc6d67ff00eb53503e238712037c824111c4a9c25367a61270a295",
     "mvp-assets/style.css": "f7926b828f9315144e0ffec01387c94d53785859c537611e88a092bab41ad97d",
@@ -4883,7 +4912,7 @@
     "oppaat/adventti-2026/index.html": "72f7f36cb22ea32c03d26dd796cf22f7572471cd8352efa578659cd27ffc1027",
     "oppaat/adventti-2026/index.md": "6c7c8e78b3f42be4a2460ee97162be1740614bfa7d2474556beaaca6cd1f9176",
     "oppaat/avoimet-ovet-2027/avoimet-ovet-2027.csv": "518361140a4a7a72ac5436c588040d2559e59f11c4b0c76ac83f5a3f06962cda",
-    "oppaat/avoimet-ovet-2027/index.html": "b6915fcab91dd8e3c60d6a610568a67a3896aef4f6778a97b5cea63691f89221",
+    "oppaat/avoimet-ovet-2027/index.html": "588235f98aa60f96ca9f56369c2fcdcdeb1a39be85aaeb00df14b45c3aac9579",
     "oppaat/avoimet-ovet-2027/index.md": "38b48858d546f62597b60d2a19159739b923d3d9a159d31d1ca77a98fb8eff1c",
     "oppaat/black-friday-2026/index.html": "351c80df6480c4384103b77f7e410d9e85741c1c6291a4f9ca4740adb6813167",
     "oppaat/black-friday-2026/index.md": "c0b0879fc76f0e272cb52f0d0e5e8bc5b62c2eb183ff7cee3cf2904fd8ad3673",
@@ -4903,18 +4932,18 @@
     "oppaat/isanpaiva-tervehdykset-2026/index.md": "a250fbaee9625289128871bdeb4caee40610777bd235af6dc42f21b497ebf82d",
     "oppaat/itsenaisyyspaiva-2026/index.html": "084d3cea99accad5c9ebc5f1fcf2c8b2991cdf610d717b7797355390e38806dc",
     "oppaat/itsenaisyyspaiva-2026/index.md": "24e064b5a41552c3bc36c6c2d72f9da01d38a9c79a43864da1cec1011a63c729",
-    "oppaat/joulu-2026/index.html": "d4ef009dfbd3982bd0b47a713a89af9fcba2af7c3c3cb0d4250b9f536e55d2d0",
+    "oppaat/joulu-2026/index.html": "247d0aa208ba752cfc7405e0296e62abb4a3722b6492497a284796ef2d33e9a8",
     "oppaat/joulu-2026/index.md": "fb62ed725522781ee62c480f9d1d256295991f68362d933aaac029fd7e5790bd",
-    "oppaat/joulukuusen-kerays-2027/index.html": "6c2318c8d704c510898ea48c43a6defdb62cae765a4b02ae80509a1a73a5f82e",
+    "oppaat/joulukuusen-kerays-2027/index.html": "07e7c9ab2c8c9a948660388294be8635ad83e876d692ed56bfe65f7b184f8130",
     "oppaat/joulukuusen-kerays-2027/index.md": "a2ea54c6f831880a31ecfa6e45783a72954598e7a1378ae797a484879b98f562",
     "oppaat/joulukuusen-kerays-2027/joulukuusen-kerays-2027.csv": "870cda93f86b0e966286aba4128ff95b937bea10a529e1e1e949a5014c93d87b",
-    "oppaat/joulumarkkinat-2026/index.html": "c37087396059e9629357775f5733153fe097f7634430dcf9b6f3260cfd3af042",
+    "oppaat/joulumarkkinat-2026/index.html": "4f41ed0fb74e2c4d4b673341c8928b31c87c91d8a5cf5b6e46eeb713d0350737",
     "oppaat/joulumarkkinat-2026/index.md": "0d47cf25e6de70f4351ab6382ce10042cacf1ed45acb4a58dde73f928afe9815",
     "oppaat/joulupaketit-2026/index.html": "b637cc63ddcef020efc5d430a058d9480fdac20cb34f62c610108fdbd9fc78b5",
     "oppaat/joulupaketit-2026/index.md": "7045aa28ca262fe3cae502a1d81053b77a6b14d09db4ad2a43d39cf101c79a22",
     "oppaat/kaamos-2026/index.html": "f696da0156c29b708eecb1d51c1119ac8e482b7df3f03991d6a0195da9e5c1b5",
     "oppaat/kaamos-2026/index.md": "b65c613b31d4dd81d4c749402c560e561e0cc28af7b802ad35d1e370bf01ec5a",
-    "oppaat/kauneimmat-joululaulut-2026/index.html": "f6659082e9b04775b2b6dc7e6a79e998a48ed8a5c11f37aeb0e8f355ac9da21d",
+    "oppaat/kauneimmat-joululaulut-2026/index.html": "d449e3bf3d42854c052fa11effad795a346c0ed5b5dcf9a9c69f6b4ffe5d7b50",
     "oppaat/kauneimmat-joululaulut-2026/index.md": "8e47260d7fbe24f490ddec350f104c8c5d81b5941748cd2966d8c651e1437af6",
     "oppaat/kelan-maksupaivat-2026-2027/index.html": "ff5c7df9978bc505f158e977f0a8a228d146ae4b1875fe8f985730d59aefd670",
     "oppaat/kelan-maksupaivat-2026-2027/index.md": "fb153e193a31fab67ab206fbd3424fd8ae1c06ced20527f826bbee9b00632cb3",
@@ -4925,12 +4954,12 @@
     "oppaat/koronarokotus-2026/index.html": "c3f922ad7b59d7928a78da0bfdeff2c6628a9c4facfbb4e11f899994c832c433",
     "oppaat/koronarokotus-2026/index.md": "9a35574fa2c2a9bd1494b7404c5d58f91104e93fe0b323bbae46f3ae6f6f7979",
     "oppaat/koulujen-loma-ajat-2026-2027/hiihtoloma-2027.csv": "62a3f92cad4f811cf2491ab8847094ce9b6f8473628abf7e1a6e45f80db5a291",
-    "oppaat/koulujen-loma-ajat-2026-2027/index.html": "367443008ceb68c6fc9e521f5ae4fdb7201e23a3acd446f8f3a62a89d5162bbf",
+    "oppaat/koulujen-loma-ajat-2026-2027/index.html": "5265f8113c2b9b1778a19fb8e36f843e1dd2bb4daeef0bfaeca3ce38d728f2d9",
     "oppaat/koulujen-loma-ajat-2026-2027/index.md": "9b1205367c017f5cb1b5bf2abeba31f2451f1cd47721a81a733fb5344f3069ce",
     "oppaat/kunnallisvero-2027/index.html": "b130596506c7842662e601c2fdd99ad4136e64018e82608ffef89df3df4a8242",
     "oppaat/kunnallisvero-2027/index.md": "2fce9e4526a1a81b9a050b1c789355585b8c51ed4f0b8d9a5f9df1cbfc5cc7fd",
     "oppaat/kunnallisvero-2027/kunnallisvero-2027.csv": "a989f10dc4acb870c8ac4e3984dbfcaa32015f13f7dad8b66be8734cb0a78485",
-    "oppaat/laskettelukausi-2026-2027/index.html": "cf212002d32fc00dd9b31cafbe2521fd7f507b52ca8c5414988c65be7c07dfb0",
+    "oppaat/laskettelukausi-2026-2027/index.html": "f028afd2d2aa40f5a2f9a93248d9e8f5b02f242faa9f56ab72fed7d60ee74231",
     "oppaat/laskettelukausi-2026-2027/index.md": "27e04a0c556aa2236f04e4a46dc9898baa25e7012118639031563f438efecc5e",
     "oppaat/liputuspaivat-2026/index.html": "fc6caec91f97582d60b9bb03235b150d9f3e51badc01d88751fbe2e5a0f26bda",
     "oppaat/liputuspaivat-2026/index.md": "748f3e0a7e1f726ef441d1acedd021261edf78a13b04b00e7a1a35e5e335886b",
@@ -4952,7 +4981,7 @@
     "oppaat/talvirenkaat-2026/index.md": "be82f7bdab74ad4fdd877e321cba9a459f0ee40bd15d88aa087cab549da691a7",
     "oppaat/taysikuu-2026-2027/index.html": "3db9739793d4e03abe32d66769b773ae084b000ce7a1d5a00db90071fbbf0878",
     "oppaat/taysikuu-2026-2027/index.md": "392a398fe735ca1482874f79fc9d527353013d16b9b71b2c7e6fb26575f741d2",
-    "oppaat/uudenvuoden-ilotulitukset-2026/index.html": "93b94521145b37cb3f9a1384f4a607e5b977dcb17c2e32cc5994a7f01a5c77d9",
+    "oppaat/uudenvuoden-ilotulitukset-2026/index.html": "600c950d90876a3f33910383623c63502240ccc578a27e7bc255b1d6f72aebbd",
     "oppaat/uudenvuoden-ilotulitukset-2026/index.md": "5b446aae379a948c7c528af7e6e64666b5b3e257727bb67929f81edd4b2ce838",
     "oppaat/uudenvuoden-ilotulitukset-2026/muutokset.xml": "80225b6b7944f12f3fdc146a4222d5edb86fd825c594741fbc246d66439e0cfb",
     "oppaat/valityspalkkiot-2026/index.html": "7d1c39af24b1c5617042e890d1ec3f1b6a833af27612f6ed60d57a1dcc9c9ea5",
@@ -4963,16 +4992,16 @@
     "oppaat/veronpalautus-2026/index.html": "e986d639402131f06d6bbfedf0a752bd2e7819d5e8bfa652de4ed2a5beee8234",
     "oppaat/veronpalautus-2026/index.md": "2543f71deac4d21c16a1fd4749f4e27fa40205542f3d190715bb318b1aad23b3",
     "robots.txt": "6dc23d5568c5bc8604aa1f40cc531e4ba269d6434cad28e660c4d327f2527a13",
-    "rss.xml": "341e6e1029d78830ca1f63565a2904fa6e7b8175df65fbd5ff623484ca659a0d",
+    "rss.xml": "0496b7b68a76369aa9709db2d724827396aaa21c2662b6b7ea2ef150a2338a73",
     "seuraa/index.html": "5a0dd210839546a269efb844588bc7a9092b99cba2fb9309a412b6f7b8055c4c",
     "sitemap-poistuvat.xml": "c1ba197b6d1a14df969ea73ad255bb40080c9fa122bb9afbda3ba0b6e081b121",
-    "sitemap.xml": "09b846130234bdbda1025597db837d9c3e9e9492348f65706fa41379b90b84d6",
+    "sitemap.xml": "1c7550a5d6b22a365cf79143e7397a05cd9e8b99465f83bef4cc33772d2f2726",
     "syysloma-2026/index.html": "ca1e683de7ded2c0067f3a02814b463066a1902a58675506e62fdf530867175d",
     "talous/menetelma/index.html": "d93d441a9fcd163718459b5f4aaf257c0afb316ada88f2f20d5d5ce1f9fda952",
-    "tanaan/index.html": "39df87456194d482555c818e06e1949d590688ecf7b3ca94e97716db3da30f39",
+    "tanaan/index.html": "48c4f5116dfe1ed8927a1369ddde1e3241fe68510aa4137710569d917f816bb6",
     "tietoja/index.html": "caf82d6618b73e03cfa757f40120367e1a5ecb9decd9f1ef2adc8ee6713c1b5c",
     "tietosuoja/index.html": "cfa7e49ba0e54f2bf7e25db02115b826195c8fe42f139cebac70447893de8650",
-    "tuoreimmat/index.html": "874ff4693599c21f3a0786f7820ceef4057c6684fa6fef955e7fede5be69478f",
+    "tuoreimmat/index.html": "eeb1d9d36d81b116d7b83c8a87d9c8b2c3e76d3fd4ee55528dcab52beac8dda9",
     "tuoreimmat/sivu/10/index.html": "b2a02c63c74a35dd01e0245eec74989c20081bf2b3b4c928b7852d665434b659",
     "tuoreimmat/sivu/11/index.html": "a809fc8aeec44d5e3d094223102e5e1a44f6138c0d4d15b3d9544d41c65cb428",
     "tuoreimmat/sivu/12/index.html": "34fa2799781254e11b7510e72d0c5df05303884a29770c401bfdcc808a830772",
@@ -6005,6 +6034,7 @@
     "uutiset/porttipuiston-risteys-saa-lisakaistan-vuodenvaihteessa-920c47a20a54/index.html": "eb25f13b9252689a129b97a747eb1442619575ddda56330fb544f45de37590a9",
     "uutiset/porvoo-ehdottaa-haikobrinkens-daghemille-uutta-rakennusta-cd1e7367e6d6/index.html": "458c3256803c42aa92f77771f9e50e02926605ce2ef1c3cd368979a81a8bb99d",
     "uutiset/porvoon-peipon-koulu-jatkaa-kaksikielista-opetusta-84501ab51070/index.html": "b2763a87083e0a8fed4af8415f1454e52e907a4a2d2ec5ae1e1d64efd85ffcb8",
+    "uutiset/presidentti-venaja-myonsi-vastuunsa-risteilyohjuksesta-ae8530e87d01/index.html": "f1b8c108cc2c53538b13a71830709bb26615cae59e4c08b0ece2b564e444cf49",
     "uutiset/prinssi-edward-kiersi-oulussa-nayttelyita-vaestonsuojan-0a9ba41eb842/index.html": "a59a1353a0c42d968dfb2b88ca911224f71767bda3729b7a87b11e6985c954b7",
     "uutiset/prinssi-edward-vieraili-vantaalaisessa-havukosken-koulussa-2e29564e0f88/index.html": "7e46865ffb5d122e358d1525f30b389ade74614e211cb00db5e07cb56498801a",
     "uutiset/puhoksessa-useita-kiinni-epailtyina-huumerikoksista-20da271af0b2/index.html": "79c7214583302284fbdbcea04be80b7a51ea18771edd485d37a4244cfd7afa83",
@@ -6482,138 +6512,134 @@
     "uutiset/zelenskyin-vierailu-katkaisee-liikennetta-helsingissa-6d2e6fa949b4/index.html": "8da04cd9683a08b41fd30dc2f43431991e08115f1704e99dd393a057fff10a55",
     "uutiset/zelenskyin-vierailu-paattyi-liikenne-palautuu-normaaliksi-6fab564c2db2/index.html": "4f3ebd3b8cd45e0efbf2c4a06aac0c87a5240d6718b0507d2f6afeb1d1ffdb67"
   },
-  "schema_version": 4,
-  "release_kind": "site_refresh",
-  "anchor_job_id": "8e9d9d4a790a4f41f8cb2e6b70111e778a11df4e9d35d003647a1c79e0765479",
-  "anchor_article_file": "uutiset/lahden-laskutietoja-voinut-vuotaa-tietomurrossa-8e9d9d4a790a/index.html",
-  "style_sha256": "f7926b828f9315144e0ffec01387c94d53785859c537611e88a092bab41ad97d",
+  "schema_version": 2,
   "packet": {
     "fixture": false,
     "image": {
-      "alt": "Kuvituskuva: Laitekaapin verkkolaitteisiin on kytketty runsaasti kaapeleita vihreässä valaistuksessa.",
+      "alt": "Kuvituskuva: Vaalea uusklassinen rakennus valkoisine pylväineen ja kolmiopäätyineen sijaitsee rantakadun varrella.",
       "caption": "Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.",
       "classifier_output": {
         "category": "Kotimaa",
         "concepts": [
           {
-            "depictable_scene": "Lahden kaupungintalon punatiilinen julkisivu ja torni ulkoa päivänvalossa kuvattuna.",
+            "depictable_scene": "Presidentinlinnan vaalea uusklassinen julkisivu pylväineen Helsingin Kauppatorin laidalla päivänvalossa, kuvattuna kadun tai meren puolelta.",
             "must_avoid": [
-              "other cities' town halls",
-              "identifiable people as main subject",
-              "generated imitation of the real building"
+              "other palaces or foreign government buildings",
+              "missiles, explosions or destruction",
+              "festive crowds or parades"
             ],
             "must_show": [
-              "Lahti City Hall exterior",
-              "red brick facade with tower"
+              "pale neoclassical palace facade with columns"
             ],
             "rank": 1,
             "safe_to_generate": false,
             "search_queries": [
-              "Lahden kaupungintalo",
-              "Lahti City Hall",
-              "Lahti town hall Finland exterior",
-              "Lahti kaupungintalo torni"
+              "Presidentinlinna Helsinki",
+              "Presidential Palace Helsinki",
+              "Helsinki Presidential Palace facade",
+              "Presidentinlinna Kauppatori julkisivu"
             ],
-            "subject": "Lahden kaupungin kaupungintalo"
+            "subject": "Presidentti ja Presidentinlinna Helsingissä"
           },
           {
-            "depictable_scene": "Pino taitettuja paperiarkkeja ja avattuja kirjekuoria toimistopöydällä suljetun kannettavan tietokoneen vieressä, pehmeä luonnonvalo ikkunasta. Paperien pinnat näkyvät viistosti ja epätarkkoina.",
+            "depictable_scene": "Valtioneuvoston linnan pitkä keltainen uusklassinen julkisivu, valkoiset pylväät ja kupoli Helsingin Senaatintorin reunalla.",
             "must_avoid": [
-              "people, faces, hands or other body parts",
-              "readable text, numbers or logos",
-              "charts, graphs, bars and curves",
-              "hooded hacker imagery",
-              "cash or banknotes"
+              "Helsinki Cathedral as the main subject",
+              "missiles, explosions or destruction",
+              "demonstrations or crowds"
             ],
             "must_show": [
-              "stack of folded papers and envelopes",
-              "closed laptop on desk"
+              "long yellow neoclassical facade with white columns"
             ],
             "rank": 2,
-            "safe_to_generate": true,
+            "safe_to_generate": false,
             "search_queries": [
-              "stack of invoices desk",
-              "envelopes and laptop",
-              "paper stack office desk",
-              "laskut kirjekuoret pöydällä"
+              "Valtioneuvoston linna Helsinki",
+              "Government Palace Helsinki",
+              "Valtioneuvoston linna Senaatintori",
+              "Helsinki Government Palace facade"
             ],
-            "subject": "Ostolaskut ja laskuja pinossa toimistopöydällä"
+            "subject": "Valtioneuvoston kanslia ja Valtioneuvoston linna"
           },
           {
-            "depictable_scene": "Lähikuva metallisesta palvelinkaapista, jonka laitteisiin on kytketty verkkokaapeleita. Laitteiden pienet merkkivalot hehkuvat hillitysti konesalin neutraalissa valaistuksessa.",
+            "depictable_scene": "Tumma pöytäpuhelin, jonka luuri lepää paikallaan ja kierrejohto kaartuu kiillotetulla puisella työpöydällä. Pehmeä talvinen päivänvalo tulee sivulta, ja taustalla näkyy epäterävänä tyhjä nahkatuoli.",
             "must_avoid": [
               "people, faces, hands or other body parts",
-              "readable text, labels or logos",
-              "charts, graphs, bars and curves",
-              "hooded hacker imagery",
-              "skulls or padlock symbols"
+              "readable text, logos, flags or emblems",
+              "missiles, weapons or explosions",
+              "charts, graphs, bars and curves"
             ],
             "must_show": [
-              "server rack",
-              "network cables plugged into equipment"
+              "corded desk telephone with handset",
+              "polished wooden desk"
             ],
             "rank": 3,
             "safe_to_generate": true,
             "search_queries": [
-              "server rack cables",
-              "network cables closeup",
-              "data center server rack",
-              "palvelinkaappi verkkokaapelit"
+              "corded desk telephone",
+              "black telephone wooden desk",
+              "lankapuhelin työpöydällä",
+              "office telephone handset closeup"
             ],
-            "subject": "tietomurto ja järjestelmän palvelinlaitteet"
+            "subject": "Venäjä vakuutti puhelussa: lankapuhelin työpöydällä"
           }
         ],
         "version": "article-first-v1"
       },
-      "credit": "Photo by Tyler on Unsplash",
+      "credit": "Photo by Matthew Ross ( Matthewross ) on Wikimedia Commons",
       "depicted": null,
       "generated": false,
-      "hotlink": true,
-      "license": "Unsplash License",
-      "license_url": "https://unsplash.com/license",
+      "hotlink": false,
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "local_path": "media/0c5261a905e8f6b823ef240cfc14cffcd8d6b298f5441e07001b39aac6ebaee7.jpg",
       "pixel_review": {
-        "alt_fi": "Laitekaapin verkkolaitteisiin on kytketty runsaasti kaapeleita vihreässä valaistuksessa.",
+        "alt_fi": "Vaalea uusklassinen rakennus valkoisine pylväineen ja kolmiopäätyineen sijaitsee rantakadun varrella.",
         "approved": true,
-        "article_text_sha256": "33531f14abe40bb70b8d1551f58f2818221263465c7e2e95a5b1b77ece9ff131",
-        "concept_sha256": "125035d0916061ae93b1f8dff5646a0c12066fae35537243edcfc8c50af3b66a",
-        "description": "A dark equipment rack contains rows of ports with numerous network cables plugged in, small indicator lights, and strong green lighting. No people are visible.",
+        "article_text_sha256": "b0bfe1ed889a21c97da24c29f8fcc9eabe99f36260f7907e96c0fecc9bf4aaa9",
+        "concept_sha256": "7b5379ed6355dc3cf30a85ead176db24abd575961353c927148de8e8210f7537",
+        "description": "A pale neoclassical building with tall white columns and a triangular pediment stands behind an iron fence beside a waterfront street. Cars and a few people are visible.",
         "fit_score": 8,
-        "image_sha256": "39f0cd56911f53a0c9d29401a8f399bca304f21c9cad1325fc738fdfbe05b8b5",
+        "image_sha256": "0c5261a905e8f6b823ef240cfc14cffcd8d6b298f5441e07001b39aac6ebaee7",
         "model": "codex-oauth:gpt-6.1-sol",
         "must_show_visible": [
-          true,
           true
         ],
-        "no_people": true,
-        "reason": "The rack and connected network cables clearly match the selected concept and illustrate the technical infrastructure associated with the breached information system. The image does not establish that this equipment belongs to Lahti or its provider. Strong green lighting differs from the intended neutral lighting, and small equipment labels are visible.",
-        "reviewed_at": "2026-12-29T20:35:54.048728+00:00",
-        "text_audit": {
-          "examples": [],
-          "readable_text_present": false
-        }
+        "no_people": false,
+        "reason": "The visible facade matches the selected palace concept, and the supplied institutional context connects it concretely to the president discussed in the article. It provides institutional context without documenting the call, meeting or missile incident.",
+        "reviewed_at": "2026-12-30T06:05:36.705831+00:00",
+        "source_context": {
+          "image_sha256": "0c5261a905e8f6b823ef240cfc14cffcd8d6b298f5441e07001b39aac6ebaee7",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "photo_id": "wikimedia-2981670",
+          "photo_url": "https://commons.wikimedia.org/wiki/File:PresidentialPalaceHelsinkiApr2007.JPG",
+          "photographer": "Matthew Ross ( Matthewross )",
+          "provider": "wikimedia",
+          "title": "PresidentialPalaceHelsinkiApr2007.JPG"
+        },
+        "source_context_sha256": "8e3fc966213fb92673412f207316bbf792a1fef971464a3eccb0cae0e1a5889a"
       },
       "pixels": {
-        "height": 864,
+        "height": 1445,
         "mode": "RGB",
-        "variance": 2612.6,
-        "width": 1536
+        "variance": 4355.8,
+        "width": 1920
       },
       "relevance_check": {
         "accepted": true,
-        "evidence": "A dark equipment rack contains rows of ports with numerous network cables plugged in, small indicator lights, and strong green lighting. No people are visible.",
+        "evidence": "A pale neoclassical building with tall white columns and a triangular pediment stands behind an iron fence beside a waterfront street. Cars and a few people are visible.",
         "matched": [
-          "cables",
-          "equipment",
-          "network",
-          "plugged",
-          "rack"
+          "columns",
+          "neoclassical",
+          "pale"
         ],
         "method": "vision",
         "reason": "Exact-pixel full-article score meets the 8/10 threshold"
       },
       "selection_evidence": {
-        "article_text_sha256": "33531f14abe40bb70b8d1551f58f2818221263465c7e2e95a5b1b77ece9ff131",
-        "decision_sha256": "42aa46230648ca179d0687dc0b0bf2328453430a96c5f308ed7397f265f18bf6",
+        "article_text_sha256": "b0bfe1ed889a21c97da24c29f8fcc9eabe99f36260f7907e96c0fecc9bf4aaa9",
+        "decision_sha256": "cee41865ab8d4d9b290795d5a6dd973a758247210c0b84d66abacfbbfa02163e",
         "minimum_real_fit": 8,
         "searches": [
           {
@@ -6622,9 +6648,9 @@
             "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "Lahden kaupungintalo",
-              "Lahti City Hall",
-              "Lahti town hall Finland exterior"
+              "Presidentinlinna Helsinki",
+              "Presidential Palace Helsinki",
+              "Helsinki Presidential Palace facade"
             ]
           },
           {
@@ -6633,31 +6659,29 @@
             "outcome": "no_qualifying_candidate",
             "provider": "unsplash",
             "queries": [
-              "Lahden kaupungintalo",
-              "Lahti City Hall",
-              "Lahti town hall Finland exterior"
+              "Presidentinlinna Helsinki",
+              "Presidential Palace Helsinki",
+              "Helsinki Presidential Palace facade"
             ]
           },
           {
-            "candidates": [],
+            "candidates": [
+              {
+                "approved": true,
+                "fit_score": 8,
+                "image_sha256": "0c5261a905e8f6b823ef240cfc14cffcd8d6b298f5441e07001b39aac6ebaee7",
+                "license": "CC BY-SA 3.0",
+                "reason": "The visible facade matches the selected palace concept, and the supplied institutional context connects it concretely to the president discussed in the article. It provides institutional context without documenting the call, meeting or missile incident.",
+                "source_url": "https://commons.wikimedia.org/wiki/File:PresidentialPalaceHelsinkiApr2007.JPG"
+              }
+            ],
             "concept_rank": 1,
-            "outcome": "no_qualifying_candidate",
+            "outcome": "accepted",
             "provider": "wikimedia",
             "queries": [
-              "Lahden kaupungintalo",
-              "Lahti City Hall",
-              "Lahti town hall Finland exterior"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 1,
-            "outcome": "no_qualifying_candidate",
-            "provider": "google",
-            "queries": [
-              "Lahden kaupungintalo",
-              "Lahti City Hall",
-              "Lahti town hall Finland exterior"
+              "Presidentinlinna Helsinki",
+              "Presidential Palace Helsinki",
+              "Helsinki Presidential Palace facade"
             ]
           },
           {
@@ -6666,9 +6690,86 @@
             "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "stack of invoices desk",
-              "envelopes and laptop",
-              "paper stack office desk"
+              "Valtioneuvoston linna Helsinki",
+              "Government Palace Helsinki",
+              "Valtioneuvoston linna Senaatintori"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 2,
+            "outcome": "no_qualifying_candidate",
+            "provider": "unsplash",
+            "queries": [
+              "Valtioneuvoston linna Helsinki",
+              "Government Palace Helsinki",
+              "Valtioneuvoston linna Senaatintori"
+            ]
+          },
+          {
+            "candidates": [
+              {
+                "approved": false,
+                "fit_score": 5,
+                "image_sha256": "125b4c3d86604cae279e6c64a2b694b993c0b7a5463de864707602f6e9a1b2a9",
+                "license": "CC BY 4.0",
+                "reason": "The photograph provides historical civic-square context, but does not establish the selected Government Palace scene or concretely illustrate the presidential call or security-policy meeting. The required yellow facade is not visibly verifiable in monochrome, and the building's identity is not established by the supplied square-level metadata. One ",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Senaatintori%20-%20ser850220%20-%20hkm.HKMS000005-km0000nuzh.jpg"
+              },
+              {
+                "approved": false,
+                "fit_score": 7,
+                "image_sha256": "ca82029393f27cad3aff31fed1d503d76a460de1b02d9e67a36b7c8870646212",
+                "license": "CC BY 4.0",
+                "reason": "The visible architecture is compatible with the identified Government Palace, giving concrete institutional context to the government statement in the article. However, the monochrome photograph cannot establish the required yellow facade with white columns, and it does not document the call or meeting. One or more required concept elements are not",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Valtioneuvoston%20linna%20(Snellmaninkatu%201)%20Tuomiokirkon%20portailta%20n%C3%A4htyn%C3%A4%20-%20N212518%20-%20hkm.HKMS000005-00000zkb.jpg"
+              },
+              {
+                "approved": false,
+                "fit_score": 7,
+                "image_sha256": "ad876b80fe7820c52800f57ebbd930e561aeff4bcb2655c490117053b6119207",
+                "license": "CC BY 4.0",
+                "reason": "The visible building is compatible with the supplied Government Palace identity and provides institutional context for the article's government statement. However, the monochrome pixels cannot establish the required yellow facade and white columns, and the historical scene does not document the reported call or meeting. One or more required concept",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Senaatintalo%20(%3D%20Valtioneuvoston%20linna)%20-%20N87668%20-%20hkm.HKMS000005-km0033j4.jpg"
+              },
+              {
+                "approved": false,
+                "fit_score": 6,
+                "image_sha256": "8c7fcf7499940b3308a38067c1dc4c7c367401c69c0fce853f22d6f45c10b677",
+                "license": "CC BY 4.0",
+                "reason": "The background building is compatible with the selected institutional setting, but the main subject is a crowd, which the concept explicitly excludes. The monochrome pixels cannot establish the required yellow facade, and the gathering does not visibly illustrate the article's phone call, security meeting or missile investigation. One or more requi",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Senaatintori%20-%20ser530312%20-%20hkm.HKMS000005-km0000np3p.jpg"
+              }
+            ],
+            "concept_rank": 2,
+            "outcome": "unavailable",
+            "provider": "wikimedia",
+            "queries": [
+              "Valtioneuvoston linna Helsinki",
+              "Government Palace Helsinki",
+              "Valtioneuvoston linna Senaatintori"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 2,
+            "outcome": "no_qualifying_candidate",
+            "provider": "google",
+            "queries": [
+              "Valtioneuvoston linna Helsinki",
+              "Government Palace Helsinki",
+              "Valtioneuvoston linna Senaatintori"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 3,
+            "outcome": "no_qualifying_candidate",
+            "provider": "pexels",
+            "queries": [
+              "corded desk telephone",
+              "black telephone wooden desk",
+              "lankapuhelin työpöydällä"
             ]
           },
           {
@@ -6676,312 +6777,261 @@
               {
                 "approved": false,
                 "fit_score": 6,
-                "image_sha256": "6369563086b6d9ef331277f0c2dac18c6725194d9a80558f17e1da4bb0d9dfe7",
+                "image_sha256": "53b0e280d27a578c9014618a0409e7f8a79d7c8734ac0d7ef4e6f25f9d562525",
                 "license": "Unsplash License",
-                "reason": "The paper stack provides context for the article's invoices, but the selected scene requires a closed laptop on a desk, which is absent. The blurred documents cannot be verified as invoices or connected to the reported data breach. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/a-close-up-of-a-stack-of-papers-3CLPBgNuX40?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 4,
-                "image_sha256": "c3498dcb34e3b42018e7f047281f49bc846659d7966d8eede81b994475e78543",
-                "license": "Unsplash License",
-                "reason": "The paper stack has only a broad connection to billing paperwork; nothing visible identifies invoices or a financial system. Neither folded papers with envelopes nor a closed laptop is clearly present, so the selected scene is not depicted. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/stack-of-papers-V29UWcALNko?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The telephone provides contextual relevance to the reported presidential call but does not establish a connection to that call. The desk surface is dark and smooth, with no clearly visible wood grain, so the required polished wooden desk is not demonstrated. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/black-ip-desk-phone-on-black-wooden-table-Dkn8-zPIbwo?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
                 "fit_score": 5,
-                "image_sha256": "41c3e874eca6e9fe22f35185247b1d3be0212def89b3f0561c2141aa59379d5c",
+                "image_sha256": "a0f59df81f1422885b1f802e7af43635a52cb283188a52b5392dd7baa7ec5369",
                 "license": "Unsplash License",
-                "reason": "The papers broadly relate to administrative paperwork, but nothing visible identifies them as purchase invoices or connects them concretely to the data breach. The selected scene is incomplete: folded papers and envelopes are not clearly present, and the required closed laptop is absent. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/stack-of-papers-marked-with-colorful-sticky-tabs-81ikZZG7_AA?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The handset loosely relates to the presidential phone call mentioned in the article, but it is only a generic communication object. The selected scene requires a complete corded desk telephone and a polished wooden desk; neither is visible. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/black-corded-telephone-4SNUcHPiC8c?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
-                "fit_score": 4,
-                "image_sha256": "2e196f4b595622dbbd771a630c3e1c686e9ca25d9b8ae35d76ccad1f7675c1e6",
+                "fit_score": 5,
+                "image_sha256": "b4d04e41dbad89825f2c0aa2cdb7ce98cee1fc1686ff742b79df860d34e9ca91",
                 "license": "Unsplash License",
-                "reason": "The desk provides only broad office context for the article about leaked municipal invoice data. The main visible stack consists of books rather than folded papers and envelopes, and the required closed laptop is absent. Visible printed text also conflicts with the selected concept. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/desk-with-books-papers-and-calculator-in-tray-rBpTZ6msfgs?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The telephone broadly relates to the presidential phone call, but it does not establish a concrete connection to that call or the missile incident. The wooden surface is visibly worn rather than a polished desk, so the selected concept is only partially present. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/brown-rotary-dial-telephone-in-gray-painted-room-goholCAVTRs?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 5,
+                "image_sha256": "2d27868b3a8ec42dd6e7612dcc42a2e07f9bb6cf0f89430e297c40018f877a6f",
+                "license": "Unsplash License",
+                "reason": "The telephone broadly relates to the presidential phone call mentioned in the article, but does not establish a concrete connection to that call. The selected concept requires a polished wooden desk, which is absent; the handset also lies off the telephone base. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/red-corded-home-phone-Jdpvhn6xA0w?utm_source=uutistenlukija&utm_medium=referral"
               }
             ],
-            "concept_rank": 2,
+            "concept_rank": 3,
             "outcome": "no_qualifying_candidate",
             "provider": "unsplash",
             "queries": [
-              "stack of invoices desk",
-              "envelopes and laptop",
-              "paper stack office desk"
+              "corded desk telephone",
+              "black telephone wooden desk",
+              "lankapuhelin työpöydällä"
             ]
           },
           {
             "candidates": [],
-            "concept_rank": 2,
+            "concept_rank": 3,
             "outcome": "no_qualifying_candidate",
             "provider": "wikimedia",
             "queries": [
-              "stack of invoices desk",
-              "envelopes and laptop",
-              "paper stack office desk"
+              "corded desk telephone",
+              "black telephone wooden desk",
+              "lankapuhelin työpöydällä"
             ]
           },
           {
             "candidates": [],
-            "concept_rank": 2,
+            "concept_rank": 3,
             "outcome": "no_qualifying_candidate",
             "provider": "google",
             "queries": [
-              "stack of invoices desk",
-              "envelopes and laptop",
-              "paper stack office desk"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 3,
-            "outcome": "no_qualifying_candidate",
-            "provider": "pexels",
-            "queries": [
-              "server rack cables",
-              "network cables closeup",
-              "data center server rack"
-            ]
-          },
-          {
-            "candidates": [
-              {
-                "approved": false,
-                "fit_score": 6,
-                "image_sha256": "b27b5f63d99c8dbd23f148da5e20a28f566e6c18c19da30e7813ac3aeee57e7d",
-                "license": "Unsplash License",
-                "reason": "The rack and connected cables match the selected scene, but the photograph shows generic network infrastructure with no visible connection to the affected financial administration system or data breach. Its relationship to the article is contextual. Readable equipment labels also conflict with the concept's exclusions.",
-                "source_url": "https://unsplash.com/photos/fiber-optic-cables-in-network-switch-eVWWr6nmDf8?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 7,
-                "image_sha256": "81541c31a5fd76c37fd9dddefc11276bd5b2b736aa3689e8f0cfd4031701b66b",
-                "license": "Unsplash License",
-                "reason": "The image clearly depicts the selected server rack and connected network cables, but offers only generic context for the breach affecting Lahti's financial administration provider. Nothing visible connects this equipment to the affected system. Visible labels and logos also conflict with the concept's exclusions.",
-                "source_url": "https://unsplash.com/photos/a-rack-of-servers-in-a-server-room-2JJ3wBHu4_0?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 7,
-                "image_sha256": "7129331655da11ae904aac9dee2643c72d57311470dfbe46eab4e338127eedb9",
-                "license": "Unsplash License",
-                "reason": "The rack and connected cables match the selected scene, but provide only general context for the breach affecting Lahti's financial administration provider. Nothing visible connects the equipment to that provider or the affected system. Strong green lighting also differs from the concept's neutral lighting.",
-                "source_url": "https://unsplash.com/photos/a-rack-of-electronic-equipment-in-a-dark-room-OnI_TNcIv9U?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": true,
-                "fit_score": 8,
-                "image_sha256": "39f0cd56911f53a0c9d29401a8f399bca304f21c9cad1325fc738fdfbe05b8b5",
-                "license": "Unsplash License",
-                "reason": "The rack and connected network cables clearly match the selected concept and illustrate the technical infrastructure associated with the breached information system. The image does not establish that this equipment belongs to Lahti or its provider. Strong green lighting differs from the intended neutral lighting, and small equipment labels are visi",
-                "source_url": "https://unsplash.com/photos/a-close-up-of-a-rack-of-computer-equipment-eqd0f78u9nI?utm_source=uutistenlukija&utm_medium=referral"
-              }
-            ],
-            "concept_rank": 3,
-            "outcome": "accepted",
-            "provider": "unsplash",
-            "queries": [
-              "server rack cables",
-              "network cables closeup",
-              "data center server rack"
+              "corded desk telephone",
+              "black telephone wooden desk",
+              "lankapuhelin työpöydällä"
             ]
           }
         ],
         "selected": {
-          "concept_rank": 3,
+          "concept_rank": 1,
           "fit_score": 8,
-          "image_sha256": "39f0cd56911f53a0c9d29401a8f399bca304f21c9cad1325fc738fdfbe05b8b5",
+          "image_sha256": "0c5261a905e8f6b823ef240cfc14cffcd8d6b298f5441e07001b39aac6ebaee7",
           "kind": "real"
         },
         "version": "article-first-v1"
       },
-      "source_url": "https://unsplash.com/photos/a-close-up-of-a-rack-of-computer-equipment-eqd0f78u9nI?utm_source=uutistenlukija&utm_medium=referral",
+      "sha256": "0c5261a905e8f6b823ef240cfc14cffcd8d6b298f5441e07001b39aac6ebaee7",
+      "source_url": "https://commons.wikimedia.org/wiki/File:PresidentialPalaceHelsinkiApr2007.JPG",
       "stock_provenance": {
-        "download_tracking": {
-          "successful": true,
-          "url": "https://api.unsplash.com/photos/eqd0f78u9nI/download?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxMHx8c2VydmVyJTIwcmFjayUyMGNhYmxlc3xlbnwwfDB8fHwxNzk4NDU1OTM3fDA"
+        "attribution": {
+          "changes": "Tallennettu JPEG-muodossa; kuvan sisältöä ei muokattu.",
+          "title": "PresidentialPalaceHelsinkiApr2007.JPG"
         },
-        "image_url": "https://images.unsplash.com/photo-1680992046615-065f58bcb4d8?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxMHx8c2VydmVyJTIwcmFjayUyMGNhYmxlc3xlbnwwfDB8fHwxNzk4NDU1OTM3fDA&w=1536&q=80&fm=jpg&fit=crop",
-        "photo_id": "eqd0f78u9nI",
-        "photo_url": "https://unsplash.com/photos/a-close-up-of-a-rack-of-computer-equipment-eqd0f78u9nI?utm_source=uutistenlukija&utm_medium=referral",
-        "photographer": "Tyler",
-        "photographer_url": "https://unsplash.com/@tylergm?utm_source=uutistenlukija&utm_medium=referral",
-        "provider": "unsplash",
-        "query": "server rack cables",
-        "retrieved_at": "2026-12-29T20:35:35Z"
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/PresidentialPalaceHelsinkiApr2007.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "photo_id": "wikimedia-2981670",
+        "photo_url": "https://commons.wikimedia.org/wiki/File:PresidentialPalaceHelsinkiApr2007.JPG",
+        "photographer": "Matthew Ross ( Matthewross )",
+        "photographer_url": "https://commons.wikimedia.org/wiki/File:PresidentialPalaceHelsinkiApr2007.JPG",
+        "provider": "wikimedia",
+        "query": "Presidential Palace Helsinki",
+        "retrieved_at": "2026-12-30T06:05:28Z"
       },
-      "stock_provenance_sha256": "305b023255a84ad1abefa5a2eacfa9967fe21d341b9abb71e54f36ec365838d6",
-      "url": "https://images.unsplash.com/photo-1680992046615-065f58bcb4d8?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxMHx8c2VydmVyJTIwcmFjayUyMGNhYmxlc3xlbnwwfDB8fHwxNzk4NDU1OTM3fDA&w=1536&q=80&fm=jpg&fit=crop"
+      "stock_provenance_sha256": "f0c8fc6285013f564e27c9980df3ba010853b409a05fe0d15559208f0ee606de",
+      "url": "https://uutistenlukija.fi/media/0c5261a905e8f6b823ef240cfc14cffcd8d6b298f5441e07001b39aac6ebaee7.jpg"
     },
     "publication_basis": {
       "policy": "official-text-v1",
       "policy_sha256": "e6e187c894b26bbafe14e2ba7f64b4f68d69be7673a929c4121d9b8e39e6e838",
-      "provider": "epressi",
+      "provider": "valtioneuvosto",
       "related_sources": 0,
-      "source_fields_sha256": "cd7e62818f1b08f0f7ede2a72f10699faa777966104e82fa1234f486a79ab410",
-      "source_sha256": "8b079f2c79425e9aec7450b5d038635b1927d1952c69f87b45a80308c38924db"
+      "source_fields_sha256": "eee69ddcff76348374784f4df190d41b479ff4844332900f492f22d4e4dfe349",
+      "source_sha256": "0fd7521be4d883e48154bdc89cd27e1cd0c39af0579761047fdfae1bbe5e9bb5"
     },
     "sources": [
       {
         "id": "A",
-        "published_at": "2026-12-29T13:49:00+02:00",
-        "publisher": "Lahden kaupunki / ePressi",
+        "published_at": "2026-12-29T15:15+0200",
+        "publisher": "Valtioneuvoston kanslia",
         "reuse": {
           "changes": "Itsenäinen suomenkielinen uutisteksti; lähteen tietoja on tiivistetty.",
-          "license": "Owner-approved 2026-10-22 publication basis: press releases distributed via ePressi to media for publication; ePressi states no explicit reuse grant; release-specific restrictions are checked and images are excluded",
-          "notice": "Lähde: <julkaisija> / ePressi",
-          "url": "https://www.epressi.com/"
+          "license": "Valtioneuvoston sivuston käyttöehdot: tekstiaineiston käyttö ja siihen linkitys on sallittu hyvän tavan mukaisissa asiayhteyksissä, kun lähde mainitaan; aineiston käytöstä kaupalliseen tarkoitukseen on sovittava erikseen",
+          "license_url": "https://valtioneuvosto.fi/tietoa-sivustosta",
+          "notice": "Lähde: Valtioneuvosto. Tekstin uudelleenkäyttö sallittu lähde mainiten; kaupallinen käyttö vaatii erillisen sopimuksen.",
+          "url": "https://valtioneuvosto.fi/tietoa-sivustosta"
         },
-        "text": "Lahden kaupungin ostolaskujen käsittelyssä ja maksamisessa esiintyy edelleen viivästyksiä taloushallinnon järjestelmätoimittajaan kohdistuneen tietomurron vuoksi.\nTämänhetkinen arvio on, että ostolaskujen käsittelyjärjestelmä saadaan takaisin käyttöön tämän viikon aikana. Osa laskuista on saatu maksettua poikkeusjärjestelyjen avulla. Viivästyneet maksut pyritään saamaan toimittajille mahdollisimman pikaisesti.\nAlustavien tietojen mukaan tietomurron yhteydessä ulkopuolisten haltuun on saattanut päätyä myös Lahden kaupungin lasku-, toimittaja-, ostotilaus- ja käyttäjätietoja. Toistaiseksi ei ole voitu yksilöidä, mitä tietoja ulkopuolisten haltuun on mahdollisesti päätynyt.\nLahden kaupunki jatkaa tietomurron vaikutusten selvittämistä yhteistyössä taloushallinnon palveluntarjoajan kanssa. Tiedotamme tilanteesta lisää verkkosivuillamme, kun uutta, vahvistettua tietoa on saatavilla.\nLahden kaupunki on tehnyt asiasta ilmoituksen tietosuojavaltuutetulle.\nPahoittelemme tilanteesta aiheutuvaa haittaa ja mahdollisia viivästyksiä.\nLisätietoja:\nLahden kaupungin talousjohtaja Tiina Wahlman, p. 050 383 6502, sähköposti etunimi.sukunimi (at) lahti.fi",
-        "title": "Lahden kaupungin ostolaskujen maksamisessa edelleen viivettä",
-        "url": "https://www.epressi.com/tiedotteet/kaupungit-ja-kunnat/lahden-kaupungin-ostolaskujen-maksamisessa-edelleen-viivetta.html"
+        "text": "TP-UTVA käsitteli venäläisen risteilyohjuksen tapausta sekä Kuuban tilannetta\nvaltioneuvoston kanslia\nJulkaisuajankohta 29.12.2026 15.15\nTyyppi:Tiedote\nTasavallan presidentti ja valtioneuvoston ulko- ja turvallisuuspoliittinen ministerivaliokunta saivat katsauksen 23.12.2026 alasammuttuun venäläiseen risteilyohjukseen liittyvään viranomaistutkintaan.\nTasavallan presidentti kertoi valiokunnalle puhelustaan Venäjän presidentti Vladimir Putinin kanssa, jossa Venäjä myönsi vastuunsa ja vakuutti toimivansa vastaavien tapahtumien välttämiseksi.\nLisäksi TP-UTVA keskusteli Yhdysvaltojen Kuubaan kohdistamista sotilaallisista toimista.\nLisätietoja: Osastopäällikkö Petri Hakkarainen, ulkoministeriö p. 0295 351 130\nValtioneuvoston sähköpostiosoitteet ovat muotoa [email protected].\nKuuba Venäjä ulko- ja turvallisuuspoliittinen ministerivaliokunta ulko- ja turvallisuuspolitiikka valtioneuvoston kanslia valtiot viranomaiset",
+        "title": "TP-UTVA käsitteli venäläisen risteilyohjuksen tapausta sekä Kuuban tilannetta",
+        "url": "https://valtioneuvosto.fi/-/tp-utva-kasitteli-venalaisen-risteilyohjuksen-tapausta-seka-kuuban-tilannetta"
       }
     ],
-    "story_key": "url:https://www.epressi.com/tiedotteet/kaupungit-ja-kunnat/lahden-kaupungin-ostolaskujen-maksamisessa-edelleen-viivetta.html",
+    "story_key": "url:https://valtioneuvosto.fi/-/tp-utva-kasitteli-venalaisen-risteilyohjuksen-tapausta-seka-kuuban-tilannetta",
     "supporting_documents": [
       {
         "id": "RIGHTS",
-        "purpose": "owner-approved press-wire publication basis; not a platform grant, news or image evidence",
-        "retrieved_at": "2026-12-29T20:33:44.911634+00:00",
-        "sha256": "f5c20062b1050660bba049efe747512fec54b77ceb24ecf019619388f1934bbf",
-        "text": "owner-approved 2026-10-22: press releases distributed via ePressi to media for publication",
-        "url": "https://www.epressi.com/"
+        "purpose": "text reuse permission; not news or image evidence",
+        "retrieved_at": "2026-12-30T06:04:47.354789+00:00",
+        "sha256": "1e9e4206bb6b4a8ef2da085a93f2cecd31f08143b9f855f6b71f212847acbc57",
+        "text": "Tekijänoikeudet\nValtioneuvoston kanslialla tai muulla aineiston yhteydessä ilmoitetulla tiedontuottajalla on oikeudet sivustossa julkaistavaan teksti- ja kuva-aineistoon. Tekstiaineiston käyttö ja siihen linkitys on sallittu hyvän tavan mukaisissa asiayhteyksissä, kun lähde mainitaan. Aineiston käytöstä kaupalliseen tarkoitukseen on sovittava erikseen.\nValtioneuvoston kuvia välitetään Creative Commons -lisensseillä valtioneuvoston aineistopankissa ja Flickr-kuvapalvelussa. Niissä tarjottavat kuvat on tarkoitettu vapaaseen viestinnälliseen käyttöön. Kuvien tarkat käyttöehdot on ilmoitettu kunkin kuvan kohdalla.\n",
+        "url": "https://valtioneuvosto.fi/tietoa-sivustosta"
       }
     ]
   },
   "draft": {
     "category": "Kotimaa",
     "image": {
-      "alt": "Kuvituskuva: Laitekaapin verkkolaitteisiin on kytketty runsaasti kaapeleita vihreässä valaistuksessa.",
+      "alt": "Kuvituskuva: Vaalea uusklassinen rakennus valkoisine pylväineen ja kolmiopäätyineen sijaitsee rantakadun varrella.",
       "caption": "Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.",
       "classifier_output": {
         "category": "Kotimaa",
         "concepts": [
           {
-            "depictable_scene": "Lahden kaupungintalon punatiilinen julkisivu ja torni ulkoa päivänvalossa kuvattuna.",
+            "depictable_scene": "Presidentinlinnan vaalea uusklassinen julkisivu pylväineen Helsingin Kauppatorin laidalla päivänvalossa, kuvattuna kadun tai meren puolelta.",
             "must_avoid": [
-              "other cities' town halls",
-              "identifiable people as main subject",
-              "generated imitation of the real building"
+              "other palaces or foreign government buildings",
+              "missiles, explosions or destruction",
+              "festive crowds or parades"
             ],
             "must_show": [
-              "Lahti City Hall exterior",
-              "red brick facade with tower"
+              "pale neoclassical palace facade with columns"
             ],
             "rank": 1,
             "safe_to_generate": false,
             "search_queries": [
-              "Lahden kaupungintalo",
-              "Lahti City Hall",
-              "Lahti town hall Finland exterior",
-              "Lahti kaupungintalo torni"
+              "Presidentinlinna Helsinki",
+              "Presidential Palace Helsinki",
+              "Helsinki Presidential Palace facade",
+              "Presidentinlinna Kauppatori julkisivu"
             ],
-            "subject": "Lahden kaupungin kaupungintalo"
+            "subject": "Presidentti ja Presidentinlinna Helsingissä"
           },
           {
-            "depictable_scene": "Pino taitettuja paperiarkkeja ja avattuja kirjekuoria toimistopöydällä suljetun kannettavan tietokoneen vieressä, pehmeä luonnonvalo ikkunasta. Paperien pinnat näkyvät viistosti ja epätarkkoina.",
+            "depictable_scene": "Valtioneuvoston linnan pitkä keltainen uusklassinen julkisivu, valkoiset pylväät ja kupoli Helsingin Senaatintorin reunalla.",
             "must_avoid": [
-              "people, faces, hands or other body parts",
-              "readable text, numbers or logos",
-              "charts, graphs, bars and curves",
-              "hooded hacker imagery",
-              "cash or banknotes"
+              "Helsinki Cathedral as the main subject",
+              "missiles, explosions or destruction",
+              "demonstrations or crowds"
             ],
             "must_show": [
-              "stack of folded papers and envelopes",
-              "closed laptop on desk"
+              "long yellow neoclassical facade with white columns"
             ],
             "rank": 2,
-            "safe_to_generate": true,
+            "safe_to_generate": false,
             "search_queries": [
-              "stack of invoices desk",
-              "envelopes and laptop",
-              "paper stack office desk",
-              "laskut kirjekuoret pöydällä"
+              "Valtioneuvoston linna Helsinki",
+              "Government Palace Helsinki",
+              "Valtioneuvoston linna Senaatintori",
+              "Helsinki Government Palace facade"
             ],
-            "subject": "Ostolaskut ja laskuja pinossa toimistopöydällä"
+            "subject": "Valtioneuvoston kanslia ja Valtioneuvoston linna"
           },
           {
-            "depictable_scene": "Lähikuva metallisesta palvelinkaapista, jonka laitteisiin on kytketty verkkokaapeleita. Laitteiden pienet merkkivalot hehkuvat hillitysti konesalin neutraalissa valaistuksessa.",
+            "depictable_scene": "Tumma pöytäpuhelin, jonka luuri lepää paikallaan ja kierrejohto kaartuu kiillotetulla puisella työpöydällä. Pehmeä talvinen päivänvalo tulee sivulta, ja taustalla näkyy epäterävänä tyhjä nahkatuoli.",
             "must_avoid": [
               "people, faces, hands or other body parts",
-              "readable text, labels or logos",
-              "charts, graphs, bars and curves",
-              "hooded hacker imagery",
-              "skulls or padlock symbols"
+              "readable text, logos, flags or emblems",
+              "missiles, weapons or explosions",
+              "charts, graphs, bars and curves"
             ],
             "must_show": [
-              "server rack",
-              "network cables plugged into equipment"
+              "corded desk telephone with handset",
+              "polished wooden desk"
             ],
             "rank": 3,
             "safe_to_generate": true,
             "search_queries": [
-              "server rack cables",
-              "network cables closeup",
-              "data center server rack",
-              "palvelinkaappi verkkokaapelit"
+              "corded desk telephone",
+              "black telephone wooden desk",
+              "lankapuhelin työpöydällä",
+              "office telephone handset closeup"
             ],
-            "subject": "tietomurto ja järjestelmän palvelinlaitteet"
+            "subject": "Venäjä vakuutti puhelussa: lankapuhelin työpöydällä"
           }
         ],
         "version": "article-first-v1"
       },
-      "credit": "Photo by Tyler on Unsplash",
+      "credit": "Photo by Matthew Ross ( Matthewross ) on Wikimedia Commons",
       "depicted": null,
       "generated": false,
-      "hotlink": true,
-      "license": "Unsplash License",
-      "license_url": "https://unsplash.com/license",
+      "hotlink": false,
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "local_path": "media/0c5261a905e8f6b823ef240cfc14cffcd8d6b298f5441e07001b39aac6ebaee7.jpg",
       "pixel_review": {
-        "alt_fi": "Laitekaapin verkkolaitteisiin on kytketty runsaasti kaapeleita vihreässä valaistuksessa.",
+        "alt_fi": "Vaalea uusklassinen rakennus valkoisine pylväineen ja kolmiopäätyineen sijaitsee rantakadun varrella.",
         "approved": true,
-        "article_text_sha256": "33531f14abe40bb70b8d1551f58f2818221263465c7e2e95a5b1b77ece9ff131",
-        "concept_sha256": "125035d0916061ae93b1f8dff5646a0c12066fae35537243edcfc8c50af3b66a",
-        "description": "A dark equipment rack contains rows of ports with numerous network cables plugged in, small indicator lights, and strong green lighting. No people are visible.",
+        "article_text_sha256": "b0bfe1ed889a21c97da24c29f8fcc9eabe99f36260f7907e96c0fecc9bf4aaa9",
+        "concept_sha256": "7b5379ed6355dc3cf30a85ead176db24abd575961353c927148de8e8210f7537",
+        "description": "A pale neoclassical building with tall white columns and a triangular pediment stands behind an iron fence beside a waterfront street. Cars and a few people are visible.",
         "fit_score": 8,
-        "image_sha256": "39f0cd56911f53a0c9d29401a8f399bca304f21c9cad1325fc738fdfbe05b8b5",
+        "image_sha256": "0c5261a905e8f6b823ef240cfc14cffcd8d6b298f5441e07001b39aac6ebaee7",
         "model": "codex-oauth:gpt-6.1-sol",
         "must_show_visible": [
-          true,
           true
         ],
-        "no_people": true,
-        "reason": "The rack and connected network cables clearly match the selected concept and illustrate the technical infrastructure associated with the breached information system. The image does not establish that this equipment belongs to Lahti or its provider. Strong green lighting differs from the intended neutral lighting, and small equipment labels are visible.",
-        "reviewed_at": "2026-12-29T20:35:54.048728+00:00",
-        "text_audit": {
-          "examples": [],
-          "readable_text_present": false
-        }
+        "no_people": false,
+        "reason": "The visible facade matches the selected palace concept, and the supplied institutional context connects it concretely to the president discussed in the article. It provides institutional context without documenting the call, meeting or missile incident.",
+        "reviewed_at": "2026-12-30T06:05:36.705831+00:00",
+        "source_context": {
+          "image_sha256": "0c5261a905e8f6b823ef240cfc14cffcd8d6b298f5441e07001b39aac6ebaee7",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "photo_id": "wikimedia-2981670",
+          "photo_url": "https://commons.wikimedia.org/wiki/File:PresidentialPalaceHelsinkiApr2007.JPG",
+          "photographer": "Matthew Ross ( Matthewross )",
+          "provider": "wikimedia",
+          "title": "PresidentialPalaceHelsinkiApr2007.JPG"
+        },
+        "source_context_sha256": "8e3fc966213fb92673412f207316bbf792a1fef971464a3eccb0cae0e1a5889a"
       },
       "pixels": {
-        "height": 864,
+        "height": 1445,
         "mode": "RGB",
-        "variance": 2612.6,
-        "width": 1536
+        "variance": 4355.8,
+        "width": 1920
       },
       "relevance_check": {
         "accepted": true,
-        "evidence": "A dark equipment rack contains rows of ports with numerous network cables plugged in, small indicator lights, and strong green lighting. No people are visible.",
+        "evidence": "A pale neoclassical building with tall white columns and a triangular pediment stands behind an iron fence beside a waterfront street. Cars and a few people are visible.",
         "matched": [
-          "cables",
-          "equipment",
-          "network",
-          "plugged",
-          "rack"
+          "columns",
+          "neoclassical",
+          "pale"
         ],
         "method": "vision",
         "reason": "Exact-pixel full-article score meets the 8/10 threshold"
       },
       "selection_evidence": {
-        "article_text_sha256": "33531f14abe40bb70b8d1551f58f2818221263465c7e2e95a5b1b77ece9ff131",
-        "decision_sha256": "42aa46230648ca179d0687dc0b0bf2328453430a96c5f308ed7397f265f18bf6",
+        "article_text_sha256": "b0bfe1ed889a21c97da24c29f8fcc9eabe99f36260f7907e96c0fecc9bf4aaa9",
+        "decision_sha256": "cee41865ab8d4d9b290795d5a6dd973a758247210c0b84d66abacfbbfa02163e",
         "minimum_real_fit": 8,
         "searches": [
           {
@@ -6990,9 +7040,9 @@
             "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "Lahden kaupungintalo",
-              "Lahti City Hall",
-              "Lahti town hall Finland exterior"
+              "Presidentinlinna Helsinki",
+              "Presidential Palace Helsinki",
+              "Helsinki Presidential Palace facade"
             ]
           },
           {
@@ -7001,31 +7051,29 @@
             "outcome": "no_qualifying_candidate",
             "provider": "unsplash",
             "queries": [
-              "Lahden kaupungintalo",
-              "Lahti City Hall",
-              "Lahti town hall Finland exterior"
+              "Presidentinlinna Helsinki",
+              "Presidential Palace Helsinki",
+              "Helsinki Presidential Palace facade"
             ]
           },
           {
-            "candidates": [],
+            "candidates": [
+              {
+                "approved": true,
+                "fit_score": 8,
+                "image_sha256": "0c5261a905e8f6b823ef240cfc14cffcd8d6b298f5441e07001b39aac6ebaee7",
+                "license": "CC BY-SA 3.0",
+                "reason": "The visible facade matches the selected palace concept, and the supplied institutional context connects it concretely to the president discussed in the article. It provides institutional context without documenting the call, meeting or missile incident.",
+                "source_url": "https://commons.wikimedia.org/wiki/File:PresidentialPalaceHelsinkiApr2007.JPG"
+              }
+            ],
             "concept_rank": 1,
-            "outcome": "no_qualifying_candidate",
+            "outcome": "accepted",
             "provider": "wikimedia",
             "queries": [
-              "Lahden kaupungintalo",
-              "Lahti City Hall",
-              "Lahti town hall Finland exterior"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 1,
-            "outcome": "no_qualifying_candidate",
-            "provider": "google",
-            "queries": [
-              "Lahden kaupungintalo",
-              "Lahti City Hall",
-              "Lahti town hall Finland exterior"
+              "Presidentinlinna Helsinki",
+              "Presidential Palace Helsinki",
+              "Helsinki Presidential Palace facade"
             ]
           },
           {
@@ -7034,9 +7082,86 @@
             "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "stack of invoices desk",
-              "envelopes and laptop",
-              "paper stack office desk"
+              "Valtioneuvoston linna Helsinki",
+              "Government Palace Helsinki",
+              "Valtioneuvoston linna Senaatintori"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 2,
+            "outcome": "no_qualifying_candidate",
+            "provider": "unsplash",
+            "queries": [
+              "Valtioneuvoston linna Helsinki",
+              "Government Palace Helsinki",
+              "Valtioneuvoston linna Senaatintori"
+            ]
+          },
+          {
+            "candidates": [
+              {
+                "approved": false,
+                "fit_score": 5,
+                "image_sha256": "125b4c3d86604cae279e6c64a2b694b993c0b7a5463de864707602f6e9a1b2a9",
+                "license": "CC BY 4.0",
+                "reason": "The photograph provides historical civic-square context, but does not establish the selected Government Palace scene or concretely illustrate the presidential call or security-policy meeting. The required yellow facade is not visibly verifiable in monochrome, and the building's identity is not established by the supplied square-level metadata. One ",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Senaatintori%20-%20ser850220%20-%20hkm.HKMS000005-km0000nuzh.jpg"
+              },
+              {
+                "approved": false,
+                "fit_score": 7,
+                "image_sha256": "ca82029393f27cad3aff31fed1d503d76a460de1b02d9e67a36b7c8870646212",
+                "license": "CC BY 4.0",
+                "reason": "The visible architecture is compatible with the identified Government Palace, giving concrete institutional context to the government statement in the article. However, the monochrome photograph cannot establish the required yellow facade with white columns, and it does not document the call or meeting. One or more required concept elements are not",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Valtioneuvoston%20linna%20(Snellmaninkatu%201)%20Tuomiokirkon%20portailta%20n%C3%A4htyn%C3%A4%20-%20N212518%20-%20hkm.HKMS000005-00000zkb.jpg"
+              },
+              {
+                "approved": false,
+                "fit_score": 7,
+                "image_sha256": "ad876b80fe7820c52800f57ebbd930e561aeff4bcb2655c490117053b6119207",
+                "license": "CC BY 4.0",
+                "reason": "The visible building is compatible with the supplied Government Palace identity and provides institutional context for the article's government statement. However, the monochrome pixels cannot establish the required yellow facade and white columns, and the historical scene does not document the reported call or meeting. One or more required concept",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Senaatintalo%20(%3D%20Valtioneuvoston%20linna)%20-%20N87668%20-%20hkm.HKMS000005-km0033j4.jpg"
+              },
+              {
+                "approved": false,
+                "fit_score": 6,
+                "image_sha256": "8c7fcf7499940b3308a38067c1dc4c7c367401c69c0fce853f22d6f45c10b677",
+                "license": "CC BY 4.0",
+                "reason": "The background building is compatible with the selected institutional setting, but the main subject is a crowd, which the concept explicitly excludes. The monochrome pixels cannot establish the required yellow facade, and the gathering does not visibly illustrate the article's phone call, security meeting or missile investigation. One or more requi",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Senaatintori%20-%20ser530312%20-%20hkm.HKMS000005-km0000np3p.jpg"
+              }
+            ],
+            "concept_rank": 2,
+            "outcome": "unavailable",
+            "provider": "wikimedia",
+            "queries": [
+              "Valtioneuvoston linna Helsinki",
+              "Government Palace Helsinki",
+              "Valtioneuvoston linna Senaatintori"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 2,
+            "outcome": "no_qualifying_candidate",
+            "provider": "google",
+            "queries": [
+              "Valtioneuvoston linna Helsinki",
+              "Government Palace Helsinki",
+              "Valtioneuvoston linna Senaatintori"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 3,
+            "outcome": "no_qualifying_candidate",
+            "provider": "pexels",
+            "queries": [
+              "corded desk telephone",
+              "black telephone wooden desk",
+              "lankapuhelin työpöydällä"
             ]
           },
           {
@@ -7044,195 +7169,136 @@
               {
                 "approved": false,
                 "fit_score": 6,
-                "image_sha256": "6369563086b6d9ef331277f0c2dac18c6725194d9a80558f17e1da4bb0d9dfe7",
+                "image_sha256": "53b0e280d27a578c9014618a0409e7f8a79d7c8734ac0d7ef4e6f25f9d562525",
                 "license": "Unsplash License",
-                "reason": "The paper stack provides context for the article's invoices, but the selected scene requires a closed laptop on a desk, which is absent. The blurred documents cannot be verified as invoices or connected to the reported data breach. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/a-close-up-of-a-stack-of-papers-3CLPBgNuX40?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 4,
-                "image_sha256": "c3498dcb34e3b42018e7f047281f49bc846659d7966d8eede81b994475e78543",
-                "license": "Unsplash License",
-                "reason": "The paper stack has only a broad connection to billing paperwork; nothing visible identifies invoices or a financial system. Neither folded papers with envelopes nor a closed laptop is clearly present, so the selected scene is not depicted. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/stack-of-papers-V29UWcALNko?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The telephone provides contextual relevance to the reported presidential call but does not establish a connection to that call. The desk surface is dark and smooth, with no clearly visible wood grain, so the required polished wooden desk is not demonstrated. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/black-ip-desk-phone-on-black-wooden-table-Dkn8-zPIbwo?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
                 "fit_score": 5,
-                "image_sha256": "41c3e874eca6e9fe22f35185247b1d3be0212def89b3f0561c2141aa59379d5c",
+                "image_sha256": "a0f59df81f1422885b1f802e7af43635a52cb283188a52b5392dd7baa7ec5369",
                 "license": "Unsplash License",
-                "reason": "The papers broadly relate to administrative paperwork, but nothing visible identifies them as purchase invoices or connects them concretely to the data breach. The selected scene is incomplete: folded papers and envelopes are not clearly present, and the required closed laptop is absent. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/stack-of-papers-marked-with-colorful-sticky-tabs-81ikZZG7_AA?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The handset loosely relates to the presidential phone call mentioned in the article, but it is only a generic communication object. The selected scene requires a complete corded desk telephone and a polished wooden desk; neither is visible. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/black-corded-telephone-4SNUcHPiC8c?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
-                "fit_score": 4,
-                "image_sha256": "2e196f4b595622dbbd771a630c3e1c686e9ca25d9b8ae35d76ccad1f7675c1e6",
+                "fit_score": 5,
+                "image_sha256": "b4d04e41dbad89825f2c0aa2cdb7ce98cee1fc1686ff742b79df860d34e9ca91",
                 "license": "Unsplash License",
-                "reason": "The desk provides only broad office context for the article about leaked municipal invoice data. The main visible stack consists of books rather than folded papers and envelopes, and the required closed laptop is absent. Visible printed text also conflicts with the selected concept. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/desk-with-books-papers-and-calculator-in-tray-rBpTZ6msfgs?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The telephone broadly relates to the presidential phone call, but it does not establish a concrete connection to that call or the missile incident. The wooden surface is visibly worn rather than a polished desk, so the selected concept is only partially present. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/brown-rotary-dial-telephone-in-gray-painted-room-goholCAVTRs?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 5,
+                "image_sha256": "2d27868b3a8ec42dd6e7612dcc42a2e07f9bb6cf0f89430e297c40018f877a6f",
+                "license": "Unsplash License",
+                "reason": "The telephone broadly relates to the presidential phone call mentioned in the article, but does not establish a concrete connection to that call. The selected concept requires a polished wooden desk, which is absent; the handset also lies off the telephone base. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/red-corded-home-phone-Jdpvhn6xA0w?utm_source=uutistenlukija&utm_medium=referral"
               }
             ],
-            "concept_rank": 2,
+            "concept_rank": 3,
             "outcome": "no_qualifying_candidate",
             "provider": "unsplash",
             "queries": [
-              "stack of invoices desk",
-              "envelopes and laptop",
-              "paper stack office desk"
+              "corded desk telephone",
+              "black telephone wooden desk",
+              "lankapuhelin työpöydällä"
             ]
           },
           {
             "candidates": [],
-            "concept_rank": 2,
+            "concept_rank": 3,
             "outcome": "no_qualifying_candidate",
             "provider": "wikimedia",
             "queries": [
-              "stack of invoices desk",
-              "envelopes and laptop",
-              "paper stack office desk"
+              "corded desk telephone",
+              "black telephone wooden desk",
+              "lankapuhelin työpöydällä"
             ]
           },
           {
             "candidates": [],
-            "concept_rank": 2,
+            "concept_rank": 3,
             "outcome": "no_qualifying_candidate",
             "provider": "google",
             "queries": [
-              "stack of invoices desk",
-              "envelopes and laptop",
-              "paper stack office desk"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 3,
-            "outcome": "no_qualifying_candidate",
-            "provider": "pexels",
-            "queries": [
-              "server rack cables",
-              "network cables closeup",
-              "data center server rack"
-            ]
-          },
-          {
-            "candidates": [
-              {
-                "approved": false,
-                "fit_score": 6,
-                "image_sha256": "b27b5f63d99c8dbd23f148da5e20a28f566e6c18c19da30e7813ac3aeee57e7d",
-                "license": "Unsplash License",
-                "reason": "The rack and connected cables match the selected scene, but the photograph shows generic network infrastructure with no visible connection to the affected financial administration system or data breach. Its relationship to the article is contextual. Readable equipment labels also conflict with the concept's exclusions.",
-                "source_url": "https://unsplash.com/photos/fiber-optic-cables-in-network-switch-eVWWr6nmDf8?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 7,
-                "image_sha256": "81541c31a5fd76c37fd9dddefc11276bd5b2b736aa3689e8f0cfd4031701b66b",
-                "license": "Unsplash License",
-                "reason": "The image clearly depicts the selected server rack and connected network cables, but offers only generic context for the breach affecting Lahti's financial administration provider. Nothing visible connects this equipment to the affected system. Visible labels and logos also conflict with the concept's exclusions.",
-                "source_url": "https://unsplash.com/photos/a-rack-of-servers-in-a-server-room-2JJ3wBHu4_0?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 7,
-                "image_sha256": "7129331655da11ae904aac9dee2643c72d57311470dfbe46eab4e338127eedb9",
-                "license": "Unsplash License",
-                "reason": "The rack and connected cables match the selected scene, but provide only general context for the breach affecting Lahti's financial administration provider. Nothing visible connects the equipment to that provider or the affected system. Strong green lighting also differs from the concept's neutral lighting.",
-                "source_url": "https://unsplash.com/photos/a-rack-of-electronic-equipment-in-a-dark-room-OnI_TNcIv9U?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": true,
-                "fit_score": 8,
-                "image_sha256": "39f0cd56911f53a0c9d29401a8f399bca304f21c9cad1325fc738fdfbe05b8b5",
-                "license": "Unsplash License",
-                "reason": "The rack and connected network cables clearly match the selected concept and illustrate the technical infrastructure associated with the breached information system. The image does not establish that this equipment belongs to Lahti or its provider. Strong green lighting differs from the intended neutral lighting, and small equipment labels are visi",
-                "source_url": "https://unsplash.com/photos/a-close-up-of-a-rack-of-computer-equipment-eqd0f78u9nI?utm_source=uutistenlukija&utm_medium=referral"
-              }
-            ],
-            "concept_rank": 3,
-            "outcome": "accepted",
-            "provider": "unsplash",
-            "queries": [
-              "server rack cables",
-              "network cables closeup",
-              "data center server rack"
+              "corded desk telephone",
+              "black telephone wooden desk",
+              "lankapuhelin työpöydällä"
             ]
           }
         ],
         "selected": {
-          "concept_rank": 3,
+          "concept_rank": 1,
           "fit_score": 8,
-          "image_sha256": "39f0cd56911f53a0c9d29401a8f399bca304f21c9cad1325fc738fdfbe05b8b5",
+          "image_sha256": "0c5261a905e8f6b823ef240cfc14cffcd8d6b298f5441e07001b39aac6ebaee7",
           "kind": "real"
         },
         "version": "article-first-v1"
       },
-      "source_url": "https://unsplash.com/photos/a-close-up-of-a-rack-of-computer-equipment-eqd0f78u9nI?utm_source=uutistenlukija&utm_medium=referral",
+      "sha256": "0c5261a905e8f6b823ef240cfc14cffcd8d6b298f5441e07001b39aac6ebaee7",
+      "source_url": "https://commons.wikimedia.org/wiki/File:PresidentialPalaceHelsinkiApr2007.JPG",
       "stock_provenance": {
-        "download_tracking": {
-          "successful": true,
-          "url": "https://api.unsplash.com/photos/eqd0f78u9nI/download?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxMHx8c2VydmVyJTIwcmFjayUyMGNhYmxlc3xlbnwwfDB8fHwxNzk4NDU1OTM3fDA"
+        "attribution": {
+          "changes": "Tallennettu JPEG-muodossa; kuvan sisältöä ei muokattu.",
+          "title": "PresidentialPalaceHelsinkiApr2007.JPG"
         },
-        "image_url": "https://images.unsplash.com/photo-1680992046615-065f58bcb4d8?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxMHx8c2VydmVyJTIwcmFjayUyMGNhYmxlc3xlbnwwfDB8fHwxNzk4NDU1OTM3fDA&w=1536&q=80&fm=jpg&fit=crop",
-        "photo_id": "eqd0f78u9nI",
-        "photo_url": "https://unsplash.com/photos/a-close-up-of-a-rack-of-computer-equipment-eqd0f78u9nI?utm_source=uutistenlukija&utm_medium=referral",
-        "photographer": "Tyler",
-        "photographer_url": "https://unsplash.com/@tylergm?utm_source=uutistenlukija&utm_medium=referral",
-        "provider": "unsplash",
-        "query": "server rack cables",
-        "retrieved_at": "2026-12-29T20:35:35Z"
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/PresidentialPalaceHelsinkiApr2007.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "photo_id": "wikimedia-2981670",
+        "photo_url": "https://commons.wikimedia.org/wiki/File:PresidentialPalaceHelsinkiApr2007.JPG",
+        "photographer": "Matthew Ross ( Matthewross )",
+        "photographer_url": "https://commons.wikimedia.org/wiki/File:PresidentialPalaceHelsinkiApr2007.JPG",
+        "provider": "wikimedia",
+        "query": "Presidential Palace Helsinki",
+        "retrieved_at": "2026-12-30T06:05:28Z"
       },
-      "stock_provenance_sha256": "305b023255a84ad1abefa5a2eacfa9967fe21d341b9abb71e54f36ec365838d6",
-      "url": "https://images.unsplash.com/photo-1680992046615-065f58bcb4d8?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxMHx8c2VydmVyJTIwcmFjayUyMGNhYmxlc3xlbnwwfDB8fHwxNzk4NDU1OTM3fDA&w=1536&q=80&fm=jpg&fit=crop"
+      "stock_provenance_sha256": "f0c8fc6285013f564e27c9980df3ba010853b409a05fe0d15559208f0ee606de",
+      "url": "https://uutistenlukija.fi/media/0c5261a905e8f6b823ef240cfc14cffcd8d6b298f5441e07001b39aac6ebaee7.jpg"
     },
     "paragraphs": [
       {
         "source_ids": [
           "A"
         ],
-        "text": "Mahdollisesti vuotaneet tiedot koskevat laskuja, toimittajia, ostotilauksia ja järjestelmän käyttäjiä. Kaupunki ei ole vielä pystynyt yksilöimään, mitä tietoja ulkopuolisilla mahdollisesti on."
+        "text": "Venäjä vakuutti puhelussa myös toimivansa niin, että vastaavat tapahtumat vältetään. Valtioneuvoston kanslia kertoi asiasta tiistaina 29. joulukuuta, kuusi päivää ohjuksen alasampumisen jälkeen."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Ostolaskut ovat laskuja, joita yritykset ja muut toimittajat lähettävät kaupungille. Kaupunki arvioi saavansa niiden käsittelyjärjestelmän takaisin käyttöön tämän viikon aikana. Arvio on annettu tiistaina 29. joulukuuta, joten kyseinen viikko päättyy sunnuntaina 3. tammikuuta."
+        "text": "Viranomaiset ovat tutkineet tapausta. Presidentti ja ministerivaliokunta saivat tutkinnasta katsauksen yhteisessä kokouksessaan, josta käytetään lyhennettä TP-UTVA. Siinä presidentti ja keskeiset ministerit käsittelevät ulko- ja turvallisuuspolitiikkaa."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Osa laskuista on maksettu poikkeusjärjestelyin. Loput viivästyneet maksut kaupunki pyrkii hoitamaan mahdollisimman pian, mutta tarkkaa maksupäivää se ei ole luvannut."
-      },
-      {
-        "source_ids": [
-          "A"
-        ],
-        "text": "Kaupunki on ilmoittanut asiasta tietosuojavaltuutetulle, joka valvoo henkilötietojen käsittelyä. Murron vaikutuksia selvitetään yhdessä taloushallinnon palveluntarjoajan kanssa, ja kaupunki kertoo vahvistetuista uusista tiedoista verkkosivuillaan."
+        "text": "Kokouksessa keskusteltiin myös Yhdysvaltojen sotilaallisista toimista Kuubaa vastaan. Tiedotteessa ei kerrota, tehtiinkö kummastakaan aiheesta päätöksiä."
       }
     ],
-    "summary": "Lahden kaupungin tavarantoimittajat joutuvat yhä odottamaan maksujaan, koska kaupungin taloushallinnon järjestelmätoimittajaan on kohdistunut tietomurto. Kaupungin alustavien tietojen mukaan ulkopuolisille on saattanut päätyä myös sen omia tietoja.",
-    "title": "Lahden laskutietoja on voinut vuotaa tietomurrossa"
+    "summary": "Venäjä on myöntänyt vastuunsa 23. joulukuuta alasammutun risteilyohjuksen tapauksessa, kertoi tasavallan presidentti ulko- ja turvallisuuspoliittiselle ministerivaliokunnalle. Tieto perustuu presidentin puheluun Vladimir Putinin kanssa.",
+    "title": "Presidentti: Venäjä myönsi vastuunsa risteilyohjuksesta"
   },
   "review": {
     "approved": true,
-    "draft_sha256": "bb2bb4da86aedf6d4cd089100aa7e628ab64ae7b95d031652ff673c07010ffbc",
+    "draft_sha256": "4a39e6c382032a4fd15e561fa8063535557b98cc350a5880c6da3c2c38af4db1",
     "fixable": false,
     "reasons": [
-      "Otsikko on 50 merkkiä, alkaa paikalla ja säilyttää epävarmuuden (\"on voinut vuotaa\"). Lähde A: ulkopuolisten haltuun \"on saattanut päätyä\" Lahden kaupungin lasku-, toimittaja-, ostotilaus- ja käyttäjätietoja.",
-      "Ingressin tiedot saavat tuen lähteestä A: maksamisessa on edelleen viivästyksiä taloushallinnon järjestelmätoimittajaan kohdistuneen tietomurron vuoksi, ja tietojen päätyminen ulkopuolisille perustuu alustaviin tietoihin. Syy-yhteys on lähteen oma. \"Tavarantoimittajat\" on hieman suppeampi sana kuin lähteen \"toimittajat\", ja ingressi on yleistävä, mutta 2. ja 3. kappale täsmentävät, että toimittajia ovat yritykset ja muut laskuttajat ja että osa laskuista on jo maksettu. Tämä ei ole hylkäysperuste.",
-      "1. kappale vastaa lähdettä A: neljä tietoryhmää on lueteltu oikein, ja jutussa kerrotaan, ettei tietoja ole vielä voitu yksilöidä. \"Järjestelmän käyttäjiä\" on kohtuullinen tulkinta lähteen sanasta \"käyttäjätietoja\".",
-      "2. kappaleen arvio järjestelmän palautumisesta tämän viikon aikana on lähteestä A ja esitetty kaupungin arviona. Tiedote on julkaistu tiistaina 29.12.2026, joten viikon päättyminen sunnuntaina 3. tammikuuta on laskettu oikein. Ostolaskun selitys on neutraali yleistieto.",
-      "3. kappale vastaa lähdettä A: osa laskuista on maksettu poikkeusjärjestelyin, ja viivästyneet maksut pyritään hoitamaan mahdollisimman pikaisesti. Maininta puuttuvasta maksupäivästä on yksittäinen, lukijalle olennainen puute, ei seurantalupaus.",
-      "4. kappaleen ilmoitus tietosuojavaltuutetulle, selvitystyö palveluntarjoajan kanssa ja tiedottaminen verkkosivuilla ovat lähteessä A. Valtuutetun tehtävän lyhyt kuvaus on yleistietoa eikä lisää väitettä murrosta.",
-      "Uusi vaikutus on toimittajien maksujen jatkuva viivästyminen ja kaupungin tietojen mahdollinen päätyminen ulkopuolisille. Käytännön apua ovat järjestelmän arvioitu palautumisaika kalenteripäivään sidottuna, ostolaskun selitys ja tieto siitä, missä kaupunki tiedottaa. Vertailulukua ei ole, eikä sellaista ole keksitty.",
-      "Lähde ei ilmoita täsmällistä seuraavaa tarkistuspäivää. Ainoa ajallinen kiintopiste on arvio järjestelmän palautumisesta kuluvan viikon aikana, eikä luonnos esitä sitä varmana.",
-      "Ainoa uutislähde A on Lahden kaupungin oma ePressi-tiedote, joka riittää kaupungin omiin tietoihin. Alustavat tiedot ja arviot on esitetty kaupungin tietoina, eikä riippumatonta vahvistusta väitetä olevan. Related-lähteitä ei ole, source_ids-merkinnät ovat oikein ja RIGHTS-asiakirjaa on käytetty vain julkaisuperusteena.",
-      "Tilanne on kesken ja tiedote saman päivän, joten kyse ei ole päättyneestä häiriöstä. Kategoria Kotimaa ja rajaus Lahden kaupunkiin ovat oikeat. Teksti on omin sanoin jäsennelty, tiivis ja neutraali, eikä siinä ole yksityishenkilöiden tietoja, arvailua tekijästä tai lähderiviä leipätekstissä.",
-      "Kuvan laitekaappi ja verkkokaapelit liittyvät jutun ytimeen eli tietojärjestelmään kohdistuneeseen murtoon. Yhteys on kuvituksellinen, ja kuvateksti kertoo selvästi, ettei kuva esitä uutisen tapahtumaa. Kuvassa ei ole ihmisiä. Pikselitarkastus mainitsee pieniä laitemerkintöjä, mutta sen tekstitarkistus ei havainnut luettavaa tekstiä. Vihreä valaistus poikkeaa ehdotetusta sommittelusta, mikä ei yksin ole hylkäysperuste.",
-      "Kuvatietue on luonnoksessa ja lähdepaketissa sama. Unsplash License, kuvaajamerkintä, kuvasivun osoite ja onnistunut latausseuranta on kirjattu. Kolmelle konseptille on hakutulokset, ja valitun kuvan sovituspisteet ovat 8/10 eli vaaditulla vähimmäistasolla. Kuvan ja artikkelitekstin tiivisteet täsmäävät tietueen sisällä; niitä ei ole laskettu tässä arviossa uudelleen."
+      "Otsikko 'Presidentti: Venäjä myönsi vastuunsa risteilyohjuksesta' on noin 55 merkkiä eli alle 60 merkin tavoitteen. Se alkaa toimijalla, kertoo uutisen ytimen ja attribuoi väitteen presidentille. Lähde A: presidentti kertoi valiokunnalle puhelusta, 'jossa Venäjä myönsi vastuunsa'.",
+      "Ingressi on tuettu lähteellä A: alasampumispäivä 23.12.2026, venäläinen risteilyohjus, presidentin kertoma ministerivaliokunnalle ja puhelu Vladimir Putinin kanssa. Teksti kertoo, että tieto perustuu presidentin puheluun, eikä esitä sitä riippumattomasti vahvistettuna.",
+      "Kappale 1 on tuettu lähteellä A: Venäjä 'vakuutti toimivansa vastaavien tapahtumien välttämiseksi'. Luonnoksen muotoilu on hieman suorempi, mutta se säilyy Venäjän vakuutuksena eikä muutu lupaukseksi lopputuloksesta. Tiedotteen päivä 29.12.2026 on tiistai, ja kuuden päivän ero 23.12. tapahtumaan on laskettu oikein.",
+      "Kappale 2 on tuettu lähteellä A: presidentti ja ulko- ja turvallisuuspoliittinen ministerivaliokunta saivat katsauksen viranomaistutkintaan. TP-UTVA-lyhenteen selitys on suppea yleiskielinen avaus lähteessä nimetystä kokoonpanosta. Ilmaus 'keskeiset ministerit' ei ole lähteen sanamuoto, mutta se ei lisää uutisväitettä. Tutkinnan tuloksia tai syytä ei arvailla.",
+      "Kappale 3 on tuettu lähteellä A: TP-UTVA keskusteli myös Yhdysvaltojen Kuubaan kohdistamista sotilaallisista toimista. Kyse on yhdestä virkkeestä saman kokouksen toisesta pääaiheesta, joka on myös tiedotteen otsikossa, joten se ei paisuta juttua. Maininta siitä, ettei tiedote kerro päätöksistä, on yksittäinen ja paikkansapitävä rajaus.",
+      "Uusi vaikutus on Venäjän vastuun myöntäminen ja vakuutus vastaavien tapahtumien välttämisestä. Jutun omaa apua ovat uutisen ytimen nostaminen kokoustiedotteesta, ajallinen suhteutus alasampumiseen ja TP-UTVA:n selittäminen. Seuraavaa tarkistuspäivää tai tutkinnan aikataulua ei ole tiedossa, koska lähde A ei ilmoita sellaista.",
+      "Lähteitä on yksi, Valtioneuvoston kanslian oma tiedote, joka riittää viranomaisen kertoman asian uutisointiin. Kaikkien kappaleiden source_ids-merkintä A on oikea. Luonnos ei väitä toisen lähteen vahvistavan tietoja. Tiedote on julkaistu 29.12.2026, joten aihe on ajankohtainen, ja kategoria Kotimaa sopii.",
+      "Kieli on neutraalia ja ymmärrettävää, ja teksti on muotoiltu itsenäisesti. Ingressin faktoja ei toisteta myöhemmin samasanaisesti, eikä leipätekstissä ole lähderiviä, verkko-osoitetta tai teknistä metadataa. Yksityishenkilöiden arkaluonteisia tietoja ei ole.",
+      "RIGHTS-asiakirja sallii tekstiaineiston käytön hyvän tavan mukaisesti, kun lähde mainitaan, ja Valtioneuvoston kanslia nimetään jutussa. Kaupallisesta käytöstä on asiakirjan mukaan sovittava erikseen. Paketti ei kerro käytön kaupallisuudesta, joten tämä arvio ei vahvista sellaista lupaa.",
+      "Kuva on todellinen valokuva Presidentinlinnasta (Wikimedia Commons, tiedosto PresidentialPalaceHelsinkiApr2007.JPG), ja se vastaa ylimmäksi sijoitettua kuvakonseptia. Yhteys juttuun on konkreettinen, koska uutinen koskee presidentin puhelua ja hänen kertomaansa. Tallennettu pikselitarkistus on hyväksytty arvosanalla 8/10, ja vaadittu vaalea pylväsjulkisivu näkyy. Muutama ohikulkija ei riko must_avoid-rajoja.",
+      "Kuvan tekijä, lähdesivu, CC BY-SA 3.0 -lisenssi, lisenssilinkki ja muutostieto on kirjattu. Kuvateksti kertoo, ettei kuva esitä uutisen tapahtumaa, joten vuoden 2007 kuva ei johda harhaan. Kuvatietueet lähdepaketissa ja luonnoksessa vastaavat toisiaan, ja annetut kuvan ja artikkelitekstin tiivisteet ovat keskenään yhdenmukaiset. Konsepteja on kolme, ja jokaisesta on kirjattu hakuja."
     ]
   },
   "hosting": {
@@ -7240,12 +7306,12 @@
       "usage": {
         "redirects": 1461,
         "dynamic_redirects": 0,
-        "files": 6136,
+        "files": 6141,
         "largest_file": 6430914,
         "header_rules": 4,
         "redirect_line_chars": 170,
         "header_line_chars": 52,
-        "total_size": 978174544
+        "total_size": 979447785
       },
       "limits": {
         "redirects": 2000,
