@@ -153,7 +153,17 @@
   list-style: none;
 }
 
+.guide-page .content .guide-more ul {
+  margin: 0;
+  padding-left: 0;
+  list-style: none;
+}
+
 .guide-town-jump li,.guide-summary-table table {
+  margin: 0;
+}
+
+.guide-page .content .guide-more :is(p,li) {
   margin: 0;
 }
 
@@ -250,7 +260,7 @@
   scroll-margin-top: 10rem;
 }
 
-.guide-page .guide-contents a,.guide-page .content nav a,.guide-page .guide-town-jump a,.guide-page .guide-share a,.guide-page .guide-lookup summary,.guide-page .guide-shop-hours>summary {
+.guide-page .guide-contents a,.guide-page .content nav a,.guide-page .guide-town-jump a,.guide-page .guide-share a,.guide-page .guide-more a,.guide-page .guide-lookup summary,.guide-page .guide-shop-hours>summary {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
@@ -783,7 +793,7 @@
 
 @media print {
 /* important: Print must override screen layout and inline table dimensions in Chromium. */
-.guide-page .guide-town-jump,.guide-page .guide-share {
+.guide-page .guide-town-jump,.guide-page .guide-share,.guide-page .guide-more {
   display: none!important;
 }
 }

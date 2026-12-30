@@ -7,7 +7,9 @@
   function hasConsent() {
     let prefs = null;
     try { prefs = JSON.parse(localStorage.getItem(key)); } catch (_) {}
-    return location.origin === 'https://uutistenlukija.fi' &&
+    // The www address serves the same pages, and ChatGPT lists it first for many questions (30 Dec 2026:
+    // no visit there had ever been counted).
+    return /^https:\/\/(?:www\.)?uutistenlukija\.fi$/.test(location.origin) &&
       prefs !== null && prefs.v === 2 && prefs.analytics === true;
   }
   // Only low-cardinality categories. Never send text, town, search or target URL.

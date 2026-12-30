@@ -120,6 +120,6 @@ Palkkio voi tulla maksettavaksi myös ilman kauppaa, jos toimeksiantosopimuksess
 - [Eläkkeet 2027](https://uutistenlukija.fi/oppaat/elakkeet-2027/)
 - [Uudenvuoden ilotulitukset 2026](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/)
 - [Kauppojen aukioloajat uutenavuotena](https://uutistenlukija.fi/oppaat/joulu-2026/)
-- [Joulumarkkinat 2026](https://uutistenlukija.fi/oppaat/joulumarkkinat-2026/)
 - [Avoimet ovet 2027](https://uutistenlukija.fi/oppaat/avoimet-ovet-2027/)
+- [Joulukuusen keräys 2027](https://uutistenlukija.fi/oppaat/joulukuusen-kerays-2027/)
 - [Kaikki oppaat](https://uutistenlukija.fi/oppaat/)

@@ -204,6 +204,31 @@ class ServiceDiscovery(unittest.TestCase):
                 if route != NEW_YEAR:
                     self.assertIn(NEW_YEAR, paths, route)
 
+    def test_a_town_leads_on_to_its_own_place_in_the_other_lists(self):
+        """30 Dec 2026: on a phone the New Year list's first link to another page came 175 screens down."""
+        expected = {
+            "2026-12-31T12:00+02:00": ("/oppaat/joulu-2026/", "/oppaat/koulujen-loma-ajat-2026-2027/", "/oppaat/avoimet-ovet-2027/"),
+            "2027-01-03T12:00+02:00": ("/oppaat/joulu-2026/", "/oppaat/koulujen-loma-ajat-2026-2027/", "/oppaat/avoimet-ovet-2027/"),
+            "2027-01-20T12:00+02:00": ("/oppaat/koulujen-loma-ajat-2026-2027/", "/oppaat/avoimet-ovet-2027/"),
+        }
+        for now, targets in expected.items():
+            with self.subTest(now=now), tempfile.TemporaryDirectory() as tmp:
+                root = Path(tmp)
+                render(root, [], now=now, day=None)
+                page = contents(root, NEW_YEAR)
+                blocks = re.findall(r'<div class="guide-more">.*?</div>', page, re.S)
+                self.assertIn("Ajankohtaista nyt:", blocks[0])
+                self.assertNotIn(MARKETS, blocks[0])  # over since Christmas, except one in Helsinki
+                self.assertLess(page.index(blocks[0]), page.index('id="tapahtumat-lyhyesti"'))
+                self.assertNotIn(f'href="{NEW_YEAR}', "".join(blocks))
+                links = set(re.findall(r'href="(/[^"#]+)#([^"]+)"', "".join(blocks[1:])))
+                self.assertEqual({path for path, _ in links}, set(targets))
+                self.assertGreater(len(links), 100)
+                anchors = {path: set(re.findall(r'id="([^"]+)"', contents(root, path))) for path in targets}
+                self.assertEqual([link for link in links if link[1] not in anchors[link[0]]], [])
+                town = page.split('<section id="tampere">')[1].split("</section>")[0]
+                self.assertIn("Tampere myös:", town)
+
     def test_lists_in_season_lead_on_to_the_newest_stories(self):
         """27 Dec 2026: most readers land on the New Year list, and no guide had one link to a story."""
         jobs = [article(f"Kaupunki {n} avaa uuden kirjaston", created=f"2026-12-{20 + n}T10:00:00+02:00") for n in range(8)]

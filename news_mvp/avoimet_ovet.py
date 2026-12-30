@@ -59,6 +59,11 @@ def _upcoming(today):
     return result
 
 
+def upcoming_towns(today):
+    """Towns with a day still to come, and so with an anchor on the page."""
+    return sorted({row['kunta'] for row in _upcoming(today)})
+
+
 def _school(row):
     events = row['tilaisuudet']
     name = f'<strong>{_link(row["url"], row["koulu"])}</strong>'

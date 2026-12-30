@@ -3,7 +3,7 @@ from dataclasses import dataclass
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
-from . import continuations, hiihtoloma, holiday_reference, junavahti, kunnallisvero, loppiainen, new_year_hours, utility_guides
+from . import avoimet_ovet, continuations, hiihtoloma, holiday_reference, junavahti, kunnallisvero, loppiainen, new_year_hours, utility_guides
 
 HELSINKI = ZoneInfo("Europe/Helsinki")
 
@@ -19,12 +19,15 @@ class Window:
     lead_from: str = ""
     places: tuple[str, ...] = ()
     event_day: str = ""
+    fades_from: str = ""  # Most of it is over: still current, but no longer among the first.
 
     def includes(self, local):
         return (datetime.fromisoformat(self.start).replace(tzinfo=HELSINKI) <= local
                 < datetime.fromisoformat(self.end).replace(tzinfo=HELSINKI))
 
     def rank(self, local):
+        if self.fades_from and local.date().isoformat() >= self.fades_from:
+            return self.priority + 50
         return 0 if self.lead_from and local.date().isoformat() >= self.lead_from else self.priority
 
 
@@ -33,7 +36,7 @@ class Window:
 WINDOWS = {
     "/oppaat/joulumarkkinat-2026/": Window(
         "markets", "Joulumarkkinat 2026", "Joulutorit ja myyjäiset paikkakunnittain.",
-        "2026-11-01", "2027-01-11", 10),  # Vallila through 10 January
+        "2026-11-01", "2027-01-11", 10, fades_from="2026-12-27"),  # Vallila through 10 January
     "/oppaat/lucian-paiva-2026/": Window(
         "lucia", "Lucian päivän tapahtumat 2026", "Lucia-tilaisuuksien paikat ja päivät kunnittain.",
         "2026-12-01", "2026-12-14", 20, event_day="2026-12-13"),
@@ -229,6 +232,33 @@ def season_links(path, catalogue, taken):
     """This season's lists, best first, so a new list is linked from every guide on its first day."""
     return [(entry.path, entry.name) for entry in current(catalogue)
             if in_season(entry) and entry.path != path and entry.path not in taken][:SEASON_LINKS]
+
+
+def town_links(path, catalogue, now):
+    """What else this season's guides hold for one town: {town: ((href, label), ...)}, straight to its own place there.
+
+    30 Dec 2026: every visitor of the week landed on the New Year list, and on a phone its first link to
+    another page came 175 screens down.
+    """
+    result = {}
+
+    def add(target, label, towns, anchor):
+        entry = catalogue.get(target)
+        if entry and entry.current and target != path:
+            for town in towns:
+                result.setdefault(town, []).append((f"{target}#{anchor(town)}", label))
+
+    christmas, schools = catalogue.get("/oppaat/joulu-2026/"), "/oppaat/koulujen-loma-ajat-2026-2027/"
+    if christmas and christmas.window is NEW_YEAR_SHOPS:
+        add(christmas.path, "Kauppojen aukioloajat 31.12. ja 1.1.", new_year_hours.shop_towns(), utility_guides._anchor)
+    elif christmas and christmas.window is EPIPHANY:
+        add(christmas.path, "Loppiaisen tapahtumat 6.1.", sorted(loppiainen.towns()), utility_guides._anchor)
+    started = schools in catalogue and catalogue[schools].window is not SCHOOL_START
+    add(schools, "Hiihtoloma 2027" if started else "Koulujen alku tammikuussa ja hiihtoloma",
+        hiihtoloma.places(), hiihtoloma._anchor)
+    add("/oppaat/avoimet-ovet-2027/", "Lukioiden ja ammattikoulujen avoimet ovet",
+        avoimet_ovet.upcoming_towns(now.astimezone(HELSINKI).date()), avoimet_ovet.anchor)
+    return {town: tuple(links) for town, links in result.items()}
 
 
 def guide_links(guide, catalogue, reports):

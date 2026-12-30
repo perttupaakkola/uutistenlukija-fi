@@ -12,6 +12,10 @@ function run(origin,prefs,broken=false){
 for(const prefs of [null,{v:1,analytics:true},{v:2,analytics:false}])assert.equal(run('https://uutistenlukija.fi',prefs).loads(),0);
 assert.equal(run('http://127.0.0.1:8000',{v:2,analytics:true}).loads(),0);
 assert.equal(run('https://uutistenlukija.fi',null,true).loads(),0);
+assert.equal(run('https://www.uutistenlukija.fi',{v:2,analytics:true}).loads(),1);
+assert.equal(run('https://www.uutistenlukija.fi',null).loads(),0);
+for(const other of ['http://www.uutistenlukija.fi','https://uutistenlukija.fi.invalid','https://wwwxuutistenlukija.fi','https://x.uutistenlukija.fi'])
+ assert.equal(run(other,{v:2,analytics:true}).loads(),0);
 const yes=run('https://uutistenlukija.fi',{v:2,analytics:true});assert.equal(yes.loads(),1);
 yes.ctx.window.newsAnalyticsConsent(true);assert.equal(yes.loads(),1);
 yes.ctx.window.newsAnalyticsConsent(false);assert.equal(yes.reloads(),1);

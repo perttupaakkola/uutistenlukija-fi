@@ -2555,6 +2555,8 @@ def render_site(store, output_dir, state_dir=None, public=False, include_ids=Non
     guide_news = story_recommendations.guide_news(eligible, article_path, story_title_key, guide_now)
     for guide in guides:
         guide = {**guide, "related": services.guide_links(guide, catalogue, reports),
+                 "season_now": services.season_links(guide["path"], catalogue, ())[:3],
+                 "town_links": services.town_links(guide["path"], catalogue, guide_now),
                  "news": guide_news if services.in_season(catalogue[guide["path"]]) else ()}
         atomic_write(output_dir / guide['path'].strip('/') / 'index.html',
                      utility_guides.render_guide(guide, shell, public, snapshot, events=events[guide["path"]]))

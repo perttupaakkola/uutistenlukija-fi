@@ -1598,9 +1598,18 @@ def _event_guide_html(g, events):
         body += ''.join(f'<h3>{e(title)}</h3>{text}' for title, text in g.get('town_notes', {}).get(town, ()))
         if earlier:
             body += '<h3>Aiemmat ajankohdat</h3><ul>' + ''.join(earlier) + '</ul>'
+        more = _links_html(f'{town} myös:', g.get('town_links', {}).get(town, ()))
         town_sections.append(f'<section id="{_anchor(town)}"><h2>{e(heading)}</h2>{body}'
-                             f'{_town_share_html(g, town, heading)}</section>')
-    return jump + summary + extra + ''.join(town_sections)
+                             f'{more}{_town_share_html(g, town, heading)}</section>')
+    return jump + _links_html('Ajankohtaista nyt:', g.get('season_now', ())) + summary + extra + ''.join(town_sections)
+
+
+def _links_html(label, links):
+    """Onward links beside the answer: the list at the end of the page is over a hundred phone screens away."""
+    if not links:
+        return ''
+    items = ''.join(f'<li><a href="{html.escape(href)}">{html.escape(name)}</a></li>' for href, name in links)
+    return f'<div class="guide-more"><p><strong>{html.escape(label)}</strong></p><ul>{items}</ul></div>'
 
 
 def _town_share_html(g, town, heading):
