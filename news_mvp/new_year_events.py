@@ -31,6 +31,7 @@ ROWS = [
 (P,'Parikkala','Kummunkorkea koulu, Uukuniemi','klo 20–01 kylän uudenvuodenvastaanotto: kuivan kuusen heittokisa ja buffetruokailu (Kummun koulutie 19).',[('https://tapahtumat.ekarjala.fi/fi-FI/page/69fcb363a98da1000780236c/Uudenvuodenvastaanotto%20Uukuniemell%C3%A4%20%22Kuusenkaristajaiset%22', 'Etelä-Karjalan tapahtumakalenteri')]),
 (P,'Pori','Asema44','klo 16–21 koko perheen juhla: Bollywoodia, latinomusiikkia ja salsaa (Itsenäisyydenkatu 44). Aikuiset 2 €, lapset ilmaiseksi.',[('https://tapahtumat.pori.fi/tapahtuma/systemhazfgtagk9', 'Porin tapahtumakalenteri')]),
 (P,'Pudasjärvi','Siuruan kylätalo','klo 18–22 kylän uudenvuodenilta: kahvit, raketteja klo 19 ja karaokea (Konttilantie 332).',[('https://www.pudasjarvi.fi/tapahtumat/uuden-vuoden-tapahtuma-siurualla/', 'Pudasjärven kaupunki')]),
+(P,'Puumala','Veeranranta','klo 19 ja 23 Vesiseinä-näytös: valoa ja kuvia vesipintaan, teemana Uusivuosi ja lumentaika.',[('https://puumala.fi/uusi-vuosi-2027-vesiseina-naytos/', 'Puumalan kunta')]),
 (P,'Puumala','Sahanlahti Resort','koko perheen ulkoilupäivä rakettivapaalla alueella, pizzaa ja lohikeittoa klo 13–18. Saunapäivä klo 14–19 vaatii lipun.',[('https://www.sahanlahtiresort.fi/tapahtumakalenteri-/tapahtumakalenteri/sahanlahden-uusivuosi', 'Sahanlahti Resort')]),
 (P,'Raisio','Playa del Raisio, Hahdenniemi','klo 19 alkaen mehua sadalle ensimmäiselle, klo 19.30 tulishow Kuumotus. Maksuton bussi kaupungintalolta klo 18.30, paluu klo 20.15.',[('https://kalenteri.turku.fi/fi-FI/page/6b05793e200dfc4d42e6fdf2', 'Turun seudun tapahtumakalenteri')]),
 (P,'Rautalampi','seurakuntatalo','klo 15–16.30 uudenvuodenaaton olohuone: tarjoilua ja yhdessäoloa, sen jälkeen hartaus.',[('https://www.rautalampi.fi/tapahtumat/uuden-vuoden-aaton-olohuone-seurakuntatalolla/', 'Rautalammin kunta')]),
@@ -174,5 +175,5 @@ def section():
     return (f'<p>Tähän on koottu {len(ROWS)} yleisölle avointa uudenvuoden tapahtumaa {towns} paikkakunnalta: lasten '
             'juhlia, tansseja, konsertteja ja hartauksia. Tapahtumat ovat torstaina 31.12.2026, ellei kohdassa ole '
             'muuta päivää. Tiedot on tarkistettu järjestäjien, kuntien, tapahtumapaikkojen ja esiintyjien sivuilta '
-            '23.–24.12.2026. Lista ei ole täydellinen, ja liput voivat loppua, joten tarkista tilanne järjestäjältä ennen '
+            '23.–30.12.2026. Lista ei ole täydellinen, ja liput voivat loppua, joten tarkista tilanne järjestäjältä ennen '
             'lähtöä. Ilotulitusten ajat ovat yllä olevassa taulukossa.</p>' + boxing_day.town_lists(ROWS, GROUPS))

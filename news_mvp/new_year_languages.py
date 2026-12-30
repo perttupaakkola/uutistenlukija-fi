@@ -112,7 +112,7 @@ SV_TOWNS = {
     'Askola': 'Askola', 'Eurajoki': 'Euraåminne', 'Hämeenlinna': 'Tavastehus', 'Iisalmi': 'Idensalmi', 'Iitti': 'Itis',
     'Isokyrö': 'Storkyro', 'Järvenpää': 'Träskända', 'Kaarina': 'S:t Karins', 'Kajaani': 'Kajana', 'Kerava': 'Kervo', 'Kirkkonummi': 'Kyrkslätt', 'Vantaa': 'Vanda',
     'Lieto': 'Lundo', 'Mikkeli': 'S:t Michel', 'Nurmijärvi': 'Nurmijärvi', 'Paimio': 'Pemar', 'Pomarkku': 'Påmark',
-    'Pori': 'Björneborg', 'Raahe': 'Brahestad', 'Rauma': 'Raumo', 'Savonlinna': 'Nyslott', 'Vihti': 'Vichtis',
+    'Pori': 'Björneborg', 'Porvoo': 'Borgå', 'Raahe': 'Brahestad', 'Rauma': 'Raumo', 'Savonlinna': 'Nyslott', 'Vihti': 'Vichtis',
 }
 # Venues that are ordinary Finnish words. Proper names stay as they are on the signs.
 VENUES = {
@@ -129,7 +129,7 @@ VENUES = {
     'Taavetin linnoitus': ('Taavetti fortress', 'fästningen i Taavetti'), 'Siuro, Siuronkosken silta': ('Siuro bridge', 'bron i Siuro'),
     'Nurmeksen kauppatori': ('market square', 'salutorget'), 'Kausalan tori': ('Kausala market square', 'torget i Kausala'),
     'Raatihuone ja Eteläranta': ('Eteläranta riverside', 'Eteläranta vid ån'), 'Kaaron koulu': ('Kaaro school', 'skolan i Kaaro'),
-    'kirkonkylän ranta': ('village shore', 'stranden i kyrkbyn'), 'tori': ('market square', 'torget'),
+    'kirkonkylän ranta': ('village shore', 'stranden i kyrkbyn'), 'tori': ('market square', 'torget'), 'kauppatori': ('market square', 'salutorget'),
     'Taivalvaaran hiihtokeskus': ('Taivalvaara ski centre', 'skidcentret Taivalvaara'), 'Simoniemen ranta': ('Simoniemi shore', 'stranden i Simoniemi'),
     'Kirkonkylä, Kyläaukio': ('Kirkonkylä village square', 'byatorget i kyrkbyn'), 'Liikuntakeskus ja jäähalli': ('sports centre', 'idrottscentret'),
     'Monitoimiaukio ja Rantapuisto': ('Rantapuisto park', 'Rantapuisto'), 'Kontionkadun asukaspuisto': ('Kontionkatu park', 'parken på Kontionkatu'),

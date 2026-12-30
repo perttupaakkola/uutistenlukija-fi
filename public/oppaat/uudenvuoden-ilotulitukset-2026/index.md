@@ -41,6 +41,7 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 | Joensuu | Klo 22 hotelli Kimmelin ilotulitus | Sirkkalan puisto |
 | Jyväskylä | Klo 14–17 lapsiperheiden juhla. Ilotulitusta ei ole ilmoitettu. | Mäki-Matin perhepuisto |
 | Jyväskylä | Klo 18–23 nuorten tapahtuma (13–20-vuotiaat) | Veturitallit |
+| Jämijärvi | Klo 18 ilotulitus | Koulukeskus Pääsky |
 | Jämsä | Klo 22 ilotulitus | Himos |
 | Järvenpää | Klo 17 ilotulitus, tapahtuma 17–19 | Haarajoki |
 | Kaarina | Klo 20.00–20.10 ilotulitus | keskusta |
@@ -76,10 +77,12 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 | Laukaa | Klo 19 ilotulitus | satamapuisto |
 | Lieksa | Klo 19 ilotulitus | Vuonislahti |
 | Lieksa | Klo 21.30 ilotulitus Kolin kylällä | Koli |
+| Lieksa | Noin klo 20 kaupungin ilotulitus | Urheilupuisto |
 | Lieto | Klo 20 lasten ilotulitus | Hyvättylänpuisto |
 | Lieto | Klo 18 alkaen ilotulitus | Liedon asema, Mannin Navetta |
 | Lohja | Klo 16 alkaen torijuhla, 18–20 lasten ohjelmaa, 1.1. klo 00.00 ilotulitus | tori |
 | Lohja | Ilotulitus bileiden aikana. Tarkkaa kellonaikaa ei ole ilmoitettu. | Lohja Spa, Karjalohja |
+| Loimaa | Klo 20.30 soittokunta, klo 21.00 tervehdys ja sen jälkeen ilotulitus | kauppatori |
 | Loppi | Klo 23.55–1.1. klo 00.00 ilotulitus | Läyliäinen |
 | Loppi | Klo 23.55 ilotulitus | Loppi Hovi |
 | Loviisa | Klo 17.45–20.15 valo- ja tanssiesitys. Ilotulitusta ei ole ilmoitettu. | Bastioni Ungern |
@@ -104,6 +107,7 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 | Pori | Klo 18–21 Valon Pori -valoinstallaatio | Promenadisali (Yrjönkatu 17) |
 | Pori | Klo 17.50 vastaanotto Raatihuoneella, 18.30 pyroshow Etelärannassa | Raatihuone ja Eteläranta |
 | Pori | Klo 22 ilotulitus | Kyläsaari |
+| Porvoo | Klo 21 ilotulitus | Hamari |
 | Posio | Klo 17–18 juhla. Ilotulitus on peruttu. | Himmerkki |
 | Posio | Peruttu. 1.1. klo 00.00 ilotulitus | Kirikeskus |
 | Pudasjärvi | Klo 20.30–20.45 ilotulitus | keskusta |
@@ -127,6 +131,7 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 | Simo | Klo 19 alkaen, pienimuotoinen ilotulitus | Simoniemen ranta |
 | Sipoo | Klo 18 ilotulitus | Nikkilä |
 | Sodankylä | 1.1. klo 00.00 hotellin ilotulitus | Hotelli Sodankylä |
+| Somero | Klo 22 puhe ja sen jälkeen ilotulitus | Somerniemen Kesätori |
 | Sotkamo | Klo 21 ilotulitus | Vuokatti |
 | Sulkava | Klo 18 vastaanotto ja ilotulitus | tori |
 | Taipalsaari | Klo 21 musiikki-ilotulitus | kirkonkylän venesatama |
@@ -238,6 +243,7 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 
 - **Lieksa, Vuonislahti**: to 31.12.2026 – kylän yhteinen ilotulitus klo 19 seurojentalon pihalla (Vuonislahdentie 181); kyläseuran glögiä ja grillimakkaraa, ja illassa julkistetaan vuoden 2026 Äänitorvi. ([Pohjoiskarjala.com](https://pohjoiskarjala.com/kunnat/lieksa/tapahtumat/1000217-uudenvuoden-ilotulet-vuonislahti))
 - **Lieksa, Koli**: to 31.12.2026 – koko perheen ilotulitus klo 21.30 Koli Kylällä (Break Sokos Hotel Koli Kylä). Ylhäällä Break Sokos Hotel Kolilla ilotulitusta ei ole. Hotellien välillä kulkee maksuton kuljetus klo 18–01. ([Raflaamo: Vuosi vaihtuu Kolilla 31.12.2026](https://raflaamo.fi/en/news/12386-vuosi-vaihtuu-kolilla-31122026))
+- **Lieksa, Urheilupuisto**: to 31.12.2026 – Lieksan kaupungin ilotulitus noin klo 20.00 Urheilupuistossa. Sitä ennen klo 18–20 on Lasten Liehuva uusi vuosi -tapahtuma Hyvinvointikeskus Liehussa (Kainuuntie 7). ([Lieksan kaupunki 29.12.2026](https://www.lieksa.fi/lasten-liehuva-uusi-vuosi-tapahtuma/))
 
 ### Uudenvuoden ilotulitus Pomarkussa 2026
 
@@ -578,9 +584,25 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 
 - **Sastamala, Ellivuori**: to 31.12.2026 – Ellivuori Resortin ilotulitus keskiyöllä Rautaveden rannalla (Ellivuorentie 131). Illalla on buffet klo 18–21, karaoke klo 21–01 ja yökerho klo 22–04. ([Ellivuori Resort](https://www.ellivuoriresort.fi/event-details/ellivuoren-uusivuosi-1))
 
+### Uudenvuoden ilotulitus Loimaalla 2026
+
+- **Loimaa, kauppatori**: to 31.12.2026 – uudenvuoden vastaanotto kauppatorilla: Loimaan Soittokunta klo 20.30, kaupungin tervehdys klo 21.00 ja sen jälkeen ilotulitus. ([Loimaan kaupunki 29.12.2026](https://www.loimaa.fi/palvelualojen-uutiset/kulttuuri/uudenvuoden-vastaanotto-2026/))
+
+### Uudenvuoden ilotulitus Somerolla 2026
+
+- **Somero, Somerniemen Kesätori**: to 31.12.2026 – uudenvuoden kokko Somerniemen Kesätorilla. Torineuvoksen puhe alkaa klo 22 ja ilotulitus heti sen jälkeen. ([Someron tapahtumakalenteri](https://www.somero.fi/tapahtumakalenteri/?eventid=1032))
+
+### Uudenvuoden ilotulitus Jämijärvellä 2026
+
+- **Jämijärvi, Koulukeskus Pääsky**: to 31.12.2026 – Jämijärven Yrittäjien ja VPK:n ilotulitus klo 18 Koulukeskus Pääskyn pihalla. Tilaisuus alkaa klo 17.30, ja myynnissä on grillimakkaraa. Paloaseman ja Cellarin pihoille ei saa pysäköidä. ([Jämijärven elinvoimauutiset, joulukuu 2026](https://jamijarvi.fi/wp-content/uploads/2026/11/Jamijarven-elinvoimauutiset-joulukuu-2026.pdf), [Jämijärven Yrittäjät](https://www.instagram.com/p/Dhdl8ioJ83i/))
+
+### Uudenvuoden ilotulitus Porvoossa 2026
+
+- **Porvoo, Hamari**: to 31.12.2026 – Uusimaa-lehden mukaan ilotulitus on klo 21 Hamarin Seolla (Hamarintie 1). Koko perheen tapahtuma alkaa klo 20, ja sinne on vapaa pääsy. ([Uusimaa 30.12.2026](https://www.uusimaa.fi/paikalliset/10069361))
+
 ## Uudenvuoden sää 31.12.2026: ennuste paikkakunnittain klo 18 ja keskiyöllä
 
-Keskiyöllä sadetta ennustetaan 80 paikkakunnalle ja poutaa 24 paikkakunnalle. Poutaa: Alavieska, Inari, Kajaani, Kemi, Kemijärvi, Kittilä, Kolari, Kuhmo, Kuusamo, Muonio, Oulu, Pelkosenniemi, Posio, Pudasjärvi, Raahe, Ristijärvi, Rovaniemi, Siikajoki, Siikalatva, Simo, Sodankylä, Sotkamo, Taivalkoski ja Tornio. Lunta ennustetaan 39 paikkakunnalle. Lämpötila on silloin −11…+4 °C. Kylmintä: Inari. Kovimmat puuskat, 14 m/s: Kotka.
+Keskiyöllä sadetta ennustetaan 83 paikkakunnalle ja poutaa 24 paikkakunnalle. Poutaa: Alavieska, Inari, Kajaani, Kemi, Kemijärvi, Kittilä, Kolari, Kuhmo, Kuusamo, Muonio, Oulu, Pelkosenniemi, Posio, Pudasjärvi, Raahe, Ristijärvi, Rovaniemi, Siikajoki, Siikalatva, Simo, Sodankylä, Sotkamo, Taivalkoski ja Tornio. Lunta ennustetaan 40 paikkakunnalle. Lämpötila on silloin −11…+4 °C. Kylmintä: Inari. Kovimmat puuskat, 14 m/s: Kotka.
 
 Ilotulituksen voi peittää myös matala pilvi tai sumu, ja kova tuuli voi perua sen kokonaan. Tarkista tilanne järjestäjän sivulta ennen lähtöä.
 
@@ -601,7 +623,7 @@ Ilotulituksen voi peittää myös matala pilvi tai sumu, ja kova tuuli voi perua
 | Joensuu | Klo 18: 0 °C, pilvistä, puuskat 7 m/s Klo 24: +1 °C, heikkoa räntäsadetta, puuskat 10 m/s |
 | Rovaniemi | Klo 18: −3 °C, pilvistä, puuskat 3 m/s Klo 24: −4 °C, pilvistä, puuskat 5 m/s |
 
-### Näytä muut 92 paikkakuntaa
+### Näytä muut 95 paikkakuntaa
 
 **Sääennuste 31.12.2026: muut paikkakunnat**
 
@@ -623,6 +645,7 @@ Ilotulituksen voi peittää myös matala pilvi tai sumu, ja kova tuuli voi perua
 | Imatra | Klo 18: +1 °C, heikkoa vesisadetta, puuskat 8 m/s Klo 24: +1 °C, räntäsadetta, puuskat 9 m/s |
 | Inari | Klo 18: −10 °C, pilvistä, puuskat 4 m/s Klo 24: −11 °C, pilvistä, puuskat 3 m/s |
 | Isokyrö | Klo 18: −1 °C, pilvistä, puuskat 6 m/s Klo 24: −1 °C, heikkoa lumisadetta, puuskat 6 m/s |
+| Jämijärvi | Klo 18: 0 °C, heikkoa lumisadetta, puuskat 8 m/s Klo 24: 0 °C, lumisadetta, puuskat 7 m/s |
 | Jämsä | Klo 18: 0 °C, heikkoa lumisadetta, puuskat 8 m/s Klo 24: 0 °C, lumisadetta, puuskat 7 m/s |
 | Järvenpää | Klo 18: +3 °C, vesisadetta, puuskat 7 m/s Klo 24: +3 °C, vesisadetta, puuskat 9 m/s |
 | Kaarina | Klo 18: +3 °C, heikkoa vesisadetta, puuskat 6 m/s Klo 24: +2 °C, räntäsadetta, puuskat 7 m/s |
@@ -650,6 +673,7 @@ Ilotulituksen voi peittää myös matala pilvi tai sumu, ja kova tuuli voi perua
 | Lieksa | Klo 18: −1 °C, pilvistä, puuskat 6 m/s Klo 24: 0 °C, heikkoa lumisadetta, puuskat 8 m/s |
 | Lieto | Klo 18: +2 °C, pilvistä, puuskat 6 m/s Klo 24: +1 °C, räntäsadetta, puuskat 6 m/s |
 | Lohja | Klo 18: +3 °C, vesisadetta, puuskat 7 m/s Klo 24: +3 °C, vesisadetta, puuskat 10 m/s |
+| Loimaa | Klo 18: +1 °C, heikkoa vesisadetta, puuskat 6 m/s Klo 24: +1 °C, räntäsadetta, puuskat 7 m/s |
 | Loppi | Klo 18: +2 °C, vesisadetta, puuskat 6 m/s Klo 24: +1 °C, vesisadetta, puuskat 6 m/s |
 | Loviisa | Klo 18: +3 °C, vesisadetta, puuskat 11 m/s Klo 24: +3 °C, vesisadetta, puuskat 12 m/s |
 | Luumäki | Klo 18: +1 °C, räntäsadetta, puuskat 7 m/s Klo 24: +1 °C, vesisadetta, puuskat 8 m/s |
@@ -686,6 +710,7 @@ Ilotulituksen voi peittää myös matala pilvi tai sumu, ja kova tuuli voi perua
 | Simo | Klo 18: −2 °C, pilvistä, puuskat 4 m/s Klo 24: −2 °C, pilvistä, puuskat 8 m/s |
 | Sipoo | Klo 18: +3 °C, vesisadetta, puuskat 8 m/s Klo 24: +3 °C, vesisadetta, puuskat 10 m/s |
 | Sodankylä | Klo 18: −5 °C, pilvistä, puuskat 3 m/s Klo 24: −5 °C, pilvistä, puuskat 3 m/s |
+| Somero | Klo 18: +2 °C, heikkoa vesisadetta, puuskat 6 m/s Klo 24: +1 °C, vesisadetta, puuskat 7 m/s |
 | Sotkamo | Klo 18: −3 °C, pilvistä, puuskat 5 m/s Klo 24: −2 °C, pilvistä, puuskat 8 m/s |
 | Sulkava | Klo 18: 0 °C, heikkoa lumisadetta, puuskat 8 m/s Klo 24: 0 °C, lumisadetta, puuskat 7 m/s |
 | Taipalsaari | Klo 18: +1 °C, heikkoa vesisadetta, puuskat 9 m/s Klo 24: +1 °C, vesisadetta, puuskat 9 m/s |
@@ -700,7 +725,7 @@ Ilotulituksen voi peittää myös matala pilvi tai sumu, ja kova tuuli voi perua
 | Ylöjärvi | Klo 18: 0 °C, heikkoa lumisadetta, puuskat 7 m/s Klo 24: 0 °C, lumisadetta, puuskat 7 m/s |
 | Äänekoski | Klo 18: −1 °C, pilvistä, puuskat 8 m/s Klo 24: 0 °C, lumisadetta, puuskat 8 m/s |
 
-Ennuste on tehty 30.12.2026 klo 04.44, ja se voi vielä muuttua. Lähde: [Ilmatieteen laitos](https://www.ilmatieteenlaitos.fi/paikallissaa), [avoin data, CC BY 4.0](https://www.ilmatieteenlaitos.fi/avoin-data-lisenssi). Lukemat on pyöristetty, ja ne koskevat kunnan keskustaa.
+Ennuste on tehty 30.12.2026 klo 08.47, ja se voi vielä muuttua. Lähde: [Ilmatieteen laitos](https://www.ilmatieteenlaitos.fi/paikallissaa), [avoin data, CC BY 4.0](https://www.ilmatieteenlaitos.fi/avoin-data-lisenssi). Lukemat on pyöristetty, ja ne koskevat kunnan keskustaa.
 
 ## Saako ilotulitteita ampua uutenavuotena 2026? Kieltoalueet kunnittain
 
@@ -780,7 +805,7 @@ Tiedot on luettu liikennöitsijöiden ja kaupunkien sivuilta 27.12.2026. Uudenvu
 
 ## Uudenvuoden tanssit, konsertit ja lasten juhlat paikkakunnittain 2026–2027
 
-Tähän on koottu 147 yleisölle avointa uudenvuoden tapahtumaa 81 paikkakunnalta: lasten juhlia, tansseja, konsertteja ja hartauksia. Tapahtumat ovat torstaina 31.12.2026, ellei kohdassa ole muuta päivää. Tiedot on tarkistettu järjestäjien, kuntien, tapahtumapaikkojen ja esiintyjien sivuilta 23.–24.12.2026. Lista ei ole täydellinen, ja liput voivat loppua, joten tarkista tilanne järjestäjältä ennen lähtöä. Ilotulitusten ajat ovat yllä olevassa taulukossa.
+Tähän on koottu 148 yleisölle avointa uudenvuoden tapahtumaa 81 paikkakunnalta: lasten juhlia, tansseja, konsertteja ja hartauksia. Tapahtumat ovat torstaina 31.12.2026, ellei kohdassa ole muuta päivää. Tiedot on tarkistettu järjestäjien, kuntien, tapahtumapaikkojen ja esiintyjien sivuilta 23.–30.12.2026. Lista ei ole täydellinen, ja liput voivat loppua, joten tarkista tilanne järjestäjältä ennen lähtöä. Ilotulitusten ajat ovat yllä olevassa taulukossa.
 
 ### Lasten uusivuosi ja koko perheen tapahtumat 31.12.2026
 
@@ -813,6 +838,7 @@ Tähän on koottu 147 yleisölle avointa uudenvuoden tapahtumaa 81 paikkakunnalt
 - **Pori**, Asema44: klo 16–21 koko perheen juhla: Bollywoodia, latinomusiikkia ja salsaa (Itsenäisyydenkatu 44). Aikuiset 2 €, lapset ilmaiseksi. ([Porin tapahtumakalenteri](https://tapahtumat.pori.fi/tapahtuma/systemhazfgtagk9))
 - **Pudasjärvi**, Siuruan kylätalo: klo 18–22 kylän uudenvuodenilta: kahvit, raketteja klo 19 ja karaokea (Konttilantie 332). ([Pudasjärven kaupunki](https://www.pudasjarvi.fi/tapahtumat/uuden-vuoden-tapahtuma-siurualla/))
 - **Puumala**, Sahanlahti Resort: koko perheen ulkoilupäivä rakettivapaalla alueella, pizzaa ja lohikeittoa klo 13–18. Saunapäivä klo 14–19 vaatii lipun. ([Sahanlahti Resort](https://www.sahanlahtiresort.fi/tapahtumakalenteri-/tapahtumakalenteri/sahanlahden-uusivuosi))
+- **Puumala**, Veeranranta: klo 19 ja 23 Vesiseinä-näytös: valoa ja kuvia vesipintaan, teemana Uusivuosi ja lumentaika. ([Puumalan kunta](https://puumala.fi/uusi-vuosi-2027-vesiseina-naytos/))
 - **Raisio**, Playa del Raisio, Hahdenniemi: klo 19 alkaen mehua sadalle ensimmäiselle, klo 19.30 tulishow Kuumotus. Maksuton bussi kaupungintalolta klo 18.30, paluu klo 20.15. ([Turun seudun tapahtumakalenteri](https://kalenteri.turku.fi/fi-FI/page/6b05793e200dfc4d42e6fdf2))
 - **Rautalampi**, seurakuntatalo: klo 15–16.30 uudenvuodenaaton olohuone: tarjoilua ja yhdessäoloa, sen jälkeen hartaus. ([Rautalammin kunta](https://www.rautalampi.fi/tapahtumat/uuden-vuoden-aaton-olohuone-seurakuntatalolla/))
 - **Rovaniemi**, Lappia-talon edusta: klo 17–18.30 koko perheen uudenvuoden vastaanotto, isäntinä lumiukot. ([Visit Rovaniemi](https://www.visitrovaniemi.fi/fi/tapahtuma/uudenvuoden-vastaanotto))
@@ -991,6 +1017,7 @@ Thursday 31 December 2026. All times are Finnish time (UTC+2) and come from the 
 - Inari: midnight (Hotelli Inari)
 - Isokyrö: 18:00 (sports field)
 - Joensuu: 18:30 (Hammaslahti); 21:00 (Eno); 20:00 (Tuupovaara); 22:00 (Sirkkala park, by Hotel Kimmel)
+- Jämijärvi: 18:00 (Koulukeskus Pääsky)
 - Järvenpää: 17:00 (Haarajoki)
 - Kaarina: 20:00 (town centre)
 - Kajaani: 18:00 (pyrotechnics or fire show) (castle ruins)
@@ -1008,9 +1035,10 @@ Thursday 31 December 2026. All times are Finnish time (UTC+2) and come from the 
 - Laitila: 19:30 (Laitila brewery)
 - Lapinlahti: fireworks during the evening, no exact time given (Varpaisjärvi market square); fireworks during the evening, no exact time given (municipal hall)
 - Laukaa: 21:00 (Peurunka); 19:00 (harbour park)
-- Lieksa: 19:00 (Vuonislahti)
+- Lieksa: 19:00 (Vuonislahti); 20:00 (Urheilupuisto)
 - Lieto: 20:00 (Hyvättylänpuisto); 18:00 (Liedon asema, Mannin Navetta)
 - Lohja: midnight (market square); fireworks during the evening, no exact time given (Lohja Spa, Karjalohja)
+- Loimaa: 21:00 (market square)
 - Loppi: 23:55 (Läyliäinen); 23:55 (Loppi Hovi)
 - Luumäki: 19:45 (Taavetti fortress)
 - Mikkeli: 18:00 (Pankalampi); midnight (Mikkelipuisto); 18:00 (Ristiina)
@@ -1021,6 +1049,7 @@ Thursday 31 December 2026. All times are Finnish time (UTC+2) and come from the 
 - Paimio: 18:00 (Jokipuisto)
 - Pomarkku: 18:00 (town centre)
 - Pori: 18:30 (pyrotechnics or fire show) (Eteläranta riverside); 22:00 (Kyläsaari)
+- Porvoo: 21:00 (Hamari)
 - Pudasjärvi: 20:30 (town centre); fireworks during the evening, no exact time given (Iso-Syöte)
 - Pöytyä: 19:00 (Yläne school)
 - Raahe: 20:15 (Härkätori)
@@ -1036,6 +1065,7 @@ Thursday 31 December 2026. All times are Finnish time (UTC+2) and come from the 
 - Siilinjärvi: 20:00 (Kunnonpaikka)
 - Simo: fireworks during the evening, no exact time given (Simoniemi shore)
 - Sodankylä: midnight (Hotelli Sodankylä)
+- Somero: 22:00 (Somerniemen Kesätori)
 - Sulkava: fireworks during the evening, no exact time given (market square)
 - Taipalsaari: 21:00 (kirkonkylän venesatama)
 - Taivalkoski: fireworks during the evening, no exact time given (Taivalvaara ski centre)
@@ -1107,6 +1137,7 @@ Torsdagen den 31 december 2026. Alla tider är finsk tid och kommer från städe
 - Alavieska: midnatt (Anttilanranta)
 - Askola: kl. 17.00 (Korttia); kl. 20.00 (Askola-Areena)
 - Björneborg: kl. 18.30 (pyro- eller eldshow) (Eteläranta vid ån); kl. 22.00 (Kyläsaari)
+- Borgå: kl. 21.00 (Hamari)
 - Brahestad: kl. 20.15 (Härkätori)
 - Euraåminne: kl. 19.30 (idrottscentret)
 - Forssa: kl. 18.00 (Elävienkuvien Teatteri)
@@ -1118,6 +1149,7 @@ Torsdagen den 31 december 2026. Alla tider är finsk tid och kommer från städe
 - Inari: midnatt (Hotelli Inari)
 - Itis: fyrverkeri under kvällen, exakt tid har inte meddelats (torget i Kausala); omkring kl. 20.00 (Lyöttilä)
 - Joensuu: kl. 18.30 (Hammaslahti); kl. 21.00 (Eno); kl. 20.00 (Tuupovaara); kl. 22.00 (Sirkkalaparken, vid hotell Kimmel)
+- Jämijärvi: kl. 18.00 (Koulukeskus Pääsky)
 - Kajana: kl. 18.00 (pyro- eller eldshow) (slottsruinen)
 - Kangasala: kl. 21.00 (Kuhmalahti)
 - Kauhava: kl. 18.00 (Härmän Kylpylä)
@@ -1133,8 +1165,9 @@ Torsdagen den 31 december 2026. Alla tider är finsk tid och kommer från städe
 - Laitila: kl. 19.30 (bryggeriet i Laitila)
 - Lapinlahti: fyrverkeri under kvällen, exakt tid har inte meddelats (torget i Varpaisjärvi); fyrverkeri under kvällen, exakt tid har inte meddelats (kommunhuset)
 - Laukaa: kl. 21.00 (Peurunka); kl. 19.00 (hamnparken)
-- Lieksa: kl. 19.00 (Vuonislahti)
+- Lieksa: kl. 19.00 (Vuonislahti); kl. 20.00 (Urheilupuisto)
 - Lohja: midnatt (torget); fyrverkeri under kvällen, exakt tid har inte meddelats (Lohja Spa, Karjalohja)
+- Loimaa: kl. 21.00 (salutorget)
 - Loppi: kl. 23.55 (Läyliäinen); kl. 23.55 (Loppi Hovi)
 - Lundo: kl. 20.00 (Hyvättylänpuisto); kl. 18.00 (Lundo station, Mannin Navetta)
 - Luumäki: kl. 19.45 (fästningen i Taavetti)
@@ -1160,6 +1193,7 @@ Torsdagen den 31 december 2026. Alla tider är finsk tid och kommer från städe
 - Siilinjärvi: kl. 20.00 (Kunnonpaikka)
 - Simo: fyrverkeri under kvällen, exakt tid har inte meddelats (stranden i Simoniemi)
 - Sodankylä: midnatt (Hotelli Sodankylä)
+- Somero: kl. 22.00 (Somerniemen Kesätori)
 - Storkyro: kl. 18.00 (idrottsplanen)
 - Sulkava: fyrverkeri under kvällen, exakt tid har inte meddelats (torget)
 - Taipalsaari: kl. 21.00 (kirkonkylän venesatama)
@@ -1287,6 +1321,7 @@ Samat ilotulitukset maakunnan mukaan, jotta löydät lähimmän. Paikkakunnan ni
 - Joensuu (Sirkkalan puisto): klo 22 hotelli Kimmelin ilotulitus
 - Lieksa (Vuonislahti): klo 19 ilotulitus
 - Lieksa (Koli): klo 21.30 ilotulitus Kolin kylällä
+- Lieksa (Urheilupuisto): noin klo 20 kaupungin ilotulitus
 - Nurmes (Nurmeksen kauppatori): ilotulitus klo 19
 - Nurmes (Bomba): klo 18 lasten ilotulitus, 1.1. klo 00.00 toinen ilotulitus
 
@@ -1328,6 +1363,7 @@ Samat ilotulitukset maakunnan mukaan, jotta löydät lähimmän. Paikkakunnan ni
 
 - Eurajoki (liikuntakeskus): klo 19.30 ilotulitus
 - Huittinen (Vampula): klo 22 ilotulitus
+- Jämijärvi (Koulukeskus Pääsky): klo 18 ilotulitus
 - Pomarkku (keskusta): klo 18 ilotulitus
 - Pori (Raatihuone ja Eteläranta): klo 17.50 vastaanotto Raatihuoneella, 18.30 pyroshow Etelärannassa
 - Pori (Kyläsaari): klo 22 ilotulitus
@@ -1344,6 +1380,7 @@ Samat ilotulitukset maakunnan mukaan, jotta löydät lähimmän. Paikkakunnan ni
 - Lohja (tori): klo 16 alkaen torijuhla, 18–20 lasten ohjelmaa, 1.1. klo 00.00 ilotulitus
 - Lohja (Lohja Spa, Karjalohja): ilotulitus bileiden aikana. Tarkkaa kellonaikaa ei ole ilmoitettu.
 - Nurmijärvi (Krannila): noin klo 21 ilotulitus
+- Porvoo (Hamari): klo 21 ilotulitus
 - Sipoo (Nikkilä): klo 18 ilotulitus
 - Vantaa (Nikinmäki, Vihervimma): klo 19 ilotulitus
 - Vihti (Nummela): klo 19 ilotulitus
@@ -1355,11 +1392,13 @@ Samat ilotulitukset maakunnan mukaan, jotta löydät lähimmän. Paikkakunnan ni
 - Laitila (Wirvoitusjuomatehdas): klo 18–20 juhla, 19.30 ilotulitus
 - Lieto (Hyvättylänpuisto): klo 20 lasten ilotulitus
 - Lieto (Liedon asema, Mannin Navetta): klo 18 alkaen ilotulitus
+- Loimaa (kauppatori): klo 20.30 soittokunta, klo 21.00 tervehdys ja sen jälkeen ilotulitus
 - Naantali (Kylpylän edusta): 1.1. klo 00.00 ilotulitus
 - Oripää (Mahdollisuuksien aukio): klo 18.00–18.15 ilotulitus
 - Paimio (Jokipuisto): klo 18 ilotulitus
 - Pöytyä (Yläneen yhtenäiskoulu): klo 19 ilotulitus
 - Rusko (Vahto): klo 18.30 alkaen ilotulitus
+- Somero (Somerniemen Kesätori): klo 22 puhe ja sen jälkeen ilotulitus
 - Turku (Kupittaa): klo 18 lasten ilotulitus, ohjelmaa klo 15–17.30
 - Turku (Samppalinnanmäki): 1.1. klo 00.00 kaupungin ilotulitus
 
@@ -1369,7 +1408,7 @@ Näillä paikkakunnilla ilotulitus alkaa jo alkuillasta torstaina 31.12.2026, jo
 
 - **Klo 17.00**: Askola (Korttia), Järvenpää (Haarajoki), Kuusamo (Ruka, Rukan Salonki)
 - **Klo 17.50**: Kirkkonummi (keskustan urheilupuisto)
-- **Klo 18.00**: Alajärvi (keskustan uimaranta), Forssa (Elävienkuvien Teatteri), Heinola (satama), Hirvensalmi (Lahnaniemi), Iisalmi (Kirkkoaukio), Isokyrö (urheilukenttä), Kauhava (Härmän Kylpylä), Kerava (Aurinkomäki), Lieto (Liedon asema, Mannin Navetta), Mikkeli (Pankalampi), Mikkeli (Ristiina), Nokia (Siuro, Siuronkosken silta), Nurmes (Bomba), Oripää (Mahdollisuuksien aukio), Paimio (Jokipuisto), Pomarkku (keskusta), Rauma (Kaaron koulu), Sipoo (Nikkilä), Turku (Kupittaa)
+- **Klo 18.00**: Alajärvi (keskustan uimaranta), Forssa (Elävienkuvien Teatteri), Heinola (satama), Hirvensalmi (Lahnaniemi), Iisalmi (Kirkkoaukio), Isokyrö (urheilukenttä), Jämijärvi (Koulukeskus Pääsky), Kauhava (Härmän Kylpylä), Kerava (Aurinkomäki), Lieto (Liedon asema, Mannin Navetta), Mikkeli (Pankalampi), Mikkeli (Ristiina), Nokia (Siuro, Siuronkosken silta), Nurmes (Bomba), Oripää (Mahdollisuuksien aukio), Paimio (Jokipuisto), Pomarkku (keskusta), Rauma (Kaaron koulu), Sipoo (Nikkilä), Turku (Kupittaa)
 - **Klo 18.10**: Kittilä (kirkonkylä)
 - **Klo 18.15**: Kouvola (Kauppakeskus Veturi)
 - **Klo 18.30**: Joensuu (Hammaslahti), Pori (Raatihuone ja Eteläranta, pyroshow), Rusko (Vahto), Äänekoski (Monitoimiaukio ja Rantapuisto)
@@ -1378,10 +1417,10 @@ Näillä paikkakunnilla ilotulitus alkaa jo alkuillasta torstaina 31.12.2026, jo
 - **Klo 19.30**: Eurajoki (liikuntakeskus), Laitila (Wirvoitusjuomatehdas)
 - **Klo 19.45**: Luumäki (Taavetin linnoitus)
 - **Klo 19.50**: Oulu (Rotuaari, tuli- ja pyroshow)
-- **Klo 20.00**: Askola (Askola-Areena), Iitti (Lyöttilä) noin, Imatra (Imatrankoski), Inari (Saariselkä), Joensuu (Tuupovaara), Kaarina (keskusta), Kuhmo (Kuhmo-talo), Kurikka (Kiuaskallio), Lappeenranta (Satamatori), Lieto (Hyvättylänpuisto), Siikajoki (Paavola), Siikalatva (Piippola) noin, Siilinjärvi (Kunnonpaikka), Tuusniemi (satama) noin, Vesilahti (Narva), Ylöjärvi (Liikuntakeskus ja jäähalli)
+- **Klo 20.00**: Askola (Askola-Areena), Iitti (Lyöttilä) noin, Imatra (Imatrankoski), Inari (Saariselkä), Joensuu (Tuupovaara), Kaarina (keskusta), Kuhmo (Kuhmo-talo), Kurikka (Kiuaskallio), Lappeenranta (Satamatori), Lieksa (Urheilupuisto), Lieto (Hyvättylänpuisto), Siikajoki (Paavola), Siikalatva (Piippola) noin, Siilinjärvi (Kunnonpaikka), Tuusniemi (satama) noin, Vesilahti (Narva), Ylöjärvi (Liikuntakeskus ja jäähalli)
 - **Klo 20.15**: Raahe (Härkätori)
 - **Klo 20.30**: Pudasjärvi (keskusta)
-- **Klo 21.00**: Heinola (Vierumäki), Joensuu (Eno), Kangasala (Kuhmalahti), Kemi (Sisäsatama), Kuopio (Kivennapa), Kuopio (Rahusenkangas, Pitkälammen ranta), Kuopio (Tahko), Laukaa (Peurunka), Nurmijärvi (Krannila) noin, Sotkamo (Vuokatti), Taipalsaari (kirkonkylän venesatama), Tammela (Liesjärvi), Varkaus (Huruslahti)
+- **Klo 21.00**: Heinola (Vierumäki), Joensuu (Eno), Kangasala (Kuhmalahti), Kemi (Sisäsatama), Kuopio (Kivennapa), Kuopio (Rahusenkangas, Pitkälammen ranta), Kuopio (Tahko), Laukaa (Peurunka), Loimaa (kauppatori), Nurmijärvi (Krannila) noin, Porvoo (Hamari), Sotkamo (Vuokatti), Taipalsaari (kirkonkylän venesatama), Tammela (Liesjärvi), Varkaus (Huruslahti)
 
 Tarkkaa kellonaikaa ei ole ilmoitettu:
 
@@ -1412,7 +1451,7 @@ Lahden kaupunki ei järjestä uudenvuodenaattona 31.12.2026 ilotulitusta, valon�
 
 ## Kaupungit, jotka eivät ole ilmoittaneet ilotulituksesta
 
-Vantaan, Porvoon, Hyvinkään, Riihimäen, Salon, Kotkan, Haminan, Tuusulan ja Nokian omilta sivuilta ei löytynyt 22.12.2026 tietoa kaupungin tai kunnan järjestämästä uudenvuoden ilotulituksesta. Asukasyhdistykset ja yritykset voivat silti järjestää omiaan. Vantaan Nikinmäessä puutarhamyymälä Vihervimma järjestää ilotulituksen klo 19. Vantaalta ja Tuusulasta lähimpiä muita ovat Helsingin Kansalaistori, Keravan Aurinkomäki klo 18 ja Järvenpään Haarajoki klo 17, Porvoosta Askola klo 17 ja 20 sekä Sipoon Nikkilä klo 18 ja Salosta Paimion Jokipuisto klo 18.
+Vantaan, Porvoon, Hyvinkään, Riihimäen, Salon, Kotkan, Haminan, Tuusulan ja Nokian omilta sivuilta ei löytynyt 22.12.2026 tietoa kaupungin tai kunnan järjestämästä uudenvuoden ilotulituksesta. Asukasyhdistykset ja yritykset voivat silti järjestää omiaan. Vantaan Nikinmäessä puutarhamyymälä Vihervimma järjestää ilotulituksen klo 19. Vantaalta ja Tuusulasta lähimpiä muita ovat Helsingin Kansalaistori, Keravan Aurinkomäki klo 18 ja Järvenpään Haarajoki klo 17, Porvoossa Hamarin Seon ilotulitus klo 21 ja Salosta Paimion Jokipuisto klo 18.
 
 ## Mämmen ilotulitus on loppuunmyyty
 
