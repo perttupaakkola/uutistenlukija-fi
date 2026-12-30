@@ -410,7 +410,7 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 ### Uudenvuoden ilotulitus Pudasjärvellä 2026
 
 - **Pudasjärvi, keskusta**: to 31.12.2026 – Pudasjärven Urheilijoiden ja paikallisten yritysten ilotulitus klo 20.30, ajoitettu myös perheen pienimmille. Ammutaan M-Marketin takapihalta. ([Pudasjärven kaupunki](https://www.pudasjarvi.fi/tapahtumat/otetaan-vastaan-uutta-vuotta-2027-yhdessa/))
-- **Pudasjärvi, Iso-Syöte**: to 31.12.2026 – hiihtokeskuksen uusivuosi eturinteillä: ilmainen yömäki klo 19 alkaen, rinnedisco klo 22.15–22.45 ja yhteinen lamppulasku, johon kokoonnutaan klo 23.40 (oma lamppu mukaan). Ilotulitus heti lamppulaskun jälkeen. ([Iso-Syöte](https://www.isosyote.fi/fi/uusivuosi-rinnedisco-lamppulasku-yomaki-ja-ilotulitus))
+- **Pudasjärvi, Iso-Syöte**: to 31.12.2026 – hiihtokeskuksen uusivuosi eturinteillä: ilmainen yömäki klo 19 alkaen ja rinnedisco klo 22.30–00.05. Yhteiseen lamppulaskuun kokoonnutaan klo 23.40 eturinteen keinulle (oma lamppu mukaan). Ilotulitus heti lamppulaskun jälkeen. ([Iso-Syöte, tarkistettu 30.12.2026](https://www.isosyote.fi/fi/uusivuosi-rinnedisco-lamppulasku-yomaki-ja-ilotulitus))
 
 ### Uudenvuoden ilotulitus Taivalkoskella 2026
 
