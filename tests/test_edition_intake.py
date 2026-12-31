@@ -1,14 +1,15 @@
 """Offline gate and clock replay. No feeds, models, real settings or publisher."""
 import json
+import subprocess
 import tempfile
 import unittest
 from contextlib import ExitStack, nullcontext
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 
 from news_mvp import consequence, explainers, live, selection
-from news_mvp.editorial import digest, timestamp
+from news_mvp.editorial import ModelUnavailable, digest, timestamp
 from news_mvp.store import database
 
 
@@ -252,6 +253,50 @@ class Admission(LocalState):
         self.assertEqual(decision["score"], 6)
         self.assertTrue(decision["consequence"])
         self.assertEqual(self.store.db.execute("SELECT count(*) FROM collection_failures").fetchone()[0], 0)
+
+    def read_round(self, model_call):
+        """One round in which no word rule finds a story."""
+        self.config['story_reader'] = {'enabled': True}
+        replace = self.stub_tick()
+        radar = packet("radar", "valtioneuvosto", "Suomi hankkii droonintorjuntatutkia",
+                       "Puolustusministeri on valtuuttanut Puolustusvoimat hankkimaan uuden tutkajärjestelmän.")
+        replace("news_mvp.live.discover", return_value=[
+            {"family": "finnish-official", "url": radar["sources"][0]["url"], "provider": "valtioneuvosto",
+             "_headline": radar["sources"][0]["title"], "story_key": radar["story_key"]}])
+        replace("news_mvp.live.collect", side_effect=lambda r, state: (radar, {}))
+        def admit(config, p, now):
+            ident, added = self.store.admit(p, now.isoformat())
+            return {"id": ident, "admitted": added}
+        ingest = replace("news_mvp.live.ingest", side_effect=admit)
+        replace("news_mvp.live._advance_job", return_value={"status": "one"})
+        finish = replace("news_mvp.live._finish", side_effect=lambda *a: {"status": "idle", "errors": list(a[4])})
+        model = Mock(timeout=480)
+        model.call.side_effect = model_call
+        live.hermes_model.side_effect = None
+        live.hermes_model.return_value = model
+        return live._live_tick("unused"), ingest, model
+
+    def test_a_release_no_rule_understands_is_read_in_the_same_round(self):
+        result, ingest, model = self.read_round(lambda role, request: {"readings": [
+            {"n": 1, "verdict": "news", "reach": 2, "urgency": 1, "usefulness": 1, "status": "new", "sensitive": [],
+             "language": "fi", "already_told": False, "quote": "valtuuttanut Puolustusvoimat hankkimaan uuden",
+             "why": "Defence purchase"}]})
+        self.assertEqual(result["status"], "one")
+        ingest.assert_called_once()
+        self.assertEqual(model.timeout, 150)
+        detail = json.loads(self.store.db.execute(
+            "SELECT detail FROM editorial_selection WHERE outcome='admitted'").fetchone()[0])
+        self.assertEqual(detail["consequence"], "Story reader: Defence purchase")
+
+    def test_a_silent_reader_never_stops_the_round(self):
+        for error in (ModelUnavailable("login"), subprocess.TimeoutExpired("hermes", 150), ValueError("bad JSON"),
+                      KeyError("readings")):
+            with self.subTest(type(error).__name__):
+                self.setUp()
+                result, ingest, _ = self.read_round(error)
+                self.assertEqual(result["status"], "idle")
+                self.assertEqual([e["provider"] for e in result["errors"]], ["story-reader"])
+                ingest.assert_not_called()
 
     def test_synthetic_official_collector_filters_before_web_and_preserves_receipt(self):
         from news_mvp import official

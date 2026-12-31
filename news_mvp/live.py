@@ -1,11 +1,12 @@
 """One scheduled controller: explicit source recipes -> draft/review -> one publisher."""
 import json
 import os
+import subprocess
 import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from . import consequence, editions, selection
+from . import consequence, editions, selection, story_reader
 from .diagnostics import safe_error
 from .controller import (backfill_missing_images, has_missing_images, hermes_model, ingest,
                           load_config, single_tick, tick)
@@ -262,6 +263,11 @@ def _live_tick(config_path):
                         return _advance_job(store, store.get(row['id']), config, config_path)
                 editions.check(store, now, train_day, state=config['state_dir'])
             errors=[]
+
+            def decide(packet, at, events):
+                decision = consequence.assess(packet, datetime.fromtimestamp(at, timezone.utc), events)
+                return story_reader.apply(store, packet, decision) if story_reader.enabled(config) else decision
+
             if not selection.available(store, config, time.time()):
                 if reviewed:
                     # The cap can stop all searching for most of a day, longer than a
@@ -269,6 +275,7 @@ def _live_tick(config_path):
                     discover(config, watch_only=True)
                 return _finish(store, image_retry, config, config_path, errors)
             candidates = []
+            unread = []
             events = set()
             recipes=[json.loads((ROOT/path).read_text()) for path in config.get('source_recipes',[])]
             collection_excluded=store.collection_failure_urls(time.time())
@@ -357,10 +364,12 @@ def _live_tick(config_path):
                     continue
                 store.clear_collection_failure(failure_key)
                 if reviewed:
-                    decision = consequence.assess(packet, datetime.fromtimestamp(time.time(), timezone.utc), events)
+                    decision = decide(packet, time.time(), events)
                     selection.record(store, job_id, failure_key, time.time(),
                                      'candidate' if decision.eligible else 'held', decision)
                     if not decision.eligible:
+                        if story_reader.enabled(config) and story_reader.unread(packet, decision):
+                            unread.append((packet, failure_key, job_id))
                         continue
                     candidates.append((decision, packet, failure_key, job_id))
                     if decision.total == 8:
@@ -368,6 +377,24 @@ def _live_tick(config_path):
                 else:
                     candidates.append((None, packet, failure_key, job_id))
                     break
+
+            if unread and not any(row[0] and row[0].total >= 7 for row in candidates):
+                now = time.time()
+                try:
+                    reader = hermes_model(config)
+                    reader.timeout = min(reader.timeout, story_reader.TIMEOUT)
+                    story_reader.read(store, reader, [row[0] for row in unread], now,
+                                      story_reader.recent_titles(store, datetime.fromtimestamp(now, timezone.utc)))
+                except (ValueError, KeyError, TypeError, AttributeError, OSError, RuntimeError,
+                        subprocess.TimeoutExpired) as error:
+                    # The word rules' choice stands; the round goes on without the reader.
+                    errors.append({'provider': 'story-reader', 'stage': 'selection',
+                                   'url': 'held-releases', 'error': safe_error(error)})
+                for packet, failure_key, job_id in unread:
+                    decision = decide(packet, time.time(), events)
+                    if decision.eligible:
+                        selection.record(store, job_id, failure_key, time.time(), 'candidate', decision)
+                        candidates.append((decision, packet, failure_key, job_id))
 
             settings = config.get('explainers') or {}
             if (settings.get('enabled') is True and selection.available(store, config, time.time())
@@ -405,7 +432,7 @@ def _live_tick(config_path):
                 if not selection.available(store, config, now):
                     break
                 if decision:
-                    decision = consequence.assess(packet, datetime.fromtimestamp(now, timezone.utc), events)
+                    decision = decide(packet, now, events)
                     if not decision.eligible:
                         if reviewed:
                             selection.record(store, job_id, failure_key, now, 'held', decision)

@@ -90,6 +90,10 @@ def load_config(path):
             type(weekly.get("enabled")) is not bool or
             weekly.get("max_per_week") != 1):
         raise ValueError("Invalid weekly economy admission settings")
+    reader = config.get("story_reader")
+    if reader is not None and (not isinstance(reader, dict) or set(reader) != {"enabled"} or
+                               type(reader["enabled"]) is not bool):
+        raise ValueError("Invalid story reader settings")
     return config
 
 
