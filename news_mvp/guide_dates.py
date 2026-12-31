@@ -255,7 +255,7 @@ def declared_facts(guide):
             if value != today[field]:
                 facts += (DatedFact(value, end, today[field]),)
             facts += (until(today[field], '2027-01-02T00:00', after[field]),)
-        facts += (until(after['answer'], '2027-01-12T00:00', over),)
+        facts += (until(after['answer'], '2027-01-07T00:00', over),)
     if slug == 'taysikuu-2026-2027':
         # Declare the existing USNO projection; its selection algorithm stays put.
         facts += tuple(DatedFact(

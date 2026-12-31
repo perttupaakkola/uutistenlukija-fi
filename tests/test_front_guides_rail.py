@@ -45,14 +45,15 @@ class FrontGuidesRail(unittest.TestCase):
             self.assertRegex(rule, r'align-items:\s*stretch')
             self.assertRegex(rule, r'grid-template-columns:\s*repeat\(3,\s*minmax\(0,\s*1fr\)\)')
 
-    def test_long_finnish_headline_gets_visual_only_syllable_hints(self):
+    def test_long_finnish_headline_is_served_whole(self):
         title = 'Alueidenkäyttötavoitteisiin ehdotetaan energiatavoitetta & lisää'
         draft = {'title': title, 'summary': 'Tiivistelmä.', 'category': 'Kotimaa'}
         job = {'id': 'a' * 64, 'created_at': '2026-11-02T15:05:03+00:00'}
         item = (job, draft, '/uutiset/testi/', '2.11.2026', '', None, None)
 
         rendered = site.listing_page_html([item], 1, 1)
-        self.assertIn('A&shy;lu&shy;ei&shy;den&shy;käyt&shy;tö&shy;ta&shy;voit&shy;tei&shy;siin', rendered)
+        self.assertRegex(rendered, '<h2[^>]*><a[^>]*>Alueidenkäyttötavoitteisiin')
+        self.assertNotIn('&shy;', rendered)
         self.assertIn('&amp; lisää', rendered)
         self.assertNotIn('\u00ad', title)
 

@@ -1,4 +1,4 @@
-/* Long Finnish words in guide headings and tables get their syllable hyphens here, in the reader's browser.
+/* Long Finnish words in headlines, headings and tables get their syllable hyphens here, in the reader's browser.
    The served HTML keeps every word whole: ChatGPT's search stores a soft hyphen as a letter, so a heading
    "Ter-veys-kes-kus-mak-su" was never found with the word itself (29 Dec 2026).
    Same rules as _finnish_syllable_breaks in news_mvp/site.py; tests/test_guide_clean_words.py compares them. */

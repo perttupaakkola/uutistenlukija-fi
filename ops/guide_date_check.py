@@ -80,6 +80,8 @@ DONE = re.compile(r'\b(?:on|ovat|ei ole|eivät ole)\b(?:\s+[^\s.;]+){0,7}?\s+\w+
 NEAR = re.compile(r'\b(?:ensi (?:viiko|kuu|vuo|yö|vuode)\w*|tällä viikolla|tässä kuussa|tänä (?:talvena|keväänä|kesänä|syksynä|jouluna)|'
                   r'lähipäivinä|parhaillaan)\b', re.I)
 
+CLAUSE = re.compile(r'[,;]\s|\sja\s(?=[A-ZÅÄÖ])')
+
 
 def sentences(text):
     return re.split(r'(?<=[.!?])\s+(?=[A-ZÅÄÖ])', text)
@@ -97,11 +99,18 @@ def stale_present(text, now):
         days = [day(value) for value in dates_in(sentence)]
         if sentence.endswith('?'):
             continue  # A question promises nothing; its answer is checked.
-        if not days or max(days) >= now.date():
+        if not days:
+            continue
+        if max(days) >= now.date():
+            # "Loppiainen on 6.1.2027, ja koulut alkavat 11.1.2027": two statements, and the first can be over alone.
+            # A bare list of dates after one verb stays one statement.
+            clauses = [clause for clause in CLAUSE.split(sentence) if dates_in(clause) and PRESENT.search(DONE.sub('', clause))]
+            if len(clauses) > 1 and any(max(day(value) for value in dates_in(clause)) < now.date() for clause in clauses):
+                yield sentence
             continue
         # Judge the clause that carries the date: "tehtiin 1.1.2027, vaikka jäädytys jatkuu" is true.
         # Clauses that report something done ("on tarkistettu") keep their own tense.
-        for clause in re.split(r'[,;]\s|\sja\s(?=[A-ZÅÄÖ])', sentence):
+        for clause in CLAUSE.split(sentence):
             if dates_in(clause) and PRESENT.search(DONE.sub('', clause)):
                 yield sentence
                 break

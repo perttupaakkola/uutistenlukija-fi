@@ -137,29 +137,30 @@ def _finnish_syllable_breaks(word):
     return breaks
 
 
-def headline_html(value):
-    """Escape a visible headline and add soft-hyphen entities to long words only.
+def hyphenated_html(value):
+    """The reference for static/guide-hyphens.js: escaped text with soft hyphens in words of 16 letters or more."""
+    def word(match):
+        text = match.group(0)
+        if len(text) < 16:
+            return text
+        breaks = _finnish_syllable_breaks(text)
+        return "".join(("\0" if index in breaks else "") + letter for index, letter in enumerate(text))
+    return esc(_HEADLINE_WORD.sub(word, str(value))).replace("\0", "&shy;")
 
-    Callers use this solely in visible headings. The stored title, metadata,
-    feeds, URLs and accessible labels continue to use the original clean string.
+
+def headline_html(value):
+    """Escape a visible headline. Its long words are served whole and hyphenated in the reader's browser.
+
+    ChatGPT's search stores a soft hyphen as a letter: on 1 Jan 2027 its find tool had no match for
+    "risteilyohjuksesta" in our story of that name.
     """
-    title = str(value)
-    parts = []
-    cursor = 0
-    for match in _HEADLINE_WORD.finditer(title):
-        parts.append(esc(title[cursor:match.start()]))
-        word = match.group(0)
-        if len(word) < 16:
-            parts.append(esc(word))
-        else:
-            boundaries = _finnish_syllable_breaks(word)
-            parts.append("".join(
-                ("&shy;" if index in boundaries else "") + esc(letter)
-                for index, letter in enumerate(word)
-            ))
-        cursor = match.end()
-    parts.append(esc(title[cursor:]))
-    return "".join(parts)
+    return esc(str(value))
+
+
+def _has_long_heading_word(body):
+    """Whether a heading or table cell holds a word that a phone may have to break."""
+    return any(re.search(r'[^\W\d_]{16}', re.sub('<[^>]+>', ' ', cell[1]))
+               for cell in re.finditer(r'<(?:h[123]|t[hd])\b[^>]*>(.*?)</(?:h[123]|t[hd])>', body, re.S))
 
 
 def _paragraph_text_html(article_route, paragraph, sources):
@@ -1653,6 +1654,7 @@ def page(title, body, canonical_path=None, head_meta="", readability_present=Tru
     if guide_surface:
         # Print classes live in the shared stylesheet, outside print media.
         guide_script = '<script data-reader-module="guide-print">' + bundle_io.read_text(ROOT / 'static/guide-print.js') + '</script>'
+    if guide_surface or _has_long_heading_word(body):
         guide_script += '<script data-reader-module="guide-hyphens">' + bundle_io.read_text(ROOT / 'static/guide-hyphens.js') + '</script>'
     banner = "" if public else '<div class="preview">Yksityinen esikatselu · ei julkaistu</div>'
     consent = (bundle_io.read_text(ROOT / "static/consent.html") if public else "")

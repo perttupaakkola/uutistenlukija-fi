@@ -88,6 +88,18 @@ class DatedGuides(unittest.TestCase):
                 planted = dict(original, path='/oppaat/uusi-istutettu-opas/', answer=text)
                 self.assertEqual(check(utility_guides.render_guide(planted, site.page, True), planted, now), [])
 
+    def test_a_passed_day_is_caught_beside_a_coming_one(self):
+        # 1 Jan 2027: the New Year guide would have said "Loppiainen on 6.1." until 12 January.
+        now = datetime.fromisoformat('2027-01-08T12:00+02:00')
+        original = next(g for g in utility_guides.guides(now) if 'elakkeet-2027' in g['path'])
+        for text, stale in (('Loppiainen on keskiviikkona 6.1.2027, ja koulut alkavat kunnasta riippuen 4.–11.1.2027.', True),
+                            ('Loppiainen oli keskiviikkona 6.1.2027, ja koulut alkavat kunnasta riippuen 4.–11.1.2027.', False),
+                            ('Eläke maksetaan 4.1.2027, 1.2.2027 ja 1.3.2027.', False)):
+            with self.subTest(text=text):
+                planted = dict(original, path='/oppaat/uusi-istutettu-opas/', answer=text)
+                found = check(utility_guides.render_guide(planted, site.page, True), planted, now)
+                self.assertEqual('stale-present' in {row['rule'] for row in found}, stale)
+
     def test_every_declared_fact_is_still_on_its_page(self):
         # Editing a sentence without its dated fact would silently switch the ending off.
         for slug, facts in guide_dates.FACTS.items():

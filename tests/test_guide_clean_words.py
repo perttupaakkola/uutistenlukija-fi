@@ -44,4 +44,4 @@ class GuideCleanWords(unittest.TestCase):
                  'korkeakouluopiskelijat', 'yöaikaistarkastukset', 'Uudessakaarlepyyssä', 'Talousarvioesitys']
         run = subprocess.run(['node', '-e', 'const h=require(process.argv[1]);console.log(JSON.stringify(JSON.parse(process.argv[2]).map(h)))',
                               str(site.ROOT / 'static/guide-hyphens.js'), json.dumps(words)], capture_output=True, text=True, check=True)
-        self.assertEqual(json.loads(run.stdout), [html.unescape(site.headline_html(w)) for w in words])
+        self.assertEqual(json.loads(run.stdout), [html.unescape(site.hyphenated_html(w)) for w in words])

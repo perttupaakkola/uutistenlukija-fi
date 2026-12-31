@@ -694,7 +694,7 @@ Taulukossa ovat kieltoalueet, jotka löytyivät pelastuslaitosten, hyvinvointial
 | Kaskinen | Kartalla rajattu alue kaupungissa. ([Pohjanmaan pelastuslaitos](https://pohjanmaanhyvinvointi.fi/palvelumme/pelastuslaitos/onnettomuuksien-ehkaisy/vaaralliset-kemikaalit/ilotulitteet-ja-rajahteet/)) |
 | Kemi | Sauvosaari. ([Lapin pelastuslaitos 21.12.2026](https://pelastustoimi.fi/-/uudenvuoden-ilotulituskiellot-lapissa)) |
 | Kittilä, Levi | Levikeskuksen eturinteiden alue. ([Lapin pelastuslaitos ja Kittilän kunta 21.12.2026](https://kittila.fi/2026/lapin-pelastuslaitos-tiedottaa-ilotulituskielto-kittilan-levikeskuksessa)) |
-| Kris­tii­nan­kau­pun­ki | Kartalla rajattu alue kaupungissa. ([Pohjanmaan pelastuslaitos](https://pohjanmaanhyvinvointi.fi/palvelumme/pelastuslaitos/onnettomuuksien-ehkaisy/vaaralliset-kemikaalit/ilotulitteet-ja-rajahteet/)) |
+| Kristiinankaupunki | Kartalla rajattu alue kaupungissa. ([Pohjanmaan pelastuslaitos](https://pohjanmaanhyvinvointi.fi/palvelumme/pelastuslaitos/onnettomuuksien-ehkaisy/vaaralliset-kemikaalit/ilotulitteet-ja-rajahteet/)) |
 | Kuopio | Ydinkeskusta, Petosen keskusta ja Nilsiän Tahko. ([Pohjois-Savon pelastuslaitos](https://pelastustoimi.fi/pohjois-savo/lomakkeet-ja-ohjeet/ilotulitteet)) |
 | Kuusamo, Ruka | Rukan kylä 300 metrin säteellä ja rinnealue. Omia ilotulitteita saa ampua vain Kaltiolammen eteläpään aidatulla alueella. ([Ruka](https://www.ruka.fi/fi/tapahtumat/uusivuosi)) |
 | Lahti | Keskusta: Mannerheiminkadun, Lahdenkadun, Hollolankadun, Saimaankadun ja Vuoksenkadun rajaama alue. ([Päijät-Hämeen hyvinvointialue](https://paijatha.fi/tiedote/seka-ilotulitteiden-myynti-etta-kaytto-vaatii-tarkkuutta-muistuttaa-pelastuslaitos)) |

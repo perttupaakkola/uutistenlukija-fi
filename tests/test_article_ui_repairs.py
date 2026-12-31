@@ -10,10 +10,18 @@ from news_mvp import continuations, site
 
 
 class ArticleUIRepairs(unittest.TestCase):
+    def test_long_headline_is_served_whole_and_hyphenated_by_the_browser(self):
+        # 1 Jan 2027: ChatGPT's find tool had no match for "risteilyohjuksesta" in our story with that headline.
+        title = 'Presidentti: Venäjä myönsi vastuunsa risteilyohjuksesta'
+        self.assertEqual(site.headline_html(title), title)
+        script = 'data-reader-module="guide-hyphens"'
+        self.assertIn(script, site.page('T', f'<h1>{title}</h1>', '/uutiset/x/'))
+        self.assertNotIn(script, site.page('T', '<h1>Lyhyt otsikko</h1><p>risteilyohjuksesta</p>', '/uutiset/x/'))
+
     def test_long_headline_uses_syllable_hyphens_without_changing_words(self):
-        title = 'Espooseen kuukausipysäköinti 20 alueelle'
-        rendered = site.headline_html(title)
-        self.assertIn('&shy;', rendered)
+        title = 'Espooseen kuukausipysäköinti 20 alueelle & <muualle>'
+        rendered = site.hyphenated_html(title)
+        self.assertIn('kuu&shy;kau', rendered)
         self.assertEqual(html.unescape(rendered).replace('\u00ad', ''), title)
 
     def test_loan_words_inside_compounds_break_before_their_opening_consonants(self):
@@ -21,7 +29,7 @@ class ArticleUIRepairs(unittest.TestCase):
                 ('tuloveroprosentit', 'tu|lo|ve|ro|pro|sen|tit'),
                 ('tasavallanpresidentti', 'ta|sa|val|lan|pre|si|dent|ti'),
                 ('kaupunkistrategiasta', 'kau|pun|ki|stra|te|gi|as|ta')):
-            self.assertEqual(html.unescape(site.headline_html(word)).replace('\u00ad', '|'), expected)
+            self.assertEqual(html.unescape(site.hyphenated_html(word)).replace('\u00ad', '|'), expected)
 
     def test_chart_lead_date_label_has_no_dark_box(self):
         from pathlib import Path
