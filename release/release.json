@@ -4,17 +4,328 @@
   "origin": "https://uutistenlukija.fi",
   "ga4_id": "G-35XERS8V6J",
   "source_commit": "2db7a5fa51b248208b55d156080ae305bb703996",
-  "job_id": "3fc7b0d648fd8ab5d34e7d45db7ac81a6c3cbc6ed5b0d7e89366da7f7a8e98ce",
-  "packet_sha256": "329365bb5868e378dcd75fb20c636f97db3ff0acd4026ff95db3aa3f93feae44",
-  "draft_sha256": "a0592eb3fc7f2a66afcd1f1a7f4157d3006177562e55526a7c837002a3d67431",
-  "image_sha256": "c606de84e933965e6646b33287f15e8a3e1b691a434bf5d02442c27c643fb4e1",
+  "job_id": "cde62c6af605851f2f6cca0af3a73c50adcf73804893f49ce3be4841883bdc3a",
+  "packet_sha256": "55354db04c4ad145d69b50135ba3394d418bb205d3842f786fd763018524d051",
+  "draft_sha256": "755d13aad6f1fe148a5e5204889e0c7dc7432ec2116360012eaaff9ca68002a1",
+  "image_sha256": null,
   "text_only": {
     "policy": "official-text-v1",
     "policy_sha256": "e6e187c894b26bbafe14e2ba7f64b4f68d69be7673a929c4121d9b8e39e6e838",
-    "provenance_sha256": "9339d7f50c27ce48b28d83edfd72acffcc11efd57966c79c7aceab1a7acd35bd"
+    "provenance_sha256": "694d1a8b8539308d63b5a0ee6741f96f792f64a38a445e76affd6a199dfe3511"
+  },
+  "stock_image": {
+    "alt": "Kuvituskuva: Kivetyn aukion laidalla on vaalea koristeellinen rakennus, jonka keskellä kohoaa kellotorni.",
+    "caption": "Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.",
+    "classifier_output": {
+      "category": "Kotimaa",
+      "concepts": [
+        {
+          "depictable_scene": "Yleisnäkymä Tampereen Keskustorin kivetylle aukiolle, jota reunustavat keskustan vanhat kivirakennukset. Aukiolla voi näkyä kaukaa kuvattuja jalankulkijoita tavallisessa arkitilanteessa.",
+          "must_avoid": [
+            "violence, weapons or blood",
+            "injured people",
+            "identifiable faces in close-up",
+            "festival or market crowds",
+            "another city's square"
+          ],
+          "must_show": [
+            "open paved city square",
+            "historic stone buildings around the square"
+          ],
+          "rank": 1,
+          "safe_to_generate": false,
+          "search_queries": [
+            "Tampere Keskustori",
+            "Tampereen Keskustori aukio",
+            "Tampere Central Square Finland",
+            "Keskustori Tampere old buildings"
+          ],
+          "subject": "Tampereen Keskustorilla avautuva aukio ja sitä reunustavat rakennukset"
+        },
+        {
+          "depictable_scene": "Tumma henkilöauto seisoo pysäköitynä asfaltoidun kadun reunassa talvi-iltapäivän himmeässä valossa. Auton katolla on pieni, tasaisen keltaisena hohtava valokupu, joka on kuvan tarkka keskipiste, ja taustalla kaupunkikadun rakennukset näkyvät epäterävinä.",
+          "must_avoid": [
+            "people, faces, hands or other body parts",
+            "weapons, blood or broken glass",
+            "police tape or crime scene staging",
+            "readable text, logos or licence plates",
+            "recognisable real buildings",
+            "charts, graphs, bars and curves"
+          ],
+          "must_show": [
+            "small glowing yellow light box on car roof",
+            "parked dark sedan car"
+          ],
+          "rank": 2,
+          "safe_to_generate": true,
+          "search_queries": [
+            "taxi roof light",
+            "taksi Tampere",
+            "parked taxi car street",
+            "taksin kattovalo"
+          ],
+          "subject": "Kahden taksinkuljettajan väliseen asiaan liittyvä pysäköity taksi"
+        },
+        {
+          "depictable_scene": "Suomalainen poliisiauto seisoo pysäköitynä kaupunkikadulla, ja sen sinivalkoinen maalaus ja katon hälytysvalot näkyvät selvästi.",
+          "must_avoid": [
+            "arrest scenes or violence",
+            "injured people",
+            "identifiable faces",
+            "weapons or blood",
+            "foreign police vehicles"
+          ],
+          "must_show": [
+            "Finnish police car with blue and white livery",
+            "emergency lights on car roof"
+          ],
+          "rank": 3,
+          "safe_to_generate": false,
+          "search_queries": [
+            "poliisiauto Tampere",
+            "Finnish police car",
+            "suomalainen poliisiauto",
+            "police car Finland street"
+          ],
+          "subject": "Poliisin tutkinta: suomalainen poliisiauto"
+        }
+      ],
+      "version": "article-first-v1"
+    },
+    "credit": "Photo by Bipin K on Unsplash",
+    "depicted": null,
+    "generated": false,
+    "hotlink": true,
+    "license": "Unsplash License",
+    "license_url": "https://unsplash.com/license",
+    "pixel_review": {
+      "alt_fi": "Kivetyn aukion laidalla on vaalea koristeellinen rakennus, jonka keskellä kohoaa kellotorni.",
+      "approved": true,
+      "article_text_sha256": "e7e3de862d360efda7df46379db070f619a676c6596b0b59392f4c6b4e94744a",
+      "concept_sha256": "7b63723ce67598fe053baddc61d52b6a25478807a7602a5f4c61d504a412c347",
+      "description": "An open paved square fronts a large pale historic building with arched windows, a central clock tower and ornate stonework. A fountain, flagpoles, street lamps and several distant pedestrians are visible.",
+      "face_audit": {
+        "children_faces_present": false,
+        "reason": "Eleven people are visible, but their faces are too small, obscured, or turned away to show recognizable features. No child faces are discernible.",
+        "recognizable_faces_present": false,
+        "visible_people_count": 11
+      },
+      "fit_score": 9,
+      "image_sha256": "7f24fdce095b6a0304f0d14dc0169f991582dd3992a2e3be5ac859a81993d647",
+      "model": "codex-oauth:gpt-6.1-sol",
+      "must_show_visible": [
+        true,
+        true
+      ],
+      "no_people": false,
+      "reason": "The recognizable Tampere Old Town Hall and the paved Keskustori foreground provide a strong exact venue fit for the article and selected concept. Both required elements are clearly visible. The photograph provides location context without claiming to show the assault; no violence, injuries or close-up faces are visible.",
+      "reviewed_at": "2026-12-31T13:25:48.725562+00:00"
+    },
+    "pixels": {
+      "height": 1152,
+      "mode": "RGB",
+      "variance": 4756.7,
+      "width": 1536
+    },
+    "relevance_check": {
+      "accepted": true,
+      "evidence": "An open paved square fronts a large pale historic building with arched windows, a central clock tower and ornate stonework. A fountain, flagpoles, street lamps and several distant pedestrians are visible.",
+      "matched": [
+        "building",
+        "historic",
+        "open",
+        "paved",
+        "square"
+      ],
+      "method": "vision",
+      "reason": "Exact-pixel full-article score meets the 8/10 threshold"
+    },
+    "selection_evidence": {
+      "article_text_sha256": "e7e3de862d360efda7df46379db070f619a676c6596b0b59392f4c6b4e94744a",
+      "decision_sha256": "1553947e1e62eb7bac336f7131b96992146dfdd3d74035f634b2bba6f7c09f20",
+      "minimum_real_fit": 8,
+      "searches": [
+        {
+          "candidates": [],
+          "concept_rank": 1,
+          "outcome": "no_qualifying_candidate",
+          "provider": "pexels",
+          "queries": [
+            "Tampere Keskustori",
+            "Tampereen Keskustori aukio",
+            "Tampere Central Square Finland"
+          ]
+        },
+        {
+          "candidates": [
+            {
+              "approved": true,
+              "fit_score": 9,
+              "image_sha256": "7f24fdce095b6a0304f0d14dc0169f991582dd3992a2e3be5ac859a81993d647",
+              "license": "Unsplash License",
+              "reason": "The recognizable Tampere Old Town Hall and the paved Keskustori foreground provide a strong exact venue fit for the article and selected concept. Both required elements are clearly visible. The photograph provides location context without claiming to show the assault; no violence, injuries or close-up faces are visible.",
+              "source_url": "https://unsplash.com/photos/a-large-building-with-a-flag-on-top-of-it-Jz79BPXCZvk?utm_source=uutistenlukija&utm_medium=referral"
+            }
+          ],
+          "concept_rank": 1,
+          "outcome": "accepted",
+          "provider": "unsplash",
+          "queries": [
+            "Tampere Keskustori",
+            "Tampereen Keskustori aukio",
+            "Tampere Central Square Finland"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 2,
+          "outcome": "no_qualifying_candidate",
+          "provider": "pexels",
+          "queries": [
+            "taxi roof light",
+            "taksi Tampere",
+            "parked taxi car street"
+          ]
+        },
+        {
+          "candidates": [
+            {
+              "approved": false,
+              "fit_score": 7,
+              "image_sha256": "b9cf8486e21902857e1433de390276f103f42ba6cfd3555b91bdbb54d616fb18",
+              "license": "Unsplash License",
+              "reason": "The taxi sign relates concretely to the article's account involving two taxi drivers, but the close crop does not show a parked dark sedan or establish whether the car is parked. The prominent readable TAXI text also conflicts with the selected concept's text restriction. The image does not document the reported incident. One or more required conce",
+              "source_url": "https://unsplash.com/photos/yellow-taxi-light-sign-kYbYIWdJRh0?utm_source=uutistenlukija&utm_medium=referral"
+            },
+            {
+              "approved": false,
+              "fit_score": 6,
+              "image_sha256": "5ba3c94b3387e5a6e2b62063b670ebc27a9095f0e074d5ac80cbc290400efb98",
+              "license": "Unsplash License",
+              "reason": "The taxi sign relates concretely to the article's account involving two taxi drivers, but the selected scene requires a parked dark sedan. Only a light-colored car roof is visible, parking cannot be established, and the prominent readable TAXI text violates the concept's text restriction. One or more required concept elements are not visible.",
+              "source_url": "https://unsplash.com/photos/yellow-and-black-taxi-sign-Eux9o_XFEEg?utm_source=uutistenlukija&utm_medium=referral"
+            },
+            {
+              "approved": false,
+              "fit_score": 6,
+              "image_sha256": "15c30ec10419a73a80c1eaae6758e8890c1cf8cff00199b3cea30b5928979aed",
+              "license": "Unsplash License",
+              "reason": "The taxi sign relates concretely to the article's account involving two taxi drivers, but the selected scene requires a parked dark sedan, which is not visible. The sign is not clearly glowing. Readable text and a background person also conflict with the concept's exclusions. One or more required concept elements are not visible.",
+              "source_url": "https://unsplash.com/photos/yellow-and-black-taxi-sign-tCui8CbjsNs?utm_source=uutistenlukija&utm_medium=referral"
+            },
+            {
+              "approved": false,
+              "fit_score": 6,
+              "image_sha256": "06bf0c63bfcad803b755824a148bbc4446d7f3af453c9413b71819beb9c0bdcf",
+              "license": "Unsplash License",
+              "reason": "The taxi concretely relates to the article's account involving two taxi drivers, but it does not document the incident. The selected concept requires a parked dark sedan; the visible car is light-coloured, and its parked status is unclear. Readable TAXI lettering and a background person also conflict with the concept's exclusions. One or more requi",
+              "source_url": "https://unsplash.com/photos/yellow-taxi-cab-on-road-during-night-time-re726QcSzzQ?utm_source=uutistenlukija&utm_medium=referral"
+            }
+          ],
+          "concept_rank": 2,
+          "outcome": "no_qualifying_candidate",
+          "provider": "unsplash",
+          "queries": [
+            "taxi roof light",
+            "taksi Tampere",
+            "parked taxi car street"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 2,
+          "outcome": "no_qualifying_candidate",
+          "provider": "wikimedia",
+          "queries": [
+            "taxi roof light",
+            "taksi Tampere",
+            "parked taxi car street"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 2,
+          "outcome": "no_qualifying_candidate",
+          "provider": "google",
+          "queries": [
+            "taxi roof light",
+            "taksi Tampere",
+            "parked taxi car street"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 3,
+          "outcome": "no_qualifying_candidate",
+          "provider": "pexels",
+          "queries": [
+            "poliisiauto Tampere",
+            "Finnish police car",
+            "suomalainen poliisiauto"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 3,
+          "outcome": "no_qualifying_candidate",
+          "provider": "unsplash",
+          "queries": [
+            "poliisiauto Tampere",
+            "Finnish police car",
+            "suomalainen poliisiauto"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 3,
+          "outcome": "no_qualifying_candidate",
+          "provider": "wikimedia",
+          "queries": [
+            "poliisiauto Tampere",
+            "Finnish police car",
+            "suomalainen poliisiauto"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 3,
+          "outcome": "no_qualifying_candidate",
+          "provider": "google",
+          "queries": [
+            "poliisiauto Tampere",
+            "Finnish police car",
+            "suomalainen poliisiauto"
+          ]
+        }
+      ],
+      "selected": {
+        "concept_rank": 1,
+        "fit_score": 9,
+        "image_sha256": "7f24fdce095b6a0304f0d14dc0169f991582dd3992a2e3be5ac859a81993d647",
+        "kind": "real"
+      },
+      "version": "article-first-v1"
+    },
+    "source_url": "https://unsplash.com/photos/a-large-building-with-a-flag-on-top-of-it-Jz79BPXCZvk?utm_source=uutistenlukija&utm_medium=referral",
+    "stock_provenance": {
+      "download_tracking": {
+        "successful": true,
+        "url": "https://api.unsplash.com/photos/Jz79BPXCZvk/download?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxfHxUYW1wZXJlJTIwQ2VudHJhbCUyMFNxdWFyZSUyMEZpbmxhbmR8ZW58MHwwfHx8MTc5ODcyMzUyNHww"
+      },
+      "image_url": "https://images.unsplash.com/photo-1641627669133-c1bd7d4879fd?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxfHxUYW1wZXJlJTIwQ2VudHJhbCUyMFNxdWFyZSUyMEZpbmxhbmR8ZW58MHwwfHx8MTc5ODcyMzUyNHww&w=1536&q=80&fm=jpg&fit=crop",
+      "photo_id": "Jz79BPXCZvk",
+      "photo_url": "https://unsplash.com/photos/a-large-building-with-a-flag-on-top-of-it-Jz79BPXCZvk?utm_source=uutistenlukija&utm_medium=referral",
+      "photographer": "Bipin K",
+      "photographer_url": "https://unsplash.com/@stardust100?utm_source=uutistenlukija&utm_medium=referral",
+      "provider": "unsplash",
+      "query": "Tampere Central Square Finland",
+      "retrieved_at": "2026-12-31T13:25:25Z"
+    },
+    "stock_provenance_sha256": "7f20b32d27da18dc7e28f09fcf41cbca5aa28febcbe3ae79a6f69e2220b3382d",
+    "url": "https://images.unsplash.com/photo-1641627669133-c1bd7d4879fd?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxfHxUYW1wZXJlJTIwQ2VudHJhbCUyMFNxdWFyZSUyMEZpbmxhbmR8ZW58MHwwfHx8MTc5ODcyMzUyNHww&w=1536&q=80&fm=jpg&fit=crop"
   },
   "new_article_files": [
-    "uutiset/baswaren-tietomurto-koskee-myos-naantalin-toimittajatietoja-3fc7b0d648fd/index.html"
+    "uutiset/yhta-vahingoitettiin-teraaseella-tampereen-keskustorilla-cde62c6af605/index.html"
   ],
   "files": {
     "0bce47347326f83e8507a46c6b0c3bdb.txt": "f1a2b584ad8690f8447736e1c18c93360e63182fd2e6fe49ec7359a97c9b40c5",
@@ -22,9 +333,9 @@
     "_headers": "c65e248aebffe3b1e6da7873e604839612b4722ba24ba95c90bba8efeeadde90",
     "_redirects": "4c9a837fd00231e5d09e521569ecaed9399929b3c292e77a9eca12102f09cb23",
     "ai-kuvat/index.html": "0e74d083f326918ce4ad7693f8f33a301fd2b6e13b3bee32b25099d6a7f45993",
-    "assets/search-index.json": "a2f245f1369bcc10067fd90ae8830ddc212a879f6b5a88509239a5290979351c",
-    "categories/kotimaa/index.html": "c47f524712a19668041753be03d9f9d646a2011e6b2c880224ec8b2b2022e0e0",
-    "categories/kotimaa/rss.xml": "8db97f8f133a74545cc5a077781b6be02feb42b3add69514e1632a1973cdfd60",
+    "assets/search-index.json": "b6a45a4ac60f6bf9924fc7cdf8df7f3f7e8321c97d284baf7cb7de38d77db46b",
+    "categories/kotimaa/index.html": "fba86f6bb790bb037c15dc089ec5d272ed65068f048b394dafb91b52e7fcdea1",
+    "categories/kotimaa/rss.xml": "6f868fd387901776dcf8c502e7f55127909855ba83284265e686d662ea0a5637",
     "categories/kotimaa/sivu/10/index.html": "84865d040ef27c5cd85fd2022ed7cab18d99622e73076e15e37cde1d5d8992bb",
     "categories/kotimaa/sivu/11/index.html": "06e05bdd803cd9cadb2494a2a5b8516eb0af69c744d006ad9fa97adc7c5d7d26",
     "categories/kotimaa/sivu/12/index.html": "4d2cb4122437ecab0b358bf57240ce44d7a5eababae00dbf55ab30813f5344d5",
@@ -80,11 +391,11 @@
     "categories/ulkomaat/sivu/4/index.html": "2e640a4ff9229a4dca76a86ed3596f29a8b70171b78c01812e7b0e5bc76206cf",
     "categories/urheilu/index.html": "68319b9b5305cd087cba26b8e3c8991268a4153df516e1d8a057d7b6fe79b192",
     "categories/urheilu/rss.xml": "0197d355e01b8d5f310a20daa6aebcfc9e05be67706457b7a6521004be5fc87f",
-    "data/current-facts.json": "fd9ba0c4532216c2f304367385a2ee94c0655a1001556fe67582eb909d2cf173",
+    "data/current-facts.json": "e53058cc0f85b525d21ef03b36caa3685eec81a6992c0e3b0832627a8b3f6811",
     "data/junavahti-history.json": "ac0be1a6d8a3a615ba065fb5cf30461a6edc748f143d45c5645981a5035dd700",
     "favicon.ico": "a3e9191f39ad1a254e6e26137eb27fc6d897c45aab4d70c57aa3bfd30848be9f",
     "haku/index.html": "61556813d172e072f813369c5384244ddd4f8caf3a262ca2c990341879995928",
-    "index.html": "c3238fbcde0298125582e722888b3abf22e2fc7a148d3bd4a9f125416c5d0821",
+    "index.html": "d8bad3f04ed236317f0d1c456047c5c049dc26ccd0eeaa2b20bd7d2e40e489bd",
     "junavahti/index.html": "29bc058d27808ed42e6a375143b58ac7c9c98600d6db6a00e58a89b53ac22a20",
     "junavahti/junavahti.csv": "55265862df228bcca23a3819093339ba8d8253befe5448d81f46be7c4d739ccc",
     "kalenteri/kelan-maksupaivat-2027.ics": "b19d70a27787e12f6271e830bab7db06d80903ad5f1a73f4b1f90341490d2852",
@@ -1689,7 +2000,7 @@
     "mvp-assets/ffe1ad8b8cdf278f466f2f1d643cd6aea5028a774b62856acac2220d502d66da.jpg": "ffe1ad8b8cdf278f466f2f1d643cd6aea5028a774b62856acac2220d502d66da",
     "mvp-assets/fff5bba226ac75008c92d270c58cb9a1aa786cb9706b34fcea217b81add872c3.jpg": "fff5bba226ac75008c92d270c58cb9a1aa786cb9706b34fcea217b81add872c3",
     "mvp-assets/frontpage.js": "89ba3b8e4e0802afd4ef49ae2e7df4c461f7941279e2cb09a593d04bd165909e",
-    "mvp-assets/header-data.json": "571087f3c650649c6b7ec2b6ce5375d2c6bc19faf4490923c19653e0f0fbeaa5",
+    "mvp-assets/header-data.json": "9ff13a791199ac71844e64f80be459dfea80e4e1b6b71b0a051d9a9112a6e81b",
     "mvp-assets/header.js": "fb06cc544a2ea64604fb921366cd4282ae9790ceccf61d3ddb61d4e31fa5981a",
     "mvp-assets/images/apple-touch-icon.png": "5fadb5f25ffc7825df52d47d65a79cba7e0d04f057a29c7e4d03262900aac2f7",
     "mvp-assets/images/categories/kotimaa.jpg": "b6c59392b7191645fe4686781c8ba119a308afba16fbae0980d9c49e5d02c623",
@@ -1714,9 +2025,9 @@
     "mvp-assets/images/og-ulkomaat.svg": "cf240120af161c2d7361c0fb6f2d8f6aaea6d59310965f345413d6a25f1f80cb",
     "mvp-assets/images/og-urheilu.svg": "797bb8b906724b791e08a0439c2cb6279a7689c69587ed249f87d5e6e9dfdb6f",
     "mvp-assets/images/publisher-logo.png": "d36ad588267df4482c916c646ea1ece5d2e29af5617660e246994dc0bdc46993",
-    "mvp-assets/latest-stories.json": "f27ce297a26efd165e3b68a4a2b15cfbd8910af5c0271396840faff18278e164",
+    "mvp-assets/latest-stories.json": "429004745ad5b6f62c300eeeca28f66f59058149e4f48cea24d09093e01ea552",
     "mvp-assets/oma-kunta.js": "2cce2e85747f77f6988c15601464fe2a7767c9acb36af5ed198c2842ef8c6115",
-    "mvp-assets/oma-kunta.json": "4077145f107b67bc59e06f5488c18c0e11e7881dcee98d7fcb77b88626476504",
+    "mvp-assets/oma-kunta.json": "933f23962d90eb8781506a7b28c3d48650d34899e30cd6ceec7a517f54219c1c",
     "mvp-assets/portal.js": "87410e5bdcbcfdb8197168966f30dece5b24ec0dd6d4c39a267160b0e97235cc",
     "mvp-assets/responsive/0056f6edce98b04ee98f3ea449a874d0604c847ecf782d63d2bbdcbc5711bedd-160-d980025da4b565ce57586706852916e4d19b40a625caf63fb391d2389dc73559.jpg": "d980025da4b565ce57586706852916e4d19b40a625caf63fb391d2389dc73559",
     "mvp-assets/responsive/0056f6edce98b04ee98f3ea449a874d0604c847ecf782d63d2bbdcbc5711bedd-320-df20b806d6b76327b448dd40d1a7cdfbcbc4a32ddc5c18205942ffec07643ec8.jpg": "df20b806d6b76327b448dd40d1a7cdfbcbc4a32ddc5c18205942ffec07643ec8",
@@ -4581,11 +4892,11 @@
     "mvp-assets/versioned/c9c2ed02b6b3/style-readability.css": "c9c2ed02b6b3c4594549af2e7937a4611e3987c5293f75233a4ef02bac881ada",
     "mvp-assets/versioned/f7926b828f93/style.css": "f7926b828f9315144e0ffec01387c94d53785859c537611e88a092bab41ad97d",
     "mvp-assets/versioned/fb06cc544a2e/header.js": "fb06cc544a2ea64604fb921366cd4282ae9790ceccf61d3ddb61d4e31fa5981a",
-    "oma-kunta/index.html": "6f1f40e8bf9d0adb0e7f6f7ed169900dd587dd372c6c962d0c4fe55bd4256599",
+    "oma-kunta/index.html": "fa5b8f551aceaf80f8ae219a130d0334069bc902dda36b86a32e2b010cfdb542",
     "oppaat/adventti-2026/index.html": "27eb008c3d21421846fe66b79d1855c0eb72b36dc33c0de6a10480b5575dc8b8",
     "oppaat/adventti-2026/index.md": "d7a03838a28ef9d8dc36a5105e08681cb402872cc7f71f3c2fbac2f08e56f371",
     "oppaat/avoimet-ovet-2027/avoimet-ovet-2027.csv": "d00dd822ff5a629d25990c4875e2a2734271bfb04f1f05438ca48d02dbebbc13",
-    "oppaat/avoimet-ovet-2027/index.html": "9e885f900fa89cb1b54c8b6f96b4a5011dd288f28ed879067c517a6b20d4b8f2",
+    "oppaat/avoimet-ovet-2027/index.html": "672fb720f3e776ce65ed225b924f67af8b6bb4c68c9a03e8e30fc56a32e7091f",
     "oppaat/avoimet-ovet-2027/index.md": "9efecf43aa5167ed500eaf979515bfeedc74c7ff6a19e42654ca89cf5a72ef93",
     "oppaat/black-friday-2026/index.html": "e93f79f79cd3b3a261d5f51c3fe4cc0ad182bc3acec9f647da2376dd6ae54759",
     "oppaat/black-friday-2026/index.md": "4fa0afdc9fea760b1ce1f412c715dbaf5e6fd8cd4269fc85d825c521a45b014e",
@@ -4605,18 +4916,18 @@
     "oppaat/isanpaiva-tervehdykset-2026/index.md": "35d12997f5cb2120523e5e7ef0301d98c4d0376ec601c2b2bb222b8d6bddd478",
     "oppaat/itsenaisyyspaiva-2026/index.html": "aef31a69920c8e946e5db403b772adff681ca3993f59f04a9071f41f13952606",
     "oppaat/itsenaisyyspaiva-2026/index.md": "589fe461e541b7432c84d1bc7c6910def4305b1ab9cf78e416e40eac69b97fc5",
-    "oppaat/joulu-2026/index.html": "32b820a7d1f4665b5cf34a76642a5ea9c18caac119e94e65af8aad00b8840424",
+    "oppaat/joulu-2026/index.html": "825d5cce30e8661e7adb9e88067e3912bf2c98c492288c793d1be84197d533d0",
     "oppaat/joulu-2026/index.md": "544723cf0279d51adbe866b5add2383b16dd19ff72ad5c6e8c1f8ae5ecdf513b",
-    "oppaat/joulukuusen-kerays-2027/index.html": "26e162c957d0e5e0d5c1a52bbdc1e17fcbdb10b4e8a3a31c46a85ca8b22fa2a8",
+    "oppaat/joulukuusen-kerays-2027/index.html": "db8f6d3b0661fa0cd8be6885505f3620efe00b9af323e55ccd9eb73b9b0c5100",
     "oppaat/joulukuusen-kerays-2027/index.md": "838bb451815e875d4dad14f407568f564f2021ea9704c088b4bc0fe7e0fdf9b8",
     "oppaat/joulukuusen-kerays-2027/joulukuusen-kerays-2027.csv": "32faac612b1ea662fb57687379ac43fb1135428d5fe78366242f8f6449f6097a",
-    "oppaat/joulumarkkinat-2026/index.html": "a9fa988f444281c5e28e08d5a6abe3efec9ce6b92c8c59bc3fce40b58528ad34",
+    "oppaat/joulumarkkinat-2026/index.html": "26be4e3d724eba27aed4243c1d8f843b5253a3d5603ac6ebe903fdeeb3554061",
     "oppaat/joulumarkkinat-2026/index.md": "0d47cf25e6de70f4351ab6382ce10042cacf1ed45acb4a58dde73f928afe9815",
     "oppaat/joulupaketit-2026/index.html": "812eca93f1f84130f61fdf0ff8fccf238fcb249b114b211fba0ef4c21b9d6df0",
     "oppaat/joulupaketit-2026/index.md": "7045aa28ca262fe3cae502a1d81053b77a6b14d09db4ad2a43d39cf101c79a22",
     "oppaat/kaamos-2026/index.html": "513759e7112efa6f9ad12c5705b292c349c8906b0fd7e1a5596668fafa4f4986",
     "oppaat/kaamos-2026/index.md": "b76794f45eeb15d657a81451ad2f97bdaf21bb350c44ef9a7fc0a03d82c8e38d",
-    "oppaat/kauneimmat-joululaulut-2026/index.html": "15ce88e98e9a7491b39a319c6703c92ee4a5ef755bcbf83c3b587962fbbb491d",
+    "oppaat/kauneimmat-joululaulut-2026/index.html": "c9c2d8dac492ca49c7fbdcbdfe84b7a25b6d7c0e63ece6876179e406412c551a",
     "oppaat/kauneimmat-joululaulut-2026/index.md": "8e47260d7fbe24f490ddec350f104c8c5d81b5941748cd2966d8c651e1437af6",
     "oppaat/kelan-maksupaivat-2026-2027/index.html": "d59ad222baf4ba06a75296121a402c8bf68b9c46f2e7f41401725d0a713ddf56",
     "oppaat/kelan-maksupaivat-2026-2027/index.md": "5e4a3bc65e77fd0c6485bad34fc9b0dcf8f16b6228e2d127e7106d02360da348",
@@ -4627,12 +4938,12 @@
     "oppaat/koronarokotus-2026/index.html": "111c4ce3a6e19654bcb0d0d1f85d668c3b30f133458b0b27346d1da1c2e0d092",
     "oppaat/koronarokotus-2026/index.md": "559769a877b65f5abdeaa7471dc794d0bd54b3f202b0cefbbcebc6fbb94d1b5e",
     "oppaat/koulujen-loma-ajat-2026-2027/hiihtoloma-2027.csv": "62a3f92cad4f811cf2491ab8847094ce9b6f8473628abf7e1a6e45f80db5a291",
-    "oppaat/koulujen-loma-ajat-2026-2027/index.html": "6e64498be2f530c5acb69deba89d8b2ae918ca3d7de75b79266bfd86a45224ee",
+    "oppaat/koulujen-loma-ajat-2026-2027/index.html": "fc9beefd45b73698a3994b789ecc41864e62670ecd598b17c117ea96299f6e27",
     "oppaat/koulujen-loma-ajat-2026-2027/index.md": "7f387fada3d35f3e964857dad4b48906dacb708641f5a52ebfa5ebea84bb8d49",
     "oppaat/kunnallisvero-2027/index.html": "6622cbaab3552bdf3d473794098e563c596bacc4a72ccbe3a1e8a79e532df031",
     "oppaat/kunnallisvero-2027/index.md": "c055e88d3099c5b85ab3f7752ff47c2df550f30036b10413b6d20c634336f6ca",
     "oppaat/kunnallisvero-2027/kunnallisvero-2027.csv": "a989f10dc4acb870c8ac4e3984dbfcaa32015f13f7dad8b66be8734cb0a78485",
-    "oppaat/laskettelukausi-2026-2027/index.html": "d7cb317bf63e7349f5dc8af202942f4825f026bc937e001b4a2ee4c877ac1052",
+    "oppaat/laskettelukausi-2026-2027/index.html": "7fa61964ca8fc8ed53026ad8954d8ece0f7332673b457a5817143ee577f5ef69",
     "oppaat/laskettelukausi-2026-2027/index.md": "87d04ee23ba54dbf6a303cda402205ea753c0e2bfac733ffe52f544370bfdad9",
     "oppaat/liputuspaivat-2026/index.html": "af8c837c8d969472f4f0f92b51250db0f0bbc6b7fb101f082621e6ef1f6d5f83",
     "oppaat/liputuspaivat-2026/index.md": "e5746347b84cc8ae79694319a9ca353caa475e4acf4adc4aa55615842885d854",
@@ -4654,7 +4965,7 @@
     "oppaat/talvirenkaat-2026/index.md": "b664fd0e560214b5f031f9d3a964f2c789b7f13ae0c34fd4aa8990823f7b8e5d",
     "oppaat/taysikuu-2026-2027/index.html": "4ba07ba769293d89bfa8a2867ce51e102fb0cba39b982542f9e1fa917cad404d",
     "oppaat/taysikuu-2026-2027/index.md": "133e5d73c30e3f4a9db07525333afb2792353ba4fb0ed1de4a7d8979b531d838",
-    "oppaat/uudenvuoden-ilotulitukset-2026/index.html": "2ae8d6b25cf203f93c716f904cc958edb933129900dc0048f5a904722a7eea0d",
+    "oppaat/uudenvuoden-ilotulitukset-2026/index.html": "0556b39f84308ea6f4b6d0abeb4790ba9b90529a144a41a3030004c80a96205b",
     "oppaat/uudenvuoden-ilotulitukset-2026/index.md": "a660777f53ccd22675c5c83a71627298048d590850a063aaf70498aad4820d4a",
     "oppaat/uudenvuoden-ilotulitukset-2026/muutokset.xml": "2562bd5a4b33e386c4e12ea05915a5705fca114d310f1c2e27f80f0b3dd20c5e",
     "oppaat/valityspalkkiot-2026/index.html": "b353e4b6a684eb6cd8c48de0f0ae761a3cd84c0b4cda69dee8f50ffa9ec87e58",
@@ -4665,16 +4976,16 @@
     "oppaat/veronpalautus-2026/index.html": "92a8262eb7e1f9f825965761132709c31293c1f09767d982955de7f435250788",
     "oppaat/veronpalautus-2026/index.md": "38291ddb7cb36a4c3a10c471c592601a1b2d3f2c07ce6a0126d9efff0428f1aa",
     "robots.txt": "6dc23d5568c5bc8604aa1f40cc531e4ba269d6434cad28e660c4d327f2527a13",
-    "rss.xml": "f111feeeccc18ed024cb743bb3706fd1db795dd91d67efbf850b9270759097c5",
+    "rss.xml": "4f416be5cc4f5d6ac99286dedf3855c6f43166a97de9520a9c97b29895b68845",
     "seuraa/index.html": "9d9c9d52563a23f02666b72733272cf6556f06440c2e895dc39d36d8a0703eda",
     "sitemap-poistuvat.xml": "c1ba197b6d1a14df969ea73ad255bb40080c9fa122bb9afbda3ba0b6e081b121",
-    "sitemap.xml": "0a3a599f2b3e5c7b385c80736cba12e9df7b532369ae43d9281b329b775097d9",
+    "sitemap.xml": "69f7f8f99938e0d2bf022f4b9b5440eaea8e5d8893e798818647156d4c06ff1b",
     "syysloma-2026/index.html": "c9ebaf6c361f1a0173856ad05437535b7d618a98b03c21b288c6856e918324a2",
     "talous/menetelma/index.html": "197f06cb663e8d309c247a08d82d5c2617e6b7a2a96e82ace98e16f6ce825a81",
-    "tanaan/index.html": "3331f9c95fba2f846a458ef34db662d64538db2c680c48757307ae54df42b247",
+    "tanaan/index.html": "c937fd41131d02694996b6cab175ad8947d7c91afb444bf19326164727f62b07",
     "tietoja/index.html": "3f71a5ba8ffefa9cc93648628ad89900cb6205caf8162f05ae1f32c80709302c",
     "tietosuoja/index.html": "b7af1cb8beb3e2ecec8916a14703f50983718facc54ad8e3441080af8d31617b",
-    "tuoreimmat/index.html": "8ce8b8e3807b93f30775923ce0af85985dc7b4476082f91cc49ef1b96142f1b8",
+    "tuoreimmat/index.html": "6e06c7d9105346f9d4d3e721d94e403cafa1b06e305647ccc2afcee48bb96fc0",
     "tuoreimmat/sivu/10/index.html": "19c901afdf58fee7ec7edf4f7a9e9f4daa77ae12c04464df1bd702c333a52646",
     "tuoreimmat/sivu/11/index.html": "0d3cff8f5b0d12bad17661a303563c7f2c5768c04f04bcdbc9525b7c09043dca",
     "tuoreimmat/sivu/12/index.html": "15a77c4965ff813b91e51878c7cf2b2ea9e2d3a58c915820668359b7a166b96d",
@@ -6177,6 +6488,7 @@
     "uutiset/vuosaaren-mosaiikkipuisto-suljetaan-kunnostuksen-ajaksi-0a8915282516/index.html": "363d2c8604f320509ccde3d070a43da6947bb14676ce7a4d5e948c9536728dfe",
     "uutiset/weegee-esteettomin-espoon-viidesta-kulttuuritalosta-f6d545ef9e20/index.html": "e345271d70ac150d0b80e5ffd1b9361cd646e5957cbdf256808850ce9a957c94",
     "uutiset/yhdenmukaistettu-inflaatio-hidastui-3-1-prosenttiin-c36d4fd3469c/index.html": "2aa571e99a7065b8768d5b57c12ff4d3bff29945e58d2168b4943097f0683106",
+    "uutiset/yhta-vahingoitettiin-teraaseella-tampereen-keskustorilla-cde62c6af605/index.html": "551600e36147d0e491e66c5a3a8ec0f998d31cf4659a89d5b33d169d26f55610",
     "uutiset/yk-n-ilmastokokous-cop31-alkaa-turkin-antalyassa-63f9a36f5aee/index.html": "8980498bb0ce1ef71b4cface1760e72d1ba849eebd3ffca804c089666d5a1a68",
     "uutiset/yksi-loukkaantui-vakavasti-kolarissa-savonlinnassa-df31287b844a/index.html": "4777c195bbb753445c4136ff3119c865a62a9f30d1b831666336ba04480dea16",
     "uutiset/yksityistielossien-avustusosuus-olisi-80-prosenttia-6bfa940e77d2/index.html": "aafe01f85c803562fd9d8ec1f528931e4d57000c5da945ea16f06b3b5eca61df",
@@ -6197,129 +6509,135 @@
   "packet": {
     "fixture": false,
     "image": {
-      "alt": "AI-generoitu kuva: Harmaan asiakirjaskannerin syöttölokerossa on paperipino, ja edessä näkyy tyhjä ruudukk lomake sekä repäisyosa.",
-      "attempts": 1,
-      "caption": "AI-generoitu kuva. Ei valokuva tapahtumasta.",
+      "alt": "Kuvituskuva: Kivetyn aukion laidalla on vaalea koristeellinen rakennus, jonka keskellä kohoaa kellotorni.",
+      "caption": "Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.",
       "classifier_output": {
         "category": "Kotimaa",
         "concepts": [
           {
-            "depictable_scene": "Naantalin kaupungintalon julkisivu ja sisäänkäynti päivänvalossa kadulta kuvattuna.",
+            "depictable_scene": "Yleisnäkymä Tampereen Keskustorin kivetylle aukiolle, jota reunustavat keskustan vanhat kivirakennukset. Aukiolla voi näkyä kaukaa kuvattuja jalankulkijoita tavallisessa arkitilanteessa.",
             "must_avoid": [
-              "another town's municipal building",
-              "generated imitation of the real building",
-              "hooded hacker imagery"
+              "violence, weapons or blood",
+              "injured people",
+              "identifiable faces in close-up",
+              "festival or market crowds",
+              "another city's square"
             ],
             "must_show": [
-              "town hall building facade"
+              "open paved city square",
+              "historic stone buildings around the square"
             ],
             "rank": 1,
             "safe_to_generate": false,
             "search_queries": [
-              "Naantalin kaupungintalo",
-              "Naantali town hall",
-              "Naantali city hall building",
-              "Naantalin kaupungintalo julkisivu"
+              "Tampere Keskustori",
+              "Tampereen Keskustori aukio",
+              "Tampere Central Square Finland",
+              "Keskustori Tampere old buildings"
             ],
-            "subject": "Naantalin kaupunki, jonka toimittajatietoja tietomurto koskee"
+            "subject": "Tampereen Keskustorilla avautuva aukio ja sitä reunustavat rakennukset"
           },
           {
-            "depictable_scene": "Lähikuva toimiston asiakirjaskannerista, jonka syöttölokerossa on nippu paperisia laskulomakkeita. Päällimmäinen lomake on puoliksi laitteen sisällä, ja siinä erottuvat tyhjä taulukkoruudukko sekä alareunan rei'itetty tilisiirto-osa. Skanneri seisoo vaalealla työtasolla pehmeässä sivuvalossa.",
+            "depictable_scene": "Tumma henkilöauto seisoo pysäköitynä asfaltoidun kadun reunassa talvi-iltapäivän himmeässä valossa. Auton katolla on pieni, tasaisen keltaisena hohtava valokupu, joka on kuvan tarkka keskipiste, ja taustalla kaupunkikadun rakennukset näkyvät epäterävinä.",
             "must_avoid": [
               "people, faces, hands or other body parts",
-              "readable text, numbers or logos",
-              "charts, graphs, bars and curves",
-              "laptop or opened envelopes",
-              "server cabinet or padlock",
-              "hooded hacker imagery"
+              "weapons, blood or broken glass",
+              "police tape or crime scene staging",
+              "readable text, logos or licence plates",
+              "recognisable real buildings",
+              "charts, graphs, bars and curves"
             ],
             "must_show": [
-              "document scanner with paper feeder",
-              "paper form with empty table grid and tear-off slip"
+              "small glowing yellow light box on car roof",
+              "parked dark sedan car"
             ],
             "rank": 2,
             "safe_to_generate": true,
             "search_queries": [
-              "invoice document scanner",
-              "paper invoice scanning",
-              "document scanner paper feeder",
-              "laskujen skannaus"
+              "taxi roof light",
+              "taksi Tampere",
+              "parked taxi car street",
+              "taksin kattovalo"
             ],
-            "subject": "Baswaren ostolaskujärjestelmän käsittelemät laskut"
+            "subject": "Kahden taksinkuljettajan väliseen asiaan liittyvä pysäköity taksi"
           },
           {
-            "depictable_scene": "Baswaren toimistorakennus Suomessa ulkoa kuvattuna, rakennuksen julkisivu ja sisäänkäynti näkyvissä.",
+            "depictable_scene": "Suomalainen poliisiauto seisoo pysäköitynä kaupunkikadulla, ja sen sinivalkoinen maalaus ja katon hälytysvalot näkyvät selvästi.",
             "must_avoid": [
-              "another company's headquarters",
-              "generated imitation of the real building",
-              "hooded hacker imagery"
+              "arrest scenes or violence",
+              "injured people",
+              "identifiable faces",
+              "weapons or blood",
+              "foreign police vehicles"
             ],
             "must_show": [
-              "office building exterior"
+              "Finnish police car with blue and white livery",
+              "emergency lights on car roof"
             ],
             "rank": 3,
             "safe_to_generate": false,
             "search_queries": [
-              "Basware headquarters Espoo",
-              "Basware office building",
-              "Baswaren pääkonttori",
-              "Basware toimistorakennus Espoo"
+              "poliisiauto Tampere",
+              "Finnish police car",
+              "suomalainen poliisiauto",
+              "police car Finland street"
             ],
-            "subject": "Baswaren toimitilat"
+            "subject": "Poliisin tutkinta: suomalainen poliisiauto"
           }
         ],
         "version": "article-first-v1"
       },
-      "credit": "AI-kuvitus",
-      "depicted": "A grey document scanner stands on a light wooden surface with paper in its feeder. A partly emerged form has an empty table grid and a perforated lower slip. No people or readable text are visible.",
-      "generated": true,
-      "license": "AI-generated image",
-      "license_url": "https://uutistenlukija.fi/ai-kuvat/",
-      "local_path": "media/c606de84e933965e6646b33287f15e8a3e1b691a434bf5d02442c27c643fb4e1.jpg",
-      "model": "codex-oauth:gpt-image-2",
+      "credit": "Photo by Bipin K on Unsplash",
+      "depicted": null,
+      "generated": false,
+      "hotlink": true,
+      "license": "Unsplash License",
+      "license_url": "https://unsplash.com/license",
       "pixel_review": {
-        "alt_fi": "Harmaan asiakirjaskannerin syöttölokerossa on paperipino, ja edessä näkyy tyhjä ruudukk lomake sekä repäisyosa.",
+        "alt_fi": "Kivetyn aukion laidalla on vaalea koristeellinen rakennus, jonka keskellä kohoaa kellotorni.",
         "approved": true,
-        "article_text_sha256": "0965cbe7af4db2e06ccdb0bea5bc8001f62247f8ba62413055ece0d45d1b2aec",
-        "concept_sha256": "d1df8f4574ef718075226bbc38888cd59bc0c2d7a61db8d810e503fef7417f63",
-        "description": "A grey document scanner stands on a light wooden surface with paper in its feeder. A partly emerged form has an empty table grid and a perforated lower slip. No people or readable text are visible.",
-        "fit_score": 8,
-        "image_sha256": "c606de84e933965e6646b33287f15e8a3e1b691a434bf5d02442c27c643fb4e1",
+        "article_text_sha256": "e7e3de862d360efda7df46379db070f619a676c6596b0b59392f4c6b4e94744a",
+        "concept_sha256": "7b63723ce67598fe053baddc61d52b6a25478807a7602a5f4c61d504a412c347",
+        "description": "An open paved square fronts a large pale historic building with arched windows, a central clock tower and ornate stonework. A fountain, flagpoles, street lamps and several distant pedestrians are visible.",
+        "face_audit": {
+          "children_faces_present": false,
+          "reason": "Eleven people are visible, but their faces are too small, obscured, or turned away to show recognizable features. No child faces are discernible.",
+          "recognizable_faces_present": false,
+          "visible_people_count": 11
+        },
+        "fit_score": 9,
+        "image_sha256": "7f24fdce095b6a0304f0d14dc0169f991582dd3992a2e3be5ac859a81993d647",
         "model": "codex-oauth:gpt-6.1-sol",
         "must_show_visible": [
           true,
           true
         ],
-        "no_people": true,
-        "reason": "The scene matches the selected invoice-scanning concept and illustrates paper forms relevant to the article’s purchase-invoice system. It does not document the breach or establish any connection to a particular organization.",
-        "reviewed_at": "2026-12-31T12:48:30.200795+00:00",
-        "text_audit": {
-          "examples": [],
-          "readable_text_present": false
-        }
+        "no_people": false,
+        "reason": "The recognizable Tampere Old Town Hall and the paved Keskustori foreground provide a strong exact venue fit for the article and selected concept. Both required elements are clearly visible. The photograph provides location context without claiming to show the assault; no violence, injuries or close-up faces are visible.",
+        "reviewed_at": "2026-12-31T13:25:48.725562+00:00"
       },
       "pixels": {
-        "height": 1024,
+        "height": 1152,
         "mode": "RGB",
-        "variance": 7248.4,
+        "variance": 4756.7,
         "width": 1536
       },
-      "prompt_sha256": "2297e9948b805f8ec03108d81f7ed3a0d644dcd9fdab6dfe164c51af6d1d9115",
-      "prompt_version": "imagery-v4-article-first-exact-concept",
       "relevance_check": {
         "accepted": true,
-        "evidence": "Lähikuva toimiston asiakirjaskannerista, jonka syöttölokerossa on nippu paperisia laskulomakkeita. Päällimmäinen lomake on puoliksi laitteen sisällä, ja siinä erottuvat tyhjä taulukkoruudukko sekä alareunan rei'itetty tilisiirto-osa. Skanneri seisoo vaalealla työtasolla pehmeässä sivuvalossa.",
+        "evidence": "An open paved square fronts a large pale historic building with arched windows, a central clock tower and ornate stonework. A fountain, flagpoles, street lamps and several distant pedestrians are visible.",
         "matched": [
-          "document scanner with paper feeder",
-          "paper form with empty table grid and tear-off slip"
+          "building",
+          "historic",
+          "open",
+          "paved",
+          "square"
         ],
-        "method": "generation",
-        "reason": "generated from the accepted scene"
+        "method": "vision",
+        "reason": "Exact-pixel full-article score meets the 8/10 threshold"
       },
-      "review_note": "Tekoälyn tuottama kuva vastaa valittua konkreettista aihetta. Artikkeli kertoo selvästi, ettei kuva ole valokuva tapahtumasta. Kuva ei esitä tunnistettavaa todellista henkilöä.",
       "selection_evidence": {
-        "article_text_sha256": "0965cbe7af4db2e06ccdb0bea5bc8001f62247f8ba62413055ece0d45d1b2aec",
-        "decision_sha256": "035e8ce8c94f6dbf6bb0c198265503263ffbb7e04ca16e9ecc80c45bb1f26afb",
+        "article_text_sha256": "e7e3de862d360efda7df46379db070f619a676c6596b0b59392f4c6b4e94744a",
+        "decision_sha256": "1553947e1e62eb7bac336f7131b96992146dfdd3d74035f634b2bba6f7c09f20",
         "minimum_real_fit": 8,
         "searches": [
           {
@@ -6328,42 +6646,29 @@
             "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "Naantalin kaupungintalo",
-              "Naantali town hall",
-              "Naantali city hall building"
+              "Tampere Keskustori",
+              "Tampereen Keskustori aukio",
+              "Tampere Central Square Finland"
             ]
           },
           {
-            "candidates": [],
+            "candidates": [
+              {
+                "approved": true,
+                "fit_score": 9,
+                "image_sha256": "7f24fdce095b6a0304f0d14dc0169f991582dd3992a2e3be5ac859a81993d647",
+                "license": "Unsplash License",
+                "reason": "The recognizable Tampere Old Town Hall and the paved Keskustori foreground provide a strong exact venue fit for the article and selected concept. Both required elements are clearly visible. The photograph provides location context without claiming to show the assault; no violence, injuries or close-up faces are visible.",
+                "source_url": "https://unsplash.com/photos/a-large-building-with-a-flag-on-top-of-it-Jz79BPXCZvk?utm_source=uutistenlukija&utm_medium=referral"
+              }
+            ],
             "concept_rank": 1,
-            "outcome": "no_qualifying_candidate",
+            "outcome": "accepted",
             "provider": "unsplash",
             "queries": [
-              "Naantalin kaupungintalo",
-              "Naantali town hall",
-              "Naantali city hall building"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 1,
-            "outcome": "no_qualifying_candidate",
-            "provider": "wikimedia",
-            "queries": [
-              "Naantalin kaupungintalo",
-              "Naantali town hall",
-              "Naantali city hall building"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 1,
-            "outcome": "no_qualifying_candidate",
-            "provider": "google",
-            "queries": [
-              "Naantalin kaupungintalo",
-              "Naantali town hall",
-              "Naantali city hall building"
+              "Tampere Keskustori",
+              "Tampereen Keskustori aukio",
+              "Tampere Central Square Finland"
             ]
           },
           {
@@ -6372,53 +6677,53 @@
             "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "invoice document scanner",
-              "paper invoice scanning",
-              "document scanner paper feeder"
+              "taxi roof light",
+              "taksi Tampere",
+              "parked taxi car street"
             ]
           },
           {
             "candidates": [
               {
                 "approved": false,
-                "fit_score": 3,
-                "image_sha256": "22201b128cb0a28e36f98a401bb533d548dfca49d7495eaea4450ec52b17d91b",
+                "fit_score": 7,
+                "image_sha256": "b9cf8486e21902857e1433de390276f103f42ba6cfd3555b91bdbb54d616fb18",
                 "license": "Unsplash License",
-                "reason": "The visible subject is timekeeping equipment, not invoice scanning or supplier records. There is no document scanner with a paper feeder, and the card has filled entries rather than an empty invoice grid with a tear-off slip. Readable text, numbers and branding also conflict with the selected concept. One or more required concept elements are not v",
-                "source_url": "https://unsplash.com/photos/a-cell-phone-sitting-on-top-of-a-table-next-to-a-piece-of-paper-B-kLeZG9uV4?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The taxi sign relates concretely to the article's account involving two taxi drivers, but the close crop does not show a parked dark sedan or establish whether the car is parked. The prominent readable TAXI text also conflicts with the selected concept's text restriction. The image does not document the reported incident. One or more required conce",
+                "source_url": "https://unsplash.com/photos/yellow-taxi-light-sign-kYbYIWdJRh0?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
-                "fit_score": 2,
-                "image_sha256": "87df669bf75b27afd266ebbfcec6d089f0761976a9754d6e6ec8426272809806",
+                "fit_score": 6,
+                "image_sha256": "5ba3c94b3387e5a6e2b62063b670ebc27a9095f0e074d5ac80cbc290400efb98",
                 "license": "Unsplash License",
-                "reason": "The image shows design worksheets, not invoices or invoice processing. Neither the required document scanner with a paper feeder nor a form with an empty table grid and tear-off slip is visible. It does not concretely illustrate the Basware breach or Naantali supplier records. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/a-wooden-table-topped-with-papers-and-a-pen-VnK5iT01HYQ?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The taxi sign relates concretely to the article's account involving two taxi drivers, but the selected scene requires a parked dark sedan. Only a light-colored car roof is visible, parking cannot be established, and the prominent readable TAXI text violates the concept's text restriction. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/yellow-and-black-taxi-sign-Eux9o_XFEEg?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
-                "fit_score": 4,
-                "image_sha256": "7327639d47bb048b95f71f019471a7bef485214f3ee2625eef0e349c6330d322",
+                "fit_score": 6,
+                "image_sha256": "15c30ec10419a73a80c1eaae6758e8890c1cf8cff00199b3cea30b5928979aed",
                 "license": "Unsplash License",
-                "reason": "The image shows a typewriter rather than a document scanner, and no invoice form with an empty table grid and tear-off slip is visible. It has only a broad paperwork connection to the article about a purchase invoice system data breach. The visible hand and readable typing also conflict with the selected concept. One or more required concept elemen",
-                "source_url": "https://unsplash.com/photos/person-holding-white-printer-paper-Pl5Yhg_5URo?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The taxi sign relates concretely to the article's account involving two taxi drivers, but the selected scene requires a parked dark sedan, which is not visible. The sign is not clearly glowing. Readable text and a background person also conflict with the concept's exclusions. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/yellow-and-black-taxi-sign-tCui8CbjsNs?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
-                "fit_score": 2,
-                "image_sha256": "22201b128cb0a28e36f98a401bb533d548dfca49d7495eaea4450ec52b17d91b",
+                "fit_score": 6,
+                "image_sha256": "06bf0c63bfcad803b755824a148bbc4446d7f3af453c9413b71819beb9c0bdcf",
                 "license": "Unsplash License",
-                "reason": "The image shows timekeeping equipment rather than an invoice document scanner. Neither a paper feeder nor an empty invoice form with a tear-off slip is visible. Readable text, numbers and a logo also conflict with the selected concept. The scene does not concretely illustrate the supplier-data breach described in the article. One or more required c",
-                "source_url": "https://unsplash.com/photos/a-cell-phone-sitting-on-top-of-a-table-next-to-a-piece-of-paper-B-kLeZG9uV4?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The taxi concretely relates to the article's account involving two taxi drivers, but it does not document the incident. The selected concept requires a parked dark sedan; the visible car is light-coloured, and its parked status is unclear. Readable TAXI lettering and a background person also conflict with the concept's exclusions. One or more requi",
+                "source_url": "https://unsplash.com/photos/yellow-taxi-cab-on-road-during-night-time-re726QcSzzQ?utm_source=uutistenlukija&utm_medium=referral"
               }
             ],
             "concept_rank": 2,
             "outcome": "no_qualifying_candidate",
             "provider": "unsplash",
             "queries": [
-              "invoice document scanner",
-              "paper invoice scanning",
-              "document scanner paper feeder"
+              "taxi roof light",
+              "taksi Tampere",
+              "parked taxi car street"
             ]
           },
           {
@@ -6427,9 +6732,9 @@
             "outcome": "no_qualifying_candidate",
             "provider": "wikimedia",
             "queries": [
-              "invoice document scanner",
-              "paper invoice scanning",
-              "document scanner paper feeder"
+              "taxi roof light",
+              "taksi Tampere",
+              "parked taxi car street"
             ]
           },
           {
@@ -6438,9 +6743,9 @@
             "outcome": "no_qualifying_candidate",
             "provider": "google",
             "queries": [
-              "invoice document scanner",
-              "paper invoice scanning",
-              "document scanner paper feeder"
+              "taxi roof light",
+              "taksi Tampere",
+              "parked taxi car street"
             ]
           },
           {
@@ -6449,9 +6754,9 @@
             "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "Basware headquarters Espoo",
-              "Basware office building",
-              "Baswaren pääkonttori"
+              "poliisiauto Tampere",
+              "Finnish police car",
+              "suomalainen poliisiauto"
             ]
           },
           {
@@ -6460,9 +6765,9 @@
             "outcome": "no_qualifying_candidate",
             "provider": "unsplash",
             "queries": [
-              "Basware headquarters Espoo",
-              "Basware office building",
-              "Baswaren pääkonttori"
+              "poliisiauto Tampere",
+              "Finnish police car",
+              "suomalainen poliisiauto"
             ]
           },
           {
@@ -6471,9 +6776,9 @@
             "outcome": "no_qualifying_candidate",
             "provider": "wikimedia",
             "queries": [
-              "Basware headquarters Espoo",
-              "Basware office building",
-              "Baswaren pääkonttori"
+              "poliisiauto Tampere",
+              "Finnish police car",
+              "suomalainen poliisiauto"
             ]
           },
           {
@@ -6482,188 +6787,207 @@
             "outcome": "no_qualifying_candidate",
             "provider": "google",
             "queries": [
-              "Basware headquarters Espoo",
-              "Basware office building",
-              "Baswaren pääkonttori"
+              "poliisiauto Tampere",
+              "Finnish police car",
+              "suomalainen poliisiauto"
             ]
           }
         ],
         "selected": {
-          "concept_rank": 2,
-          "fit_score": 8,
-          "image_sha256": "c606de84e933965e6646b33287f15e8a3e1b691a434bf5d02442c27c643fb4e1",
-          "kind": "generated"
+          "concept_rank": 1,
+          "fit_score": 9,
+          "image_sha256": "7f24fdce095b6a0304f0d14dc0169f991582dd3992a2e3be5ac859a81993d647",
+          "kind": "real"
         },
         "version": "article-first-v1"
       },
-      "sha256": "c606de84e933965e6646b33287f15e8a3e1b691a434bf5d02442c27c643fb4e1",
-      "source_url": "https://uutistenlukija.fi/ai-kuvat/",
-      "subject": "Baswaren ostolaskujärjestelmän käsittelemät laskut",
-      "url": "https://uutistenlukija.fi/media/c606de84e933965e6646b33287f15e8a3e1b691a434bf5d02442c27c643fb4e1.jpg"
+      "source_url": "https://unsplash.com/photos/a-large-building-with-a-flag-on-top-of-it-Jz79BPXCZvk?utm_source=uutistenlukija&utm_medium=referral",
+      "stock_provenance": {
+        "download_tracking": {
+          "successful": true,
+          "url": "https://api.unsplash.com/photos/Jz79BPXCZvk/download?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxfHxUYW1wZXJlJTIwQ2VudHJhbCUyMFNxdWFyZSUyMEZpbmxhbmR8ZW58MHwwfHx8MTc5ODcyMzUyNHww"
+        },
+        "image_url": "https://images.unsplash.com/photo-1641627669133-c1bd7d4879fd?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxfHxUYW1wZXJlJTIwQ2VudHJhbCUyMFNxdWFyZSUyMEZpbmxhbmR8ZW58MHwwfHx8MTc5ODcyMzUyNHww&w=1536&q=80&fm=jpg&fit=crop",
+        "photo_id": "Jz79BPXCZvk",
+        "photo_url": "https://unsplash.com/photos/a-large-building-with-a-flag-on-top-of-it-Jz79BPXCZvk?utm_source=uutistenlukija&utm_medium=referral",
+        "photographer": "Bipin K",
+        "photographer_url": "https://unsplash.com/@stardust100?utm_source=uutistenlukija&utm_medium=referral",
+        "provider": "unsplash",
+        "query": "Tampere Central Square Finland",
+        "retrieved_at": "2026-12-31T13:25:25Z"
+      },
+      "stock_provenance_sha256": "7f20b32d27da18dc7e28f09fcf41cbca5aa28febcbe3ae79a6f69e2220b3382d",
+      "url": "https://images.unsplash.com/photo-1641627669133-c1bd7d4879fd?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxfHxUYW1wZXJlJTIwQ2VudHJhbCUyMFNxdWFyZSUyMEZpbmxhbmR8ZW58MHwwfHx8MTc5ODcyMzUyNHww&w=1536&q=80&fm=jpg&fit=crop"
     },
     "publication_basis": {
       "policy": "official-text-v1",
       "policy_sha256": "e6e187c894b26bbafe14e2ba7f64b4f68d69be7673a929c4121d9b8e39e6e838",
-      "provider": "sttinfo",
+      "provider": "poliisi-sisa-suomi",
       "related_sources": 0,
-      "source_fields_sha256": "14bfbfcf909307702628e3678212df33ec8830ad5b247ffc293fc22e0edaf7ab",
-      "source_sha256": "40d64fc733673b291b46ab2b61c5dc631d5a71073f33bc73efdda3625c684fbc"
+      "source_fields_sha256": "1361b3ba3a194763ada156dde4540c458d32a6ff7798c7609dfd264c9d081d32",
+      "source_sha256": "15506659f8fc7d53151eefb088a8f8b470d61f5f348417010cfa28264aaddca6"
     },
     "sources": [
       {
         "id": "A",
-        "published_at": "2026-12-31T13:03:49+02:00",
-        "publisher": "Naantalin kaupunki / STT Info",
+        "published_at": "2026-12-31T11:45+0200",
+        "publisher": "Poliisi / Sisä-Suomen poliisilaitos",
         "reuse": {
           "changes": "Itsenäinen suomenkielinen uutisteksti; lähteen tietoja on tiivistetty.",
-          "license": "STT Info: julkaistu materiaali on vapaasti julkaistavissa, ellei toisin mainita; tiedotekohtaiset rajoitukset tarkistetaan ja kuvia ei käytetä",
-          "notice": "Lähde: <julkaisija> / STT Info",
-          "url": "https://www.sttinfo.fi/tiedote/48745333/tilaa-tiedotteita-stt-infosta?publisherId=42020162"
+          "license": "Poliisi.fi-sivuston käyttöehdot: tekstiaineiston käyttö ja linkitys sallittu hyvän tavan mukaisissa asiayhteyksissä lähde mainiten; kaupallinen, poliittinen ja uskonnollinen käyttö kielletty; kuvien käyttö edellyttää lupaa",
+          "license_url": "https://poliisi.fi/tietoa-sivustosta",
+          "notice": "Lähde: Poliisi. Vain tekstiaineistoa; poliisin kuvia ei käytetä.",
+          "url": "https://poliisi.fi/tietoa-sivustosta"
         },
-        "sttinfo_publisher_id": "20959202",
-        "text": "Baswaren ostolaskujärjestelmän tietomurto on koskenut myös Naantalin kaupungin ja vesihuoltolaitoksen toimittajarekisterin tietoja. Kaupunki selvittää tilannetta yhteistyössä Baswaren kanssa.\nTietomurrossa on mahdollisesti vuotanut myös Naantalin kaupungin ja vesihuoltolaitoksen toimittajarekisterin tietoja, jotka kohdistuvat pääasiassa yrityksiin ja muiden yhteistyökumppaneihin, mutta järjestelmässä on myös yksityishenkilöiden tietoja. Tällä hetkellä ei ole tiedossa, onko näitä tietoja päätynyt ulkopuolisille. Kaupunki selvittää tilannetta yhdessä Baswaren kanssa.\nKaupunki tiedottaa mahdollisia tietomurron kohteeksi joutuneita yksityishenkilöitä suoraan saatuaan asiasta lisätietoja.\nKaupunki kehottaa kumppaneita ja asiakkaita pysymään valppaina mahdollisten tietojenkalastelun tai huijauslaskujen varalta.\nKaupunki sai asiasta vahvistuksen 30.12. ja on tehnyt asiasta ilmoituksen tietosuojavaltuutetulle 31.12. Naantalin kaupunki pahoittelee tilanteesta aiheutuvaa haittaa.",
-        "title": "Baswaren ostolaskuja käsittelevän järjestelmän tietomurto koski myös Naantalin kaupunkia",
-        "url": "https://www.sttinfo.fi/tiedote/72623506/baswaren-ostolaskuja-kasittelevan-jarjestelman-tietomurto-koski-myos-naantalin-kaupunkia?lang=fi"
+        "text": "Poliisi otti kiinni epäillyn tekijän Tampereen Keskustorilla keskiviikkona tapahtuneeseen väkivallantekoon.\nPoliisi sai keskiviikkona 30.12.2026 iltapäivällä hätäkeskuksesta ilmoituksen Tampereen Keskustorilla tapahtuneesta väkivallanteosta. Tilanteessa yhtä henkilöä vahingoitettiin teräaseella. Asianomistaja sai tilanteessa vammoja ja hänet toimitettiin tapahtumapaikalta saamaan tarvitsemaansa hoitoa.\nAlustavan tiedon mukaan kyseessä on ollut kahden taksikuskin välinen asia, eikä tilanteesta koitunut vaaraa sivullisille. Epäilty tekijä ja asianomistaja ovat noin 40-vuotiaita miehiä.\nPoliisi on ottanut kiinni yhden henkilön teosta epäiltynä. Poliisi tutkii tapausta alustavasti tapon yrityksenä. Rikosnimike voi muuttua esitutkinnan aikana.\nPoliisi jatkaa tapauksen tutkintaa.",
+        "title": "Poliisi tutkii tapon yritystä Tampereella",
+        "url": "https://poliisi.fi/-/poliisi-tutkii-tapon-yritysta-tampereella"
       }
     ],
-    "story_key": "url:https://www.sttinfo.fi/tiedote/72623506/baswaren-ostolaskuja-kasittelevan-jarjestelman-tietomurto-koski-myos-naantalin-kaupunkia?lang=fi",
+    "story_key": "url:https://poliisi.fi/-/poliisi-tutkii-tapon-yritysta-tampereella",
     "supporting_documents": [
       {
         "id": "RIGHTS",
         "purpose": "text reuse permission; not news or image evidence",
-        "retrieved_at": "2026-12-31T12:08:30.313374+00:00",
-        "sha256": "e2cd90b05def14980d604b8cfbd94b4a06f4929bcd8c487e2ed7a6b50d90e881",
-        "text": "STT Infossa julkaistu materiaali on vapaasti julkaistavissa, ellei toisin mainita.",
-        "url": "https://www.sttinfo.fi/tiedote/48745333/tilaa-tiedotteita-stt-infosta?publisherId=42020162"
+        "retrieved_at": "2026-12-31T13:24:36.394835+00:00",
+        "sha256": "ee126dbb9ab5f6853151b5483041c471dedd598eccf726e9c26c5dafe4a63b94",
+        "text": "Tekijänoikeudet tekstiin, kuviin ja muuhun sisältöön\nSivuston tekstiaineiston käyttö ja siihen linkitys on sallittu hyvän tavan mukaisissa asiayhteyksissä. Toivomme, että lähdetiedoksi merkitään Poliisi tai tarkemmin. Oikeudet sivustossa julkaistaviin teksti- ja kuva-aineistoihin ovat poliisilla. Sivuston kuvien käyttö edellyttää lupaa. Kuvia ei saa manipuloida tai muuttaa.\nAineiston tai kuvien käyttö on kielletty\nkaupalliseen, poliittiseen kuten vaalikampanja tai uskonnolliseen tarkoitukseen\nsopimattomalla tai hyvän tavan vastaisella tavalla.\nLisätietoja referenssioikeudesta poliisi.fi/referenssioikeus.\n",
+        "url": "https://poliisi.fi/tietoa-sivustosta"
       }
     ]
   },
   "draft": {
     "category": "Kotimaa",
     "image": {
-      "alt": "AI-generoitu kuva: Harmaan asiakirjaskannerin syöttölokerossa on paperipino, ja edessä näkyy tyhjä ruudukk lomake sekä repäisyosa.",
-      "attempts": 1,
-      "caption": "AI-generoitu kuva. Ei valokuva tapahtumasta.",
+      "alt": "Kuvituskuva: Kivetyn aukion laidalla on vaalea koristeellinen rakennus, jonka keskellä kohoaa kellotorni.",
+      "caption": "Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.",
       "classifier_output": {
         "category": "Kotimaa",
         "concepts": [
           {
-            "depictable_scene": "Naantalin kaupungintalon julkisivu ja sisäänkäynti päivänvalossa kadulta kuvattuna.",
+            "depictable_scene": "Yleisnäkymä Tampereen Keskustorin kivetylle aukiolle, jota reunustavat keskustan vanhat kivirakennukset. Aukiolla voi näkyä kaukaa kuvattuja jalankulkijoita tavallisessa arkitilanteessa.",
             "must_avoid": [
-              "another town's municipal building",
-              "generated imitation of the real building",
-              "hooded hacker imagery"
+              "violence, weapons or blood",
+              "injured people",
+              "identifiable faces in close-up",
+              "festival or market crowds",
+              "another city's square"
             ],
             "must_show": [
-              "town hall building facade"
+              "open paved city square",
+              "historic stone buildings around the square"
             ],
             "rank": 1,
             "safe_to_generate": false,
             "search_queries": [
-              "Naantalin kaupungintalo",
-              "Naantali town hall",
-              "Naantali city hall building",
-              "Naantalin kaupungintalo julkisivu"
+              "Tampere Keskustori",
+              "Tampereen Keskustori aukio",
+              "Tampere Central Square Finland",
+              "Keskustori Tampere old buildings"
             ],
-            "subject": "Naantalin kaupunki, jonka toimittajatietoja tietomurto koskee"
+            "subject": "Tampereen Keskustorilla avautuva aukio ja sitä reunustavat rakennukset"
           },
           {
-            "depictable_scene": "Lähikuva toimiston asiakirjaskannerista, jonka syöttölokerossa on nippu paperisia laskulomakkeita. Päällimmäinen lomake on puoliksi laitteen sisällä, ja siinä erottuvat tyhjä taulukkoruudukko sekä alareunan rei'itetty tilisiirto-osa. Skanneri seisoo vaalealla työtasolla pehmeässä sivuvalossa.",
+            "depictable_scene": "Tumma henkilöauto seisoo pysäköitynä asfaltoidun kadun reunassa talvi-iltapäivän himmeässä valossa. Auton katolla on pieni, tasaisen keltaisena hohtava valokupu, joka on kuvan tarkka keskipiste, ja taustalla kaupunkikadun rakennukset näkyvät epäterävinä.",
             "must_avoid": [
               "people, faces, hands or other body parts",
-              "readable text, numbers or logos",
-              "charts, graphs, bars and curves",
-              "laptop or opened envelopes",
-              "server cabinet or padlock",
-              "hooded hacker imagery"
+              "weapons, blood or broken glass",
+              "police tape or crime scene staging",
+              "readable text, logos or licence plates",
+              "recognisable real buildings",
+              "charts, graphs, bars and curves"
             ],
             "must_show": [
-              "document scanner with paper feeder",
-              "paper form with empty table grid and tear-off slip"
+              "small glowing yellow light box on car roof",
+              "parked dark sedan car"
             ],
             "rank": 2,
             "safe_to_generate": true,
             "search_queries": [
-              "invoice document scanner",
-              "paper invoice scanning",
-              "document scanner paper feeder",
-              "laskujen skannaus"
+              "taxi roof light",
+              "taksi Tampere",
+              "parked taxi car street",
+              "taksin kattovalo"
             ],
-            "subject": "Baswaren ostolaskujärjestelmän käsittelemät laskut"
+            "subject": "Kahden taksinkuljettajan väliseen asiaan liittyvä pysäköity taksi"
           },
           {
-            "depictable_scene": "Baswaren toimistorakennus Suomessa ulkoa kuvattuna, rakennuksen julkisivu ja sisäänkäynti näkyvissä.",
+            "depictable_scene": "Suomalainen poliisiauto seisoo pysäköitynä kaupunkikadulla, ja sen sinivalkoinen maalaus ja katon hälytysvalot näkyvät selvästi.",
             "must_avoid": [
-              "another company's headquarters",
-              "generated imitation of the real building",
-              "hooded hacker imagery"
+              "arrest scenes or violence",
+              "injured people",
+              "identifiable faces",
+              "weapons or blood",
+              "foreign police vehicles"
             ],
             "must_show": [
-              "office building exterior"
+              "Finnish police car with blue and white livery",
+              "emergency lights on car roof"
             ],
             "rank": 3,
             "safe_to_generate": false,
             "search_queries": [
-              "Basware headquarters Espoo",
-              "Basware office building",
-              "Baswaren pääkonttori",
-              "Basware toimistorakennus Espoo"
+              "poliisiauto Tampere",
+              "Finnish police car",
+              "suomalainen poliisiauto",
+              "police car Finland street"
             ],
-            "subject": "Baswaren toimitilat"
+            "subject": "Poliisin tutkinta: suomalainen poliisiauto"
           }
         ],
         "version": "article-first-v1"
       },
-      "credit": "AI-kuvitus",
-      "depicted": "A grey document scanner stands on a light wooden surface with paper in its feeder. A partly emerged form has an empty table grid and a perforated lower slip. No people or readable text are visible.",
-      "generated": true,
-      "license": "AI-generated image",
-      "license_url": "https://uutistenlukija.fi/ai-kuvat/",
-      "local_path": "media/c606de84e933965e6646b33287f15e8a3e1b691a434bf5d02442c27c643fb4e1.jpg",
-      "model": "codex-oauth:gpt-image-2",
+      "credit": "Photo by Bipin K on Unsplash",
+      "depicted": null,
+      "generated": false,
+      "hotlink": true,
+      "license": "Unsplash License",
+      "license_url": "https://unsplash.com/license",
       "pixel_review": {
-        "alt_fi": "Harmaan asiakirjaskannerin syöttölokerossa on paperipino, ja edessä näkyy tyhjä ruudukk lomake sekä repäisyosa.",
+        "alt_fi": "Kivetyn aukion laidalla on vaalea koristeellinen rakennus, jonka keskellä kohoaa kellotorni.",
         "approved": true,
-        "article_text_sha256": "0965cbe7af4db2e06ccdb0bea5bc8001f62247f8ba62413055ece0d45d1b2aec",
-        "concept_sha256": "d1df8f4574ef718075226bbc38888cd59bc0c2d7a61db8d810e503fef7417f63",
-        "description": "A grey document scanner stands on a light wooden surface with paper in its feeder. A partly emerged form has an empty table grid and a perforated lower slip. No people or readable text are visible.",
-        "fit_score": 8,
-        "image_sha256": "c606de84e933965e6646b33287f15e8a3e1b691a434bf5d02442c27c643fb4e1",
+        "article_text_sha256": "e7e3de862d360efda7df46379db070f619a676c6596b0b59392f4c6b4e94744a",
+        "concept_sha256": "7b63723ce67598fe053baddc61d52b6a25478807a7602a5f4c61d504a412c347",
+        "description": "An open paved square fronts a large pale historic building with arched windows, a central clock tower and ornate stonework. A fountain, flagpoles, street lamps and several distant pedestrians are visible.",
+        "face_audit": {
+          "children_faces_present": false,
+          "reason": "Eleven people are visible, but their faces are too small, obscured, or turned away to show recognizable features. No child faces are discernible.",
+          "recognizable_faces_present": false,
+          "visible_people_count": 11
+        },
+        "fit_score": 9,
+        "image_sha256": "7f24fdce095b6a0304f0d14dc0169f991582dd3992a2e3be5ac859a81993d647",
         "model": "codex-oauth:gpt-6.1-sol",
         "must_show_visible": [
           true,
           true
         ],
-        "no_people": true,
-        "reason": "The scene matches the selected invoice-scanning concept and illustrates paper forms relevant to the article’s purchase-invoice system. It does not document the breach or establish any connection to a particular organization.",
-        "reviewed_at": "2026-12-31T12:48:30.200795+00:00",
-        "text_audit": {
-          "examples": [],
-          "readable_text_present": false
-        }
+        "no_people": false,
+        "reason": "The recognizable Tampere Old Town Hall and the paved Keskustori foreground provide a strong exact venue fit for the article and selected concept. Both required elements are clearly visible. The photograph provides location context without claiming to show the assault; no violence, injuries or close-up faces are visible.",
+        "reviewed_at": "2026-12-31T13:25:48.725562+00:00"
       },
       "pixels": {
-        "height": 1024,
+        "height": 1152,
         "mode": "RGB",
-        "variance": 7248.4,
+        "variance": 4756.7,
         "width": 1536
       },
-      "prompt_sha256": "2297e9948b805f8ec03108d81f7ed3a0d644dcd9fdab6dfe164c51af6d1d9115",
-      "prompt_version": "imagery-v4-article-first-exact-concept",
       "relevance_check": {
         "accepted": true,
-        "evidence": "Lähikuva toimiston asiakirjaskannerista, jonka syöttölokerossa on nippu paperisia laskulomakkeita. Päällimmäinen lomake on puoliksi laitteen sisällä, ja siinä erottuvat tyhjä taulukkoruudukko sekä alareunan rei'itetty tilisiirto-osa. Skanneri seisoo vaalealla työtasolla pehmeässä sivuvalossa.",
+        "evidence": "An open paved square fronts a large pale historic building with arched windows, a central clock tower and ornate stonework. A fountain, flagpoles, street lamps and several distant pedestrians are visible.",
         "matched": [
-          "document scanner with paper feeder",
-          "paper form with empty table grid and tear-off slip"
+          "building",
+          "historic",
+          "open",
+          "paved",
+          "square"
         ],
-        "method": "generation",
-        "reason": "generated from the accepted scene"
+        "method": "vision",
+        "reason": "Exact-pixel full-article score meets the 8/10 threshold"
       },
-      "review_note": "Tekoälyn tuottama kuva vastaa valittua konkreettista aihetta. Artikkeli kertoo selvästi, ettei kuva ole valokuva tapahtumasta. Kuva ei esitä tunnistettavaa todellista henkilöä.",
       "selection_evidence": {
-        "article_text_sha256": "0965cbe7af4db2e06ccdb0bea5bc8001f62247f8ba62413055ece0d45d1b2aec",
-        "decision_sha256": "035e8ce8c94f6dbf6bb0c198265503263ffbb7e04ca16e9ecc80c45bb1f26afb",
+        "article_text_sha256": "e7e3de862d360efda7df46379db070f619a676c6596b0b59392f4c6b4e94744a",
+        "decision_sha256": "1553947e1e62eb7bac336f7131b96992146dfdd3d74035f634b2bba6f7c09f20",
         "minimum_real_fit": 8,
         "searches": [
           {
@@ -6672,42 +6996,29 @@
             "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "Naantalin kaupungintalo",
-              "Naantali town hall",
-              "Naantali city hall building"
+              "Tampere Keskustori",
+              "Tampereen Keskustori aukio",
+              "Tampere Central Square Finland"
             ]
           },
           {
-            "candidates": [],
+            "candidates": [
+              {
+                "approved": true,
+                "fit_score": 9,
+                "image_sha256": "7f24fdce095b6a0304f0d14dc0169f991582dd3992a2e3be5ac859a81993d647",
+                "license": "Unsplash License",
+                "reason": "The recognizable Tampere Old Town Hall and the paved Keskustori foreground provide a strong exact venue fit for the article and selected concept. Both required elements are clearly visible. The photograph provides location context without claiming to show the assault; no violence, injuries or close-up faces are visible.",
+                "source_url": "https://unsplash.com/photos/a-large-building-with-a-flag-on-top-of-it-Jz79BPXCZvk?utm_source=uutistenlukija&utm_medium=referral"
+              }
+            ],
             "concept_rank": 1,
-            "outcome": "no_qualifying_candidate",
+            "outcome": "accepted",
             "provider": "unsplash",
             "queries": [
-              "Naantalin kaupungintalo",
-              "Naantali town hall",
-              "Naantali city hall building"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 1,
-            "outcome": "no_qualifying_candidate",
-            "provider": "wikimedia",
-            "queries": [
-              "Naantalin kaupungintalo",
-              "Naantali town hall",
-              "Naantali city hall building"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 1,
-            "outcome": "no_qualifying_candidate",
-            "provider": "google",
-            "queries": [
-              "Naantalin kaupungintalo",
-              "Naantali town hall",
-              "Naantali city hall building"
+              "Tampere Keskustori",
+              "Tampereen Keskustori aukio",
+              "Tampere Central Square Finland"
             ]
           },
           {
@@ -6716,53 +7027,53 @@
             "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "invoice document scanner",
-              "paper invoice scanning",
-              "document scanner paper feeder"
+              "taxi roof light",
+              "taksi Tampere",
+              "parked taxi car street"
             ]
           },
           {
             "candidates": [
               {
                 "approved": false,
-                "fit_score": 3,
-                "image_sha256": "22201b128cb0a28e36f98a401bb533d548dfca49d7495eaea4450ec52b17d91b",
+                "fit_score": 7,
+                "image_sha256": "b9cf8486e21902857e1433de390276f103f42ba6cfd3555b91bdbb54d616fb18",
                 "license": "Unsplash License",
-                "reason": "The visible subject is timekeeping equipment, not invoice scanning or supplier records. There is no document scanner with a paper feeder, and the card has filled entries rather than an empty invoice grid with a tear-off slip. Readable text, numbers and branding also conflict with the selected concept. One or more required concept elements are not v",
-                "source_url": "https://unsplash.com/photos/a-cell-phone-sitting-on-top-of-a-table-next-to-a-piece-of-paper-B-kLeZG9uV4?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The taxi sign relates concretely to the article's account involving two taxi drivers, but the close crop does not show a parked dark sedan or establish whether the car is parked. The prominent readable TAXI text also conflicts with the selected concept's text restriction. The image does not document the reported incident. One or more required conce",
+                "source_url": "https://unsplash.com/photos/yellow-taxi-light-sign-kYbYIWdJRh0?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
-                "fit_score": 2,
-                "image_sha256": "87df669bf75b27afd266ebbfcec6d089f0761976a9754d6e6ec8426272809806",
+                "fit_score": 6,
+                "image_sha256": "5ba3c94b3387e5a6e2b62063b670ebc27a9095f0e074d5ac80cbc290400efb98",
                 "license": "Unsplash License",
-                "reason": "The image shows design worksheets, not invoices or invoice processing. Neither the required document scanner with a paper feeder nor a form with an empty table grid and tear-off slip is visible. It does not concretely illustrate the Basware breach or Naantali supplier records. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/a-wooden-table-topped-with-papers-and-a-pen-VnK5iT01HYQ?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The taxi sign relates concretely to the article's account involving two taxi drivers, but the selected scene requires a parked dark sedan. Only a light-colored car roof is visible, parking cannot be established, and the prominent readable TAXI text violates the concept's text restriction. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/yellow-and-black-taxi-sign-Eux9o_XFEEg?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
-                "fit_score": 4,
-                "image_sha256": "7327639d47bb048b95f71f019471a7bef485214f3ee2625eef0e349c6330d322",
+                "fit_score": 6,
+                "image_sha256": "15c30ec10419a73a80c1eaae6758e8890c1cf8cff00199b3cea30b5928979aed",
                 "license": "Unsplash License",
-                "reason": "The image shows a typewriter rather than a document scanner, and no invoice form with an empty table grid and tear-off slip is visible. It has only a broad paperwork connection to the article about a purchase invoice system data breach. The visible hand and readable typing also conflict with the selected concept. One or more required concept elemen",
-                "source_url": "https://unsplash.com/photos/person-holding-white-printer-paper-Pl5Yhg_5URo?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The taxi sign relates concretely to the article's account involving two taxi drivers, but the selected scene requires a parked dark sedan, which is not visible. The sign is not clearly glowing. Readable text and a background person also conflict with the concept's exclusions. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/yellow-and-black-taxi-sign-tCui8CbjsNs?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
-                "fit_score": 2,
-                "image_sha256": "22201b128cb0a28e36f98a401bb533d548dfca49d7495eaea4450ec52b17d91b",
+                "fit_score": 6,
+                "image_sha256": "06bf0c63bfcad803b755824a148bbc4446d7f3af453c9413b71819beb9c0bdcf",
                 "license": "Unsplash License",
-                "reason": "The image shows timekeeping equipment rather than an invoice document scanner. Neither a paper feeder nor an empty invoice form with a tear-off slip is visible. Readable text, numbers and a logo also conflict with the selected concept. The scene does not concretely illustrate the supplier-data breach described in the article. One or more required c",
-                "source_url": "https://unsplash.com/photos/a-cell-phone-sitting-on-top-of-a-table-next-to-a-piece-of-paper-B-kLeZG9uV4?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The taxi concretely relates to the article's account involving two taxi drivers, but it does not document the incident. The selected concept requires a parked dark sedan; the visible car is light-coloured, and its parked status is unclear. Readable TAXI lettering and a background person also conflict with the concept's exclusions. One or more requi",
+                "source_url": "https://unsplash.com/photos/yellow-taxi-cab-on-road-during-night-time-re726QcSzzQ?utm_source=uutistenlukija&utm_medium=referral"
               }
             ],
             "concept_rank": 2,
             "outcome": "no_qualifying_candidate",
             "provider": "unsplash",
             "queries": [
-              "invoice document scanner",
-              "paper invoice scanning",
-              "document scanner paper feeder"
+              "taxi roof light",
+              "taksi Tampere",
+              "parked taxi car street"
             ]
           },
           {
@@ -6771,9 +7082,9 @@
             "outcome": "no_qualifying_candidate",
             "provider": "wikimedia",
             "queries": [
-              "invoice document scanner",
-              "paper invoice scanning",
-              "document scanner paper feeder"
+              "taxi roof light",
+              "taksi Tampere",
+              "parked taxi car street"
             ]
           },
           {
@@ -6782,9 +7093,9 @@
             "outcome": "no_qualifying_candidate",
             "provider": "google",
             "queries": [
-              "invoice document scanner",
-              "paper invoice scanning",
-              "document scanner paper feeder"
+              "taxi roof light",
+              "taksi Tampere",
+              "parked taxi car street"
             ]
           },
           {
@@ -6793,9 +7104,9 @@
             "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "Basware headquarters Espoo",
-              "Basware office building",
-              "Baswaren pääkonttori"
+              "poliisiauto Tampere",
+              "Finnish police car",
+              "suomalainen poliisiauto"
             ]
           },
           {
@@ -6804,9 +7115,9 @@
             "outcome": "no_qualifying_candidate",
             "provider": "unsplash",
             "queries": [
-              "Basware headquarters Espoo",
-              "Basware office building",
-              "Baswaren pääkonttori"
+              "poliisiauto Tampere",
+              "Finnish police car",
+              "suomalainen poliisiauto"
             ]
           },
           {
@@ -6815,9 +7126,9 @@
             "outcome": "no_qualifying_candidate",
             "provider": "wikimedia",
             "queries": [
-              "Basware headquarters Espoo",
-              "Basware office building",
-              "Baswaren pääkonttori"
+              "poliisiauto Tampere",
+              "Finnish police car",
+              "suomalainen poliisiauto"
             ]
           },
           {
@@ -6826,71 +7137,79 @@
             "outcome": "no_qualifying_candidate",
             "provider": "google",
             "queries": [
-              "Basware headquarters Espoo",
-              "Basware office building",
-              "Baswaren pääkonttori"
+              "poliisiauto Tampere",
+              "Finnish police car",
+              "suomalainen poliisiauto"
             ]
           }
         ],
         "selected": {
-          "concept_rank": 2,
-          "fit_score": 8,
-          "image_sha256": "c606de84e933965e6646b33287f15e8a3e1b691a434bf5d02442c27c643fb4e1",
-          "kind": "generated"
+          "concept_rank": 1,
+          "fit_score": 9,
+          "image_sha256": "7f24fdce095b6a0304f0d14dc0169f991582dd3992a2e3be5ac859a81993d647",
+          "kind": "real"
         },
         "version": "article-first-v1"
       },
-      "sha256": "c606de84e933965e6646b33287f15e8a3e1b691a434bf5d02442c27c643fb4e1",
-      "source_url": "https://uutistenlukija.fi/ai-kuvat/",
-      "subject": "Baswaren ostolaskujärjestelmän käsittelemät laskut",
-      "url": "https://uutistenlukija.fi/media/c606de84e933965e6646b33287f15e8a3e1b691a434bf5d02442c27c643fb4e1.jpg"
+      "source_url": "https://unsplash.com/photos/a-large-building-with-a-flag-on-top-of-it-Jz79BPXCZvk?utm_source=uutistenlukija&utm_medium=referral",
+      "stock_provenance": {
+        "download_tracking": {
+          "successful": true,
+          "url": "https://api.unsplash.com/photos/Jz79BPXCZvk/download?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxfHxUYW1wZXJlJTIwQ2VudHJhbCUyMFNxdWFyZSUyMEZpbmxhbmR8ZW58MHwwfHx8MTc5ODcyMzUyNHww"
+        },
+        "image_url": "https://images.unsplash.com/photo-1641627669133-c1bd7d4879fd?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxfHxUYW1wZXJlJTIwQ2VudHJhbCUyMFNxdWFyZSUyMEZpbmxhbmR8ZW58MHwwfHx8MTc5ODcyMzUyNHww&w=1536&q=80&fm=jpg&fit=crop",
+        "photo_id": "Jz79BPXCZvk",
+        "photo_url": "https://unsplash.com/photos/a-large-building-with-a-flag-on-top-of-it-Jz79BPXCZvk?utm_source=uutistenlukija&utm_medium=referral",
+        "photographer": "Bipin K",
+        "photographer_url": "https://unsplash.com/@stardust100?utm_source=uutistenlukija&utm_medium=referral",
+        "provider": "unsplash",
+        "query": "Tampere Central Square Finland",
+        "retrieved_at": "2026-12-31T13:25:25Z"
+      },
+      "stock_provenance_sha256": "7f20b32d27da18dc7e28f09fcf41cbca5aa28febcbe3ae79a6f69e2220b3382d",
+      "url": "https://images.unsplash.com/photo-1641627669133-c1bd7d4879fd?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxfHxUYW1wZXJlJTIwQ2VudHJhbCUyMFNxdWFyZSUyMEZpbmxhbmR8ZW58MHwwfHx8MTc5ODcyMzUyNHww&w=1536&q=80&fm=jpg&fit=crop"
     },
     "paragraphs": [
       {
         "source_ids": [
           "A"
         ],
-        "text": "Naantalin kaupunki sai 30. joulukuuta vahvistuksen siitä, että Baswaren ostolaskujärjestelmän tietomurto koskee myös sen tietoja. Kaupunki teki asiasta ilmoituksen tietosuojavaltuutetulle seuraavana päivänä, 31. joulukuuta."
+        "text": "Teon uhri sai vammoja, ja hänet toimitettiin Keskustorilta hoitoon. Sisä-Suomen poliisilaitoksen mukaan ilmoitus teosta tuli hätäkeskuksesta 30. joulukuuta."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Kaupunki kehottaa kumppaneitaan ja asiakkaitaan varomaan huijauslaskuja ja tietojenkalastelua eli yrityksiä urkkia tietoja huijausviesteillä."
+        "text": "Poliisin alustavan tiedon mukaan kyse oli kahden taksinkuljettajan välisestä asiasta. Sivullisille ei poliisin mukaan aiheutunut vaaraa."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Jos yksityishenkilön tietoja on joutunut murron kohteeksi, kaupunki kertoo siitä hänelle suoraan. Yhteydenotot alkavat vasta, kun kaupunki on saanut asiasta lisää tietoa."
-      },
-      {
-        "source_ids": [
-          "A"
-        ],
-        "text": "Toimittajarekisterin tiedot koskevat kaupungin mukaan pääasiassa yrityksiä ja muita yhteistyökumppaneita. Kaupunki selvittää tilannetta yhdessä Baswaren kanssa."
+        "text": "Tapauksen tutkinta jatkuu. Rikosnimike voi vielä muuttua esitutkinnan aikana."
       }
     ],
-    "summary": "Naantalin kaupungin ja vesihuoltolaitoksen toimittajarekisteristä on voinut vuotaa yritysten, muiden kumppanien ja yksityishenkilöiden tietoja, mutta kaupungin mukaan vielä ei tiedetä, onko niitä päätynyt ulkopuolisille.",
-    "title": "Baswaren tietomurto koskee myös Naantalin toimittajatietoja"
+    "summary": "Poliisi on ottanut kiinni yhden henkilön epäiltynä keskiviikkoiltapäivän väkivallanteosta ja tutkii tapausta alustavasti tapon yrityksenä.",
+    "title": "Yhtä vahingoitettiin teräaseella Tampereen Keskustorilla"
   },
   "review": {
     "approved": true,
-    "draft_sha256": "a0592eb3fc7f2a66afcd1f1a7f4157d3006177562e55526a7c837002a3d67431",
+    "draft_sha256": "755d13aad6f1fe148a5e5204889e0c7dc7432ec2116360012eaaff9ca68002a1",
     "fixable": false,
     "reasons": [
-      "Otsikko: \"Baswaren tietomurto koskee myös Naantalin toimittajatietoja\" on 59 merkkiä eli alle 60 merkin tavoitteen. Toimija ja paikka ovat selvät. Lähde A tukee ydintä: tietomurto \"on koskenut myös Naantalin kaupungin ja vesihuoltolaitoksen toimittajarekisterin tietoja\". Otsikko ei väitä tietojen päätyneen ulkopuolisille.",
-      "Ingressi: lähde A kertoo tietojen mahdollisesti vuotaneen, mainitsee yritykset, muut yhteistyökumppanit ja yksityishenkilöt sekä toteaa, ettei tietojen päätymisestä ulkopuolisille ole tietoa. Luonnos säilyttää epävarmuuden muodoilla \"on voinut vuotaa\" ja \"vielä ei tiedetä\" ja nimeää kaupungin tiedon lähteeksi.",
-      "Kappale 1: vahvistus 30.12. ja ilmoitus tietosuojavaltuutetulle 31.12. vastaavat lähdettä A. Kappale tuo päivämäärät uutena tietona eikä toista ingressiä.",
-      "Kappale 2: kehotus varoa huijauslaskuja ja tietojenkalastelua on lähteessä A ja attribuoitu kaupungille. Tietojenkalastelun lyhyt selitys on yleiskielinen sananselitys, ei uusi uutisväite.",
-      "Kappale 3: lähde A kertoo kaupungin tiedottavan mahdollisia kohteeksi joutuneita yksityishenkilöitä suoraan saatuaan lisätietoja. Luonnos säilyttää ehdon eikä keksi aikataulua.",
-      "Kappale 4: tietojen painottuminen yrityksiin ja muihin yhteistyökumppaneihin sekä selvitystyö Baswaren kanssa ovat lähteessä A. Kappale sivuaa ingressiä, mutta rajaus \"pääasiassa\" ja yhteinen selvitys ovat uutta tietoa.",
-      "Uusi vaikutus ja käytännön apu: juttu kertoo murron ulottuvan Naantalin toimittajatietoihin, varoittaa huijauslaskuista ja kertoo, miten yksityishenkilöt saavat tiedon. Omaa vertailua ei ole. Lähde ei ilmoita seuraavaa tarkistuspäivää, eikä luonnos arvaa sellaista.",
-      "Lähteet ja rajaus: ainoa uutislähde on kaupungin oma tiedote 31.12.2026, joten tiedot ovat kaupungin ilmoittamia eivätkä riippumattomasti vahvistettuja. Se riittää tähän rajattuun aiheeseen. Kaikkien kappaleiden lähdeviite A on oikea, asia on ajankohtainen, kategoria Kotimaa sopii eikä paikallista asiaa yleistetä valtakunnalliseksi. Yksittäisiä henkilöitä tai syyllisiä ei nimetä.",
-      "Muotoilu ja tekstin käyttöoikeus: teksti on tiivis, neutraali ja itsenäisesti muotoiltu. RIGHTS-asiakirja tukee STT Infossa julkaistun materiaalin käyttöä, eikä lähdekatkelmassa näy poikkeavaa rajoitusta.",
-      "Kuva: AI-kuva asiakirjaskannerista ja tyhjästä laskulomakkeesta liittyy jutun ostolaskujärjestelmään. Se vastaa korkeimmalle sijoitettua turvallisesti generoitavaa konseptia, sijaa 2. Kaikista kolmesta konseptista on hakukirjaukset, eikä kelvollista todellista kuvaa löytynyt. Pikselitarkistus on hyväksytty arvosanalla 8/10, eikä siinä havaittu ihmisiä tai luettavaa tekstiä.",
-      "Kuvan tiedot: merkintä AI-kuvitus ja kuvateksti \"Ei valokuva tapahtumasta\" ovat asianmukaiset. Kuvatietueet vastaavat toisiaan luonnoksessa ja lähdepaketissa, ja kuvan SHA-256 on sama tietueessa, pikselitarkistuksessa ja valintatiedoissa.",
-      "Huomio, ei hylkäysperuste: alt-tekstissä on kirjoitusvirhe \"ruudukk lomake\". Se ei muuta kuvauksen merkitystä eikä koske uutisväitteitä."
+      "Uutisarvo: poliisin vahvistama vakava väkivallanteko, jota tutkitaan alustavasti tapon yrityksenä (lähde A), kuuluu vakavien tapahtumien poikkeukseen. Lyhyys, vertailun puuttuminen ja tilanteen päättyminen eivät siksi ole hylkäysperusteita.",
+      "Otsikko: teräaseella vahingoittaminen, yksi vahingoittunut ja Tampereen Keskustori ovat suoraan lähteessä A. Otsikko alittaa 60 merkin tavoitteen. Paikka tulee vasta lopussa ja alku 'Yhtä vahingoitettiin' on hieman kömpelö, mutta otsikko on täsmällinen eikä riko hylkäysehtoja.",
+      "Ingressi: yhden henkilön kiinniotto epäiltynä ja alustava rikosnimike tapon yritys vastaavat lähdettä A. Keskiviikkoiltapäivä perustuu siihen, että teko tapahtui keskiviikkona ja poliisi sai ilmoituksen iltapäivällä; ajoitus on lähteen kanssa yhteensopiva.",
+      "Kappale 1: uhrin vammat, toimittaminen tapahtumapaikalta hoitoon ja hätäkeskuksen ilmoitus 30. joulukuuta saavat tuen lähteestä A. Vammojen vakavuutta ei arvailla. Kappale ei toista ingressiä.",
+      "Kappale 2: tieto kahden taksinkuljettajan välisestä asiasta on säilytetty alustavana ja poliisin tietona. Myös tieto, ettei sivullisille aiheutunut vaaraa, on attribuoitu poliisille lähteen A mukaisesti. Motiivia tai syyllisyyttä ei päätellä.",
+      "Kappale 3: tutkinnan jatkuminen ja rikosnimikkeen mahdollinen muuttuminen esitutkinnassa ovat lähteessä A.",
+      "Yksityisyys: lähteen A maininnat osapuolten iästä ja sukupuolesta on jätetty pois, eikä nimiä tai kotipaikkaa kerrota. Taksinkuljettajan ammatti on poliisin itse julkaisema tapahtuman taustatieto, eikä se Tampereen kokoisessa kaupungissa yksin tunnista henkilöä.",
+      "Lukijahyöty ja jatko: käytännön tieto on poliisin arvio, ettei sivullisille aiheutunut vaaraa. Seuraavaa tarkistuspäivää ei ole tiedossa, sillä lähde A ei ilmoita sellaista; juttu ei keksi päivää eikä lupaa seurantaa.",
+      "Lähteet ja ajankohtaisuus: ainoa uutislähde on Sisä-Suomen poliisilaitoksen oma tiedote, julkaistu 31.12.2026 eli teon jälkeisenä päivänä. Kyse on poliisin ilmoittamista tiedoista, ei riippumattomasta vahvistuksesta, eikä luonnos väitä muuta. Kaikkien kappaleiden source_ids-viite A on oikea.",
+      "Tekstin oikeudet: RIGHTS-asiakirja sallii tekstiaineiston käytön hyvän tavan mukaisesti ja kieltää muun muassa kaupallisen käytön. Teksti on tiivistetty ja muotoiltu itse, ja poliisi mainitaan lähteenä leipätekstissä. Poliisin kuvia ei käytetä.",
+      "Kuva: pikseliarvio tunnistaa kuvasta Tampereen Raatihuoneen ja Keskustorin eli jutun täsmällisen tapahtumapaikan. Sopivuus on 9/10, molemmat vaaditut elementit näkyvät, eikä kuvassa ole väkivaltaa tai tunnistettavia kasvoja. Kuva vastaa korkeimmalle sijoitettua konseptia, ja kaikille kolmelle konseptille on kirjattu hakuja.",
+      "Kuvan oikeudet ja tietue: Unsplash-lisenssi, kuvaaja Bipin K, kuvan tunniste ja lataus on kirjattu. Kuvatietue on luonnoksessa ja lähdepaketissa sama, ja kuvan sekä artikkelitekstin tiivisteet täsmäävät tietueen sisällä. Kuvateksti kertoo selvästi, ettei kuva esitä uutisen tapahtumaa.",
+      "Kieli ja rajaus: suomi on neutraalia ja ymmärrettävää, kategoria Kotimaa sopii, eikä tekstissä ole teknistä metadataa, puutelistaa, erillistä lähderiviä tai otsikon ulkopuolisia sivuaiheita."
     ]
   },
   "hosting": {
@@ -6898,12 +7217,12 @@
       "usage": {
         "redirects": 1462,
         "dynamic_redirects": 0,
-        "files": 6175,
+        "files": 6176,
         "largest_file": 6430914,
         "header_rules": 4,
         "redirect_line_chars": 170,
         "header_line_chars": 52,
-        "total_size": 985379147
+        "total_size": 985409469
       },
       "limits": {
         "redirects": 2000,
