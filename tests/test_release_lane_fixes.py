@@ -348,6 +348,23 @@ class ArtifactWaitReview(unittest.TestCase):
                 self.assertEqual(db.execute('select status from site_refreshes').fetchone()[0],'dispatched')
 
 
+class UnsentReleaseReview(unittest.TestCase):
+    def test_pushed_release_without_a_run_is_waited_for_in_every_unfinished_state(self):
+        # 31 Dec 2026: article 38771742 was pushed, its dispatch unconfirmed and due to be repeated.
+        with tempfile.TemporaryDirectory() as tmp:
+            state=Path(tmp)
+            with sqlite3.connect(state/'jobs.sqlite') as db:
+                db.execute('create table publications(job_id,status,remote_commit)')
+                db.execute("insert into publications values('38771742','prepared','06c7ce4d')")
+                db.execute("insert into publications values('next','preparing',NULL)")
+            for status,expected in [('prepared',1),('dispatching',1),('dispatched',1),('unknown',1),
+                                    ('deployed',0),('failed',0)]:
+                with self.subTest(status=status):
+                    with sqlite3.connect(state/'jobs.sqlite') as db:
+                        db.execute("update publications set status=? where job_id='38771742'",(status,))
+                    self.assertEqual(rehearse.pending_artifacts(state),['publications:06c7ce4d']*expected)
+
+
 class ContentRenderStateReview(unittest.TestCase):
     def test_seed_keeps_page_and_small_renditions_without_large_originals(self):
         import shutil

@@ -117,8 +117,10 @@ def pending_artifacts(state):
             columns = {r[1] for r in db.execute(f'PRAGMA table_info({table})')}
             if 'remote_commit' not in columns:
                 continue
-            for commit, in db.execute(f"SELECT remote_commit FROM {table} WHERE status IN "
-                                      "('dispatched','deploying','awaiting_dispatch_visibility') AND remote_commit IS NOT NULL"):
+            # 31 Dec 2026: a release waiting for a second dispatch ('unknown', then 'prepared') was not
+            # on a list of status names here, so the rehearsal refused its missing artifact at once.
+            for commit, in db.execute(f"SELECT remote_commit FROM {table} WHERE status NOT IN "
+                                      "('deployed','failed') AND remote_commit IS NOT NULL"):
                 found = False
                 for path in (state / kind).glob('*/live-deployment.json'):
                     try:

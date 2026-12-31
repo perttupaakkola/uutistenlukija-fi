@@ -111,6 +111,61 @@ class Publication(unittest.TestCase):
                 self.assertEqual(publish(store,job,self.config['state_dir'],self.config_path)['status'],'awaiting_dispatch_visibility')
             self.assertEqual(sum(a[:3]==('gh','workflow','run') for a in calls),1)
 
+    def test_unconfirmed_dispatch_is_sent_again_when_no_run_appears(self):
+        # 31 Dec 2026 real case: article 38771742, commit 06c7ce4d pushed 09:36:10 UTC. `gh workflow
+        # run` exited 1 at 09:36:16 without a recognised HTTP refusal, its words were not kept, and
+        # the article waited in 'unknown' although GitHub had no deploy run for the commit.
+        import subprocess
+        from datetime import datetime, timedelta, timezone
+        from news_mvp import publish as pub
+        commit='06c7ce4d39171c68309cab2b1d1529efdb9b3937'
+        draft=FixtureModel().call('writer',self.packet);draft['image']={'sha256':'a'*64,'local_path':'media/'+('a'*64)+'.jpg','url':'https://example.invalid/image.jpg','source_url':'https://example.invalid/story','license_url':'https://example.invalid/rights','license':'isolated test rights','alt':'Test','credit':'Test'}
+        packet=municipal_packet(self.packet, draft)
+        job={'id':self.job,'packet':json.dumps(packet),'draft':json.dumps(draft),'review':json.dumps({'approved':True,'draft_sha256':digest(draft),'reasons':['isolated test']})}
+        for words in ('could not create workflow dispatch event: HTTP 500: Failed to run workflow dispatch',
+                      'Post "https://api.github.com/": unexpected EOF',''):
+            with self.subTest(words=words),database(self.config['state_dir']) as store:
+                ensure_table(store)
+                store.db.execute('DROP TABLE IF EXISTS release_events');store.db.execute('DELETE FROM publications')
+                store.db.execute('INSERT INTO publications(job_id,packet_sha,draft_sha,image_sha,source_commit,remote_commit,status) VALUES(?,?,?,?,?,?,?)',
+                    (self.job,digest(packet),digest(draft),'a'*64,'source',commit,'prepared'));store.db.commit()
+                calls=[];runs=[];broken=[True]
+                def github(*args):
+                    calls.append(args)
+                    if args[:3]==('gh','workflow','run') and broken[0]:raise subprocess.CalledProcessError(1,args,output='',stderr=words)
+                    return 'source'
+                def age(minutes):
+                    with store.db:store.db.execute('UPDATE release_events SET recorded_at=?',((datetime.now(timezone.utc)-timedelta(minutes=minutes)).isoformat(),))
+                sent=lambda:sum(a[:3]==('gh','workflow','run') for a in calls)
+                saved=lambda:store.db.execute('SELECT status,error,run_id FROM publications').fetchone()
+                with patch('news_mvp.publish.guard'),patch('news_mvp.publish.cmd',side_effect=github),patch('news_mvp.publish.api',return_value={'object':{'sha':commit}}),patch('news_mvp.publish.matching_runs',side_effect=lambda _c:[dict(r) for r in runs]):
+                    tick=lambda:publish(store,job,self.config['state_dir'],self.config_path)
+                    first=tick()
+                    self.assertEqual('awaiting_dispatch_visibility',first['status'])
+                    self.assertIn(words or 'no message',first['reason'])
+                    self.assertEqual('unknown',saved()['status'])
+                    self.assertIn(words or 'no message',saved()['error'])
+                    age(5)
+                    self.assertEqual('awaiting_dispatch_visibility',tick()['status'])
+                    self.assertEqual(1,sent())
+                    # Next round: still nothing on GitHub, so it is sent again. It stays bounded.
+                    for expected in range(2,pub.DISPATCH_REFUSAL_LIMIT+1):
+                        age(15)
+                        self.assertEqual('awaiting_dispatch_visibility',tick()['status'])
+                        self.assertEqual(expected,sent())
+                    age(15);tick();self.assertEqual(expected,sent())
+                    self.assertEqual('unknown',saved()['status'])
+                    # A run that did start after all is adopted, never answered with another send.
+                    runs.append({'databaseId':52940900000,'status':'in_progress','conclusion':'','headSha':commit})
+                    self.assertEqual('deploying',tick()['status'])
+                    self.assertEqual((expected,52940900000),(sent(),saved()['run_id']))
+                    runs.clear();calls.clear();broken[0]=False
+                    store.db.execute('DROP TABLE release_events')
+                    with store.db:store.db.execute("UPDATE publications SET status='prepared',run_id=NULL,error=NULL")
+                    broken[0]=True;tick();age(15);broken[0]=False
+                    self.assertEqual('dispatched',tick()['status'])
+                    self.assertEqual(2,sent())
+
     def test_startup_failure_run_is_redispatched_bounded(self):
         # 11 Nov 2026 real case: article f2b1b20b, commit d70eea41 on main, deploy run
         # 43096348961 concluded 'startup_failure' with zero jobs (nothing deployed).

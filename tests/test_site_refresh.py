@@ -127,6 +127,12 @@ class SiteRefreshTests(unittest.TestCase):
         with database(self.case.state) as store:
             row=store.db.execute('SELECT * FROM site_refreshes').fetchone()
             self.assertEqual((row['status'],row['remote_commit']),('dispatching',REMOTE))
+            # 31 Dec 2026: a dispatch nobody confirmed and no run ever followed waited for good.
+            store.db.execute("UPDATE release_events SET recorded_at=datetime('now','-11 minutes')||'+00:00'")
+            store.db.commit()
+        self.assertEqual(self.dispatch(calls)['status'],'dispatched')
+        self.assertEqual(self.dispatch(calls)['status'],'awaiting_dispatch_visibility')
+        self.assertEqual(sum(call[:3] == ('gh','workflow','run') for call in calls),2)
 
     def test_ghost_deploy_run_is_replaced_by_one_fresh_dispatch(self):
         """29 Dec 2026, run 52471241539: queued, no job, cancel refused with HTTP 409."""

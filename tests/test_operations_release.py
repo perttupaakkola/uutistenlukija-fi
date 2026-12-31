@@ -3,6 +3,7 @@ import sqlite3
 import tempfile
 import unittest
 from contextlib import closing
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from unittest.mock import Mock
 
@@ -76,6 +77,53 @@ class OperationsRelease(unittest.TestCase):
             self.assertEqual([], state.replay_candidates(row, [dict(old, conclusion='failure')]))
             self.assertEqual([new, old], state.replay_candidates(row, [new, old]))
         send.assert_called_once_with()
+
+    def age(self, minutes):
+        when = (datetime.now(timezone.utc) - timedelta(minutes=minutes)).isoformat()
+        with self.db:
+            self.db.execute('UPDATE release_events SET recorded_at=?', (when,))
+
+    def test_send_cut_off_midway_is_prepared_again_only_after_the_wait(self):
+        """A stopped publisher leaves 'dispatching' with no error text at all."""
+        for table in ('publications', 'site_refreshes'):
+            with self.subTest(table=table):
+                with self.assertRaises(SystemExit):
+                    state.dispatch(self.db, self.row(table), Mock(side_effect=SystemExit()))
+                self.assertEqual([], state.settle(self.db, self.row(table), [], 3))
+                self.assertEqual('dispatching', self.row(table)['status'])
+                self.age(11)
+                row = self.row(table)
+                self.assertEqual([], state.settle(self.db, row, [], 3))
+                self.assertEqual(row, self.row(table))
+                self.assertEqual('prepared', row['status'])
+                self.assertTrue(row['error'].startswith('DispatchRefused 1: '))
+
+    def test_acknowledged_release_is_never_sent_again_by_the_wait(self):
+        row = self.row('publications')
+        state.dispatch(self.db, row, Mock())
+        for status in ('dispatched', 'unknown'):
+            with state.record(self.db, row):
+                self.db.execute('UPDATE publications SET status=?', (status,))
+        self.age(60)
+        self.assertEqual([], state.settle(self.db, self.row('publications'), [], 3))
+        self.assertEqual('unknown', self.row('publications')['status'])
+
+    def test_answered_failed_run_is_kept_when_the_send_is_repeated(self):
+        with self.assertRaises(TimeoutError):
+            state.dispatch(self.db, self.row('publications'), Mock(side_effect=TimeoutError()), answered=17)
+        old = dict(databaseId=17, headSha='remote', conclusion='startup_failure')
+        self.assertEqual([], state.settle(self.db, self.row('publications'), [old], 3))
+        self.age(11)
+        row = self.row('publications')
+        self.assertEqual([old], state.settle(self.db, row, [old], 3))
+        self.assertEqual(('prepared', 17), (row['status'], row['run_id']))
+        newer = dict(old, databaseId=18, conclusion='success')
+        with self.assertRaises(TimeoutError):
+            state.dispatch(self.db, row, Mock(side_effect=TimeoutError()), answered=17)
+        self.age(11)
+        row = self.row('publications')
+        self.assertEqual([newer, old], state.settle(self.db, row, [newer, old], 3))
+        self.assertEqual(('dispatched', 18), (row['status'], row['run_id']))
 
     def test_readback_of_known_success_is_distinct_from_new_dispatch_discovery(self):
         row = dict(status='unknown', remote_commit='remote', run_id=42)

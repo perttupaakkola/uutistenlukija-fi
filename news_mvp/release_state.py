@@ -6,6 +6,7 @@ New observations are append-only and never drive approval or live verification.
 from contextlib import contextmanager
 from datetime import datetime, timezone
 import re
+import sys
 
 
 SCHEMA = """CREATE TABLE IF NOT EXISTS release_events (
@@ -148,4 +149,49 @@ def observe(db, row, runs):
             if changed.rowcount != 1:
                 raise ValueError('Release changed during reconciliation')
         row.update(status='dispatched', run_id=run_id, error=None)
+    return runs
+
+
+UNCONFIRMED_WAIT_SECONDS = 600
+
+
+def settle(db, row, runs, limit):
+    """observe(), then end the wait for a dispatch that nobody confirmed.
+
+    31 Dec 2026 real case: article 38771742, commit 06c7ce4d. `gh workflow run` exited 1
+    within a second, without an HTTP refusal we recognise, so the release waited in
+    'unknown' for a run that GitHub never had. An uncertain send may have started a run,
+    so it is first given UNCONFIRMED_WAIT_SECONDS to appear (a run is listed within seconds
+    of its dispatch). After that the row goes back to 'prepared' and the caller sends again.
+    Should the first run still turn up, the same commit is deployed twice, which changes
+    nothing for readers. A publisher killed between the intent and the send ends here too.
+    At most `limit` sends per commit; after that the row stays put and the monitor reports it.
+    """
+    seen = observe(db, row, runs)
+    if seen or row['status'] not in ('dispatching', 'unknown') or not row['remote_commit']:
+        return seen
+    table, key, identifier = _identity(row)
+    db.execute(SCHEMA)
+    events = db.execute('SELECT recorded_at,status,diagnostic FROM release_events WHERE kind=? AND release_id=? '
+                        'AND remote_commit=? ORDER BY sequence', (table, identifier, row['remote_commit'])).fetchall()
+    # A failure noted on a row that stays 'dispatching' is not another send.
+    sends = [number for number, event in enumerate(events) if event[1] == 'dispatching' and event[2] is None]
+    if not sends or len(sends) >= limit:
+        return seen
+    if any(event[1] not in ('dispatching', 'unknown') for event in events[sends[-1]:]):
+        return seen  # Acknowledged: a later readback problem, not an uncertain send.
+    waited = (datetime.now(timezone.utc) - datetime.fromisoformat(events[sends[-1]][0])).total_seconds()
+    if waited < UNCONFIRMED_WAIT_SECONDS:
+        return seen
+    note = (f"DispatchRefused {len(sends)}: no deploy run appeared after an unconfirmed dispatch "
+            f"({(row.get('error') or 'interrupted')[:200]})")
+    with record(db, row):
+        changed = db.execute(
+            f"UPDATE {table} SET status='prepared',error=? WHERE {key}=? "
+            "AND remote_commit=? AND status=? AND run_id IS ?",
+            (note, identifier, row['remote_commit'], row['status'], row.get('run_id')))
+        if changed.rowcount != 1:
+            raise ValueError('Release changed during reconciliation')
+    row.update(status='prepared', error=note)
+    print('Unconfirmed deploy dispatch: no run appeared, sending again', file=sys.stderr, flush=True)
     return runs

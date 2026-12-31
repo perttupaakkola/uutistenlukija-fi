@@ -49,6 +49,13 @@ class DispatchRefused(RuntimeError):
     """The provider returned an explicit dispatch refusal."""
 
 
+class DispatchUnconfirmed(RuntimeError):
+    """The dispatch command failed without saying whether GitHub took the request.
+
+    release_state.settle() waits for a run and sends again when none appears.
+    """
+
+
 DISPATCH_REFUSAL_LIMIT = 16  # ~4 h of 15-minute ticks
 _REFUSED_PREFIX = re.compile(r'^DispatchRefused (\d+): ')
 
@@ -68,7 +75,8 @@ def dispatch_deploy():
         # An interrupted client can exit nonzero after GitHub has accepted
         # the request. Only an explicit HTTP refusal takes the bounded retry.
         if not release_state.explicit_refusal(error.returncode, detail):
-            raise RuntimeError('Deploy dispatch acknowledgement missing') from error
+            # Keep the tool's own words: on 31 Dec 2026 they were dropped and the cause was lost.
+            raise DispatchUnconfirmed(f'gh workflow run exit {error.returncode}: {detail or "no message"}') from error
         raise DispatchRefused(f'gh workflow run exit {error.returncode}: {detail}') from error
 
 
@@ -2087,7 +2095,7 @@ def site_refresh(config, config_path):
                         return handled
                     raise
 
-            all_runs = release_state.observe(store.db, row, matching_runs(row['remote_commit']))
+            all_runs = release_state.settle(store.db, row, matching_runs(row['remote_commit']), DISPATCH_REFUSAL_LIMIT)
             runs, startup, failed_id = startup_failure_redispatch(all_runs, row.get('error'), row['status'])
             if startup == 'exhausted':
                 with release_state.record(store.db, row):
@@ -2221,6 +2229,9 @@ def site_refresh(config, config_path):
             with release_state.record(store.db, row):
                 store.db.execute('UPDATE site_refreshes SET status=?,error=? WHERE id=?',
                                  (outcome,safe_error(error),row['id']))
+            if isinstance(error,DispatchUnconfirmed):
+                return {'status':'awaiting_dispatch_visibility','site_refresh_id':row['id'],
+                        'remote_commit':row['remote_commit'],'reason':safe_error(error)}
             raise
 
 
@@ -2405,7 +2416,7 @@ def publish(store,job,state,config_path):
                 with release_state.record(store.db, row):store.db.execute("UPDATE publications SET status='prepared',error=? WHERE job_id=?",
                                                (f'RefUpdateRetry {count}: '+carried+safe_error(error),job['id']))
                 return {'status':'ref_update_retry','job_id':job['id'],'remote_commit':row['remote_commit'],'reason':safe_error(error)}
-        all_runs = release_state.observe(store.db, row, matching_runs(row['remote_commit']))
+        all_runs = release_state.settle(store.db, row, matching_runs(row['remote_commit']), DISPATCH_REFUSAL_LIMIT)
         runs,startup,failed_id=startup_failure_redispatch(all_runs,row.get('error'),row['status'])
         if startup=='exhausted':
             with release_state.record(store.db, row):store.db.execute("UPDATE publications SET status='failed',error='ConfirmedCompletedRunFailure' WHERE job_id=?",(job['id'],))
@@ -2556,6 +2567,9 @@ def publish(store,job,state,config_path):
                 ('Deferred: '+lost+safe_error(error),1 if external_started else 0,job['id']))
             return {'status':'preparation_continues','job_id':job['id'],'reason':str(error)}
         with release_state.record(store.db, row):store.db.execute("UPDATE publications SET status=?,error=? WHERE job_id=?",(outcome,safe_error(error),job['id']))
+        if isinstance(error,DispatchUnconfirmed):
+            return {'status':'awaiting_dispatch_visibility','job_id':job['id'],'remote_commit':row['remote_commit'],
+                    'reason':safe_error(error)}
         raise
 
 
