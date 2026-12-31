@@ -407,8 +407,12 @@ def sports_news_rejection(title,body):
  return None
 
 
-def press_wire_publisher_allowed(name,spec=None,*,provider=None):
- """Return the deterministic public-body decision before any permissive rule."""
+def press_wire_publisher_allowed(name,spec=None,*,provider=None,text=None):
+ """Return the deterministic public-body decision before any permissive rule.
+
+ ePressi has no issuer IDs: a name no rule knows is judged by the release's own contacts.
+ """
+ from . import press_issuers
  folded=' '.join(name.casefold().split())
  party=(r'puolue|\bsdp\b|kokoomu|perussuomalai|\bkeskusta\b|vihreät|'
         r'vasemmistoliitto|\brkp\b|\bsfp\b|\bkd\b|liike nyt')
@@ -416,6 +420,8 @@ def press_wire_publisher_allowed(name,spec=None,*,provider=None):
  if re.search(r'\b(?:oyj?|ab)\b',folded):return False,'company'
  if provider=='epressi' and sports_federation(name):
   return True,'verified national sports federation'
+ if provider=='epressi' and name in press_issuers.HELD:return False,'unknown publisher'
+ if provider=='epressi' and name in press_issuers.REVIEWED:return True,'reviewed public body'
  if provider!='epressi':
   # Bodies whose names do not say what they are (HSY, HSL, HUS, courts with bilingual names).
   from .source_policy import BRANDED_PUBLIC_ISSUERS
@@ -443,6 +449,7 @@ def press_wire_publisher_allowed(name,spec=None,*,provider=None):
  if 'yliopisto' in base or 'ammattikorkeakoulu' in base:return True,'university'
  if re.search(r'(?:oikeus|tuomioistuin)$',base):return True,'court'
  if base=='eduskunta':return True,'Eduskunta'
+ if provider=='epressi' and press_issuers.municipal_office(text):return True,'municipal office'
  return False,'unknown publisher'
 
 
@@ -728,7 +735,11 @@ def _epressi_parts(raw,url,now):
  if published.tzinfo is None:raise ValueError('Missing ePressi publication timezone')
  rejection=press_wire_non_news(title)
  if rejection:raise ValueError(rejection)
- allowed,reason=press_wire_publisher_allowed(publisher,spec,provider='epressi')
+ allowed,reason=press_wire_publisher_allowed(publisher,spec,provider='epressi',text=body)
+ if not allowed and reason=='unknown publisher':
+  from .press_issuers import unknown
+  topics=parse(raw,lambda t,a:t=='a' and '/cms/goto.html?block=2&' in a.get('href','')).parts
+  raise ValueError(unknown(publisher,topics))
  if not allowed:raise ValueError(reason+': '+publisher)
  if sports_federation(publisher):
   rejection=sports_news_rejection(title,body)

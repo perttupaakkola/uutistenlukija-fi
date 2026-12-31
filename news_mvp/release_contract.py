@@ -885,7 +885,8 @@ def media(packet, draft, policy_gate=True):
         from .official_additional import press_wire_publisher_allowed
         suffix = ' / '+('STT Info' if provider_key == 'sttinfo' else 'ePressi')
         public_name = source['publisher'][:-len(suffix)] if source['publisher'].endswith(suffix) else ''
-        publisher_ok = bool(public_name) and press_wire_publisher_allowed(public_name, provider)[0]
+        publisher_ok = bool(public_name) and press_wire_publisher_allowed(
+            public_name, provider, provider=provider_key, text=source.get('text'))[0]
     if (not re.fullmatch(provider['article_pattern'], source['url']) or not identity_ok or
             not publisher_ok or
             (structured and basis.get('source_endpoint') != provider['index'])):

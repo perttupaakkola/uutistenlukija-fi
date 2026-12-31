@@ -142,8 +142,13 @@ class Store:
         with self.db:
             self.db.execute("DELETE FROM collection_failures WHERE last_seen<=?",
                             (now - COLLECTION_FAILURE_TTL_SECONDS,))
+        from .official_additional import press_wire_publisher_allowed
+        from .press_issuers import still_refused
         excluded = set()
-        for row in self.db.execute("SELECT url,error,last_seen,count FROM collection_failures"):
+        for row in self.db.execute("SELECT url,provider,error,last_seen,count FROM collection_failures"):
+            if row["provider"] == "epressi" and not still_refused(
+                    row["error"], lambda name: press_wire_publisher_allowed(name, provider="epressi")[0]):
+                continue  # the publisher has been listed since
             permanent = any(marker in row["error"].casefold()
                             for marker in PERMANENT_COLLECTION_ERRORS)
             if permanent or row["count"] >= 3 or now < row["last_seen"] + COLLECTION_BACKOFF_SECONDS:
