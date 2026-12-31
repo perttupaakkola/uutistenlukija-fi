@@ -33,7 +33,8 @@ class Epiphany(unittest.TestCase):
         body = epiphany.section()
         self.assertIn(f'{epiphany.BUSES}</h3>', body)
         # Read 31.12.2026: Seinajoki lists 6.1. among the days without city buses; everyone else runs a Sunday.
-        self.assertIn('Seinäjoki:</strong> kaupunkiliikenne ei aja', body)
+        for city in ('Seinäjoki', 'Salo', 'Kajaani'):
+            self.assertIn(city, body.split('Ei paikallisbusseja 6.1.')[1].split('</li>')[0])
         for city, url in epiphany.SUNDAY:
             self.assertIn(f'href="{url}"', body, city)
         lidl = sum(row[1].startswith('Lidl') for row in epiphany.HOURS['shops'])

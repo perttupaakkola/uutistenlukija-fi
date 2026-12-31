@@ -56,7 +56,7 @@ ROWS = [
 (U, 'Pori', 'iso tekojäärata', 'klo 16.30–19 Jääurheilupäivät: lajikokeiluja ja jäädisko, maksuton.', [('https://opiluistelemaan.fi/jaaurheilupaivat/osallistu/', 'Suomen Taitoluisteluliitto')]),
 (U, 'Espoo', 'Matinkylän tekojää', 'klo 18–21 kuutamoluistelu, järjestäjänä Espoon Taitoluisteluklubi.', [('https://opiluistelemaan.fi/jaaurheilupaivat/osallistu/', 'Suomen Taitoluisteluliitto')]),
 (U, 'Lieto', 'Tarvasjoen jäähalli', 'klo 17.45–18.30 maksuton luistelu- ja kiekkoiluvuoro.', [('https://www.lieto.fi/lieto/tapahtumat/luistelua-tarvasjoen-jaahallilla/', 'Lieto')]),
-(U, 'Hyvinkää', 'Suomen Rautatiemuseo', 'klo 10–18 loppiaistapahtuma tavaraliikenteestä: opastuksia, filmejä ja matkalaukkurata lapsille. Kuuluu museolippuun.', [('https://rautatiemuseo.fi/rtm-event/loppiainen', 'Suomen Rautatiemuseo')]),
+(U, 'Hyvinkää', 'Suomen Rautatiemuseo', 'klo 10–16 loppiaistapahtuma tavaraliikenteestä: opastukset klo 10.30, 11.30 ja 13.30, filmejä ja matkalaukkurata lapsille. Kuuluu museolippuun.', [('https://rautatiemuseo.fi/rtm-event/loppiainen', 'Suomen Rautatiemuseo')]),
 (U, 'Riihimäki', 'Suomen Erä- ja metsästysmuseo', 'klo 10–14 Loppiaistulet: tuli kodassa, omat eväät mukaan.', [('https://visithame.fi/event/6b1144cd230f4c00072168a9', 'Visit Häme')]),
 (U, 'Forssa', 'luontomuseo', 'klo 12–16 talviluontopäivä: lähiluontoretki klo 12, sisällä ohjelmaa lapsille.', [('https://luontomuseo.fi/tapahtuma/loppiaisen-talviluontopaiva-6-1-2027/', 'Forssan luontomuseo')]),
 (U, 'Heinola', 'Aschanin talo', 'klo 12–15 loppiaiskahvit 1700-luvun tapaan, vapaa pääsy, kahvista kerätään maksu.', [('https://www.heinola.fi/tapahtumat/loppiaiskahvit-kivalterin-talolla/', 'Heinolan kaupunki')]),
@@ -83,6 +83,13 @@ ROWS = [
 (U, 'Turku', 'Gatorade Center', 'klo 18.30 jääkiekon Liigan ottelu TPS–Sport.', [('https://hc.tps.fi/fi-fi/article/uutiset/liigan-otteluohjelma-kaudelle-20262027-julkaistu/1814', 'HC TPS')]),
 (U, 'Espoo', 'Vermon ravirata', 'loppiaisravit, ensimmäinen lähtö klo 13.30 (koelähtö klo 13), ilmainen sisäänpääsy.', [('https://vermo.fi/fi-fi/article/uutiset/hevari-winter-bonukseen-kolme-karsintaeraa-loppiaisravit-kayntiin-klo-13/1415/', 'Vermo')]),
 (U, 'Oulu', 'Ouluhalli', 'klo 15.45 pesäpallon talvisarjan ottelu Lippo–Jokilaakson Pesäkuula.', [('https://events.liveto.io/organizers/oulun-lippo-naiset', 'Oulun Lippo Naiset')]),
+(U, 'Kangasniemi', 'Kangasniemi-sali, kunnantalo', 'klo 15 koko perheen ilmaisnäytös: animaatioelokuva Ella Bella Bingo, ikäraja S (Otto Mannisen tie 2).', [('https://www.kangasniemi.fi/tapahtumat/ella-bella-bingo-kangasniemen-pelastakaa-lapset-ryn-paikallisyhdistyksen', 'Kangasniemen kunta')]),
+(U, 'Urjala', 'jäähalli', 'klo 13–16 maksuton yleisöluistelu: ilman mailoja klo 13–14.30, mailat sallittu klo 14.30–16 (Vanhajärventie 25).', [('https://www.urjala.fi/tapahtumakalenteri/?eventid=1391', 'Urjalan kunta')]),
+(U, 'Kemijärvi', 'Wirta-Areena', 'klo 10–21 jäähallin joululoman viimeinen aukiolopäivä: luistelua ja kiekkoilua. Tarkista yleisövuorot varauskalenterista.', [('https://kemijarvi.fi/tapahtumat/joululoman-jaaliikuntaa-wirta-areenalla-23-12-2026-6-1-2027/', 'Kemijärven kaupunki')]),
+(U, 'Helsinki', 'Musiikkitalo', 'klo 10–16 konserttisalin avoimet ovet: omatoiminen kierros 20–30 minuuttia, vapaa pääsy.', [('https://musiikkitalo.fi/konsertit-ja-tapahtumat/konserttisalin-avoimet-ovet-6-1-2027/', 'Musiikkitalo')]),
+(U, 'Keuruu', 'Kulttuuritalo Kimara', 'klo 14–15.30 musiikkinäytelmä Valheiden Kapakka Valhalla 2, liput ovelta 10 € (Koulutie 3 C).', [('https://keuruu.fi/tapahtumat/valheiden-kapakka-valhalla-2-4/', 'Keuruun kaupunki')]),
+(U, 'Kiuruvesi', 'Hulluviiman huoneteatteri', 'klo 15 Hulluviiman lyhytnäytelmät, liput Lippu.fi:stä (Kirkkokatu 14).', [('https://lippu.fi/cityd/kiuruvesi-833', 'Lippu.fi')]),
+(U, 'Valkeakoski', 'urheilutalo', 'klo 16 naisten Futsal-Liigan ottelu Mad Max–FC Seinäjoki (Apiankatu 7).', [('https://www.valkeakoski.fi/tapahtumat/naisten-futsal-liigan-ottelu-mad-max-fc-seinajoki/', 'Valkeakosken kaupunki')]),
 # dances
 (D, 'Hattula', 'Kouvalan maamiesseurantalo', 'klo 16–19 kaksi orkesteria: Next Monday ja Jaana Saaristo, 15 € (Hyrväläntie 771).', [('https://visithame.fi/event/6b034baa8e81bc0007edf1a4', 'Etelä-Hattulan maa- ja kotitalousseura, Visit Häme')]),
 (D, 'Hollola', 'Hämeenkosken Seurala', 'klo 17–21 loppiaisiltamat: näytelmä Seitsemän sisarusta ja tanssit, 15 € käteisellä (Asikkalantie 1).', [('https://hollola.fi/tapahtumat/loppiaisiltamat/', 'Hollolan kunta')]),
@@ -102,6 +109,7 @@ ROWS = [
 (D, 'Tampere', 'Ravintola Suoma', 'klo 16–19 Iloiset loppiaistanssit, 14 €, kahvitarjoilu.', [('https://ravintolasuoma.fi/product/iloiset-loppiaistanssit-2027', 'Ravintola Suoma')]),
 (D, 'Ulvila', 'Nuorisoseurantalo', 'klo 17–21 Sami Rosholm ja Petri Forsman, 16 € (Välmäntie 6).', [('https://tanssi.net/cal/events/2027/01/06/', 'tanssi.net')]),
 (D, 'Vantaa', 'Puistokulma', 'musiikki klo 16–20.30, Ari Lavu &amp; Wire, tanssikurssi klo 15. Lippu 20 €.', [('https://puistokulma.fi/sunnuntaitanssit', 'Puistokulma')]),
+(D, 'Vaasa', 'tanssikoulu Kipinä', 'klo 15–19 Loppiaisen tanssimaraton: eri lajien tanssitunteja aikuisille, tunti 14 € tai koko päivä 35 €, ilmoittautuminen ennakkoon (Artellikuja 4).', [('https://www.vaasa.fi/tapahtumat/loppiaisen-tanssimaraton/', 'Vaasan kaupunki')]),
 # concerts and churches
 (K, 'Helsinki', 'Finlandia-talo', 'klo 14 Loppiaisen Strauss-konsertti, Lohjan kaupunginorkesteri (myös ti 5.1. klo 19).', [('http://tmgevents.fi/wp-content/uploads/TMG-Loppiaisen-Strauss-konsertit-2027.pdf', 'TMG Events')]),
 (K, 'Helsinki', 'Mikael Agricolan kirkko', 'klo 18 Loppiaisen valoa: Maria Ylipää ja jouluorkesteri.', [('https://www.helsinginseurakunnat.fi/meilahdenseurakunta/tapahtumat/loppiaisenvaloa-konserttimikaelagricolankirkossa', 'Helsingin seurakunnat')]),
@@ -144,6 +152,19 @@ ROWS = [
 (K, 'Oulu', 'Koskelan seurakuntakoti', 'klo 17 Kauneimmat Joululaulut (Mertatie 6).', [('https://oulunseurakunnat.fi/tapahtumahaku/kauneimmat-joululaulut-16', 'Oulun seurakunnat')]),
 (K, 'Rovaniemi', 'Kulttuuritalo Korundi', 'klo 16 sopraano Barbara Hannigan ja pianisti Bertrand Chamayou.', [('https://korundi.fi/fi/kavijalle/tapahtumakalenteri/resitaali-barbara-hannigan-bertrand-chamayou', 'Korundi')]),
 (K, 'Kittilä', 'Marian kappeli, Levi', 'klo 19 loppiaisen iltakirkko.', [('https://www.levi.fi/tapahtumat/loppiaisen-iltakirkko/', 'Levi')]),
+(K, 'Pietarsaari', 'Svenska Gården', 'klo 18 Trettondagskonsert: Nykarleby Manskör ja vieraat, 20 €, väliajalla kahvitarjoilu (ruotsiksi).', [('https://events.osterbotten.fi/fi/tapahtumat/nayta/62393', 'Pohjanmaalla tapahtuu')]),
+(K, 'Lohja', 'Pyhän Laurin kirkko', 'klo 18 Lohjan Laulupäivien perinteinen loppiaiskonsertti.', [('https://suomenkylat.fi/ajankohtaista/tapahtumat/avoimet-joulukylat/lohja-lohjan-laulupaivien-loppiaiskonsertti', 'Suomen Kylät')]),
+(K, 'Mänttä-Vilppula', 'Mäntän kirkko', 'klo 18–19.20 Pekka Ruuskan konsertti Kai sä odotat mua vielä (Länsitorikatu 2).', [('https://manttavilppula.fi/tapahtuma/pekka-ruuskan-konsertti-kai-sa-odotat-mua-viela/', 'Mänttä-Vilppulan kaupunki')]),
+(K, 'Kitee', 'kirkko', 'klo 17 Lavrenchukin perheen joulukonsertti: laulua, harmonikkaa, kanteletta ja viulua.', [('https://keskikarjalanseurakunta.fi/tapahtumahaku/lavrenchukin-perheen-joulukonsertti/', 'Keski-Karjalan seurakunta')]),
+(K, 'Pihtipudas', 'pääkirkko', 'klo 14–15 suurkuoron joulukonsertti: Pihtiputaan ja Kinnulan kuorot sekä Vox Solenne, vapaa pääsy.', [('https://visitpihtipudas.fi/tapahtuma/suurkuoron-joulukonsertti/', 'Visit Pihtipudas')]),
+(K, 'Akaa', 'Kylmäkosken seurakuntatalo', 'klo 14 Kauneimmat Joululaulut vielä kerran, kirkkokuoro mukana (Lehtitie 3).', [('https://akaa.fi/tapahtumat/kauneimmat-joululaulut-viela-kerran-2', 'Akaan kaupunki')]),
+(K, 'Salo', 'Vaskion seurakuntakoti', 'klo 16 Kauneimmat Joululaulut vielä kerran, kahvitarjoilu (Puutaivaantie 23).', [('https://www.salonseurakunta.fi/tapahtumat/2027-01-06/kauneimmat-joululaulut-viela-kerran-vaskion-seurakuntakodissa', 'Salon seurakunta')]),
+(K, 'Masku', 'kirkko', 'klo 10 messu, jossa lauletaan Kauneimpia Joululauluja.', [('https://maskunseurakunta.fi/tapahtumahaku/messu-8/', 'Maskun seurakunta')]),
+(K, 'Ilmajoki', 'kirkko', 'klo 10 messu, jossa lauletaan Kauneimpia Joululauluja.', [('https://kauneimmatjoululaulut.fi/tapahtumat/kauneimmat-joululaulut-messu-27/', 'Kauneimmat Joululaulut')]),
+(K, 'Askola', 'Juornaankylän rukoushuone', 'klo 13–14 jumalanpalvelus, jossa lauletaan Kauneimpia Joululauluja.', [('https://juornaankyla.fi/events/kauneimmat-joululaulut-jumalanpalvelus/', 'Juornaankylä')]),
+(K, 'Helsinki', 'Huopalahden kirkko', 'klo 18–19 Kolme kuningasta -joulukonsertti, vapaa pääsy.', [('https://www.helsinginseurakunnat.fi/tapahtumat/kolmekuningasta-joulukonsertti', 'Helsingin seurakunnat')]),
+(K, 'Espoo', 'Kauklahden kappeli', 'klo 18 Noe noe! -loppiaiskonsertti, Vokaaliyhtye Uoma, ohjelma 15 €.', [('https://cantiva.fi/fi/konsertit/2027-01-06-noenoeloppiaiskonsertti', 'Cantiva')]),
+(K, 'Kuopio', 'Karttulan seurakuntakoti', 'klo 14–15 Kauneimmat Joululaulut.', [('https://kuopionseurakunnat.fi/tapahtumahaku/kauneimmat-joululaulut-21/', 'Kuopion seurakunnat')]),
 # the evening before
 (E, 'Finström', 'Breidablick', 'klo 19–23 Trettondagsaftonsdans, Musikmakarna, 20 €.', [('https://www.aland.com/evenemang/trettondagsaftonsdans-pa-breidablick', 'aland.com')]),
 (E, 'Maarianhamina', 'Hotell Arkipelag', 'Trettondagsafton, Green Fish. Tarkista kellonaika hotellista.', [('https://www.aland.com/evenemang/trettondagsafton-med-green-fish-pa-arken', 'aland.com')]),
@@ -162,9 +183,14 @@ SUNDAY = (
     ('Turku (Föli)', 'https://www.foli.fi/fi/aikataulut-ja-reitit/juhlapyh%C3%A4t-ja-lomap%C3%A4iv%C3%A4t'),
     ('Oulu', 'https://osl.fi/poikkeustiedotteet'),
     ('Jyväskylä', 'https://linkki.jyvaskyla.fi/uutiset/2026-12-17_vuodenvaihteen-pyhapaivien-linkki-palvelut'),
+    ('Hämeenlinna', 'https://hameenlinnanjoukkoliikenne.fi/aikataulut-ja-reitit/poikkeavat-liikennointipaivat'),
+    ('Joensuu', 'https://jojo.joensuu.fi/ajankohtaista/tiedotteet/vuoden-vaihtuminen-ja-loppiainen-tuovat-muutoksia-liikennointiin/'),
     ('Lahti', 'https://www.lsl.fi/ajankohtaista/joulun-ja-vuodenvaihteen-liikennointi-2026-2027/'),
     ('Kuopio', 'https://vilkku.kuopio.fi/ajankohtaista/2026/joulun-ja-vuodenvaihteen-2026-2027-poikkeukset-joukkoliikenteessa'),
     ('Kouvola', 'https://kouvola.fi/ajankohtaiset/kouvolan-joukkoliikenne-joulun-pyhina-2026'),
+    ('Lappeenranta', 'https://lappeenranta.fi/fi/liikenne-ja-kaupunkiymparisto/joukkoliikenne/lappeenrannan-seudun-joukkoliikenne/juhlapyha-ja-poikkeusliikennointi'),
+    ('Vaasa', 'https://vaasa.fi/liikenne-ja-kadut/joukkoliikenne/aikataulut-ja-reitit/poikkeusliikenne'),
+    ('Rovaniemi', 'https://linkkari.fi/Reitit-ja-aikataulut/Poikkeuspaivat-ja-juhlapyhaliikenne'),
     ('Mikkeli', 'https://mikkeli.fi/wp-content/uploads/2026/09/Mikkelin_joulu_vuodenvaihde2026.pdf'),
     ('Kotka ja Hamina', 'https://jonnejaminne.fi/aikataulut-ja-reitit/juhlapyhat-ja-loma-ajat'),
     ('Nurmijärvi (Korsisaari)', 'https://www.nurmijarvi.fi/korsisaari-joulunpyhien-ja-vuodenvaihteen-muutokset-joukkoliikenteessa/'),
@@ -172,17 +198,23 @@ SUNDAY = (
 )
 BUSES = 'Kulkevatko bussit ja junat loppiaisena 6.1.2027?'
 PORI = 'https://pjl.pori.fi/poikkeukset-liikenteessa-2'
-SEINAJOKI = 'https://harmanliikenne.fi/seinajoen-kaupunkiliikenne/info/poikkeuspaivat/'
+# Cities whose own buses do not run on the day at all.
+NO_BUSES = (
+    ('Seinäjoki', 'https://harmanliikenne.fi/seinajoen-kaupunkiliikenne/info/poikkeuspaivat/', 'Härmän Liikenne'),
+    ('Salo', 'https://tiedotteet.salo.fi/joulunajan-ja-vuodenvaihteen-vaikutukset-paikun-liikennointiin-seka-joukkoliikenteen-palvelupisteen-aukioloaikoihin/', 'Salon kaupunki'),
+    ('Kajaani', 'https://kajaaninjoukkoliikenne.fi/tiedote/joulun-ja-vuodenvaihteen-2026-poikkeukset-joukkoliikenteessa/', 'Kajaanin joukkoliikenne'),
+)
 VR = 'https://www.vr.fi/ajankohtaista/2026/11/23/junaliikenteen-poikkeukset-joulun-ja-uudenvuoden-aikana'
 
 
 def buses_section():
     cities = ', '.join(_link(url, name) for name, url in SUNDAY)
-    return ('<p>Kulkevat, mutta useimmissa kaupungeissa harvemmin eli sunnuntain aikataululla. Seinäjoella kaupunkibussit eivät '
-            'kulje lainkaan. Koulupäivien vuorot palaavat torstaina 7.1.</p><ul>'
+    none = ', '.join(f'{name} ({_link(url, label)})' for name, url, label in NO_BUSES)
+    return ('<p>Kulkevat, mutta useimmissa kaupungeissa harvemmin eli sunnuntain aikataululla. Seinäjoella, Salossa ja Kajaanissa '
+            'paikallisbussit eivät kulje lainkaan. Koulupäivien vuorot palaavat torstaina 7.1.</p><ul>'
             f'<li><strong>Sunnuntain tai pyhäpäivän aikataulu:</strong> {cities}.</li>'
             f'<li><strong>Pori:</strong> viikonlopun vuorot. Lähde: {_link(PORI, "Porin joukkoliikenne")}.</li>'
-            f'<li><strong>Seinäjoki:</strong> kaupunkiliikenne ei aja loppiaisena. Lähde: {_link(SEINAJOKI, "Härmän Liikenne")}.</li>'
+            f'<li><strong>Ei paikallisbusseja 6.1.:</strong> {none}.</li>'
             '<li><strong>Kaukojunat:</strong> pääosin tavalliset keskiviikon vuorot, mutta osa on peruttu. '
             f'<strong>Lähijunat:</strong> sunnuntain aikataulu. Lähde: {_link(VR, "VR")}.</li>'
             '<li><strong>Tiistaina 5.1.</strong> HSL ajaa perjantain aikataululla, lähibussit kuitenkin tavallisella tiistain '

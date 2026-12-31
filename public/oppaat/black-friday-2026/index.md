@@ -48,8 +48,8 @@ Sivu kertoo päivämäärät ja kuluttajan yleiset oikeudet. Yksittäisten kaupp
 ## Jatka lukemista
 
 - [Talousuutiset](https://uutistenlukija.fi/categories/talous/)
-- [Uudenvuoden ilotulitukset 2026](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/)
 - [Kauppojen aukioloajat uutenavuotena](https://uutistenlukija.fi/oppaat/joulu-2026/)
 - [Avoimet ovet 2027](https://uutistenlukija.fi/oppaat/avoimet-ovet-2027/)
 - [Joulukuusen keräys 2027](https://uutistenlukija.fi/oppaat/joulukuusen-kerays-2027/)
+- [Koulut alkavat 4.–11.1.2027](https://uutistenlukija.fi/oppaat/koulujen-loma-ajat-2026-2027/)
 - [Kaikki oppaat](https://uutistenlukija.fi/oppaat/)

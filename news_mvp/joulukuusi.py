@@ -43,7 +43,7 @@ AREAS = (
           'koskee Mouhijärveä ja Suodenniemeä. Vie kuusi sekajäteastian vierelle viimeistään tammikuun aikana, ei astioiden eteen eikä '
           'jätekatoksen sisälle. Maksutta kuusen voi viedä itse Nokian Koukkujärven tai Tampereen Tarastenjärven '
           'lajittelukeskukseen. Tampereen Ranta-Tampellassa on omat kuusipisteet, katso alempaa.',
-          'https://pjhoy.fi/joulukuusi/', True),
+          'https://pjhoy.fi/hinnat/joulukuusien-kerayksen-hinnat/', True),
     _area('Lounais-Suomen Jätehuolto',
           'Aura, Kaarina, Kemiönsaari, Lieto, Marttila, Masku, Mynämäki, Naantali, Nousiainen, Paimio, Parainen, Pöytyä, '
           'Raisio, Rusko, Salo, Sauvo, Turku, Uusikaupunki',
@@ -432,7 +432,8 @@ def guide(path, origin):
          '<p>Vuoreksessa ei ole enää omia kuusipaikkoja. Entisellä putkikeräysalueella kuusi viedään lähikeräyspisteelle '
          'sekajäteastian lähelle niin, ettei se ole roskia tuovien tiellä. Näin ohjeistaa '
          '<a href="https://vuores.fi/2026/12/22/joulun-ajan-jatehuolto-ja-uudet-lahikerayspisteet/" rel="noopener noreferrer">'
-         'Vuoreksen aluesivusto</a>.</p>'),
+         'Vuoreksen aluesivusto</a>.</p><p>Muualla Pirkanmaalla kuusi jätetään sekajäteastian viereen: '
+         '<a href="https://pjhoy.fi/joulukuusi/" rel="noopener noreferrer">Pirkanmaan Jätehuollon tiedote 29.12.2026</a>.</p>'),
         ('Vaasassa kuusesta tulee ahvenen kutupaikka 6.1.',
          '<p>Vaasan Onkilahdella kuusia upotetaan jään alle ahventen kutupaikoiksi loppiaisena keskiviikkona 6.1.2027 klo 10–14, '
          'Palosaaren puoleisella kalastuslaiturilla. Vain aidot kuuset kelpaavat. Kuusen voi tuoda rannan keräyspaikkaan, '

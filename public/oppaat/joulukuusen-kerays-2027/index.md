@@ -275,7 +275,7 @@ Kunnat: Espoo, Helsinki, Kauniainen, Kirkkonummi, Vantaa. [Lähde: HSY (pääkau
 
 Keräys alkaa tammikuussa 2027 ja on maksullinen; hinta riippuu kunnasta (7,10–9,84 € kuuselta). Sastamalan hinta koskee Mouhijärveä ja Suodenniemeä. Vie kuusi sekajäteastian vierelle viimeistään tammikuun aikana, ei astioiden eteen eikä jätekatoksen sisälle. Maksutta kuusen voi viedä itse Nokian Koukkujärven tai Tampereen Tarastenjärven lajittelukeskukseen. Tampereen Ranta-Tampellassa on omat kuusipisteet, katso alempaa.
 
-Kunnat: Hämeenkyrö, Ikaalinen, Juupajoki, Kangasala, Lempäälä, Mänttä-Vilppula, Nokia, Orivesi, Parkano, Pirkkala, Pälkäne, Ruovesi, Sastamala, Tampere, Vesilahti, Virrat, Ylöjärvi. [Lähde: Pirkanmaan Jätehuolto](https://pjhoy.fi/joulukuusi/).
+Kunnat: Hämeenkyrö, Ikaalinen, Juupajoki, Kangasala, Lempäälä, Mänttä-Vilppula, Nokia, Orivesi, Parkano, Pirkkala, Pälkäne, Ruovesi, Sastamala, Tampere, Vesilahti, Virrat, Ylöjärvi. [Lähde: Pirkanmaan Jätehuolto](https://pjhoy.fi/hinnat/joulukuusien-kerayksen-hinnat/).
 
 ### Lounais-Suomen Jätehuolto
 
@@ -582,6 +582,8 @@ Ranta-Tampellan putkikeräysalueella kuusi viedään lähikeräyspisteelle viime
 
 Vuoreksessa ei ole enää omia kuusipaikkoja. Entisellä putkikeräysalueella kuusi viedään lähikeräyspisteelle sekajäteastian lähelle niin, ettei se ole roskia tuovien tiellä. Näin ohjeistaa [Vuoreksen aluesivusto](https://vuores.fi/2026/12/22/joulun-ajan-jatehuolto-ja-uudet-lahikerayspisteet/).
 
+Muualla Pirkanmaalla kuusi jätetään sekajäteastian viereen: [Pirkanmaan Jätehuollon tiedote 29.12.2026](https://pjhoy.fi/joulukuusi/).
+
 ## Vaasassa kuusesta tulee ahvenen kutupaikka 6.1.
 
 Vaasan Onkilahdella kuusia upotetaan jään alle ahventen kutupaikoiksi loppiaisena keskiviikkona 6.1.2027 klo 10–14, Palosaaren puoleisella kalastuslaiturilla. Vain aidot kuuset kelpaavat. Kuusen voi tuoda rannan keräyspaikkaan, vaikka jää ei kantaisi. ([Vaasan kaupunki](https://www.vaasa.fi/tapahtumat/joulukuuset-kututuroiksi-tapahtuma-vaasassa-06-01-2027-klo-10-14/))
@@ -601,7 +603,6 @@ Tiedot on tarkistettu jäteyhtiöiden sivuilta 22.–31.12.2026. Taulukossa ovat
 ## Jatka lukemista
 
 - [Kauppojen aukioloajat uutenavuotena](https://uutistenlukija.fi/oppaat/joulu-2026/)
-- [Uudenvuoden ilotulitukset 2026](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/)
 - [Arkipyhät 2027](https://uutistenlukija.fi/oppaat/pyhapaivat-2027/)
 - [Kotimaan uutiset](https://uutistenlukija.fi/categories/kotimaa/)
 - [Avoimet ovet 2027](https://uutistenlukija.fi/oppaat/avoimet-ovet-2027/)

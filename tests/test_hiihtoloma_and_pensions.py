@@ -17,6 +17,7 @@ from news_mvp import (
     continuations,
     guide_evidence,
     hiihtoloma,
+    kansalaisopistot,
     kunnallisvero,
     llms_exports,
     services,
@@ -130,7 +131,9 @@ class HiihtolomaAndPensionsTests(unittest.TestCase):
         self.assertIn('Vasta maanantaina 11.1. ne alkavat Tampereella ja 12 muussa', last['answer'])
         self.assertIn('sekä Luodossa Pohjanmaalla', last['answer'])
         self.assertEqual(sum(r['kevat_alkaa'] == '11.1.2027' for r in self.hiihto_rows), 14)
-        self.assertEqual(before['sections'], last['sections'])
+        # The adult education centres open one by one in January (test_kansalaisopistot.py); the school answers stand still.
+        school = lambda guide: [s for s in guide['sections'] if s[0] != kansalaisopistot.SECTION]
+        self.assertEqual(school(before), school(last))
         self.assertIn('torstaina 7.1.2027', before['answer'])
         self.assertIn('milloin koulu alkaa', before['sections'][0][0])
         self.assertTrue(after['answer'].startswith('Hiihtoloma on viikolla 8'))

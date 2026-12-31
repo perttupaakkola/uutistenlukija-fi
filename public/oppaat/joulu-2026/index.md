@@ -2905,14 +2905,20 @@ Kauppakeskusten, S-ryhmän ja Lidlin ajat on luettu niiden omilta sivuilta 30.12
 
 ## Loppiaisen tapahtumat 6.1.2027 paikkakunnittain
 
-Loppiainen on keskiviikkona 6.1.2027, ja se on yleinen vapaapäivä. Listalla on 118 tapahtumaa 73 paikkakunnalta: loppiaistulia, valoajeluja, luistelua, tansseja ja konsertteja. Tiedot on luettu järjestäjien sivuilta 31.12.2026. Tarkista ulkotapahtuma järjestäjältä ennen lähtöä, koska sää voi perua sen.
+Loppiainen on keskiviikkona 6.1.2027, ja se on yleinen vapaapäivä. Listalla on 139 tapahtumaa 88 paikkakunnalta: loppiaistulia, valoajeluja, luistelua, tansseja ja konsertteja. Tiedot on luettu järjestäjien sivuilta 31.12.2026. Tarkista ulkotapahtuma järjestäjältä ennen lähtöä, koska sää voi perua sen.
 
 Samassa oppaassa: kaupat auki loppiaisena ja bussit ja junat loppiaisena.
 
+- **Akaa, Kylmäkosken seurakuntatalo** (ke 6.1.2027): klo 14 Kauneimmat Joululaulut vielä kerran, kirkkokuoro mukana (Lehtitie 3).
+Lähde: [Akaan kaupunki](https://akaa.fi/tapahtumat/kauneimmat-joululaulut-viela-kerran-2)
+- **Askola, Juornaankylän rukoushuone** (ke 6.1.2027): klo 13–14 jumalanpalvelus, jossa lauletaan Kauneimpia Joululauluja.
+Lähde: [Juornaankylä](https://juornaankyla.fi/events/kauneimmat-joululaulut-jumalanpalvelus/)
 - **Aura, Aurajoen matkailutie** (ke 6.1.2027): klo 17–20 Loppiaisvaloajelu. Sisupuistossa (Turuntie 2 B) jätkänkynttilöitä, tulitaiteilija ja kioski.
 Lähde: [Aurajoentie](https://aurajoentie.fi/loppiaisvaloajelu27)
 - **Enonkoski, luostari** (ke 6.1.2027): klo 11–14 loppiaisohjelmaa ja messu. Ota sisäkengät mukaan.
 Lähde: [Enonkosken luostariyhteisö](https://www.luostariyhteiso.fi/events/event/loppiaistapahtuma-ja-messu-luostarissa-6-1-2027/)
+- **Espoo, Kauklahden kappeli** (ke 6.1.2027): klo 18 Noe noe! -loppiaiskonsertti, Vokaaliyhtye Uoma, ohjelma 15 €.
+Lähde: [Cantiva](https://cantiva.fi/fi/konsertit/2027-01-06-noenoeloppiaiskonsertti)
 - **Espoo, Matinkylän tekojää** (ke 6.1.2027): klo 18–21 kuutamoluistelu, järjestäjänä Espoon Taitoluisteluklubi.
 Lähde: [Suomen Taitoluisteluliitto](https://opiluistelemaan.fi/jaaurheilupaivat/osallistu/)
 - **Espoo, Museo Leikki, WeeGee** (ke 6.1.2027): klo 11–12.30 Kuueläin-työpaja, klo 13.30–14.30 kurkkumopon ajokoulu ja klo 14.30–16 heijastinpaja. Pääsymaksu.
@@ -2943,6 +2949,8 @@ Lähde: [Heinolan seurakunta](https://heinolanseurakunta.fi/tapahtumahaku/loppia
 Lähde: [TMG Events](http://tmgevents.fi/wp-content/uploads/TMG-Loppiaisen-Strauss-konsertit-2027.pdf)
 - **Helsinki, Havis Amandan aukio** (ke 6.1.2027): klo 11–19 Mantan joulutorin ja luistinradan viimeinen päivä, vapaa pääsy.
 Lähde: [Mantan joulutori](https://mantanjoulutori.fi/)
+- **Helsinki, Huopalahden kirkko** (ke 6.1.2027): klo 18–19 Kolme kuningasta -joulukonsertti, vapaa pääsy.
+Lähde: [Helsingin seurakunnat](https://www.helsinginseurakunnat.fi/tapahtumat/kolmekuningasta-joulukonsertti)
 - **Helsinki, keskusta** (ke 6.1.2027): klo 17–22 Lux Helsingin viimeinen ilta. Teokset ovat Rautatientorin, Kaisaniemenpuiston, Senaatintorin ja Kauppatorin välillä, vapaa pääsy.
 Lähde: [Lux Helsinki](https://luxhelsinki.fi/info/)
 - **Helsinki, Malmin kirkko** (ke 6.1.2027): noin klo 15.15 Kauneimmat Joululaulut messun jälkeen.
@@ -2951,6 +2959,8 @@ Lähde: [Helsingin seurakunnat](https://www.helsinginseurakunnat.fi/tapahtumat/k
 Lähde: [Spira Ensemble](https://spiraensemble.fi/2026/11/spiras-traditionella-trettondagskonserter-2/)
 - **Helsinki, Mikael Agricolan kirkko** (ke 6.1.2027): klo 18 Loppiaisen valoa: Maria Ylipää ja jouluorkesteri.
 Lähde: [Helsingin seurakunnat](https://www.helsinginseurakunnat.fi/meilahdenseurakunta/tapahtumat/loppiaisenvaloa-konserttimikaelagricolankirkossa)
+- **Helsinki, Musiikkitalo** (ke 6.1.2027): klo 10–16 konserttisalin avoimet ovet: omatoiminen kierros 20–30 minuuttia, vapaa pääsy.
+Lähde: [Musiikkitalo](https://musiikkitalo.fi/konsertit-ja-tapahtumat/konserttisalin-avoimet-ovet-6-1-2027/)
 - **Helsinki, Saksalainen kirkko** (ti 5.1.2027): klo 19 Loppiaisyö Pueblassa: barokkimusiikkia 1600-luvun Meksikosta, Utopia-kamarikuoro.
 Lähde: [Utopia](https://www.utopiachoir.net/concerts/epiphany-night-in-puebla-baroque-music-from-17th-century-mexico/)
 - **Helsinki, StepUp, Kaikukatu** (ke 6.1.2027): klo 11–15 lasten loppiaisrieha: ilmaisia tanssin kokeilutunteja.
@@ -2961,7 +2971,7 @@ Lähde: [Jokerit](https://www.jokerit.fi/ottelut)
 Lähde: [Hollolan kunta](https://hollola.fi/tapahtumat/loppiaisiltamat/)
 - **Hollola, Nuorisoseurantalo Kukko** (ke 6.1.2027): klo 13–16 loppiaisiltamat: tanssi- ja musiikkiesityksiä, kahvit ja lopuksi tanssit, Liljankukat. Lippu 15 €, alle 16-vuotiaat 10 € (Vanha Tampereentie 124).
 Lähde: [Hollolan kunta](https://hollola.fi/tapahtumat/perinteiset-loppiaisilmat-kukossa/)
-- **Hyvinkää, Suomen Rautatiemuseo** (ke 6.1.2027): klo 10–18 loppiaistapahtuma tavaraliikenteestä: opastuksia, filmejä ja matkalaukkurata lapsille. Kuuluu museolippuun.
+- **Hyvinkää, Suomen Rautatiemuseo** (ke 6.1.2027): klo 10–16 loppiaistapahtuma tavaraliikenteestä: opastukset klo 10.30, 11.30 ja 13.30, filmejä ja matkalaukkurata lapsille. Kuuluu museolippuun.
 Lähde: [Suomen Rautatiemuseo](https://rautatiemuseo.fi/rtm-event/loppiainen)
 - **Hämeenlinna, Lammin seurakunta** (ke 6.1.2027): klo 13–14 loppiaiskonsertti, Aimo Pesonen ja Elvi-Maria Veijonen, maksuton. Tarkista paikka seurakunnalta.
 Lähde: [Visit Häme](https://visithame.fi/event/6b22af01ed64af00079f6178)
@@ -2971,6 +2981,8 @@ Lähteet: [Visit Häme](https://visithame.fi/event/6b18f1acc0872e0007cfb823), [H
 Lähteet: [Tanssistartti](https://tanssikurssit.fi/tapahtuma/tanssistartti), [tanssi.net](https://tanssi.net/cal/events/2027/01/06/)
 - **Ikaalinen, Luhalahden kirkko** (ke 6.1.2027): klo 18 loppiaiskonsertti.
 Lähde: [Ikaalisten kaupunki](https://ikaalinen.fi/tapahtumat/loppiaiskonsertti-luhalahden-kirkossa)
+- **Ilmajoki, kirkko** (ke 6.1.2027): klo 10 messu, jossa lauletaan Kauneimpia Joululauluja.
+Lähde: [Kauneimmat Joululaulut](https://kauneimmatjoululaulut.fi/tapahtumat/kauneimmat-joululaulut-messu-27/)
 - **Joensuu, kirkko** (ke 6.1.2027): klo 18 Canzonetta-kuoro: Buxtehude, Bach ja Vivaldin Gloria, vapaa pääsy, ohjelma 15 €.
 Lähde: [Canzonetta](https://www.canzonetta.fi/)
 - **Jokioinen, rantabulevardi, Nirpanpuisto** (ke 6.1.2027): klo 18–20.30 Loppiaistulet, koko perheen ulkoiluilta: mehua, makkaraa ja lettuja.
@@ -2985,16 +2997,26 @@ Lähde: [Jämijärven kunta](https://jamijarvi.fi/tapahtumat/yliluoman-kotielain
 Lähde: [Turun ja Kaarinan seurakunnat](https://turunseurakunnat.fi/tapahtumahaku/fourtune-cello-quartetin-loppiaiskonsertti/)
 - **Kangasala, Nuorisoseuran Pirtti** (ke 6.1.2027): klo 12–15.45 päivätanssit, Pepe Niilahden yhtye (Tapulintie 6).
 Lähteet: [Kangasalan Eläkkeensaajat](https://kangasalan.elakkeensaajat.fi/tapahtumat/tanssit-56/), [tanssi.net](https://tanssi.net/cal/events/2027/01/06/)
+- **Kangasniemi, Kangasniemi-sali, kunnantalo** (ke 6.1.2027): klo 15 koko perheen ilmaisnäytös: animaatioelokuva Ella Bella Bingo, ikäraja S (Otto Mannisen tie 2).
+Lähde: [Kangasniemen kunta](https://www.kangasniemi.fi/tapahtumat/ella-bella-bingo-kangasniemen-pelastakaa-lapset-ryn-paikallisyhdistyksen)
 - **Kaskinen, Bladhin talo** (ke 6.1.2027): klo 16–18 Rauhan tähti, So what -kuoron joulukonsertti.
 Lähde: [Visit Kaskinen](https://visitkaskinen.fi/fi/rauhan-tahti)
 - **Kemi, Satamakonttorin sauna** (ke 6.1.2027): klo 16–21 loppiaissauna meren rannalla, 14 €, perhelippu 30 €.
 Lähde: [Kemin kaupunki](https://www.kemi.fi/tapahtumat/loppiaissauna-satamakonttorilla)
+- **Kemijärvi, Wirta-Areena** (ke 6.1.2027): klo 10–21 jäähallin joululoman viimeinen aukiolopäivä: luistelua ja kiekkoilua. Tarkista yleisövuorot varauskalenterista.
+Lähde: [Kemijärven kaupunki](https://kemijarvi.fi/tapahtumat/joululoman-jaaliikuntaa-wirta-areenalla-23-12-2026-6-1-2027/)
 - **Kerava, kirkko** (ke 6.1.2027): klo 16 orkesterikonsertti: Beethovenia ja Madetojaa, vapaa pääsy, ohjelma 15 €.
 Lähde: [Keravan seurakunta](https://www.keravanseurakunta.fi/tapahtumat/2027-01-06/loppiaisen-orkesterikonsertti)
+- **Keuruu, Kulttuuritalo Kimara** (ke 6.1.2027): klo 14–15.30 musiikkinäytelmä Valheiden Kapakka Valhalla 2, liput ovelta 10 € (Koulutie 3 C).
+Lähde: [Keuruun kaupunki](https://keuruu.fi/tapahtumat/valheiden-kapakka-valhalla-2-4/)
 - **Kirkkonummi, Masalan kirkko** (ke 6.1.2027): klo 13.30–15 lasten loppiainen: askartelua, leikkiä ja kahvio, ehtoolliskirkkohetki klo 15. Maksuton.
 Lähde: [Kirkkonummen tapahtumakalenteri](https://tapahtumat.kirkkonummi.fi/fi-FI/page/6af5905e23508e000727e2b0)
+- **Kitee, kirkko** (ke 6.1.2027): klo 17 Lavrenchukin perheen joulukonsertti: laulua, harmonikkaa, kanteletta ja viulua.
+Lähde: [Keski-Karjalan seurakunta](https://keskikarjalanseurakunta.fi/tapahtumahaku/lavrenchukin-perheen-joulukonsertti/)
 - **Kittilä, Marian kappeli, Levi** (ke 6.1.2027): klo 19 loppiaisen iltakirkko.
 Lähde: [Levi](https://www.levi.fi/tapahtumat/loppiaisen-iltakirkko/)
+- **Kiuruvesi, Hulluviiman huoneteatteri** (ke 6.1.2027): klo 15 Hulluviiman lyhytnäytelmät, liput Lippu.fi:stä (Kirkkokatu 14).
+Lähde: [Lippu.fi](https://lippu.fi/cityd/kiuruvesi-833)
 - **Kokkola, Lohtajan kirkko** (ke 6.1.2027): klo 18 Heli Huuki ja Teemu Santalo, vapaa pääsy, ohjelma 10 €.
 Lähde: [Lohtajan seurakunta](https://www.lohtajanseurakunta.fi/tapahtumat/2027-01-06/loppiaiskonsertti)
 - **Kotka, Kymin kirkko** (ke 6.1.2027): klo 16 loppiaiskonsertti.
@@ -3003,6 +3025,8 @@ Lähde: [Kotka-Kymin seurakunta](https://kotka-kyminseurakunta.fi/toimintaa/musi
 Lähde: [Elimäen-Vilppulan nuorisoseura](http://www.elimaenvilppulanns.com/tanssit.html)
 - **Kouvola, Myllykosken Seuratalo** (ke 6.1.2027): klo 19–23 Leif Lindeman & Rosette, 22 €.
 Lähde: [Gramofoni](https://gramofoni.fi/tanssipaikat/)
+- **Kuopio, Karttulan seurakuntakoti** (ke 6.1.2027): klo 14–15 Kauneimmat Joululaulut.
+Lähde: [Kuopion seurakunnat](https://kuopionseurakunnat.fi/tapahtumahaku/kauneimmat-joululaulut-21/)
 - **Kuopio, Männistön kirkko** (ke 6.1.2027): klo 11 messu, jossa lauletaan Kauneimpia Joululauluja.
 Lähde: [Kuopion seurakunnat](https://kuopionseurakunnat.fi/tapahtumahaku/loppiaisen-kauneimmat-joululaulut-messu/)
 - **Kuopio, Puijo** (ke 6.1.2027): Puijon Joulupolun viimeinen päivä. Iltaisin polulle on pieni pääsymaksu.
@@ -3021,6 +3045,8 @@ Lähde: [Lieto](https://www.lieto.fi/lieto/tapahtumat/luistelua-tarvasjoen-jaaha
 Lähde: [Aurajoentie](https://aurajoentie.fi/loppiaisvaloajelu27)
 - **Liperi, Pärnätupa** (ke 6.1.2027): ovet klo 17, musiikki klo 18: Jouni Laasonen & Oscu, 15 €. Sisään vain ennakkolipulla, ikäraja 18.
 Lähde: [Pärnätupa](https://parna.fi/tapahtumat/loppiaistanssit)
+- **Lohja, Pyhän Laurin kirkko** (ke 6.1.2027): klo 18 Lohjan Laulupäivien perinteinen loppiaiskonsertti.
+Lähde: [Suomen Kylät](https://suomenkylat.fi/ajankohtaista/tapahtumat/avoimet-joulukylat/lohja-lohjan-laulupaivien-loppiaiskonsertti)
 - **Loimaa, Heimolinna** (ke 6.1.2027): klo 15 loppiaiskonsertti, Kimpasa ja Metsämaan koulun Lucia-kuoro, 15 € käteisellä sisältää kahvin.
 Lähde: [Jaakolan Taide](https://www.jaakolantaide.fi/yleinen/loppiaiskonsertti-6-1-2027-heimolinnassa/)
 - **Loimaa, ViihdeFarmi** (ke 6.1.2027): klo 13–17 Tino Ahlgren ja Jere Toivonen, sitten karaokea, 15 € (Oripääntie 1120).
@@ -3033,10 +3059,14 @@ Lähde: [aland.com](https://www.aland.com/evenemang/trettondagsafton-med-green-f
 Lähde: [Marttilan kunta](https://marttila.fi/tapahtuma/harkatien-loppiaistulet/)
 - **Marttila, kirkko** (ke 6.1.2027): klo 14.30 yhteislaulutilaisuus ennen loppiaistulien syttymistä.
 Lähde: [Salon seurakunta](https://www.salonseurakunta.fi/tapahtumat/2027-01-06/yhteislaulutilaisuus-loppiaisen-iloa-ja-valoa-uskon-toivon-ja-rakkauden-savelin)
+- **Masku, kirkko** (ke 6.1.2027): klo 10 messu, jossa lauletaan Kauneimpia Joululauluja.
+Lähde: [Maskun seurakunta](https://maskunseurakunta.fi/tapahtumahaku/messu-8/)
 - **Mynämäki, Asmandian laavu** (ke 6.1.2027): klo 16 Hyvästit joululle: lauletaan pois jouluvalot, tarjoilua, ilmainen.
 Lähde: [Mynämäen tapahtumakalenteri](https://tapahtumat.mynamaki.fi/fi-FI/page/6ae9c750f172774729cec943)
 - **Mäntsälä, Seurojentalo** (ke 6.1.2027): klo 13–16.30 Doris Taipale, 15 € käteisellä, sisältää kahvin (Huvitie 3).
 Lähteet: [Mäntsälän tapahtumakalenteri](https://tapahtumat.mantsala.fi/fi-FI/page/68f223ef4eca2e0585368119), [tanssi.net](https://tanssi.net/cal/events/2027/01/06/)
+- **Mänttä-Vilppula, Mäntän kirkko** (ke 6.1.2027): klo 18–19.20 Pekka Ruuskan konsertti Kai sä odotat mua vielä (Länsitorikatu 2).
+Lähde: [Mänttä-Vilppulan kaupunki](https://manttavilppula.fi/tapahtuma/pekka-ruuskan-konsertti-kai-sa-odotat-mua-viela/)
 - **Naantali, kaupungintalon edusta** (ke 6.1.2027): klo 13–15 kaikille avoin loppiaiskävely, ei ilmoittautumista.
 Lähde: [Armonlaakson Vaeltajat, Suomen Latu](https://www.suomenlatu.fi/tapahtumat/loppiaiskavely-6-1-2027/)
 - **Nokia, Kerhola** (ke 6.1.2027): klo 17–22 Energia, 20 €.
@@ -3067,6 +3097,10 @@ Lähde: [Paimion kaupunki](https://www.paimio.fi/event/juhlavalokulkue/)
 Lähde: [Paimion kaupunki](https://www.paimio.fi/event/avoin-luisteluvuoro-op-areenalla-loppiaisaattona/)
 - **Parkano, jäähalli** (ke 6.1.2027): klo 14–18 loppiaisen jäädisko.
 Lähde: [Parkanon kaupunki](https://parkano.fi/tapahtuma/loppiaisen-jaadisco/)
+- **Pietarsaari, Svenska Gården** (ke 6.1.2027): klo 18 Trettondagskonsert: Nykarleby Manskör ja vieraat, 20 €, väliajalla kahvitarjoilu (ruotsiksi).
+Lähde: [Pohjanmaalla tapahtuu](https://events.osterbotten.fi/fi/tapahtumat/nayta/62393)
+- **Pihtipudas, pääkirkko** (ke 6.1.2027): klo 14–15 suurkuoron joulukonsertti: Pihtiputaan ja Kinnulan kuorot sekä Vox Solenne, vapaa pääsy.
+Lähde: [Visit Pihtipudas](https://visitpihtipudas.fi/tapahtuma/suurkuoron-joulukonsertti/)
 - **Pori, iso tekojäärata** (ke 6.1.2027): klo 16.30–19 Jääurheilupäivät: lajikokeiluja ja jäädisko, maksuton.
 Lähde: [Suomen Taitoluisteluliitto](https://opiluistelemaan.fi/jaaurheilupaivat/osallistu/)
 - **Pori, keskusta** (ke 6.1.2027): klo 18–22 VALON Porin viimeinen ilta: mm. Raatihuoneenpuisto, Keski-Porin kirkko ja Pohjoispuisto.
@@ -3093,6 +3127,8 @@ Lähde: [Visit Häme](https://visithame.fi/event/6b1144cd230f4c00072168a9)
 Lähde: [Korundi](https://korundi.fi/fi/kavijalle/tapahtumakalenteri/resitaali-barbara-hannigan-bertrand-chamayou)
 - **Salo, Perniön kirkko** (ke 6.1.2027): klo 16 loppiaiskonsertti, Erja Lyytinen. Liput ennakkoon Lippu.fi:stä.
 Lähde: [Salon seurakunta](https://www.salonseurakunta.fi/tapahtumat/2027-01-06/loppiaiskonsertti-pernion-kirkossa)
+- **Salo, Vaskion seurakuntakoti** (ke 6.1.2027): klo 16 Kauneimmat Joululaulut vielä kerran, kahvitarjoilu (Puutaivaantie 23).
+Lähde: [Salon seurakunta](https://www.salonseurakunta.fi/tapahtumat/2027-01-06/kauneimmat-joululaulut-viela-kerran-vaskion-seurakuntakodissa)
 - **Sastamala, Häijään Krouvi** (ke 6.1.2027): klo 17–21 Mouhijärven Eläkkeensaajien loppiaistanssit (Rieniläntie 1).
 Lähde: [Mouhijärven Eläkkeensaajat](https://mouhijarven.elakkeensaajat.fi/tapahtumat/loppiaistanssit/)
 - **Sauvo, kirkko** (ke 6.1.2027): klo 18 Sauvon musiikkijuhlien avajaiset: Monteverdiä, Kuninkaantien muusikot, 25 €.
@@ -3131,12 +3167,18 @@ Lähde: [Turun kaupunki](https://kalenteri.turku.fi/fi-FI/page/6af40044e180f84a7
 Lähde: [Pyhän Henrikin Ekumeeninen Taidekappeli](https://www.taidekappeli.fi/events/pianotrio-usvan-loppiaiskonsertti/)
 - **Ulvila, Nuorisoseurantalo** (ke 6.1.2027): klo 17–21 Sami Rosholm ja Petri Forsman, 16 € (Välmäntie 6).
 Lähde: [tanssi.net](https://tanssi.net/cal/events/2027/01/06/)
+- **Urjala, jäähalli** (ke 6.1.2027): klo 13–16 maksuton yleisöluistelu: ilman mailoja klo 13–14.30, mailat sallittu klo 14.30–16 (Vanhajärventie 25).
+Lähde: [Urjalan kunta](https://www.urjala.fi/tapahtumakalenteri/?eventid=1391)
 - **Uusikaupunki, Pyhämaan seurakuntakoti** (ke 6.1.2027): klo 16 Kauneimmat Joululaulut vielä kerran.
 Lähde: [Uudenkaupungin seurakunta](https://uudenkaupunginseurakunta.fi/tapahtumahaku/kauneimmat-joululaulut-viela-kerran-p)
 - **Vaasa, Luther-talo** (ke 6.1.2027): klo 16 Wasa sångargille -seniorikuoron konsertti.
 Lähde: [Sley](https://tapahtumat.sley.fi/74851)
 - **Vaasa, Onkilahti** (ke 6.1.2027): klo 10–14 joulukuuset kututuroiksi: tuo aito kuusi upotettavaksi jään alle ahvenille.
 Lähde: [Vaasan kaupunki](https://www.vaasa.fi/tapahtumat/joulukuuset-kututuroiksi-tapahtuma-vaasassa-06-01-2027-klo-10-14/)
+- **Vaasa, tanssikoulu Kipinä** (ke 6.1.2027): klo 15–19 Loppiaisen tanssimaraton: eri lajien tanssitunteja aikuisille, tunti 14 € tai koko päivä 35 €, ilmoittautuminen ennakkoon (Artellikuja 4).
+Lähde: [Vaasan kaupunki](https://www.vaasa.fi/tapahtumat/loppiaisen-tanssimaraton/)
+- **Valkeakoski, urheilutalo** (ke 6.1.2027): klo 16 naisten Futsal-Liigan ottelu Mad Max–FC Seinäjoki (Apiankatu 7).
+Lähde: [Valkeakosken kaupunki](https://www.valkeakoski.fi/tapahtumat/naisten-futsal-liigan-ottelu-mad-max-fc-seinajoki/)
 - **Vantaa, Puistokulma** (ke 6.1.2027): musiikki klo 16–20.30, Ari Lavu & Wire, tanssikurssi klo 15. Lippu 20 €.
 Lähde: [Puistokulma](https://puistokulma.fi/sunnuntaitanssit)
 - **Vesilahti, kirkko** (ke 6.1.2027): klo 17–18.30 Kolmen kuninkaan näytelmä, vapaa pääsy.
@@ -3148,11 +3190,11 @@ Lähde: [Pohjois-Pohjanmaan hyvinvointialue](https://pohde.fi/tapahtumat/maakunt
 
 ### Kulkevatko bussit ja junat loppiaisena 6.1.2027?
 
-Kulkevat, mutta useimmissa kaupungeissa harvemmin eli sunnuntain aikataululla. Seinäjoella kaupunkibussit eivät kulje lainkaan. Koulupäivien vuorot palaavat torstaina 7.1.
+Kulkevat, mutta useimmissa kaupungeissa harvemmin eli sunnuntain aikataululla. Seinäjoella, Salossa ja Kajaanissa paikallisbussit eivät kulje lainkaan. Koulupäivien vuorot palaavat torstaina 7.1.
 
-- **Sunnuntain tai pyhäpäivän aikataulu:** [Helsingin seutu (HSL)](https://www.hsl.fi/hsl/uutiset/liikennetiedote/2026/11/joulun-ajan-ja-vuodenvaihteen-joukkoliikenne-2026), [Tampere (Nysse)](https://www.nysse.fi/ajankohtaista/liikennekalenteri.html), [Turku (Föli)](https://www.foli.fi/fi/aikataulut-ja-reitit/juhlapyh%C3%A4t-ja-lomap%C3%A4iv%C3%A4t), [Oulu](https://osl.fi/poikkeustiedotteet), [Jyväskylä](https://linkki.jyvaskyla.fi/uutiset/2026-12-17_vuodenvaihteen-pyhapaivien-linkki-palvelut), [Lahti](https://www.lsl.fi/ajankohtaista/joulun-ja-vuodenvaihteen-liikennointi-2026-2027/), [Kuopio](https://vilkku.kuopio.fi/ajankohtaista/2026/joulun-ja-vuodenvaihteen-2026-2027-poikkeukset-joukkoliikenteessa), [Kouvola](https://kouvola.fi/ajankohtaiset/kouvolan-joukkoliikenne-joulun-pyhina-2026), [Mikkeli](https://mikkeli.fi/wp-content/uploads/2026/09/Mikkelin_joulu_vuodenvaihde2026.pdf), [Kotka ja Hamina](https://jonnejaminne.fi/aikataulut-ja-reitit/juhlapyhat-ja-loma-ajat), [Nurmijärvi (Korsisaari)](https://www.nurmijarvi.fi/korsisaari-joulunpyhien-ja-vuodenvaihteen-muutokset-joukkoliikenteessa/), [Valkeakoski](https://www.valkeakoski.fi/uutiset/joulunajan-poikkeusaikataulut-valkeakosken-joukkoliikenteessa).
+- **Sunnuntain tai pyhäpäivän aikataulu:** [Helsingin seutu (HSL)](https://www.hsl.fi/hsl/uutiset/liikennetiedote/2026/11/joulun-ajan-ja-vuodenvaihteen-joukkoliikenne-2026), [Tampere (Nysse)](https://www.nysse.fi/ajankohtaista/liikennekalenteri.html), [Turku (Föli)](https://www.foli.fi/fi/aikataulut-ja-reitit/juhlapyh%C3%A4t-ja-lomap%C3%A4iv%C3%A4t), [Oulu](https://osl.fi/poikkeustiedotteet), [Jyväskylä](https://linkki.jyvaskyla.fi/uutiset/2026-12-17_vuodenvaihteen-pyhapaivien-linkki-palvelut), [Hämeenlinna](https://hameenlinnanjoukkoliikenne.fi/aikataulut-ja-reitit/poikkeavat-liikennointipaivat), [Joensuu](https://jojo.joensuu.fi/ajankohtaista/tiedotteet/vuoden-vaihtuminen-ja-loppiainen-tuovat-muutoksia-liikennointiin/), [Lahti](https://www.lsl.fi/ajankohtaista/joulun-ja-vuodenvaihteen-liikennointi-2026-2027/), [Kuopio](https://vilkku.kuopio.fi/ajankohtaista/2026/joulun-ja-vuodenvaihteen-2026-2027-poikkeukset-joukkoliikenteessa), [Kouvola](https://kouvola.fi/ajankohtaiset/kouvolan-joukkoliikenne-joulun-pyhina-2026), [Lappeenranta](https://lappeenranta.fi/fi/liikenne-ja-kaupunkiymparisto/joukkoliikenne/lappeenrannan-seudun-joukkoliikenne/juhlapyha-ja-poikkeusliikennointi), [Vaasa](https://vaasa.fi/liikenne-ja-kadut/joukkoliikenne/aikataulut-ja-reitit/poikkeusliikenne), [Rovaniemi](https://linkkari.fi/Reitit-ja-aikataulut/Poikkeuspaivat-ja-juhlapyhaliikenne), [Mikkeli](https://mikkeli.fi/wp-content/uploads/2026/09/Mikkelin_joulu_vuodenvaihde2026.pdf), [Kotka ja Hamina](https://jonnejaminne.fi/aikataulut-ja-reitit/juhlapyhat-ja-loma-ajat), [Nurmijärvi (Korsisaari)](https://www.nurmijarvi.fi/korsisaari-joulunpyhien-ja-vuodenvaihteen-muutokset-joukkoliikenteessa/), [Valkeakoski](https://www.valkeakoski.fi/uutiset/joulunajan-poikkeusaikataulut-valkeakosken-joukkoliikenteessa).
 - **Pori:** viikonlopun vuorot. Lähde: [Porin joukkoliikenne](https://pjl.pori.fi/poikkeukset-liikenteessa-2).
-- **Seinäjoki:** kaupunkiliikenne ei aja loppiaisena. Lähde: [Härmän Liikenne](https://harmanliikenne.fi/seinajoen-kaupunkiliikenne/info/poikkeuspaivat/).
+- **Ei paikallisbusseja 6.1.:** Seinäjoki ([Härmän Liikenne](https://harmanliikenne.fi/seinajoen-kaupunkiliikenne/info/poikkeuspaivat/)), Salo ([Salon kaupunki](https://tiedotteet.salo.fi/joulunajan-ja-vuodenvaihteen-vaikutukset-paikun-liikennointiin-seka-joukkoliikenteen-palvelupisteen-aukioloaikoihin/)), Kajaani ([Kajaanin joukkoliikenne](https://kajaaninjoukkoliikenne.fi/tiedote/joulun-ja-vuodenvaihteen-2026-poikkeukset-joukkoliikenteessa/)).
 - **Kaukojunat:** pääosin tavalliset keskiviikon vuorot, mutta osa on peruttu. **Lähijunat:** sunnuntain aikataulu. Lähde: [VR](https://www.vr.fi/ajankohtaista/2026/11/23/junaliikenteen-poikkeukset-joulun-ja-uudenvuoden-aikana).
 - **Tiistaina 5.1.** HSL ajaa perjantain aikataululla, lähibussit kuitenkin tavallisella tiistain aikataululla.
 
@@ -3658,7 +3700,6 @@ Sivu kertoo Suomen virallisen kalenterin päivät. Oman työpaikkasi vapaat ja j
 ## Jatka lukemista
 
 - [Vantaan uimahallit ja kuntosalit kiinni joulupyhinä](https://uutistenlukija.fi/uutiset/vantaan-uimahallit-kuntosalit-kiinni-joulupyhina-7e1dc3e74a0c/)
-- [Uudenvuoden ilotulitukset 2026](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/)
 - [Kelan maksupäivät 2026–2027](https://uutistenlukija.fi/oppaat/kelan-maksupaivat-2026-2027/)
 - [Koulut alkavat 4.–11.1.2027](https://uutistenlukija.fi/oppaat/koulujen-loma-ajat-2026-2027/)
 - [Arkipyhät 2027](https://uutistenlukija.fi/oppaat/pyhapaivat-2027/)

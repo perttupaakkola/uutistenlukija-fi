@@ -1,7 +1,7 @@
 # Hiihtoloma 2027 kunnittain: Helsinki, Tampere, Oulu ja 284 muuta kuntaa – viikko 8, 9 vai 10?
 
 - Kanoninen sivu: https://uutistenlukija.fi/oppaat/koulujen-loma-ajat-2026-2027/
-- Päivitetty: 2026-12-30
+- Päivitetty: 2026-12-31
 - Ensisijainen lähde: [Opetushallitus ja 287 kuntaa: koulujen työ- ja loma-ajat 2026–2027](https://www.oph.fi/fi/uutiset/2026/koulujen-tyo-ja-loma-ajat-lukuvuonna-2026-2027)
 
 Koulut alkavat joululoman jälkeen useimmissa kunnissa torstaina 7.1.2027, loppiaisen jälkeisenä päivänä. Maanantaina 4.1. koulut alkavat jo näissä kunnissa: Hartola, Heinola, Hirvensalmi, Hollola, Inari, Kankaanpää, Kärkölä, Laihia, Mikkeli, Närpiö, Orimattila, Padasjoki, Pedersören kunta ja Utsjoki. Vasta maanantaina 11.1. ne alkavat Tampereella ja 12 muussa Pirkanmaan kunnassa (Hämeenkyrö, Ikaalinen, Juupajoki, Kangasala, Lempäälä, Nokia, Orivesi, Pirkkala, Pälkäne, Valkeakoski, Vesilahti ja Ylöjärvi) sekä Luodossa Pohjanmaalla. Hiihtoloma on viikolla 8 (22.–26.2.2027) muun muassa Helsingissä, Espoossa, Vantaalla, Turussa ja Porissa, viikolla 9 (1.–5.3.2027) Tampereella, Jyväskylässä, Lahdessa ja Vaasassa ja viikolla 10 (8.–12.3.2027) Oulussa, Kuopiossa, Joensuussa ja Rovaniemellä.
@@ -18,6 +18,685 @@ Päivät koskevat peruskouluja. Lukion, ammattioppilaitoksen tai esiopetuksen al
 ## Hae oma kunta
 
 [Lataa data (CSV)](https://uutistenlukija.fi/oppaat/koulujen-loma-ajat-2026-2027/hiihtoloma-2027.csv)
+
+## Kansalaisopistojen kevät 2027: milloin ilmoittautuminen alkaa?
+
+Kansalaisopistojen ja työväenopistojen kevään 2027 kursseille **voi jo ilmoittautua 150 opistossa**. **15 opistossa ilmoittautuminen alkaa vasta tammikuussa**, seuraavaksi pe 1.1.: Kotkan opisto. Paikat täytetään yleensä ilmoittautumisjärjestyksessä.
+
+### Ilmoittautuminen alkaa tammikuussa: päivät ja kellonajat
+
+- **Pe 1.1.**
+  - **klo 12** Kotka, 86 kurssia (28 muuta on jo auki)
+[Kotkan opisto](https://uusi.opistopalvelut.fi/kotka/fi/)
+- **La 2.1.**
+  - **klo 9** Uusikaarlepyy. Puhelimitse to 7.1. klo 9 alkaen
+[Nykarleby Arbis](https://www.nykarleby.fi/arbis)
+- **Ma 4.1.**
+  - **klo 9** Savonlinna ja Enonkoski, 189 kurssia
+[Linnalan opisto](https://uusi.opistopalvelut.fi/linnala/fi/)
+  - **klo 9** Pedersöre
+[Pedersöre medborgarinstitut](https://mi.pedersore.fi/)
+  - **klo 12** Äänekoski, 91 kurssia (14 muuta on jo auki). Puhelimitse ja paikan päällä to 7.1. klo 12 alkaen
+[Äänekosken kansalaisopisto](https://uusi.opistopalvelut.fi/aanekoski/fi/)
+  - **klo 13** Tuusula, 115 kurssia
+[Tuusulan Opisto](https://uusi.opistopalvelut.fi/tuusula/fi/)
+  - **klo 18** Kokkola, 112 kurssia
+[Kokkolan seudun opisto](https://uusi.opistopalvelut.fi/kokkola/fi/)
+- **Ti 5.1.**
+  - **klo 9** Närpiö
+[Närpes vuxeninstitut](https://vuxeninstitutet.narpes.fi/)
+  - **klo 16** Pori, Nakkila ja Eurajoki, 446 kurssia
+[Otsolan kansalaisopisto](https://uusi.opistopalvelut.fi/otsola/fi/)
+- **To 7.1.**
+  - **klo 8** Maalahti ja Korsnäs
+[Maalahden–Korsnäsin kansalaisopisto](https://mi.malax.fi/etusivu/)
+  - **klo 9** Merikarvia ja Siikainen, 139 kurssia
+[Merikarvia-Siikaisten kansalaisopisto](https://uusi.opistopalvelut.fi/merikarvia/fi/)
+  - **klo 9.30** Kaskinen
+[Kaskisten kansalaisopisto](https://uusi.opistopalvelut.fi/kaskinen/fi/)
+  - **klo 11** Salo. Suomen kieli, teatteri ja sirkus; tarkka aika on kurssin tiedoissa
+[Salon kansalaisopisto](https://uusi.opistopalvelut.fi/salo/fi/)
+  - **klo 16.30** Pori ja Ulvila, 213 kurssia (55 muuta on jo auki). Lapset ja nuoret, digitaidot, mediataidot, liikunta ja hyvinvointi, esittävä taide ja kirjallisuus
+[Porin seudun kansalaisopisto](https://uusi.opistopalvelut.fi/pori/fi/)
+  - **klo 17.30** Pori ja Ulvila, 232 kurssia (55 muuta on jo auki). Arjen taidot, kielet, kuvataide ja käsityö
+[Porin seudun kansalaisopisto](https://uusi.opistopalvelut.fi/pori/fi/)
+- **Ti 12.1.**
+  - **klo 11** Parainen. Koko kevään pitkille kursseille voi ilmoittautua jo nyt
+[Paraisten Kombi](https://kombi.pargas.fi/)
+  - **klo 15** Salo. Muut kurssit portaittain 12.–14.1.; tarkka aika on kurssin tiedoissa
+[Salon kansalaisopisto](https://uusi.opistopalvelut.fi/salo/fi/)
+
+### Mikä kansalaisopisto toimii omassa kunnassasi? 290 kuntaa
+
+Tiedot on luettu 31.12.2026 opistojen omista kurssikaupoista ja verkkosivuilta. Toiminta-alueet ovat [Kansalaisopistojen liiton luettelosta](https://kansalaisopistot.fi/kansalaisopistot/). Opistot lisäävät kursseja pitkin kevättä, ja yksittäisellä kurssilla voi olla oma ilmoittautumisaikansa.
+
+### Näytä kaikki kunnat (A–Ö)
+
+- **Akaa**: ilmoittautuminen on auki, 211 kevätkurssia
+[Valkeakoski-opisto](https://uusi.opistopalvelut.fi/valkeakoski/fi/)
+- **Alajärvi**: ilmoittautuminen on auki, 31 kevätkurssia
+[Järvi-Pohjanmaan kansalaisopisto](https://uusi.opistopalvelut.fi/jarvipohjanmaa/fi/)
+- **Alavieska**: ilmoittautuminen on auki, 47 kevätkurssia
+[Ylivieskan seudun kansalaisopisto](https://uusi.opistopalvelut.fi/ylivieska/fi/)
+- **Alavus**: ilmoittautuminen on auki, 67 kevätkurssia
+[Lakeudenportin kansalaisopisto](https://uusi.opistopalvelut.fi/lakeudenportti/fi/)
+- **Asikkala**: ilmoittautuminen on auki, 516 kevätkurssia
+[Wellamo-opisto](https://uusi.opistopalvelut.fi/wellamo-opisto/fi/)
+- **Askola**: ilmoittautuminen on auki, 202 kevätkurssia
+[Porvoon kansalaisopisto](https://uusi.opistopalvelut.fi/porvoo/fi/)
+- **Aura**: ilmoittautuminen on auki, 58 kevätkurssia
+[Auranmaan opisto](https://uusi.opistopalvelut.fi/auranlaakso/fi/)
+- **Enonkoski**: ilmoittautuminen alkaa ma 4.1. klo 9
+[Linnalan opisto](https://uusi.opistopalvelut.fi/linnala/fi/)
+- **Enontekiö**: ilmoittautuminen on auki, 231 kevätkurssia
+[Revontuli-Opisto](https://uusi.opistopalvelut.fi/revontuliopisto/fi/)
+- **Espoo**
+  - ilmoittautuminen on auki
+[Esbo arbis](https://ilmonet.fi/currently)
+  - ilmoittautuminen on auki
+[Espoon työväenopisto](https://ilmonet.fi/currently)
+- **Eura**: ilmoittautuminen on auki, 402 kevätkurssia
+[Sataopisto](https://uusi.opistopalvelut.fi/sataopisto/fi/)
+- **Eurajoki**: ilmoittautuminen alkaa ti 5.1. klo 16
+[Otsolan kansalaisopisto](https://uusi.opistopalvelut.fi/otsola/fi/)
+- **Evijärvi**: ilmoittautuminen on auki, 352 kevätkurssia
+[Järvilakeuden kansalaisopisto](https://uusi.opistopalvelut.fi/jarvilakeus/fi/)
+- **Forssa**: ilmoittautuminen on auki, 56 kevätkurssia
+[Wahren-opisto](https://uusi.opistopalvelut.fi/wahren/fi/)
+- **Haapajärvi**: ilmoittautuminen on auki, 54 kevätkurssia
+[Jokilatvan opisto](https://uusi.opistopalvelut.fi/jokilatva/fi/)
+- **Haapavesi**: ilmoittautuminen on auki, 382 kevätkurssia
+[Jokihelmen opisto](https://uusi.opistopalvelut.fi/jokihelmi/fi/)
+- **Hailuoto**: ilmoittautuminen on auki, 401 kevätkurssia
+[Vuolle-opisto](https://uusi.opistopalvelut.fi/oulunkansalaisopisto/fi/)
+- **Halsua**: ilmoittautuminen on auki, 33 kevätkurssia
+[Perhonjokilaakson kansalaisopisto](https://uusi.opistopalvelut.fi/perhonjokilaakso/fi/)
+- **Hamina**: ilmoittautuminen on auki, 42 kevätkurssia
+[Haminan kansalaisopisto](https://uusi.opistopalvelut.fi/hamina/fi/)
+- **Hankasalmi**: ilmoittautuminen on auki, 30 kevätkurssia
+[Hankasalmen kansalaisopisto](https://uusi.opistopalvelut.fi/hankasalmi/fi/)
+- **Hanko**: ilmoittautuminen on auki
+[Hangon kansalaisopisto](https://opisto-mbi.hanko.fi/)
+- **Harjavalta**: ilmoittautuminen on auki, 402 kevätkurssia
+[Sataopisto](https://uusi.opistopalvelut.fi/sataopisto/fi/)
+- **Hartola**: ilmoittautuminen on auki, 37 kevätkurssia
+[Itä-Hämeen opisto](https://uusi.opistopalvelut.fi/itahame/fi/)
+- **Hattula**: ilmoittautuminen on auki, 174 kevätkurssia
+[Vanajaveden Opisto](https://uusi.opistopalvelut.fi/vanajavesi/fi/)
+- **Hausjärvi**: ilmoittautuminen on auki, 24 kevätkurssia
+[Hausjärven kansalaisopisto](https://uusi.opistopalvelut.fi/hausjarvi/fi/)
+- **Heinola**: ilmoittautuminen on auki, 204 kevätkurssia
+[Heinolan kansalaisopisto](https://uusi.opistopalvelut.fi/heinola/fi/)
+- **Heinävesi**: ilmoittautuminen on auki, 91 kevätkurssia
+[Soisalo-opisto](https://uusi.opistopalvelut.fi/soisalo-opisto/fi/)
+- **Helsinki**
+  - ilmoittautuminen on auki, 146 kevätkurssia
+[Etelä-Helsingin kansalaisopisto](https://uusi.opistopalvelut.fi/etko/fi/)
+  - ilmoittautuminen on auki
+[Helsingfors arbis](https://arbis.hel.fi/fi/kurssit-ja-ilmoittautuminen)
+  - ilmoittautuminen on auki, 811 kevätkurssia
+[Helsingin aikuisopisto](https://uusi.opistopalvelut.fi/helsinginaikuisopisto/fi/)
+  - ilmoittautuminen on auki
+[Helsingin työväenopisto](https://www.hel.fi/tyovaenopisto)
+- **Hirvensalmi**: ilmoittautuminen on auki, 108 kevätkurssia
+[Mikkelin kansalaisopisto](https://uusi.opistopalvelut.fi/mikkeli/fi/)
+- **Hollola**: ilmoittautuminen on auki, 516 kevätkurssia
+[Wellamo-opisto](https://uusi.opistopalvelut.fi/wellamo-opisto/fi/)
+- **Huittinen**: ilmoittautuminen on auki, 402 kevätkurssia
+[Sataopisto](https://uusi.opistopalvelut.fi/sataopisto/fi/)
+- **Humppila**: ilmoittautuminen on auki, 37 kevätkurssia
+[Jokiläänin kansalaisopisto](https://uusi.opistopalvelut.fi/jokilaani/fi/)
+- **Hyrynsalmi**: ilmoittautuminen on auki, 160 kevätkurssia
+[Kianta-opisto](https://uusi.opistopalvelut.fi/kiantaopisto/fi/)
+- **Hyvinkää**: ilmoittautuminen on auki, 79 kevätkurssia
+[Hyvinkään Opisto](https://uusi.opistopalvelut.fi/hyvinkaa/fi/)
+- **Hämeenkyrö**: ilmoittautuminen on auki, 62 kevätkurssia
+[Petäjä-opisto](https://uusi.opistopalvelut.fi/petaja/fi/)
+- **Hämeenlinna**: ilmoittautuminen on auki, 174 kevätkurssia
+[Vanajaveden Opisto](https://uusi.opistopalvelut.fi/vanajavesi/fi/)
+- **Ii**: ilmoittautuminen on auki, 49 kevätkurssia
+[Ii-opisto](https://uusi.opistopalvelut.fi/ii/fi/)
+- **Iisalmi**: ilmoittautuminen on auki, 40 kevätkurssia
+[Iisalmen kansalaisopisto](https://uusi.opistopalvelut.fi/iisalmi/fi/)
+- **Iitti**: ilmoittautuminen on auki, 516 kevätkurssia
+[Wellamo-opisto](https://uusi.opistopalvelut.fi/wellamo-opisto/fi/)
+- **Ikaalinen**: ilmoittautuminen on auki, 28 kevätkurssia
+[Ikaalisten kansalaisopisto](https://uusi.opistopalvelut.fi/ikaalinen/fi/)
+- **Ilmajoki**: ilmoittautuminen on auki, 39 kevätkurssia
+[Ilmajoki-opisto](https://uusi.opistopalvelut.fi/ilmajoki/fi/)
+- **Ilomantsi**: ilmoittautuminen on auki, 26 kevätkurssia
+[Ilomantsin kansalaisopisto](https://uusi.opistopalvelut.fi/ilomantsi/fi/)
+- **Imatra**: ilmoittautuminen on auki, 59 kevätkurssia
+[Virta-opisto](https://uusi.opistopalvelut.fi/imatra/fi/)
+- **Inari**: ilmoittautuminen on auki, 22 kevätkurssia
+[Inarin kansalaisopisto](https://uusi.opistopalvelut.fi/inari/fi/)
+- **Inkoo**: ilmoittautuminen on auki, 11 kevätkurssia
+[Inkoon kansalaisopisto](https://uusi.opistopalvelut.fi/inga/fi/)
+- **Isojoki**: ilmoittautuminen on auki, 66 kevätkurssia
+[Kauhajoen kansalaisopisto](https://uusi.opistopalvelut.fi/kauhajoki/fi/)
+- **Isokyrö**: ilmoittautuminen on auki, 261 kevätkurssia
+[Kansalaisopisto Alma](https://uusi.opistopalvelut.fi/vaasa/fi/)
+- **Janakkala**: ilmoittautuminen on auki, 174 kevätkurssia
+[Vanajaveden Opisto](https://uusi.opistopalvelut.fi/vanajavesi/fi/)
+- **Joensuu**: ilmoittautuminen on auki, 1047 kevätkurssia
+[Joensuun seudun kansalaisopisto](https://uusi.opistopalvelut.fi/joensuu/fi/)
+- **Jokioinen**: ilmoittautuminen on auki, 37 kevätkurssia
+[Jokiläänin kansalaisopisto](https://uusi.opistopalvelut.fi/jokilaani/fi/)
+- **Joroinen**: ilmoittautuminen on auki, 91 kevätkurssia
+[Soisalo-opisto](https://uusi.opistopalvelut.fi/soisalo-opisto/fi/)
+- **Joutsa**: ilmoittautuminen on auki, 91 kevätkurssia
+[Puulan seutuopisto](https://uusi.opistopalvelut.fi/puula/fi/)
+- **Juuka**: ilmoittautuminen on auki, 26 kevätkurssia
+[Juuan kansalaisopisto](https://uusi.opistopalvelut.fi/juuka/fi/)
+- **Juupajoki**: ilmoittautuminen on auki, 36 kevätkurssia
+[Oriveden seudun kansalaisopisto](https://uusi.opistopalvelut.fi/orivesi/fi/)
+- **Juva**: ilmoittautuminen on auki, 34 kevätkurssia
+[Järvi-Saimaan kansalaisopisto](https://uusi.opistopalvelut.fi/jarvisaimaa/fi/)
+- **Jyväskylä**
+  - ilmoittautuminen on auki, 103 kevätkurssia
+[Jyvälän kansalaisopisto](https://uusi.opistopalvelut.fi/jyvala/fi/)
+  - ilmoittautuminen on auki, 239 kevätkurssia
+[Jyväskylän kansalaisopisto](https://uusi.opistopalvelut.fi/jyvaskyla/fi/)
+- **Jämijärvi**: ilmoittautuminen on auki, 28 kevätkurssia
+[Ikaalisten kansalaisopisto](https://uusi.opistopalvelut.fi/ikaalinen/fi/)
+- **Jämsä**: ilmoittautuminen on auki, 28 kevätkurssia
+[Jämsän työväenopisto](https://uusi.opistopalvelut.fi/jamsa/fi/)
+- **Järvenpää**: ilmoittautuminen on auki, 371 kevätkurssia
+[Järvenpään Opisto](https://uusi.opistopalvelut.fi/jarvenpaa/fi/)
+- **Kaarina**: ilmoittautuminen on auki, 246 kevätkurssia
+[Kaarinan kansalaisopisto](https://uusi.opistopalvelut.fi/kaarina/fi/)
+- **Kaavi**: ilmoittautuminen on auki, 1050 kevätkurssia
+[Kuopion kansalaisopisto](https://uusi.opistopalvelut.fi/kuopio/fi/)
+- **Kajaani**: ilmoittautuminen on auki, 102 kevätkurssia
+[Kaukametsän opisto](https://uusi.opistopalvelut.fi/kaukametsa/fi/)
+- **Kalajoki**: ilmoittautuminen on auki, 19 kevätkurssia
+[Kalajoen kansalaisopisto](https://uusi.opistopalvelut.fi/kalajoki/fi/)
+- **Kangasala**: ilmoittautuminen on auki, 211 kevätkurssia
+[Valkeakoski-opisto](https://uusi.opistopalvelut.fi/valkeakoski/fi/)
+- **Kangasniemi**: ilmoittautuminen on auki, 91 kevätkurssia
+[Puulan seutuopisto](https://uusi.opistopalvelut.fi/puula/fi/)
+- **Kankaanpää**: ilmoittautuminen on auki, 62 kevätkurssia
+[Petäjä-opisto](https://uusi.opistopalvelut.fi/petaja/fi/)
+- **Kannonkoski**: ilmoittautuminen on auki, 24 kevätkurssia
+[Saarijärven kansalaisopisto](https://uusi.opistopalvelut.fi/saarijarvi/fi/)
+- **Kannus**: ilmoittautuminen on auki, 15 kevätkurssia
+[KanTo kansalaisopisto](https://uusi.opistopalvelut.fi/kannus/fi/)
+- **Karijoki**: ilmoittautuminen on auki, 66 kevätkurssia
+[Kauhajoen kansalaisopisto](https://uusi.opistopalvelut.fi/kauhajoki/fi/)
+- **Karkkila**: ilmoittautuminen on auki, 35 kevätkurssia
+[Karkkilan työväenopisto](https://uusi.opistopalvelut.fi/karkkila/fi/)
+- **Karstula**: ilmoittautuminen on auki, 28 kevätkurssia
+[Karstulan kansalaisopisto](https://uusi.opistopalvelut.fi/karstula/fi/)
+- **Karvia**: ilmoittautuminen on auki, 62 kevätkurssia
+[Petäjä-opisto](https://uusi.opistopalvelut.fi/petaja/fi/)
+- **Kaskinen**: ilmoittautuminen alkaa to 7.1. klo 9.30
+[Kaskisten kansalaisopisto](https://uusi.opistopalvelut.fi/kaskinen/fi/)
+- **Kauhajoki**: ilmoittautuminen on auki, 66 kevätkurssia
+[Kauhajoen kansalaisopisto](https://uusi.opistopalvelut.fi/kauhajoki/fi/)
+- **Kauhava**: ilmoittautuminen on auki, 352 kevätkurssia
+[Järvilakeuden kansalaisopisto](https://uusi.opistopalvelut.fi/jarvilakeus/fi/)
+- **Kauniainen**: ilmoittautuminen on auki, 166 kevätkurssia
+[Kauniaisten kansalaisopisto](https://uusi.opistopalvelut.fi/kauniainen/fi/)
+- **Kaustinen**: ilmoittautuminen on auki, 33 kevätkurssia
+[Perhonjokilaakson kansalaisopisto](https://uusi.opistopalvelut.fi/perhonjokilaakso/fi/)
+- **Keitele**: ilmoittautuminen on auki, 132 kevätkurssia
+[Pielaveden ja Keiteleen kansalaisopisto](https://uusi.opistopalvelut.fi/pielavesi/fi/)
+- **Kemi**: ilmoittautuminen on auki, 101 kevätkurssia
+[Kivalo-opisto](https://uusi.opistopalvelut.fi/kivalo-opisto/fi/)
+- **Kemijärvi**: ilmoittautuminen on auki, 82 kevätkurssia
+[Kemijärven kansalaisopisto](https://uusi.opistopalvelut.fi/kemijarvi/fi/)
+- **Keminmaa**: ilmoittautuminen on auki, 101 kevätkurssia
+[Kivalo-opisto](https://uusi.opistopalvelut.fi/kivalo-opisto/fi/)
+- **Kemiönsaari**: ilmoittautuminen on auki
+[Kimitoöns vuxeninstitut](https://vuxeninstitutet.kimitoon.fi/)
+- **Kempele**: ilmoittautuminen on auki, 55 kevätkurssia
+[Kempele-opisto](https://uusi.opistopalvelut.fi/kempele/fi/)
+- **Kerava**: ilmoittautuminen on auki, 391 kevätkurssia
+[Keravan Opisto](https://uusi.opistopalvelut.fi/kerava/fi/)
+- **Keuruu**: ilmoittautuminen on auki, 39 kevätkurssia
+[Keuruun kansalaisopisto](https://uusi.opistopalvelut.fi/keuruu/fi/)
+- **Kihniö**: ilmoittautuminen on auki, 62 kevätkurssia
+[Petäjä-opisto](https://uusi.opistopalvelut.fi/petaja/fi/)
+- **Kinnula**: ilmoittautuminen on auki, 7 kevätkurssia
+[Suomenselän kansalaisopisto](https://uusi.opistopalvelut.fi/suomenselka/fi/)
+- **Kirkkonummi**: ilmoittautuminen on auki, 274 kevätkurssia
+[Kirkkonummen kansalaisopisto](https://uusi.opistopalvelut.fi/kirkkonummi/fi/)
+- **Kitee**: ilmoittautuminen on auki, 49 kevätkurssia
+[Keski-Karjalan kansalaisopisto](https://uusi.opistopalvelut.fi/keskikarjala/fi/)
+- **Kittilä**: ilmoittautuminen on auki, 231 kevätkurssia
+[Revontuli-Opisto](https://uusi.opistopalvelut.fi/revontuliopisto/fi/)
+- **Kiuruvesi**: ilmoittautuminen on auki, 43 kevätkurssia
+[Kiuruveden kansalaisopisto](https://uusi.opistopalvelut.fi/kiuruvesi/fi/)
+- **Kivijärvi**: ilmoittautuminen on auki, 28 kevätkurssia
+[Karstulan kansalaisopisto](https://uusi.opistopalvelut.fi/karstula/fi/)
+- **Kokemäki**: ilmoittautuminen on auki, 29 kevätkurssia
+[Kokemäen kansalaisopisto](https://uusi.opistopalvelut.fi/kokemaki/fi/)
+- **Kokkola**: ilmoittautuminen alkaa ma 4.1. klo 18
+[Kokkolan seudun opisto](https://uusi.opistopalvelut.fi/kokkola/fi/)
+- **Kolari**: ilmoittautuminen on auki, 88 kevätkurssia
+[Kolarin kansalaisopisto](https://uusi.opistopalvelut.fi/kolari/fi/)
+- **Konnevesi**: ilmoittautuminen on auki, 30 kevätkurssia
+[Hankasalmen kansalaisopisto](https://uusi.opistopalvelut.fi/hankasalmi/fi/)
+- **Kontiolahti**: ilmoittautuminen on auki, 1047 kevätkurssia
+[Joensuun seudun kansalaisopisto](https://uusi.opistopalvelut.fi/joensuu/fi/)
+- **Korsnäs**: ilmoittautuminen alkaa to 7.1. klo 8
+[Maalahden–Korsnäsin kansalaisopisto](https://mi.malax.fi/etusivu/)
+- **Koski Tl**: ilmoittautuminen on auki, 38 kevätkurssia
+[Somero-opisto](https://uusi.opistopalvelut.fi/somero/fi/)
+- **Kotka**: ilmoittautuminen alkaa pe 1.1. klo 12
+[Kotkan opisto](https://uusi.opistopalvelut.fi/kotka/fi/)
+- **Kouvola**
+  - ilmoittautuminen on auki, 155 kevätkurssia
+[Kouvolan kansalaisopisto](https://uusi.opistopalvelut.fi/kouvola/fi/)
+  - ilmoittautuminen on auki, 19 kevätkurssia
+[Kymenlaakson Opisto](https://uusi.opistopalvelut.fi/kymenlaakso/fi/)
+- **Kristiinankaupunki**: ilmoittautuminen on auki, 29 kevätkurssia
+[Kristiinankaupungin kansalaisopisto](https://uusi.opistopalvelut.fi/kristinestad/fi/)
+- **Kruunupyy**: ilmoittautuminen on auki
+[Kronoby medborgarinstitut](https://mi.kvarnen.fi/)
+- **Kuhmo**: ilmoittautuminen on auki, 64 kevätkurssia
+[Sotkamon kansalaisopisto](https://uusi.opistopalvelut.fi/sotkamo/fi/)
+- **Kuhmoinen**: ilmoittautuminen on auki, 28 kevätkurssia
+[Jämsän työväenopisto](https://uusi.opistopalvelut.fi/jamsa/fi/)
+- **Kuopio**: ilmoittautuminen on auki, 1050 kevätkurssia
+[Kuopion kansalaisopisto](https://uusi.opistopalvelut.fi/kuopio/fi/)
+- **Kuortane**: ilmoittautuminen on auki, 67 kevätkurssia
+[Lakeudenportin kansalaisopisto](https://uusi.opistopalvelut.fi/lakeudenportti/fi/)
+- **Kurikka**: ilmoittautuminen on auki, 194 kevätkurssia
+[Kurikan kansalaisopisto](https://uusi.opistopalvelut.fi/kurikka/fi/)
+- **Kustavi**: ilmoittautuminen on auki, 145 kevätkurssia
+[Vakka-Suomen kansalaisopisto](https://uusi.opistopalvelut.fi/vakkaopisto/fi/)
+- **Kuusamo**: ilmoittautuminen on auki, 64 kevätkurssia
+[Kuusamo-opisto](https://uusi.opistopalvelut.fi/kuusamo/fi/)
+- **Kyyjärvi**: ilmoittautuminen on auki, 28 kevätkurssia
+[Karstulan kansalaisopisto](https://uusi.opistopalvelut.fi/karstula/fi/)
+- **Kärkölä**: ilmoittautuminen on auki, 516 kevätkurssia
+[Wellamo-opisto](https://uusi.opistopalvelut.fi/wellamo-opisto/fi/)
+- **Kärsämäki**: ilmoittautuminen on auki, 382 kevätkurssia
+[Jokihelmen opisto](https://uusi.opistopalvelut.fi/jokihelmi/fi/)
+- **Lahti**
+  - ilmoittautuminen on auki, 54 kevätkurssia
+[Harjulan kansalaisopisto](https://uusi.opistopalvelut.fi/harjula/fi/)
+  - ilmoittautuminen on auki, 516 kevätkurssia
+[Wellamo-opisto](https://uusi.opistopalvelut.fi/wellamo-opisto/fi/)
+- **Laihia**: ilmoittautuminen on auki, 261 kevätkurssia
+[Kansalaisopisto Alma](https://uusi.opistopalvelut.fi/vaasa/fi/)
+- **Laitila**: ilmoittautuminen on auki, 145 kevätkurssia
+[Vakka-Suomen kansalaisopisto](https://uusi.opistopalvelut.fi/vakkaopisto/fi/)
+- **Lapinjärvi**: ilmoittautuminen on auki, 105 kevätkurssia
+[Loviisan kansalaisopisto](https://uusi.opistopalvelut.fi/loviisa/fi/)
+- **Lapinlahti**: ilmoittautuminen on auki, 187 kevätkurssia
+[Lapinlahden kansalaisopisto](https://uusi.opistopalvelut.fi/lapinlahti/fi/)
+- **Lappajärvi**: ilmoittautuminen on auki, 352 kevätkurssia
+[Järvilakeuden kansalaisopisto](https://uusi.opistopalvelut.fi/jarvilakeus/fi/)
+- **Lappeenranta**: ilmoittautuminen on auki, 367 kevätkurssia
+[Etelä-Karjalan kansalaisopisto](https://uusi.opistopalvelut.fi/ekko/fi/)
+- **Lapua**: ilmoittautuminen on auki, 132 kevätkurssia
+[Lapuan kansalaisopisto](https://uusi.opistopalvelut.fi/lapua/fi/)
+- **Laukaa**
+  - ilmoittautuminen on auki, 28 kevätkurssia
+[Laukaan kansalaisopisto](https://uusi.opistopalvelut.fi/laukaa/fi/)
+  - ilmoittautuminen on auki
+[Lievestuoreen kansalaisopisto](https://www.lievestuorela.fi/)
+- **Lemi**: ilmoittautuminen on auki, 6 kevätkurssia
+[Savitaipaleen kansalaisopisto](https://uusi.opistopalvelut.fi/savitaipale/fi/)
+- **Lempäälä**: ilmoittautuminen on auki, 360 kevätkurssia
+[Pirkan opisto](https://uusi.opistopalvelut.fi/pirkanopisto/fi/)
+- **Leppävirta**: ilmoittautuminen on auki, 74 kevätkurssia
+[Sisä-Savon kansalaisopisto](https://uusi.opistopalvelut.fi/sisasavo/fi/)
+- **Lestijärvi**: ilmoittautuminen on auki, 7 kevätkurssia
+[Suomenselän kansalaisopisto](https://uusi.opistopalvelut.fi/suomenselka/fi/)
+- **Lieksa**: ilmoittautuminen on auki, 29 kevätkurssia
+[Lieksan kansalaisopisto](https://uusi.opistopalvelut.fi/lieksa/fi/)
+- **Lieto**: ilmoittautuminen on auki, 60 kevätkurssia
+[Lieto-opisto](https://uusi.opistopalvelut.fi/lieto/fi/)
+- **Liminka**: ilmoittautuminen on auki, 5 kevätkurssia
+[Lakeuden kansalaisopisto](https://uusi.opistopalvelut.fi/liminka/fi/)
+- **Liperi**: ilmoittautuminen on auki, 1047 kevätkurssia
+[Joensuun seudun kansalaisopisto](https://uusi.opistopalvelut.fi/joensuu/fi/)
+- **Lohja**: ilmoittautuminen on auki, 211 kevätkurssia
+[Hiiden Opisto](https://uusi.opistopalvelut.fi/hiidenopisto/fi/)
+- **Loimaa**: ilmoittautuminen on auki, 72 kevätkurssia
+[Loimaan työväenopisto](https://uusi.opistopalvelut.fi/loimaa/fi/)
+- **Loppi**: ilmoittautuminen on auki, 17 kevätkurssia
+[Lopen opisto](https://uusi.opistopalvelut.fi/loppi/fi/)
+- **Loviisa**: ilmoittautuminen on auki, 105 kevätkurssia
+[Loviisan kansalaisopisto](https://uusi.opistopalvelut.fi/loviisa/fi/)
+- **Luhanka**: ilmoittautuminen on auki, 239 kevätkurssia
+[Jyväskylän kansalaisopisto](https://uusi.opistopalvelut.fi/jyvaskyla/fi/)
+- **Lumijoki**: ilmoittautuminen on auki, 5 kevätkurssia
+[Lakeuden kansalaisopisto](https://uusi.opistopalvelut.fi/liminka/fi/)
+- **Luoto**: ilmoittautuminen on auki
+[Jakobstads Arbis](https://arbis.jakobstad.fi/)
+- **Luumäki**: ilmoittautuminen on auki, 367 kevätkurssia
+[Etelä-Karjalan kansalaisopisto](https://uusi.opistopalvelut.fi/ekko/fi/)
+- **Maalahti**: ilmoittautuminen alkaa to 7.1. klo 8
+[Maalahden–Korsnäsin kansalaisopisto](https://mi.malax.fi/etusivu/)
+- **Marttila**: ilmoittautuminen on auki, 58 kevätkurssia
+[Auranmaan opisto](https://uusi.opistopalvelut.fi/auranlaakso/fi/)
+- **Masku**: ilmoittautuminen on auki, 100 kevätkurssia
+[Raisio-opisto](https://uusi.opistopalvelut.fi/raisio/fi/)
+- **Merijärvi**: ilmoittautuminen on auki, 382 kevätkurssia
+[Jokihelmen opisto](https://uusi.opistopalvelut.fi/jokihelmi/fi/)
+- **Merikarvia**: ilmoittautuminen alkaa to 7.1. klo 9
+[Merikarvia-Siikaisten kansalaisopisto](https://uusi.opistopalvelut.fi/merikarvia/fi/)
+- **Miehikkälä**: ilmoittautuminen on auki, 42 kevätkurssia
+[Haminan kansalaisopisto](https://uusi.opistopalvelut.fi/hamina/fi/)
+- **Mikkeli**: ilmoittautuminen on auki, 108 kevätkurssia
+[Mikkelin kansalaisopisto](https://uusi.opistopalvelut.fi/mikkeli/fi/)
+- **Muhos**: ilmoittautuminen on auki, 24 kevätkurssia
+[Oulujoki-opisto](https://uusi.opistopalvelut.fi/oulujoki/fi/)
+- **Multia**: ilmoittautuminen on auki, 39 kevätkurssia
+[Keuruun kansalaisopisto](https://uusi.opistopalvelut.fi/keuruu/fi/)
+- **Muonio**: ilmoittautuminen on auki, 20 kevätkurssia
+[Muonion kansalaisopisto](https://uusi.opistopalvelut.fi/muonio/fi/)
+- **Mustasaari**: ilmoittautuminen on auki
+[Korsholms vuxeninstitut](https://vuxeninstitutet.korsholm.fi/)
+- **Muurame**: ilmoittautuminen on auki, 239 kevätkurssia
+[Jyväskylän kansalaisopisto](https://uusi.opistopalvelut.fi/jyvaskyla/fi/)
+- **Mynämäki**: ilmoittautuminen on auki, 100 kevätkurssia
+[Raisio-opisto](https://uusi.opistopalvelut.fi/raisio/fi/)
+- **Myrskylä**: ilmoittautuminen on auki, 516 kevätkurssia
+[Wellamo-opisto](https://uusi.opistopalvelut.fi/wellamo-opisto/fi/)
+- **Mäntsälä**: ilmoittautuminen on auki, 83 kevätkurssia
+[Mäntsälän kansalaisopisto](https://uusi.opistopalvelut.fi/mantsalanopisto/fi/)
+- **Mänttä-Vilppula**: ilmoittautuminen on auki, 26 kevätkurssia
+[Autere-opisto](https://uusi.opistopalvelut.fi/autere/fi/)
+- **Mäntyharju**: ilmoittautuminen on auki, 19 kevätkurssia
+[Mäntyharjun kansalaisopisto](https://uusi.opistopalvelut.fi/mantyharju/fi/)
+- **Naantali**: ilmoittautuminen on auki, 138 kevätkurssia
+[Naantalin opisto](https://uusi.opistopalvelut.fi/naantali/fi/)
+- **Nakkila**: ilmoittautuminen alkaa ti 5.1. klo 16
+[Otsolan kansalaisopisto](https://uusi.opistopalvelut.fi/otsola/fi/)
+- **Nivala**: ilmoittautuminen on auki, 54 kevätkurssia
+[Jokilatvan opisto](https://uusi.opistopalvelut.fi/jokilatva/fi/)
+- **Nokia**: ilmoittautuminen on auki, 360 kevätkurssia
+[Pirkan opisto](https://uusi.opistopalvelut.fi/pirkanopisto/fi/)
+- **Nousiainen**: ilmoittautuminen on auki, 100 kevätkurssia
+[Raisio-opisto](https://uusi.opistopalvelut.fi/raisio/fi/)
+- **Nurmes**: ilmoittautuminen on auki, 8 kevätkurssia
+[Ylä-Karjalan kansalaisopisto](https://uusi.opistopalvelut.fi/ylakarjala/fi/)
+- **Nurmijärvi**: ilmoittautuminen on auki, 376 kevätkurssia
+[Nurmijärven Opisto](https://uusi.opistopalvelut.fi/nurmijarvi/fi/)
+- **Närpiö**: ilmoittautuminen alkaa ti 5.1. klo 9
+[Närpes vuxeninstitut](https://vuxeninstitutet.narpes.fi/)
+- **Orimattila**: ilmoittautuminen on auki, 516 kevätkurssia
+[Wellamo-opisto](https://uusi.opistopalvelut.fi/wellamo-opisto/fi/)
+- **Oripää**: ilmoittautuminen on auki, 58 kevätkurssia
+[Auranmaan opisto](https://uusi.opistopalvelut.fi/auranlaakso/fi/)
+- **Orivesi**: ilmoittautuminen on auki, 36 kevätkurssia
+[Oriveden seudun kansalaisopisto](https://uusi.opistopalvelut.fi/orivesi/fi/)
+- **Oulainen**: ilmoittautuminen on auki, 382 kevätkurssia
+[Jokihelmen opisto](https://uusi.opistopalvelut.fi/jokihelmi/fi/)
+- **Oulu**
+  - ilmoittautuminen on auki, 192 kevätkurssia
+[Oulu-opisto](https://uusi.opistopalvelut.fi/oulu/fi/)
+  - ilmoittautuminen on auki, 401 kevätkurssia
+[Vuolle-opisto](https://uusi.opistopalvelut.fi/oulunkansalaisopisto/fi/)
+- **Outokumpu**: ilmoittautuminen on auki, 1047 kevätkurssia
+[Joensuun seudun kansalaisopisto](https://uusi.opistopalvelut.fi/joensuu/fi/)
+- **Padasjoki**: ilmoittautuminen on auki, 516 kevätkurssia
+[Wellamo-opisto](https://uusi.opistopalvelut.fi/wellamo-opisto/fi/)
+- **Paimio**: ilmoittautuminen on auki, 62 kevätkurssia
+[Paimion opisto](https://uusi.opistopalvelut.fi/paimio/fi/)
+- **Paltamo**: ilmoittautuminen on auki, 64 kevätkurssia
+[Sotkamon kansalaisopisto](https://uusi.opistopalvelut.fi/sotkamo/fi/)
+- **Parainen**: ilmoittautuminen alkaa ti 12.1. klo 11
+[Paraisten Kombi](https://kombi.pargas.fi/)
+- **Parikkala**: ilmoittautuminen on auki, 21 kevätkurssia
+[Simpelejärven opisto](https://uusi.opistopalvelut.fi/simpelejarvenopisto/fi/)
+- **Parkano**: ilmoittautuminen on auki, 62 kevätkurssia
+[Petäjä-opisto](https://uusi.opistopalvelut.fi/petaja/fi/)
+- **Pedersöre**: ilmoittautuminen alkaa ma 4.1. klo 9
+[Pedersöre medborgarinstitut](https://mi.pedersore.fi/)
+- **Pelkosenniemi**: ilmoittautuminen on auki, 82 kevätkurssia
+[Kemijärven kansalaisopisto](https://uusi.opistopalvelut.fi/kemijarvi/fi/)
+- **Pello**: ilmoittautuminen on auki, 44 kevätkurssia
+[Meän opisto](https://uusi.opistopalvelut.fi/ylitornio/fi/)
+- **Perho**: ilmoittautuminen on auki, 33 kevätkurssia
+[Perhonjokilaakson kansalaisopisto](https://uusi.opistopalvelut.fi/perhonjokilaakso/fi/)
+- **Petäjävesi**: ilmoittautuminen on auki, 39 kevätkurssia
+[Keuruun kansalaisopisto](https://uusi.opistopalvelut.fi/keuruu/fi/)
+- **Pieksämäki**
+  - ilmoittautuminen on auki, 53 kevätkurssia
+[Pieksämäen Seutuopisto](https://uusi.opistopalvelut.fi/pieksamaki/fi/)
+  - ilmoittautuminen on auki, 91 kevätkurssia
+[Soisalo-opisto](https://uusi.opistopalvelut.fi/soisalo-opisto/fi/)
+- **Pielavesi**: ilmoittautuminen on auki, 132 kevätkurssia
+[Pielaveden ja Keiteleen kansalaisopisto](https://uusi.opistopalvelut.fi/pielavesi/fi/)
+- **Pietarsaari**
+  - ilmoittautuminen on auki
+[Jakobstads Arbis](https://arbis.jakobstad.fi/)
+  - ilmoittautuminen on auki
+[Pietarsaaren suomenkielinen työväenopisto](https://arbistyovis.fi/fi)
+- **Pihtipudas**: ilmoittautuminen on auki, 53 kevätkurssia
+[Pihtiputaan ja Viitasaaren kansalaisopisto](https://uusi.opistopalvelut.fi/pihtipudasviitasaari/fi/)
+- **Pirkkala**: ilmoittautuminen on auki, 360 kevätkurssia
+[Pirkan opisto](https://uusi.opistopalvelut.fi/pirkanopisto/fi/)
+- **Polvijärvi**: ilmoittautuminen on auki, 1047 kevätkurssia
+[Joensuun seudun kansalaisopisto](https://uusi.opistopalvelut.fi/joensuu/fi/)
+- **Pomarkku**: ilmoittautuminen on auki, 62 kevätkurssia
+[Petäjä-opisto](https://uusi.opistopalvelut.fi/petaja/fi/)
+- **Pori**
+  - ilmoittautuminen alkaa ti 5.1. klo 16
+[Otsolan kansalaisopisto](https://uusi.opistopalvelut.fi/otsola/fi/)
+  - ilmoittautuminen alkaa to 7.1. klo 16.30
+[Porin seudun kansalaisopisto](https://uusi.opistopalvelut.fi/pori/fi/)
+- **Pornainen**: ilmoittautuminen on auki, 83 kevätkurssia
+[Mäntsälän kansalaisopisto](https://uusi.opistopalvelut.fi/mantsalanopisto/fi/)
+- **Porvoo**: ilmoittautuminen on auki, 202 kevätkurssia
+[Porvoon kansalaisopisto](https://uusi.opistopalvelut.fi/porvoo/fi/)
+- **Posio**: ilmoittautuminen on auki, 15 kevätkurssia
+[Posion kansalaisopisto](https://uusi.opistopalvelut.fi/posio/fi/)
+- **Pudasjärvi**: ilmoittautuminen on auki, 92 kevätkurssia
+[Pudasjärven kansalaisopisto](https://uusi.opistopalvelut.fi/pudasjarvi/fi/)
+- **Pukkila**: ilmoittautuminen on auki, 83 kevätkurssia
+[Mäntsälän kansalaisopisto](https://uusi.opistopalvelut.fi/mantsalanopisto/fi/)
+- **Punkalaidun**: ilmoittautuminen on auki, 402 kevätkurssia
+[Sataopisto](https://uusi.opistopalvelut.fi/sataopisto/fi/)
+- **Puolanka**: ilmoittautuminen on auki, 72 kevätkurssia
+[Puolangan kansalaisopisto](https://uusi.opistopalvelut.fi/puolanka/fi/)
+- **Puumala**: ilmoittautuminen on auki, 98 kevätkurssia
+[Puumalan kansalaisopisto](https://uusi.opistopalvelut.fi/puumala/fi/)
+- **Pyhtää**: ilmoittautuminen on auki, 105 kevätkurssia
+[Loviisan kansalaisopisto](https://uusi.opistopalvelut.fi/loviisa/fi/)
+- **Pyhäjoki**: ilmoittautuminen on auki, 56 kevätkurssia
+[Raahe-opisto](https://uusi.opistopalvelut.fi/raahe/fi/)
+- **Pyhäjärvi**: ilmoittautuminen on auki, 54 kevätkurssia
+[Jokilatvan opisto](https://uusi.opistopalvelut.fi/jokilatva/fi/)
+- **Pyhäntä**: ilmoittautuminen on auki, 382 kevätkurssia
+[Jokihelmen opisto](https://uusi.opistopalvelut.fi/jokihelmi/fi/)
+- **Pyhäranta**: ilmoittautuminen on auki, 145 kevätkurssia
+[Vakka-Suomen kansalaisopisto](https://uusi.opistopalvelut.fi/vakkaopisto/fi/)
+- **Pälkäne**: ilmoittautuminen on auki, 211 kevätkurssia
+[Valkeakoski-opisto](https://uusi.opistopalvelut.fi/valkeakoski/fi/)
+- **Pöytyä**: ilmoittautuminen on auki, 58 kevätkurssia
+[Auranmaan opisto](https://uusi.opistopalvelut.fi/auranlaakso/fi/)
+- **Raahe**: ilmoittautuminen on auki, 56 kevätkurssia
+[Raahe-opisto](https://uusi.opistopalvelut.fi/raahe/fi/)
+- **Raasepori**: ilmoittautuminen on auki
+[Raaseporin kansalaisopisto](https://raseborg.fi/fi/kulttuuri-ja-vapaa-aika/raaseporin-kansalaisopisto/ilmoittautuminen)
+- **Raisio**: ilmoittautuminen on auki, 100 kevätkurssia
+[Raisio-opisto](https://uusi.opistopalvelut.fi/raisio/fi/)
+- **Rantasalmi**: ilmoittautuminen on auki, 34 kevätkurssia
+[Järvi-Saimaan kansalaisopisto](https://uusi.opistopalvelut.fi/jarvisaimaa/fi/)
+- **Ranua**: ilmoittautuminen on auki, 16 kevätkurssia
+[Ranuan kansalaisopisto](https://uusi.opistopalvelut.fi/ranua/fi/)
+- **Rauma**: ilmoittautuminen on auki, 199 kevätkurssia
+[Rauman kansalaisopisto](https://uusi.opistopalvelut.fi/rauma/fi/)
+- **Rautalampi**: ilmoittautuminen on auki, 74 kevätkurssia
+[Sisä-Savon kansalaisopisto](https://uusi.opistopalvelut.fi/sisasavo/fi/)
+- **Rautavaara**: ilmoittautuminen on auki, 1050 kevätkurssia
+[Kuopion kansalaisopisto](https://uusi.opistopalvelut.fi/kuopio/fi/)
+- **Rautjärvi**: ilmoittautuminen on auki, 21 kevätkurssia
+[Simpelejärven opisto](https://uusi.opistopalvelut.fi/simpelejarvenopisto/fi/)
+- **Reisjärvi**: ilmoittautuminen on auki, 54 kevätkurssia
+[Jokilatvan opisto](https://uusi.opistopalvelut.fi/jokilatva/fi/)
+- **Riihimäki**: ilmoittautuminen on auki, 99 kevätkurssia
+[Riihimäen kansalaisopisto](https://uusi.opistopalvelut.fi/riihimaki/fi/)
+- **Ristijärvi**: ilmoittautuminen on auki, 64 kevätkurssia
+[Sotkamon kansalaisopisto](https://uusi.opistopalvelut.fi/sotkamo/fi/)
+- **Rovaniemi**: ilmoittautuminen on auki, 151 kevätkurssia
+[Rovaniemen kansalaisopisto](https://uusi.opistopalvelut.fi/rovala/fi/)
+- **Ruovesi**: ilmoittautuminen on auki, 26 kevätkurssia
+[Ruoveden Opisto](https://uusi.opistopalvelut.fi/autere/fi/)
+- **Rusko**: ilmoittautuminen on auki, 100 kevätkurssia
+[Raisio-opisto](https://uusi.opistopalvelut.fi/raisio/fi/)
+- **Rääkkylä**: ilmoittautuminen on auki, 49 kevätkurssia
+[Keski-Karjalan kansalaisopisto](https://uusi.opistopalvelut.fi/keskikarjala/fi/)
+- **Saarijärvi**: ilmoittautuminen on auki, 24 kevätkurssia
+[Saarijärven kansalaisopisto](https://uusi.opistopalvelut.fi/saarijarvi/fi/)
+- **Salla**: ilmoittautuminen on auki, 67 kevätkurssia
+[Sallan kansalaisopisto](https://uusi.opistopalvelut.fi/salla/fi/)
+- **Salo**: ilmoittautuminen alkaa to 7.1. klo 11
+[Salon kansalaisopisto](https://uusi.opistopalvelut.fi/salo/fi/)
+- **Sastamala**: ilmoittautuminen on auki, 470 kevätkurssia
+[Sastamalan Opisto](https://uusi.opistopalvelut.fi/sastamala/fi/)
+- **Sauvo**: ilmoittautuminen on auki, 62 kevätkurssia
+[Paimion opisto](https://uusi.opistopalvelut.fi/paimio/fi/)
+- **Savitaipale**: ilmoittautuminen on auki, 6 kevätkurssia
+[Savitaipaleen kansalaisopisto](https://uusi.opistopalvelut.fi/savitaipale/fi/)
+- **Savonlinna**: ilmoittautuminen alkaa ma 4.1. klo 9
+[Linnalan opisto](https://uusi.opistopalvelut.fi/linnala/fi/)
+- **Savukoski**: ilmoittautuminen on auki, 82 kevätkurssia
+[Kemijärven kansalaisopisto](https://uusi.opistopalvelut.fi/kemijarvi/fi/)
+- **Seinäjoki**: ilmoittautuminen on auki, 181 kevätkurssia
+[Seinäjoen kansalaisopisto](https://uusi.opistopalvelut.fi/seinajoki/fi/)
+- **Sievi**: ilmoittautuminen on auki, 47 kevätkurssia
+[Ylivieskan seudun kansalaisopisto](https://uusi.opistopalvelut.fi/ylivieska/fi/)
+- **Siikainen**: ilmoittautuminen alkaa to 7.1. klo 9
+[Merikarvia-Siikaisten kansalaisopisto](https://uusi.opistopalvelut.fi/merikarvia/fi/)
+- **Siikajoki**: ilmoittautuminen on auki, 20 kevätkurssia
+[Ruukin kansalaisopisto](https://uusi.opistopalvelut.fi/ruukki/fi/)
+- **Siikalatva**: ilmoittautuminen on auki, 382 kevätkurssia
+[Jokihelmen opisto](https://uusi.opistopalvelut.fi/jokihelmi/fi/)
+- **Siilinjärvi**: ilmoittautuminen on auki, 222 kevätkurssia
+[Siilinjärven kansalaisopisto](https://uusi.opistopalvelut.fi/siilinjarvi/fi/)
+- **Simo**: ilmoittautuminen on auki, 101 kevätkurssia
+[Kivalo-opisto](https://uusi.opistopalvelut.fi/kivalo-opisto/fi/)
+- **Sipoo**: ilmoittautuminen on auki, 266 kevätkurssia
+[Sipoon opisto](https://uusi.opistopalvelut.fi/sipoo/fi/)
+- **Siuntio**
+  - ilmoittautuminen on auki, 211 kevätkurssia
+[Hiiden Opisto](https://uusi.opistopalvelut.fi/hiidenopisto/fi/)
+  - ilmoittautuminen on auki, 274 kevätkurssia
+[Kirkkonummen kansalaisopisto](https://uusi.opistopalvelut.fi/kirkkonummi/fi/)
+- **Sodankylä**: ilmoittautuminen on auki, 231 kevätkurssia
+[Revontuli-Opisto](https://uusi.opistopalvelut.fi/revontuliopisto/fi/)
+- **Soini**: ilmoittautuminen on auki, 31 kevätkurssia
+[Järvi-Pohjanmaan kansalaisopisto](https://uusi.opistopalvelut.fi/jarvipohjanmaa/fi/)
+- **Somero**: ilmoittautuminen on auki, 38 kevätkurssia
+[Somero-opisto](https://uusi.opistopalvelut.fi/somero/fi/)
+- **Sonkajärvi**: ilmoittautuminen on auki, 32 kevätkurssia
+[Sonkajärven kansalaisopisto](https://uusi.opistopalvelut.fi/sonkajarvi/fi/)
+- **Sotkamo**: ilmoittautuminen on auki, 64 kevätkurssia
+[Sotkamon kansalaisopisto](https://uusi.opistopalvelut.fi/sotkamo/fi/)
+- **Sulkava**: ilmoittautuminen on auki, 34 kevätkurssia
+[Järvi-Saimaan kansalaisopisto](https://uusi.opistopalvelut.fi/jarvisaimaa/fi/)
+- **Suomussalmi**: ilmoittautuminen on auki, 160 kevätkurssia
+[Kianta-opisto](https://uusi.opistopalvelut.fi/kiantaopisto/fi/)
+- **Suonenjoki**: ilmoittautuminen on auki, 74 kevätkurssia
+[Sisä-Savon kansalaisopisto](https://uusi.opistopalvelut.fi/sisasavo/fi/)
+- **Sysmä**: ilmoittautuminen on auki, 37 kevätkurssia
+[Itä-Hämeen opisto](https://uusi.opistopalvelut.fi/itahame/fi/)
+- **Säkylä**: ilmoittautuminen on auki, 32 kevätkurssia
+[Säkylän kansalaisopisto](https://uusi.opistopalvelut.fi/sakylankansalaisopisto/fi/)
+- **Taipalsaari**: ilmoittautuminen on auki, 6 kevätkurssia
+[Savitaipaleen kansalaisopisto](https://uusi.opistopalvelut.fi/savitaipale/fi/)
+- **Taivalkoski**: ilmoittautuminen on auki, 45 kevätkurssia
+[Taivalkosken kansalaisopisto](https://uusi.opistopalvelut.fi/taivalkoski/fi/)
+- **Taivassalo**: ilmoittautuminen on auki, 145 kevätkurssia
+[Vakka-Suomen kansalaisopisto](https://uusi.opistopalvelut.fi/vakkaopisto/fi/)
+- **Tammela**: ilmoittautuminen on auki, 56 kevätkurssia
+[Wahren-opisto](https://uusi.opistopalvelut.fi/wahren/fi/)
+- **Tampere**: ilmoittautuminen on auki, 453 kevätkurssia
+[Tampereen seudun työväenopisto](https://uusi.opistopalvelut.fi/tampere/fi/)
+- **Tervo**: ilmoittautuminen on auki, 74 kevätkurssia
+[Sisä-Savon kansalaisopisto](https://uusi.opistopalvelut.fi/sisasavo/fi/)
+- **Tervola**: ilmoittautuminen on auki, 101 kevätkurssia
+[Kivalo-opisto](https://uusi.opistopalvelut.fi/kivalo-opisto/fi/)
+- **Teuva**: ilmoittautuminen on auki, 66 kevätkurssia
+[Kauhajoen kansalaisopisto](https://uusi.opistopalvelut.fi/kauhajoki/fi/)
+- **Tohmajärvi**: ilmoittautuminen on auki, 24 kevätkurssia
+[Tohmajärven kansalaisopisto](https://uusi.opistopalvelut.fi/tohmajarvi/fi/)
+- **Toholampi**: ilmoittautuminen on auki, 15 kevätkurssia
+[KanTo kansalaisopisto](https://uusi.opistopalvelut.fi/kannus/fi/)
+- **Toivakka**: ilmoittautuminen on auki, 91 kevätkurssia
+[Puulan seutuopisto](https://uusi.opistopalvelut.fi/puula/fi/)
+- **Tornio**: ilmoittautuminen on auki, 69 kevätkurssia
+[Tornion kansalaisopisto](https://uusi.opistopalvelut.fi/tornio/fi/)
+- **Turku**
+  - ilmoittautuminen on auki, 295 kevätkurssia
+[Auralan kansalaisopisto](https://uusi.opistopalvelut.fi/aurala/fi/)
+  - ilmoittautuminen on auki, 230 kevätkurssia
+[Turun suomenkielinen työväenopisto](https://uusi.opistopalvelut.fi/turku/fi/)
+  - ilmoittautuminen on auki, 105 kevätkurssia
+[Åbo svenska arbetarinstitut](https://uusi.opistopalvelut.fi/abo/fi/)
+- **Tuusniemi**: ilmoittautuminen on auki, 1050 kevätkurssia
+[Kuopion kansalaisopisto](https://uusi.opistopalvelut.fi/kuopio/fi/)
+- **Tuusula**
+  - ilmoittautuminen on auki, 111 kevätkurssia
+[Jokelan kansalaisopisto](https://uusi.opistopalvelut.fi/jokela/fi/)
+  - ilmoittautuminen alkaa ma 4.1. klo 13
+[Tuusulan Opisto](https://uusi.opistopalvelut.fi/tuusula/fi/)
+- **Tyrnävä**: ilmoittautuminen on auki, 5 kevätkurssia
+[Lakeuden kansalaisopisto](https://uusi.opistopalvelut.fi/liminka/fi/)
+- **Ulvila**: ilmoittautuminen alkaa to 7.1. klo 16.30
+[Porin seudun kansalaisopisto](https://uusi.opistopalvelut.fi/pori/fi/)
+- **Urjala**: ilmoittautuminen on auki, 211 kevätkurssia
+[Valkeakoski-opisto](https://uusi.opistopalvelut.fi/valkeakoski/fi/)
+- **Utajärvi**: ilmoittautuminen on auki, 24 kevätkurssia
+[Oulujoki-opisto](https://uusi.opistopalvelut.fi/oulujoki/fi/)
+- **Uurainen**: ilmoittautuminen on auki, 239 kevätkurssia
+[Jyväskylän kansalaisopisto](https://uusi.opistopalvelut.fi/jyvaskyla/fi/)
+- **Uusikaarlepyy**: ilmoittautuminen alkaa la 2.1. klo 9
+[Nykarleby Arbis](https://www.nykarleby.fi/arbis)
+- **Uusikaupunki**: ilmoittautuminen on auki, 145 kevätkurssia
+[Vakka-Suomen kansalaisopisto](https://uusi.opistopalvelut.fi/vakkaopisto/fi/)
+- **Vaala**: ilmoittautuminen on auki, 11 kevätkurssia
+[Oulujärven kansalaisopisto](https://uusi.opistopalvelut.fi/vaala/fi/)
+- **Vaasa**: ilmoittautuminen on auki, 261 kevätkurssia
+[Kansalaisopisto Alma](https://uusi.opistopalvelut.fi/vaasa/fi/)
+- **Valkeakoski**: ilmoittautuminen on auki, 211 kevätkurssia
+[Valkeakoski-opisto](https://uusi.opistopalvelut.fi/valkeakoski/fi/)
+- **Vantaa**: ilmoittautuminen on auki
+[Vantaan aikuisopisto](https://aikuisopisto.vantaa.fi/fi)
+- **Varkaus**: ilmoittautuminen on auki, 91 kevätkurssia
+[Soisalo-opisto](https://uusi.opistopalvelut.fi/soisalo-opisto/fi/)
+- **Vehmaa**: ilmoittautuminen on auki, 145 kevätkurssia
+[Vakka-Suomen kansalaisopisto](https://uusi.opistopalvelut.fi/vakkaopisto/fi/)
+- **Vesanto**: ilmoittautuminen on auki, 74 kevätkurssia
+[Sisä-Savon kansalaisopisto](https://uusi.opistopalvelut.fi/sisasavo/fi/)
+- **Vesilahti**: ilmoittautuminen on auki, 360 kevätkurssia
+[Pirkan opisto](https://uusi.opistopalvelut.fi/pirkanopisto/fi/)
+- **Veteli**: ilmoittautuminen on auki, 33 kevätkurssia
+[Perhonjokilaakson kansalaisopisto](https://uusi.opistopalvelut.fi/perhonjokilaakso/fi/)
+- **Vieremä**: ilmoittautuminen on auki, 19 kevätkurssia
+[Vieremän kansalaisopisto](https://uusi.opistopalvelut.fi/vierema/fi/)
+- **Vihti**: ilmoittautuminen on auki, 211 kevätkurssia
+[Hiiden Opisto](https://uusi.opistopalvelut.fi/hiidenopisto/fi/)
+- **Viitasaari**: ilmoittautuminen on auki, 53 kevätkurssia
+[Pihtiputaan ja Viitasaaren kansalaisopisto](https://uusi.opistopalvelut.fi/pihtipudasviitasaari/fi/)
+- **Vimpeli**: ilmoittautuminen on auki, 31 kevätkurssia
+[Järvi-Pohjanmaan kansalaisopisto](https://uusi.opistopalvelut.fi/jarvipohjanmaa/fi/)
+- **Virolahti**: ilmoittautuminen on auki, 42 kevätkurssia
+[Haminan kansalaisopisto](https://uusi.opistopalvelut.fi/hamina/fi/)
+- **Virrat**: ilmoittautuminen on auki, 12 kevätkurssia
+[Virtain kansalaisopisto](https://uusi.opistopalvelut.fi/virrat/fi/)
+- **Vöyri**: ilmoittautuminen on auki, 126 kevätkurssia
+[Vörå-Oravais-Maxmo medborgarinstitut](https://uusi.opistopalvelut.fi/vora/fi/)
+- **Ylitornio**: ilmoittautuminen on auki, 44 kevätkurssia
+[Meän opisto](https://uusi.opistopalvelut.fi/ylitornio/fi/)
+- **Ylivieska**: ilmoittautuminen on auki, 47 kevätkurssia
+[Ylivieskan seudun kansalaisopisto](https://uusi.opistopalvelut.fi/ylivieska/fi/)
+- **Ylöjärvi**: ilmoittautuminen on auki, 453 kevätkurssia
+[Tampereen seudun työväenopisto](https://uusi.opistopalvelut.fi/tampere/fi/)
+- **Ypäjä**: ilmoittautuminen on auki, 37 kevätkurssia
+[Jokiläänin kansalaisopisto](https://uusi.opistopalvelut.fi/jokilaani/fi/)
+- **Ähtäri**: ilmoittautuminen on auki, 67 kevätkurssia
+[Lakeudenportin kansalaisopisto](https://uusi.opistopalvelut.fi/lakeudenportti/fi/)
+- **Äänekoski**: ilmoittautuminen alkaa ma 4.1. klo 12
+[Äänekosken kansalaisopisto](https://uusi.opistopalvelut.fi/aanekoski/fi/)
 
 ## Hiihtoloma 2027 viikoittain
 
@@ -652,8 +1331,8 @@ Taulukot koskevat peruskouluja 287 tarkistetussa kunnassa (99,3 % Suomen väest�
 - [Talvirenkaat 2026–2027](https://uutistenlukija.fi/oppaat/talvirenkaat-2026/)
 - [Kunnallisvero 2027](https://uutistenlukija.fi/oppaat/kunnallisvero-2027/)
 - [Kotimaan uutiset](https://uutistenlukija.fi/categories/kotimaa/)
-- [Uudenvuoden ilotulitukset 2026](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/)
 - [Kauppojen aukioloajat uutenavuotena](https://uutistenlukija.fi/oppaat/joulu-2026/)
 - [Avoimet ovet 2027](https://uutistenlukija.fi/oppaat/avoimet-ovet-2027/)
 - [Joulukuusen keräys 2027](https://uutistenlukija.fi/oppaat/joulukuusen-kerays-2027/)
+- [Joulumarkkinat 2026](https://uutistenlukija.fi/oppaat/joulumarkkinat-2026/)
 - [Kaikki oppaat](https://uutistenlukija.fi/oppaat/)
