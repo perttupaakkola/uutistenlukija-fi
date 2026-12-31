@@ -348,6 +348,36 @@ class NewYear(unittest.TestCase):
                     if note['heading'].startswith('Kaupungit, jotka eivät') and 'superseded_at' not in note)
         self.assertIn('Haarajoki klo 19', note)
 
+    def test_new_years_day_leads_the_page_when_the_fireworks_are_over(self):
+        # From 01:00 on 1.1.2027 the page would have said that all events are over, above that day's concerts.
+        from datetime import datetime
+        from news_mvp import new_year_events as events, utility_guides
+        path = '/oppaat/uudenvuoden-ilotulitukset-2026/'
+        def page(value):
+            guide = next(g for g in utility_guides.guides(datetime.fromisoformat(value)) if g['path'] == path)
+            return guide, utility_guides.render_guide(guide, lambda _title, body, *_args, **_kw: body, False)
+        mark, table = f'<section id="{events.DAY_ANCHOR}">', 'id="tapahtumat-lyhyesti"'
+        self.assertNotIn(mark, page('2026-12-31T12:00:00+02:00')[1])
+        eve = page('2026-12-31T20:00:00+02:00')[1]
+        self.assertLess(eve.index(table), eve.index(mark))
+        self.assertIn(f'href="#{events.DAY_ANCHOR}"', eve)
+        for value in ('2027-01-01T01:05:00+02:00', '2027-01-01T15:00:00+02:00'):
+            guide, day = page(value)
+            self.assertLess(day.index(mark), day.index(table))
+            self.assertNotIn('ovat päättyneet', guide['answer'] + guide['description'])
+            self.assertIn('1.1.2027', guide['answer'])
+        section = day.split(mark)[1].split('</section>')[0]
+        self.assertEqual(section.count('<li>'), len(events.day_rows()))
+        self.assertTrue(all('klo' in row[3] or 'arkista kellonaika' in row[3] for row in events.day_rows()))
+        self.assertNotIn('<strong>pe 1.1.', section)
+        guide, later = page('2027-01-02T09:00:00+02:00')
+        self.assertNotIn(mark, later)
+        self.assertTrue(guide['answer'].startswith('Uudenvuoden 2026–2027 tapahtumat ovat päättyneet. Loppiainen on'))
+        self.assertEqual(page('2027-01-12T09:00:00+02:00')[0]['answer'], 'Uudenvuoden 2026–2027 tapahtumat ovat päättyneet.')
+        self.assertIn('id="aukioloajat"', utility_guides.render_guide(next(
+            g for g in utility_guides.guides(datetime.fromisoformat('2027-01-01T12:00:00+02:00')) if g['path'] == '/oppaat/joulu-2026/'),
+            lambda _title, body, *_args, **_kw: body, False))
+
     def test_fireworks_inside_a_party_have_their_own_time(self):
         # Rukan Salonki, 31.12.2026: a children's party 17-18 whose display is at 18. The evening list sent families there for 17.
         from datetime import datetime

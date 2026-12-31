@@ -1529,7 +1529,7 @@ def _event_guide_html(g, events):
     e = html.escape
     towns = list(dict.fromkeys([event['town'] for event in events] + list(g.get('town_notes', {}))))
     remaining = None
-    extra = ''
+    extra = lead_section = ''
     if g['path'] in (GUIDE_PATHS[23], GUIDE_PATHS[29], GUIDE_PATHS[31]):
         jump = _town_lookup(towns)
         if g['path'] == GUIDE_PATHS[31]:
@@ -1550,6 +1550,15 @@ def _event_guide_html(g, events):
             if rides:
                 by_region += f'<p><a href="#{new_year_transport.ANCHOR}">{e(new_year_transport.JUMP)}</a></p>'
                 extra += f'<section id="{new_year_transport.ANCHOR}"><h2>{e(new_year_transport.TITLE)}</h2>{rides}</section>'
+            today = dict(g['sections']).get(new_year_events.DAY_TITLE)
+            if today:
+                today = (f'<section id="{new_year_events.DAY_ANCHOR}"><h2>{e(new_year_events.DAY_TITLE)}</h2>{today}</section>')
+                if g['fireworks_over']:
+                    lead_section = today
+                else:
+                    by_region += (f'<p><a href="#{new_year_events.DAY_ANCHOR}">Uudenvuodenpäivä pe 1.1.: konsertit, tanssit '
+                                  'ja muut tapahtumat</a></p>')
+                    extra += today
             listed = dict(g['sections']).get(new_year_events.TITLE)
             if listed:
                 by_region += (f'<p><a href="#{new_year_events.ANCHOR}">Tanssit, konsertit ja lasten juhlat '
@@ -1601,7 +1610,7 @@ def _event_guide_html(g, events):
         more = _links_html(f'{town} myös:', g.get('town_links', {}).get(town, ()))
         town_sections.append(f'<section id="{_anchor(town)}"><h2>{e(heading)}</h2>{body}'
                              f'{more}{_town_share_html(g, town, heading)}</section>')
-    return jump + _links_html('Ajankohtaista nyt:', g.get('season_now', ())) + summary + extra + ''.join(town_sections)
+    return jump + _links_html('Ajankohtaista nyt:', g.get('season_now', ())) + lead_section + summary + extra + ''.join(town_sections)
 
 
 def _links_html(label, links):
@@ -1783,7 +1792,7 @@ def render_guide(g, page, public, snapshot=None, *, events=None):
     contents = []
     for index, (title, text) in enumerate(g['sections']):
         if index in g.get('event_sections', ()) or title in (
-                new_year_events.TITLE, new_year_transport.TITLE, new_year_weather.TITLE, firework_bans.TITLE, *new_year_languages.TITLES.values()):
+                new_year_events.TITLE, new_year_events.DAY_TITLE, new_year_transport.TITLE, new_year_weather.TITLE, firework_bans.TITLE, *new_year_languages.TITLES.values()):
             continue
         anchor = ('aukioloajat' if hours and title == STORE_HOURS_TITLE else
                   new_year_anchor if title == new_year_hours.TITLE else

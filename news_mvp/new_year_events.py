@@ -86,7 +86,7 @@ ROWS = [
 (D,'Utajärvi','Rokua','klo 20.45 alkaen Aallonharja, 17 €.',[('https://www.rokua.com/tapahtumat/rokuan-uusivuosi/', 'Rokua Health &amp; Spa')]),
 (D,'Vaala','Pirates Bay, Happy Beach','Ässät. Tarkista kellonaika ravintolasta.',[('https://assat-orkesteri.net/keikka/camping-happy-beach-torstai', 'Ässät')]),
 (D,'Vaasa','Ravintola Waskia','klo 21–01 Carisma, 25 €.',[('https://scandichotels.com/fi/hotellit/scandic-waskia/tapahtumat-ja-esiintyjat-ravintola-waskia', 'Scandic Waskia')]),
-(D,'Kauhajoki','Aronkeidas','<strong>pe 1.1.</strong> Saija Tuupanen &amp; eXmiehet. Tarkista kellonaika tanssipaikalta.',[('https://magnumlive.fi/keikkakalenteri/', 'MagnumLive, keikkakalenteri')]),
+(D,'Kauhajoki','Aronkeidas','<strong>pe 1.1.</strong> klo 19.30–23.30 Saija Tuupanen &amp; eXmiehet sekä Leif Mäntyniemi &amp; Humppaveijot, 25 €.',[('https://tanssi.net/cal/events/2027/01/01/', 'Tanssi.net'), ('https://magnumlive.fi/keikkakalenteri/', 'MagnumLive, keikkakalenteri')]),
 (D,'Nokia','Kerhola','<strong>pe 1.1.</strong> klo 17–22 uudenvuodenpäivän juhlapäivätanssit, Weranta.',[('https://www.tanssiin.fi/tanssilavat/kerhola', 'Tanssiin.fi'), ('https://magnumlive.fi/keikkakalenteri/', 'MagnumLive, keikkakalenteri')]),
 (D,'Pieksämäki','Kari Tapio Paalupaikka','<strong>la 2.1.</strong> klo 19–23 Saija Tuupanen &amp; eXmiehet, 25 €.',[('https://www.pieksamaki.fi/tapahtumat/uusi-vuosi-kera-saija-tuupanen-exmiehet-kari-tapio-paalupaikalla/', 'Pieksämäen kaupunki')]),
 (D,'Salo','Halikon nuorisoseura','<strong>pe 1.1.</strong> klo 18–20.45 Taina Laiho, Katriina Rainio ja Timo Rautala, 15 €.',[('https://www.tanssiin.fi/tanssilavat/halikon-nuorisoseura/', 'Tanssiin.fi')]),
@@ -157,6 +157,16 @@ ROWS = [
 (D,'Vantaa','Tulisuudelma, Tikkurila','Pasi &amp; Anssi, liput alkaen 14 €. Tarkista kellonaika tanssipaikalta.',[('https://tulisuudelma.fi/tapahtumat', 'Tulisuudelma')]),
 (C,'Helsinki','Savoy-teatteri','klo 19 Savoyn uusivuosi, esiintyjänä Vilma Jää (Kasarmikatu 46–48).',[('https://myhelsinki.fi/fi/events/savoyn-uusi-vuosi-vilma-jaa-lipunmyynti-alkaa-viikolla-42-lippu-fi', 'MyHelsinki')]),
 (K,'Parainen','kellotapuli kirkon vieressä','klo 18.15 uudenvuodenhartaus ulkona. Kirkkoesplanadi on suljettu autoilta klo 18–19.',[('https://parainen.oncloudos.com/vhp/202676704.PDF', 'Paraisten kaupunki')]),
+# New Year's Day, read on the organisers' own pages 31.12.2026
+(D,'Jyväskylä','Keljon Tapiola','<strong>pe 1.1.</strong> klo 13–16.30 uudenvuodenpäivän päivätanssit, Pepe Niilahti (Keljonkankaantie 10). 15 €, sisältää pullakahvit.',[('https://kalenteri.jyvaskyla.fi/tapahtuma/49d22794-808e-4cb6-8a53-f5b7945b6ed0', 'Jyväskylän tapahtumakalenteri')]),
+(D,'Kauhava','Härmän Kylpylä','<strong>pe 1.1.</strong> klo 20.30–00.30 Petri Forsman &amp; Kari Kynnysmaa, 12 €. Ikäraja 18.',[('https://harmankylpyla.seat4.me/tapahtuma/harman-kylpyla/petri-forsman-kari-kynnysmaa-2027', 'Härmän Kylpylän lipunmyynti')]),
+(D,'Lahti','Ahtialan seurantalo','<strong>pe 1.1.</strong> klo 13–16 päivätanssit, Timo Lahtimo &amp; Väriloisto (Ahtialantie 137). 12 €, vain käteinen.',[('https://www.ahtialannuorisoseura.fi/tapahtumat/', 'Ahtialan nuorisoseura')]),
+(D,'Lapinlahti','Alapitkän nuorisoseurantalo','<strong>pe 1.1.</strong> klo 15–19 Henri Jokinen &amp; Desirée (Räsäläntie 3), 20 €, 15–20-vuotiaat 15 €.',[('https://lapinlahti.net/lapinlahti/tapahtumia.php', 'Lapinlahti.net, tapahtumat')]),
+(C,'Helsinki','Musiikkitalo','<strong>pe 1.1.</strong> klo 16–18 Uruilla uuteen vuoteen: urkuri Thomas Ospital, 12,50–59 €.',[('https://musiikkitalo.fi/konsertit-ja-tapahtumat/uruilla-uuteen-vuoteen-thomas-ospital-1-1-2027', 'Musiikkitalo')]),
+(C,'Kolari','Pyhän Laurin kappeli, Äkäslompolo','<strong>pe 1.1.</strong> klo 20–21.15 Matalataajuuksia: Miikka Kallio ja Jakke Saarinen. Lisäkonserttikin on loppuunmyyty, eikä ovelta myydä lippuja.',[('https://biletti.fi/e/matalataajuuksia-miikka-kallio-jakke-saarinen-lisakonsertti-akaslompolo', 'Biletti')]),
+(P,'Nokia','Nokian jäähalli','<strong>pe 1.1.</strong> klo 13–14.45 yleisöluistelu hallissa 1 ja klo 15–17 mailavuoro.',[('https://nokianjaahalli.fi/yleisoluistelut/', 'Nokian Jäähalli')]),
+(P,'Raisio','Kerttulan liikuntahalli','<strong>pe 1.1.</strong> klo 13–15.30 uudenvuodenpäivän kävely Pähkinämäkeen. Yhteislähtö klo 13 hallin edestä (Kisakatu 4), majalla pientä tarjoilua.',[('https://www.suomenlatu.fi/tapahtumat/uudenvuodenkavely/', 'Suomen Latu, Raision Rinkka')]),
+(P,'Turku','arkkipiispantalo','<strong>pe 1.1.</strong> klo 14–16 arkkipiispan uudenvuodenpäivän vastaanotto: musiikkia, kahvit ja tutustumista taloon (Piispankatu 9). Avoin kaikille.',[('https://www.arkkipiispa.fi/tapahtumat/arkkipiispan-uudenvuodenpaivan-vastaanotto/', 'Turun arkkipiispa')]),
 ]
 
 TITLE = 'Uudenvuoden tanssit, konsertit ja lasten juhlat paikkakunnittain 2026–2027'
@@ -175,5 +185,28 @@ def section():
     return (f'<p>Tähän on koottu {len(ROWS)} yleisölle avointa uudenvuoden tapahtumaa {towns} paikkakunnalta: lasten '
             'juhlia, tansseja, konsertteja ja hartauksia. Tapahtumat ovat torstaina 31.12.2026, ellei kohdassa ole '
             'muuta päivää. Tiedot on tarkistettu järjestäjien, kuntien, tapahtumapaikkojen ja esiintyjien sivuilta '
-            '23.–30.12.2026. Lista ei ole täydellinen, ja liput voivat loppua, joten tarkista tilanne järjestäjältä ennen '
+            '23.–31.12.2026. Lista ei ole täydellinen, ja liput voivat loppua, joten tarkista tilanne järjestäjältä ennen '
             'lähtöä. Ilotulitusten ajat ovat yllä olevassa taulukossa.</p>' + boxing_day.town_lists(ROWS, GROUPS))
+
+
+# 1.1.: the fireworks are over, but the page is read all day. The same rows, one day only, first on the page.
+DAY_TITLE = 'Uudenvuodenpäivän tapahtumat pe 1.1.2027 paikkakunnittain'
+DAY_ANCHOR = 'uudenvuodenpaiva'
+DAY_FROM, DAY_UNTIL = '2026-12-31T13:00:00+02:00', '2027-01-02T00:00:00+02:00'
+DAY_GROUPS = ((C, 'Konsertit uudenvuodenpäivänä'), (D, 'Tanssit ja bileet uudenvuodenpäivänä'),
+              (P, 'Luistelua, ulkoilua ja muuta ohjelmaa'))
+
+
+def day_rows():
+    return [(group, town, venue, text.replace('<strong>pe 1.1.</strong> ', ''), sources)
+            for group, town, venue, text, sources in ROWS if 'pe 1.1.' in text]
+
+
+def day_section():
+    rows = day_rows()
+    return (f'<p>Uudenvuodenpäivänä perjantaina 1.1.2027 on ainakin {len(rows)} yleisölle avointa tapahtumaa '
+            f'{len({row[1] for row in rows})} paikkakunnalla. Päivä on yleinen vapaapäivä: useimmat ruokakaupat ovat auki, mutta '
+            'moni museo ja kauppakeskus on kiinni. Tiedot on tarkistettu järjestäjien ja tapahtumapaikkojen '
+            'sivuilta 23.–31.12.2026. Lista ei ole täydellinen, ja liput voivat loppua.</p>'
+            + boxing_day.town_lists(rows, DAY_GROUPS)
+            + '<p><a href="/oppaat/joulu-2026/#aukioloajat">Kauppojen aukioloajat uudenvuodenpäivänä</a></p>')

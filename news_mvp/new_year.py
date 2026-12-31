@@ -375,6 +375,9 @@ def guide(path, origin, anchor, now):
     if timestamp(new_year_events.SHOWN_FROM) <= now:
         sections.insert(0, (new_year_events.TITLE, new_year_events.section()))
         updated = max(updated, timestamp(new_year_events.SHOWN_FROM).astimezone(HELSINKI).date())
+    if timestamp(new_year_events.DAY_FROM) <= now < timestamp(new_year_events.DAY_UNTIL):
+        sections.insert(0, (new_year_events.DAY_TITLE, new_year_events.day_section()))
+        updated = max(updated, timestamp(new_year_events.DAY_FROM).astimezone(HELSINKI).date())
     if timestamp(new_year_transport.SHOWN_FROM) <= now:
         sections.insert(0, (new_year_transport.TITLE, new_year_transport.section()))
         updated = max(updated, timestamp(new_year_transport.SHOWN_FROM).astimezone(HELSINKI).date())
@@ -423,6 +426,7 @@ def guide(path, origin, anchor, now):
                 calendar_note=_copy(data['calendar_note']), sections=tuple(sections),
                 events=tuple(events), related=tuple(map(tuple, data['related'])),
                 town_notes=town_notes,
+                fireworks_over=max(event['expires_at'] for event in events) <= now,
                 change_feed=FEED, downloads={FEED: _changes(origin + path, title, events)})
 
 

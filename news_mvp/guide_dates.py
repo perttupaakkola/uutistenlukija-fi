@@ -237,13 +237,25 @@ def declared_facts(guide):
                        for value in ('tänä vuonna', 'tänäkään vuonna'))
     if slug == 'uudenvuoden-ilotulitukset-2026':
         end = max(event['expires_at'] for event in guide['events'])
+        over = 'Uudenvuoden 2026–2027 tapahtumat ovat päättyneet.'
+        # 1.1. has concerts and dances of its own: the page may not say that everything is over until the day is.
+        today = {'answer': 'Uudenvuoden ilotulitukset ovat ohi. Uudenvuodenpäivänä perjantaina 1.1.2027 on konsertteja, tansseja, '
+                           'luistelua ja muita tapahtumia: ajat ja paikat ovat heti alla paikkakunnittain. Useimmat ruokakaupat ovat '
+                           'auki, mutta moni kauppakeskus on kiinni.',
+                 'description': 'Uudenvuodenpäivän tapahtumat pe 1.1.2027 paikkakunnittain: konsertit, tanssit, luistelu ja muu ohjelma '
+                                'kellonaikoineen. Myös uudenvuodenyön ilotulitusten lista.'}
+        after = {'answer': over + ' Loppiainen on keskiviikkona 6.1.2027, ja koulut alkavat kunnasta riippuen 4.–11.1.2027.',
+                 'description': over}
         for field in ('answer', 'description'):
             value = guide[field]
             # Keep reviewed programmes/dates below, without advertising a show
             # that already ended. No unannounced following year is generated.
-            if not value.startswith('Uudenvuoden 2026–2027 tapahtumat ovat päättyneet.'):
-                facts += (DatedFact(value, end,
-                    'Uudenvuoden 2026–2027 tapahtumat ovat päättyneet.'),)
+            if value.startswith(over):
+                continue
+            if value != today[field]:
+                facts += (DatedFact(value, end, today[field]),)
+            facts += (until(today[field], '2027-01-02T00:00', after[field]),)
+        facts += (until(after['answer'], '2027-01-12T00:00', over),)
     if slug == 'taysikuu-2026-2027':
         # Declare the existing USNO projection; its selection algorithm stays put.
         facts += tuple(DatedFact(
