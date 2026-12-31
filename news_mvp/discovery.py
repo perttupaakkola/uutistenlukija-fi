@@ -153,7 +153,7 @@ SOURCE_HEALTH = {}
 def discover_mixed(config,now=None,excluded=(),errors=None,after_provider=None,recent_categories=()):
     from .official import (discover as official_discover, PROVIDER_ORDER,
                            POLICE_PROVIDERS, active_police_providers, police_waiting)
-    from .data_sources import FAMILIES as DATA_FAMILIES, discover_family
+    from .data_sources import FAMILIES as DATA_FAMILIES, SKIPPED, discover_family
     from . import source_outage
     errors=errors if errors is not None else []
     now=now or datetime.now(timezone.utc)
@@ -192,6 +192,8 @@ def discover_mixed(config,now=None,excluded=(),errors=None,after_provider=None,r
                 pools[provider]=weekly_discover(config,now,excluded,errors)
             elif provider in DATA_FAMILIES:
                 pools[provider]=discover_family(provider,now,excluded)
+                if provider in SKIPPED:  # the rest of the feed is used; the odd item is named
+                    errors.append({'provider':provider,'stage':'item','error':'ValueError: '+SKIPPED[provider]})
             else:
                 pools[provider]=official_discover(config,now,excluded,errors,provider_only=provider)
         except (ValueError,OSError) as error:

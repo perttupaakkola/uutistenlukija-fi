@@ -103,6 +103,32 @@ def _iso(value):
     return timestamp(value)
 
 
+SKIPPED = {}
+
+
+def _each(provider, items, read):
+    """Read every item on its own: one the reader cannot understand costs itself, not the whole feed.
+
+    On 25 Dec 2026 one unusual road warning hid every weather warning in Finland for four hours. What was
+    left out is named in SKIPPED and reported by discovery. A feed with nothing readable is refused."""
+    rows, failed = [], []
+    for item in items:
+        try:
+            row = read(item)
+        except (ValueError, KeyError, TypeError, AttributeError) as error:
+            failed.append(error)
+            continue
+        if row is not None:
+            rows.append(row)
+    SKIPPED.pop(provider, None)
+    if failed:
+        if not rows:
+            raise ValueError(str(failed[0]) or type(failed[0]).__name__) from failed[0]
+        SKIPPED[provider] = '%d of %d items not understood: %s' % (
+            len(failed), len(items), str(failed[0]) or type(failed[0]).__name__)
+    return rows
+
+
 def _fmi_records(raw):
     try:
         root = ET.fromstring(raw)
@@ -117,14 +143,13 @@ def _fmi_records(raw):
             'Creative Commons BY 4.0' not in rights):
         raise ValueError('FMI feed identity or licence declaration changed')
     updated = _iso(root.findtext('{'+ATOM+'}updated', ''))
-    records = []
-    for entry in root.findall('{'+ATOM+'}entry')[:100]:
+    def read(entry):
         alert = entry.find('.//{'+CAP+'}alert')
         if alert is None:
             raise ValueError('FMI fat Atom entry lacks embedded CAP')
         if (_one(alert, 'status') != 'Actual' or _one(alert, 'scope') != 'Public' or
                 _one(alert, 'msgType') not in ('Alert', 'Update')):
-            continue
+            return None
         infos = [info for info in alert.findall('{'+CAP+'}info')
                  if _one(info, 'language') == 'fi-FI']
         if len(infos) != 1:
@@ -155,7 +180,7 @@ def _fmi_records(raw):
         sent = _iso(_one(alert, 'sent'))
         if abs((sent-updated).total_seconds()) > 300:
             raise ValueError('CAP entry/update timestamps disagree')
-        records.append({'identifier': _one(alert, 'identifier'), 'sent': sent,
+        return {'identifier': _one(alert, 'identifier'), 'sent': sent,
                         'event': _one(info, 'event'), 'event_code': codes[0],
                         'severity': _one(info, 'severity'),
                         'certainty': _one(info, 'certainty'), 'onset': onset,
@@ -164,8 +189,9 @@ def _fmi_records(raw):
                         'instruction': _one(info, 'instruction', optional=True),
                         'impact': parameters.get('typicalImpacts', ''),
                         'color': parameters.get('color', '').lower(), 'areas': areas,
-                        'web': web, 'published': updated})
-    return records
+                        'web': web, 'published': updated}
+
+    return _each(FMI, root.findall('{'+ATOM+'}entry')[:100], read)
 
 
 # Yellow sea-area wind warnings come almost daily in autumn and are not news alone.
@@ -268,18 +294,17 @@ def _traffic_rows(raw):
     features = data.get('features')
     if not isinstance(features, list) or len(features) > 500:
         raise ValueError('Invalid Digitraffic feature count')
-    rows = []
-    for feature in features:
+    def read(feature):
         props = feature.get('properties') if isinstance(feature, dict) else None
         situation_type = str(props.get('situationType', '')).upper().replace(' ', '_') if isinstance(props, dict) else ''
         if not isinstance(props, dict) or situation_type != 'TRAFFIC_ANNOUNCEMENT':
-            continue
+            return None
         situation = props.get('situationId')
         if not isinstance(situation, str) or not re.fullmatch(r'[A-Za-z0-9_-]+', situation):
             raise ValueError('Malformed Digitraffic situation id')
         kind = str(props.get('trafficAnnouncementType', '')).upper().replace(' ', '_')
         if kind in {'ENDED', 'RETRACTED'}:
-            continue
+            return None
         announcements = [row for row in props.get('announcements', [])
                          if row.get('language', '').upper() == 'FI']
         if len(announcements) != 1:
@@ -307,15 +332,16 @@ def _traffic_rows(raw):
         end = _iso(period['endTime']) if period.get('endTime') else None
         if end is not None and end < start:
             raise ValueError('Traffic announcement has invalid times')
-        rows.append({'situation_id': situation, 'kind': kind, 'version': props.get('version'),
+        return {'situation_id': situation, 'kind': kind, 'version': props.get('version'),
                      'release': _iso(props.get('releaseTime', '')),
                      'published': _iso(props.get('versionTime', '')), 'title': title,
                      'sender': sender, 'location': location_text, 'road': road,
                      'features': names, 'comment': str(announcement.get('comment') or '').strip(),
                      'additional': str(announcement.get('additionalInformation') or '').strip(),
                      'start': start, 'end': end, 'duration': period.get('estimatedDuration'),
-                     'severity': severity})
-    return rows
+                     'severity': severity}
+
+    return _each(FINTRAFFIC, features, read)
 
 
 def _significant_traffic(row):

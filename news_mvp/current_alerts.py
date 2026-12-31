@@ -67,34 +67,32 @@ def parse(raw, now=None):
     updated = timestamp(root.findtext(ATOM + 'updated'))
     if updated > now:
         raise ValueError('Future FMI feed')
-    alerts = []
-    superseded = set()
-    for entry in root.findall(ATOM + 'entry'):
+    alerts, superseded, unread = [], set(), []
+    entries = root.findall(ATOM + 'entry')
+
+    def identify(entry):
         alert = entry.find('.//' + CAP + 'alert')
         if alert is None:
             raise ValueError('CAP data missing')
         if alert.findtext(CAP + 'status') != 'Actual' or alert.findtext(CAP + 'scope') != 'Public':
-            continue
+            return
         kind = alert.findtext(CAP + 'msgType')
         if kind not in ('Alert', 'Update', 'Cancel'):
-            continue
-        sent = timestamp(alert.findtext(CAP + 'sent'))
-        if sent > now:
+            return
+        if timestamp(alert.findtext(CAP + 'sent')) > now:
             raise ValueError('Future CAP alert')
-        for reference in (alert.findtext(CAP + 'references') or '').split():
-            parts = reference.split(',')
-            if len(parts) != 3:
-                raise ValueError('Invalid CAP reference')
-            superseded.add(parts[1])
+        references = [reference.split(',') for reference in (alert.findtext(CAP + 'references') or '').split()]
+        if any(len(parts) != 3 for parts in references):
+            raise ValueError('Invalid CAP reference')
         ident = alert.findtext(CAP + 'identifier')
         if not ident:
             raise ValueError('CAP identity missing')
+        superseded.update(parts[1] for parts in references)
         alerts.append((ident, kind, alert))
+
     regions = {str(code): [] for code in REGIONS}
-    unread = []
-    for ident, kind, alert in alerts:
-        if kind == 'Cancel' or ident in superseded:
-            continue
+
+    def place(ident, alert):
         infos = [i for i in alert.findall(CAP + 'info') if i.findtext(CAP + 'language') == 'fi-FI']
         if len(infos) != 1:
             raise ValueError('Finnish CAP information missing')
@@ -103,20 +101,37 @@ def parse(raw, now=None):
         if expires <= onset:
             raise ValueError('Invalid CAP validity')
         if expires <= now:
-            continue
+            return
         title = info.findtext(CAP + 'headline')
         if not title or len(title) > 1000 or info.findtext(CAP + 'web') != SOURCE:
             raise ValueError('Invalid CAP warning')
         # Marine warnings (seaWind, seaThunderstorm, seaWaterHeight...; Saimaa too) have no region.
         marine = (info.findtext(CAP + 'eventCode/' + CAP + 'value') or '').startswith('sea')
         areas = [(area.findtext(CAP + 'areaDesc'), area_regions(area)) for area in info.findall(CAP + 'area')]
-        codes = set().union(*(found for _, found in areas))
         if not marine:
-            unread += [name or title for name, found in areas if not found] or ([] if areas else [title])
+            unread.extend([name or title for name, found in areas if not found] or ([] if areas else [title]))
         item = {'id': ident, 'title': title, 'path': SOURCE,
                 'valid_from': onset.isoformat(), 'valid_until': expires.isoformat()}
-        for code in sorted(codes):
+        for code in sorted(set().union(*(found for _, found in areas))):
             regions[str(code)].append(item)
+
+    # A warning that cannot be read counts like one in an unknown place: it never hides the others.
+    broken = []
+
+    def each(call, *args):
+        try:
+            call(*args)
+        except (ValueError, TypeError, AttributeError) as error:
+            broken.append(error)
+            unread.append('unreadable warning (%s)' % (str(error) or type(error).__name__))
+
+    for entry in entries:
+        each(identify, entry)
+    for ident, kind, alert in alerts:
+        if kind != 'Cancel' and ident not in superseded:
+            each(place, ident, alert)
+    if broken and len(broken) == len(entries):
+        raise ValueError(str(broken[0]) or type(broken[0]).__name__) from broken[0]
     if unread:
         # A place we cannot put on the map may lie in any region without a warning of its own:
         # those say "not available" (None), never "no warnings". The known warnings stay.

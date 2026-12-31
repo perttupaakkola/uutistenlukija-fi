@@ -79,6 +79,37 @@ class FmiWarningAreas(unittest.TestCase):
         published = {'sha256': 'x', 'shown': json.loads(json.dumps(shown)), 'warnings_fetched_at': data['fetched_at']}
         self.assertEqual(current_facts.changed({'warnings': full}, published, MORNING), 'warnings')
 
+    def _damaged(self, damage, every=False):
+        root = ET.fromstring((FIX / 'fmi_municipalities_20261225_0642.xml').read_bytes())
+        for alert in root.iter(CAP + 'alert'):
+            info = next(i for i in alert.findall(CAP + 'info') if i.findtext(CAP + 'language') == 'fi-FI')
+            if every or 'Paikoin Pohjois-Pohjanmaa' in info.findtext(CAP + 'headline'):
+                damage(alert, info)
+        return ET.tostring(root)
+
+    def test_one_unreadable_warning_never_hides_the_others(self):
+        def set_text(name, value):
+            return lambda alert, info: setattr(info.find(CAP + name), 'text', value)
+        def odd_reference(alert, info):
+            found = alert.find(CAP + 'references')
+            (ET.SubElement(alert, CAP + 'references') if found is None else found).text = 'x'
+        damages = {'no Finnish text': lambda alert, info: alert.remove(info),
+                   'no end': lambda alert, info: info.remove(info.find(CAP + 'expires')),
+                   'odd time': set_text('expires', 'huomenna'), 'other page': set_text('web', 'https://example.invalid/'),
+                   'no headline': set_text('headline', ''),
+                   'no sender time': lambda alert, info: alert.remove(alert.find(CAP + 'sent')),
+                   'odd reference': odd_reference}
+        for name, damage in damages.items():
+            with self.subTest(name):
+                log = io.StringIO()
+                with redirect_stderr(log):
+                    data = current_alerts.parse(self._damaged(damage), MORNING)
+                self.assertIn('unreadable warning', log.getvalue())
+                self.assertIn('Maan pohjoisosa', titles(data)['19'])
+                self.assertIsNone(data['regions']['1'], 'an unread warning may be here: never "no warnings"')
+                with self.assertRaises(ValueError):
+                    current_alerts.parse(self._damaged(damage, every=True), MORNING)
+
     def test_all_sea_warnings_are_known_to_have_no_region(self):
         for code in ('seaThunderstorm', 'seaWaterHeight', 'seaWind'):
             data = current_alerts.parse(self._with_area('Saimaan pohjoisosa', code), MORNING)

@@ -1,9 +1,11 @@
+import copy
 import gzip
 import hashlib
 import json
 import sqlite3
 import tempfile
 import unittest
+import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from pathlib import Path
 from unittest.mock import patch
@@ -141,6 +143,38 @@ class DataSources(unittest.TestCase):
         headers = {key.lower(): value for key, value in request.header_items()}
         self.assertEqual(headers['digitraffic-user'], 'Uutistenlukija/1.0')
         self.assertEqual(headers['accept-encoding'], 'gzip')
+
+    def test_one_odd_item_costs_itself_and_is_named(self):
+        """25 Dec 2026: one unusual road warning made us refuse every warning in the country."""
+        atom, cap = '{http://www.w3.org/2005/Atom}', '{urn:oasis:names:tc:emergency:cap:1.2}'
+        feed = ET.fromstring(self.fmi)
+        odd = copy.deepcopy(feed.find(atom+'entry'))
+        for info in odd.iter(cap+'info'):
+            info.find(cap+'expires').text = 'huomenna'
+        feed.insert(list(feed).index(feed.find(atom+'entry')), odd)
+        traffic = json.loads(self.traffic)
+        broken = copy.deepcopy(next(row for row in traffic['features']
+                                    if row['properties'].get('situationId') == 'GUID50472054'))
+        broken['properties'].update(situationId='GUID1')
+        broken['properties']['announcements'][0]['title'] = ''
+        traffic['features'].insert(0, broken)
+        raw = {data_sources.FMI: ET.tostring(feed), data_sources.FINTRAFFIC: json.dumps(traffic).encode()}
+        for provider, now, clean in ((data_sources.FMI, FMI_NOW, self.fmi),
+                                     (data_sources.FINTRAFFIC, TRAFFIC_NOW, self.traffic)):
+            with self.subTest(provider), patch.object(data_sources, 'fetch_source', return_value=clean):
+                expected = [row['story_key'] for row in data_sources.discover_family(provider, now)]
+                self.assertTrue(expected)
+                self.assertNotIn(provider, data_sources.SKIPPED)
+            errors = []
+            with patch('news_mvp.discovery.discover', return_value=[]), \
+                    patch('news_mvp.official.discover', return_value=[]), \
+                    patch.object(data_sources, 'fetch_source', side_effect=lambda p, **kw: raw[p]):
+                found = discover_mixed({'discovery': {'family': 'news-reviewed-v2', 'max_candidates': 5},
+                                        'max_source_age_hours': 48}, now, errors=errors)
+            self.assertEqual([row['story_key'] for row in found if row['provider'] == provider], expected)
+            self.assertRegex(next(e['error'] for e in errors if e['provider'] == provider and e['stage'] == 'item'),
+                             r'1 of \d+ items not understood')
+            data_sources.SKIPPED.clear()
 
     def test_mixed_discovery_adds_exactly_two_bounded_fetches(self):
         config = {'discovery': {'family': 'news-reviewed-v2', 'max_candidates': 5},
