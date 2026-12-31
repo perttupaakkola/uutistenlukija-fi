@@ -475,7 +475,13 @@ _BULLETIN_ISSUER=re.compile(r'pelastuslaitos|poliisi\w*|kaupunki|kunta|hyvinvoin
                             r'\w*laitos|\w*virasto|\w*keskus')
 
 
+# Korkein hallinto-oikeus names the field of law, not the case: two different zoning rulings of
+# 18 and 21 Dec 2026 have the very same title.
+_COURT_SERIES=re.compile(r'kho n (?:ennakko|muu )päätös joka koskee .+')
+
+
 def press_wire_generic_title(value):
+ if _COURT_SERIES.fullmatch(press_wire_title_key(value)):return True
  tokens=press_wire_title_key(value).split()
  if not tokens or not _GENERIC_BULLETIN.fullmatch(tokens[-1]) or len(tokens)>7:return False
  if any(re.search(r'\d',token) for token in tokens):return False
@@ -519,7 +525,10 @@ def sttinfo_publisher_allowed(name, issuer_id=None):
 _sttinfo_restriction=press_wire_restriction
 
 
-STTINFO_RELEASE_LABELS=('Tiedote','Uutinen')
+# 31 Dec 2026: labels of all 87 reviewed issuers were read (about 12 releases each). Korkein
+# hallinto-oikeus files its rulings as 'Päätös'. Invitations and blog columns are not news.
+STTINFO_RELEASE_LABELS=('Tiedote','Uutinen','Päätös')
+STTINFO_NON_NEWS_LABELS=('Kutsu','Blogi')
 
 
 def _sttinfo_parts(raw,url,now,*,archive=False):
@@ -544,11 +553,8 @@ def _sttinfo_parts(raw,url,now,*,archive=False):
  more='Lue lisää julkaisijalta '+header[1].strip()
  if lines.count('Tietoja julkaisijasta')!=1 and lines.count(more)!=1:
   raise ValueError('Missing STT Info release or publisher block')
- # Issuers choose this label themselves: Oma Häme files every release as 'Uutinen'.
- # Title, issuer and body checks below decide what is news; an unseen label is named for review.
- if header[2]=='Kutsu':raise ValueError('non-news STT Info item type: '+header[2])
- if header[2] not in STTINFO_RELEASE_LABELS:
-  raise ValueError('Unreviewed STT Info item type: '+header[2])
+ if header[2] in STTINFO_NON_NEWS_LABELS:
+  raise ValueError('non-news STT Info item type: '+header[2])
  publisher=header[1].strip()
  meta_title=page.one('og:title')
  # HSY writes hard spaces in headlines ("keitettävä\xa0Pohjois-Espoon"); the page text has plain ones.
@@ -585,6 +591,11 @@ def _sttinfo_parts(raw,url,now,*,archive=False):
   from .source_policy import sttinfo_id, reject_wire
   reject_wire(title + ' ' + body)
   fields['sttinfo_publisher_id']=sttinfo_id(canonical_url, url, publisher)
+ # Issuers choose this label themselves: Oma Häme files every release as 'Uutinen'. Last on
+ # purpose: only a release we would otherwise read needs its label reviewed. On 31 Dec 2026 a
+ # car dealer's 'Artikkeli' was reported as a public body because this ran before the issuer check.
+ if header[2] not in STTINFO_RELEASE_LABELS:
+  raise ValueError('Unreviewed STT Info item type: %s (%s)'%(header[2],publisher))
  return fields,page,publisher,reason
 
 
