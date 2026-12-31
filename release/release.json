@@ -4,336 +4,27 @@
   "origin": "https://uutistenlukija.fi",
   "ga4_id": "G-35XERS8V6J",
   "source_commit": "c10198f85c57c30c02bc58b71e6cacbb56e4ad7f",
-  "job_id": "cde62c6af605851f2f6cca0af3a73c50adcf73804893f49ce3be4841883bdc3a",
-  "packet_sha256": "55354db04c4ad145d69b50135ba3394d418bb205d3842f786fd763018524d051",
-  "draft_sha256": "755d13aad6f1fe148a5e5204889e0c7dc7432ec2116360012eaaff9ca68002a1",
-  "image_sha256": null,
+  "job_id": "8d08cc5cde68c5817551004c6d916d8662a74b7d74b6a03af5ec1474082da8bd",
+  "packet_sha256": "2dcad8b37ab48b7b79bfa61a0dbd0fe906cdee23251b257c26a6c56f10fb4d4b",
+  "draft_sha256": "d7e53402000c23352d9f1ab1ba4b5b9007499a1438d6476b8dd1f948918fde9a",
+  "image_sha256": "41418df25c9b2bee89564ba57fc898d0a424afe4f153540c35b935ab7f9438e4",
   "text_only": {
     "policy": "official-text-v1",
     "policy_sha256": "e6e187c894b26bbafe14e2ba7f64b4f68d69be7673a929c4121d9b8e39e6e838",
-    "provenance_sha256": "694d1a8b8539308d63b5a0ee6741f96f792f64a38a445e76affd6a199dfe3511"
+    "provenance_sha256": "192d893d0bc3f594566045aabcf24a16e1f4307039c8097f37291226b5fe2f96"
   },
-  "stock_image": {
-    "alt": "Kuvituskuva: Kivetyn aukion laidalla on vaalea koristeellinen rakennus, jonka keskellä kohoaa kellotorni.",
-    "caption": "Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.",
-    "classifier_output": {
-      "category": "Kotimaa",
-      "concepts": [
-        {
-          "depictable_scene": "Yleisnäkymä Tampereen Keskustorin kivetylle aukiolle, jota reunustavat keskustan vanhat kivirakennukset. Aukiolla voi näkyä kaukaa kuvattuja jalankulkijoita tavallisessa arkitilanteessa.",
-          "must_avoid": [
-            "violence, weapons or blood",
-            "injured people",
-            "identifiable faces in close-up",
-            "festival or market crowds",
-            "another city's square"
-          ],
-          "must_show": [
-            "open paved city square",
-            "historic stone buildings around the square"
-          ],
-          "rank": 1,
-          "safe_to_generate": false,
-          "search_queries": [
-            "Tampere Keskustori",
-            "Tampereen Keskustori aukio",
-            "Tampere Central Square Finland",
-            "Keskustori Tampere old buildings"
-          ],
-          "subject": "Tampereen Keskustorilla avautuva aukio ja sitä reunustavat rakennukset"
-        },
-        {
-          "depictable_scene": "Tumma henkilöauto seisoo pysäköitynä asfaltoidun kadun reunassa talvi-iltapäivän himmeässä valossa. Auton katolla on pieni, tasaisen keltaisena hohtava valokupu, joka on kuvan tarkka keskipiste, ja taustalla kaupunkikadun rakennukset näkyvät epäterävinä.",
-          "must_avoid": [
-            "people, faces, hands or other body parts",
-            "weapons, blood or broken glass",
-            "police tape or crime scene staging",
-            "readable text, logos or licence plates",
-            "recognisable real buildings",
-            "charts, graphs, bars and curves"
-          ],
-          "must_show": [
-            "small glowing yellow light box on car roof",
-            "parked dark sedan car"
-          ],
-          "rank": 2,
-          "safe_to_generate": true,
-          "search_queries": [
-            "taxi roof light",
-            "taksi Tampere",
-            "parked taxi car street",
-            "taksin kattovalo"
-          ],
-          "subject": "Kahden taksinkuljettajan väliseen asiaan liittyvä pysäköity taksi"
-        },
-        {
-          "depictable_scene": "Suomalainen poliisiauto seisoo pysäköitynä kaupunkikadulla, ja sen sinivalkoinen maalaus ja katon hälytysvalot näkyvät selvästi.",
-          "must_avoid": [
-            "arrest scenes or violence",
-            "injured people",
-            "identifiable faces",
-            "weapons or blood",
-            "foreign police vehicles"
-          ],
-          "must_show": [
-            "Finnish police car with blue and white livery",
-            "emergency lights on car roof"
-          ],
-          "rank": 3,
-          "safe_to_generate": false,
-          "search_queries": [
-            "poliisiauto Tampere",
-            "Finnish police car",
-            "suomalainen poliisiauto",
-            "police car Finland street"
-          ],
-          "subject": "Poliisin tutkinta: suomalainen poliisiauto"
-        }
-      ],
-      "version": "article-first-v1"
-    },
-    "credit": "Photo by Bipin K on Unsplash",
-    "depicted": null,
-    "generated": false,
-    "hotlink": true,
-    "license": "Unsplash License",
-    "license_url": "https://unsplash.com/license",
-    "pixel_review": {
-      "alt_fi": "Kivetyn aukion laidalla on vaalea koristeellinen rakennus, jonka keskellä kohoaa kellotorni.",
-      "approved": true,
-      "article_text_sha256": "e7e3de862d360efda7df46379db070f619a676c6596b0b59392f4c6b4e94744a",
-      "concept_sha256": "7b63723ce67598fe053baddc61d52b6a25478807a7602a5f4c61d504a412c347",
-      "description": "An open paved square fronts a large pale historic building with arched windows, a central clock tower and ornate stonework. A fountain, flagpoles, street lamps and several distant pedestrians are visible.",
-      "face_audit": {
-        "children_faces_present": false,
-        "reason": "Eleven people are visible, but their faces are too small, obscured, or turned away to show recognizable features. No child faces are discernible.",
-        "recognizable_faces_present": false,
-        "visible_people_count": 11
-      },
-      "fit_score": 9,
-      "image_sha256": "7f24fdce095b6a0304f0d14dc0169f991582dd3992a2e3be5ac859a81993d647",
-      "model": "codex-oauth:gpt-6.1-sol",
-      "must_show_visible": [
-        true,
-        true
-      ],
-      "no_people": false,
-      "reason": "The recognizable Tampere Old Town Hall and the paved Keskustori foreground provide a strong exact venue fit for the article and selected concept. Both required elements are clearly visible. The photograph provides location context without claiming to show the assault; no violence, injuries or close-up faces are visible.",
-      "reviewed_at": "2026-12-31T13:25:48.725562+00:00"
-    },
-    "pixels": {
-      "height": 1152,
-      "mode": "RGB",
-      "variance": 4756.7,
-      "width": 1536
-    },
-    "relevance_check": {
-      "accepted": true,
-      "evidence": "An open paved square fronts a large pale historic building with arched windows, a central clock tower and ornate stonework. A fountain, flagpoles, street lamps and several distant pedestrians are visible.",
-      "matched": [
-        "building",
-        "historic",
-        "open",
-        "paved",
-        "square"
-      ],
-      "method": "vision",
-      "reason": "Exact-pixel full-article score meets the 8/10 threshold"
-    },
-    "selection_evidence": {
-      "article_text_sha256": "e7e3de862d360efda7df46379db070f619a676c6596b0b59392f4c6b4e94744a",
-      "decision_sha256": "1553947e1e62eb7bac336f7131b96992146dfdd3d74035f634b2bba6f7c09f20",
-      "minimum_real_fit": 8,
-      "searches": [
-        {
-          "candidates": [],
-          "concept_rank": 1,
-          "outcome": "no_qualifying_candidate",
-          "provider": "pexels",
-          "queries": [
-            "Tampere Keskustori",
-            "Tampereen Keskustori aukio",
-            "Tampere Central Square Finland"
-          ]
-        },
-        {
-          "candidates": [
-            {
-              "approved": true,
-              "fit_score": 9,
-              "image_sha256": "7f24fdce095b6a0304f0d14dc0169f991582dd3992a2e3be5ac859a81993d647",
-              "license": "Unsplash License",
-              "reason": "The recognizable Tampere Old Town Hall and the paved Keskustori foreground provide a strong exact venue fit for the article and selected concept. Both required elements are clearly visible. The photograph provides location context without claiming to show the assault; no violence, injuries or close-up faces are visible.",
-              "source_url": "https://unsplash.com/photos/a-large-building-with-a-flag-on-top-of-it-Jz79BPXCZvk?utm_source=uutistenlukija&utm_medium=referral"
-            }
-          ],
-          "concept_rank": 1,
-          "outcome": "accepted",
-          "provider": "unsplash",
-          "queries": [
-            "Tampere Keskustori",
-            "Tampereen Keskustori aukio",
-            "Tampere Central Square Finland"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 2,
-          "outcome": "no_qualifying_candidate",
-          "provider": "pexels",
-          "queries": [
-            "taxi roof light",
-            "taksi Tampere",
-            "parked taxi car street"
-          ]
-        },
-        {
-          "candidates": [
-            {
-              "approved": false,
-              "fit_score": 7,
-              "image_sha256": "b9cf8486e21902857e1433de390276f103f42ba6cfd3555b91bdbb54d616fb18",
-              "license": "Unsplash License",
-              "reason": "The taxi sign relates concretely to the article's account involving two taxi drivers, but the close crop does not show a parked dark sedan or establish whether the car is parked. The prominent readable TAXI text also conflicts with the selected concept's text restriction. The image does not document the reported incident. One or more required conce",
-              "source_url": "https://unsplash.com/photos/yellow-taxi-light-sign-kYbYIWdJRh0?utm_source=uutistenlukija&utm_medium=referral"
-            },
-            {
-              "approved": false,
-              "fit_score": 6,
-              "image_sha256": "5ba3c94b3387e5a6e2b62063b670ebc27a9095f0e074d5ac80cbc290400efb98",
-              "license": "Unsplash License",
-              "reason": "The taxi sign relates concretely to the article's account involving two taxi drivers, but the selected scene requires a parked dark sedan. Only a light-colored car roof is visible, parking cannot be established, and the prominent readable TAXI text violates the concept's text restriction. One or more required concept elements are not visible.",
-              "source_url": "https://unsplash.com/photos/yellow-and-black-taxi-sign-Eux9o_XFEEg?utm_source=uutistenlukija&utm_medium=referral"
-            },
-            {
-              "approved": false,
-              "fit_score": 6,
-              "image_sha256": "15c30ec10419a73a80c1eaae6758e8890c1cf8cff00199b3cea30b5928979aed",
-              "license": "Unsplash License",
-              "reason": "The taxi sign relates concretely to the article's account involving two taxi drivers, but the selected scene requires a parked dark sedan, which is not visible. The sign is not clearly glowing. Readable text and a background person also conflict with the concept's exclusions. One or more required concept elements are not visible.",
-              "source_url": "https://unsplash.com/photos/yellow-and-black-taxi-sign-tCui8CbjsNs?utm_source=uutistenlukija&utm_medium=referral"
-            },
-            {
-              "approved": false,
-              "fit_score": 6,
-              "image_sha256": "06bf0c63bfcad803b755824a148bbc4446d7f3af453c9413b71819beb9c0bdcf",
-              "license": "Unsplash License",
-              "reason": "The taxi concretely relates to the article's account involving two taxi drivers, but it does not document the incident. The selected concept requires a parked dark sedan; the visible car is light-coloured, and its parked status is unclear. Readable TAXI lettering and a background person also conflict with the concept's exclusions. One or more requi",
-              "source_url": "https://unsplash.com/photos/yellow-taxi-cab-on-road-during-night-time-re726QcSzzQ?utm_source=uutistenlukija&utm_medium=referral"
-            }
-          ],
-          "concept_rank": 2,
-          "outcome": "no_qualifying_candidate",
-          "provider": "unsplash",
-          "queries": [
-            "taxi roof light",
-            "taksi Tampere",
-            "parked taxi car street"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 2,
-          "outcome": "no_qualifying_candidate",
-          "provider": "wikimedia",
-          "queries": [
-            "taxi roof light",
-            "taksi Tampere",
-            "parked taxi car street"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 2,
-          "outcome": "no_qualifying_candidate",
-          "provider": "google",
-          "queries": [
-            "taxi roof light",
-            "taksi Tampere",
-            "parked taxi car street"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 3,
-          "outcome": "no_qualifying_candidate",
-          "provider": "pexels",
-          "queries": [
-            "poliisiauto Tampere",
-            "Finnish police car",
-            "suomalainen poliisiauto"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 3,
-          "outcome": "no_qualifying_candidate",
-          "provider": "unsplash",
-          "queries": [
-            "poliisiauto Tampere",
-            "Finnish police car",
-            "suomalainen poliisiauto"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 3,
-          "outcome": "no_qualifying_candidate",
-          "provider": "wikimedia",
-          "queries": [
-            "poliisiauto Tampere",
-            "Finnish police car",
-            "suomalainen poliisiauto"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 3,
-          "outcome": "no_qualifying_candidate",
-          "provider": "google",
-          "queries": [
-            "poliisiauto Tampere",
-            "Finnish police car",
-            "suomalainen poliisiauto"
-          ]
-        }
-      ],
-      "selected": {
-        "concept_rank": 1,
-        "fit_score": 9,
-        "image_sha256": "7f24fdce095b6a0304f0d14dc0169f991582dd3992a2e3be5ac859a81993d647",
-        "kind": "real"
-      },
-      "version": "article-first-v1"
-    },
-    "source_url": "https://unsplash.com/photos/a-large-building-with-a-flag-on-top-of-it-Jz79BPXCZvk?utm_source=uutistenlukija&utm_medium=referral",
-    "stock_provenance": {
-      "download_tracking": {
-        "successful": true,
-        "url": "https://api.unsplash.com/photos/Jz79BPXCZvk/download?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxfHxUYW1wZXJlJTIwQ2VudHJhbCUyMFNxdWFyZSUyMEZpbmxhbmR8ZW58MHwwfHx8MTc5ODcyMzUyNHww"
-      },
-      "image_url": "https://images.unsplash.com/photo-1641627669133-c1bd7d4879fd?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxfHxUYW1wZXJlJTIwQ2VudHJhbCUyMFNxdWFyZSUyMEZpbmxhbmR8ZW58MHwwfHx8MTc5ODcyMzUyNHww&w=1536&q=80&fm=jpg&fit=crop",
-      "photo_id": "Jz79BPXCZvk",
-      "photo_url": "https://unsplash.com/photos/a-large-building-with-a-flag-on-top-of-it-Jz79BPXCZvk?utm_source=uutistenlukija&utm_medium=referral",
-      "photographer": "Bipin K",
-      "photographer_url": "https://unsplash.com/@stardust100?utm_source=uutistenlukija&utm_medium=referral",
-      "provider": "unsplash",
-      "query": "Tampere Central Square Finland",
-      "retrieved_at": "2026-12-31T13:25:25Z"
-    },
-    "stock_provenance_sha256": "7f20b32d27da18dc7e28f09fcf41cbca5aa28febcbe3ae79a6f69e2220b3382d",
-    "url": "https://images.unsplash.com/photo-1641627669133-c1bd7d4879fd?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxfHxUYW1wZXJlJTIwQ2VudHJhbCUyMFNxdWFyZSUyMEZpbmxhbmR8ZW58MHwwfHx8MTc5ODcyMzUyNHww&w=1536&q=80&fm=jpg&fit=crop"
-  },
-  "new_article_files": [],
+  "new_article_files": [
+    "uutiset/poliisi-tutkii-epailtya-henkirikosta-vantaan-havukoskella-8d08cc5cde68/index.html"
+  ],
   "files": {
     "0bce47347326f83e8507a46c6b0c3bdb.txt": "f1a2b584ad8690f8447736e1c18c93360e63182fd2e6fe49ec7359a97c9b40c5",
     "404.html": "c399e7e15b74202721d60ded089b04b1c00bc2e4710354255d9a78a1d78adc09",
     "_headers": "c65e248aebffe3b1e6da7873e604839612b4722ba24ba95c90bba8efeeadde90",
     "_redirects": "4c9a837fd00231e5d09e521569ecaed9399929b3c292e77a9eca12102f09cb23",
     "ai-kuvat/index.html": "0e74d083f326918ce4ad7693f8f33a301fd2b6e13b3bee32b25099d6a7f45993",
-    "assets/search-index.json": "b6a45a4ac60f6bf9924fc7cdf8df7f3f7e8321c97d284baf7cb7de38d77db46b",
-    "categories/kotimaa/index.html": "fba86f6bb790bb037c15dc089ec5d272ed65068f048b394dafb91b52e7fcdea1",
-    "categories/kotimaa/rss.xml": "6f868fd387901776dcf8c502e7f55127909855ba83284265e686d662ea0a5637",
+    "assets/search-index.json": "2fd437a612db3be33c5446451dd8a16cddbe82d0d585848a08b99759cb0fa6c4",
+    "categories/kotimaa/index.html": "3d314a434bdade4b74fd9758ac17150bcbe8d8a9bab3f4749e8a18f7f2a1e905",
+    "categories/kotimaa/rss.xml": "a76a0af87a123aebf108010f3b0b237dfa1a5230dfd5852d9a51d843ea0e7c8f",
     "categories/kotimaa/sivu/10/index.html": "84865d040ef27c5cd85fd2022ed7cab18d99622e73076e15e37cde1d5d8992bb",
     "categories/kotimaa/sivu/11/index.html": "06e05bdd803cd9cadb2494a2a5b8516eb0af69c744d006ad9fa97adc7c5d7d26",
     "categories/kotimaa/sivu/12/index.html": "4d2cb4122437ecab0b358bf57240ce44d7a5eababae00dbf55ab30813f5344d5",
@@ -389,11 +80,11 @@
     "categories/ulkomaat/sivu/4/index.html": "2e640a4ff9229a4dca76a86ed3596f29a8b70171b78c01812e7b0e5bc76206cf",
     "categories/urheilu/index.html": "68319b9b5305cd087cba26b8e3c8991268a4153df516e1d8a057d7b6fe79b192",
     "categories/urheilu/rss.xml": "0197d355e01b8d5f310a20daa6aebcfc9e05be67706457b7a6521004be5fc87f",
-    "data/current-facts.json": "852b35a1fb5423c26791af513fb00b2a3e5b0248464ae18bd678b19eec45d203",
+    "data/current-facts.json": "4c8b36cd13258d1a0cc6494629971e648096c74cae2c75efdcff7bb46baaf6bb",
     "data/junavahti-history.json": "ac0be1a6d8a3a615ba065fb5cf30461a6edc748f143d45c5645981a5035dd700",
     "favicon.ico": "a3e9191f39ad1a254e6e26137eb27fc6d897c45aab4d70c57aa3bfd30848be9f",
     "haku/index.html": "61556813d172e072f813369c5384244ddd4f8caf3a262ca2c990341879995928",
-    "index.html": "17a5b342b31fcb1c77736fa80df068b1d1fc4c117c9af755fec8cacc740f3220",
+    "index.html": "a84c009970d2284e68ab3c17559b7fefedd6fc539bac9bfeb9180496cdc050be",
     "junavahti/index.html": "29bc058d27808ed42e6a375143b58ac7c9c98600d6db6a00e58a89b53ac22a20",
     "junavahti/junavahti.csv": "55265862df228bcca23a3819093339ba8d8253befe5448d81f46be7c4d739ccc",
     "kalenteri/kelan-maksupaivat-2027.ics": "b19d70a27787e12f6271e830bab7db06d80903ad5f1a73f4b1f90341490d2852",
@@ -764,6 +455,7 @@
     "mvp-assets/40252e7ad87b375de3e4c54fd97b5b86715f3bc88a5daac0d4ac2ab196ac28fe.jpg": "40252e7ad87b375de3e4c54fd97b5b86715f3bc88a5daac0d4ac2ab196ac28fe",
     "mvp-assets/4067bd327c4d41e83e5491afa6b90ac09891ad417e50042200667492d07b7a0c.jpg": "4067bd327c4d41e83e5491afa6b90ac09891ad417e50042200667492d07b7a0c",
     "mvp-assets/40f41a597e35160ca35b220d4da0412e63663c220781a93a7a86dca17ac55de8.jpg": "40f41a597e35160ca35b220d4da0412e63663c220781a93a7a86dca17ac55de8",
+    "mvp-assets/41418df25c9b2bee89564ba57fc898d0a424afe4f153540c35b935ab7f9438e4.jpg": "41418df25c9b2bee89564ba57fc898d0a424afe4f153540c35b935ab7f9438e4",
     "mvp-assets/417253d6cf08dffee8d3dfbd625dc7e46c0cca908d63845cb30699f4467f1bd5.jpg": "417253d6cf08dffee8d3dfbd625dc7e46c0cca908d63845cb30699f4467f1bd5",
     "mvp-assets/41e36e2b57f3a1b33335ebbcf8eb456c01b4917386a985b567229f12b6b727bc.jpg": "41e36e2b57f3a1b33335ebbcf8eb456c01b4917386a985b567229f12b6b727bc",
     "mvp-assets/4230e9a173d3574f2dd1439546dd6f18722bfdc2d1800cdc06154cfdab2d0b7a.jpg": "4230e9a173d3574f2dd1439546dd6f18722bfdc2d1800cdc06154cfdab2d0b7a",
@@ -1458,7 +1150,7 @@
     "mvp-assets/analytics.js": "b7e71cd478d757bb391a7287f2ad2f68ad4dc26e8ef086663a133273a971ad35",
     "mvp-assets/archive-pages.json": "75a6cd861d29abfda0a26b60b31f2c03720ca8b4297a935f77937862c3b0782f",
     "mvp-assets/article-news.js": "5d246f2de55a5f34591df79695609548b191825fd3c34728b0565bd1552d522b",
-    "mvp-assets/asset-retention.json": "358f661394627fb400078fa8686f133e789b2a608d812692da8d9cc6b570fdd9",
+    "mvp-assets/asset-retention.json": "692ee531d195aa4007ef697d1a70891586d87097662e6b3b5c1c06ca15f9beee",
     "mvp-assets/b01f91afc1c26198c04628db1607adacd88d2e48b4545999cbf63fb0c2d9d379.jpg": "b01f91afc1c26198c04628db1607adacd88d2e48b4545999cbf63fb0c2d9d379",
     "mvp-assets/b062616a5820d106f657844d4c81f16b95ba5290c562c49ad52339e4073ec3de.jpg": "b062616a5820d106f657844d4c81f16b95ba5290c562c49ad52339e4073ec3de",
     "mvp-assets/b08421aaeb3d7c0b1b24f701e145184760507aea7f421b08eb81319fb0377693.jpg": "b08421aaeb3d7c0b1b24f701e145184760507aea7f421b08eb81319fb0377693",
@@ -1998,7 +1690,7 @@
     "mvp-assets/ffe1ad8b8cdf278f466f2f1d643cd6aea5028a774b62856acac2220d502d66da.jpg": "ffe1ad8b8cdf278f466f2f1d643cd6aea5028a774b62856acac2220d502d66da",
     "mvp-assets/fff5bba226ac75008c92d270c58cb9a1aa786cb9706b34fcea217b81add872c3.jpg": "fff5bba226ac75008c92d270c58cb9a1aa786cb9706b34fcea217b81add872c3",
     "mvp-assets/frontpage.js": "89ba3b8e4e0802afd4ef49ae2e7df4c461f7941279e2cb09a593d04bd165909e",
-    "mvp-assets/header-data.json": "19871b47862affd5a4ed6b2fc1e4c449396101d725182afa9b0fa25b630a1e9c",
+    "mvp-assets/header-data.json": "37a53ecfb31f751e66ff3806a66b83e00b50635e7081d2de45f04af2f4734cfc",
     "mvp-assets/header.js": "fb06cc544a2ea64604fb921366cd4282ae9790ceccf61d3ddb61d4e31fa5981a",
     "mvp-assets/images/apple-touch-icon.png": "5fadb5f25ffc7825df52d47d65a79cba7e0d04f057a29c7e4d03262900aac2f7",
     "mvp-assets/images/categories/kotimaa.jpg": "b6c59392b7191645fe4686781c8ba119a308afba16fbae0980d9c49e5d02c623",
@@ -2023,9 +1715,9 @@
     "mvp-assets/images/og-ulkomaat.svg": "cf240120af161c2d7361c0fb6f2d8f6aaea6d59310965f345413d6a25f1f80cb",
     "mvp-assets/images/og-urheilu.svg": "797bb8b906724b791e08a0439c2cb6279a7689c69587ed249f87d5e6e9dfdb6f",
     "mvp-assets/images/publisher-logo.png": "d36ad588267df4482c916c646ea1ece5d2e29af5617660e246994dc0bdc46993",
-    "mvp-assets/latest-stories.json": "429004745ad5b6f62c300eeeca28f66f59058149e4f48cea24d09093e01ea552",
+    "mvp-assets/latest-stories.json": "a1f2eee42bc9edcb17d7665ebd138510920586ff378a345cf25e8a69c869587c",
     "mvp-assets/oma-kunta.js": "2cce2e85747f77f6988c15601464fe2a7767c9acb36af5ed198c2842ef8c6115",
-    "mvp-assets/oma-kunta.json": "933f23962d90eb8781506a7b28c3d48650d34899e30cd6ceec7a517f54219c1c",
+    "mvp-assets/oma-kunta.json": "f6c81f518b531e5951e2dbdedc62da1dcb604c549594133e8adcb120ff7bab64",
     "mvp-assets/portal.js": "87410e5bdcbcfdb8197168966f30dece5b24ec0dd6d4c39a267160b0e97235cc",
     "mvp-assets/responsive/0056f6edce98b04ee98f3ea449a874d0604c847ecf782d63d2bbdcbc5711bedd-160-d980025da4b565ce57586706852916e4d19b40a625caf63fb391d2389dc73559.jpg": "d980025da4b565ce57586706852916e4d19b40a625caf63fb391d2389dc73559",
     "mvp-assets/responsive/0056f6edce98b04ee98f3ea449a874d0604c847ecf782d63d2bbdcbc5711bedd-320-df20b806d6b76327b448dd40d1a7cdfbcbc4a32ddc5c18205942ffec07643ec8.jpg": "df20b806d6b76327b448dd40d1a7cdfbcbc4a32ddc5c18205942ffec07643ec8",
@@ -2641,6 +2333,9 @@
     "mvp-assets/responsive/4067bd327c4d41e83e5491afa6b90ac09891ad417e50042200667492d07b7a0c-320-695fb477b42db2564ec4d7472286aa779f6d8ec9f2fc0090a3079c7492c71d38.jpg": "695fb477b42db2564ec4d7472286aa779f6d8ec9f2fc0090a3079c7492c71d38",
     "mvp-assets/responsive/40f41a597e35160ca35b220d4da0412e63663c220781a93a7a86dca17ac55de8-160-4ab912a1980cc84dda077ec0659a31f1e26ae66c9fdb3528e2072283757ce2b8.jpg": "4ab912a1980cc84dda077ec0659a31f1e26ae66c9fdb3528e2072283757ce2b8",
     "mvp-assets/responsive/40f41a597e35160ca35b220d4da0412e63663c220781a93a7a86dca17ac55de8-320-ee0f63a54f0927f3488143fdba8922493f1de98c4c9db57a97f8c9db1e929c18.jpg": "ee0f63a54f0927f3488143fdba8922493f1de98c4c9db57a97f8c9db1e929c18",
+    "mvp-assets/responsive/41418df25c9b2bee89564ba57fc898d0a424afe4f153540c35b935ab7f9438e4-1280-34d1a9c45cea8d7bd200cd23a83ab1e9c80e666ac23a6469636d0e37a3994eb1.jpg": "34d1a9c45cea8d7bd200cd23a83ab1e9c80e666ac23a6469636d0e37a3994eb1",
+    "mvp-assets/responsive/41418df25c9b2bee89564ba57fc898d0a424afe4f153540c35b935ab7f9438e4-320-8b11e8abb97d55655c051d780bac6c03d3dce85328d37bf6956d557db9cd2b25.jpg": "8b11e8abb97d55655c051d780bac6c03d3dce85328d37bf6956d557db9cd2b25",
+    "mvp-assets/responsive/41418df25c9b2bee89564ba57fc898d0a424afe4f153540c35b935ab7f9438e4-800-b0596efe5dd12e93c382f6326fd607bc5c5bb7f9f82c09b8efeda2079ba6b77b.jpg": "b0596efe5dd12e93c382f6326fd607bc5c5bb7f9f82c09b8efeda2079ba6b77b",
     "mvp-assets/responsive/4236e5bb6914dec59858b35890d947f76f0bd6b5c2af861a800251444f3d9a06-160-cbc5ebe8b7e15ed064f48fccf05ca350e319e91d87eae10e960245ed3bea69b5.jpg": "cbc5ebe8b7e15ed064f48fccf05ca350e319e91d87eae10e960245ed3bea69b5",
     "mvp-assets/responsive/4236e5bb6914dec59858b35890d947f76f0bd6b5c2af861a800251444f3d9a06-320-d10f1b2bf932c94c876be9c398cb32242426110e98375429e3d18859e8c38bfc.jpg": "d10f1b2bf932c94c876be9c398cb32242426110e98375429e3d18859e8c38bfc",
     "mvp-assets/responsive/4282ed03f11627e8b6f3fa93fa3a34650fe888ed9dcc867cfa588d86a2870642-160-d45e388fae59916a2313a9b521a3edbf122ffac06b40239453082df5175eb990.jpg": "d45e388fae59916a2313a9b521a3edbf122ffac06b40239453082df5175eb990",
@@ -4853,7 +4548,7 @@
     "mvp-assets/responsive/ffe1ad8b8cdf278f466f2f1d643cd6aea5028a774b62856acac2220d502d66da-320-43a1578c826bc400338495acb6d436d434f9d1c7beb5ad9b6fa69a0bdf1b4623.jpg": "43a1578c826bc400338495acb6d436d434f9d1c7beb5ad9b6fa69a0bdf1b4623",
     "mvp-assets/responsive/fff5bba226ac75008c92d270c58cb9a1aa786cb9706b34fcea217b81add872c3-160-3902e6f5f39221fa90c763a1d9a0798bbf35d020eba6717cf71109aec6fced22.jpg": "3902e6f5f39221fa90c763a1d9a0798bbf35d020eba6717cf71109aec6fced22",
     "mvp-assets/responsive/fff5bba226ac75008c92d270c58cb9a1aa786cb9706b34fcea217b81add872c3-320-e5a452e8d9baf8a9a0ad892b683e3186f7289501fac631f9c7f22832c0281248.jpg": "e5a452e8d9baf8a9a0ad892b683e3186f7289501fac631f9c7f22832c0281248",
-    "mvp-assets/responsive-progress.json": "ca16a4176314ee152cc78b819cb9fbe7f930e89f7410163dd58e763abbdfee53",
+    "mvp-assets/responsive-progress.json": "b1778fdf76b20a648793dcbe068bf136b281a7ea0403a2c04d80f591bae16de8",
     "mvp-assets/search.js": "9d5f88622e55df56c233c3750f944634289e3e46ef19e79b86556624b34f99a1",
     "mvp-assets/style-readability.css": "2a5ffd4019fc6d67ff00eb53503e238712037c824111c4a9c25367a61270a295",
     "mvp-assets/style.css": "664f5449fc9cf42fe9dd482621fc33809385d2750fbf4262789ecc39bbf6e66b",
@@ -4890,11 +4585,11 @@
     "mvp-assets/versioned/c9c2ed02b6b3/style-readability.css": "c9c2ed02b6b3c4594549af2e7937a4611e3987c5293f75233a4ef02bac881ada",
     "mvp-assets/versioned/f7926b828f93/style.css": "f7926b828f9315144e0ffec01387c94d53785859c537611e88a092bab41ad97d",
     "mvp-assets/versioned/fb06cc544a2e/header.js": "fb06cc544a2ea64604fb921366cd4282ae9790ceccf61d3ddb61d4e31fa5981a",
-    "oma-kunta/index.html": "fa5b8f551aceaf80f8ae219a130d0334069bc902dda36b86a32e2b010cfdb542",
+    "oma-kunta/index.html": "a0d3d6c1424cacf8851b25e22d8842274f4eea1468c232faec484e2ca5e1cb79",
     "oppaat/adventti-2026/index.html": "27eb008c3d21421846fe66b79d1855c0eb72b36dc33c0de6a10480b5575dc8b8",
     "oppaat/adventti-2026/index.md": "d7a03838a28ef9d8dc36a5105e08681cb402872cc7f71f3c2fbac2f08e56f371",
     "oppaat/avoimet-ovet-2027/avoimet-ovet-2027.csv": "d00dd822ff5a629d25990c4875e2a2734271bfb04f1f05438ca48d02dbebbc13",
-    "oppaat/avoimet-ovet-2027/index.html": "672fb720f3e776ce65ed225b924f67af8b6bb4c68c9a03e8e30fc56a32e7091f",
+    "oppaat/avoimet-ovet-2027/index.html": "d1fd15a70ff5c00713a809b2ac75fca9ade51e327b15927b7a75593ab6f4443b",
     "oppaat/avoimet-ovet-2027/index.md": "9efecf43aa5167ed500eaf979515bfeedc74c7ff6a19e42654ca89cf5a72ef93",
     "oppaat/black-friday-2026/index.html": "e93f79f79cd3b3a261d5f51c3fe4cc0ad182bc3acec9f647da2376dd6ae54759",
     "oppaat/black-friday-2026/index.md": "4fa0afdc9fea760b1ce1f412c715dbaf5e6fd8cd4269fc85d825c521a45b014e",
@@ -4914,18 +4609,18 @@
     "oppaat/isanpaiva-tervehdykset-2026/index.md": "35d12997f5cb2120523e5e7ef0301d98c4d0376ec601c2b2bb222b8d6bddd478",
     "oppaat/itsenaisyyspaiva-2026/index.html": "aef31a69920c8e946e5db403b772adff681ca3993f59f04a9071f41f13952606",
     "oppaat/itsenaisyyspaiva-2026/index.md": "589fe461e541b7432c84d1bc7c6910def4305b1ab9cf78e416e40eac69b97fc5",
-    "oppaat/joulu-2026/index.html": "825d5cce30e8661e7adb9e88067e3912bf2c98c492288c793d1be84197d533d0",
+    "oppaat/joulu-2026/index.html": "49b79fb4cc5d0a9475b52a59afb87097aad65b2766a11c7713dfc884a60f2411",
     "oppaat/joulu-2026/index.md": "544723cf0279d51adbe866b5add2383b16dd19ff72ad5c6e8c1f8ae5ecdf513b",
-    "oppaat/joulukuusen-kerays-2027/index.html": "db8f6d3b0661fa0cd8be6885505f3620efe00b9af323e55ccd9eb73b9b0c5100",
+    "oppaat/joulukuusen-kerays-2027/index.html": "f487757f12df27e9a7ec82a4315d15fecf361fe3dd89d3c2f0131915480c7b98",
     "oppaat/joulukuusen-kerays-2027/index.md": "838bb451815e875d4dad14f407568f564f2021ea9704c088b4bc0fe7e0fdf9b8",
     "oppaat/joulukuusen-kerays-2027/joulukuusen-kerays-2027.csv": "32faac612b1ea662fb57687379ac43fb1135428d5fe78366242f8f6449f6097a",
-    "oppaat/joulumarkkinat-2026/index.html": "26be4e3d724eba27aed4243c1d8f843b5253a3d5603ac6ebe903fdeeb3554061",
+    "oppaat/joulumarkkinat-2026/index.html": "142204434791c45cddc473e78f0fb5d71deaa8d38385d311485b78f46fa86a7d",
     "oppaat/joulumarkkinat-2026/index.md": "0d47cf25e6de70f4351ab6382ce10042cacf1ed45acb4a58dde73f928afe9815",
     "oppaat/joulupaketit-2026/index.html": "812eca93f1f84130f61fdf0ff8fccf238fcb249b114b211fba0ef4c21b9d6df0",
     "oppaat/joulupaketit-2026/index.md": "7045aa28ca262fe3cae502a1d81053b77a6b14d09db4ad2a43d39cf101c79a22",
     "oppaat/kaamos-2026/index.html": "513759e7112efa6f9ad12c5705b292c349c8906b0fd7e1a5596668fafa4f4986",
     "oppaat/kaamos-2026/index.md": "b76794f45eeb15d657a81451ad2f97bdaf21bb350c44ef9a7fc0a03d82c8e38d",
-    "oppaat/kauneimmat-joululaulut-2026/index.html": "c9c2d8dac492ca49c7fbdcbdfe84b7a25b6d7c0e63ece6876179e406412c551a",
+    "oppaat/kauneimmat-joululaulut-2026/index.html": "1cc03114f92ac08ff42540897ba350b3d0587dded4d24e7cc991ddaadd5379c1",
     "oppaat/kauneimmat-joululaulut-2026/index.md": "8e47260d7fbe24f490ddec350f104c8c5d81b5941748cd2966d8c651e1437af6",
     "oppaat/kelan-maksupaivat-2026-2027/index.html": "d59ad222baf4ba06a75296121a402c8bf68b9c46f2e7f41401725d0a713ddf56",
     "oppaat/kelan-maksupaivat-2026-2027/index.md": "5e4a3bc65e77fd0c6485bad34fc9b0dcf8f16b6228e2d127e7106d02360da348",
@@ -4936,12 +4631,12 @@
     "oppaat/koronarokotus-2026/index.html": "111c4ce3a6e19654bcb0d0d1f85d668c3b30f133458b0b27346d1da1c2e0d092",
     "oppaat/koronarokotus-2026/index.md": "559769a877b65f5abdeaa7471dc794d0bd54b3f202b0cefbbcebc6fbb94d1b5e",
     "oppaat/koulujen-loma-ajat-2026-2027/hiihtoloma-2027.csv": "62a3f92cad4f811cf2491ab8847094ce9b6f8473628abf7e1a6e45f80db5a291",
-    "oppaat/koulujen-loma-ajat-2026-2027/index.html": "fc9beefd45b73698a3994b789ecc41864e62670ecd598b17c117ea96299f6e27",
+    "oppaat/koulujen-loma-ajat-2026-2027/index.html": "c9b1573121a6387e0e049011f47954585bec8d12da9b16beee1e444a53dfc6f5",
     "oppaat/koulujen-loma-ajat-2026-2027/index.md": "7f387fada3d35f3e964857dad4b48906dacb708641f5a52ebfa5ebea84bb8d49",
     "oppaat/kunnallisvero-2027/index.html": "6622cbaab3552bdf3d473794098e563c596bacc4a72ccbe3a1e8a79e532df031",
     "oppaat/kunnallisvero-2027/index.md": "c055e88d3099c5b85ab3f7752ff47c2df550f30036b10413b6d20c634336f6ca",
     "oppaat/kunnallisvero-2027/kunnallisvero-2027.csv": "a989f10dc4acb870c8ac4e3984dbfcaa32015f13f7dad8b66be8734cb0a78485",
-    "oppaat/laskettelukausi-2026-2027/index.html": "7fa61964ca8fc8ed53026ad8954d8ece0f7332673b457a5817143ee577f5ef69",
+    "oppaat/laskettelukausi-2026-2027/index.html": "769d2307d20bdf57aa80404b92bc37e5e4bb65764c76fe0815194ccf3a573902",
     "oppaat/laskettelukausi-2026-2027/index.md": "87d04ee23ba54dbf6a303cda402205ea753c0e2bfac733ffe52f544370bfdad9",
     "oppaat/liputuspaivat-2026/index.html": "af8c837c8d969472f4f0f92b51250db0f0bbc6b7fb101f082621e6ef1f6d5f83",
     "oppaat/liputuspaivat-2026/index.md": "e5746347b84cc8ae79694319a9ca353caa475e4acf4adc4aa55615842885d854",
@@ -4963,7 +4658,7 @@
     "oppaat/talvirenkaat-2026/index.md": "b664fd0e560214b5f031f9d3a964f2c789b7f13ae0c34fd4aa8990823f7b8e5d",
     "oppaat/taysikuu-2026-2027/index.html": "4ba07ba769293d89bfa8a2867ce51e102fb0cba39b982542f9e1fa917cad404d",
     "oppaat/taysikuu-2026-2027/index.md": "133e5d73c30e3f4a9db07525333afb2792353ba4fb0ed1de4a7d8979b531d838",
-    "oppaat/uudenvuoden-ilotulitukset-2026/index.html": "0556b39f84308ea6f4b6d0abeb4790ba9b90529a144a41a3030004c80a96205b",
+    "oppaat/uudenvuoden-ilotulitukset-2026/index.html": "36ce9ed3c04c09e44cfac2982373863fa1692a3a8703d7c70c87531def050321",
     "oppaat/uudenvuoden-ilotulitukset-2026/index.md": "a660777f53ccd22675c5c83a71627298048d590850a063aaf70498aad4820d4a",
     "oppaat/uudenvuoden-ilotulitukset-2026/muutokset.xml": "2562bd5a4b33e386c4e12ea05915a5705fca114d310f1c2e27f80f0b3dd20c5e",
     "oppaat/valityspalkkiot-2026/index.html": "b353e4b6a684eb6cd8c48de0f0ae761a3cd84c0b4cda69dee8f50ffa9ec87e58",
@@ -4974,16 +4669,16 @@
     "oppaat/veronpalautus-2026/index.html": "92a8262eb7e1f9f825965761132709c31293c1f09767d982955de7f435250788",
     "oppaat/veronpalautus-2026/index.md": "38291ddb7cb36a4c3a10c471c592601a1b2d3f2c07ce6a0126d9efff0428f1aa",
     "robots.txt": "6dc23d5568c5bc8604aa1f40cc531e4ba269d6434cad28e660c4d327f2527a13",
-    "rss.xml": "4f416be5cc4f5d6ac99286dedf3855c6f43166a97de9520a9c97b29895b68845",
+    "rss.xml": "457b0cbc383811c2fefde036b6815907858cdfdde59d70b941f4e58e515b49b1",
     "seuraa/index.html": "9d9c9d52563a23f02666b72733272cf6556f06440c2e895dc39d36d8a0703eda",
     "sitemap-poistuvat.xml": "c1ba197b6d1a14df969ea73ad255bb40080c9fa122bb9afbda3ba0b6e081b121",
-    "sitemap.xml": "69f7f8f99938e0d2bf022f4b9b5440eaea8e5d8893e798818647156d4c06ff1b",
+    "sitemap.xml": "aad482c0945885987e0e642a941033d38b3dd89acd75ef67b5b0db5cc83458ab",
     "syysloma-2026/index.html": "c9ebaf6c361f1a0173856ad05437535b7d618a98b03c21b288c6856e918324a2",
     "talous/menetelma/index.html": "197f06cb663e8d309c247a08d82d5c2617e6b7a2a96e82ace98e16f6ce825a81",
-    "tanaan/index.html": "1e7b27c27fcb6b36934e92baa8b43053c748b8401af7fa606f49bd915e16c541",
+    "tanaan/index.html": "f53a1c93f032a33784365b32b571d25a63298c1926da9d347a78b320dd4b2145",
     "tietoja/index.html": "3f71a5ba8ffefa9cc93648628ad89900cb6205caf8162f05ae1f32c80709302c",
     "tietosuoja/index.html": "b7af1cb8beb3e2ecec8916a14703f50983718facc54ad8e3441080af8d31617b",
-    "tuoreimmat/index.html": "6e06c7d9105346f9d4d3e721d94e403cafa1b06e305647ccc2afcee48bb96fc0",
+    "tuoreimmat/index.html": "25d24b203e5d259781117d7f9193b5113e2ca9bf1d68a5deb77f84fac8361c10",
     "tuoreimmat/sivu/10/index.html": "19c901afdf58fee7ec7edf4f7a9e9f4daa77ae12c04464df1bd702c333a52646",
     "tuoreimmat/sivu/11/index.html": "0d3cff8f5b0d12bad17661a303563c7f2c5768c04f04bcdbc9525b7c09043dca",
     "tuoreimmat/sivu/12/index.html": "15a77c4965ff813b91e51878c7cf2b2ea9e2d3a58c915820668359b7a166b96d",
@@ -5998,6 +5693,7 @@
     "uutiset/poliisi-pyytaa-vihjeita-pihlajamaen-ryoston-epaillysta-8df845949796/index.html": "92c603e0254c2ae39f3a6ce172795aa24af22fdb78af50ccea12f43259bee16e",
     "uutiset/poliisi-selvitti-traktorien-gps-laitteiden-varkaussarjan-464a902644e2/index.html": "b6fcf1325a1404f38a7daaf1180f2c8e7f88b0f04336e0677e372aea7a447a5b",
     "uutiset/poliisi-teki-karkotuspaatoksen-raumalla-nahdysta-sudesta-412af7592503/index.html": "97e805f4ad29d43637d9116c42b49b28da2e81c06ae2c96c41ea5df3f9d31a84",
+    "uutiset/poliisi-tutkii-epailtya-henkirikosta-vantaan-havukoskella-8d08cc5cde68/index.html": "01cf5aa68a94377a86cca0366c98389ffe7b7dc57182172e71151d620534d569",
     "uutiset/poliisi-tutkii-parvekelasien-rikkomista-vantaalla-350e802e0c3c/index.html": "7516e9cdae50547f467c6cd73d9821922cf005dd6a64ffc3e4af292295efea11",
     "uutiset/poliisi-tutkii-tapon-yritysta-turun-varissuolla-1f883cef9a09/index.html": "4c9bd41b837a39bcad4816bc27d4e1de151f82f1586055e030efddc5ccb6edb3",
     "uutiset/poliisi-varoittaa-loppuvuoden-verkkohuijauksista-8f86832af8e5/index.html": "674f2e1e4561c4158ff8a6de2a3673c0c375b7ea933ccc361d20c3834529afb7",
@@ -6503,143 +6199,130 @@
     "uutiset/zelenskyin-vierailu-katkaisee-liikennetta-helsingissa-6d2e6fa949b4/index.html": "3b9ac03ab046e8930241bdbb5e8a6826906da5fde5bc4242baf7a5a48e029eba",
     "uutiset/zelenskyin-vierailu-paattyi-liikenne-palautuu-normaaliksi-6fab564c2db2/index.html": "acdc74111e5a17106aef8f4167987186420b0661aac668620abe10792c77d250"
   },
-  "schema_version": 4,
-  "release_kind": "site_refresh",
-  "anchor_job_id": "cde62c6af605851f2f6cca0af3a73c50adcf73804893f49ce3be4841883bdc3a",
-  "anchor_article_file": "uutiset/yhta-vahingoitettiin-teraaseella-tampereen-keskustorilla-cde62c6af605/index.html",
-  "style_sha256": "664f5449fc9cf42fe9dd482621fc33809385d2750fbf4262789ecc39bbf6e66b",
+  "schema_version": 2,
   "packet": {
     "fixture": false,
     "image": {
-      "alt": "Kuvituskuva: Kivetyn aukion laidalla on vaalea koristeellinen rakennus, jonka keskellä kohoaa kellotorni.",
-      "caption": "Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.",
+      "alt": "AI-generoitu kuva: Tumma älypuhelin lepää vinottain puisella pöydällä, ja sen sammutettu näyttö heijastaa hieman sivulta tulevaa valoa.",
+      "attempts": 1,
+      "caption": "AI-generoitu kuva. Ei valokuva tapahtumasta.",
       "classifier_output": {
         "category": "Kotimaa",
         "concepts": [
           {
-            "depictable_scene": "Yleisnäkymä Tampereen Keskustorin kivetylle aukiolle, jota reunustavat keskustan vanhat kivirakennukset. Aukiolla voi näkyä kaukaa kuvattuja jalankulkijoita tavallisessa arkitilanteessa.",
+            "depictable_scene": "Lähikuva pysäköidyn poliisiauton katolla olevasta sinisestä hälytysvalopaneelista ulkona päivänvalossa. Valopaneeli ja auton katon reuna ovat tarkkoina etualalla, ja taustalla näkyy epätarkkana tavallinen asuinalueen katu.",
             "must_avoid": [
-              "violence, weapons or blood",
-              "injured people",
-              "identifiable faces in close-up",
-              "festival or market crowds",
-              "another city's square"
+              "people, faces, hands or body parts",
+              "victim, blood or weapons",
+              "readable text, logos or licence plates",
+              "identifiable real location",
+              "charts, graphs, bars and curves"
             ],
             "must_show": [
-              "open paved city square",
-              "historic stone buildings around the square"
+              "blue emergency light bar on car roof"
             ],
             "rank": 1,
             "safe_to_generate": false,
             "search_queries": [
-              "Tampere Keskustori",
-              "Tampereen Keskustori aukio",
-              "Tampere Central Square Finland",
-              "Keskustori Tampere old buildings"
+              "poliisiauto sinivalot",
+              "Finnish police car",
+              "police car blue light bar",
+              "poliisiauto Suomi"
             ],
-            "subject": "Tampereen Keskustorilla avautuva aukio ja sitä reunustavat rakennukset"
+            "subject": "Poliisi: poliisiauton siniset hälytysvalot"
           },
           {
-            "depictable_scene": "Tumma henkilöauto seisoo pysäköitynä asfaltoidun kadun reunassa talvi-iltapäivän himmeässä valossa. Auton katolla on pieni, tasaisen keltaisena hohtava valokupu, joka on kuvan tarkka keskipiste, ja taustalla kaupunkikadun rakennukset näkyvät epäterävinä.",
+            "depictable_scene": "Todellinen yleiskuva Vantaan Havukosken kerrostaloalueesta ulkoa kuvattuna: asuinkerrostaloja ja niiden välistä piha- tai katuympäristöä.",
             "must_avoid": [
-              "people, faces, hands or other body parts",
-              "weapons, blood or broken glass",
-              "police tape or crime scene staging",
-              "readable text, logos or licence plates",
-              "recognisable real buildings",
+              "identifiable people",
+              "victim, blood or weapons",
+              "implying a specific building is the crime scene",
+              "buildings from another city presented as Havukoski"
+            ],
+            "must_show": [
+              "residential apartment blocks"
+            ],
+            "rank": 2,
+            "safe_to_generate": false,
+            "search_queries": [
+              "Havukoski Vantaa",
+              "Havukoski kerrostalot",
+              "Havukoski apartment buildings",
+              "Kytötie Vantaa"
+            ],
+            "subject": "Vantaan Havukoskella sijaitseva asuinalue"
+          },
+          {
+            "depictable_scene": "Tumma älypuhelin lepää näyttö sammutettuna yksivärisellä puupöydällä. Pehmeä päivänvalo tulee sivusta ja piirtää esiin puhelimen reunat ja pöydän puunsyyt.",
+            "must_avoid": [
+              "people, faces, hands or body parts",
+              "readable text, phone numbers or logos",
+              "victim, blood or weapons",
               "charts, graphs, bars and curves"
             ],
             "must_show": [
-              "small glowing yellow light box on car roof",
-              "parked dark sedan car"
-            ],
-            "rank": 2,
-            "safe_to_generate": true,
-            "search_queries": [
-              "taxi roof light",
-              "taksi Tampere",
-              "parked taxi car street",
-              "taksin kattovalo"
-            ],
-            "subject": "Kahden taksinkuljettajan väliseen asiaan liittyvä pysäköity taksi"
-          },
-          {
-            "depictable_scene": "Suomalainen poliisiauto seisoo pysäköitynä kaupunkikadulla, ja sen sinivalkoinen maalaus ja katon hälytysvalot näkyvät selvästi.",
-            "must_avoid": [
-              "arrest scenes or violence",
-              "injured people",
-              "identifiable faces",
-              "weapons or blood",
-              "foreign police vehicles"
-            ],
-            "must_show": [
-              "Finnish police car with blue and white livery",
-              "emergency lights on car roof"
+              "smartphone with dark screen on table"
             ],
             "rank": 3,
-            "safe_to_generate": false,
+            "safe_to_generate": true,
             "search_queries": [
-              "poliisiauto Tampere",
-              "Finnish police car",
-              "suomalainen poliisiauto",
-              "police car Finland street"
+              "älypuhelin pöydällä",
+              "smartphone on wooden table",
+              "mobile phone dark screen"
             ],
-            "subject": "Poliisin tutkinta: suomalainen poliisiauto"
+            "subject": "Vihjeitä puhelimitse: puhelin pöydällä"
           }
         ],
         "version": "article-first-v1"
       },
-      "credit": "Photo by Bipin K on Unsplash",
-      "depicted": null,
-      "generated": false,
-      "hotlink": true,
-      "license": "Unsplash License",
-      "license_url": "https://unsplash.com/license",
+      "credit": "AI-kuvitus",
+      "depicted": "A dark smartphone with a black, unlit screen rests diagonally on a wooden table in soft daylight. No people, readable text or logos are visible.",
+      "generated": true,
+      "license": "AI-generated image",
+      "license_url": "https://uutistenlukija.fi/ai-kuvat/",
+      "local_path": "media/41418df25c9b2bee89564ba57fc898d0a424afe4f153540c35b935ab7f9438e4.jpg",
+      "model": "codex-oauth:gpt-image-2",
       "pixel_review": {
-        "alt_fi": "Kivetyn aukion laidalla on vaalea koristeellinen rakennus, jonka keskellä kohoaa kellotorni.",
+        "alt_fi": "Tumma älypuhelin lepää vinottain puisella pöydällä, ja sen sammutettu näyttö heijastaa hieman sivulta tulevaa valoa.",
         "approved": true,
-        "article_text_sha256": "e7e3de862d360efda7df46379db070f619a676c6596b0b59392f4c6b4e94744a",
-        "concept_sha256": "7b63723ce67598fe053baddc61d52b6a25478807a7602a5f4c61d504a412c347",
-        "description": "An open paved square fronts a large pale historic building with arched windows, a central clock tower and ornate stonework. A fountain, flagpoles, street lamps and several distant pedestrians are visible.",
-        "face_audit": {
-          "children_faces_present": false,
-          "reason": "Eleven people are visible, but their faces are too small, obscured, or turned away to show recognizable features. No child faces are discernible.",
-          "recognizable_faces_present": false,
-          "visible_people_count": 11
-        },
-        "fit_score": 9,
-        "image_sha256": "7f24fdce095b6a0304f0d14dc0169f991582dd3992a2e3be5ac859a81993d647",
+        "article_text_sha256": "c101ba18dc250bddc625523e857220f6ce40c7cbde00a933c5642d2a48e39367",
+        "concept_sha256": "fc660da7bba50a62f184a37feab2e8c933766dc09691937580a3f3740f6df294",
+        "description": "A dark smartphone with a black, unlit screen rests diagonally on a wooden table in soft daylight. No people, readable text or logos are visible.",
+        "fit_score": 8,
+        "image_sha256": "41418df25c9b2bee89564ba57fc898d0a424afe4f153540c35b935ab7f9438e4",
         "model": "codex-oauth:gpt-6.1-sol",
         "must_show_visible": [
-          true,
           true
         ],
-        "no_people": false,
-        "reason": "The recognizable Tampere Old Town Hall and the paved Keskustori foreground provide a strong exact venue fit for the article and selected concept. Both required elements are clearly visible. The photograph provides location context without claiming to show the assault; no violence, injuries or close-up faces are visible.",
-        "reviewed_at": "2026-12-31T13:25:48.725562+00:00"
+        "no_people": true,
+        "reason": "The scene matches the selected concept and illustrates the article's explicit request for telephone tips without claiming to document the suspected homicide. Its relationship to the article is limited to that contact method.",
+        "reviewed_at": "2026-12-31T21:02:22.582406+00:00",
+        "text_audit": {
+          "examples": [],
+          "readable_text_present": false
+        }
       },
       "pixels": {
-        "height": 1152,
+        "height": 1024,
         "mode": "RGB",
-        "variance": 4756.7,
+        "variance": 10271.2,
         "width": 1536
       },
+      "prompt_sha256": "b7893148228c0d6356574886dabf4181650a8dc624a8593b2e141c66818f3478",
+      "prompt_version": "imagery-v4-article-first-exact-concept",
       "relevance_check": {
         "accepted": true,
-        "evidence": "An open paved square fronts a large pale historic building with arched windows, a central clock tower and ornate stonework. A fountain, flagpoles, street lamps and several distant pedestrians are visible.",
+        "evidence": "Tumma älypuhelin lepää näyttö sammutettuna yksivärisellä puupöydällä. Pehmeä päivänvalo tulee sivusta ja piirtää esiin puhelimen reunat ja pöydän puunsyyt.",
         "matched": [
-          "building",
-          "historic",
-          "open",
-          "paved",
-          "square"
+          "smartphone with dark screen on table"
         ],
-        "method": "vision",
-        "reason": "Exact-pixel full-article score meets the 8/10 threshold"
+        "method": "generation",
+        "reason": "generated from the accepted scene"
       },
+      "review_note": "Tekoälyn tuottama kuva vastaa valittua konkreettista aihetta. Artikkeli kertoo selvästi, ettei kuva ole valokuva tapahtumasta. Kuva ei esitä tunnistettavaa todellista henkilöä.",
       "selection_evidence": {
-        "article_text_sha256": "e7e3de862d360efda7df46379db070f619a676c6596b0b59392f4c6b4e94744a",
-        "decision_sha256": "1553947e1e62eb7bac336f7131b96992146dfdd3d74035f634b2bba6f7c09f20",
+        "article_text_sha256": "c101ba18dc250bddc625523e857220f6ce40c7cbde00a933c5642d2a48e39367",
+        "decision_sha256": "841f9716c8987efd5eda2b417816f06305896a968e2b866cfc47e86cf44690d2",
         "minimum_real_fit": 8,
         "searches": [
           {
@@ -6648,29 +6331,75 @@
             "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "Tampere Keskustori",
-              "Tampereen Keskustori aukio",
-              "Tampere Central Square Finland"
+              "poliisiauto sinivalot",
+              "Finnish police car",
+              "police car blue light bar"
             ]
           },
           {
             "candidates": [
               {
-                "approved": true,
-                "fit_score": 9,
-                "image_sha256": "7f24fdce095b6a0304f0d14dc0169f991582dd3992a2e3be5ac859a81993d647",
+                "approved": false,
+                "fit_score": 4,
+                "image_sha256": "5cbb0968ef0633e18147fb97ec113e02336fc849ede3ec2b820d514af7d45403",
                 "license": "Unsplash License",
-                "reason": "The recognizable Tampere Old Town Hall and the paved Keskustori foreground provide a strong exact venue fit for the article and selected concept. Both required elements are clearly visible. The photograph provides location context without claiming to show the assault; no violence, injuries or close-up faces are visible.",
-                "source_url": "https://unsplash.com/photos/a-large-building-with-a-flag-on-top-of-it-Jz79BPXCZvk?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The vehicle provides only general police context for the Finnish homicide investigation. Its markings do not establish a connection to the investigating police force or location. The selected concept requires a blue emergency light bar on the roof, which is absent; prominent lettering and a logo also conflict with the concept. One or more required ",
+                "source_url": "https://unsplash.com/photos/a-yellow-car-with-a-black-tire-XIxycwhEQzg?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 4,
+                "image_sha256": "a8206169acead39ac0b3e873f7ecd9ef15921674d6066bd1c7bb52a8a68b8928",
+                "license": "Unsplash License",
+                "reason": "The sign has a broad police-related connection to the investigation, but it does not depict the selected scene: no car roof or blue emergency light bar is visible. Readable text and an emblem also conflict with the concept's exclusions, and nothing visible connects it to the reported location. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/blue-and-white-stop-sign-vCJY3RqZ-eQ?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 4,
+                "image_sha256": "331f2e472de77a97bad22010a1bee32099b31780c57607af6a56a784ea4fa904",
+                "license": "Unsplash License",
+                "reason": "The blue roof light bar is visible, but the main subject is the whole marked police car rather than a close-up of the light bar. Readable Indonesian police markings do not establish a connection to the Finnish homicide investigation. People, prominent logos and readable text also conflict with the selected concept.",
+                "source_url": "https://unsplash.com/photos/a-car-with-a-logo-on-it-JNSGiYMkbRA?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 5,
+                "image_sha256": "2d582aa80b84994b85b8efe19d8769262887079afef7c35a049bf609882713e0",
+                "license": "Unsplash License",
+                "reason": "The uniform relates broadly to the article's police investigation, but the selected scene requires a blue emergency light bar on a car roof, which is absent. A person and readable lettering are also visible despite the concept's exclusions. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/a-police-officer-with-politia-on-their-back-SVoJriRuJZo?utm_source=uutistenlukija&utm_medium=referral"
               }
             ],
             "concept_rank": 1,
-            "outcome": "accepted",
+            "outcome": "no_qualifying_candidate",
             "provider": "unsplash",
             "queries": [
-              "Tampere Keskustori",
-              "Tampereen Keskustori aukio",
-              "Tampere Central Square Finland"
+              "poliisiauto sinivalot",
+              "Finnish police car",
+              "police car blue light bar"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 1,
+            "outcome": "no_qualifying_candidate",
+            "provider": "wikimedia",
+            "queries": [
+              "poliisiauto sinivalot",
+              "Finnish police car",
+              "police car blue light bar"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 1,
+            "outcome": "no_qualifying_candidate",
+            "provider": "google",
+            "queries": [
+              "poliisiauto sinivalot",
+              "Finnish police car",
+              "police car blue light bar"
             ]
           },
           {
@@ -6679,108 +6408,141 @@
             "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "taxi roof light",
-              "taksi Tampere",
-              "parked taxi car street"
+              "Havukoski Vantaa",
+              "Havukoski kerrostalot",
+              "Havukoski apartment buildings"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 2,
+            "outcome": "no_qualifying_candidate",
+            "provider": "unsplash",
+            "queries": [
+              "Havukoski Vantaa",
+              "Havukoski kerrostalot",
+              "Havukoski apartment buildings"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 2,
+            "outcome": "no_qualifying_candidate",
+            "provider": "wikimedia",
+            "queries": [
+              "Havukoski Vantaa",
+              "Havukoski kerrostalot",
+              "Havukoski apartment buildings"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 2,
+            "outcome": "no_qualifying_candidate",
+            "provider": "google",
+            "queries": [
+              "Havukoski Vantaa",
+              "Havukoski kerrostalot",
+              "Havukoski apartment buildings"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 3,
+            "outcome": "no_qualifying_candidate",
+            "provider": "pexels",
+            "queries": [
+              "älypuhelin pöydällä",
+              "smartphone on wooden table",
+              "mobile phone dark screen"
             ]
           },
           {
             "candidates": [
               {
                 "approved": false,
-                "fit_score": 7,
-                "image_sha256": "b9cf8486e21902857e1433de390276f103f42ba6cfd3555b91bdbb54d616fb18",
+                "fit_score": 4,
+                "image_sha256": "5617ddd34d81e0425d1e90da50823820e51ca6298407715fdd1449ed798b8b5d",
                 "license": "Unsplash License",
-                "reason": "The taxi sign relates concretely to the article's account involving two taxi drivers, but the close crop does not show a parked dark sedan or establish whether the car is parked. The prominent readable TAXI text also conflicts with the selected concept's text restriction. The image does not document the reported incident. One or more required conce",
-                "source_url": "https://unsplash.com/photos/yellow-taxi-light-sign-kYbYIWdJRh0?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The screen is light rather than dark, so the required concept element is absent. A generic phone only loosely relates to the request for telephone tips and does not concretely illustrate the suspected homicide or police investigation. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/smartphone-with-blank-screen-on-wood-J82GxqnwKSs?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
-                "fit_score": 6,
-                "image_sha256": "5ba3c94b3387e5a6e2b62063b670ebc27a9095f0e074d5ac80cbc290400efb98",
+                "fit_score": 4,
+                "image_sha256": "54716bdb6a0e4b14f240c0483f3246c903ac72c54aef21fc587a3dd72a79a2ce",
                 "license": "Unsplash License",
-                "reason": "The taxi sign relates concretely to the article's account involving two taxi drivers, but the selected scene requires a parked dark sedan. Only a light-colored car roof is visible, parking cannot be established, and the prominent readable TAXI text violates the concept's text restriction. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/yellow-and-black-taxi-sign-Eux9o_XFEEg?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The phone offers only a broad connection to the article's request for telephone tips and does not illustrate the suspected homicide or police investigation. Its bright white screen also fails the selected concept's requirement for a dark screen. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/white-iphone-5-c-on-brown-wooden-table-sFNLIUsQBFA?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
-                "fit_score": 6,
-                "image_sha256": "15c30ec10419a73a80c1eaae6758e8890c1cf8cff00199b3cea30b5928979aed",
+                "fit_score": 5,
+                "image_sha256": "eb7818e7691418807ffeafc35208190d6aa631caf8225da599ae7b2f1c893f7c",
                 "license": "Unsplash License",
-                "reason": "The taxi sign relates concretely to the article's account involving two taxi drivers, but the selected scene requires a parked dark sedan, which is not visible. The sign is not clearly glowing. Readable text and a background person also conflict with the concept's exclusions. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/yellow-and-black-taxi-sign-tCui8CbjsNs?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The required smartphone with a dark screen on a table is visible, but the cluttered scene has only a generic connection to the article's request for telephone tips and does not concretely illustrate the suspected homicide or investigation. Visible body parts, text and logos also conflict with the selected concept's exclusions.",
+                "source_url": "https://unsplash.com/photos/water-bottles-and-smartphones-on-table-6GAW53cHApc?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
-                "fit_score": 6,
-                "image_sha256": "06bf0c63bfcad803b755824a148bbc4446d7f3af453c9413b71819beb9c0bdcf",
+                "fit_score": 5,
+                "image_sha256": "c954ac7347a8651a52bc4dfd1a5d853e37af4bc25f7a6d34eb9e13ec4989c3d1",
                 "license": "Unsplash License",
-                "reason": "The taxi concretely relates to the article's account involving two taxi drivers, but it does not document the incident. The selected concept requires a parked dark sedan; the visible car is light-coloured, and its parked status is unclear. Readable TAXI lettering and a background person also conflict with the concept's exclusions. One or more requi",
-                "source_url": "https://unsplash.com/photos/yellow-taxi-cab-on-road-during-night-time-re726QcSzzQ?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The required smartphone with a dark screen on a table is visible, but its relationship to the homicide article is only a generic reference to submitting tips by telephone. The scene does not concretely illustrate the investigation or its location, and the tabletop is not visibly wooden as described in the concept.",
+                "source_url": "https://unsplash.com/photos/smartphone-place-on-wireless-charger-on-table-BVPnKddgJ8E?utm_source=uutistenlukija&utm_medium=referral"
               }
             ],
-            "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
-            "provider": "unsplash",
-            "queries": [
-              "taxi roof light",
-              "taksi Tampere",
-              "parked taxi car street"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
-            "provider": "wikimedia",
-            "queries": [
-              "taxi roof light",
-              "taksi Tampere",
-              "parked taxi car street"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
-            "provider": "google",
-            "queries": [
-              "taxi roof light",
-              "taksi Tampere",
-              "parked taxi car street"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 3,
-            "outcome": "no_qualifying_candidate",
-            "provider": "pexels",
-            "queries": [
-              "poliisiauto Tampere",
-              "Finnish police car",
-              "suomalainen poliisiauto"
-            ]
-          },
-          {
-            "candidates": [],
             "concept_rank": 3,
             "outcome": "no_qualifying_candidate",
             "provider": "unsplash",
             "queries": [
-              "poliisiauto Tampere",
-              "Finnish police car",
-              "suomalainen poliisiauto"
+              "älypuhelin pöydällä",
+              "smartphone on wooden table",
+              "mobile phone dark screen"
             ]
           },
           {
-            "candidates": [],
+            "candidates": [
+              {
+                "approved": false,
+                "fit_score": 4,
+                "image_sha256": "26d53efeb0b90df3705389bbc800d3f1eddc91fe4ecb1611999ea9f5efb248aa",
+                "license": "CC0",
+                "reason": "The glass dominates the scene and obscures the phone, so a smartphone with a dark screen is not clearly visible as required. The objects do not concretely illustrate the suspected homicide; the phone provides only a weak contextual link to telephone tips. One or more required concept elements are not visible.",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Glass-smartphone-table.jpg"
+              },
+              {
+                "approved": false,
+                "fit_score": 6,
+                "image_sha256": "d06e7ed464a48c38c3cf0444ffe5a86056904391a110dbb56c7baf17e47ddb5c",
+                "license": "CC0",
+                "reason": "The smartphone matches the required object, but the glass dominates the scene and obscures much of the phone. The phone has only a contextual relationship to the article's request for telephone tips and does not concretely illustrate the suspected homicide or investigation.",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Glass-smartphone-table-2.jpg"
+              },
+              {
+                "approved": false,
+                "fit_score": 0,
+                "image_sha256": "d0fe204caf5960bb4539b10c69f3a43a9a82248428e78db28c5ff9aa7a85b2e5",
+                "license": "CC BY-SA 4.0",
+                "reason": "The visible scene is a dining table setting, unrelated to the suspected homicide or police appeal. No smartphone with a dark screen is visible; the dark object on the placemat is a cutlery handle. One or more required concept elements are not visible.",
+                "source_url": "https://commons.wikimedia.org/wiki/File:DZ6%202645%20An%20elegant%20table%20setting%20a%20sparkling%20wine%20glass%20catching%20the%20warm%20glow%20of%20a%20cozy%20dimly%20lit%20dining%20scene.jpg"
+              },
+              {
+                "approved": false,
+                "fit_score": 4,
+                "image_sha256": "c151aba7a4d6584451002b9d3b26cdd27a67e8f36de301ac79d4ac16ee154a89",
+                "license": "CC BY 2.0",
+                "reason": "The scene has only a broad connection to contacting police by phone or email and does not illustrate the suspected homicide or investigation. The smartphone is held with its screen lit, rather than resting on the table with a dark screen. Visible hands and a torso also conflict with the selected concept. One or more required concept elements are no",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Middle-aged%20woman%20working%20on%20laptop%20while%20holding%20smartphone%20at%20a%20wooden%20table.jpg"
+              }
+            ],
             "concept_rank": 3,
             "outcome": "no_qualifying_candidate",
             "provider": "wikimedia",
             "queries": [
-              "poliisiauto Tampere",
-              "Finnish police car",
-              "suomalainen poliisiauto"
+              "älypuhelin pöydällä",
+              "smartphone on wooden table",
+              "mobile phone dark screen"
             ]
           },
           {
@@ -6789,51 +6551,38 @@
             "outcome": "no_qualifying_candidate",
             "provider": "google",
             "queries": [
-              "poliisiauto Tampere",
-              "Finnish police car",
-              "suomalainen poliisiauto"
+              "älypuhelin pöydällä",
+              "smartphone on wooden table",
+              "mobile phone dark screen"
             ]
           }
         ],
         "selected": {
-          "concept_rank": 1,
-          "fit_score": 9,
-          "image_sha256": "7f24fdce095b6a0304f0d14dc0169f991582dd3992a2e3be5ac859a81993d647",
-          "kind": "real"
+          "concept_rank": 3,
+          "fit_score": 8,
+          "image_sha256": "41418df25c9b2bee89564ba57fc898d0a424afe4f153540c35b935ab7f9438e4",
+          "kind": "generated"
         },
         "version": "article-first-v1"
       },
-      "source_url": "https://unsplash.com/photos/a-large-building-with-a-flag-on-top-of-it-Jz79BPXCZvk?utm_source=uutistenlukija&utm_medium=referral",
-      "stock_provenance": {
-        "download_tracking": {
-          "successful": true,
-          "url": "https://api.unsplash.com/photos/Jz79BPXCZvk/download?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxfHxUYW1wZXJlJTIwQ2VudHJhbCUyMFNxdWFyZSUyMEZpbmxhbmR8ZW58MHwwfHx8MTc5ODcyMzUyNHww"
-        },
-        "image_url": "https://images.unsplash.com/photo-1641627669133-c1bd7d4879fd?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxfHxUYW1wZXJlJTIwQ2VudHJhbCUyMFNxdWFyZSUyMEZpbmxhbmR8ZW58MHwwfHx8MTc5ODcyMzUyNHww&w=1536&q=80&fm=jpg&fit=crop",
-        "photo_id": "Jz79BPXCZvk",
-        "photo_url": "https://unsplash.com/photos/a-large-building-with-a-flag-on-top-of-it-Jz79BPXCZvk?utm_source=uutistenlukija&utm_medium=referral",
-        "photographer": "Bipin K",
-        "photographer_url": "https://unsplash.com/@stardust100?utm_source=uutistenlukija&utm_medium=referral",
-        "provider": "unsplash",
-        "query": "Tampere Central Square Finland",
-        "retrieved_at": "2026-12-31T13:25:25Z"
-      },
-      "stock_provenance_sha256": "7f20b32d27da18dc7e28f09fcf41cbca5aa28febcbe3ae79a6f69e2220b3382d",
-      "url": "https://images.unsplash.com/photo-1641627669133-c1bd7d4879fd?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxfHxUYW1wZXJlJTIwQ2VudHJhbCUyMFNxdWFyZSUyMEZpbmxhbmR8ZW58MHwwfHx8MTc5ODcyMzUyNHww&w=1536&q=80&fm=jpg&fit=crop"
+      "sha256": "41418df25c9b2bee89564ba57fc898d0a424afe4f153540c35b935ab7f9438e4",
+      "source_url": "https://uutistenlukija.fi/ai-kuvat/",
+      "subject": "Vihjeitä puhelimitse: puhelin pöydällä",
+      "url": "https://uutistenlukija.fi/media/41418df25c9b2bee89564ba57fc898d0a424afe4f153540c35b935ab7f9438e4.jpg"
     },
     "publication_basis": {
       "policy": "official-text-v1",
       "policy_sha256": "e6e187c894b26bbafe14e2ba7f64b4f68d69be7673a929c4121d9b8e39e6e838",
-      "provider": "poliisi-sisa-suomi",
+      "provider": "poliisi-ita-uusimaa",
       "related_sources": 0,
-      "source_fields_sha256": "1361b3ba3a194763ada156dde4540c458d32a6ff7798c7609dfd264c9d081d32",
-      "source_sha256": "15506659f8fc7d53151eefb088a8f8b470d61f5f348417010cfa28264aaddca6"
+      "source_fields_sha256": "4dff1ea576bea280a84ba508ffb1691247d0ef3acab3175e675fb9bdc3f6ca9f",
+      "source_sha256": "569ef3ae890f61c13e0b289cd8056ed7b827953f1421557978ff8ba9f59092df"
     },
     "sources": [
       {
         "id": "A",
-        "published_at": "2026-12-31T11:45+0200",
-        "publisher": "Poliisi / Sisä-Suomen poliisilaitos",
+        "published_at": "2026-12-31T15:03+0200",
+        "publisher": "Poliisi / Itä-Uudenmaan poliisilaitos",
         "reuse": {
           "changes": "Itsenäinen suomenkielinen uutisteksti; lähteen tietoja on tiivistetty.",
           "license": "Poliisi.fi-sivuston käyttöehdot: tekstiaineiston käyttö ja linkitys sallittu hyvän tavan mukaisissa asiayhteyksissä lähde mainiten; kaupallinen, poliittinen ja uskonnollinen käyttö kielletty; kuvien käyttö edellyttää lupaa",
@@ -6841,18 +6590,18 @@
           "notice": "Lähde: Poliisi. Vain tekstiaineistoa; poliisin kuvia ei käytetä.",
           "url": "https://poliisi.fi/tietoa-sivustosta"
         },
-        "text": "Poliisi otti kiinni epäillyn tekijän Tampereen Keskustorilla keskiviikkona tapahtuneeseen väkivallantekoon.\nPoliisi sai keskiviikkona 30.12.2026 iltapäivällä hätäkeskuksesta ilmoituksen Tampereen Keskustorilla tapahtuneesta väkivallanteosta. Tilanteessa yhtä henkilöä vahingoitettiin teräaseella. Asianomistaja sai tilanteessa vammoja ja hänet toimitettiin tapahtumapaikalta saamaan tarvitsemaansa hoitoa.\nAlustavan tiedon mukaan kyseessä on ollut kahden taksikuskin välinen asia, eikä tilanteesta koitunut vaaraa sivullisille. Epäilty tekijä ja asianomistaja ovat noin 40-vuotiaita miehiä.\nPoliisi on ottanut kiinni yhden henkilön teosta epäiltynä. Poliisi tutkii tapausta alustavasti tapon yrityksenä. Rikosnimike voi muuttua esitutkinnan aikana.\nPoliisi jatkaa tapauksen tutkintaa.",
-        "title": "Poliisi tutkii tapon yritystä Tampereella",
-        "url": "https://poliisi.fi/-/poliisi-tutkii-tapon-yritysta-tampereella"
+        "text": "Itä-Uudenmaan poliisi tutkii epäiltyä henkirikosta Vantaan Havukoskella.\nItä-Uudenmaan poliisi sai tänään 31.12.2026 ilmoituksen mahdollisesta vakavasta väkivaltarikoksesta Vantaan Havukoskella. Teon epäillään tapahtuneen ulkoalueella Kytötien läheisyydessä noin kello 12.25.\nPoliisin tämänhetkisen käsityksen mukaan uhri ja epäilty ovat olleet tapahtumapaikalla samassa seurueessa. Poliisi on ottanut kiinni yhden henkilön tapaukseen liittyen.\nTapausta tutkitaan tällä hetkellä rikosnimikkeellä tappo, mutta rikosnimike voi muuttua tutkinnan edetessä.\n–Asian tutkinta on vasta aivan alkuvaiheessa, eikä epäillystä teosta voida sen vuoksi lausua julkisuuteen tämän enempää, kertoo rikoskomisario Sanna Rentola.\nPoliisi pyytää asiasta tietäviä ottamaan yhteyttä Itä-Uudenmaan poliisiin puhelimitse numeroon 050 3999026 tai sähköpostitse vakivalta.ita-uusimaa@poliisi.fi.",
+        "title": "Epäilty henkirikos Vantaalla",
+        "url": "https://poliisi.fi/-/epailty-henkirikos-vantaalla-1"
       }
     ],
-    "story_key": "url:https://poliisi.fi/-/poliisi-tutkii-tapon-yritysta-tampereella",
+    "story_key": "url:https://poliisi.fi/-/epailty-henkirikos-vantaalla-1",
     "supporting_documents": [
       {
         "id": "RIGHTS",
         "purpose": "text reuse permission; not news or image evidence",
-        "retrieved_at": "2026-12-31T13:24:36.394835+00:00",
-        "sha256": "ee126dbb9ab5f6853151b5483041c471dedd598eccf726e9c26c5dafe4a63b94",
+        "retrieved_at": "2026-12-31T20:58:49.573303+00:00",
+        "sha256": "24ada820dc789a0a759f2275254a43af22c021393fe8c86ba692b89a8300857a",
         "text": "Tekijänoikeudet tekstiin, kuviin ja muuhun sisältöön\nSivuston tekstiaineiston käyttö ja siihen linkitys on sallittu hyvän tavan mukaisissa asiayhteyksissä. Toivomme, että lähdetiedoksi merkitään Poliisi tai tarkemmin. Oikeudet sivustossa julkaistaviin teksti- ja kuva-aineistoihin ovat poliisilla. Sivuston kuvien käyttö edellyttää lupaa. Kuvia ei saa manipuloida tai muuttaa.\nAineiston tai kuvien käyttö on kielletty\nkaupalliseen, poliittiseen kuten vaalikampanja tai uskonnolliseen tarkoitukseen\nsopimattomalla tai hyvän tavan vastaisella tavalla.\nLisätietoja referenssioikeudesta poliisi.fi/referenssioikeus.\n",
         "url": "https://poliisi.fi/tietoa-sivustosta"
       }
@@ -6861,135 +6610,126 @@
   "draft": {
     "category": "Kotimaa",
     "image": {
-      "alt": "Kuvituskuva: Kivetyn aukion laidalla on vaalea koristeellinen rakennus, jonka keskellä kohoaa kellotorni.",
-      "caption": "Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.",
+      "alt": "AI-generoitu kuva: Tumma älypuhelin lepää vinottain puisella pöydällä, ja sen sammutettu näyttö heijastaa hieman sivulta tulevaa valoa.",
+      "attempts": 1,
+      "caption": "AI-generoitu kuva. Ei valokuva tapahtumasta.",
       "classifier_output": {
         "category": "Kotimaa",
         "concepts": [
           {
-            "depictable_scene": "Yleisnäkymä Tampereen Keskustorin kivetylle aukiolle, jota reunustavat keskustan vanhat kivirakennukset. Aukiolla voi näkyä kaukaa kuvattuja jalankulkijoita tavallisessa arkitilanteessa.",
+            "depictable_scene": "Lähikuva pysäköidyn poliisiauton katolla olevasta sinisestä hälytysvalopaneelista ulkona päivänvalossa. Valopaneeli ja auton katon reuna ovat tarkkoina etualalla, ja taustalla näkyy epätarkkana tavallinen asuinalueen katu.",
             "must_avoid": [
-              "violence, weapons or blood",
-              "injured people",
-              "identifiable faces in close-up",
-              "festival or market crowds",
-              "another city's square"
+              "people, faces, hands or body parts",
+              "victim, blood or weapons",
+              "readable text, logos or licence plates",
+              "identifiable real location",
+              "charts, graphs, bars and curves"
             ],
             "must_show": [
-              "open paved city square",
-              "historic stone buildings around the square"
+              "blue emergency light bar on car roof"
             ],
             "rank": 1,
             "safe_to_generate": false,
             "search_queries": [
-              "Tampere Keskustori",
-              "Tampereen Keskustori aukio",
-              "Tampere Central Square Finland",
-              "Keskustori Tampere old buildings"
+              "poliisiauto sinivalot",
+              "Finnish police car",
+              "police car blue light bar",
+              "poliisiauto Suomi"
             ],
-            "subject": "Tampereen Keskustorilla avautuva aukio ja sitä reunustavat rakennukset"
+            "subject": "Poliisi: poliisiauton siniset hälytysvalot"
           },
           {
-            "depictable_scene": "Tumma henkilöauto seisoo pysäköitynä asfaltoidun kadun reunassa talvi-iltapäivän himmeässä valossa. Auton katolla on pieni, tasaisen keltaisena hohtava valokupu, joka on kuvan tarkka keskipiste, ja taustalla kaupunkikadun rakennukset näkyvät epäterävinä.",
+            "depictable_scene": "Todellinen yleiskuva Vantaan Havukosken kerrostaloalueesta ulkoa kuvattuna: asuinkerrostaloja ja niiden välistä piha- tai katuympäristöä.",
             "must_avoid": [
-              "people, faces, hands or other body parts",
-              "weapons, blood or broken glass",
-              "police tape or crime scene staging",
-              "readable text, logos or licence plates",
-              "recognisable real buildings",
+              "identifiable people",
+              "victim, blood or weapons",
+              "implying a specific building is the crime scene",
+              "buildings from another city presented as Havukoski"
+            ],
+            "must_show": [
+              "residential apartment blocks"
+            ],
+            "rank": 2,
+            "safe_to_generate": false,
+            "search_queries": [
+              "Havukoski Vantaa",
+              "Havukoski kerrostalot",
+              "Havukoski apartment buildings",
+              "Kytötie Vantaa"
+            ],
+            "subject": "Vantaan Havukoskella sijaitseva asuinalue"
+          },
+          {
+            "depictable_scene": "Tumma älypuhelin lepää näyttö sammutettuna yksivärisellä puupöydällä. Pehmeä päivänvalo tulee sivusta ja piirtää esiin puhelimen reunat ja pöydän puunsyyt.",
+            "must_avoid": [
+              "people, faces, hands or body parts",
+              "readable text, phone numbers or logos",
+              "victim, blood or weapons",
               "charts, graphs, bars and curves"
             ],
             "must_show": [
-              "small glowing yellow light box on car roof",
-              "parked dark sedan car"
-            ],
-            "rank": 2,
-            "safe_to_generate": true,
-            "search_queries": [
-              "taxi roof light",
-              "taksi Tampere",
-              "parked taxi car street",
-              "taksin kattovalo"
-            ],
-            "subject": "Kahden taksinkuljettajan väliseen asiaan liittyvä pysäköity taksi"
-          },
-          {
-            "depictable_scene": "Suomalainen poliisiauto seisoo pysäköitynä kaupunkikadulla, ja sen sinivalkoinen maalaus ja katon hälytysvalot näkyvät selvästi.",
-            "must_avoid": [
-              "arrest scenes or violence",
-              "injured people",
-              "identifiable faces",
-              "weapons or blood",
-              "foreign police vehicles"
-            ],
-            "must_show": [
-              "Finnish police car with blue and white livery",
-              "emergency lights on car roof"
+              "smartphone with dark screen on table"
             ],
             "rank": 3,
-            "safe_to_generate": false,
+            "safe_to_generate": true,
             "search_queries": [
-              "poliisiauto Tampere",
-              "Finnish police car",
-              "suomalainen poliisiauto",
-              "police car Finland street"
+              "älypuhelin pöydällä",
+              "smartphone on wooden table",
+              "mobile phone dark screen"
             ],
-            "subject": "Poliisin tutkinta: suomalainen poliisiauto"
+            "subject": "Vihjeitä puhelimitse: puhelin pöydällä"
           }
         ],
         "version": "article-first-v1"
       },
-      "credit": "Photo by Bipin K on Unsplash",
-      "depicted": null,
-      "generated": false,
-      "hotlink": true,
-      "license": "Unsplash License",
-      "license_url": "https://unsplash.com/license",
+      "credit": "AI-kuvitus",
+      "depicted": "A dark smartphone with a black, unlit screen rests diagonally on a wooden table in soft daylight. No people, readable text or logos are visible.",
+      "generated": true,
+      "license": "AI-generated image",
+      "license_url": "https://uutistenlukija.fi/ai-kuvat/",
+      "local_path": "media/41418df25c9b2bee89564ba57fc898d0a424afe4f153540c35b935ab7f9438e4.jpg",
+      "model": "codex-oauth:gpt-image-2",
       "pixel_review": {
-        "alt_fi": "Kivetyn aukion laidalla on vaalea koristeellinen rakennus, jonka keskellä kohoaa kellotorni.",
+        "alt_fi": "Tumma älypuhelin lepää vinottain puisella pöydällä, ja sen sammutettu näyttö heijastaa hieman sivulta tulevaa valoa.",
         "approved": true,
-        "article_text_sha256": "e7e3de862d360efda7df46379db070f619a676c6596b0b59392f4c6b4e94744a",
-        "concept_sha256": "7b63723ce67598fe053baddc61d52b6a25478807a7602a5f4c61d504a412c347",
-        "description": "An open paved square fronts a large pale historic building with arched windows, a central clock tower and ornate stonework. A fountain, flagpoles, street lamps and several distant pedestrians are visible.",
-        "face_audit": {
-          "children_faces_present": false,
-          "reason": "Eleven people are visible, but their faces are too small, obscured, or turned away to show recognizable features. No child faces are discernible.",
-          "recognizable_faces_present": false,
-          "visible_people_count": 11
-        },
-        "fit_score": 9,
-        "image_sha256": "7f24fdce095b6a0304f0d14dc0169f991582dd3992a2e3be5ac859a81993d647",
+        "article_text_sha256": "c101ba18dc250bddc625523e857220f6ce40c7cbde00a933c5642d2a48e39367",
+        "concept_sha256": "fc660da7bba50a62f184a37feab2e8c933766dc09691937580a3f3740f6df294",
+        "description": "A dark smartphone with a black, unlit screen rests diagonally on a wooden table in soft daylight. No people, readable text or logos are visible.",
+        "fit_score": 8,
+        "image_sha256": "41418df25c9b2bee89564ba57fc898d0a424afe4f153540c35b935ab7f9438e4",
         "model": "codex-oauth:gpt-6.1-sol",
         "must_show_visible": [
-          true,
           true
         ],
-        "no_people": false,
-        "reason": "The recognizable Tampere Old Town Hall and the paved Keskustori foreground provide a strong exact venue fit for the article and selected concept. Both required elements are clearly visible. The photograph provides location context without claiming to show the assault; no violence, injuries or close-up faces are visible.",
-        "reviewed_at": "2026-12-31T13:25:48.725562+00:00"
+        "no_people": true,
+        "reason": "The scene matches the selected concept and illustrates the article's explicit request for telephone tips without claiming to document the suspected homicide. Its relationship to the article is limited to that contact method.",
+        "reviewed_at": "2026-12-31T21:02:22.582406+00:00",
+        "text_audit": {
+          "examples": [],
+          "readable_text_present": false
+        }
       },
       "pixels": {
-        "height": 1152,
+        "height": 1024,
         "mode": "RGB",
-        "variance": 4756.7,
+        "variance": 10271.2,
         "width": 1536
       },
+      "prompt_sha256": "b7893148228c0d6356574886dabf4181650a8dc624a8593b2e141c66818f3478",
+      "prompt_version": "imagery-v4-article-first-exact-concept",
       "relevance_check": {
         "accepted": true,
-        "evidence": "An open paved square fronts a large pale historic building with arched windows, a central clock tower and ornate stonework. A fountain, flagpoles, street lamps and several distant pedestrians are visible.",
+        "evidence": "Tumma älypuhelin lepää näyttö sammutettuna yksivärisellä puupöydällä. Pehmeä päivänvalo tulee sivusta ja piirtää esiin puhelimen reunat ja pöydän puunsyyt.",
         "matched": [
-          "building",
-          "historic",
-          "open",
-          "paved",
-          "square"
+          "smartphone with dark screen on table"
         ],
-        "method": "vision",
-        "reason": "Exact-pixel full-article score meets the 8/10 threshold"
+        "method": "generation",
+        "reason": "generated from the accepted scene"
       },
+      "review_note": "Tekoälyn tuottama kuva vastaa valittua konkreettista aihetta. Artikkeli kertoo selvästi, ettei kuva ole valokuva tapahtumasta. Kuva ei esitä tunnistettavaa todellista henkilöä.",
       "selection_evidence": {
-        "article_text_sha256": "e7e3de862d360efda7df46379db070f619a676c6596b0b59392f4c6b4e94744a",
-        "decision_sha256": "1553947e1e62eb7bac336f7131b96992146dfdd3d74035f634b2bba6f7c09f20",
+        "article_text_sha256": "c101ba18dc250bddc625523e857220f6ce40c7cbde00a933c5642d2a48e39367",
+        "decision_sha256": "841f9716c8987efd5eda2b417816f06305896a968e2b866cfc47e86cf44690d2",
         "minimum_real_fit": 8,
         "searches": [
           {
@@ -6998,29 +6738,75 @@
             "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "Tampere Keskustori",
-              "Tampereen Keskustori aukio",
-              "Tampere Central Square Finland"
+              "poliisiauto sinivalot",
+              "Finnish police car",
+              "police car blue light bar"
             ]
           },
           {
             "candidates": [
               {
-                "approved": true,
-                "fit_score": 9,
-                "image_sha256": "7f24fdce095b6a0304f0d14dc0169f991582dd3992a2e3be5ac859a81993d647",
+                "approved": false,
+                "fit_score": 4,
+                "image_sha256": "5cbb0968ef0633e18147fb97ec113e02336fc849ede3ec2b820d514af7d45403",
                 "license": "Unsplash License",
-                "reason": "The recognizable Tampere Old Town Hall and the paved Keskustori foreground provide a strong exact venue fit for the article and selected concept. Both required elements are clearly visible. The photograph provides location context without claiming to show the assault; no violence, injuries or close-up faces are visible.",
-                "source_url": "https://unsplash.com/photos/a-large-building-with-a-flag-on-top-of-it-Jz79BPXCZvk?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The vehicle provides only general police context for the Finnish homicide investigation. Its markings do not establish a connection to the investigating police force or location. The selected concept requires a blue emergency light bar on the roof, which is absent; prominent lettering and a logo also conflict with the concept. One or more required ",
+                "source_url": "https://unsplash.com/photos/a-yellow-car-with-a-black-tire-XIxycwhEQzg?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 4,
+                "image_sha256": "a8206169acead39ac0b3e873f7ecd9ef15921674d6066bd1c7bb52a8a68b8928",
+                "license": "Unsplash License",
+                "reason": "The sign has a broad police-related connection to the investigation, but it does not depict the selected scene: no car roof or blue emergency light bar is visible. Readable text and an emblem also conflict with the concept's exclusions, and nothing visible connects it to the reported location. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/blue-and-white-stop-sign-vCJY3RqZ-eQ?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 4,
+                "image_sha256": "331f2e472de77a97bad22010a1bee32099b31780c57607af6a56a784ea4fa904",
+                "license": "Unsplash License",
+                "reason": "The blue roof light bar is visible, but the main subject is the whole marked police car rather than a close-up of the light bar. Readable Indonesian police markings do not establish a connection to the Finnish homicide investigation. People, prominent logos and readable text also conflict with the selected concept.",
+                "source_url": "https://unsplash.com/photos/a-car-with-a-logo-on-it-JNSGiYMkbRA?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 5,
+                "image_sha256": "2d582aa80b84994b85b8efe19d8769262887079afef7c35a049bf609882713e0",
+                "license": "Unsplash License",
+                "reason": "The uniform relates broadly to the article's police investigation, but the selected scene requires a blue emergency light bar on a car roof, which is absent. A person and readable lettering are also visible despite the concept's exclusions. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/a-police-officer-with-politia-on-their-back-SVoJriRuJZo?utm_source=uutistenlukija&utm_medium=referral"
               }
             ],
             "concept_rank": 1,
-            "outcome": "accepted",
+            "outcome": "no_qualifying_candidate",
             "provider": "unsplash",
             "queries": [
-              "Tampere Keskustori",
-              "Tampereen Keskustori aukio",
-              "Tampere Central Square Finland"
+              "poliisiauto sinivalot",
+              "Finnish police car",
+              "police car blue light bar"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 1,
+            "outcome": "no_qualifying_candidate",
+            "provider": "wikimedia",
+            "queries": [
+              "poliisiauto sinivalot",
+              "Finnish police car",
+              "police car blue light bar"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 1,
+            "outcome": "no_qualifying_candidate",
+            "provider": "google",
+            "queries": [
+              "poliisiauto sinivalot",
+              "Finnish police car",
+              "police car blue light bar"
             ]
           },
           {
@@ -7029,108 +6815,141 @@
             "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "taxi roof light",
-              "taksi Tampere",
-              "parked taxi car street"
+              "Havukoski Vantaa",
+              "Havukoski kerrostalot",
+              "Havukoski apartment buildings"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 2,
+            "outcome": "no_qualifying_candidate",
+            "provider": "unsplash",
+            "queries": [
+              "Havukoski Vantaa",
+              "Havukoski kerrostalot",
+              "Havukoski apartment buildings"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 2,
+            "outcome": "no_qualifying_candidate",
+            "provider": "wikimedia",
+            "queries": [
+              "Havukoski Vantaa",
+              "Havukoski kerrostalot",
+              "Havukoski apartment buildings"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 2,
+            "outcome": "no_qualifying_candidate",
+            "provider": "google",
+            "queries": [
+              "Havukoski Vantaa",
+              "Havukoski kerrostalot",
+              "Havukoski apartment buildings"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 3,
+            "outcome": "no_qualifying_candidate",
+            "provider": "pexels",
+            "queries": [
+              "älypuhelin pöydällä",
+              "smartphone on wooden table",
+              "mobile phone dark screen"
             ]
           },
           {
             "candidates": [
               {
                 "approved": false,
-                "fit_score": 7,
-                "image_sha256": "b9cf8486e21902857e1433de390276f103f42ba6cfd3555b91bdbb54d616fb18",
+                "fit_score": 4,
+                "image_sha256": "5617ddd34d81e0425d1e90da50823820e51ca6298407715fdd1449ed798b8b5d",
                 "license": "Unsplash License",
-                "reason": "The taxi sign relates concretely to the article's account involving two taxi drivers, but the close crop does not show a parked dark sedan or establish whether the car is parked. The prominent readable TAXI text also conflicts with the selected concept's text restriction. The image does not document the reported incident. One or more required conce",
-                "source_url": "https://unsplash.com/photos/yellow-taxi-light-sign-kYbYIWdJRh0?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The screen is light rather than dark, so the required concept element is absent. A generic phone only loosely relates to the request for telephone tips and does not concretely illustrate the suspected homicide or police investigation. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/smartphone-with-blank-screen-on-wood-J82GxqnwKSs?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
-                "fit_score": 6,
-                "image_sha256": "5ba3c94b3387e5a6e2b62063b670ebc27a9095f0e074d5ac80cbc290400efb98",
+                "fit_score": 4,
+                "image_sha256": "54716bdb6a0e4b14f240c0483f3246c903ac72c54aef21fc587a3dd72a79a2ce",
                 "license": "Unsplash License",
-                "reason": "The taxi sign relates concretely to the article's account involving two taxi drivers, but the selected scene requires a parked dark sedan. Only a light-colored car roof is visible, parking cannot be established, and the prominent readable TAXI text violates the concept's text restriction. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/yellow-and-black-taxi-sign-Eux9o_XFEEg?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The phone offers only a broad connection to the article's request for telephone tips and does not illustrate the suspected homicide or police investigation. Its bright white screen also fails the selected concept's requirement for a dark screen. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/white-iphone-5-c-on-brown-wooden-table-sFNLIUsQBFA?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
-                "fit_score": 6,
-                "image_sha256": "15c30ec10419a73a80c1eaae6758e8890c1cf8cff00199b3cea30b5928979aed",
+                "fit_score": 5,
+                "image_sha256": "eb7818e7691418807ffeafc35208190d6aa631caf8225da599ae7b2f1c893f7c",
                 "license": "Unsplash License",
-                "reason": "The taxi sign relates concretely to the article's account involving two taxi drivers, but the selected scene requires a parked dark sedan, which is not visible. The sign is not clearly glowing. Readable text and a background person also conflict with the concept's exclusions. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/yellow-and-black-taxi-sign-tCui8CbjsNs?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The required smartphone with a dark screen on a table is visible, but the cluttered scene has only a generic connection to the article's request for telephone tips and does not concretely illustrate the suspected homicide or investigation. Visible body parts, text and logos also conflict with the selected concept's exclusions.",
+                "source_url": "https://unsplash.com/photos/water-bottles-and-smartphones-on-table-6GAW53cHApc?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
-                "fit_score": 6,
-                "image_sha256": "06bf0c63bfcad803b755824a148bbc4446d7f3af453c9413b71819beb9c0bdcf",
+                "fit_score": 5,
+                "image_sha256": "c954ac7347a8651a52bc4dfd1a5d853e37af4bc25f7a6d34eb9e13ec4989c3d1",
                 "license": "Unsplash License",
-                "reason": "The taxi concretely relates to the article's account involving two taxi drivers, but it does not document the incident. The selected concept requires a parked dark sedan; the visible car is light-coloured, and its parked status is unclear. Readable TAXI lettering and a background person also conflict with the concept's exclusions. One or more requi",
-                "source_url": "https://unsplash.com/photos/yellow-taxi-cab-on-road-during-night-time-re726QcSzzQ?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The required smartphone with a dark screen on a table is visible, but its relationship to the homicide article is only a generic reference to submitting tips by telephone. The scene does not concretely illustrate the investigation or its location, and the tabletop is not visibly wooden as described in the concept.",
+                "source_url": "https://unsplash.com/photos/smartphone-place-on-wireless-charger-on-table-BVPnKddgJ8E?utm_source=uutistenlukija&utm_medium=referral"
               }
             ],
-            "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
-            "provider": "unsplash",
-            "queries": [
-              "taxi roof light",
-              "taksi Tampere",
-              "parked taxi car street"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
-            "provider": "wikimedia",
-            "queries": [
-              "taxi roof light",
-              "taksi Tampere",
-              "parked taxi car street"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
-            "provider": "google",
-            "queries": [
-              "taxi roof light",
-              "taksi Tampere",
-              "parked taxi car street"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 3,
-            "outcome": "no_qualifying_candidate",
-            "provider": "pexels",
-            "queries": [
-              "poliisiauto Tampere",
-              "Finnish police car",
-              "suomalainen poliisiauto"
-            ]
-          },
-          {
-            "candidates": [],
             "concept_rank": 3,
             "outcome": "no_qualifying_candidate",
             "provider": "unsplash",
             "queries": [
-              "poliisiauto Tampere",
-              "Finnish police car",
-              "suomalainen poliisiauto"
+              "älypuhelin pöydällä",
+              "smartphone on wooden table",
+              "mobile phone dark screen"
             ]
           },
           {
-            "candidates": [],
+            "candidates": [
+              {
+                "approved": false,
+                "fit_score": 4,
+                "image_sha256": "26d53efeb0b90df3705389bbc800d3f1eddc91fe4ecb1611999ea9f5efb248aa",
+                "license": "CC0",
+                "reason": "The glass dominates the scene and obscures the phone, so a smartphone with a dark screen is not clearly visible as required. The objects do not concretely illustrate the suspected homicide; the phone provides only a weak contextual link to telephone tips. One or more required concept elements are not visible.",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Glass-smartphone-table.jpg"
+              },
+              {
+                "approved": false,
+                "fit_score": 6,
+                "image_sha256": "d06e7ed464a48c38c3cf0444ffe5a86056904391a110dbb56c7baf17e47ddb5c",
+                "license": "CC0",
+                "reason": "The smartphone matches the required object, but the glass dominates the scene and obscures much of the phone. The phone has only a contextual relationship to the article's request for telephone tips and does not concretely illustrate the suspected homicide or investigation.",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Glass-smartphone-table-2.jpg"
+              },
+              {
+                "approved": false,
+                "fit_score": 0,
+                "image_sha256": "d0fe204caf5960bb4539b10c69f3a43a9a82248428e78db28c5ff9aa7a85b2e5",
+                "license": "CC BY-SA 4.0",
+                "reason": "The visible scene is a dining table setting, unrelated to the suspected homicide or police appeal. No smartphone with a dark screen is visible; the dark object on the placemat is a cutlery handle. One or more required concept elements are not visible.",
+                "source_url": "https://commons.wikimedia.org/wiki/File:DZ6%202645%20An%20elegant%20table%20setting%20a%20sparkling%20wine%20glass%20catching%20the%20warm%20glow%20of%20a%20cozy%20dimly%20lit%20dining%20scene.jpg"
+              },
+              {
+                "approved": false,
+                "fit_score": 4,
+                "image_sha256": "c151aba7a4d6584451002b9d3b26cdd27a67e8f36de301ac79d4ac16ee154a89",
+                "license": "CC BY 2.0",
+                "reason": "The scene has only a broad connection to contacting police by phone or email and does not illustrate the suspected homicide or investigation. The smartphone is held with its screen lit, rather than resting on the table with a dark screen. Visible hands and a torso also conflict with the selected concept. One or more required concept elements are no",
+                "source_url": "https://commons.wikimedia.org/wiki/File:Middle-aged%20woman%20working%20on%20laptop%20while%20holding%20smartphone%20at%20a%20wooden%20table.jpg"
+              }
+            ],
             "concept_rank": 3,
             "outcome": "no_qualifying_candidate",
             "provider": "wikimedia",
             "queries": [
-              "poliisiauto Tampere",
-              "Finnish police car",
-              "suomalainen poliisiauto"
+              "älypuhelin pöydällä",
+              "smartphone on wooden table",
+              "mobile phone dark screen"
             ]
           },
           {
@@ -7139,79 +6958,67 @@
             "outcome": "no_qualifying_candidate",
             "provider": "google",
             "queries": [
-              "poliisiauto Tampere",
-              "Finnish police car",
-              "suomalainen poliisiauto"
+              "älypuhelin pöydällä",
+              "smartphone on wooden table",
+              "mobile phone dark screen"
             ]
           }
         ],
         "selected": {
-          "concept_rank": 1,
-          "fit_score": 9,
-          "image_sha256": "7f24fdce095b6a0304f0d14dc0169f991582dd3992a2e3be5ac859a81993d647",
-          "kind": "real"
+          "concept_rank": 3,
+          "fit_score": 8,
+          "image_sha256": "41418df25c9b2bee89564ba57fc898d0a424afe4f153540c35b935ab7f9438e4",
+          "kind": "generated"
         },
         "version": "article-first-v1"
       },
-      "source_url": "https://unsplash.com/photos/a-large-building-with-a-flag-on-top-of-it-Jz79BPXCZvk?utm_source=uutistenlukija&utm_medium=referral",
-      "stock_provenance": {
-        "download_tracking": {
-          "successful": true,
-          "url": "https://api.unsplash.com/photos/Jz79BPXCZvk/download?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxfHxUYW1wZXJlJTIwQ2VudHJhbCUyMFNxdWFyZSUyMEZpbmxhbmR8ZW58MHwwfHx8MTc5ODcyMzUyNHww"
-        },
-        "image_url": "https://images.unsplash.com/photo-1641627669133-c1bd7d4879fd?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxfHxUYW1wZXJlJTIwQ2VudHJhbCUyMFNxdWFyZSUyMEZpbmxhbmR8ZW58MHwwfHx8MTc5ODcyMzUyNHww&w=1536&q=80&fm=jpg&fit=crop",
-        "photo_id": "Jz79BPXCZvk",
-        "photo_url": "https://unsplash.com/photos/a-large-building-with-a-flag-on-top-of-it-Jz79BPXCZvk?utm_source=uutistenlukija&utm_medium=referral",
-        "photographer": "Bipin K",
-        "photographer_url": "https://unsplash.com/@stardust100?utm_source=uutistenlukija&utm_medium=referral",
-        "provider": "unsplash",
-        "query": "Tampere Central Square Finland",
-        "retrieved_at": "2026-12-31T13:25:25Z"
-      },
-      "stock_provenance_sha256": "7f20b32d27da18dc7e28f09fcf41cbca5aa28febcbe3ae79a6f69e2220b3382d",
-      "url": "https://images.unsplash.com/photo-1641627669133-c1bd7d4879fd?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHwxfHxUYW1wZXJlJTIwQ2VudHJhbCUyMFNxdWFyZSUyMEZpbmxhbmR8ZW58MHwwfHx8MTc5ODcyMzUyNHww&w=1536&q=80&fm=jpg&fit=crop"
+      "sha256": "41418df25c9b2bee89564ba57fc898d0a424afe4f153540c35b935ab7f9438e4",
+      "source_url": "https://uutistenlukija.fi/ai-kuvat/",
+      "subject": "Vihjeitä puhelimitse: puhelin pöydällä",
+      "url": "https://uutistenlukija.fi/media/41418df25c9b2bee89564ba57fc898d0a424afe4f153540c35b935ab7f9438e4.jpg"
     },
     "paragraphs": [
       {
         "source_ids": [
           "A"
         ],
-        "text": "Teon uhri sai vammoja, ja hänet toimitettiin Keskustorilta hoitoon. Sisä-Suomen poliisilaitoksen mukaan ilmoitus teosta tuli hätäkeskuksesta 30. joulukuuta."
+        "text": "Teon epäillään tapahtuneen ulkona Kytötien lähellä noin kello 12.25. Poliisi sai asiasta ilmoituksen samana päivänä."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Poliisin alustavan tiedon mukaan kyse oli kahden taksinkuljettajan välisestä asiasta. Sivullisille ei poliisin mukaan aiheutunut vaaraa."
+        "text": "Poliisin tämänhetkisen käsityksen mukaan uhri ja epäilty olivat paikalla samassa seurueessa. Tapausta tutkitaan tappona, mutta rikosnimike voi muuttua tutkinnan edetessä."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Tapauksen tutkinta jatkuu. Rikosnimike voi vielä muuttua esitutkinnan aikana."
+        "text": "Poliisi pyytää tapauksesta jotain tietäviä ottamaan yhteyttä. Vihjeitä voi antaa puhelimitse numeroon 050 3999026 tai sähköpostilla osoitteeseen vakivalta.ita-uusimaa@poliisi.fi."
       }
     ],
-    "summary": "Poliisi on ottanut kiinni yhden henkilön epäiltynä keskiviikkoiltapäivän väkivallanteosta ja tutkii tapausta alustavasti tapon yrityksenä.",
-    "title": "Yhtä vahingoitettiin teräaseella Tampereen Keskustorilla"
+    "summary": "Itä-Uudenmaan poliisi on ottanut kiinni yhden henkilön torstaina 31.12.2026 tapahtuneeksi epäiltyyn henkirikokseen liittyen. Tutkinta on vasta alussa.",
+    "title": "Poliisi tutkii epäiltyä henkirikosta Vantaan Havukoskella"
   },
   "review": {
     "approved": true,
-    "draft_sha256": "755d13aad6f1fe148a5e5204889e0c7dc7432ec2116360012eaaff9ca68002a1",
+    "draft_sha256": "d7e53402000c23352d9f1ab1ba4b5b9007499a1438d6476b8dd1f948918fde9a",
     "fixable": false,
     "reasons": [
-      "Uutisarvo: poliisin vahvistama vakava väkivallanteko, jota tutkitaan alustavasti tapon yrityksenä (lähde A), kuuluu vakavien tapahtumien poikkeukseen. Lyhyys, vertailun puuttuminen ja tilanteen päättyminen eivät siksi ole hylkäysperusteita.",
-      "Otsikko: teräaseella vahingoittaminen, yksi vahingoittunut ja Tampereen Keskustori ovat suoraan lähteessä A. Otsikko alittaa 60 merkin tavoitteen. Paikka tulee vasta lopussa ja alku 'Yhtä vahingoitettiin' on hieman kömpelö, mutta otsikko on täsmällinen eikä riko hylkäysehtoja.",
-      "Ingressi: yhden henkilön kiinniotto epäiltynä ja alustava rikosnimike tapon yritys vastaavat lähdettä A. Keskiviikkoiltapäivä perustuu siihen, että teko tapahtui keskiviikkona ja poliisi sai ilmoituksen iltapäivällä; ajoitus on lähteen kanssa yhteensopiva.",
-      "Kappale 1: uhrin vammat, toimittaminen tapahtumapaikalta hoitoon ja hätäkeskuksen ilmoitus 30. joulukuuta saavat tuen lähteestä A. Vammojen vakavuutta ei arvailla. Kappale ei toista ingressiä.",
-      "Kappale 2: tieto kahden taksinkuljettajan välisestä asiasta on säilytetty alustavana ja poliisin tietona. Myös tieto, ettei sivullisille aiheutunut vaaraa, on attribuoitu poliisille lähteen A mukaisesti. Motiivia tai syyllisyyttä ei päätellä.",
-      "Kappale 3: tutkinnan jatkuminen ja rikosnimikkeen mahdollinen muuttuminen esitutkinnassa ovat lähteessä A.",
-      "Yksityisyys: lähteen A maininnat osapuolten iästä ja sukupuolesta on jätetty pois, eikä nimiä tai kotipaikkaa kerrota. Taksinkuljettajan ammatti on poliisin itse julkaisema tapahtuman taustatieto, eikä se Tampereen kokoisessa kaupungissa yksin tunnista henkilöä.",
-      "Lukijahyöty ja jatko: käytännön tieto on poliisin arvio, ettei sivullisille aiheutunut vaaraa. Seuraavaa tarkistuspäivää ei ole tiedossa, sillä lähde A ei ilmoita sellaista; juttu ei keksi päivää eikä lupaa seurantaa.",
-      "Lähteet ja ajankohtaisuus: ainoa uutislähde on Sisä-Suomen poliisilaitoksen oma tiedote, julkaistu 31.12.2026 eli teon jälkeisenä päivänä. Kyse on poliisin ilmoittamista tiedoista, ei riippumattomasta vahvistuksesta, eikä luonnos väitä muuta. Kaikkien kappaleiden source_ids-viite A on oikea.",
-      "Tekstin oikeudet: RIGHTS-asiakirja sallii tekstiaineiston käytön hyvän tavan mukaisesti ja kieltää muun muassa kaupallisen käytön. Teksti on tiivistetty ja muotoiltu itse, ja poliisi mainitaan lähteenä leipätekstissä. Poliisin kuvia ei käytetä.",
-      "Kuva: pikseliarvio tunnistaa kuvasta Tampereen Raatihuoneen ja Keskustorin eli jutun täsmällisen tapahtumapaikan. Sopivuus on 9/10, molemmat vaaditut elementit näkyvät, eikä kuvassa ole väkivaltaa tai tunnistettavia kasvoja. Kuva vastaa korkeimmalle sijoitettua konseptia, ja kaikille kolmelle konseptille on kirjattu hakuja.",
-      "Kuvan oikeudet ja tietue: Unsplash-lisenssi, kuvaaja Bipin K, kuvan tunniste ja lataus on kirjattu. Kuvatietue on luonnoksessa ja lähdepaketissa sama, ja kuvan sekä artikkelitekstin tiivisteet täsmäävät tietueen sisällä. Kuvateksti kertoo selvästi, ettei kuva esitä uutisen tapahtumaa.",
-      "Kieli ja rajaus: suomi on neutraalia ja ymmärrettävää, kategoria Kotimaa sopii, eikä tekstissä ole teknistä metadataa, puutelistaa, erillistä lähderiviä tai otsikon ulkopuolisia sivuaiheita."
+      "Uutisarvo: lähde A on Itä-Uudenmaan poliisilaitoksen oma tiedote (31.12.2026 klo 15.03) tapponaan tutkittavasta epäillystä henkirikoksesta. Kyse on viranomaisen kertomasta vakavasta väkivallanteosta, joten lyhyys tai vertailun puuttuminen ei ole hylkäysperuste.",
+      "Otsikko: 'Poliisi tutkii epäiltyä henkirikosta Vantaan Havukoskella' on 57 merkkiä, alkaa toimijalla, nimeää paikan ja säilyttää epäilyn. Lähde A tukee sitä suoraan.",
+      "Ingressi: yhden henkilön kiinniotto, päivämäärä 31.12.2026 ja tutkinnan alkuvaihe ovat lähteessä A. Päivä on torstai. Luonnos ei väitä kiinniotettua syylliseksi eikä yksilöi häntä.",
+      "Kappale 1 (A): ulkoalue Kytötien lähellä, noin kello 12.25 ja ilmoitus samana päivänä vastaavat lähdettä. Epäily ja ajan likimääräisyys on säilytetty.",
+      "Kappale 2 (A): tieto uhrista ja epäillystä samassa seurueessa on esitetty poliisin tämänhetkisenä käsityksenä. Rikosnimike tappo ja varaus sen mahdollisesta muuttumisesta vastaavat lähdettä.",
+      "Kappale 3 (A): puhelinnumero 050 3999026 ja sähköpostiosoite vakivalta.ita-uusimaa@poliisi.fi vastaavat lähdettä merkilleen. Yhteystiedot ovat jutun käytännön apu lukijalle.",
+      "Seuraavaa tiedotus- tai tarkistuspäivää ei ole lähteessä A, eikä luonnos keksi sellaista.",
+      "Yksityisyys: uhrista ja epäillystä kerrotaan vain roolit, ei ikää, sukupuolta, kotipaikkaa tai nimeä. Teon syytä, tekotapaa tai tahallisuutta ei arvailla.",
+      "Lähteet: lähteitä on yksi, eikä luonnos väitä riippumatonta vahvistusta. Kaikkien kappaleiden source_ids-merkintä A on oikea. Tiedot ovat poliisin ilmoittamia, eikä niitä ole vahvistettu itsenäisesti.",
+      "Kieli ja rakenne: teksti on neutraalia ja tiivistä, eikä ingressi toistu kappaleissa. Mukana ei ole teknistä metadataa, raakoja verkko-osoitteita tai erillistä lähderiviä. Kategoria Kotimaa ja maantieteellinen rajaus ovat oikeat.",
+      "Tekstin käyttöoikeus: RIGHTS-asiakirja sallii poliisi.fi-tekstiaineiston käytön hyvän tavan mukaisissa yhteyksissä ja kieltää kaupallisen käytön. Paketin publication_basis on official-text-v1. Poliisin kuvia ei käytetä.",
+      "Kuva: tumma puhelin pöydällä liittyy kappaleen 3 vihjepyyntöön puhelimitse. Yhteys on rajallinen mutta konkreettinen, eikä kuva esitä tapahtumaa, ihmisiä tai väkivaltaa. Kuvateksti kertoo, että kuva on AI-generoitu eikä valokuva tapahtumasta, ja krediitti on AI-kuvitus.",
+      "Kuvan valinta: kolme konseptia on asetettu järjestykseen ja jokaisesta on hakukirjaukset. Mikään todellinen kuva ei yltänyt pistemäärään 8/10. Konseptit 1 ja 2 on merkitty safe_to_generate:false, joten konsepti 3 on korkeimmalle sijoitettu turvallinen generoitava vaihtoehto.",
+      "Kuvan eheys: kuvatietue on sama luonnoksessa ja lähdepaketissa, ja image_sha256 sekä article_text_sha256 täsmäävät pixel_review- ja selection_evidence-tietojen välillä. Pikselitarkistus on hyväksytty pistein 8/10 ilman ihmisiä tai luettavaa tekstiä. En ole nähnyt pikseleitä itse, vaan arvio perustuu toimitettuun tarkistustietueeseen."
     ]
   },
   "hosting": {
@@ -7219,12 +7026,12 @@
       "usage": {
         "redirects": 1462,
         "dynamic_redirects": 0,
-        "files": 6176,
+        "files": 6181,
         "largest_file": 6430914,
         "header_rules": 4,
         "redirect_line_chars": 170,
         "header_line_chars": 52,
-        "total_size": 985409508
+        "total_size": 985926650
       },
       "limits": {
         "redirects": 2000,
