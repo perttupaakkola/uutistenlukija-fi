@@ -138,6 +138,7 @@ VENUES = {
     'Kappelisatama': ('Kappelisatama harbour', 'Kapellhamnen'), 'liikenneasema Jari-Pekka': ('Jari-Pekka service station', 'servicestationen Jari-Pekka'),
     'Maaveden kylätalo': ('Maavesi village hall', 'byagården i Maavesi'), 'Jukajärven veneenlaskupaikka': ('Lake Jukajärvi boat ramp', 'båtrampen vid Jukajärvi'),
     'Sorsakosken ravintola': ('Sorsakoski restaurant', 'restaurangen i Sorsakoski'), 'Oravikosken urheilukenttä': ('Oravikoski sports field', 'idrottsplanen i Oravikoski'),
+    'Kalli': ('Kalli ski centre', 'skidcentret Kalli'),
     'Haapasaari': ('Haapasaari island', 'ön Haapasaari'), 'Kirkkoaukio': ('church square', 'kyrkplatsen'), 'Punkaharju, Kruunupuisto': ('Punkaharju, Kruunupuisto', 'Punkaharju, Kruunupuisto'),
 }
 _MIDNIGHT = {'en': 'midnight', 'sv': 'midnatt'}

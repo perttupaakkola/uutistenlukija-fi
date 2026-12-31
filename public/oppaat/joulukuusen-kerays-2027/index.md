@@ -1,7 +1,7 @@
 # Joulukuusen keräys 2027 kunnittain: milloin kuusi haetaan ja mitä se maksaa
 
 - Kanoninen sivu: https://uutistenlukija.fi/oppaat/joulukuusen-kerays-2027/
-- Päivitetty: 2026-12-26
+- Päivitetty: 2026-12-31
 - Ensisijainen lähde: [HSY ja muut kuntien jäteyhtiöt; lähde jokaisen alueen kohdalla](https://www.hsy.fi/hsy/ajankohtaista/tiedotteet/hsy-aloittaa-joulukuusien-kerayksen-7.1.2027/)
 
 Pääkaupunkiseudulla HSY hakee joulukuuset maksutta 7.1.2027 alkaen, kun kuusi on pihalla viimeistään loppiaisena 6.1. Tampereella nouto jäteastian viereltä maksaa 7,10 €. Turussa ja Oulussa kuusi viedään itse maksutta jäteasemalle. Jyväskylässä keräys on maksuton, jos kuusi on keräyspaikalla 6.1. mennessä. Kuopiossa Jätekukko hakee kuuset maksutta jäteastian viereltä. Ota koristeet pois.
@@ -62,7 +62,7 @@ Kunnan nimestä pääset alueen tarkempaan ohjeeseen ja lähteeseen. [Lataa taul
 | Juuka | Haetaan jäteastian viereltä joulun jälkeen | 0 € |
 | Juupajoki | Haetaan jäteastian viereltä tammikuussa | 7,14 € |
 | Juva | Vie itse risujen vastaanottopaikalle | Ei ilmoitettu |
-| Jyväskylä | Vie keräyspaikalle viimeistään 6.1. | 0 €, myöhemmin noin 8 € |
+| Jyväskylä | Vie keräyspaikalle viimeistään 6.1. | 0 €, myöhemmin 8,13 € |
 | Jämsä | Haetaan taajamissa jäteastian viereltä | Ei ilmoitettu |
 | Järvenpää | Haetaan jäteastian viereltä alkuvuonna | 0 € |
 | Kaarina | Vie itse lajitteluasemalle | 0 € |
@@ -114,7 +114,7 @@ Kunnan nimestä pääset alueen tarkempaan ohjeeseen ja lähteeseen. [Lataa taul
 | Lapinlahti | Vie itse jätekeskukseen | 0 € |
 | Lappeenranta | Haetaan jäteastian viereltä | Taksan mukaan |
 | Lapua | Haetaan jäteastian viereltä helmikuun loppuun | 0 € |
-| Laukaa | Vie keräyspaikalle viimeistään 6.1. | 0 €, myöhemmin noin 8 € |
+| Laukaa | Vie keräyspaikalle viimeistään 6.1. | 0 €, myöhemmin 8,13 € |
 | Lemi | Haetaan jäteastian viereltä | Taksan mukaan |
 | Lempäälä | Haetaan jäteastian viereltä tammikuussa | 7,10 € |
 | Leppävirta | Vie itse risujen vastaanottopaikalle | Ei ilmoitettu |
@@ -140,7 +140,7 @@ Kunnan nimestä pääset alueen tarkempaan ohjeeseen ja lähteeseen. [Lataa taul
 | Multia | Haetaan jäteastian viereltä yhtiön ilmoittamana aikana | 0 € (yksi kuusi) |
 | Muonio | Vie itse jäteasemalle | 0 € asemalla, nouto maksullinen |
 | Mustasaari | Vie itse hyötykäyttöasemalle | 0 € |
-| Muurame | Vie keräyspaikalle viimeistään 6.1. | 0 €, myöhemmin noin 8 € |
+| Muurame | Vie keräyspaikalle viimeistään 6.1. | 0 €, myöhemmin 8,13 € |
 | Mynämäki | Vie itse lajitteluasemalle | 0 € |
 | Myrskylä | Haetaan jäteastian viereltä tai vie itse | 14,09 € noudettuna, 0 € asemalla |
 | Mäntsälä | Haetaan jäteastian viereltä alkuvuonna | 0 € |
@@ -233,7 +233,7 @@ Kunnan nimestä pääset alueen tarkempaan ohjeeseen ja lähteeseen. [Lataa taul
 | Tervo | Haetaan jäteastian viereltä joulun jälkeen | 0 € |
 | Teuva | Vie itse hyötykäyttöasemalle | Ei ilmoitettu |
 | Toholampi | Haetaan jäteastian viereltä tammikuun ajan | 0 € |
-| Toivakka | Vie keräyspaikalle viimeistään 6.1. | 0 €, myöhemmin noin 8 € |
+| Toivakka | Vie keräyspaikalle viimeistään 6.1. | 0 €, myöhemmin 8,13 € |
 | Turku | Vie itse lajitteluasemalle | 0 € |
 | Tuusniemi | Haetaan jäteastian viereltä joulun jälkeen | 0 € |
 | Tuusula | Haetaan jäteastian viereltä alkuvuonna | 0 € |
@@ -273,9 +273,9 @@ Kunnat: Espoo, Helsinki, Kauniainen, Kirkkonummi, Vantaa. [Lähde: HSY (pääkau
 
 ### Pirkanmaan Jätehuolto
 
-Keräys alkaa tammikuussa 2027 ja on maksullinen; hinta riippuu kunnasta (7,10–9,84 € kuuselta). Sastamalan hinta koskee Mouhijärveä ja Suodenniemeä. Vie kuusi bio- tai sekajäteastian vierelle. Maksutta kuusen voi viedä itse jätekeskukseen.
+Keräys alkaa tammikuussa 2027 ja on maksullinen; hinta riippuu kunnasta (7,10–9,84 € kuuselta). Sastamalan hinta koskee Mouhijärveä ja Suodenniemeä. Vie kuusi sekajäteastian vierelle viimeistään tammikuun aikana, ei astioiden eteen eikä jätekatoksen sisälle. Maksutta kuusen voi viedä itse Nokian Koukkujärven tai Tampereen Tarastenjärven lajittelukeskukseen. Tampereen Ranta-Tampellassa on omat kuusipisteet, katso alempaa.
 
-Kunnat: Hämeenkyrö, Ikaalinen, Juupajoki, Kangasala, Lempäälä, Mänttä-Vilppula, Nokia, Orivesi, Parkano, Pirkkala, Pälkäne, Ruovesi, Sastamala, Tampere, Vesilahti, Virrat, Ylöjärvi. [Lähde: Pirkanmaan Jätehuolto](https://pjhoy.fi/hinnat/joulukuusien-kerayksen-hinnat/).
+Kunnat: Hämeenkyrö, Ikaalinen, Juupajoki, Kangasala, Lempäälä, Mänttä-Vilppula, Nokia, Orivesi, Parkano, Pirkkala, Pälkäne, Ruovesi, Sastamala, Tampere, Vesilahti, Virrat, Ylöjärvi. [Lähde: Pirkanmaan Jätehuolto](https://pjhoy.fi/joulukuusi/).
 
 ### Lounais-Suomen Jätehuolto
 
@@ -285,7 +285,7 @@ Kunnat: Aura, Kaarina, Kemiönsaari, Lieto, Marttila, Masku, Mynämäki, Naantal
 
 ### Mustankorkea
 
-Maksuton, jos kuusi on keräyspaikalla viimeistään loppiaisena 6.1.2027; keräys alkaa torstaina 7.1. Vähintään viiden asunnon taloyhtiöissä kuusi viedään jätekatoksen viereen, omakoti- ja paritaloista lähimmälle hyötykeräyspisteelle. Jätä kuusi pystyyn nojalleen, ettei se jää lumen alle. Myöhästynyt tai oman sekajäteastian viereen jätetty kuusi laskutetaan: vuoden 2026 hinta on 8,13 €, ja vuoden 2027 hinnasto tulee välipäivinä.
+Maksuton, jos kuusi on keräyspaikalla viimeistään loppiaisena 6.1.2027; keräys alkaa torstaina 7.1. Vähintään viiden asunnon taloyhtiöissä kuusi viedään jätekatoksen viereen, omakoti- ja paritaloista lähimmälle hyötykeräyspisteelle. Jätä kuusi pystyyn nojalleen, ettei se jää lumen alle. Myöhästynyt tai oman sekajäteastian viereen jätetty kuusi laskutetaan, 8,13 € kuuselta myös vuonna 2027. Jos loppiainen meni ohi, kuusen voi viedä itse Mustankorkean jätekeskukseen tai Laukaan pienjäteasemalle: puutarhajätteen, kuten risujen, tuonti on niissä maksutonta vuoden 2027 alusta.
 
 Kunnat: Jyväskylä, Laukaa, Muurame, Toivakka. [Lähde: Mustankorkea](https://www.mustankorkea.fi/ajankohtaista/joulukuuset/).
 
@@ -417,7 +417,7 @@ Kunnat: Evijärvi, Kauhava, Kaustinen, Kokkola, Kruunupyy, Luoto, Pedersöre, Pi
 
 ### Sammakkokangas
 
-Vuoden 2026 taksan mukaan yksi kuusi taloutta kohti haetaan maksutta, kun se on jäteastian tai katoksen vieressä yhtiön ilmoittamana keräysaikana. Keräys alkaa vuosittain loppiaisen jälkeisellä viikolla. Tammikuun 2027 tarkkaa aikaa ei ollut julkaistu 23.12.2026. Kuusen voi viedä myös lajitteluaseman risukeräykseen. Ohje on yhtiön pysyvä ohje, ei erillinen tiedote talvelle 2027.
+Vuoden 2026 taksan mukaan yksi kuusi taloutta kohti haetaan maksutta, kun se on jäteastian tai katoksen vieressä yhtiön ilmoittamana keräysaikana. Keräys alkaa vuosittain loppiaisen jälkeisellä viikolla. Tammikuun 2027 tarkkaa aikaa ei ollut julkaistu 31.12.2026. Kuusen voi viedä myös lajitteluaseman risukeräykseen. Ohje on yhtiön pysyvä ohje, ei erillinen tiedote talvelle 2027.
 
 Kunnat: Hankasalmi, Kannonkoski, Karstula, Kinnula, Kivijärvi, Multia, Petäjävesi, Pihtipudas, Saarijärvi, Uurainen, Viitasaari, Äänekoski. [Lähde: Sammakkokangas](https://www.sammakkokangas.fi/media/jatetaksa-2026.pdf).
 
@@ -459,7 +459,7 @@ Kunnat: Isojoki, Karijoki, Kaskinen, Kauhajoki, Kristiinankaupunki, Närpiö, Te
 
 ### Jämsä
 
-Taajama-alueilla kuuset kerätään erilliskeräyksenä omien jäteastioiden vierestä. Hyötyjäte- tai aluekeräyspisteisiin kuusia ei saa viedä. Kaupungin ohje on viime talvelta, eikä tammikuun 2027 keräyspäiviä ollut julkaistu 23.12.2026. Ohje on yhtiön pysyvä ohje, ei erillinen tiedote talvelle 2027.
+Taajama-alueilla kuuset kerätään erilliskeräyksenä omien jäteastioiden vierestä. Hyötyjäte- tai aluekeräyspisteisiin kuusia ei saa viedä. Kaupungin ohje on viime talvelta, eikä tammikuun 2027 keräyspäiviä ollut julkaistu 31.12.2026. Ohje on yhtiön pysyvä ohje, ei erillinen tiedote talvelle 2027.
 
 Kunta: Jämsä. [Lähde: Jämsän kaupunki](https://jamsa.fi/ajankohtaista/tiedotteet/nain-lajittelet-ja-kierratat-joulunajan-jatteet).
 
@@ -479,7 +479,7 @@ Kunta: Kankaanpää. [Lähde: Kankaanpään kaupunki](https://kankaanpaa.fi/wp-c
 
 Lakeuden EKO ei anna kuuselle omaa ohjetta. Kotitalouksien risut ja oksat otetaan kierrätysasemilla vastaan maksutta, enintään peräkärryllinen kerralla. Muhos (Heinäläntie 13) on auki ke ja pe klo 14–18, Tyrnävä (Mestarintie 12) to klo 14–18 ja Utajärvi (Mustikkakankaantie 40) ti klo 14–18. Limingan lajitteluasema Tupoksessa (Ratahaka 8a) on auki arkisin klo 14–18. Tarkista pyhien aukiolo ennen lähtöä. Ohje on yhtiön pysyvä ohje, ei erillinen tiedote talvelle 2027.
 
-Kunnat: Liminka, Muhos, Tyrnävä, Utajärvi. [Lähde: Lakeuden EKO](https://lakeudeneko.fi/risu-ja-puutarhajatteiden-vastaanottoa-keskitetaan-lakeuden-ekon-alueella/).
+Kunnat: Liminka, Muhos, Tyrnävä, Utajärvi. [Lähde: Lakeuden EKO](https://lakeudeneko.fi/jatepisteet/).
 
 ### Raahe
 
@@ -571,6 +571,17 @@ Kahdeksan pistettä loppiaisesta tammikuun loppuun.
 
 [Lähde: Kruunuvuorenrannan jätteen putkikeräys 4.12.2026](https://rode.fi/2026/12/04/vanhojen-joulukuusten-kerays-tammikuussa-2027/)
 
+## Tampere: Ranta-Tampellan ja Vuoreksen kuusipisteet
+
+Ranta-Tampellan putkikeräysalueella kuusi viedään lähikeräyspisteelle viimeistään keskiviikkona 13.1.2027. Pisteet kertoo [Pirkanmaan Jätehuolto](https://pjhoy.fi/palvelut/kierratyspalvelut-kotipihaan/putkikerays/ranta-tampellan-putkikerays/lajitteluohjeet-ranta-tampellassa/rtpisteet/):
+
+- Helmisenraitti 1
+- Horisontti-aukio, Ranta-Tampellan kadun ja Verstaankadun kulmaus
+- Ranta-Tampellan katu 12
+- Oskari Helmisen aukio, Koelaitoksenkadun ja Aspinniemenkadun kulmaus
+
+Vuoreksessa ei ole enää omia kuusipaikkoja. Entisellä putkikeräysalueella kuusi viedään lähikeräyspisteelle sekajäteastian lähelle niin, ettei se ole roskia tuovien tiellä. Näin ohjeistaa [Vuoreksen aluesivusto](https://vuores.fi/2026/12/22/joulun-ajan-jatehuolto-ja-uudet-lahikerayspisteet/).
+
 ## Vaasassa kuusesta tulee ahvenen kutupaikka 6.1.
 
 Vaasan Onkilahdella kuusia upotetaan jään alle ahventen kutupaikoiksi loppiaisena keskiviikkona 6.1.2027 klo 10–14, Palosaaren puoleisella kalastuslaiturilla. Vain aidot kuuset kelpaavat. Kuusen voi tuoda rannan keräyspaikkaan, vaikka jää ei kantaisi. ([Vaasan kaupunki](https://www.vaasa.fi/tapahtumat/joulukuuset-kututuroiksi-tapahtuma-vaasassa-06-01-2027-klo-10-14/))
@@ -581,7 +592,7 @@ Tekokuusi ei kuulu kuusikeräykseen. HSY:n alueella rikkinäinen tekokuusi on se
 
 ## Mitä jos oma kunta puuttuu?
 
-Tiedot on tarkistettu jäteyhtiöiden sivuilta 22.–26.12.2026. Taulukossa ovat vain kunnat, joiden jäteyhtiön oma ohje löytyi. Taloyhtiössä voi olla oma käytäntönsä, joten katso myös porraskäytävän ilmoitus. Kuntien jäteyhtiöt on koottu [Kiertovoima KIVOn jäsenluetteloon](https://kivo.fi/tietoa-meista/jasenisto).
+Tiedot on tarkistettu jäteyhtiöiden sivuilta 22.–31.12.2026. Taulukossa ovat vain kunnat, joiden jäteyhtiön oma ohje löytyi. Taloyhtiössä voi olla oma käytäntönsä, joten katso myös porraskäytävän ilmoitus. Kuntien jäteyhtiöt on koottu [Kiertovoima KIVOn jäsenluetteloon](https://kivo.fi/tietoa-meista/jasenisto).
 
 ## Ladattavat tiedostot
 

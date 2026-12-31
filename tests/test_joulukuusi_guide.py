@@ -47,6 +47,15 @@ class TreeCollectionGuide(unittest.TestCase):
         for text in ('Juutinraumankatu 10', 'Tukkutorinkuja 12', 'Turumankatu 15–17'):
             self.assertIn(text, body)
 
+    def test_tampere_pipe_district_points_and_late_fee_in_jyvaskyla(self):
+        body = dict(self.guide['sections'])['Tampere: Ranta-Tampellan ja Vuoreksen kuusipisteet']
+        for text in ('13.1.2027', 'Helmisenraitti 1', 'Oskari Helmisen aukio'):
+            self.assertIn(text, body)
+        areas = dict(self.guide['sections'])['Ohjeet ja lähteet alueittain']
+        self.assertIn('sekajäteastian vierelle viimeistään tammikuun aikana', areas)
+        self.assertNotIn('bio- tai sekajäteastian', areas)
+        self.assertEqual(self.rows['Jyväskylä']['hinta'], '0 €, myöhemmin 8,13 €')
+
     def test_standing_instructions_are_labelled(self):
         body = dict(self.guide['sections'])['Ohjeet ja lähteet alueittain']
         self.assertEqual(body.count('pysyvä ohje'), sum(not a['dated'] for a in joulukuusi.AREAS))

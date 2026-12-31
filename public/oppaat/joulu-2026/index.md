@@ -10,7 +10,7 @@ Uudenvuodenaattona torstaina 31.12.2026 ruokakaupat ovat auki, mutta moni kauppa
 
 ## Uudenvuoden ilotulitukset 31.12.2026: kellonajat ja paikat kunnittain
 
-Ilotulitus tai pyroshow on ilmoitettu 95 kunnassa. Lahden, Jyväskylän ja Joensuun kaupungit eivät järjestä omaa ilotulitusta, ja Vaasassa nähdään valoesityksiä. Kova tuuli voi siirtää tai perua ilotulituksen, joten tarkista tilanne järjestäjän sivulta. Kunnan nimestä pääset lähteeseen ja tarkempiin tietoihin.
+Ilotulitus tai pyroshow on ilmoitettu 100 kunnassa. Lahden, Jyväskylän ja Joensuun kaupungit eivät järjestä omaa ilotulitusta, ja Vaasassa nähdään valoesityksiä. Kova tuuli voi siirtää tai perua ilotulituksen, joten tarkista tilanne järjestäjän sivulta. Kunnan nimestä pääset lähteeseen ja tarkempiin tietoihin.
 
 [Kaikki uudenvuoden ilotulitukset, tanssit ja lasten juhlat sekä kieltoalueet](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/)
 
@@ -53,6 +53,7 @@ Ilotulitus tai pyroshow on ilmoitettu 95 kunnassa. Lahden, Jyväskylän ja Joens
 | [Kauhava](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#kauhava) | Klo 16–18 perhetapahtuma, päätteeksi ilotulitus | Härmän Kylpylä |
 | [Kemi](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#kemi) | Klo 21 ilotulitus | Sisäsatama |
 | [Kemi](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#kemi) | Klo 19 ilotulitus, tapahtuma 19–19.30 | Kontionkadun asukaspuisto |
+| [Keminmaa](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#keminmaa) | Klo 18 soihtulasku ja ilotulitus | Kalli |
 | [Kerava](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#kerava) | Klo 18 ilotulitus | Aurinkomäki |
 | [Kirkkonummi](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#kirkkonummi) | Klo 17.50–18.00 musiikki-ilotulitus | keskustan urheilupuisto |
 | [Kittilä](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#kittila) | 1.1. klo 00.00 ilotulitus | Levi |
@@ -67,6 +68,9 @@ Ilotulitus tai pyroshow on ilmoitettu 95 kunnassa. Lahden, Jyväskylän ja Joens
 | [Kuopio](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#kuopio) | Klo 18 tapahtuma alkaa, 19 ilotulitus | Kaislastenlahti |
 | [Kuopio](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#kuopio) | Klo 21 ilotulitus järven rannalla | Kivennapa |
 | [Kuopio](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#kuopio) | Klo 21 ilotulitus | Rahusenkangas, Pitkälammen ranta |
+| [Kuopio](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#kuopio) | Klo 18 ilotulitus | Fox Yard, Vehmersalmentie |
+| [Kuopio](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#kuopio) | Klo 20 ilotulitus | Palonurmi |
+| [Kuopio](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#kuopio) | Klo 23 ilotulitus | Tahko, Tahkomäentie |
 | [Kurikka](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#kurikka) | Klo 20 alkaen ilotulitus | Kiuaskallio |
 | [Kuusamo](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#kuusamo) | Klo 17–18 lasten juhla ja ilotulitus, toinen ilotulitus 1.1. klo 00.00 | Ruka, Rukan Salonki |
 | [Laitila](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#laitila) | Klo 18–20 juhla, 19.30 ilotulitus | Wirvoitusjuomatehdas |
@@ -82,6 +86,7 @@ Ilotulitus tai pyroshow on ilmoitettu 95 kunnassa. Lahden, Jyväskylän ja Joens
 | [Lieksa](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#lieksa) | Noin klo 20 kaupungin ilotulitus | Urheilupuisto |
 | [Lieto](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#lieto) | Klo 20 lasten ilotulitus | Hyvättylänpuisto |
 | [Lieto](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#lieto) | Klo 18 alkaen ilotulitus | Liedon asema, Mannin Navetta |
+| [Liperi](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#liperi) | 1.1. klo 00.00 ilotulitus | Kuusvalkama |
 | [Lohja](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#lohja) | Klo 16 alkaen torijuhla, 18–20 lasten ohjelmaa, 1.1. klo 00.00 ilotulitus | tori |
 | [Lohja](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#lohja) | Noin keskiyöllä ilotulitus, maksulliset bileet | Lohja Spa, Karjalohja |
 | [Loimaa](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#loimaa) | Klo 20.30 soittokunta, klo 21.00 tervehdys ja sen jälkeen ilotulitus | kauppatori |
@@ -100,6 +105,8 @@ Ilotulitus tai pyroshow on ilmoitettu 95 kunnassa. Lahden, Jyväskylän ja Joens
 | [Oripää](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#oripaa) | Klo 18.00–18.15 ilotulitus | Mahdollisuuksien aukio |
 | [Oulu](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#oulu) | Klo 19–20 lasten juhla, 19.50 tuli- ja pyroshow | Rotuaari |
 | [Paimio](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#paimio) | Klo 18 ilotulitus | Jokipuisto |
+| [Pieksämäki](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#pieksamaki) | 1.1. klo 00.00 ilotulitus | Toikantie |
+| [Pielavesi](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#pielavesi) | Klo 20 ilotulitus | Katajamäentie |
 | [Pomarkku](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#pomarkku) | Klo 18 ilotulitus | keskusta |
 | [Pori](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#pori) | Klo 17.50 vastaanotto Raatihuoneella, 18.30 pyroshow Etelärannassa | Raatihuone ja Eteläranta |
 | [Pori](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#pori) | Klo 22 ilotulitus | Kyläsaari |
@@ -110,6 +117,7 @@ Ilotulitus tai pyroshow on ilmoitettu 95 kunnassa. Lahden, Jyväskylän ja Joens
 | [Raahe](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#raahe) | Juhla klo 18–20, ilotulitus klo 20.15 | Härkätori |
 | [Rantasalmi](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#rantasalmi) | 1.1. noin klo 00.00 ilotulitus | Järvisydän |
 | [Rauma](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#rauma) | Klo 18 koko perheen ilotulitus | Kaaron koulu |
+| [Rautalampi](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#rautalampi) | 1.1. klo 00.00 ilotulitus | Rämäkkätie |
 | [Ristijärvi](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#ristijarvi) | Klo 19 ilotulitus | urheilukenttä |
 | [Rovaniemi](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#rovaniemi) | Klo 17–18.30 koko perheen juhla Aalto-keskuksessa, 1.1. klo 00.00 ilotulitus | Kemijoen ranta |
 | [Rusko](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#rusko) | Klo 18.30 alkaen ilotulitus | Vahto |
@@ -120,12 +128,14 @@ Ilotulitus tai pyroshow on ilmoitettu 95 kunnassa. Lahden, Jyväskylän ja Joens
 | [Siikajoki](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#siikajoki) | Klo 20 ilotulitus | Paavola |
 | [Siikalatva](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#siikalatva) | Klo 19–21 vastaanotto, noin 20 ilotulitus | Piippola |
 | [Siilinjärvi](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#siilinjarvi) | Klo 20 ilotulitus ranta-alueella | Kunnonpaikka |
+| [Siilinjärvi](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#siilinjarvi) | Klo 20 ilotulitus | Piiparinpolku |
 | [Simo](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#simo) | Klo 19 alkaen, pienimuotoinen ilotulitus | Simoniemen ranta |
 | [Sipoo](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#sipoo) | Klo 18 ilotulitus | Nikkilä |
 | [Sodankylä](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#sodankyla) | 1.1. klo 00.00 hotellin ilotulitus | Hotelli Sodankylä |
 | [Somero](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#somero) | Klo 22 puhe ja sen jälkeen ilotulitus | Somerniemen Kesätori |
 | [Sotkamo](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#sotkamo) | Klo 21 ilotulitus | Vuokatti |
 | [Sulkava](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#sulkava) | Klo 18 vastaanotto ja ilotulitus | tori |
+| [Sulkava](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#sulkava) | Klo 20 ilotulitus | Mäntysentie |
 | [Taipalsaari](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#taipalsaari) | Klo 21 musiikki-ilotulitus | kirkonkylän venesatama |
 | [Taivalkoski](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#taivalkoski) | Tapahtuma klo 19–21.10, ohjelmassa ilotulitus | Taivalvaaran hiihtokeskus |
 | [Tammela](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#tammela) | Klo 19 juhla alkaa, 21 ilotulitus | Liesjärvi |
@@ -157,7 +167,7 @@ Osassa kunnista kuusi haetaan pihasta, osassa se viedään itse. Pääkaupunkise
 | [Hyvinkää](https://uutistenlukija.fi/oppaat/joulukuusen-kerays-2027/#kiertokapula) | Haetaan jäteastian viereltä alkuvuonna | 0 € |
 | [Hämeenlinna](https://uutistenlukija.fi/oppaat/joulukuusen-kerays-2027/#kiertokapula) | Haetaan jäteastian viereltä alkuvuonna | 0 € |
 | [Joensuu](https://uutistenlukija.fi/oppaat/joulukuusen-kerays-2027/#puhas-joensuu) | Vie kantakaupungin ekopisteelle 17.1. mennessä | 0 € |
-| [Jyväskylä](https://uutistenlukija.fi/oppaat/joulukuusen-kerays-2027/#mustankorkea) | Vie keräyspaikalle viimeistään 6.1. | 0 €, myöhemmin noin 8 € |
+| [Jyväskylä](https://uutistenlukija.fi/oppaat/joulukuusen-kerays-2027/#mustankorkea) | Vie keräyspaikalle viimeistään 6.1. | 0 €, myöhemmin 8,13 € |
 | [Järvenpää](https://uutistenlukija.fi/oppaat/joulukuusen-kerays-2027/#kiertokapula) | Haetaan jäteastian viereltä alkuvuonna | 0 € |
 | [Kajaani](https://uutistenlukija.fi/oppaat/joulukuusen-kerays-2027/#ekokymppi) | Vie itse vastaanottopaikalle | 0 € |
 | [Kokkola](https://uutistenlukija.fi/oppaat/joulukuusen-kerays-2027/#ekorosk) | Vie itse puutarhajätteen keräyspaikalle | 0 € |

@@ -9,8 +9,8 @@ import html
 import io
 import unicodedata
 
-UPDATED = '2026-12-26'
-CHECKED = '22.–26.12.2026'
+UPDATED = '2026-12-31'
+CHECKED = '22.–31.12.2026'
 CSV_NAME = 'joulukuusen-kerays-2027.csv'
 KIVO = 'https://kivo.fi/tietoa-meista/jasenisto'
 
@@ -40,9 +40,10 @@ AREAS = (
     _area('Pirkanmaan Jätehuolto', ', '.join(PJHOY_PRICES),
           'Haetaan jäteastian viereltä tammikuussa', None,
           'Keräys alkaa tammikuussa 2027 ja on maksullinen; hinta riippuu kunnasta (7,10–9,84 € kuuselta). Sastamalan hinta '
-          'koskee Mouhijärveä ja Suodenniemeä. Vie kuusi bio- tai sekajäteastian vierelle. Maksutta kuusen voi viedä itse '
-          'jätekeskukseen.',
-          'https://pjhoy.fi/hinnat/joulukuusien-kerayksen-hinnat/', True),
+          'koskee Mouhijärveä ja Suodenniemeä. Vie kuusi sekajäteastian vierelle viimeistään tammikuun aikana, ei astioiden eteen eikä '
+          'jätekatoksen sisälle. Maksutta kuusen voi viedä itse Nokian Koukkujärven tai Tampereen Tarastenjärven '
+          'lajittelukeskukseen. Tampereen Ranta-Tampellassa on omat kuusipisteet, katso alempaa.',
+          'https://pjhoy.fi/joulukuusi/', True),
     _area('Lounais-Suomen Jätehuolto',
           'Aura, Kaarina, Kemiönsaari, Lieto, Marttila, Masku, Mynämäki, Naantali, Nousiainen, Paimio, Parainen, Pöytyä, '
           'Raisio, Rusko, Salo, Sauvo, Turku, Uusikaupunki',
@@ -51,11 +52,13 @@ AREAS = (
           'keräyksen, joten kysy ensin isännöitsijältä. Asemat ovat kiinni 24.–26.12., 1.1. ja 6.1.',
           'https://lsjh.fi/mita-haluat-lajitella/joulun-jatteiden-abc', True),
     _area('Mustankorkea', 'Jyväskylä, Laukaa, Muurame, Toivakka',
-          'Vie keräyspaikalle viimeistään 6.1.', '0 €, myöhemmin noin 8 €',
+          'Vie keräyspaikalle viimeistään 6.1.', '0 €, myöhemmin 8,13 €',
           'Maksuton, jos kuusi on keräyspaikalla viimeistään loppiaisena 6.1.2027; keräys alkaa torstaina 7.1. Vähintään '
           'viiden asunnon taloyhtiöissä kuusi viedään jätekatoksen viereen, omakoti- ja paritaloista lähimmälle '
           'hyötykeräyspisteelle. Jätä kuusi pystyyn nojalleen, ettei se jää lumen alle. Myöhästynyt tai oman sekajäteastian '
-          'viereen jätetty kuusi laskutetaan: vuoden 2026 hinta on 8,13 €, ja vuoden 2027 hinnasto tulee välipäivinä.',
+          'viereen jätetty kuusi laskutetaan, 8,13 € kuuselta myös vuonna 2027. Jos loppiainen meni ohi, kuusen voi viedä itse '
+          'Mustankorkean jätekeskukseen tai Laukaan pienjäteasemalle: puutarhajätteen, kuten risujen, tuonti on niissä maksutonta '
+          'vuoden 2027 alusta.',
           'https://www.mustankorkea.fi/ajankohtaista/joulukuuset/', True),
     _area('Kiertokaari', 'Hailuoto, Ii, Kempele, Lumijoki, Oulu, Pudasjärvi, Siikajoki, Simo',
           'Vie itse Ruskon jätekeskukseen', '0 €',
@@ -191,7 +194,7 @@ AREAS = (
           'Haetaan jäteastian viereltä yhtiön ilmoittamana aikana', '0 € (yksi kuusi)',
           'Vuoden 2026 taksan mukaan yksi kuusi taloutta kohti haetaan maksutta, kun se on jäteastian tai katoksen vieressä '
           'yhtiön ilmoittamana keräysaikana. Keräys alkaa vuosittain loppiaisen jälkeisellä viikolla. Tammikuun 2027 tarkkaa '
-          'aikaa ei ollut julkaistu 23.12.2026. Kuusen voi viedä myös lajitteluaseman risukeräykseen.',
+          'aikaa ei ollut julkaistu 31.12.2026. Kuusen voi viedä myös lajitteluaseman risukeräykseen.',
           'https://www.sammakkokangas.fi/media/jatetaksa-2026.pdf', False),
     _area('Lapeco',
           'Enontekiö, Inari, Kemijärvi, Kittilä, Muonio, Pelkosenniemi, Salla, Savukoski, Sodankylä',
@@ -235,7 +238,7 @@ AREAS = (
           'Haetaan taajamissa jäteastian viereltä', 'Ei ilmoitettu',
           'Taajama-alueilla kuuset kerätään erilliskeräyksenä omien jäteastioiden vierestä. Hyötyjäte- tai '
           'aluekeräyspisteisiin kuusia ei saa viedä. Kaupungin ohje on viime talvelta, eikä tammikuun 2027 keräyspäiviä ollut '
-          'julkaistu 23.12.2026.',
+          'julkaistu 31.12.2026.',
           'https://jamsa.fi/ajankohtaista/tiedotteet/nain-lajittelet-ja-kierratat-joulunajan-jatteet', False,
           'Jämsän kaupunki'),
     _area('Rauma', 'Rauma', 'Vie itse Hevossuon jäteasemalle', '0 €',
@@ -255,7 +258,7 @@ AREAS = (
           'maksutta, enintään peräkärryllinen kerralla. Muhos (Heinäläntie 13) on auki ke ja pe klo 14–18, Tyrnävä '
           '(Mestarintie 12) to klo 14–18 ja Utajärvi (Mustikkakankaantie 40) ti klo 14–18. Limingan lajitteluasema Tupoksessa '
           '(Ratahaka 8a) on auki arkisin klo 14–18. Tarkista pyhien aukiolo ennen lähtöä.',
-          'https://lakeudeneko.fi/risu-ja-puutarhajatteiden-vastaanottoa-keskitetaan-lakeuden-ekon-alueella/', False),
+          'https://lakeudeneko.fi/jatepisteet/', False),
     _area('Raahe', 'Raahe', 'Vie itse jäteasemalle', '0 €',
           'Raahen jäteasema (Kiiluntie 167) ottaa joulukuuset vastaan haketettavaksi. Risujätteen vastaanotto on toistaiseksi '
           'maksutonta.',
@@ -420,6 +423,16 @@ def guide(path, origin):
         ('Ohjeet ja lähteet alueittain', _areas()),
         ('Kouvolan, Iitin, Haminan ja Kotkan keräysauton aikataulu', _kymenlaakso()),
         ('Helsinki: Jätkäsaaren, Kalasataman ja Kruunuvuorenrannan kuusipisteet', _helsinki()),
+        ('Tampere: Ranta-Tampellan ja Vuoreksen kuusipisteet',
+         '<p>Ranta-Tampellan putkikeräysalueella kuusi viedään lähikeräyspisteelle viimeistään keskiviikkona 13.1.2027. '
+         'Pisteet kertoo <a href="https://pjhoy.fi/palvelut/kierratyspalvelut-kotipihaan/putkikerays/ranta-tampellan-putkikerays/'
+         'lajitteluohjeet-ranta-tampellassa/rtpisteet/" rel="noopener noreferrer">Pirkanmaan Jätehuolto</a>:</p>'
+         '<ul><li>Helmisenraitti 1</li><li>Horisontti-aukio, Ranta-Tampellan kadun ja Verstaankadun kulmaus</li>'
+         '<li>Ranta-Tampellan katu 12</li><li>Oskari Helmisen aukio, Koelaitoksenkadun ja Aspinniemenkadun kulmaus</li></ul>'
+         '<p>Vuoreksessa ei ole enää omia kuusipaikkoja. Entisellä putkikeräysalueella kuusi viedään lähikeräyspisteelle '
+         'sekajäteastian lähelle niin, ettei se ole roskia tuovien tiellä. Näin ohjeistaa '
+         '<a href="https://vuores.fi/2026/12/22/joulun-ajan-jatehuolto-ja-uudet-lahikerayspisteet/" rel="noopener noreferrer">'
+         'Vuoreksen aluesivusto</a>.</p>'),
         ('Vaasassa kuusesta tulee ahvenen kutupaikka 6.1.',
          '<p>Vaasan Onkilahdella kuusia upotetaan jään alle ahventen kutupaikoiksi loppiaisena keskiviikkona 6.1.2027 klo 10–14, '
          'Palosaaren puoleisella kalastuslaiturilla. Vain aidot kuuset kelpaavat. Kuusen voi tuoda rannan keräyspaikkaan, '
