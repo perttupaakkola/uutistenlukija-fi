@@ -181,6 +181,7 @@ EARLY_UNTIMED = (
     ('uv26-lapinlahti-varpaisjarvi', 'Lapinlahti (Varpaisjärven tori): puhe klo 19, sen jälkeen ilotulitus'),
     ('uv26-lapinlahti-kunnantalo', 'Lapinlahti (kunnantalo): puhe klo 20.50, sen jälkeen ilotulitus'),
     ('uv26-taivalkoski-taivalvaara', 'Taivalkoski (Taivalvaara): ohjelmaa klo 19–21.10, mukana ilotulitus'),
+    ('uv26-perho-kirjasto', 'Perho (kirjasto): tapahtuma klo 19 alkaen, ohjelmassa ilotulitus'),
     ('uv26-simo-simoniemi', 'Simo (Simoniemen ranta): klo 19 alkaen, pienimuotoinen ilotulitus'),
 )
 

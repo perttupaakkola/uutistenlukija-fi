@@ -949,6 +949,96 @@
       "expires_at": "2027-01-01T00:00+02:00"
     },
     {
+      "id": "uv26-kouvola-selanpaa",
+      "town": "Kouvola",
+      "locative": "Kouvolassa",
+      "venue": "Selänpää",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Ilotulitus",
+          "start": "2026-12-31T18:50+02:00"
+        }
+      ],
+      "programme": "Klo ${s1} ilotulitus",
+      "detail": "– Kouvolan Sanomien mukaan ilotulitus ammutaan klo ${s1} Selänpään paloaseman pihasta (Selänpääntie 584).",
+      "issuer": "Kouvolan Sanomat",
+      "sources": [
+        {
+          "url": "https://www.kouvolansanomat.fi/paikalliset/10083569",
+          "credit": "Kouvolan Sanomat 31.12.2026"
+        }
+      ],
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-31T09:30:00+02:00",
+      "revised_at": "2026-12-31T09:30:00+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 31.12.2026: Kouvolan Sanomat's list of this year's displays, published 31.12.2026 (place and time). No page of the organiser was found.",
+        "review_sha256": "236a9cc2337eed6c88878b54b46815b16aee0cbd55bed3544a8cf258090dc5db"
+      }
+    },
+    {
+      "id": "uv26-kouvola-jokela",
+      "town": "Kouvola",
+      "locative": "Kouvolassa",
+      "venue": "Jokela",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Ilotulitus",
+          "start": "2026-12-31T20:00+02:00"
+        }
+      ],
+      "programme": "Klo ${s1} ilotulitus",
+      "detail": "– Kouvolan Sanomien mukaan ilotulitus ammutaan klo ${s1} Jokelan paloaseman pihasta (Jokelantörmäntie 6). Valkealan kirkonkylän aiempien vuosien ilotulitusta ei ole tänä vuonna.",
+      "issuer": "Kouvolan Sanomat",
+      "sources": [
+        {
+          "url": "https://www.kouvolansanomat.fi/paikalliset/10083569",
+          "credit": "Kouvolan Sanomat 31.12.2026"
+        }
+      ],
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-31T09:30:00+02:00",
+      "revised_at": "2026-12-31T09:30:00+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 31.12.2026: Kouvolan Sanomat's list of this year's displays, published 31.12.2026 (place and time). No page of the organiser was found.",
+        "review_sha256": "c47ec32bba32d15b286c1a67619063f5950365f5b2df1df7a87c3a022df16db4"
+      }
+    },
+    {
+      "id": "uv26-kouvola-jaala",
+      "town": "Kouvola",
+      "locative": "Kouvolassa",
+      "venue": "Jaala, Liikasenmäki",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Ilotulitus",
+          "start": "2026-12-31T20:10+02:00"
+        }
+      ],
+      "programme": "Klo ${s1} ilotulitus",
+      "detail": "– Kouvolan Sanomien mukaan ilotulitus ammutaan klo ${s1} Jaala Areenan viereiseltä pellolta. Auton voi jättää areenan parkkipaikalle, ja paikalla on makkaraa ja glögiä.",
+      "issuer": "Kouvolan Sanomat",
+      "sources": [
+        {
+          "url": "https://www.kouvolansanomat.fi/paikalliset/10083569",
+          "credit": "Kouvolan Sanomat 31.12.2026"
+        }
+      ],
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-31T09:30:00+02:00",
+      "revised_at": "2026-12-31T09:30:00+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 31.12.2026: Kouvolan Sanomat's list of this year's displays, published 31.12.2026 (place and time). No page of the organiser was found.",
+        "review_sha256": "b692f7c753764efabe31c74cdd9b298d00f00f7c4c5efdd9301d51179d1de26d"
+      }
+    },
+    {
       "id": "uv26-heinola-satama",
       "town": "Heinola",
       "locative": "Heinolassa",
@@ -5190,6 +5280,63 @@
       }
     },
     {
+      "id": "uv26-kuusamo-rukansalonki-klo18",
+      "supersedes": "uv26-kuusamo-rukansalonki",
+      "town": "Kuusamo",
+      "locative": "Kuusamossa",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Lasten juhla",
+          "start": "2026-12-31T17:00+02:00",
+          "end": "2026-12-31T18:00+02:00"
+        },
+        {
+          "label": "Ilotulitus",
+          "start": "2026-12-31T18:00+02:00"
+        },
+        {
+          "label": "Illan juhla",
+          "start": "2026-12-31T23:00+02:00",
+          "end": "2027-01-01T00:00+02:00"
+        },
+        {
+          "label": "Ilotulitus",
+          "start": "2027-01-01T00:00+02:00"
+        }
+      ],
+      "programme": "Klo ${s1}–${e1} lasten juhla, ${s2} ilotulitus, toinen ilotulitus 1.1. klo ${s4}",
+      "venue": "Ruka, Rukan Salonki",
+      "detail": "– Rukan Salonki Resortin (Salongintie 8) lasten uudenvuodenjuhla klo ${s1}–${e1}: pulkkamäki, lasten disco ja päätteeksi ilotulitus klo ${s2}. Illan juhla on klo ${s3}–${e3_hour}, ja sen ilotulitus keskiyöllä klo ${s4}. Molemmat ovat kaikille avoimia. Rukan kylään Rukakeskus ei ole ilmoittanut ilotulitusta, vaan eturinteillä nähdään hiihdonopettajien soihtulasku klo 19.30 ja keskiyöllä.",
+      "issuer": "Kuusamon tapahtumakalenteri",
+      "sources": [
+        {
+          "url": "https://tapahtumat.kuusamo.fi/fi-FI/page/6b101e98831a864c59484ea5",
+          "credit": "Kuusamon tapahtumakalenteri, tarkistettu 31.12.2026"
+        },
+        {
+          "url": "https://tapahtumat.kuusamo.fi/fi-FI/page/6b103a0d831a864c59488fe2",
+          "credit": "illan juhla"
+        },
+        {
+          "url": "https://www.ruka.fi/fi/tapahtumat/uuden-vuoden-soihtulaskunaytos",
+          "credit": "Ruka, soihtulasku"
+        },
+        {
+          "url": "https://www.ruka.fi/fi/tapahtumat/uusivuosi",
+          "credit": "Ruka, uusi vuosi"
+        }
+      ],
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-31T12:55:00+02:00",
+      "revised_at": "2026-12-31T12:55:00+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 31.12.2026: the organiser's calendar entry now says 'Ilotulitus klo 18'; until this morning it gave only the party's window 17-18.",
+        "review_sha256": "7fb5287e2218bc77c061b6b1b5adf444ef0ea7fb05a498c8bd1727c6f93ecfa8"
+      }
+    },
+    {
       "town": "Joensuu",
       "locative": "Joensuussa",
       "venue": "keskusta",
@@ -6162,6 +6309,36 @@
         "basis": "reviewed-attribution",
         "reference": "Checked 31.12.2026 against the list of displays notified to the police, published by the East Finland police on 30.12.2026.",
         "review_sha256": "85079cd322c63e90cb8fc85affba2983146d444e4f5123c8f372ff14a29f6c95"
+      }
+    },
+    {
+      "id": "uv26-perho-kirjasto",
+      "town": "Perho",
+      "locative": "Perhossa",
+      "venue": "kirjasto",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Tapahtuma alkaa",
+          "start": "2026-12-31T19:00+02:00"
+        }
+      ],
+      "programme": "Klo ${s1} tapahtuma alkaa, ohjelmassa ilotulitus",
+      "detail": "– Perhonjokilaakso-lehden mukaan uudenvuoden tapahtuma alkaa kirjastolla klo ${s1}, ja sen aikana ammutaan ilotulitus. Järjestäjinä Perhon Yrittäjät, Perhon Kehitysyhtiö ja Perhon kunta. Ilotulituksen tarkkaa kellonaikaa ei ole ilmoitettu.",
+      "issuer": "Perhon Yrittäjät",
+      "sources": [
+        {
+          "url": "https://www.perhonjokilaakso.fi/artikkeli/nain-perhonjokilaakson-alue-poikkeaa-ilotulituksillaan-muusta-maakunnasta",
+          "credit": "Perhonjokilaakso 30.12.2026"
+        }
+      ],
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-31T12:55:00+02:00",
+      "revised_at": "2026-12-31T12:55:00+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 31.12.2026: the local paper of 30.12.2026 names the place, the start of the event and the organisers. No page of the organisers was found.",
+        "review_sha256": "14241a547d06ee8ad3b2227a92cd0bef3437df7db1a9c3e6d595dc2ec8c9dd32"
       }
     }
   ],

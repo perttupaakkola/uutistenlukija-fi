@@ -348,6 +348,19 @@ class NewYear(unittest.TestCase):
                     if note['heading'].startswith('Kaupungit, jotka eivät') and 'superseded_at' not in note)
         self.assertIn('Haarajoki klo 19', note)
 
+    def test_fireworks_inside_a_party_have_their_own_time(self):
+        # Rukan Salonki, 31.12.2026: a children's party 17-18 whose display is at 18. The evening list sent families there for 17.
+        from datetime import datetime
+        guide = new_year.guide(guides.GUIDE_PATHS[31], guides.ORIGIN, guides._anchor,
+                               datetime.fromisoformat('2026-12-31T13:30:00+02:00'))
+        sections = dict(guide['sections'])
+        body = sections[new_year.EARLY_HEADING]
+        self.assertNotIn('Kuusamo', body.split('Klo 17.00')[1].split('</li>')[0])
+        self.assertIn('Kuusamo (Ruka, Rukan Salonki)', body.split('Klo 18.00')[1].split('</li>')[0])
+        self.assertIn('Perho (kirjasto)', body.split('Tarkkaa kellonaikaa')[1])
+        english = next(text for heading, text in guide['sections'] if heading.startswith('New Year’s Eve fireworks'))
+        self.assertIn('children’s party from 17:00 with fireworks at 18:00', english)
+
     def test_held_new_rows_and_new_town_require_no_python_town_mapping(self):
         row = deepcopy(self.rows['uv26-tampere-ratina'])
         row.update(id='uv26-koekyla-tori', town='Koekylä', locative='Koekylässä', venue='Tori',
@@ -627,7 +640,10 @@ class EarlyDisplays(unittest.TestCase):
         self.assertIn('Kerava (Aurinkomäki)', body.split('Klo 18.00')[1].split('</li>')[0])
         self.assertNotIn('Tampere (Ratinan suvanto)', body)  # klo 22
         self.assertIn('Oulu (Rotuaari, tuli- ja pyroshow)', body)
-        self.assertEqual(body.split('Tarkkaa kellonaikaa')[1].count('<li>'), len(new_year.EARLY_UNTIMED))
+        # A programme announced later (Perho, 31.12.) is not on the page of 24.12.; on New Year's Eve every line is.
+        self.assertEqual(body.split('Tarkkaa kellonaikaa')[1].count('<li>'), len(new_year.EARLY_UNTIMED) - 1)
+        eve = sections('2026-12-31T13:30:00+02:00')[new_year.EARLY_HEADING]
+        self.assertEqual(eve.split('Tarkkaa kellonaikaa')[1].count('<li>'), len(new_year.EARLY_UNTIMED))
         clocks = [part[:5] for part in body.split('<strong>Klo ')[1:]]
         self.assertEqual(clocks, sorted(clocks))
         self.assertTrue(all('17.00' <= clock <= '21.00' for clock in clocks))

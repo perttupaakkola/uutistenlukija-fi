@@ -108,6 +108,15 @@ MAIN = (
      'Himos (Jämsä)', 'Fireworks at ${1a}.', 'Himos (Jämsä)', 'Fyrverkeri kl. ${1a}.'),
 )
 
+# Replacements approved on New Year's Eve: a new ID needs its own sentence; the row above stays for earlier clocks.
+LATER = (
+    (('kuusamo-rukansalonki-klo18',),
+     'Ruka (Kuusamo)', 'Rukan Salonki hotel: children’s party from ${1a} with fireworks at ${1b}, and fireworks at midnight, open to all. '
+     'In Ruka village a torch ski show at 19:30 and midnight, no fireworks.',
+     'Ruka (Kuusamo)', 'Hotellet Rukan Salonki: barnfest från kl. ${1a} med fyrverkeri kl. ${1b}, och fyrverkeri vid midnatt, öppet för alla. '
+     'I Ruka by fackelåkning kl. 19.30 och vid midnatt, inget fyrverkeri.'),
+)
+
 SV_TOWNS = {
     'Askola': 'Askola', 'Eurajoki': 'Euraåminne', 'Hanko': 'Hangö', 'Joroinen': 'Jorois', 'Hämeenlinna': 'Tavastehus', 'Iisalmi': 'Idensalmi', 'Iitti': 'Itis',
     'Isokyrö': 'Storkyro', 'Järvenpää': 'Träskända', 'Kaarina': 'S:t Karins', 'Kajaani': 'Kajana', 'Kerava': 'Kervo', 'Kirkkonummi': 'Kyrkslätt', 'Vantaa': 'Vanda',
@@ -138,6 +147,7 @@ VENUES = {
     'Kappelisatama': ('Kappelisatama harbour', 'Kapellhamnen'), 'liikenneasema Jari-Pekka': ('Jari-Pekka service station', 'servicestationen Jari-Pekka'),
     'Maaveden kylätalo': ('Maavesi village hall', 'byagården i Maavesi'), 'Jukajärven veneenlaskupaikka': ('Lake Jukajärvi boat ramp', 'båtrampen vid Jukajärvi'),
     'Sorsakosken ravintola': ('Sorsakoski restaurant', 'restaurangen i Sorsakoski'), 'Oravikosken urheilukenttä': ('Oravikoski sports field', 'idrottsplanen i Oravikoski'),
+    'kirjasto': ('library', 'biblioteket'),
     'Kalli': ('Kalli ski centre', 'skidcentret Kalli'),
     'Haapasaari': ('Haapasaari island', 'ön Haapasaari'), 'Kirkkoaukio': ('church square', 'kyrkplatsen'), 'Punkaharju, Kruunupuisto': ('Punkaharju, Kruunupuisto', 'Punkaharju, Kruunupuisto'),
 }
@@ -198,7 +208,7 @@ def _place(event, language):
 def _main_rows(live, language):
     offset = 1 if language == 'en' else 3
     rows, used = [], set()
-    for row in MAIN:
+    for row in (*MAIN, *LATER):
         if any(ident not in live or live[ident]['status'] == 'cancelled' for ident in row[0]):
             continue
         events = [live[ident] for ident in row[0]]

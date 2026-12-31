@@ -34,3 +34,11 @@ The only changed guide text and update date are Lucia’s. Preserve the original
 ## New Year list: Järvenpää, Hyrynsalmi, Joroinen, Juva, Leppävirta · 31 December 2026
 
 `/oppaat/uudenvuoden-ilotulitukset-2026/` cites newsrooms for single dated local facts (place and time of a display), each attributed in the text and linked: [Yle 74-20264487](https://yle.fi/a/74-20264487) for midnight at Ukkohalla; [Joroisten Lehti 10075924](https://www.joroistenlehti.fi/paikalliset/10075924) for Jari-Pekka, Maavesi, Sorsakoski and Oravikoski; [Juvan Lehti 10078862](https://www.juvanlehti.fi/paikalliset/10078862) for Jukajärvi. No page of the organisers with this year's time was found. [Keski-Uusimaa 10080927](https://www.keski-uusimaa.fi/paikalliset/10080927) is a second source for Haarajoki at 19.00; the organiser's own timetable is the first. Facts only, own wording, no quotation.
+
+## New Year list: Kouvola · 31 December 2026
+
+`/oppaat/uudenvuoden-ilotulitukset-2026/` cites [Kouvolan Sanomat 10083569](https://www.kouvolansanomat.fi/paikalliset/10083569) (published 31 December 2026) for dated local facts, attributed in the text and linked: fireworks at Selänpää 18.50, Jokela 20.00 and Jaala 20.10, and none in Valkeala village this year. No organiser page was found. Facts only, own wording, no quotation.
+
+## New Year list: Perho · 31 December 2026
+
+`/oppaat/uudenvuoden-ilotulitukset-2026/` cites [Perhonjokilaakso, 30 December 2026](https://www.perhonjokilaakso.fi/artikkeli/nain-perhonjokilaakson-alue-poikkeaa-ilotulituksillaan-muusta-maakunnasta) for a dated local fact, attributed in the text and linked: an event with fireworks at the library in Perho from 19.00, and its organisers. The fact is in the freely readable part; Kaustinen is only named there without a place or time and is left out. No page of the organisers was found. Facts only, own wording, no quotation.
