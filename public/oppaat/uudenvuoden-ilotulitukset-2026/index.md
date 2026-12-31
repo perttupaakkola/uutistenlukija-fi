@@ -20,11 +20,13 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 | Eurajoki | Klo 19.30 ilotulitus | liikuntakeskus |
 | Forssa | Klo 18.00–18.20 lasten ilotulitus | Elävienkuvien Teatteri |
 | Halsua | Klo 20 hartaus kirkossa, 21 vastaanotto. Ilotulitusta ei ole ilmoitettu. | liikekeskuksen piha |
+| Hanko | Klo 18 ilotulitus | Kappelisatama |
 | Heinola | Klo 17–19 juhla, 18.00–18.10 ilotulitus | satama |
 | Heinola | Klo 21 ilotulitus | Vierumäki |
 | Helsinki | Klo 17–18 lasten juhla, 22.15–1.1. klo 00.15 konsertti, vuodenvaihteessa pyro- ja lasershow | Kansalaistori |
 | Hirvensalmi | Klo 16.30–18.30 perhejuhla, 18 ilotulitus | Lahnaniemi |
 | Huittinen | Klo 22 ilotulitus | Vampula |
+| Hyrynsalmi | Klo 23.30 jätkänkynttilät, 1.1. klo 00.00 ilotulitus | Ukkohalla |
 | Hämeenlinna | Peruttu. Noin klo 21.15 ilotulitus | Kalpalinna |
 | Hämeenlinna | Ilotulitus bileiden aikana. Tarkkaa kellonaikaa ei ole ilmoitettu. | Nummen Niilo Warehouse |
 | Iisalmi | Klo 17–18 juhla, 18 kirkonkellot ja ilotulitus | Kirkkoaukio |
@@ -39,11 +41,14 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 | Joensuu | Klo 20 ilotulitus | Tuupovaara |
 | Joensuu | Klo 18–1.1. klo 01.00 valotaidetta, torilla klo 18 ja 20. Ei kaupungin ilotulitusta. | keskusta |
 | Joensuu | Klo 22 hotelli Kimmelin ilotulitus | Sirkkalan puisto |
+| Joroinen | Klo 18 ilotulitus | liikenneasema Jari-Pekka |
+| Joroinen | Klo 18 vastaanotto alkaa, noin klo 20 ilotulitus | Maaveden kylätalo |
+| Juva | Klo 19 ilotulitus | Jukajärven veneenlaskupaikka |
 | Jyväskylä | Klo 14–17 lapsiperheiden juhla. Ilotulitusta ei ole ilmoitettu. | Mäki-Matin perhepuisto |
 | Jyväskylä | Klo 18–23 nuorten tapahtuma (13–20-vuotiaat) | Veturitallit |
 | Jämijärvi | Klo 18 ilotulitus | Koulukeskus Pääsky |
 | Jämsä | Klo 22 ilotulitus | Himos |
-| Järvenpää | Klo 17 ilotulitus, tapahtuma 17–19 | Haarajoki |
+| Järvenpää | Klo 17 myyntikojut aukeavat, 19 ilotulitus | Haarajoki |
 | Kaarina | Klo 20.00–20.10 ilotulitus | keskusta |
 | Kajaani | Klo 18 tulitaidetta ja erikoistehosteita | linnanrauniot |
 | Kangasala | Klo 20 ohjelma alkaa, 21 ilotulitus ja valoshow | Kuhmalahti |
@@ -75,13 +80,15 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 | Lappeenranta | Klo 20 ja 1.1. klo 00.00 ilotulitukset | Satamatori |
 | Laukaa | Klo 21 ilotulitus | Peurunka |
 | Laukaa | Klo 19 ilotulitus | satamapuisto |
+| Leppävirta | Klo 19 ilotulitus | Sorsakosken ravintola |
+| Leppävirta | Klo 20 ilotulitus | Oravikosken urheilukenttä |
 | Lieksa | Klo 19 ilotulitus | Vuonislahti |
 | Lieksa | Klo 21.30 ilotulitus Kolin kylällä | Koli |
 | Lieksa | Noin klo 20 kaupungin ilotulitus | Urheilupuisto |
 | Lieto | Klo 20 lasten ilotulitus | Hyvättylänpuisto |
 | Lieto | Klo 18 alkaen ilotulitus | Liedon asema, Mannin Navetta |
 | Lohja | Klo 16 alkaen torijuhla, 18–20 lasten ohjelmaa, 1.1. klo 00.00 ilotulitus | tori |
-| Lohja | Ilotulitus bileiden aikana. Tarkkaa kellonaikaa ei ole ilmoitettu. | Lohja Spa, Karjalohja |
+| Lohja | Noin keskiyöllä ilotulitus, maksulliset bileet | Lohja Spa, Karjalohja |
 | Loimaa | Klo 20.30 soittokunta, klo 21.00 tervehdys ja sen jälkeen ilotulitus | kauppatori |
 | Loppi | Klo 23.55–1.1. klo 00.00 ilotulitus | Läyliäinen |
 | Loppi | Klo 23.55 ilotulitus | Loppi Hovi |
@@ -187,7 +194,7 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 
 ### Uudenvuoden ilotulitus Järvenpäässä 2026
 
-- **Järvenpää, Haarajoki**: to 31.12.2026 – Haarajoen Asukasyhdistyksen perinteinen uudenvuoden ilotulitus klo 17 (tapahtuma klo 17–19) Haarajoen koululla, Haarajoenkatu 2. Vapaa pääsy. ([Järvenpään tapahtumakalenteri / Menojalka](https://menojalka.fi/jarvenpaa/tapahtumat/haarajoen-ilotulitus-jarvenpaa-6ae484b747933536950e9f41))
+- **Järvenpää, Haarajoki**: to 31.12.2026 – Haarajoen Asukasyhdistyksen perinteinen uudenvuoden ilotulitus klo 19.00 Haarajoen koululla (Haarajoenkatu 2). Myyntikojut aukeavat klo 17. Vapaa pääsy. Kulku alueelle on suljettu Haarajoen K-kaupan kohdalta, joten auto kannattaa jättää kauemmas. Korjaus 31.12.: tässä luki aiemmin ilotulituksen ajaksi klo 17. ([Järvenpään tapahtumakalenteri / Menojalka](https://menojalka.fi/jarvenpaa/tapahtumat/haarajoen-ilotulitus-jarvenpaa-6ae484b747933536950e9f41), [Keski-Uusimaa 30.12.2026](https://www.keski-uusimaa.fi/paikalliset/10080927))
 
 ### Uudenvuoden ilotulitus Vihdissä 2026
 
@@ -570,7 +577,7 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 ### Uudenvuoden ilotulitus Lohjalla 2026
 
 - **Lohja, tori**: to 31.12.2026 – kaupungin ja Lohjan Yrittäjien maksuton uudenvuodenaaton juhla torilla (Kalevankatu 3), ja sen päätteeksi ilotulitus keskiyöllä klo 00.00. Klo 16 avaus ja Kristian Meurman, klo 18–20 Tenavat Torilla (Mölyapinat, Skidit-disko ja Rönni-Peikko, Taikuri Jari ja LED-valoshow), klo 20.15 Mäki trio ja Ile Leppälä, klo 21.30 Dr. Shooter & The Big Bang ja klo 23 Chorale. Kaupungin mukaan ilta jatkuu klo 1 asti. Keskustan pysäköinti on pääosin maksutonta kiekkopaikoilla. ([Lohjan Yrittäjät](https://www.yrittajat.fi/tapahtumat/uudenvuoden-karkelot-2026/), [Lohjan kaupunki](https://www.lohja.fi/muut-uutiset/uudenvuoden-karkelot-lohjan-torilla-to-31-12-2026), [Tenavat Torilla 2026](https://www.lohja.fi/kulttuuri-vapaa-aika-liikunta/yleinen-kulttuuri/uusivuosi-2026/))
-- **Lohja, Lohja Spa, Karjalohja**: to 31.12.2026 – kylpylän maksullisissa uudenvuoden bileissä on ilotulitus, Turmion Kätilöt ja Ruoska, ikäraja 18. Ilotulituksen kellonaikaa järjestäjä ei ole ilmoittanut. ([Lohja Spa & Resort](https://www.lohjaspa.fi/tapahtumat/lohja-span-bileillat/))
+- **Lohja, Lohja Spa, Karjalohja**: to 31.12.2026 – kylpylän maksullisissa uudenvuoden bileissä on ilotulitus, Turmion Kätilöt ja Ruoska, ikäraja 18. Länsi-Uudenmaan poliisin mukaan Karjalohjan ilotulitus on keskiyöllä. ([Lohja Spa & Resort](https://www.lohjaspa.fi/tapahtumat/lohja-span-bileillat/), [Länsi-Uudenmaan poliisi 29.12.2026](https://poliisi.fi/-/kutsumattomat-vieraat-kavivat-asukkaiden-kodeissa-joulun-aikaan))
 
 ### Uudenvuoden ilotulitus Pöytyällä 2026
 
@@ -600,9 +607,31 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 
 - **Porvoo, Hamari**: to 31.12.2026 – Uusimaa-lehden mukaan ilotulitus on klo 21 Hamarin Seolla (Hamarintie 1). Koko perheen tapahtuma alkaa klo 20, ja sinne on vapaa pääsy. ([Uusimaa 30.12.2026](https://www.uusimaa.fi/paikalliset/10069361))
 
+### Uudenvuoden ilotulitus Hangossa 2026
+
+- **Hanko, Kappelisatama**: to 31.12.2026 – Suomen Ilotulitus Oy:n ilotulitus klo 18.00 Kappelisatamassa. Kaupunki antoi luvan 28.12. ja pyytää lemmikkien omistajia varautumaan meluun. ([Hangon kaupunki 28.12.2026](https://www.instagram.com/p/Dhfj7k5l42f/), [Hangon kaupunki, päätös 28.12.2026](https://hanko10fi.oncloudos.com/cgi/DREQUEST.PHP?page=official_decision&id=202631980))
+
+### Uudenvuoden ilotulitus Hyrynsalmella 2026
+
+- **Hyrynsalmi, Ukkohalla**: to 31.12.2026 – Ylen mukaan Ukkohallassa ammutaan ilotulitus puoliltaöin. Hiihtokeskuksen omassa ohjelmassa on jätkänkynttiläkuja Ukko Nooan sillalla klo 23.30; rinteet ovat auki klo 22 asti. ([Yle 30.12.2026](https://yle.fi/a/74-20264487), [Ukkohalla](https://ukkohalla.fi/tapahtumat/ukkohallan-uusivuosi-2026/))
+
+### Uudenvuoden ilotulitus Joroisissa 2026
+
+- **Joroinen, liikenneasema Jari-Pekka**: to 31.12.2026 – Joroisten Lehden mukaan liikenneaseman perinteinen ilotulitus on klo 18.00 (Joroistentie 5). ([Joroisten Lehti 30.12.2026](https://www.joroistenlehti.fi/paikalliset/10075924))
+- **Joroinen, Maaveden kylätalo**: to 31.12.2026 – Joroisten Lehden mukaan uudenvuoden vastaanotto Maaveden kylätalolla (Sopenhaara 30) alkaa klo 18, ja ilotulitus on noin klo 20. ([Joroisten Lehti 30.12.2026](https://www.joroistenlehti.fi/paikalliset/10075924))
+
+### Uudenvuoden ilotulitus Juvalla 2026
+
+- **Juva, Jukajärven veneenlaskupaikka**: to 31.12.2026 – Juvan Lehden mukaan juvalainen Riku Munnukka järjestää ilotulituksen klo 19 Jukajärven veneenlaskupaikalla, ja yleisö on tervetullut rantaan. ([Juvan Lehti 29.12.2026](https://www.juvanlehti.fi/paikalliset/10078862))
+
+### Uudenvuoden ilotulitus Leppävirralla 2026
+
+- **Leppävirta, Sorsakosken ravintola**: to 31.12.2026 – Joroisten Lehden mukaan Sorsakosken ravintola (Sorsakoskentie 15) järjestää ilotulituksen klo 19. ([Joroisten Lehti 30.12.2026](https://www.joroistenlehti.fi/paikalliset/10075924))
+- **Leppävirta, Oravikosken urheilukenttä**: to 31.12.2026 – Joroisten Lehden mukaan Oravikosken urheilukentällä on ilotulitus klo 20. ([Joroisten Lehti 30.12.2026](https://www.joroistenlehti.fi/paikalliset/10075924))
+
 ## Uudenvuoden sää 31.12.2026: ennuste paikkakunnittain klo 18 ja keskiyöllä
 
-Keskiyöllä sadetta ennustetaan 75 paikkakunnalle ja poutaa 32 paikkakunnalle. Lunta ennustetaan 22 paikkakunnalle. Lämpötila on silloin −9…+3 °C. Kylmintä: Kolari. Kovimmat puuskat, 11 m/s: Helsinki.
+Keskiyöllä sadetta ennustetaan 83 paikkakunnalle ja poutaa 29 paikkakunnalle. Lunta ennustetaan 24 paikkakunnalle. Lämpötila on silloin −10…+4 °C. Kylmintä: Kolari ja Muonio. Kovimmat puuskat, 12 m/s: Hanko.
 
 Ilotulituksen voi peittää myös matala pilvi tai sumu, ja kova tuuli voi perua sen kokonaan. Tarkista tilanne järjestäjän sivulta ennen lähtöä.
 
@@ -611,121 +640,126 @@ Ilotulituksen voi peittää myös matala pilvi tai sumu, ja kova tuuli voi perua
 | Paikkakunta | Ennuste |
 | --- | --- |
 | Helsinki | Klo 18: +4 °C, vesisadetta, puuskat 8 m/s Klo 24: +3 °C, heikkoa vesisadetta, puuskat 11 m/s |
-| Espoo | Klo 18: +4 °C, heikkoa vesisadetta, puuskat 7 m/s Klo 24: +3 °C, vesisadetta, puuskat 8 m/s |
-| Tampere | Klo 18: +1 °C, heikkoa räntäsadetta, puuskat 8 m/s Klo 24: +1 °C, heikkoa vesisadetta, puuskat 8 m/s |
-| Vantaa | Klo 18: +4 °C, heikkoa vesisadetta, puuskat 7 m/s Klo 24: +2 °C, vesisadetta, puuskat 8 m/s |
-| Oulu | Klo 18: −2 °C, pilvistä, puuskat 6 m/s Klo 24: −2 °C, pilvistä, puuskat 7 m/s |
-| Turku | Klo 18: +4 °C, heikkoa vesisadetta, puuskat 7 m/s Klo 24: +3 °C, vesisadetta, puuskat 8 m/s |
-| Jyväskylä | Klo 18: 0 °C, heikkoa vesisadetta, puuskat 5 m/s Klo 24: 0 °C, heikkoa lumisadetta, puuskat 5 m/s |
-| Kuopio | Klo 18: 0 °C, pilvistä, puuskat 6 m/s Klo 24: 0 °C, heikkoa lumisadetta, puuskat 7 m/s |
-| Lahti | Klo 18: +1 °C, heikkoa vesisadetta, puuskat 8 m/s Klo 24: 0 °C, heikkoa räntäsadetta, puuskat 6 m/s |
-| Pori | Klo 18: +1 °C, vesisadetta, puuskat 6 m/s Klo 24: +1 °C, vesisadetta, puuskat 7 m/s |
-| Joensuu | Klo 18: 0 °C, pilvistä, puuskat 6 m/s Klo 24: +1 °C, heikkoa räntäsadetta, puuskat 6 m/s |
-| Rovaniemi | Klo 18: −4 °C, pilvistä, puuskat 4 m/s Klo 24: −3 °C, pilvistä, puuskat 4 m/s |
+| Espoo | Klo 18: +4 °C, heikkoa vesisadetta, puuskat 8 m/s Klo 24: +3 °C, vesisadetta, puuskat 8 m/s |
+| Tampere | Klo 18: +1 °C, räntäsadetta, puuskat 7 m/s Klo 24: +1 °C, vesisadetta, puuskat 8 m/s |
+| Vantaa | Klo 18: +4 °C, heikkoa vesisadetta, puuskat 7 m/s Klo 24: +3 °C, vesisadetta, puuskat 9 m/s |
+| Oulu | Klo 18: −2 °C, pilvistä, puuskat 6 m/s Klo 24: −1 °C, pilvistä, puuskat 7 m/s |
+| Turku | Klo 18: +4 °C, heikkoa vesisadetta, puuskat 6 m/s Klo 24: +3 °C, vesisadetta, puuskat 7 m/s |
+| Jyväskylä | Klo 18: 0 °C, pilvistä, puuskat 5 m/s Klo 24: 0 °C, heikkoa lumisadetta, puuskat 5 m/s |
+| Kuopio | Klo 18: 0 °C, heikkoa lumisadetta, puuskat 6 m/s Klo 24: 0 °C, pilvistä, puuskat 7 m/s |
+| Lahti | Klo 18: +2 °C, heikkoa vesisadetta, puuskat 7 m/s Klo 24: +1 °C, heikkoa vesisadetta, puuskat 6 m/s |
+| Pori | Klo 18: +1 °C, heikkoa vesisadetta, puuskat 6 m/s Klo 24: +1 °C, räntäsadetta, puuskat 6 m/s |
+| Joensuu | Klo 18: 0 °C, pilvistä, puuskat 7 m/s Klo 24: +1 °C, heikkoa räntäsadetta, puuskat 6 m/s |
+| Rovaniemi | Klo 18: −4 °C, pilvistä, puuskat 3 m/s Klo 24: −4 °C, pilvistä, puuskat 4 m/s |
 
-### Näytä muut 95 paikkakuntaa
+### Näytä muut 100 paikkakuntaa
 
 **Sääennuste 31.12.2026: muut paikkakunnat**
 
 | Paikkakunta | Ennuste |
 | --- | --- |
-| Alajärvi | Klo 18: 0 °C, pilvistä, puuskat 7 m/s Klo 24: 0 °C, heikkoa lumisadetta, puuskat 8 m/s |
+| Alajärvi | Klo 18: 0 °C, pilvistä, puuskat 8 m/s Klo 24: −1 °C, heikkoa lumisadetta, puuskat 8 m/s |
 | Alavieska | Klo 18: −1 °C, pilvistä, puuskat 6 m/s Klo 24: −1 °C, pilvistä, puuskat 7 m/s |
-| Askola | Klo 18: +3 °C, heikkoa vesisadetta, puuskat 6 m/s Klo 24: +2 °C, vesisadetta, puuskat 6 m/s |
-| Eurajoki | Klo 18: +2 °C, heikkoa vesisadetta, puuskat 7 m/s Klo 24: +1 °C, vesisadetta, puuskat 8 m/s |
-| Forssa | Klo 18: +2 °C, heikkoa vesisadetta, puuskat 7 m/s Klo 24: +2 °C, heikkoa vesisadetta, puuskat 7 m/s |
-| Halsua | Klo 18: −1 °C, pilvistä, puuskat 5 m/s Klo 24: −1 °C, heikkoa lumisadetta, puuskat 7 m/s |
-| Heinola | Klo 18: +1 °C, heikkoa vesisadetta, puuskat 7 m/s Klo 24: 0 °C, heikkoa lumisadetta, puuskat 7 m/s |
-| Hirvensalmi | Klo 18: 0 °C, heikkoa räntäsadetta, puuskat 7 m/s Klo 24: 0 °C, lumisadetta, puuskat 6 m/s |
-| Huittinen | Klo 18: +2 °C, vesisadetta, puuskat 6 m/s Klo 24: +1 °C, vesisadetta, puuskat 7 m/s |
-| Hyvinkää | Klo 18: +3 °C, heikkoa vesisadetta, puuskat 6 m/s Klo 24: +2 °C, heikkoa vesisadetta, puuskat 7 m/s |
-| Hämeenlinna | Klo 18: +2 °C, heikkoa vesisadetta, puuskat 6 m/s Klo 24: +1 °C, heikkoa vesisadetta, puuskat 6 m/s |
-| Iisalmi | Klo 18: 0 °C, pilvistä, puuskat 7 m/s Klo 24: 0 °C, pilvistä, puuskat 7 m/s |
+| Askola | Klo 18: +3 °C, heikkoa vesisadetta, puuskat 5 m/s Klo 24: +3 °C, vesisadetta, puuskat 6 m/s |
+| Eurajoki | Klo 18: +1 °C, pilvistä, puuskat 6 m/s Klo 24: +2 °C, vesisadetta, puuskat 6 m/s |
+| Forssa | Klo 18: +2 °C, heikkoa vesisadetta, puuskat 6 m/s Klo 24: +2 °C, vesisadetta, puuskat 7 m/s |
+| Halsua | Klo 18: −1 °C, pilvistä, puuskat 7 m/s Klo 24: −1 °C, heikkoa lumisadetta, puuskat 7 m/s |
+| Hanko | Klo 18: +5 °C, heikkoa vesisadetta, puuskat 11 m/s Klo 24: +4 °C, vesisadetta, puuskat 12 m/s |
+| Heinola | Klo 18: +1 °C, heikkoa vesisadetta, puuskat 7 m/s Klo 24: +1 °C, heikkoa räntäsadetta, puuskat 6 m/s |
+| Hirvensalmi | Klo 18: 0 °C, heikkoa räntäsadetta, puuskat 6 m/s Klo 24: 0 °C, heikkoa lumisadetta, puuskat 7 m/s |
+| Huittinen | Klo 18: +1 °C, heikkoa vesisadetta, puuskat 5 m/s Klo 24: +2 °C, vesisadetta, puuskat 6 m/s |
+| Hyrynsalmi | Klo 18: −2 °C, pilvistä, puuskat 4 m/s Klo 24: −3 °C, pilvistä, puuskat 5 m/s |
+| Hyvinkää | Klo 18: +3 °C, heikkoa vesisadetta, puuskat 6 m/s Klo 24: +3 °C, vesisadetta, puuskat 7 m/s |
+| Hämeenlinna | Klo 18: +2 °C, heikkoa vesisadetta, puuskat 7 m/s Klo 24: +2 °C, vesisadetta, puuskat 7 m/s |
+| Iisalmi | Klo 18: −1 °C, pilvistä, puuskat 6 m/s Klo 24: 0 °C, heikkoa lumisadetta, puuskat 6 m/s |
 | Iitti | Klo 18: +1 °C, heikkoa vesisadetta, puuskat 6 m/s Klo 24: +1 °C, heikkoa vesisadetta, puuskat 5 m/s |
-| Imatra | Klo 18: +1 °C, heikkoa vesisadetta, puuskat 6 m/s Klo 24: +1 °C, lumisadetta, puuskat 6 m/s |
-| Inari | Klo 18: −7 °C, pilvistä, puuskat 3 m/s Klo 24: −7 °C, pilvistä, puuskat 2 m/s |
-| Isokyrö | Klo 18: 0 °C, pilvistä, puuskat 6 m/s Klo 24: 0 °C, pilvistä, puuskat 7 m/s |
-| Jämijärvi | Klo 18: 0 °C, heikkoa lumisadetta, puuskat 6 m/s Klo 24: 0 °C, heikkoa lumisadetta, puuskat 8 m/s |
-| Jämsä | Klo 18: 0 °C, heikkoa lumisadetta, puuskat 6 m/s Klo 24: 0 °C, heikkoa lumisadetta, puuskat 6 m/s |
-| Järvenpää | Klo 18: +3 °C, heikkoa vesisadetta, puuskat 5 m/s Klo 24: +2 °C, heikkoa vesisadetta, puuskat 7 m/s |
-| Kaarina | Klo 18: +4 °C, pilvistä, puuskat 6 m/s Klo 24: +3 °C, vesisadetta, puuskat 8 m/s |
-| Kajaani | Klo 18: −2 °C, pilvistä, puuskat 6 m/s Klo 24: −2 °C, pilvistä, puuskat 7 m/s |
-| Kangasala | Klo 18: +1 °C, heikkoa vesisadetta, puuskat 6 m/s Klo 24: +1 °C, heikkoa räntäsadetta, puuskat 7 m/s |
-| Kauhava | Klo 18: −1 °C, pilvistä, puuskat 5 m/s Klo 24: 0 °C, heikkoa lumisadetta, puuskat 7 m/s |
-| Kemi | Klo 18: −3 °C, pilvistä, puuskat 4 m/s Klo 24: −2 °C, pilvistä, puuskat 5 m/s |
-| Kemijärvi | Klo 18: −3 °C, pilvistä, puuskat 4 m/s Klo 24: −3 °C, pilvistä, puuskat 4 m/s |
-| Kerava | Klo 18: +3 °C, heikkoa vesisadetta, puuskat 6 m/s Klo 24: +2 °C, vesisadetta, puuskat 8 m/s |
+| Imatra | Klo 18: +1 °C, heikkoa vesisadetta, puuskat 6 m/s Klo 24: 0 °C, lumisadetta, puuskat 6 m/s |
+| Inari | Klo 18: −8 °C, pilvistä, puuskat 3 m/s Klo 24: −8 °C, heikkoa lumisadetta, puuskat 2 m/s |
+| Isokyrö | Klo 18: −1 °C, pilvistä, puuskat 6 m/s Klo 24: 0 °C, heikkoa lumisadetta, puuskat 7 m/s |
+| Joroinen | Klo 18: 0 °C, pilvistä, puuskat 6 m/s Klo 24: 0 °C, heikkoa lumisadetta, puuskat 6 m/s |
+| Juva | Klo 18: 0 °C, heikkoa lumisadetta, puuskat 5 m/s Klo 24: 0 °C, heikkoa räntäsadetta, puuskat 5 m/s |
+| Jämijärvi | Klo 18: 0 °C, heikkoa lumisadetta, puuskat 6 m/s Klo 24: 0 °C, räntäsadetta, puuskat 7 m/s |
+| Jämsä | Klo 18: 0 °C, heikkoa lumisadetta, puuskat 6 m/s Klo 24: 0 °C, heikkoa lumisadetta, puuskat 7 m/s |
+| Järvenpää | Klo 18: +3 °C, heikkoa vesisadetta, puuskat 5 m/s Klo 24: +3 °C, vesisadetta, puuskat 7 m/s |
+| Kaarina | Klo 18: +3 °C, vesisadetta, puuskat 5 m/s Klo 24: +3 °C, vesisadetta, puuskat 6 m/s |
+| Kajaani | Klo 18: −2 °C, pilvistä, puuskat 5 m/s Klo 24: −1 °C, pilvistä, puuskat 7 m/s |
+| Kangasala | Klo 18: +1 °C, heikkoa räntäsadetta, puuskat 6 m/s Klo 24: +1 °C, räntäsadetta, puuskat 7 m/s |
+| Kauhava | Klo 18: 0 °C, pilvistä, puuskat 6 m/s Klo 24: −1 °C, lumisadetta, puuskat 7 m/s |
+| Kemi | Klo 18: −2 °C, pilvistä, puuskat 5 m/s Klo 24: −2 °C, pilvistä, puuskat 5 m/s |
+| Kemijärvi | Klo 18: −3 °C, pilvistä, puuskat 4 m/s Klo 24: −5 °C, pilvistä, puuskat 3 m/s |
+| Kerava | Klo 18: +4 °C, heikkoa vesisadetta, puuskat 6 m/s Klo 24: +3 °C, vesisadetta, puuskat 8 m/s |
 | Kirkkonummi | Klo 18: +4 °C, vesisadetta, puuskat 7 m/s Klo 24: +3 °C, vesisadetta, puuskat 8 m/s |
-| Kittilä | Klo 18: −8 °C, heikkoa lumisadetta, puuskat 1 m/s Klo 24: −8 °C, pilvistä, puuskat 2 m/s |
-| Kiuruvesi | Klo 18: 0 °C, pilvistä, puuskat 7 m/s Klo 24: 0 °C, pilvistä, puuskat 7 m/s |
-| Kivijärvi | Klo 18: 0 °C, heikkoa lumisadetta, puuskat 7 m/s Klo 24: 0 °C, heikkoa vesisadetta, puuskat 7 m/s |
-| Kokkola | Klo 18: −1 °C, pilvistä, puuskat 5 m/s Klo 24: 0 °C, pilvistä, puuskat 7 m/s |
-| Kolari | Klo 18: −8 °C, heikkoa lumisadetta, puuskat 1 m/s Klo 24: −9 °C, pilvistä, puuskat 1 m/s |
-| Kotka | Klo 18: +3 °C, heikkoa vesisadetta, puuskat 9 m/s Klo 24: +3 °C, heikkoa vesisadetta, puuskat 10 m/s |
-| Kouvola | Klo 18: +1 °C, heikkoa vesisadetta, puuskat 7 m/s Klo 24: +1 °C, heikkoa vesisadetta, puuskat 6 m/s |
+| Kittilä | Klo 18: −7 °C, heikkoa vesisadetta, puuskat 2 m/s Klo 24: −7 °C, pilvistä, puuskat 3 m/s |
+| Kiuruvesi | Klo 18: −1 °C, pilvistä, puuskat 6 m/s Klo 24: 0 °C, pilvistä, puuskat 7 m/s |
+| Kivijärvi | Klo 18: −1 °C, pilvistä, puuskat 7 m/s Klo 24: 0 °C, heikkoa vesisadetta, puuskat 7 m/s |
+| Kokkola | Klo 18: −1 °C, pilvistä, puuskat 5 m/s Klo 24: −1 °C, heikkoa lumisadetta, puuskat 7 m/s |
+| Kolari | Klo 18: −8 °C, heikkoa lumisadetta, puuskat 1 m/s Klo 24: −10 °C, pilvistä, puuskat 1 m/s |
+| Kotka | Klo 18: +3 °C, heikkoa vesisadetta, puuskat 9 m/s Klo 24: +3 °C, heikkoa vesisadetta, puuskat 11 m/s |
+| Kouvola | Klo 18: +1 °C, heikkoa vesisadetta, puuskat 6 m/s Klo 24: +1 °C, heikkoa vesisadetta, puuskat 6 m/s |
 | Kuhmo | Klo 18: −2 °C, pilvistä, puuskat 4 m/s Klo 24: −1 °C, pilvistä, puuskat 6 m/s |
-| Kurikka | Klo 18: 0 °C, pilvistä, puuskat 6 m/s Klo 24: 0 °C, pilvistä, puuskat 7 m/s |
-| Kuusamo | Klo 18: −5 °C, pilvistä, puuskat 4 m/s Klo 24: −5 °C, pilvistä, puuskat 4 m/s |
-| Laitila | Klo 18: +2 °C, heikkoa vesisadetta, puuskat 6 m/s Klo 24: +3 °C, vesisadetta, puuskat 8 m/s |
-| Lapinlahti | Klo 18: −1 °C, pilvistä, puuskat 7 m/s Klo 24: 0 °C, pilvistä, puuskat 7 m/s |
+| Kurikka | Klo 18: 0 °C, pilvistä, puuskat 6 m/s Klo 24: 0 °C, heikkoa lumisadetta, puuskat 6 m/s |
+| Kuusamo | Klo 18: −5 °C, pilvistä, puuskat 4 m/s Klo 24: −8 °C, pilvistä, puuskat 3 m/s |
+| Laitila | Klo 18: +2 °C, heikkoa vesisadetta, puuskat 6 m/s Klo 24: +3 °C, vesisadetta, puuskat 6 m/s |
+| Lapinlahti | Klo 18: −1 °C, pilvistä, puuskat 5 m/s Klo 24: 0 °C, pilvistä, puuskat 6 m/s |
 | Lappeenranta | Klo 18: +1 °C, heikkoa vesisadetta, puuskat 6 m/s Klo 24: +1 °C, heikkoa räntäsadetta, puuskat 6 m/s |
 | Laukaa | Klo 18: 0 °C, pilvistä, puuskat 6 m/s Klo 24: 0 °C, heikkoa lumisadetta, puuskat 6 m/s |
-| Lieksa | Klo 18: −1 °C, pilvistä, puuskat 5 m/s Klo 24: 0 °C, pilvistä, puuskat 5 m/s |
-| Lieto | Klo 18: +4 °C, pilvistä, puuskat 7 m/s Klo 24: +3 °C, vesisadetta, puuskat 7 m/s |
-| Lohja | Klo 18: +4 °C, vesisadetta, puuskat 6 m/s Klo 24: +3 °C, vesisadetta, puuskat 8 m/s |
-| Loimaa | Klo 18: +2 °C, heikkoa vesisadetta, puuskat 7 m/s Klo 24: +2 °C, vesisadetta, puuskat 8 m/s |
-| Loppi | Klo 18: +2 °C, heikkoa vesisadetta, puuskat 6 m/s Klo 24: +2 °C, heikkoa vesisadetta, puuskat 7 m/s |
-| Loviisa | Klo 18: +4 °C, heikkoa vesisadetta, puuskat 8 m/s Klo 24: +3 °C, heikkoa vesisadetta, puuskat 9 m/s |
-| Luumäki | Klo 18: +1 °C, heikkoa vesisadetta, puuskat 5 m/s Klo 24: 0 °C, heikkoa räntäsadetta, puuskat 5 m/s |
-| Maarianhamina | Klo 18: +2 °C, pilvistä, puuskat 3 m/s Klo 24: +3 °C, vesisadetta, puuskat 10 m/s |
-| Mikkeli | Klo 18: 0 °C, heikkoa lumisadetta, puuskat 6 m/s Klo 24: 0 °C, lumisadetta, puuskat 6 m/s |
-| Muonio | Klo 18: −10 °C, heikkoa lumisadetta, puuskat 1 m/s Klo 24: −8 °C, pilvistä, puuskat 1 m/s |
-| Mustasaari | Klo 18: −1 °C, pilvistä, puuskat 6 m/s Klo 24: 0 °C, heikkoa lumisadetta, puuskat 7 m/s |
-| Naantali | Klo 18: +4 °C, heikkoa vesisadetta, puuskat 6 m/s Klo 24: +3 °C, vesisadetta, puuskat 9 m/s |
-| Nokia | Klo 18: +1 °C, heikkoa räntäsadetta, puuskat 7 m/s Klo 24: +1 °C, räntäsadetta, puuskat 8 m/s |
-| Nurmes | Klo 18: −1 °C, pilvistä, puuskat 6 m/s Klo 24: −1 °C, heikkoa lumisadetta, puuskat 6 m/s |
-| Nurmijärvi | Klo 18: +3 °C, heikkoa vesisadetta, puuskat 5 m/s Klo 24: +2 °C, heikkoa vesisadetta, puuskat 7 m/s |
-| Oripää | Klo 18: +2 °C, heikkoa vesisadetta, puuskat 7 m/s Klo 24: +3 °C, vesisadetta, puuskat 8 m/s |
-| Paimio | Klo 18: +4 °C, heikkoa vesisadetta, puuskat 7 m/s Klo 24: +3 °C, vesisadetta, puuskat 7 m/s |
-| Pelkosenniemi | Klo 18: −4 °C, pilvistä, puuskat 5 m/s Klo 24: −4 °C, pilvistä, puuskat 6 m/s |
-| Pomarkku | Klo 18: +1 °C, räntäsadetta, puuskat 5 m/s Klo 24: +1 °C, heikkoa vesisadetta, puuskat 7 m/s |
-| Porvoo | Klo 18: +3 °C, heikkoa vesisadetta, puuskat 6 m/s Klo 24: +2 °C, heikkoa vesisadetta, puuskat 8 m/s |
-| Posio | Klo 18: −3 °C, pilvistä, puuskat 4 m/s Klo 24: −4 °C, pilvistä, puuskat 5 m/s |
+| Leppävirta | Klo 18: 0 °C, pilvistä, puuskat 5 m/s Klo 24: +1 °C, heikkoa lumisadetta, puuskat 5 m/s |
+| Lieksa | Klo 18: 0 °C, pilvistä, puuskat 5 m/s Klo 24: 0 °C, pilvistä, puuskat 5 m/s |
+| Lieto | Klo 18: +3 °C, vesisadetta, puuskat 5 m/s Klo 24: +3 °C, vesisadetta, puuskat 7 m/s |
+| Lohja | Klo 18: +4 °C, heikkoa vesisadetta, puuskat 6 m/s Klo 24: +3 °C, vesisadetta, puuskat 8 m/s |
+| Loimaa | Klo 18: +2 °C, vesisadetta, puuskat 6 m/s Klo 24: +3 °C, vesisadetta, puuskat 8 m/s |
+| Loppi | Klo 18: +3 °C, pilvistä, puuskat 6 m/s Klo 24: +3 °C, vesisadetta, puuskat 6 m/s |
+| Loviisa | Klo 18: +4 °C, heikkoa vesisadetta, puuskat 6 m/s Klo 24: +3 °C, vesisadetta, puuskat 9 m/s |
+| Luumäki | Klo 18: 0 °C, heikkoa räntäsadetta, puuskat 5 m/s Klo 24: +1 °C, heikkoa räntäsadetta, puuskat 5 m/s |
+| Maarianhamina | Klo 18: +3 °C, pilvistä, puuskat 3 m/s Klo 24: +2 °C, heikkoa vesisadetta, puuskat 2 m/s |
+| Mikkeli | Klo 18: 0 °C, heikkoa lumisadetta, puuskat 5 m/s Klo 24: 0 °C, lumisadetta, puuskat 6 m/s |
+| Muonio | Klo 18: −9 °C, heikkoa lumisadetta, puuskat 1 m/s Klo 24: −10 °C, pilvistä, puuskat 1 m/s |
+| Mustasaari | Klo 18: −1 °C, pilvistä, puuskat 6 m/s Klo 24: −1 °C, lumisadetta, puuskat 7 m/s |
+| Naantali | Klo 18: +3 °C, heikkoa vesisadetta, puuskat 6 m/s Klo 24: +3 °C, vesisadetta, puuskat 9 m/s |
+| Nokia | Klo 18: +1 °C, lumisadetta, puuskat 7 m/s Klo 24: +1 °C, räntäsadetta, puuskat 8 m/s |
+| Nurmes | Klo 18: −1 °C, pilvistä, puuskat 5 m/s Klo 24: 0 °C, pilvistä, puuskat 6 m/s |
+| Nurmijärvi | Klo 18: +3 °C, heikkoa vesisadetta, puuskat 6 m/s Klo 24: +3 °C, vesisadetta, puuskat 7 m/s |
+| Oripää | Klo 18: +2 °C, vesisadetta, puuskat 6 m/s Klo 24: +3 °C, vesisadetta, puuskat 7 m/s |
+| Paimio | Klo 18: +3 °C, vesisadetta, puuskat 5 m/s Klo 24: +3 °C, vesisadetta, puuskat 7 m/s |
+| Pelkosenniemi | Klo 18: −5 °C, pilvistä, puuskat 5 m/s Klo 24: −5 °C, pilvistä, puuskat 4 m/s |
+| Pomarkku | Klo 18: +1 °C, heikkoa vesisadetta, puuskat 6 m/s Klo 24: +1 °C, räntäsadetta, puuskat 5 m/s |
+| Porvoo | Klo 18: +4 °C, heikkoa vesisadetta, puuskat 6 m/s Klo 24: +3 °C, vesisadetta, puuskat 7 m/s |
+| Posio | Klo 18: −4 °C, pilvistä, puuskat 5 m/s Klo 24: −5 °C, pilvistä, puuskat 4 m/s |
 | Pudasjärvi | Klo 18: −3 °C, pilvistä, puuskat 4 m/s Klo 24: −3 °C, pilvistä, puuskat 5 m/s |
-| Pöytyä | Klo 18: +3 °C, heikkoa vesisadetta, puuskat 8 m/s Klo 24: +3 °C, vesisadetta, puuskat 8 m/s |
-| Raahe | Klo 18: −1 °C, pilvistä, puuskat 6 m/s Klo 24: −1 °C, pilvistä, puuskat 8 m/s |
-| Raisio | Klo 18: +4 °C, heikkoa vesisadetta, puuskat 6 m/s Klo 24: +3 °C, vesisadetta, puuskat 8 m/s |
-| Rantasalmi | Klo 18: 0 °C, pilvistä, puuskat 6 m/s Klo 24: 0 °C, lumisadetta, puuskat 6 m/s |
-| Rauma | Klo 18: +2 °C, pilvistä, puuskat 7 m/s Klo 24: +1 °C, vesisadetta, puuskat 9 m/s |
-| Riihimäki | Klo 18: +3 °C, heikkoa vesisadetta, puuskat 6 m/s Klo 24: +2 °C, heikkoa vesisadetta, puuskat 7 m/s |
-| Ristijärvi | Klo 18: −2 °C, pilvistä, puuskat 5 m/s Klo 24: −2 °C, pilvistä, puuskat 5 m/s |
-| Rusko | Klo 18: +3 °C, heikkoa vesisadetta, puuskat 6 m/s Klo 24: +3 °C, vesisadetta, puuskat 8 m/s |
+| Pöytyä | Klo 18: +2 °C, vesisadetta, puuskat 6 m/s Klo 24: +3 °C, vesisadetta, puuskat 7 m/s |
+| Raahe | Klo 18: −1 °C, pilvistä, puuskat 6 m/s Klo 24: −2 °C, pilvistä, puuskat 8 m/s |
+| Raisio | Klo 18: +3 °C, heikkoa vesisadetta, puuskat 6 m/s Klo 24: +3 °C, vesisadetta, puuskat 8 m/s |
+| Rantasalmi | Klo 18: 0 °C, heikkoa räntäsadetta, puuskat 6 m/s Klo 24: 0 °C, heikkoa lumisadetta, puuskat 6 m/s |
+| Rauma | Klo 18: +2 °C, heikkoa vesisadetta, puuskat 7 m/s Klo 24: +2 °C, vesisadetta, puuskat 6 m/s |
+| Riihimäki | Klo 18: +3 °C, heikkoa vesisadetta, puuskat 6 m/s Klo 24: +3 °C, vesisadetta, puuskat 7 m/s |
+| Ristijärvi | Klo 18: −2 °C, pilvistä, puuskat 4 m/s Klo 24: −2 °C, pilvistä, puuskat 5 m/s |
+| Rusko | Klo 18: +3 °C, heikkoa vesisadetta, puuskat 5 m/s Klo 24: +3 °C, vesisadetta, puuskat 7 m/s |
 | Salo | Klo 18: +4 °C, heikkoa vesisadetta, puuskat 6 m/s Klo 24: +3 °C, vesisadetta, puuskat 7 m/s |
-| Sastamala | Klo 18: +1 °C, vesisadetta, puuskat 6 m/s Klo 24: +1 °C, räntäsadetta, puuskat 7 m/s |
-| Savonlinna | Klo 18: +1 °C, pilvistä, puuskat 6 m/s Klo 24: +1 °C, räntäsadetta, puuskat 6 m/s |
-| Seinäjoki | Klo 18: 0 °C, pilvistä, puuskat 5 m/s Klo 24: 0 °C, pilvistä, puuskat 7 m/s |
-| Siikajoki | Klo 18: −2 °C, pilvistä, puuskat 5 m/s Klo 24: −1 °C, pilvistä, puuskat 7 m/s |
-| Siikalatva | Klo 18: −1 °C, pilvistä, puuskat 6 m/s Klo 24: −1 °C, pilvistä, puuskat 7 m/s |
-| Siilinjärvi | Klo 18: 0 °C, pilvistä, puuskat 6 m/s Klo 24: 0 °C, heikkoa lumisadetta, puuskat 7 m/s |
-| Simo | Klo 18: −2 °C, pilvistä, puuskat 3 m/s Klo 24: −2 °C, pilvistä, puuskat 6 m/s |
-| Sipoo | Klo 18: +3 °C, heikkoa vesisadetta, puuskat 6 m/s Klo 24: +2 °C, vesisadetta, puuskat 8 m/s |
-| Sodankylä | Klo 18: −4 °C, heikkoa lumisadetta, puuskat 3 m/s Klo 24: −6 °C, pilvistä, puuskat 4 m/s |
-| Somero | Klo 18: +3 °C, heikkoa vesisadetta, puuskat 6 m/s Klo 24: +2 °C, heikkoa vesisadetta, puuskat 8 m/s |
+| Sastamala | Klo 18: +1 °C, räntäsadetta, puuskat 6 m/s Klo 24: +1 °C, vesisadetta, puuskat 5 m/s |
+| Savonlinna | Klo 18: +1 °C, heikkoa vesisadetta, puuskat 6 m/s Klo 24: +1 °C, räntäsadetta, puuskat 6 m/s |
+| Seinäjoki | Klo 18: 0 °C, pilvistä, puuskat 6 m/s Klo 24: 0 °C, heikkoa lumisadetta, puuskat 6 m/s |
+| Siikajoki | Klo 18: −2 °C, pilvistä, puuskat 5 m/s Klo 24: −2 °C, pilvistä, puuskat 7 m/s |
+| Siikalatva | Klo 18: −1 °C, pilvistä, puuskat 6 m/s Klo 24: −2 °C, pilvistä, puuskat 6 m/s |
+| Siilinjärvi | Klo 18: −1 °C, heikkoa lumisadetta, puuskat 6 m/s Klo 24: 0 °C, heikkoa lumisadetta, puuskat 7 m/s |
+| Simo | Klo 18: −2 °C, pilvistä, puuskat 4 m/s Klo 24: −2 °C, pilvistä, puuskat 5 m/s |
+| Sipoo | Klo 18: +3 °C, heikkoa vesisadetta, puuskat 5 m/s Klo 24: +3 °C, vesisadetta, puuskat 8 m/s |
+| Sodankylä | Klo 18: −6 °C, heikkoa lumisadetta, puuskat 4 m/s Klo 24: −5 °C, pilvistä, puuskat 2 m/s |
+| Somero | Klo 18: +3 °C, heikkoa vesisadetta, puuskat 7 m/s Klo 24: +3 °C, vesisadetta, puuskat 7 m/s |
 | Sotkamo | Klo 18: −2 °C, pilvistä, puuskat 5 m/s Klo 24: −2 °C, pilvistä, puuskat 6 m/s |
 | Sulkava | Klo 18: 0 °C, heikkoa räntäsadetta, puuskat 6 m/s Klo 24: 0 °C, lumisadetta, puuskat 6 m/s |
-| Taipalsaari | Klo 18: +1 °C, heikkoa vesisadetta, puuskat 6 m/s Klo 24: 0 °C, heikkoa räntäsadetta, puuskat 6 m/s |
-| Taivalkoski | Klo 18: −4 °C, pilvistä, puuskat 5 m/s Klo 24: −4 °C, pilvistä, puuskat 5 m/s |
-| Tammela | Klo 18: +2 °C, heikkoa vesisadetta, puuskat 6 m/s Klo 24: +2 °C, heikkoa vesisadetta, puuskat 7 m/s |
-| Tornio | Klo 18: −5 °C, pilvistä, puuskat 2 m/s Klo 24: −3 °C, pilvistä, puuskat 4 m/s |
-| Tuusniemi | Klo 18: 0 °C, heikkoa lumisadetta, puuskat 7 m/s Klo 24: 0 °C, heikkoa lumisadetta, puuskat 8 m/s |
-| Vaasa | Klo 18: 0 °C, pilvistä, puuskat 7 m/s Klo 24: 0 °C, heikkoa lumisadetta, puuskat 8 m/s |
-| Varkaus | Klo 18: 0 °C, pilvistä, puuskat 6 m/s Klo 24: +1 °C, lumisadetta, puuskat 7 m/s |
-| Vesilahti | Klo 18: +1 °C, heikkoa vesisadetta, puuskat 7 m/s Klo 24: +1 °C, heikkoa vesisadetta, puuskat 8 m/s |
-| Vihti | Klo 18: +4 °C, heikkoa vesisadetta, puuskat 6 m/s Klo 24: +2 °C, heikkoa vesisadetta, puuskat 7 m/s |
-| Ylöjärvi | Klo 18: +1 °C, heikkoa räntäsadetta, puuskat 7 m/s Klo 24: 0 °C, heikkoa lumisadetta, puuskat 7 m/s |
-| Äänekoski | Klo 18: 0 °C, pilvistä, puuskat 6 m/s Klo 24: 0 °C, heikkoa lumisadetta, puuskat 6 m/s |
+| Taipalsaari | Klo 18: +1 °C, heikkoa vesisadetta, puuskat 6 m/s Klo 24: +1 °C, räntäsadetta, puuskat 6 m/s |
+| Taivalkoski | Klo 18: −4 °C, pilvistä, puuskat 4 m/s Klo 24: −4 °C, pilvistä, puuskat 5 m/s |
+| Tammela | Klo 18: +2 °C, pilvistä, puuskat 6 m/s Klo 24: +2 °C, vesisadetta, puuskat 7 m/s |
+| Tornio | Klo 18: −4 °C, pilvistä, puuskat 3 m/s Klo 24: −3 °C, pilvistä, puuskat 4 m/s |
+| Tuusniemi | Klo 18: 0 °C, heikkoa lumisadetta, puuskat 8 m/s Klo 24: 0 °C, heikkoa lumisadetta, puuskat 8 m/s |
+| Vaasa | Klo 18: 0 °C, pilvistä, puuskat 7 m/s Klo 24: −1 °C, heikkoa lumisadetta, puuskat 8 m/s |
+| Varkaus | Klo 18: 0 °C, pilvistä, puuskat 6 m/s Klo 24: +1 °C, heikkoa räntäsadetta, puuskat 6 m/s |
+| Vesilahti | Klo 18: +1 °C, vesisadetta, puuskat 6 m/s Klo 24: +1 °C, vesisadetta, puuskat 8 m/s |
+| Vihti | Klo 18: +4 °C, heikkoa vesisadetta, puuskat 6 m/s Klo 24: +3 °C, vesisadetta, puuskat 6 m/s |
+| Ylöjärvi | Klo 18: 0 °C, lumisadetta, puuskat 6 m/s Klo 24: 0 °C, räntäsadetta, puuskat 7 m/s |
+| Äänekoski | Klo 18: 0 °C, heikkoa lumisadetta, puuskat 6 m/s Klo 24: 0 °C, heikkoa lumisadetta, puuskat 6 m/s |
 
-Ennuste on tehty 31.12.2026 klo 00.44, ja se voi vielä muuttua. Lähde: [Ilmatieteen laitos](https://www.ilmatieteenlaitos.fi/paikallissaa), [avoin data, CC BY 4.0](https://www.ilmatieteenlaitos.fi/avoin-data-lisenssi). Lukemat on pyöristetty, ja ne koskevat kunnan keskustaa.
+Ennuste on tehty 31.12.2026 klo 04.44, ja se voi vielä muuttua. Lähde: [Ilmatieteen laitos](https://www.ilmatieteenlaitos.fi/paikallissaa), [avoin data, CC BY 4.0](https://www.ilmatieteenlaitos.fi/avoin-data-lisenssi). Lukemat on pyöristetty, ja ne koskevat kunnan keskustaa.
 
 ## Saako ilotulitteita ampua uutenavuotena 2026? Kieltoalueet kunnittain
 
@@ -1007,9 +1041,11 @@ Thursday 31 December 2026. All times are Finnish time (UTC+2) and come from the 
 - Askola: 17:00 (Korttia); 20:00 (Askola-Areena)
 - Eurajoki: 19:30 (sports centre)
 - Forssa: 18:00 (Elävienkuvien Teatteri)
+- Hanko: 18:00 (Kappelisatama harbour)
 - Heinola: 18:00 (harbour); 21:00 (Vierumäki)
 - Hirvensalmi: 18:00 (Lahnaniemi)
 - Huittinen: 22:00 (Vampula)
+- Hyrynsalmi: midnight (Ukkohalla)
 - Hämeenlinna: fireworks during the evening, no exact time given (Nummen Niilo Warehouse)
 - Iisalmi: 18:00 (church square)
 - Iitti: fireworks during the evening, no exact time given (Kausala market square); about 20:00 (Lyöttilä)
@@ -1017,8 +1053,10 @@ Thursday 31 December 2026. All times are Finnish time (UTC+2) and come from the 
 - Inari: midnight (Hotelli Inari)
 - Isokyrö: 18:00 (sports field)
 - Joensuu: 18:30 (Hammaslahti); 21:00 (Eno); 20:00 (Tuupovaara); 22:00 (Sirkkala park, by Hotel Kimmel)
+- Joroinen: 18:00 (Jari-Pekka service station); about 20:00 (Maavesi village hall)
+- Juva: 19:00 (Lake Jukajärvi boat ramp)
 - Jämijärvi: 18:00 (Koulukeskus Pääsky)
-- Järvenpää: 17:00 (Haarajoki)
+- Järvenpää: 19:00 (Haarajoki)
 - Kaarina: 20:00 (town centre)
 - Kajaani: 18:00 (pyrotechnics or fire show) (castle ruins)
 - Kangasala: 21:00 (Kuhmalahti)
@@ -1035,9 +1073,10 @@ Thursday 31 December 2026. All times are Finnish time (UTC+2) and come from the 
 - Laitila: 19:30 (Laitila brewery)
 - Lapinlahti: fireworks during the evening, no exact time given (Varpaisjärvi market square); fireworks during the evening, no exact time given (municipal hall)
 - Laukaa: 21:00 (Peurunka); 19:00 (harbour park)
+- Leppävirta: 19:00 (Sorsakoski restaurant); 20:00 (Oravikoski sports field)
 - Lieksa: 19:00 (Vuonislahti); 20:00 (Urheilupuisto)
 - Lieto: 20:00 (Hyvättylänpuisto); 18:00 (Liedon asema, Mannin Navetta)
-- Lohja: midnight (market square); fireworks during the evening, no exact time given (Lohja Spa, Karjalohja)
+- Lohja: midnight (market square); about midnight (Lohja Spa, Karjalohja)
 - Loimaa: 21:00 (market square)
 - Loppi: 23:55 (Läyliäinen); 23:55 (Loppi Hovi)
 - Luumäki: 19:45 (Taavetti fortress)
@@ -1089,12 +1128,12 @@ In the Helsinki region the last metro trains leave the Central Railway Station a
 ### Weather forecast for New Year’s Eve (at midnight)
 
 - **Helsinki**: +3 °C, light rain, gusts 11 m/s
-- **Turku**: +3 °C, rain, gusts 8 m/s
-- **Tampere**: +1 °C, light rain, gusts 8 m/s
-- **Oulu**: −2 °C, cloudy, gusts 7 m/s
-- **Rovaniemi**: −3 °C, cloudy, gusts 4 m/s
-- **Kittilä (Levi)**: −8 °C, cloudy, gusts 2 m/s
-- **Kuusamo (Ruka)**: −5 °C, cloudy, gusts 4 m/s
+- **Turku**: +3 °C, rain, gusts 7 m/s
+- **Tampere**: +1 °C, rain, gusts 8 m/s
+- **Oulu**: −1 °C, cloudy, gusts 7 m/s
+- **Rovaniemi**: −4 °C, cloudy, gusts 4 m/s
+- **Kittilä (Levi)**: −7 °C, cloudy, gusts 3 m/s
+- **Kuusamo (Ruka)**: −8 °C, cloudy, gusts 3 m/s
 
 [Finnish Meteorological Institute, forecast of 31.12.2026](https://en.ilmatieteenlaitos.fi/local-weather), CC BY 4.0.
 
@@ -1141,14 +1180,18 @@ Torsdagen den 31 december 2026. Alla tider är finsk tid och kommer från städe
 - Brahestad: kl. 20.15 (Härkätori)
 - Euraåminne: kl. 19.30 (idrottscentret)
 - Forssa: kl. 18.00 (Elävienkuvien Teatteri)
+- Hangö: kl. 18.00 (Kapellhamnen)
 - Heinola: kl. 18.00 (hamnen); kl. 21.00 (Vierumäki)
 - Hirvensalmi: kl. 18.00 (Lahnaniemi)
 - Huittinen: kl. 22.00 (Vampula)
+- Hyrynsalmi: midnatt (Ukkohalla)
 - Idensalmi: kl. 18.00 (kyrkplatsen)
 - Imatra: kl. 20.00 (Imatrankoski)
 - Inari: midnatt (Hotelli Inari)
 - Itis: fyrverkeri under kvällen, exakt tid har inte meddelats (torget i Kausala); omkring kl. 20.00 (Lyöttilä)
 - Joensuu: kl. 18.30 (Hammaslahti); kl. 21.00 (Eno); kl. 20.00 (Tuupovaara); kl. 22.00 (Sirkkalaparken, vid hotell Kimmel)
+- Jorois: kl. 18.00 (servicestationen Jari-Pekka); omkring kl. 20.00 (byagården i Maavesi)
+- Juva: kl. 19.00 (båtrampen vid Jukajärvi)
 - Jämijärvi: kl. 18.00 (Koulukeskus Pääsky)
 - Kajana: kl. 18.00 (pyro- eller eldshow) (slottsruinen)
 - Kangasala: kl. 21.00 (Kuhmalahti)
@@ -1165,8 +1208,9 @@ Torsdagen den 31 december 2026. Alla tider är finsk tid och kommer från städe
 - Laitila: kl. 19.30 (bryggeriet i Laitila)
 - Lapinlahti: fyrverkeri under kvällen, exakt tid har inte meddelats (torget i Varpaisjärvi); fyrverkeri under kvällen, exakt tid har inte meddelats (kommunhuset)
 - Laukaa: kl. 21.00 (Peurunka); kl. 19.00 (hamnparken)
+- Leppävirta: kl. 19.00 (restaurangen i Sorsakoski); kl. 20.00 (idrottsplanen i Oravikoski)
 - Lieksa: kl. 19.00 (Vuonislahti); kl. 20.00 (Urheilupuisto)
-- Lohja: midnatt (torget); fyrverkeri under kvällen, exakt tid har inte meddelats (Lohja Spa, Karjalohja)
+- Lohja: midnatt (torget); omkring midnatt (Lohja Spa, Karjalohja)
 - Loimaa: kl. 21.00 (salutorget)
 - Loppi: kl. 23.55 (Läyliäinen); kl. 23.55 (Loppi Hovi)
 - Lundo: kl. 20.00 (Hyvättylänpuisto); kl. 18.00 (Lundo station, Mannin Navetta)
@@ -1200,7 +1244,7 @@ Torsdagen den 31 december 2026. Alla tider är finsk tid och kommer från städe
 - Taivalkoski: fyrverkeri under kvällen, exakt tid har inte meddelats (skidcentret Taivalvaara)
 - Tammela: kl. 21.00 (Liesjärvi)
 - Tavastehus: fyrverkeri under kvällen, exakt tid har inte meddelats (Nummen Niilo Warehouse)
-- Träskända: kl. 17.00 (Haarajoki)
+- Träskända: kl. 19.00 (Haarajoki)
 - Tuusniemi: omkring kl. 20.00 (hamnen)
 - Vanda: kl. 19.00 (trädgårdsbutiken Vihervimma i Nissbacka)
 - Varkaus: kl. 21.00 (Huruslahti)
@@ -1220,12 +1264,12 @@ I Helsingforsregionen går de sista metrotågen från Järnvägstorget kl. 1.36 
 ### Vädret på nyårsafton (vid midnatt)
 
 - **Helsingfors**: +3 °C, lätt regn, byar 11 m/s
-- **Åbo**: +3 °C, regn, byar 8 m/s
-- **Tammerfors**: +1 °C, lätt regn, byar 8 m/s
-- **Vasa**: 0 °C, lätt snöfall, byar 8 m/s
-- **Karleby**: 0 °C, mulet, byar 7 m/s
-- **Mariehamn**: +3 °C, regn, byar 10 m/s
-- **Rovaniemi**: −3 °C, mulet, byar 4 m/s
+- **Åbo**: +3 °C, regn, byar 7 m/s
+- **Tammerfors**: +1 °C, regn, byar 8 m/s
+- **Vasa**: −1 °C, lätt snöfall, byar 8 m/s
+- **Karleby**: −1 °C, lätt snöfall, byar 7 m/s
+- **Mariehamn**: +2 °C, lätt regn, byar 2 m/s
+- **Rovaniemi**: −4 °C, mulet, byar 4 m/s
 
 [Meteorologiska institutet, prognos 31.12.2026](https://sv.ilmatieteenlaitos.fi/lokalvadret), CC BY 4.0.
 
@@ -1255,6 +1299,7 @@ Samat ilotulitukset maakunnan mukaan, jotta löydät lähimmän. Paikkakunnan ni
 ### Etelä-Savo
 
 - Hirvensalmi (Lahnaniemi): klo 16.30–18.30 perhejuhla, 18 ilotulitus
+- Juva (Jukajärven veneenlaskupaikka): klo 19 ilotulitus
 - Mikkeli (Pankalampi): klo 18 lasten ilotulitus
 - Mikkeli (Mikkelipuisto): 1.1. klo 00.00 yrittäjien ilotulitus
 - Mikkeli (Ristiina): klo 18 ilotulitus Metsäpirtillä
@@ -1265,6 +1310,7 @@ Samat ilotulitukset maakunnan mukaan, jotta löydät lähimmän. Paikkakunnan ni
 
 ### Kainuu
 
+- Hyrynsalmi (Ukkohalla): klo 23.30 jätkänkynttilät, 1.1. klo 00.00 ilotulitus
 - Kajaani (linnanrauniot): klo 18 tulitaidetta ja erikoistehosteita
 - Kuhmo (Kuhmo-talo): klo 18.30–19.15 taikashow, 20 ilotulitus
 - Ristijärvi (urheilukenttä): klo 19 ilotulitus
@@ -1340,6 +1386,8 @@ Samat ilotulitukset maakunnan mukaan, jotta löydät lähimmän. Paikkakunnan ni
 ### Pohjois-Savo
 
 - Iisalmi (Kirkkoaukio): klo 17–18 juhla, 18 kirkonkellot ja ilotulitus
+- Joroinen (liikenneasema Jari-Pekka): klo 18 ilotulitus
+- Joroinen (Maaveden kylätalo): klo 18 vastaanotto alkaa, noin klo 20 ilotulitus
 - Kiuruvesi (seurakuntatalon puistoalue): klo 18.30 juhla alkaa, noin klo 19.20 ilotulitus
 - Kuopio (Tahko): klo 21 ilotulitus Tahkon sillalla
 - Kuopio (Bellanranta): klo 22 ilotulitus
@@ -1348,6 +1396,8 @@ Samat ilotulitukset maakunnan mukaan, jotta löydät lähimmän. Paikkakunnan ni
 - Kuopio (Rahusenkangas, Pitkälammen ranta): klo 21 ilotulitus
 - Lapinlahti (Varpaisjärven tori): klo 19 vastaanotto, sen jälkeen ilotulitus
 - Lapinlahti (kunnantalo): klo 20.50 vastaanotto, sen jälkeen ilotulitus
+- Leppävirta (Sorsakosken ravintola): klo 19 ilotulitus
+- Leppävirta (Oravikosken urheilukenttä): klo 20 ilotulitus
 - Siilinjärvi (Kunnonpaikka): klo 20 ilotulitus ranta-alueella
 - Tuusniemi (satama): noin klo 20 ilotulitus (kunnan lupa)
 - Varkaus (Huruslahti): klo 21 ilotulitus
@@ -1373,12 +1423,13 @@ Samat ilotulitukset maakunnan mukaan, jotta löydät lähimmän. Paikkakunnan ni
 
 - Askola (Korttia): klo 17 ilotulitus
 - Askola (Askola-Areena): klo 19 tarjoilu alkaa, 20 ilotulitus
+- Hanko (Kappelisatama): klo 18 ilotulitus
 - Helsinki (Kansalaistori): klo 17–18 lasten juhla, 22.15–1.1. klo 00.15 konsertti, vuodenvaihteessa pyro- ja lasershow
-- Järvenpää (Haarajoki): klo 17 ilotulitus, tapahtuma 17–19
+- Järvenpää (Haarajoki): klo 17 myyntikojut aukeavat, 19 ilotulitus
 - Kerava (Aurinkomäki): klo 18 ilotulitus
 - Kirkkonummi (keskustan urheilupuisto): klo 17.50–18.00 musiikki-ilotulitus
 - Lohja (tori): klo 16 alkaen torijuhla, 18–20 lasten ohjelmaa, 1.1. klo 00.00 ilotulitus
-- Lohja (Lohja Spa, Karjalohja): ilotulitus bileiden aikana. Tarkkaa kellonaikaa ei ole ilmoitettu.
+- Lohja (Lohja Spa, Karjalohja): noin keskiyöllä ilotulitus, maksulliset bileet
 - Nurmijärvi (Krannila): noin klo 21 ilotulitus
 - Porvoo (Hamari): klo 21 ilotulitus
 - Sipoo (Nikkilä): klo 18 ilotulitus
@@ -1406,18 +1457,18 @@ Samat ilotulitukset maakunnan mukaan, jotta löydät lähimmän. Paikkakunnan ni
 
 Näillä paikkakunnilla ilotulitus alkaa jo alkuillasta torstaina 31.12.2026, joten pienetkin ehtivät mukaan. Merkintä ”noin” tarkoittaa, että järjestäjä on ilmoittanut ajan suunnilleen. Lähteet ja tarkemmat ohjeet ovat kunkin paikkakunnan kohdalla.
 
-- **Klo 17.00**: Askola (Korttia), Järvenpää (Haarajoki), Kuusamo (Ruka, Rukan Salonki)
+- **Klo 17.00**: Askola (Korttia), Kuusamo (Ruka, Rukan Salonki)
 - **Klo 17.50**: Kirkkonummi (keskustan urheilupuisto)
-- **Klo 18.00**: Alajärvi (keskustan uimaranta), Forssa (Elävienkuvien Teatteri), Heinola (satama), Hirvensalmi (Lahnaniemi), Iisalmi (Kirkkoaukio), Isokyrö (urheilukenttä), Jämijärvi (Koulukeskus Pääsky), Kauhava (Härmän Kylpylä), Kerava (Aurinkomäki), Lieto (Liedon asema, Mannin Navetta), Mikkeli (Pankalampi), Mikkeli (Ristiina), Nokia (Siuro, Siuronkosken silta), Nurmes (Bomba), Oripää (Mahdollisuuksien aukio), Paimio (Jokipuisto), Pomarkku (keskusta), Rauma (Kaaron koulu), Sipoo (Nikkilä), Turku (Kupittaa)
+- **Klo 18.00**: Alajärvi (keskustan uimaranta), Forssa (Elävienkuvien Teatteri), Hanko (Kappelisatama), Heinola (satama), Hirvensalmi (Lahnaniemi), Iisalmi (Kirkkoaukio), Isokyrö (urheilukenttä), Joroinen (liikenneasema Jari-Pekka), Jämijärvi (Koulukeskus Pääsky), Kauhava (Härmän Kylpylä), Kerava (Aurinkomäki), Lieto (Liedon asema, Mannin Navetta), Mikkeli (Pankalampi), Mikkeli (Ristiina), Nokia (Siuro, Siuronkosken silta), Nurmes (Bomba), Oripää (Mahdollisuuksien aukio), Paimio (Jokipuisto), Pomarkku (keskusta), Rauma (Kaaron koulu), Sipoo (Nikkilä), Turku (Kupittaa)
 - **Klo 18.10**: Kittilä (kirkonkylä)
 - **Klo 18.15**: Kouvola (Kauppakeskus Veturi)
 - **Klo 18.30**: Joensuu (Hammaslahti), Pori (Raatihuone ja Eteläranta, pyroshow), Rusko (Vahto), Äänekoski (Monitoimiaukio ja Rantapuisto)
-- **Klo 19.00**: Kemi (Kontionkadun asukaspuisto), Kuopio (Kaislastenlahti), Laukaa (satamapuisto), Lieksa (Vuonislahti), Nurmes (Nurmeksen kauppatori), Pöytyä (Yläneen yhtenäiskoulu), Ristijärvi (urheilukenttä), Vantaa (Nikinmäki, Vihervimma), Vihti (Nummela)
+- **Klo 19.00**: Juva (Jukajärven veneenlaskupaikka), Järvenpää (Haarajoki), Kemi (Kontionkadun asukaspuisto), Kuopio (Kaislastenlahti), Laukaa (satamapuisto), Leppävirta (Sorsakosken ravintola), Lieksa (Vuonislahti), Nurmes (Nurmeksen kauppatori), Pöytyä (Yläneen yhtenäiskoulu), Ristijärvi (urheilukenttä), Vantaa (Nikinmäki, Vihervimma), Vihti (Nummela)
 - **Klo 19.20**: Kiuruvesi (seurakuntatalon puistoalue) noin
 - **Klo 19.30**: Eurajoki (liikuntakeskus), Laitila (Wirvoitusjuomatehdas)
 - **Klo 19.45**: Luumäki (Taavetin linnoitus)
 - **Klo 19.50**: Oulu (Rotuaari, tuli- ja pyroshow)
-- **Klo 20.00**: Askola (Askola-Areena), Iitti (Lyöttilä) noin, Imatra (Imatrankoski), Inari (Saariselkä), Joensuu (Tuupovaara), Kaarina (keskusta), Kuhmo (Kuhmo-talo), Kurikka (Kiuaskallio), Lappeenranta (Satamatori), Lieksa (Urheilupuisto), Lieto (Hyvättylänpuisto), Siikajoki (Paavola), Siikalatva (Piippola) noin, Siilinjärvi (Kunnonpaikka), Tuusniemi (satama) noin, Vesilahti (Narva), Ylöjärvi (Liikuntakeskus ja jäähalli)
+- **Klo 20.00**: Askola (Askola-Areena), Iitti (Lyöttilä) noin, Imatra (Imatrankoski), Inari (Saariselkä), Joensuu (Tuupovaara), Joroinen (Maaveden kylätalo) noin, Kaarina (keskusta), Kuhmo (Kuhmo-talo), Kurikka (Kiuaskallio), Lappeenranta (Satamatori), Leppävirta (Oravikosken urheilukenttä), Lieksa (Urheilupuisto), Lieto (Hyvättylänpuisto), Siikajoki (Paavola), Siikalatva (Piippola) noin, Siilinjärvi (Kunnonpaikka), Tuusniemi (satama) noin, Vesilahti (Narva), Ylöjärvi (Liikuntakeskus ja jäähalli)
 - **Klo 20.15**: Raahe (Härkätori)
 - **Klo 20.30**: Pudasjärvi (keskusta)
 - **Klo 21.00**: Heinola (Vierumäki), Joensuu (Eno), Kangasala (Kuhmalahti), Kemi (Sisäsatama), Kuopio (Kivennapa), Kuopio (Rahusenkangas, Pitkälammen ranta), Kuopio (Tahko), Laukaa (Peurunka), Loimaa (kauppatori), Nurmijärvi (Krannila) noin, Porvoo (Hamari), Sotkamo (Vuokatti), Taipalsaari (kirkonkylän venesatama), Tammela (Liesjärvi), Varkaus (Huruslahti)
@@ -1451,7 +1502,7 @@ Lahden kaupunki ei järjestä uudenvuodenaattona 31.12.2026 ilotulitusta, valon�
 
 ## Kaupungit, jotka eivät ole ilmoittaneet ilotulituksesta
 
-Vantaan, Porvoon, Hyvinkään, Riihimäen, Salon, Kotkan, Haminan, Tuusulan ja Nokian omilta sivuilta ei löytynyt 22.12.2026 tietoa kaupungin tai kunnan järjestämästä uudenvuoden ilotulituksesta. Asukasyhdistykset ja yritykset voivat silti järjestää omiaan. Vantaan Nikinmäessä puutarhamyymälä Vihervimma järjestää ilotulituksen klo 19. Vantaalta ja Tuusulasta lähimpiä muita ovat Helsingin Kansalaistori, Keravan Aurinkomäki klo 18 ja Järvenpään Haarajoki klo 17, Porvoossa Hamarin Seon ilotulitus klo 21 ja Salosta Paimion Jokipuisto klo 18.
+Vantaan, Porvoon, Hyvinkään, Riihimäen, Salon, Kotkan, Haminan, Tuusulan ja Nokian omilta sivuilta ei löytynyt 22.12.2026 tietoa kaupungin tai kunnan järjestämästä uudenvuoden ilotulituksesta. Asukasyhdistykset ja yritykset voivat silti järjestää omiaan. Vantaan Nikinmäessä puutarhamyymälä Vihervimma järjestää ilotulituksen klo 19. Vantaalta ja Tuusulasta lähimpiä muita ovat Helsingin Kansalaistori, Keravan Aurinkomäki klo 18 ja Järvenpään Haarajoki klo 19, Porvoossa Hamarin Seon ilotulitus klo 21 ja Salosta Paimion Jokipuisto klo 18.
 
 ## Mämmen ilotulitus on loppuunmyyty
 

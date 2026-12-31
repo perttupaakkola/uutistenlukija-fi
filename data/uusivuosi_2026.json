@@ -106,6 +106,21 @@
         "Hamina",
         "Tuusula",
         "Nokia"
+      ],
+      "superseded_at": "2026-12-31T05:30:00+02:00"
+    },
+    {
+      "heading": "Kaupungit, jotka eivät ole ilmoittaneet ilotulituksesta",
+      "text": "Vantaan, Porvoon, Hyvinkään, Riihimäen, Salon, Kotkan, Haminan, Tuusulan ja Nokian omilta sivuilta ei löytynyt 22.12.2026 tietoa kaupungin tai kunnan järjestämästä uudenvuoden ilotulituksesta. Asukasyhdistykset ja yritykset voivat silti järjestää omiaan. Vantaan Nikinmäessä puutarhamyymälä Vihervimma järjestää ilotulituksen klo 19. Vantaalta ja Tuusulasta lähimpiä muita ovat Helsingin Kansalaistori, Keravan Aurinkomäki klo 18 ja Järvenpään Haarajoki klo 19, Porvoossa Hamarin Seon ilotulitus klo 21 ja Salosta Paimion Jokipuisto klo 18.",
+      "revised_at": "2026-12-31T05:30:00+02:00",
+      "towns": [
+        "Hyvinkää",
+        "Riihimäki",
+        "Salo",
+        "Kotka",
+        "Hamina",
+        "Tuusula",
+        "Nokia"
       ]
     },
     {
@@ -691,6 +706,45 @@
       "checked_at": null,
       "revised_at": null,
       "expires_at": "2027-01-01T00:00+02:00"
+    },
+    {
+      "id": "uv26-jarvenpaa-haarajoki-klo19",
+      "town": "Järvenpää",
+      "locative": "Järvenpäässä",
+      "venue": "Haarajoki",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Myyntikojut aukeavat",
+          "start": "2026-12-31T17:00+02:00"
+        },
+        {
+          "label": "Ilotulitus",
+          "start": "2026-12-31T19:00+02:00"
+        }
+      ],
+      "programme": "Klo ${s1} myyntikojut aukeavat, ${s2} ilotulitus",
+      "detail": "– Haarajoen Asukasyhdistyksen perinteinen uudenvuoden ilotulitus klo ${s2_full} Haarajoen koululla (Haarajoenkatu 2). Myyntikojut aukeavat klo ${s1}. Vapaa pääsy. Kulku alueelle on suljettu Haarajoen K-kaupan kohdalta, joten auto kannattaa jättää kauemmas. Korjaus 31.12.: tässä luki aiemmin ilotulituksen ajaksi klo ${s1}.",
+      "issuer": "Haarajoen Asukasyhdistys",
+      "sources": [
+        {
+          "url": "https://menojalka.fi/jarvenpaa/tapahtumat/haarajoen-ilotulitus-jarvenpaa-6ae484b747933536950e9f41",
+          "credit": "Järvenpään tapahtumakalenteri / Menojalka"
+        },
+        {
+          "url": "https://www.keski-uusimaa.fi/paikalliset/10080927",
+          "credit": "Keski-Uusimaa 30.12.2026"
+        }
+      ],
+      "supersedes": "uv26-jarvenpaa-haarajoki",
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-31T05:30:00+02:00",
+      "revised_at": "2026-12-31T05:30:00+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 31.12.2026: the organiser's timetable in the town calendar says stalls open 17:00 and fireworks start 19:00; Keski-Uusimaa of 30.12. says 19 too.",
+        "review_sha256": "fd30e6a368d2ba49ceef3f85d86b761e7961b2f7f663d21670a67f3a07ea9729"
+      }
     },
     {
       "id": "uv26-vihti-nummela",
@@ -5231,6 +5285,42 @@
       }
     },
     {
+      "id": "uv26-lohja-spa-keskiyo",
+      "town": "Lohja",
+      "locative": "Lohjalla",
+      "venue": "Lohja Spa, Karjalohja",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Ilotulitus",
+          "start": "2027-01-01T00:00+02:00",
+          "approximate": true
+        }
+      ],
+      "programme": "Noin keskiyöllä ilotulitus, maksulliset bileet",
+      "detail": "– kylpylän maksullisissa uudenvuoden bileissä on ilotulitus, Turmion Kätilöt ja Ruoska, ikäraja 18. Länsi-Uudenmaan poliisin mukaan Karjalohjan ilotulitus on keskiyöllä.",
+      "issuer": "Lohja Spa & Resort",
+      "sources": [
+        {
+          "url": "https://www.lohjaspa.fi/tapahtumat/lohja-span-bileillat/",
+          "credit": "Lohja Spa & Resort"
+        },
+        {
+          "url": "https://poliisi.fi/-/kutsumattomat-vieraat-kavivat-asukkaiden-kodeissa-joulun-aikaan",
+          "credit": "Länsi-Uudenmaan poliisi 29.12.2026"
+        }
+      ],
+      "supersedes": "uv26-lohja-spa",
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-31T05:30:00+02:00",
+      "revised_at": "2026-12-31T05:30:00+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 31.12.2026: the police release of 29.12. puts the display notified for Karjalohja at midnight; the spa's page announces fireworks without a time.",
+        "review_sha256": "e8d87be17d499e8a5703f25059dddfd4cc12a8921eeb997f158fb9d1c9f56177"
+      }
+    },
+    {
       "id": "uv26-mikkeli-mikkelipuisto",
       "town": "Mikkeli",
       "locative": "Mikkelissä",
@@ -5545,6 +5635,233 @@
         "basis": "reviewed-attribution",
         "reference": "Checked 30.12.2026: Uusimaa's event list, updated 30.12.2026 (Thursday 31.12., time and place). No page of the organiser was found.",
         "review_sha256": "eeae02ef111c687d166cc5eab993e4cd73e0d3f1816baba7bb4efc1ebc3bbd7d"
+      }
+    },
+    {
+      "id": "uv26-hanko-kappelisatama",
+      "town": "Hanko",
+      "locative": "Hangossa",
+      "venue": "Kappelisatama",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Ilotulitus",
+          "start": "2026-12-31T18:00+02:00"
+        }
+      ],
+      "programme": "Klo ${s1} ilotulitus",
+      "detail": "– Suomen Ilotulitus Oy:n ilotulitus klo ${s1_full} Kappelisatamassa. Kaupunki antoi luvan 28.12. ja pyytää lemmikkien omistajia varautumaan meluun.",
+      "issuer": "Hangon kaupunki",
+      "sources": [
+        {
+          "url": "https://www.instagram.com/p/Dhfj7k5l42f/",
+          "credit": "Hangon kaupunki 28.12.2026"
+        },
+        {
+          "url": "https://hanko10fi.oncloudos.com/cgi/DREQUEST.PHP?page=official_decision&id=202631980",
+          "credit": "Hangon kaupunki, päätös 28.12.2026"
+        }
+      ],
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-31T05:30:00+02:00",
+      "revised_at": "2026-12-31T05:30:00+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 31.12.2026 against the town's own notice of 28.12.2026 and the title of its land-use permit (31.12.2026 klo 18, Kappelisatama).",
+        "review_sha256": "123c01fd474743b9cc8c237f34bd0a322a8e9e936b9f8fa5953655183f25ede0"
+      }
+    },
+    {
+      "id": "uv26-hyrynsalmi-ukkohalla",
+      "town": "Hyrynsalmi",
+      "locative": "Hyrynsalmella",
+      "venue": "Ukkohalla",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Jätkänkynttilät",
+          "start": "2026-12-31T23:30+02:00"
+        },
+        {
+          "label": "Ilotulitus",
+          "start": "2027-01-01T00:00+02:00"
+        }
+      ],
+      "programme": "Klo ${s1} jätkänkynttilät, 1.1. klo ${s2} ilotulitus",
+      "detail": "– Ylen mukaan Ukkohallassa ammutaan ilotulitus puoliltaöin. Hiihtokeskuksen omassa ohjelmassa on jätkänkynttiläkuja Ukko Nooan sillalla klo ${s1}; rinteet ovat auki klo 22 asti.",
+      "issuer": "Ukkohalla",
+      "sources": [
+        {
+          "url": "https://yle.fi/a/74-20264487",
+          "credit": "Yle 30.12.2026"
+        },
+        {
+          "url": "https://ukkohalla.fi/tapahtumat/ukkohallan-uusivuosi-2026/",
+          "credit": "Ukkohalla"
+        }
+      ],
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-31T05:30:00+02:00",
+      "revised_at": "2026-12-31T05:30:00+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 31.12.2026: Yle Kainuu of 30.12.2026 gives midnight fireworks at Ukkohalla; the resort's own programme gives the log candles at 23:30.",
+        "review_sha256": "da361c61267f932457492042532f607548c3938411b000d5ff0ecde811fb56a2"
+      }
+    },
+    {
+      "id": "uv26-joroinen-jaripekka",
+      "town": "Joroinen",
+      "locative": "Joroisissa",
+      "venue": "liikenneasema Jari-Pekka",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Ilotulitus",
+          "start": "2026-12-31T18:00+02:00"
+        }
+      ],
+      "programme": "Klo ${s1} ilotulitus",
+      "detail": "– Joroisten Lehden mukaan liikenneaseman perinteinen ilotulitus on klo ${s1_full} (Joroistentie 5).",
+      "issuer": "Jari-Pekka Joroinen",
+      "sources": [
+        {
+          "url": "https://www.joroistenlehti.fi/paikalliset/10075924",
+          "credit": "Joroisten Lehti 30.12.2026"
+        }
+      ],
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-31T05:30:00+02:00",
+      "revised_at": "2026-12-31T05:30:00+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 31.12.2026: the local paper names place and time for 31.12.2026. No page of the organiser with this year's time was found.",
+        "review_sha256": "4c5a45b6272e8c7237a1ca3b0f60ec9fa747108c13b2b2540f15b79bcf31771d"
+      }
+    },
+    {
+      "id": "uv26-joroinen-maavesi",
+      "town": "Joroinen",
+      "locative": "Joroisissa",
+      "venue": "Maaveden kylätalo",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Vastaanotto alkaa",
+          "start": "2026-12-31T18:00+02:00"
+        },
+        {
+          "label": "Ilotulitus",
+          "start": "2026-12-31T20:00+02:00",
+          "approximate": true
+        }
+      ],
+      "programme": "Klo ${s1} vastaanotto alkaa, noin klo ${s2} ilotulitus",
+      "detail": "– Joroisten Lehden mukaan uudenvuoden vastaanotto Maaveden kylätalolla (Sopenhaara 30) alkaa klo ${s1}, ja ilotulitus on noin klo ${s2}.",
+      "issuer": "Maaveden kylätalo",
+      "sources": [
+        {
+          "url": "https://www.joroistenlehti.fi/paikalliset/10075924",
+          "credit": "Joroisten Lehti 30.12.2026"
+        }
+      ],
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-31T05:30:00+02:00",
+      "revised_at": "2026-12-31T05:30:00+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 31.12.2026: the local paper names place and time for 31.12.2026. No page of the organiser with this year's time was found.",
+        "review_sha256": "f5e82360ca19980a11d21b5dba626fb542e4c79a66cae9c21cbc41c7c64af764"
+      }
+    },
+    {
+      "id": "uv26-juva-jukajarvi",
+      "town": "Juva",
+      "locative": "Juvalla",
+      "venue": "Jukajärven veneenlaskupaikka",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Ilotulitus",
+          "start": "2026-12-31T19:00+02:00"
+        }
+      ],
+      "programme": "Klo ${s1} ilotulitus",
+      "detail": "– Juvan Lehden mukaan juvalainen Riku Munnukka järjestää ilotulituksen klo ${s1} Jukajärven veneenlaskupaikalla, ja yleisö on tervetullut rantaan.",
+      "issuer": "Riku Munnukka",
+      "sources": [
+        {
+          "url": "https://www.juvanlehti.fi/paikalliset/10078862",
+          "credit": "Juvan Lehti 29.12.2026"
+        }
+      ],
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-31T05:30:00+02:00",
+      "revised_at": "2026-12-31T05:30:00+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 31.12.2026: the local paper names place and time for 31.12.2026. No page of the organiser with this year's time was found.",
+        "review_sha256": "f220ee7fad44ccb8075ba3a756af5103f0309689190740116c1245a6f0f3ec92"
+      }
+    },
+    {
+      "id": "uv26-leppavirta-sorsakoski",
+      "town": "Leppävirta",
+      "locative": "Leppävirralla",
+      "venue": "Sorsakosken ravintola",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Ilotulitus",
+          "start": "2026-12-31T19:00+02:00"
+        }
+      ],
+      "programme": "Klo ${s1} ilotulitus",
+      "detail": "– Joroisten Lehden mukaan Sorsakosken ravintola (Sorsakoskentie 15) järjestää ilotulituksen klo ${s1}.",
+      "issuer": "Sorsakosken ravintola",
+      "sources": [
+        {
+          "url": "https://www.joroistenlehti.fi/paikalliset/10075924",
+          "credit": "Joroisten Lehti 30.12.2026"
+        }
+      ],
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-31T05:30:00+02:00",
+      "revised_at": "2026-12-31T05:30:00+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 31.12.2026: the local paper names place and time for 31.12.2026. No page of the organiser with this year's time was found.",
+        "review_sha256": "5a271b5ce14d329c94aa94dc6c41821ce9348a90932d9dc43149ee3ea4ac1dfe"
+      }
+    },
+    {
+      "id": "uv26-leppavirta-oravikoski",
+      "town": "Leppävirta",
+      "locative": "Leppävirralla",
+      "venue": "Oravikosken urheilukenttä",
+      "status": "announced",
+      "sessions": [
+        {
+          "label": "Ilotulitus",
+          "start": "2026-12-31T20:00+02:00"
+        }
+      ],
+      "programme": "Klo ${s1} ilotulitus",
+      "detail": "– Joroisten Lehden mukaan Oravikosken urheilukentällä on ilotulitus klo ${s1}.",
+      "issuer": "Oravikoski",
+      "sources": [
+        {
+          "url": "https://www.joroistenlehti.fi/paikalliset/10075924",
+          "credit": "Joroisten Lehti 30.12.2026"
+        }
+      ],
+      "expires_at": "2027-01-01T00:15+02:00",
+      "checked_at": "2026-12-31T05:30:00+02:00",
+      "revised_at": "2026-12-31T05:30:00+02:00",
+      "permission_evidence": {
+        "basis": "reviewed-attribution",
+        "reference": "Checked 31.12.2026: the local paper names place and time for 31.12.2026. No page of the organiser with this year's time was found.",
+        "review_sha256": "2e201465765cf6fdc844b538cf1f3cc90d04af4f0aef59f01e8cd38e6b33f78c"
       }
     }
   ],

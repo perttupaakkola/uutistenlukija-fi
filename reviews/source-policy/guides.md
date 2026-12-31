@@ -30,3 +30,7 @@ The only changed guide text and update date are Lucia’s. Preserve the original
 ## New Year list: Porvoo · 30 December 2026
 
 `/oppaat/uudenvuoden-ilotulitukset-2026/` cites [Uusimaa 10069361](https://www.uusimaa.fi/paikalliset/10069361) (updated 30 December 2026) for one dated local fact, attributed in the text and linked: the fireworks at 21.00 at Hamarin Seo in Porvoo. No organiser page was found. Fact only, own wording, no quotation.
+
+## New Year list: Järvenpää, Hyrynsalmi, Joroinen, Juva, Leppävirta · 31 December 2026
+
+`/oppaat/uudenvuoden-ilotulitukset-2026/` cites newsrooms for single dated local facts (place and time of a display), each attributed in the text and linked: [Yle 74-20264487](https://yle.fi/a/74-20264487) for midnight at Ukkohalla; [Joroisten Lehti 10075924](https://www.joroistenlehti.fi/paikalliset/10075924) for Jari-Pekka, Maavesi, Sorsakoski and Oravikoski; [Juvan Lehti 10078862](https://www.juvanlehti.fi/paikalliset/10078862) for Jukajärvi. No page of the organisers with this year's time was found. [Keski-Uusimaa 10080927](https://www.keski-uusimaa.fi/paikalliset/10080927) is a second source for Haarajoki at 19.00; the organiser's own timetable is the first. Facts only, own wording, no quotation.

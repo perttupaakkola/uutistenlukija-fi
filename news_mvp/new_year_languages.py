@@ -109,7 +109,7 @@ MAIN = (
 )
 
 SV_TOWNS = {
-    'Askola': 'Askola', 'Eurajoki': 'Euraåminne', 'Hämeenlinna': 'Tavastehus', 'Iisalmi': 'Idensalmi', 'Iitti': 'Itis',
+    'Askola': 'Askola', 'Eurajoki': 'Euraåminne', 'Hanko': 'Hangö', 'Joroinen': 'Jorois', 'Hämeenlinna': 'Tavastehus', 'Iisalmi': 'Idensalmi', 'Iitti': 'Itis',
     'Isokyrö': 'Storkyro', 'Järvenpää': 'Träskända', 'Kaarina': 'S:t Karins', 'Kajaani': 'Kajana', 'Kerava': 'Kervo', 'Kirkkonummi': 'Kyrkslätt', 'Vantaa': 'Vanda',
     'Lieto': 'Lundo', 'Mikkeli': 'S:t Michel', 'Nurmijärvi': 'Nurmijärvi', 'Paimio': 'Pemar', 'Pomarkku': 'Påmark',
     'Pori': 'Björneborg', 'Porvoo': 'Borgå', 'Raahe': 'Brahestad', 'Rauma': 'Raumo', 'Savonlinna': 'Nyslott', 'Vihti': 'Vichtis',
@@ -135,6 +135,9 @@ VENUES = {
     'Monitoimiaukio ja Rantapuisto': ('Rantapuisto park', 'Rantapuisto'), 'Kontionkadun asukaspuisto': ('Kontionkatu park', 'parken på Kontionkatu'),
     'Sirkkalan puisto': ('Sirkkala park, by Hotel Kimmel', 'Sirkkalaparken, vid hotell Kimmel'),
     'Yläneen yhtenäiskoulu': ('Yläne school', 'skolan i Yläne'),
+    'Kappelisatama': ('Kappelisatama harbour', 'Kapellhamnen'), 'liikenneasema Jari-Pekka': ('Jari-Pekka service station', 'servicestationen Jari-Pekka'),
+    'Maaveden kylätalo': ('Maavesi village hall', 'byagården i Maavesi'), 'Jukajärven veneenlaskupaikka': ('Lake Jukajärvi boat ramp', 'båtrampen vid Jukajärvi'),
+    'Sorsakosken ravintola': ('Sorsakoski restaurant', 'restaurangen i Sorsakoski'), 'Oravikosken urheilukenttä': ('Oravikoski sports field', 'idrottsplanen i Oravikoski'),
     'Haapasaari': ('Haapasaari island', 'ön Haapasaari'), 'Kirkkoaukio': ('church square', 'kyrkplatsen'), 'Punkaharju, Kruunupuisto': ('Punkaharju, Kruunupuisto', 'Punkaharju, Kruunupuisto'),
 }
 _MIDNIGHT = {'en': 'midnight', 'sv': 'midnatt'}

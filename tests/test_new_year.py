@@ -335,6 +335,19 @@ class NewYear(unittest.TestCase):
         self.assertNotIn('Kirkkonummi', body[new_year.EARLY_HEADING].split('Klo 18.00')[1].split('Klo 18.30')[0])
         self.assertIn('Vantaa (Nikinmäki, Vihervimma)', body[new_year.EARLY_HEADING].split('Klo 19.00')[1])
 
+    def test_an_event_window_is_not_the_time_of_the_fireworks(self):
+        # Haarajoki, 31.12.2026: the calendar window is 17-19, the timetable in its text says fireworks at 19.00. We said 17.
+        from datetime import datetime
+        guide = new_year.guide(guides.GUIDE_PATHS[31], guides.ORIGIN, guides._anchor,
+                               datetime.fromisoformat('2026-12-31T06:30:00+02:00'))
+        body = dict(guide['sections'])[new_year.EARLY_HEADING]
+        self.assertIn('Järvenpää (Haarajoki)', body.split('Klo 19.00')[1].split('</li>')[0])
+        self.assertNotIn('Järvenpää', body.split('Klo 17.00')[1].split('</li>')[0])
+        self.assertIn('Hanko (Kappelisatama)', body.split('Klo 18.00')[1].split('</li>')[0])
+        note = next(note['text'] for note in json.loads(new_year.DATA_PATH.read_text(encoding='utf-8'))['notes']
+                    if note['heading'].startswith('Kaupungit, jotka eivät') and 'superseded_at' not in note)
+        self.assertIn('Haarajoki klo 19', note)
+
     def test_held_new_rows_and_new_town_require_no_python_town_mapping(self):
         row = deepcopy(self.rows['uv26-tampere-ratina'])
         row.update(id='uv26-koekyla-tori', town='Koekylä', locative='Koekylässä', venue='Tori',
