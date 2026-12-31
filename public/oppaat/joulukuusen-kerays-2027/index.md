@@ -405,7 +405,7 @@ Kunnat: Iisalmi, Keitele, Kiuruvesi, Lapinlahti, Pielavesi, Sonkajärvi, Vierem�
 
 ### Stormossen
 
-Kuusi on puutarhajätettä, ja sen voi viedä hyötykäyttöasemille. Vaasan Sammonkadun hyötykäyttöasema ei ota kuusia vastaan, ja Vaasan puutarhajäteasema on auki vain 31.12.2026 asti. Vaasassa kuusen voi viedä myös Onkilahden rantaan ahventen kutupaikaksi, katso alempaa.
+Kuusi on puutarhajätettä, ja sen voi viedä hyötykäyttöasemille. Vaasan Sammonkadun hyötykäyttöasema ei ota kuusia vastaan, ja Vaasan puutarhajäteasema oli auki vain 31.12.2026 asti. Vaasassa kuusen voi viedä myös Onkilahden rantaan ahventen kutupaikaksi, katso alempaa.
 
 Kunnat: Isokyrö, Korsnäs, Maalahti, Mustasaari, Vaasa, Vöyri. [Lähde: Stormossen](https://www.stormossen.fi/lajitteluohjeet/joulun-lajittelu/).
 

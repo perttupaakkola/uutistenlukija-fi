@@ -55,6 +55,7 @@ Sivu kertoo Suomen evankelis-luterilaisen ja valtion kalenterin mukaiset päivä
 
 - [Arkipyhät 2027](https://uutistenlukija.fi/oppaat/pyhapaivat-2027/)
 - [Koulut alkavat 4.–11.1.2027](https://uutistenlukija.fi/oppaat/koulujen-loma-ajat-2026-2027/)
+- [Eduskuntavaalit 2027](https://uutistenlukija.fi/oppaat/eduskuntavaalit-2027/)
 - [Kotimaan uutiset](https://uutistenlukija.fi/categories/kotimaa/)
 - [Uudenvuoden ilotulitukset 2026](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/)
 - [Kauppojen aukioloajat uutenavuotena](https://uutistenlukija.fi/oppaat/joulu-2026/)

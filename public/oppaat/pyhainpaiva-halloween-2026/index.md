@@ -10,7 +10,7 @@ Halloween oli lauantaina 31. lokakuuta 2026, samana päivänä kuin pyhäinpäiv
 
 ## Miksi pyhäinpäivä on juuri 31. lokakuuta 2026?
 
-Suomessa pyhäinpäivää vietetään lauantaina, joka osuu 31. lokakuuta ja 6. marraskuuta väliselle ajalle. Vuonna 2026 tämä lauantai on heti ensimmäinen mahdollinen päivä, 31.10. Siksi pyhäinpäivä ja kansainvälinen halloween ovat tänä vuonna samana päivänä. Vuonna 2027 pyhäinpäivä on lauantaina 6. marraskuuta. Päivät on laskettu kirkon säännöstä kalenterista.
+Suomessa pyhäinpäivää vietetään lauantaina, joka osuu 31. lokakuuta ja 6. marraskuuta väliselle ajalle. Vuonna 2026 tämä lauantai on heti ensimmäinen mahdollinen päivä, 31.10. Siksi pyhäinpäivä ja kansainvälinen halloween ovat vuonna 2026 samana päivänä. Vuonna 2027 pyhäinpäivä on lauantaina 6. marraskuuta. Päivät on laskettu kirkon säännöstä kalenterista.
 
 ## Keppostelupäivä 2026: kuntien suositukset
 
@@ -20,7 +20,7 @@ Karkki vai kepponen -kierrokselle ei ole Suomessa virallista päivää, mutta mo
 - **Kontiolahti: lauantai 31.10.** Kierros ennen klo 19.30 ja vain taloihin, joissa on halloween-koristeita. ([Kontiolahden kunta](https://www.kontiolahti.fi/2026/10/02/halloweenin-karkki-vai-kepponen-kierroksia-suositellaan-pidettavan-la-31))
 - **Liperi: lauantai 31.10.** Kunta suosittelee kierroksia vain halloween-päivänä lauantaina ja pyytää jättämään keppostelut sikseen. ([Liperin kunta 13.10.2026](https://www.facebook.com/liperinkunta/posts/suositus-kuljetaan-halloween-karkkikierroksilla-vain-lauantaina-31102026yl%C3%A4mylly/1569667448527159))
 - **Huittinen: perjantai 30.10.** Koska lauantai on pyhäinpäivä, kaupunki suosittelee perjantaita. Kierros mielellään viimeistään klo 19.30 ja vain taloihin, joissa on kurpitsalyhty tai muu koriste. ([Huittisten kaupunki](https://www.huittinen.fi/2026/10/12/karkki-vai-kepponen-huittisten-kaupungin-suositus-halloween-kierroksille))
-- **Muurame: lauantai 24.10.** Kunta toivoo kierrosta lokakuun toiseksi viimeisenä lauantaina, koska viimeinen lauantai on tänä vuonna pyhäinpäivä, joka toivotaan rauhoitettavan kiertelyltä. Kierros vain oville, joissa on halloween-koristeita. Ohje perustuu kunnan 629 vastauksen kuntalaiskyselyyn. ([Muuramen kunta 18.10.2026](https://www.muurame.fi/nain-muuramessa-juhlitaan-halloweenia-2026))
+- **Muurame: lauantai 24.10.** Kunta toivoo kierrosta lokakuun toiseksi viimeisenä lauantaina, koska viimeinen lauantai on vuonna 2026 pyhäinpäivä, joka toivotaan rauhoitettavan kiertelyltä. Kierros vain oville, joissa on halloween-koristeita. Ohje perustuu kunnan 629 vastauksen kuntalaiskyselyyn. ([Muuramen kunta 18.10.2026](https://www.muurame.fi/nain-muuramessa-juhlitaan-halloweenia-2026))
 
 Tarkista oman kuntasi tiedotteet, sillä moni kunta julkaisee suosituksensa vasta halloweenviikolla. Jos kunnassasi ei ole suositusta, sopikaa päivä taloyhtiön, koulun vanhempien tai naapuruston kesken. Yleisin käytäntö on kiertää vain ovilla, joissa palaa valo ja on kurpitsa tai muu koriste. Tässä on vuoden 2026 tapahtumalista, kun uusia suosituksia julkaistaan. Halloween-tapahtumat kaupungeittain ovat [tapahtumaoppaassa](https://uutistenlukija.fi/oppaat/halloween-tapahtumat-2026/).
 

@@ -227,7 +227,7 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 
 - **Kouvola, Kauppakeskus Veturi**: to 31.12.2026 – Veturin musiikkiin sovitettu uudenvuoden ilotulitus klo 18.15 kauppakeskuksen ulkoalueella; ennen sitä lasten uudenvuoden ohjelmaa lavalla (taikashow klo 15 ja 17, lastendisko klo 16). Vapaa pääsy. ([Kauppakeskus Veturi](https://www.kauppakeskusveturi.fi/joulu/ohjelma))
 - **Kouvola, Selänpää**: to 31.12.2026 – Kouvolan Sanomien mukaan ilotulitus ammutaan klo 18.50 Selänpään paloaseman pihasta (Selänpääntie 584). ([Kouvolan Sanomat 31.12.2026](https://www.kouvolansanomat.fi/paikalliset/10083569))
-- **Kouvola, Jokela**: to 31.12.2026 – Kouvolan Sanomien mukaan ilotulitus ammutaan klo 20 Jokelan paloaseman pihasta (Jokelantörmäntie 6). Valkealan kirkonkylän aiempien vuosien ilotulitusta ei ole tänä vuonna. ([Kouvolan Sanomat 31.12.2026](https://www.kouvolansanomat.fi/paikalliset/10083569))
+- **Kouvola, Jokela**: to 31.12.2026 – Kouvolan Sanomien mukaan ilotulitus ammutaan klo 20 Jokelan paloaseman pihasta (Jokelantörmäntie 6). Valkealan kirkonkylän aiempien vuosien ilotulitusta ei ole vuonna 2026. ([Kouvolan Sanomat 31.12.2026](https://www.kouvolansanomat.fi/paikalliset/10083569))
 - **Kouvola, Jaala, Liikasenmäki**: to 31.12.2026 – Kouvolan Sanomien mukaan ilotulitus ammutaan klo 20.10 Jaala Areenan viereiseltä pellolta. Auton voi jättää areenan parkkipaikalle, ja paikalla on makkaraa ja glögiä. ([Kouvolan Sanomat 31.12.2026](https://www.kouvolansanomat.fi/paikalliset/10083569))
 
 ### Uudenvuoden ilotulitus Heinolassa 2026
@@ -421,7 +421,7 @@ Torstai 31.12.2026 ja vuodenvaihde perjantaihin 1.1.2027. Ajat ovat Suomen aikaa
 
 ### Uudenvuoden ilotulitus Kiuruvedellä 2026
 
-- **Kiuruvesi, seurakuntatalon puistoalue**: to 31.12.2026 – uudenvuoden juhla on tänä vuonna uudessa paikassa, seurakuntatalon puistoalueella (Kirkkokatu 8c): tarjoilua klo 18.30 alkaen, kaupunginjohtajan puhe klo 19 ja ilotulitus noin klo 19.20 (säävaraus). Katselualue on Erejärventien jalkakäytävällä; osa puistosta ja rantareiteistä on suljettu. ([Kiuruvesi-lehti, järjestäjän ilmoitus 15.12.2026](https://kiuruvesilehti.fi/mainos-yla-savon-suurin-ilotulitus-ja-uudenvuoden-juhla-kiuruvedella/))
+- **Kiuruvesi, seurakuntatalon puistoalue**: to 31.12.2026 – uudenvuoden juhla on vuonna 2026 uudessa paikassa, seurakuntatalon puistoalueella (Kirkkokatu 8c): tarjoilua klo 18.30 alkaen, kaupunginjohtajan puhe klo 19 ja ilotulitus noin klo 19.20 (säävaraus). Katselualue on Erejärventien jalkakäytävällä; osa puistosta ja rantareiteistä on suljettu. ([Kiuruvesi-lehti, järjestäjän ilmoitus 15.12.2026](https://kiuruvesilehti.fi/mainos-yla-savon-suurin-ilotulitus-ja-uudenvuoden-juhla-kiuruvedella/))
 
 ### Uudenvuoden ilotulitus Joensuussa 2026
 
@@ -1619,7 +1619,7 @@ Järjestäjät ovat peruneet 29.12.2026 mennessä nämä aiemmin ilmoitetut ilot
 
 ## Jyväskylä: ei kaupungin ilotulitusta 2026
 
-Jyväskylän kaupunki ei järjestä uudenvuoden ilotulitusta tänäkään vuonna. Uudenvuodenaattona on kaksi maksutonta tapahtumaa: lapsiperheille Mäki-Matin perhepuistossa klo 14–17 ja 13–20-vuotiaille Veturitalleilla klo 18–23. [Jyväskylän kaupunki 18.12.2026](https://www.jyvaskyla.fi/uutiset/2026-12-18_uutta-vuotta-juhlitaan-jyvaskylassa-nuorten-ja-lapsiperheiden-tapahtumissa-kaupunki-ei-jarjesta).
+Jyväskylän kaupunki ei järjestä uudenvuoden ilotulitusta vuonna 2026. Uudenvuodenaattona on kaksi maksutonta tapahtumaa: lapsiperheille Mäki-Matin perhepuistossa klo 14–17 ja 13–20-vuotiaille Veturitalleilla klo 18–23. [Jyväskylän kaupunki 18.12.2026](https://www.jyvaskyla.fi/uutiset/2026-12-18_uutta-vuotta-juhlitaan-jyvaskylassa-nuorten-ja-lapsiperheiden-tapahtumissa-kaupunki-ei-jarjesta).
 
 ## Mitä tästä ei voi päätellä?
 

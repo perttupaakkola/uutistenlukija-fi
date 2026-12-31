@@ -125,7 +125,7 @@ Lisää tapahtumia ilmestyy kalenteriin halloweenviikolla; tarkista ajat ja mahd
 ## Halloween 2026 Joensuussa, Vaasassa, Kouvolassa, Oulussa ja Seinäjoella
 
 - **Joensuu, BÖÖtania**: pe–su 30.10.–1.11.2026 klo 17–22 Botaniassa (myös 23.–25.10.). Iltavalaistu hämärän ajan puutarha ulko- ja sisäpuutarhassa, kekrin ja halloweenin tunnelmaa; tavallinen päivälippu, Botaniakortilla vapaa pääsy. ([Botania](https://www.botania.fi/bootania))
-- **Vaasa, Halloween Blues 2026**: festivaalin pääkonsertti la 31.10.2026 Vaasan kaupunginteatterissa, tänä vuonna teemana tanskalainen blues; lippu 55 €. ([Vaasan kaupunki](https://www.vaasa.fi/en/events/halloween-blues-2026-2))
+- **Vaasa, Halloween Blues 2026**: festivaalin pääkonsertti la 31.10.2026 Vaasan kaupunginteatterissa, vuonna 2026 teemana tanskalainen blues; lippu 55 €. ([Vaasan kaupunki](https://www.vaasa.fi/en/events/halloween-blues-2026-2))
 - **Kouvola, Halloween KymiSandissa**: pe–la 30.–31.10.2026 klo 16–21 hiekkaveistospuisto KymiSandissa (Käyrälammentie 17). Lapsille halloween-quest ja disko; halloween-asuun pukeutuneet lapset ja itse kaiverretun kurpitsan tuovat aikuiset pääsevät ilmaiseksi, muuten 3–20 €. ([VisitKouvola](https://www.visitkouvola.fi/event/halloween-kymisandissa))
 - **Oulu, Trick or Tease? Bothnia Burlesque Halloween Extravaganza**: la 31.10.2026 Kulttuurilaboratoriossa, K-18, juonnetaan englanniksi, pukukilpailu. Oulu2026-sivuilla on koottu myös muut Oulun seudun halloween-menovinkit. ([Oulu2026](https://oulu2026.eu/halloween-tapahtumat))
 - **Seinäjoki, Rilloween**: la 31.10.2026 ravintola Amarillossa, halloween-ilta aikuisille. ([Raflaamo](https://www.raflaamo.fi/fi/tapahtuma/6064/rilloween-2026-seinajoen-amarillossa))

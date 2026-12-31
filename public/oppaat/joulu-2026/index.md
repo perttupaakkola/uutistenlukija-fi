@@ -6,7 +6,7 @@
 
 Joulupyhät päättyivät 26.12.2026.
 
-Uudenvuodenaattona torstaina 31.12.2026 ruokakaupat ovat auki, mutta moni kauppa ja kauppakeskus sulkee tavallista aiemmin, usein klo 18–21. Uudenvuodenpäivänä perjantaina 1.1.2027 useimmat ruokakaupat ovat auki ja moni kauppakeskus on kiinni. Alkoista palvelevat 1.1. vain ne, jotka ovat auki myös sunnuntaisin. Etsi oman kauppasi aika paikkakunnan kohdalta.
+Uudenvuodenpäivänä perjantaina 1.1.2027 useimmat ruokakaupat ovat auki ja moni kauppakeskus on kiinni. Alkoista palvelevat 1.1. vain ne, jotka ovat auki myös sunnuntaisin. Etsi oman kauppasi aika paikkakunnan kohdalta.
 
 ## Uudenvuoden ilotulitukset 31.12.2026: kellonajat ja paikat kunnittain
 

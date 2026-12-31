@@ -1,14 +1,14 @@
-# Takuueläke ja työeläke 2027: työeläkkeet nousevat 2,58 %, takuueläke 1 013,39 €/kk
+# Takuueläke ja työeläke 2027: työeläkkeet nousivat 2,58 %, takuueläke 1 013,39 €/kk
 
 - Kanoninen sivu: https://uutistenlukija.fi/oppaat/elakkeet-2027/
 - Päivitetty: 2026-12-29
 - Ensisijainen lähde: [Kela ja STM: vahvistetut eläkeindeksit ja etuuksien euromäärät 1.1.2027](https://www.kela.fi/kansanelakeindeksi)
 
-Maksussa olevat työeläkkeet nousevat 1.1.2027 sosiaali- ja terveysministeriön vahvistaman työeläkeindeksin (3184) mukaan 2,58 prosenttia. Kela korottaa kansaneläkettä, takuueläkettä, perhe-eläkkeitä, vammaisetuuksia ja toimeentulotuen perusosaa 2,3 prosenttia: täysi takuueläke on 1 013,39 euroa (+22,49 €) ja yksin asuvan täysi kansaneläke 804,93 euroa kuukaudessa. Palkkakerroin vuodelle 2027 on 1,773 (+3,56 %) ja elinaikakerroin 0,94453. Korotuksia ei tarvitse hakea. Terveyskeskuslääkärin käynti maksaa 1.1. alkaen 31 euroa lähes kaikilla hyvinvointialueilla; Helsingissä se on maksuton.
+Maksussa olevat työeläkkeet nousivat 1.1.2027 sosiaali- ja terveysministeriön vahvistaman työeläkeindeksin (3184) mukaan 2,58 prosenttia. Kela korottaa kansaneläkettä, takuueläkettä, perhe-eläkkeitä, vammaisetuuksia ja toimeentulotuen perusosaa 2,3 prosenttia: täysi takuueläke on 1 013,39 euroa (+22,49 €) ja yksin asuvan täysi kansaneläke 804,93 euroa kuukaudessa. Palkkakerroin vuodelle 2027 on 1,773 (+3,56 %) ja elinaikakerroin 0,94453. Korotuksia ei tarvitse hakea. Terveyskeskuslääkärin käynti maksaa 1.1. alkaen 31 euroa lähes kaikilla hyvinvointialueilla; Helsingissä se on maksuton.
 
 ## Takuueläke 2027: paljonko takuueläke nousee?
 
-**Nouseeko takuueläke 2027?** Kyllä. Takuueläke kuuluu niihin Kelan etuuksiin, joihin kansaneläkeindeksin 2,3 prosentin korotus tehdään 1.1.2027, vaikka monen muun etuuden indeksijäädytys jatkuu.
+**Nouseeko takuueläke 2027?** Kyllä. Takuueläke kuuluu niihin Kelan etuuksiin, joihin kansaneläkeindeksin 2,3 prosentin korotus tehtiin 1.1.2027, vaikka monen muun etuuden indeksijäädytys jatkuu.
 
 - **Takuueläkkeen täysi määrä 2026**: 990,90 €/kk
 - **Takuueläkkeen täysi määrä 2027**: 1 013,39 €/kk
@@ -67,7 +67,7 @@ Ainakin kolme aluetta on päättänyt, ettei takuueläkkeen saaja maksa terveysk
 
 ## Työeläke 2027: vahvistettu 2,58 % korotus ja eurotaulukko
 
-[Sosiaali- ja terveysministeriö vahvisti 23.10.2026](https://valtioneuvosto.fi/-/1271139/tyoelakeindeksi-ja-palkkakerroin-vahvistettu-vuodelle-2027-tyoelakkeet-nousevat-2-58-prosenttia) vuoden 2027 työeläkeindeksiksi **3184** (vuonna 2026: 3104). Maksussa olevat työeläkkeet nousevat 1.1.2027 alkaen **2,58 prosenttia**. Työeläkeindeksissä hintojen muutoksen paino on 80 prosenttia ja palkkojen muutoksen 20 prosenttia.
+[Sosiaali- ja terveysministeriö vahvisti 23.10.2026](https://valtioneuvosto.fi/-/1271139/tyoelakeindeksi-ja-palkkakerroin-vahvistettu-vuodelle-2027-tyoelakkeet-nousevat-2-58-prosenttia) vuoden 2027 työeläkeindeksiksi **3184** (vuonna 2026: 3104). Maksussa olevat työeläkkeet nousivat 1.1.2027 alkaen **2,58 prosenttia**. Työeläkeindeksissä hintojen muutoksen paino on 80 prosenttia ja palkkojen muutoksen 20 prosenttia.
 
 Vuoden 2027 korotus on selvästi suurempi kuin edellisvuosina: 1,70 prosenttiyksikköä suurempi kuin vuoden 2026 korotus (**0,88 prosenttia**) ja 1,27 prosenttiyksikköä suurempi kuin vuoden 2025 korotus (**1,31 prosenttia**). Esimerkiksi 2 000 euron kuukausieläkkeellä 2,58 prosentin korotus on **+51,60 €/kk** (+619,20 €/vuosi), kun se vuonna 2026 oli +17,60 €/kk (+211,20 €/v) ja vuonna 2025 +26,20 €/kk (+314,40 €/v).
 
