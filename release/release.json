@@ -4,361 +4,27 @@
   "origin": "https://uutistenlukija.fi",
   "ga4_id": "G-35XERS8V6J",
   "source_commit": "061b2da7c869ce935342425ad1c75fd8bccbbaab",
-  "job_id": "e12fb1d1064ee42d21691297bed9cf1065881a849d44fd4a2b6f0c16ffee8d33",
-  "packet_sha256": "fb35b7458d10ca19234905c26b979dc93a6050a1813ef96fadd898890a86d88e",
-  "draft_sha256": "16c3e3725cb543013fe58f541fb04e19013196ba8ed07b17aa1c213f1d8914b8",
-  "image_sha256": null,
+  "job_id": "9a115b784dbe0c56bdede61c40b9a8cf234ea004d38c3a3069b43db7c0e73022",
+  "packet_sha256": "e6e134093335a7508c456d458234e9b24ea25a179c5253c3bf559afacf4fc0ac",
+  "draft_sha256": "7392d50a89acdcea4bf92f6fed4c497fd97dc2368a13915f2bbfb1daad757804",
+  "image_sha256": "14eb9aaee2e18d9b7f85485c23045cf78a50bee64621f0c5d37c8bbef523b38c",
   "text_only": {
     "policy": "official-text-v1",
     "policy_sha256": "e6e187c894b26bbafe14e2ba7f64b4f68d69be7673a929c4121d9b8e39e6e838",
-    "provenance_sha256": "ca6a3c8a47ac5933e8abdc60f3ab3202dab2593b12a92625420618cf60eb8a5a"
+    "provenance_sha256": "6a3004af968b195daca6cfea09e200f673feecc664ba4a02db3df19d01312799"
   },
-  "stock_image": {
-    "alt": "Kuvituskuva: Oranssi lankakerä, vihreää lankaa, neulepuikkoja ja monivärisiä neuloksia on puisella pöydällä.",
-    "caption": "Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.",
-    "classifier_output": {
-      "category": "Kotimaa",
-      "concepts": [
-        {
-          "depictable_scene": "Puisella työpöydällä on villalankakeriä, puiset neulepuikot ja keskeneräinen neulos sekä taiteltuja kankaita. Pehmeä päivänvalo tuo esiin langan ja kudoksen pinnan.",
-          "must_avoid": [
-            "people, faces, hands or other body parts",
-            "readable text or logos",
-            "charts, graphs, bars and curves",
-            "children's toys or childish craft supplies"
-          ],
-          "must_show": [
-            "balls of yarn with knitting needles",
-            "folded fabric on a wooden table"
-          ],
-          "rank": 1,
-          "safe_to_generate": true,
-          "search_queries": [
-            "yarn knitting needles table",
-            "lankakerät ja neulepuikot",
-            "textile craft materials",
-            "käsityö kankaat työpöytä"
-          ],
-          "subject": "Aikuisten taiteen perusopetus, jossa opiskellaan käsityötä: lankakerät ja kankaat työpöydällä"
-        },
-        {
-          "depictable_scene": "Aikuisten ryhmä harjoittelee tanssiliikettä yhdessä valoisassa tanssisalissa, jossa on puulattia ja peiliseinä.",
-          "must_avoid": [
-            "children as the main subject",
-            "professional stage performance with elaborate costumes",
-            "nightclub or party dancing"
-          ],
-          "must_show": [
-            "group of adults dancing together",
-            "dance studio with wooden floor"
-          ],
-          "rank": 2,
-          "safe_to_generate": false,
-          "search_queries": [
-            "adult dance class",
-            "aikuisten tanssitunti",
-            "contemporary dance class studio",
-            "adults dancing in dance studio"
-          ],
-          "subject": "Aikuiset opiskelevat tanssia ryhmässä"
-        },
-        {
-          "depictable_scene": "Tyhjä tanssisali, jossa on vaalea puulattia, leveä peiliseinä ja seinän vieressä kulkeva puinen balettitanko. Päivänvalo lankeaa suurista ikkunoista lattialle.",
-          "must_avoid": [
-            "people, faces, hands or other body parts",
-            "human reflections in the mirrors",
-            "readable text or logos",
-            "charts, graphs, bars and curves",
-            "gym equipment"
-          ],
-          "must_show": [
-            "empty wooden studio floor with mirror wall",
-            "wooden ballet barre"
-          ],
-          "rank": 3,
-          "safe_to_generate": true,
-          "search_queries": [
-            "empty dance studio",
-            "tyhjä tanssisali",
-            "ballet barre mirror wall",
-            "dance studio wooden floor"
-          ],
-          "subject": "Tyhjä tanssisali, jollaisessa voi opiskella tanssia"
-        }
-      ],
-      "version": "article-first-v1"
-    },
-    "credit": "Photo by Ksenia Pixelesse on Unsplash",
-    "depicted": null,
-    "generated": false,
-    "hotlink": true,
-    "license": "Unsplash License",
-    "license_url": "https://unsplash.com/license",
-    "pixel_review": {
-      "alt_fi": "Oranssi lankakerä, vihreää lankaa, neulepuikkoja ja monivärisiä neuloksia on puisella pöydällä.",
-      "approved": true,
-      "article_text_sha256": "6c1c1680030b5e4482ba058b2299402b2f40432026361d715006857194f5d00d",
-      "concept_sha256": "68c0912fbb4ae363d92003499a89764be12a95802306e35e93161ad2ca7a73d8",
-      "description": "Orange and green yarn, metal knitting needles and multicoloured knitted fabric lie on a wooden table beside teal knitting.",
-      "fit_score": 8,
-      "image_sha256": "04ee12073b5489240470ff202937f1476b742a84b0a0ca5a3bc871d73d689295",
-      "model": "codex-oauth:gpt-6.1-sol",
-      "must_show_visible": [
-        true,
-        true
-      ],
-      "no_people": true,
-      "reason": "The yarn, knitting needles and folded knitted fabric on a wooden table clearly depict the selected textile craft scene and illustrate the article's handicraft studies. The needles are metal rather than wooden, and the scene does not establish a connection to the named school.",
-      "reviewed_at": "2027-01-01T12:13:57.707013+00:00",
-      "text_audit": {
-        "examples": [],
-        "readable_text_present": false
-      }
-    },
-    "pixels": {
-      "height": 1020,
-      "mode": "RGB",
-      "variance": 4509.6,
-      "width": 1536
-    },
-    "relevance_check": {
-      "accepted": true,
-      "evidence": "Orange and green yarn, metal knitting needles and multicoloured knitted fabric lie on a wooden table beside teal knitting.",
-      "matched": [
-        "fabric",
-        "knitting",
-        "needles",
-        "table",
-        "wooden",
-        "yarn"
-      ],
-      "method": "vision",
-      "reason": "Exact-pixel full-article score meets the 8/10 threshold"
-    },
-    "selection_evidence": {
-      "article_text_sha256": "6c1c1680030b5e4482ba058b2299402b2f40432026361d715006857194f5d00d",
-      "decision_sha256": "1f9b37b3c4985474f3f859d4003ab71263d4476a442be8595696289764473766",
-      "minimum_real_fit": 8,
-      "searches": [
-        {
-          "candidates": [],
-          "concept_rank": 1,
-          "outcome": "no_qualifying_candidate",
-          "provider": "source-news",
-          "queries": [
-            "cited source image"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 1,
-          "outcome": "no_qualifying_candidate",
-          "provider": "wikimedia",
-          "queries": [
-            "yarn knitting needles table",
-            "lankakerät ja neulepuikot",
-            "textile craft materials"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 1,
-          "outcome": "no_qualifying_candidate",
-          "provider": "pexels",
-          "queries": [
-            "yarn knitting needles table",
-            "lankakerät ja neulepuikot",
-            "textile craft materials"
-          ]
-        },
-        {
-          "candidates": [
-            {
-              "approved": true,
-              "fit_score": 8,
-              "image_sha256": "04ee12073b5489240470ff202937f1476b742a84b0a0ca5a3bc871d73d689295",
-              "license": "Unsplash License",
-              "reason": "The yarn, knitting needles and folded knitted fabric on a wooden table clearly depict the selected textile craft scene and illustrate the article's handicraft studies. The needles are metal rather than wooden, and the scene does not establish a connection to the named school.",
-              "source_url": "https://unsplash.com/photos/a-ball-of-yarn-and-knitting-needles-on-a-table-Y1CKQ3Phrwk?utm_source=uutistenlukija&utm_medium=referral"
-            }
-          ],
-          "concept_rank": 1,
-          "outcome": "accepted",
-          "provider": "unsplash",
-          "queries": [
-            "yarn knitting needles table",
-            "lankakerät ja neulepuikot",
-            "textile craft materials"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 2,
-          "outcome": "no_qualifying_candidate",
-          "provider": "source-news",
-          "queries": [
-            "cited source image"
-          ]
-        },
-        {
-          "candidates": [
-            {
-              "approved": false,
-              "fit_score": 5,
-              "image_sha256": "5a79a892257b19455fce7747c7e288c29ea9338abd1d5887b9ffc8d7f93ff639",
-              "license": "Public domain",
-              "reason": "The scene has a broad connection to dancing, but appears to be a social gathering rather than an adult group dance lesson. It does not show the selected dance studio with a wooden floor or concretely illustrate the article's group studies. One or more required concept elements are not visible.",
-              "source_url": "https://commons.wikimedia.org/wiki/File:US%20Navy%20080129-N-2653B-051%20Boatswain%27s%20Mate%202nd%20Class%20Dale%20Marshall,%20assigned%20to%20the%20USS%20Blue%20Ridge,%20dances%20with%20a%20student%20of%20the%20Fu%20Hong%20Society%20adult%20training%20center.jpg"
-            },
-            {
-              "approved": false,
-              "fit_score": 6,
-              "image_sha256": "89c29f4e059cddd7602ced3601a6a8a68925ecb74edff64a21d9f07a35fbfa8e",
-              "license": "CC BY 2.0",
-              "reason": "The studio activity relates to adult dance education, but the main scene does not clearly show a group of adults dancing together, and the required wooden floor is absent. It provides only a partial fit to the selected concept. One or more required concept elements are not visible.",
-              "source_url": "https://commons.wikimedia.org/wiki/File:AXIS%20Dance%20Company%20(23763261364).jpg"
-            },
-            {
-              "approved": true,
-              "fit_score": 8,
-              "image_sha256": "4b31c90bc7d1e980568af69aa0014932e83fe821bcc429ff7bc54decbf3efe93",
-              "license": "CC BY 2.0",
-              "reason": "The visible adult dance activity in a group setting and the wooden studio floor illustrate the selected concept and the article's adult dance studies. The photograph does not establish a connection to Oulu-opisto or its application period.",
-              "source_url": "https://commons.wikimedia.org/wiki/File:AXIS%20Dance%20Company%20(24308981351).jpg"
-            }
-          ],
-          "concept_rank": 2,
-          "outcome": "accepted",
-          "provider": "wikimedia",
-          "queries": [
-            "adult dance class",
-            "aikuisten tanssitunti",
-            "contemporary dance class studio"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 3,
-          "outcome": "no_qualifying_candidate",
-          "provider": "source-news",
-          "queries": [
-            "cited source image"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 3,
-          "outcome": "no_qualifying_candidate",
-          "provider": "wikimedia",
-          "queries": [
-            "empty dance studio",
-            "tyhjä tanssisali",
-            "ballet barre mirror wall"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 3,
-          "outcome": "no_qualifying_candidate",
-          "provider": "pexels",
-          "queries": [
-            "empty dance studio",
-            "tyhjä tanssisali",
-            "ballet barre mirror wall"
-          ]
-        },
-        {
-          "candidates": [
-            {
-              "approved": false,
-              "fit_score": 7,
-              "image_sha256": "c4428767e236aae6f9e682db46f563692aac5e5d7e0f5948d07027db1298af71",
-              "license": "Unsplash License",
-              "reason": "The wooden floor, mirrors and ballet barres clearly depict the selected dance studio concept and concretely illustrate the article's dance studies. The image does not establish the institution or document the application period. Readable text is visible in the pixels.",
-              "source_url": "https://unsplash.com/photos/dance-studio-with-wooden-floor-ccTaWU76IJk?utm_source=uutistenlukija&utm_medium=referral"
-            },
-            {
-              "approved": false,
-              "fit_score": 6,
-              "image_sha256": "b32f1913dceb50af094945cfd79669c44c523a9a51a77631db7194111b8ee029",
-              "license": "Unsplash License",
-              "reason": "The hall offers contextual relevance to dance studies, but the selected scene requires a mirror wall and a wooden ballet barre, both absent. Human figures and faces on wall panels also conflict with the concept's exclusions. The pixels do not establish a connection to the institution in the article. One or more required concept elements are not vis",
-              "source_url": "https://unsplash.com/photos/an-empty-studio-with-wooden-floor-and-colorful-art-banners-XoQs9im605s?utm_source=uutistenlukija&utm_medium=referral"
-            },
-            {
-              "approved": false,
-              "fit_score": 2,
-              "image_sha256": "f62dff6219ca37b3af0495853bffa0ff576aeb68b10923f2e06ac8910bc5102c",
-              "license": "Unsplash License",
-              "reason": "The scene appears to be a lobby rather than a dance studio. It has no mirror wall or visible wooden ballet barre, so it does not depict the selected concept or concretely illustrate the article's dance and craft studies. One or more required concept elements are not visible.",
-              "source_url": "https://unsplash.com/photos/an-empty-room-with-a-large-wooden-floor-6WGFdUa4n6E?utm_source=uutistenlukija&utm_medium=referral"
-            },
-            {
-              "approved": false,
-              "fit_score": 2,
-              "image_sha256": "57abe772322ba9236afd171b0ba22267cc6110434d08f96b5ca19788ca09fd38",
-              "license": "Unsplash License",
-              "reason": "The visible passage does not illustrate the selected dance studio scene or a concrete subject of the dance and craft application article. There is no wooden studio floor, mirror wall, or wooden ballet barre, and a person is clearly visible. One or more required concept elements are not visible.",
-              "source_url": "https://unsplash.com/photos/a-person-sitting-on-the-floor-of-a-building-AkBfcW1DP5s?utm_source=uutistenlukija&utm_medium=referral"
-            }
-          ],
-          "concept_rank": 3,
-          "outcome": "no_qualifying_candidate",
-          "provider": "unsplash",
-          "queries": [
-            "empty dance studio",
-            "tyhjä tanssisali",
-            "ballet barre mirror wall"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 3,
-          "outcome": "no_qualifying_candidate",
-          "provider": "google",
-          "queries": [
-            "empty dance studio",
-            "tyhjä tanssisali",
-            "ballet barre mirror wall"
-          ]
-        }
-      ],
-      "selected": {
-        "concept_rank": 1,
-        "fit_score": 8,
-        "image_sha256": "04ee12073b5489240470ff202937f1476b742a84b0a0ca5a3bc871d73d689295",
-        "kind": "real"
-      },
-      "version": "article-first-v1"
-    },
-    "source_url": "https://unsplash.com/photos/a-ball-of-yarn-and-knitting-needles-on-a-table-Y1CKQ3Phrwk?utm_source=uutistenlukija&utm_medium=referral",
-    "stock_provenance": {
-      "download_tracking": {
-        "successful": true,
-        "url": "https://api.unsplash.com/photos/Y1CKQ3Phrwk/download?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw5fHx5YXJuJTIwa25pdHRpbmclMjBuZWVkbGVzJTIwdGFibGV8ZW58MHwwfHx8MTc5ODgwNTYyMXww"
-      },
-      "image_url": "https://images.unsplash.com/photo-1715870342598-7b54d6832204?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw5fHx5YXJuJTIwa25pdHRpbmclMjBuZWVkbGVzJTIwdGFibGV8ZW58MHwwfHx8MTc5ODgwNTYyMXww&w=1536&q=80&fm=jpg&fit=crop",
-      "photo_id": "Y1CKQ3Phrwk",
-      "photo_url": "https://unsplash.com/photos/a-ball-of-yarn-and-knitting-needles-on-a-table-Y1CKQ3Phrwk?utm_source=uutistenlukija&utm_medium=referral",
-      "photographer": "Ksenia Pixelesse",
-      "photographer_url": "https://unsplash.com/@pixelesse?utm_source=uutistenlukija&utm_medium=referral",
-      "provider": "unsplash",
-      "query": "yarn knitting needles table",
-      "retrieved_at": "2027-01-01T12:13:41Z"
-    },
-    "stock_provenance_sha256": "7565e862545c73f0c0f5b5fd1b95332606aab6e045d72dd6dafef0f1e70d250f",
-    "url": "https://images.unsplash.com/photo-1715870342598-7b54d6832204?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw5fHx5YXJuJTIwa25pdHRpbmclMjBuZWVkbGVzJTIwdGFibGV8ZW58MHwwfHx8MTc5ODgwNTYyMXww&w=1536&q=80&fm=jpg&fit=crop"
-  },
-  "new_article_files": [],
+  "new_article_files": [
+    "uutiset/poliisi-etsii-silminnakijoita-vantaan-henkirikosepailyyn-9a115b784dbe/index.html"
+  ],
   "files": {
     "0bce47347326f83e8507a46c6b0c3bdb.txt": "f1a2b584ad8690f8447736e1c18c93360e63182fd2e6fe49ec7359a97c9b40c5",
     "404.html": "c399e7e15b74202721d60ded089b04b1c00bc2e4710354255d9a78a1d78adc09",
     "_headers": "c65e248aebffe3b1e6da7873e604839612b4722ba24ba95c90bba8efeeadde90",
     "_redirects": "4c9a837fd00231e5d09e521569ecaed9399929b3c292e77a9eca12102f09cb23",
     "ai-kuvat/index.html": "0e74d083f326918ce4ad7693f8f33a301fd2b6e13b3bee32b25099d6a7f45993",
-    "assets/search-index.json": "ef57f9684e2b1dc429b326e4143eb36041290f0efde8cb6b91d7a3494d7cabd0",
-    "categories/kotimaa/index.html": "e72ea10ecfd07cc0fac0994bd47e367d5b1851850cbb7cad7b40b711a3e76764",
-    "categories/kotimaa/rss.xml": "f900cfb336a5cdc040f9f322d6c76478a6b33889d8e338652525be5d6dbd8c4c",
+    "assets/search-index.json": "e8619627c9583ef721906124ba1de8870ebf58eea2403ea4f91f9dd89904ffcb",
+    "categories/kotimaa/index.html": "af28ca7e9151389eb8a0357ca18cd4caaca705200f01f1616e4b6df94538c641",
+    "categories/kotimaa/rss.xml": "a755209aaac82dedc5666019eaaffee3b040c76c9bf2d0f97b770742284678ef",
     "categories/kotimaa/sivu/10/index.html": "89bc47836d914415a50a4d3123de96dda1db596de094c14fae4f250e18f1a327",
     "categories/kotimaa/sivu/11/index.html": "4ffa4b1889e5629332fa185589035229d7abf5906d84984dae7341ccc98a3352",
     "categories/kotimaa/sivu/12/index.html": "47350722ea1354a86ef18847fc4b6afc2568312a46e8ffb1463159600f87d4e0",
@@ -414,11 +80,11 @@
     "categories/ulkomaat/sivu/4/index.html": "83c0d1588d9da9559261ec5e3c12cf79dc8fdb44250e204e0f57f7c93acc4425",
     "categories/urheilu/index.html": "fe2f0428d7d45d705b3df370f64b2b83c4069241b4efecd359f58fa2fa9a5412",
     "categories/urheilu/rss.xml": "0197d355e01b8d5f310a20daa6aebcfc9e05be67706457b7a6521004be5fc87f",
-    "data/current-facts.json": "bfb3d5fcb811e1f66716f42fdb20a81f27586c24cf22dd86d656caebd37f02d3",
+    "data/current-facts.json": "e2e4c0e410d2471a019dae2ae3877a72b18f93ae1266cdca5e5cea79b44978c3",
     "data/junavahti-history.json": "4b344ffeb57efefd775828af7141126be0685c830131d41b7a0d6232ecf1b7f5",
     "favicon.ico": "a3e9191f39ad1a254e6e26137eb27fc6d897c45aab4d70c57aa3bfd30848be9f",
     "haku/index.html": "d735cdcb05d3015671791c2f317fa8d7d532c6a431832bd77deaf41848b02e0d",
-    "index.html": "de194a6f99c3bd832293082d5c1858ab5ecd4ff2fe0a22d4c6c19215e9426523",
+    "index.html": "33ad07a944cbbaf92e2bbaac9035884d4cea54ae9ed90ef95ff0cb8fb58225f8",
     "junavahti/index.html": "54427c39725d6f3c433f61765d79556db3d5572773e81080266b37bbfe7465b9",
     "junavahti/junavahti.csv": "6d9d32f98c03681a448211ca3b23ecbee8eaf8c4cdbc7369d8e179e74ca74986",
     "kalenteri/kelan-maksupaivat-2027.ics": "507cf0c642d3a77f80e9c7bf5a1185e7515bdf2bb780451a2cc396804145a952",
@@ -540,6 +206,7 @@
     "mvp-assets/14684e91a24bd81f902989d8fac63d292e21882fc18bca07de52f044e8052d94.jpg": "14684e91a24bd81f902989d8fac63d292e21882fc18bca07de52f044e8052d94",
     "mvp-assets/14942c0aaaf21cbb462789c00949b9cf127da9d8f19bf1e86adfc7b94e0fd8a2.jpg": "14942c0aaaf21cbb462789c00949b9cf127da9d8f19bf1e86adfc7b94e0fd8a2",
     "mvp-assets/14aa04467cf43a7dac920c26a347c4e00e682411581cabd3240d388268eabfae.jpg": "14aa04467cf43a7dac920c26a347c4e00e682411581cabd3240d388268eabfae",
+    "mvp-assets/14eb9aaee2e18d9b7f85485c23045cf78a50bee64621f0c5d37c8bbef523b38c.jpg": "14eb9aaee2e18d9b7f85485c23045cf78a50bee64621f0c5d37c8bbef523b38c",
     "mvp-assets/14fde041acccd5123f4e0d7839f423b139c9e64a54523fe351dce0984398990e.jpg": "14fde041acccd5123f4e0d7839f423b139c9e64a54523fe351dce0984398990e",
     "mvp-assets/1515bc0f8de9d967bb83ba613992cf84734f25486204dd57142052c858c52d02.jpg": "1515bc0f8de9d967bb83ba613992cf84734f25486204dd57142052c858c52d02",
     "mvp-assets/153b5d344468599b10883b6e77ae6299d513169d0c18355f1b88e57846f1038b.jpg": "153b5d344468599b10883b6e77ae6299d513169d0c18355f1b88e57846f1038b",
@@ -1484,7 +1151,7 @@
     "mvp-assets/analytics.js": "b7e71cd478d757bb391a7287f2ad2f68ad4dc26e8ef086663a133273a971ad35",
     "mvp-assets/archive-pages.json": "75a6cd861d29abfda0a26b60b31f2c03720ca8b4297a935f77937862c3b0782f",
     "mvp-assets/article-news.js": "5d246f2de55a5f34591df79695609548b191825fd3c34728b0565bd1552d522b",
-    "mvp-assets/asset-retention.json": "6d0fc737b67ca2014834112cf43535bed680f5d2a09ea758cfe757031d59e8d4",
+    "mvp-assets/asset-retention.json": "beae7d6e48fdb47e43b1887e6180686185e6723940bbca1509eef3c41b33b09d",
     "mvp-assets/b01f91afc1c26198c04628db1607adacd88d2e48b4545999cbf63fb0c2d9d379.jpg": "b01f91afc1c26198c04628db1607adacd88d2e48b4545999cbf63fb0c2d9d379",
     "mvp-assets/b062616a5820d106f657844d4c81f16b95ba5290c562c49ad52339e4073ec3de.jpg": "b062616a5820d106f657844d4c81f16b95ba5290c562c49ad52339e4073ec3de",
     "mvp-assets/b08421aaeb3d7c0b1b24f701e145184760507aea7f421b08eb81319fb0377693.jpg": "b08421aaeb3d7c0b1b24f701e145184760507aea7f421b08eb81319fb0377693",
@@ -2025,7 +1692,7 @@
     "mvp-assets/ffe1ad8b8cdf278f466f2f1d643cd6aea5028a774b62856acac2220d502d66da.jpg": "ffe1ad8b8cdf278f466f2f1d643cd6aea5028a774b62856acac2220d502d66da",
     "mvp-assets/fff5bba226ac75008c92d270c58cb9a1aa786cb9706b34fcea217b81add872c3.jpg": "fff5bba226ac75008c92d270c58cb9a1aa786cb9706b34fcea217b81add872c3",
     "mvp-assets/frontpage.js": "89ba3b8e4e0802afd4ef49ae2e7df4c461f7941279e2cb09a593d04bd165909e",
-    "mvp-assets/header-data.json": "76abe87edbfc92635a12685041dcb606da9cab73e98a49b8e3d9708133c8590e",
+    "mvp-assets/header-data.json": "651eb2c66297a898e571628db1a88af05d690836544862628b8c3aedbe08b67c",
     "mvp-assets/header.js": "fb06cc544a2ea64604fb921366cd4282ae9790ceccf61d3ddb61d4e31fa5981a",
     "mvp-assets/images/apple-touch-icon.png": "5fadb5f25ffc7825df52d47d65a79cba7e0d04f057a29c7e4d03262900aac2f7",
     "mvp-assets/images/categories/kotimaa.jpg": "b6c59392b7191645fe4686781c8ba119a308afba16fbae0980d9c49e5d02c623",
@@ -2050,9 +1717,9 @@
     "mvp-assets/images/og-ulkomaat.svg": "cf240120af161c2d7361c0fb6f2d8f6aaea6d59310965f345413d6a25f1f80cb",
     "mvp-assets/images/og-urheilu.svg": "797bb8b906724b791e08a0439c2cb6279a7689c69587ed249f87d5e6e9dfdb6f",
     "mvp-assets/images/publisher-logo.png": "d36ad588267df4482c916c646ea1ece5d2e29af5617660e246994dc0bdc46993",
-    "mvp-assets/latest-stories.json": "dd7318c3f86031476d648f3ac902359e0a8a0a86e38f2b730f26451d3712cae2",
+    "mvp-assets/latest-stories.json": "6cf4698ccf576a36e01ae4e8bdd88f7bfa60e0eff14d2a377935e09dd5789a87",
     "mvp-assets/oma-kunta.js": "2cce2e85747f77f6988c15601464fe2a7767c9acb36af5ed198c2842ef8c6115",
-    "mvp-assets/oma-kunta.json": "aeea03ae708495822ae987d63032d296c2c777e9434f8a3fccfd2826bc4d3461",
+    "mvp-assets/oma-kunta.json": "d796f1df25e974be38f1c612bc9a404ec465c67dcf0adad072ebc2f9338e8933",
     "mvp-assets/portal.js": "87410e5bdcbcfdb8197168966f30dece5b24ec0dd6d4c39a267160b0e97235cc",
     "mvp-assets/responsive/0056f6edce98b04ee98f3ea449a874d0604c847ecf782d63d2bbdcbc5711bedd-160-d980025da4b565ce57586706852916e4d19b40a625caf63fb391d2389dc73559.jpg": "d980025da4b565ce57586706852916e4d19b40a625caf63fb391d2389dc73559",
     "mvp-assets/responsive/0056f6edce98b04ee98f3ea449a874d0604c847ecf782d63d2bbdcbc5711bedd-320-df20b806d6b76327b448dd40d1a7cdfbcbc4a32ddc5c18205942ffec07643ec8.jpg": "df20b806d6b76327b448dd40d1a7cdfbcbc4a32ddc5c18205942ffec07643ec8",
@@ -2239,6 +1906,9 @@
     "mvp-assets/responsive/14942c0aaaf21cbb462789c00949b9cf127da9d8f19bf1e86adfc7b94e0fd8a2-320-4362762ab4683b28718959cbf7684a183eac094bc75c10ca741904b22d26efb5.jpg": "4362762ab4683b28718959cbf7684a183eac094bc75c10ca741904b22d26efb5",
     "mvp-assets/responsive/14aa04467cf43a7dac920c26a347c4e00e682411581cabd3240d388268eabfae-160-64786e349fe5ae67acecbb92594e05f9dd8030728b37518e65a22a0a833effdd.jpg": "64786e349fe5ae67acecbb92594e05f9dd8030728b37518e65a22a0a833effdd",
     "mvp-assets/responsive/14aa04467cf43a7dac920c26a347c4e00e682411581cabd3240d388268eabfae-320-f087349121f4a1249602ddbb8492cbf384b085de6026b5d7ef0d6a0eca9e27bd.jpg": "f087349121f4a1249602ddbb8492cbf384b085de6026b5d7ef0d6a0eca9e27bd",
+    "mvp-assets/responsive/14eb9aaee2e18d9b7f85485c23045cf78a50bee64621f0c5d37c8bbef523b38c-1280-1f99f852e803d5ebf540e8d5cff524b763c0aba8016b04f32ff1f19fcc7fe0f0.jpg": "1f99f852e803d5ebf540e8d5cff524b763c0aba8016b04f32ff1f19fcc7fe0f0",
+    "mvp-assets/responsive/14eb9aaee2e18d9b7f85485c23045cf78a50bee64621f0c5d37c8bbef523b38c-320-b963103a4742e2d08a83ab327c592bd62d65bb1981d6138fae7a4cc048d1cce6.jpg": "b963103a4742e2d08a83ab327c592bd62d65bb1981d6138fae7a4cc048d1cce6",
+    "mvp-assets/responsive/14eb9aaee2e18d9b7f85485c23045cf78a50bee64621f0c5d37c8bbef523b38c-800-d079892a7acc58a22108adf0835cc6578d8f6d50bdfd8488d475214d3e3e02d6.jpg": "d079892a7acc58a22108adf0835cc6578d8f6d50bdfd8488d475214d3e3e02d6",
     "mvp-assets/responsive/14fde041acccd5123f4e0d7839f423b139c9e64a54523fe351dce0984398990e-160-d6e9399603568defaa57190305951f8dccbc977702348298313cb8d7bc8d9ad0.jpg": "d6e9399603568defaa57190305951f8dccbc977702348298313cb8d7bc8d9ad0",
     "mvp-assets/responsive/14fde041acccd5123f4e0d7839f423b139c9e64a54523fe351dce0984398990e-320-3326acaaf4f631dcad571100046655b3eaf5c721565029ffd3a24263be354970.jpg": "3326acaaf4f631dcad571100046655b3eaf5c721565029ffd3a24263be354970",
     "mvp-assets/responsive/153b5d344468599b10883b6e77ae6299d513169d0c18355f1b88e57846f1038b-160-c37bb01c6881b9871903b8adb70f2d1ddae1004fa23636e56f7650ea928d8640.jpg": "c37bb01c6881b9871903b8adb70f2d1ddae1004fa23636e56f7650ea928d8640",
@@ -4885,7 +4555,7 @@
     "mvp-assets/responsive/ffe1ad8b8cdf278f466f2f1d643cd6aea5028a774b62856acac2220d502d66da-320-43a1578c826bc400338495acb6d436d434f9d1c7beb5ad9b6fa69a0bdf1b4623.jpg": "43a1578c826bc400338495acb6d436d434f9d1c7beb5ad9b6fa69a0bdf1b4623",
     "mvp-assets/responsive/fff5bba226ac75008c92d270c58cb9a1aa786cb9706b34fcea217b81add872c3-160-3902e6f5f39221fa90c763a1d9a0798bbf35d020eba6717cf71109aec6fced22.jpg": "3902e6f5f39221fa90c763a1d9a0798bbf35d020eba6717cf71109aec6fced22",
     "mvp-assets/responsive/fff5bba226ac75008c92d270c58cb9a1aa786cb9706b34fcea217b81add872c3-320-e5a452e8d9baf8a9a0ad892b683e3186f7289501fac631f9c7f22832c0281248.jpg": "e5a452e8d9baf8a9a0ad892b683e3186f7289501fac631f9c7f22832c0281248",
-    "mvp-assets/responsive-progress.json": "d25ad26da506221a20633a601e1ef52294b3d6083eae9013fae1164835328a4f",
+    "mvp-assets/responsive-progress.json": "c9cd50721e60f61c8af8138ccacce0f98a401ebfed21a2af4884b5484108ed32",
     "mvp-assets/search.js": "9d5f88622e55df56c233c3750f944634289e3e46ef19e79b86556624b34f99a1",
     "mvp-assets/style-readability.css": "2a5ffd4019fc6d67ff00eb53503e238712037c824111c4a9c25367a61270a295",
     "mvp-assets/style.css": "664f5449fc9cf42fe9dd482621fc33809385d2750fbf4262789ecc39bbf6e66b",
@@ -4922,11 +4592,11 @@
     "mvp-assets/versioned/c9c2ed02b6b3/style-readability.css": "c9c2ed02b6b3c4594549af2e7937a4611e3987c5293f75233a4ef02bac881ada",
     "mvp-assets/versioned/f7926b828f93/style.css": "f7926b828f9315144e0ffec01387c94d53785859c537611e88a092bab41ad97d",
     "mvp-assets/versioned/fb06cc544a2e/header.js": "fb06cc544a2ea64604fb921366cd4282ae9790ceccf61d3ddb61d4e31fa5981a",
-    "oma-kunta/index.html": "5d5226910109f3e2436cc71916c89308e00bfcd3cdfe675c811062f78dfea2ef",
+    "oma-kunta/index.html": "f00fa60b8e7b173b872e4fcc7d34668d7836342d0eeaa7def8ebc4bf8e7fd508",
     "oppaat/adventti-2026/index.html": "730942daf136fd92c3420d18452b358c315ebb8513ae915d0af17fd2601fd90d",
     "oppaat/adventti-2026/index.md": "7f0328aaff6485465fe7fc6738aa3ae1c7cd71528ab0eed627ae2fa7d5f64073",
     "oppaat/avoimet-ovet-2027/avoimet-ovet-2027.csv": "d00dd822ff5a629d25990c4875e2a2734271bfb04f1f05438ca48d02dbebbc13",
-    "oppaat/avoimet-ovet-2027/index.html": "792cb10b41cbbd741921609dbdef7959aeb3373c1e384b61adfa891f948eff33",
+    "oppaat/avoimet-ovet-2027/index.html": "af7051b8f1aac03ff333b02e42409583701d5472ac1ed663d0f0f6eefd18525b",
     "oppaat/avoimet-ovet-2027/index.md": "3f9a55feda094ec9734e50e3a34c1e66b6027df6b20542c710e017e9b15f4cf1",
     "oppaat/black-friday-2026/index.html": "0a2f0a3265c14db8c06855a327e2603486d0b86d6a4231e1b332fa1c01afd632",
     "oppaat/black-friday-2026/index.md": "cb58806af1375143c997fc88e608a73d2ea3f9228e26b8aee6f1619b7b52f8d8",
@@ -4946,18 +4616,18 @@
     "oppaat/isanpaiva-tervehdykset-2026/index.md": "634dae64aa5a39e2bd1e1340e3d74d1d878e0320fe3a5c5ab72e6824e55c9219",
     "oppaat/itsenaisyyspaiva-2026/index.html": "c1e269605ff1235f1cef32c139b0d2c9fb2a34dfebb1dd93ad24622f2863dd7a",
     "oppaat/itsenaisyyspaiva-2026/index.md": "c68c517938155e0e0f842b75d225627f9adc79b060e293ef67b18e7438078dc4",
-    "oppaat/joulu-2026/index.html": "87361e7d81d0c24c66ca0062e8e20ffeeab9634419431c03d7bae0856ef55b38",
+    "oppaat/joulu-2026/index.html": "ab75ecbf560153f6019203f31ac41fef5ba4e34e313ce7f2fbb6c2bebc07265c",
     "oppaat/joulu-2026/index.md": "0fdfaede56233f9ef7a1afa2419f562749baea819bf9fee7c74b1f26b0ee469e",
-    "oppaat/joulukuusen-kerays-2027/index.html": "f050e7a221e09b0363bb4e057855282d38ac18556b1106061761272525709706",
+    "oppaat/joulukuusen-kerays-2027/index.html": "fd168e4c7adf0aeee73232df54d5aacd122355934492c2d04ef75fab31f391e3",
     "oppaat/joulukuusen-kerays-2027/index.md": "e65f7c3b9eb6e6afa7ea0a25caf03651b6dc50e34660c11ca905570690db164f",
     "oppaat/joulukuusen-kerays-2027/joulukuusen-kerays-2027.csv": "f7e688d5f2f5c799e806ae339f066731e176b03d34e5394c5899e0a85d95c233",
-    "oppaat/joulumarkkinat-2026/index.html": "c4475b543fc830f16fab153348a07019e71f918a012081b05f95c6d48dcc0dc7",
+    "oppaat/joulumarkkinat-2026/index.html": "e156255544fcfb1168610976308cc7dc6671794d2b5128d9e30b420c5e1288ce",
     "oppaat/joulumarkkinat-2026/index.md": "e571f31b947fefd4f33e2bcd55a98c0dbd28ee76d8a5968337973cc7fd37e30d",
     "oppaat/joulupaketit-2026/index.html": "2b55621aa0a0d5e283e3e5a189cd8b59348d4222e1365d9801d81779c72f3a1e",
     "oppaat/joulupaketit-2026/index.md": "98ae45b4776368f2f44c9e6f26f390748a13b8804a905fa72fd16dd4bca67765",
     "oppaat/kaamos-2026/index.html": "3b8f29e79b9762980dc5d80b3b2f3ee64357aaab456ff931f0cbeca22ac77035",
     "oppaat/kaamos-2026/index.md": "f60e2a518eac15398c6c3f72b837d9e2ab06688b3ffde59db82dcf48d4d603a0",
-    "oppaat/kauneimmat-joululaulut-2026/index.html": "4150787275aa0c175c4049239e235ad0c1dea7b2b42916f83eeefa39837d6bd1",
+    "oppaat/kauneimmat-joululaulut-2026/index.html": "1a1c9d25a603493b7371d44cf7c2ce043b3ea9c7bc5484ac46e2a5fa4ffbb0d0",
     "oppaat/kauneimmat-joululaulut-2026/index.md": "67e9108d0bf0955a375dcd6054ebddcf2ca7789421f47b214bbee8139a32f7b5",
     "oppaat/kelan-maksupaivat-2026-2027/index.html": "109ae93ff068abc10c3072c9ab6be77c357e4cdd32bfb760237f3fafcf6d4ccd",
     "oppaat/kelan-maksupaivat-2026-2027/index.md": "569f23997272f05238b5ee6394f3bab195665ecaadcad6773d4523288b834a82",
@@ -4968,12 +4638,12 @@
     "oppaat/koronarokotus-2026/index.html": "14b958c1088c8d5a58f05e04dbdd0908ecac50d3947e61d29265621867faa8c7",
     "oppaat/koronarokotus-2026/index.md": "844f43fdf591bc39b4cc3c8c1fe0ffac03fbbc056c143a2f1764488a79986eef",
     "oppaat/koulujen-loma-ajat-2026-2027/hiihtoloma-2027.csv": "62a3f92cad4f811cf2491ab8847094ce9b6f8473628abf7e1a6e45f80db5a291",
-    "oppaat/koulujen-loma-ajat-2026-2027/index.html": "720ba049a815b1751d2b4d7399fa402f04ec00b664a4ffbc677ba72d90e3f5c5",
+    "oppaat/koulujen-loma-ajat-2026-2027/index.html": "7e5ed5f2ab0777cb14907399e099f5b27a45b186523dc74f7d2d8fa52baf46c3",
     "oppaat/koulujen-loma-ajat-2026-2027/index.md": "009057219f60abc9802e92e27426a9e4f866c63fb9052838247648599a0dbc04",
     "oppaat/kunnallisvero-2027/index.html": "2d6cb1f44446a27252afa1f68f141987af6f40cecd33416e76e0da696a08fdf1",
     "oppaat/kunnallisvero-2027/index.md": "0a9090fa9aadae13a95d83bdfd7317c20927b23805896ec94fab927fac551c7c",
     "oppaat/kunnallisvero-2027/kunnallisvero-2027.csv": "a989f10dc4acb870c8ac4e3984dbfcaa32015f13f7dad8b66be8734cb0a78485",
-    "oppaat/laskettelukausi-2026-2027/index.html": "49486e2a38f147fe2f8ffeab52a6970a4ee328d44fe4d0b1a032a6984589aeb8",
+    "oppaat/laskettelukausi-2026-2027/index.html": "92a95712473bf00d336b8704bf4453d8bcacc047d4514026d36d84603eb733fe",
     "oppaat/laskettelukausi-2026-2027/index.md": "8824cbbb0d61951173c834db649517058dd2cad151392a610dcb56c010e0905b",
     "oppaat/liputuspaivat-2026/index.html": "02d3607a05c65f9f433c5f3c10889df96d31a63aa1b3201cefb78b7088a707b5",
     "oppaat/liputuspaivat-2026/index.md": "aa3e5f5b7009bc9762be263cec6bcb342c43773959bfe3476d34d0ed6e2371e0",
@@ -5006,16 +4676,16 @@
     "oppaat/veronpalautus-2026/index.html": "8adc0ee1a770baa4e02ad55773365360b71157fab1eeeb8f60f4b27d6dcf5350",
     "oppaat/veronpalautus-2026/index.md": "7cd96146ab9314a0f532303186cd26116fe21ac3d1e2ed3040bd6eb19f5bf004",
     "robots.txt": "6dc23d5568c5bc8604aa1f40cc531e4ba269d6434cad28e660c4d327f2527a13",
-    "rss.xml": "d568617639751c962ebd794fb767ccfe9060666b38bb438a309dc661d2f3b441",
+    "rss.xml": "e225ae881257cecd1892a2fe74ba40e96c882d5a662e5aee5fee56060f209563",
     "seuraa/index.html": "a451ba1aa257cabeddaebd426c11e3c1956d3eb5efce7950302784fa7b1be031",
     "sitemap-poistuvat.xml": "c1ba197b6d1a14df969ea73ad255bb40080c9fa122bb9afbda3ba0b6e081b121",
-    "sitemap.xml": "8854dda0845b96dd2457bed3b50b4f4b7116baabeff1ccdc00e09d5da2e582fe",
+    "sitemap.xml": "d4fb6183e5c3f12e9ec306607f6ee3c483bc005d1e7f720524cb88f4ef3a3f4b",
     "syysloma-2026/index.html": "2174c0663acd3478b5f91870542de234104f29d5dd9c1e190fd98804f90e945b",
     "talous/menetelma/index.html": "197f06cb663e8d309c247a08d82d5c2617e6b7a2a96e82ace98e16f6ce825a81",
-    "tanaan/index.html": "df9ccc0f191fe65bdfc76334a32cca9019f6c0b31b26a13f8798a33679129fec",
+    "tanaan/index.html": "ce5eb8bc21cc554b816f498eb63b4761cd9f1df2240e5872e5c8955b21ff4a29",
     "tietoja/index.html": "c172e85b7452b8933a691ffa01a058b338359119f2d4b99ccea5a441f8a3303e",
     "tietosuoja/index.html": "b7af1cb8beb3e2ecec8916a14703f50983718facc54ad8e3441080af8d31617b",
-    "tuoreimmat/index.html": "4502be05917a95fd69b14350eef6034252c7923afbf734ec7c5130aab8acc76a",
+    "tuoreimmat/index.html": "0f3ba9a996fe87acbb771697c786b97793d7bfef930857d0485e4541e4ec08b6",
     "tuoreimmat/sivu/10/index.html": "24949e4ce20fb7f5c9b6e2b0b5a957aaadfedba36741e8ac2c4287c899992de3",
     "tuoreimmat/sivu/11/index.html": "50cbbd4b416814dbca200bb49a382e0d893f49f5cb610fa06090b23ba027dcdf",
     "tuoreimmat/sivu/12/index.html": "8d40fcf4a8353be730899644037ebf87c58546ded53cd6a591907f88ae03aa80",
@@ -6022,6 +5692,7 @@
     "uutiset/poikien-elinajanodote-nousi-ensimmaista-kertaa-80-vuoteen-54a3a84f0d82/index.html": "25f8001b50ee46c71d0120a05aabf391fcb54442084e0b16184509166ef97df6",
     "uutiset/poliisi-epailee-kouvolan-ampumista-suunnitelluksi-1635035a78f5/index.html": "7c91e034a1afa333883f1a08c1a9aca92c4c933fbad827318d2cc509d3a638c3",
     "uutiset/poliisi-etsii-haukilahden-vakivallanteoista-epailtya-abf3e834e623/index.html": "fd085dd73f706aa606b3af90183bfcd2a2d1444c1bcb6f668adf47c589e27bf1",
+    "uutiset/poliisi-etsii-silminnakijoita-vantaan-henkirikosepailyyn-9a115b784dbe/index.html": "c401f09a9eeabc4abf5dd95f1666b30fee15ac1d32ef0d1908c043d80aaa8bc0",
     "uutiset/poliisi-etsii-sipoon-alueella-kadonnutta-miesta-9afd3121ac54/index.html": "f12508184e49a824b30e0e794abd941b3ef11a3c82ec65104cbdedde6ff3ad8f",
     "uutiset/poliisi-etsii-toolossa-kadonnutta-66-vuotiasta-naista-febe551d5e98/index.html": "b1709309e641c9608ef3c4eda3925ca2d06fe211826e988c3e321b5ed8a70043",
     "uutiset/poliisi-lasten-seksuaalirikosten-tutkinta-vie-aikaa-2482cfa1d71b/index.html": "f575dc02ac33bdfdfb61258a8545caf94f23cb21dbc94ab16d4b47ee3f1de41d",
@@ -6539,254 +6210,266 @@
     "uutiset/zelenskyin-vierailu-katkaisee-liikennetta-helsingissa-6d2e6fa949b4/index.html": "3b9ac03ab046e8930241bdbb5e8a6826906da5fde5bc4242baf7a5a48e029eba",
     "uutiset/zelenskyin-vierailu-paattyi-liikenne-palautuu-normaaliksi-6fab564c2db2/index.html": "acdc74111e5a17106aef8f4167987186420b0661aac668620abe10792c77d250"
   },
-  "schema_version": 4,
-  "release_kind": "site_refresh",
-  "anchor_job_id": "e12fb1d1064ee42d21691297bed9cf1065881a849d44fd4a2b6f0c16ffee8d33",
-  "anchor_article_file": "uutiset/oulu-opiston-tanssi-kasityohaku-aikuisille-1-2-30-e12fb1d1064e/index.html",
-  "style_sha256": "664f5449fc9cf42fe9dd482621fc33809385d2750fbf4262789ecc39bbf6e66b",
+  "schema_version": 2,
   "packet": {
     "fixture": false,
     "image": {
-      "alt": "Kuvituskuva: Oranssi lankakerä, vihreää lankaa, neulepuikkoja ja monivärisiä neuloksia on puisella pöydällä.",
-      "caption": "Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.",
+      "alt": "AI-generoitu kuva: Sinivalkoraidallinen nauha kulkee kahden metallipylvään välissä päällystetyn kävelytien poikki puiden ja nurmikon keskellä.",
+      "attempts": 1,
+      "caption": "AI-generoitu kuva. Ei valokuva tapahtumasta.",
       "classifier_output": {
         "category": "Kotimaa",
         "concepts": [
           {
-            "depictable_scene": "Puisella työpöydällä on villalankakeriä, puiset neulepuikot ja keskeneräinen neulos sekä taiteltuja kankaita. Pehmeä päivänvalo tuo esiin langan ja kudoksen pinnan.",
+            "depictable_scene": "Sinivalkoraidallinen eristysnauha on pingotettu kahden metallisen valaisinpylvään väliin päällystetyn ulkokulkuväylän poikki. Nauha kulkee terävänä kuvan etualalla, ja sen takana kulkuväylä jatkuu tyhjänä pilvisen keskipäivän tasaisessa päivänvalossa.",
             "must_avoid": [
               "people, faces, hands or other body parts",
-              "readable text or logos",
-              "charts, graphs, bars and curves",
-              "children's toys or childish craft supplies"
+              "blood, weapons, body outlines or evidence of violence",
+              "readable text, logos or police insignia",
+              "identifiable real buildings or street signs",
+              "charts, graphs, bars and curves"
             ],
             "must_show": [
-              "balls of yarn with knitting needles",
-              "folded fabric on a wooden table"
+              "striped barrier tape stretched across a walkway",
+              "paved outdoor walkway in daylight"
             ],
             "rank": 1,
             "safe_to_generate": true,
             "search_queries": [
-              "yarn knitting needles table",
-              "lankakerät ja neulepuikot",
-              "textile craft materials",
-              "käsityö kankaat työpöytä"
+              "poliisin eristysnauha",
+              "police cordon tape",
+              "blue white barrier tape walkway",
+              "poliisi eristysnauha ulkona"
             ],
-            "subject": "Aikuisten taiteen perusopetus, jossa opiskellaan käsityötä: lankakerät ja kankaat työpöydällä"
+            "subject": "Poliisin tutkinta ulkona yleisellä paikalla: eristysnauha kulkuväylän poikki"
           },
           {
-            "depictable_scene": "Aikuisten ryhmä harjoittelee tanssiliikettä yhdessä valoisassa tanssisalissa, jossa on puulattia ja peiliseinä.",
+            "depictable_scene": "Todellinen valokuva Vantaan Havukosken kaupunginosasta päivänvalossa: alueen rakennuksia ja niiden välistä yleistä ulkotilaa katutasolta tai etäämpää kuvattuna.",
             "must_avoid": [
-              "children as the main subject",
-              "professional stage performance with elaborate costumes",
-              "nightclub or party dancing"
+              "claiming the pictured spot is the exact crime scene",
+              "identifiable bystanders in close-up",
+              "blood, weapons or violence",
+              "buildings from another city or district"
             ],
             "must_show": [
-              "group of adults dancing together",
-              "dance studio with wooden floor"
+              "residential buildings in Havukoski",
+              "public outdoor area between buildings"
             ],
             "rank": 2,
             "safe_to_generate": false,
             "search_queries": [
-              "adult dance class",
-              "aikuisten tanssitunti",
-              "contemporary dance class studio",
-              "adults dancing in dance studio"
+              "Havukoski Vantaa",
+              "Havukoski Vantaa apartment buildings",
+              "Havukosken kerrostalot",
+              "Koivukylä Havukoski Vantaa"
             ],
-            "subject": "Aikuiset opiskelevat tanssia ryhmässä"
+            "subject": "Vantaan Havukoski, jossa epäilty henkirikos tapahtui"
           },
           {
-            "depictable_scene": "Tyhjä tanssisali, jossa on vaalea puulattia, leveä peiliseinä ja seinän vieressä kulkeva puinen balettitanko. Päivänvalo lankeaa suurista ikkunoista lattialle.",
+            "depictable_scene": "Todellinen valokuva suomalaisesta poliisiautosta ulkona kadun varrella päivänvalossa, auton vieressä virkapukuisia poliiseja etäältä tai takaapäin kuvattuna.",
             "must_avoid": [
-              "people, faces, hands or other body parts",
-              "human reflections in the mirrors",
-              "readable text or logos",
-              "charts, graphs, bars and curves",
-              "gym equipment"
+              "identifiable suspects, victims or witnesses",
+              "arrest or violence in progress",
+              "foreign police vehicles or uniforms",
+              "blood or weapons in focus"
             ],
             "must_show": [
-              "empty wooden studio floor with mirror wall",
-              "wooden ballet barre"
+              "Finnish police car",
+              "uniformed police officers near the car"
             ],
             "rank": 3,
-            "safe_to_generate": true,
+            "safe_to_generate": false,
             "search_queries": [
-              "empty dance studio",
-              "tyhjä tanssisali",
-              "ballet barre mirror wall",
-              "dance studio wooden floor"
+              "suomalainen poliisiauto",
+              "Finnish police car",
+              "Finland police officers patrol car",
+              "poliisi partioauto Vantaa"
             ],
-            "subject": "Tyhjä tanssisali, jollaisessa voi opiskella tanssia"
+            "subject": "Poliisi tutkii epäiltyä henkirikosta: suomalainen poliisipartio ja poliisiauto"
           }
         ],
         "version": "article-first-v1"
       },
-      "credit": "Photo by Ksenia Pixelesse on Unsplash",
-      "depicted": null,
-      "generated": false,
-      "hotlink": true,
-      "license": "Unsplash License",
-      "license_url": "https://unsplash.com/license",
+      "credit": "AI-kuvitus",
+      "depicted": "Blue and white striped barrier tape stretches between two metal poles across an empty paved outdoor walkway in daylight, with grass, shrubs and leafless trees around it.",
+      "generated": true,
+      "license": "AI-generated image",
+      "license_url": "https://uutistenlukija.fi/ai-kuvat/",
+      "local_path": "media/14eb9aaee2e18d9b7f85485c23045cf78a50bee64621f0c5d37c8bbef523b38c.jpg",
+      "model": "codex-oauth:gpt-image-2",
       "pixel_review": {
-        "alt_fi": "Oranssi lankakerä, vihreää lankaa, neulepuikkoja ja monivärisiä neuloksia on puisella pöydällä.",
+        "alt_fi": "Sinivalkoraidallinen nauha kulkee kahden metallipylvään välissä päällystetyn kävelytien poikki puiden ja nurmikon keskellä.",
         "approved": true,
-        "article_text_sha256": "6c1c1680030b5e4482ba058b2299402b2f40432026361d715006857194f5d00d",
-        "concept_sha256": "68c0912fbb4ae363d92003499a89764be12a95802306e35e93161ad2ca7a73d8",
-        "description": "Orange and green yarn, metal knitting needles and multicoloured knitted fabric lie on a wooden table beside teal knitting.",
+        "article_text_sha256": "1242db69c2d182c5bb56da30d6fc0f4d81a248dcb44594069042f5228fda636f",
+        "concept_sha256": "0567f6782b9fb78d0e40fef93cee605ef2187085a0c4413dd0246df0330a41f1",
+        "description": "Blue and white striped barrier tape stretches between two metal poles across an empty paved outdoor walkway in daylight, with grass, shrubs and leafless trees around it.",
         "fit_score": 8,
-        "image_sha256": "04ee12073b5489240470ff202937f1476b742a84b0a0ca5a3bc871d73d689295",
+        "image_sha256": "14eb9aaee2e18d9b7f85485c23045cf78a50bee64621f0c5d37c8bbef523b38c",
         "model": "codex-oauth:gpt-6.1-sol",
         "must_show_visible": [
           true,
           true
         ],
         "no_people": true,
-        "reason": "The yarn, knitting needles and folded knitted fabric on a wooden table clearly depict the selected textile craft scene and illustrate the article's handicraft studies. The needles are metal rather than wooden, and the scene does not establish a connection to the named school.",
-        "reviewed_at": "2027-01-01T12:13:57.707013+00:00",
+        "reason": "The visible scene matches both required concept elements and appropriately illustrates an outdoor investigation through a cordoned walkway. It contains no people, violence, readable text or identifiable buildings, and does not establish the actual incident location.",
+        "reviewed_at": "2027-01-01T14:00:19.445363+00:00",
         "text_audit": {
           "examples": [],
           "readable_text_present": false
         }
       },
       "pixels": {
-        "height": 1020,
+        "height": 1024,
         "mode": "RGB",
-        "variance": 4509.6,
+        "variance": 5794.3,
         "width": 1536
       },
+      "prompt_sha256": "bb5d53d32107b772c9bf3bd61d942eedf8bda6eef2e32749d9601d98fada199a",
+      "prompt_version": "imagery-v4-article-first-exact-concept",
       "relevance_check": {
         "accepted": true,
-        "evidence": "Orange and green yarn, metal knitting needles and multicoloured knitted fabric lie on a wooden table beside teal knitting.",
+        "evidence": "Sinivalkoraidallinen eristysnauha on pingotettu kahden metallisen valaisinpylvään väliin päällystetyn ulkokulkuväylän poikki. Nauha kulkee terävänä kuvan etualalla, ja sen takana kulkuväylä jatkuu tyhjänä pilvisen keskipäivän tasaisessa päivänvalossa.",
         "matched": [
-          "fabric",
-          "knitting",
-          "needles",
-          "table",
-          "wooden",
-          "yarn"
+          "striped barrier tape stretched across a walkway",
+          "paved outdoor walkway in daylight"
         ],
-        "method": "vision",
-        "reason": "Exact-pixel full-article score meets the 8/10 threshold"
+        "method": "generation",
+        "reason": "generated from the accepted scene"
       },
+      "review_note": "Tekoälyn tuottama kuva vastaa valittua konkreettista aihetta. Artikkeli kertoo selvästi, ettei kuva ole valokuva tapahtumasta. Kuva ei esitä tunnistettavaa todellista henkilöä.",
       "selection_evidence": {
-        "article_text_sha256": "6c1c1680030b5e4482ba058b2299402b2f40432026361d715006857194f5d00d",
-        "decision_sha256": "1f9b37b3c4985474f3f859d4003ab71263d4476a442be8595696289764473766",
+        "article_text_sha256": "1242db69c2d182c5bb56da30d6fc0f4d81a248dcb44594069042f5228fda636f",
+        "decision_sha256": "32f533aeda15974137f4a295b1a34f8acb38f22c57d7725fa13b5b9da1d8a2e3",
         "minimum_real_fit": 8,
         "searches": [
           {
             "candidates": [],
             "concept_rank": 1,
             "outcome": "no_qualifying_candidate",
-            "provider": "source-news",
-            "queries": [
-              "cited source image"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 1,
-            "outcome": "no_qualifying_candidate",
-            "provider": "wikimedia",
-            "queries": [
-              "yarn knitting needles table",
-              "lankakerät ja neulepuikot",
-              "textile craft materials"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 1,
-            "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "yarn knitting needles table",
-              "lankakerät ja neulepuikot",
-              "textile craft materials"
+              "poliisin eristysnauha",
+              "police cordon tape",
+              "blue white barrier tape walkway"
             ]
           },
           {
             "candidates": [
               {
-                "approved": true,
-                "fit_score": 8,
-                "image_sha256": "04ee12073b5489240470ff202937f1476b742a84b0a0ca5a3bc871d73d689295",
+                "approved": false,
+                "fit_score": 6,
+                "image_sha256": "f532a495c5ea8d8782aba3ca944ec39d51e9c431b3c45cb39cdc81a765ace823",
                 "license": "Unsplash License",
-                "reason": "The yarn, knitting needles and folded knitted fabric on a wooden table clearly depict the selected textile craft scene and illustrate the article's handicraft studies. The needles are metal rather than wooden, and the scene does not establish a connection to the named school.",
-                "source_url": "https://unsplash.com/photos/a-ball-of-yarn-and-knitting-needles-on-a-table-Y1CKQ3Phrwk?utm_source=uutistenlukija&utm_medium=referral"
-              }
-            ],
-            "concept_rank": 1,
-            "outcome": "accepted",
-            "provider": "unsplash",
-            "queries": [
-              "yarn knitting needles table",
-              "lankakerät ja neulepuikot",
-              "textile craft materials"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
-            "provider": "source-news",
-            "queries": [
-              "cited source image"
-            ]
-          },
-          {
-            "candidates": [
+                "reason": "The barrier tape provides context for an outdoor police investigation, but it does not visibly establish the reported incident. The selected concept requires striped tape across a walkway; the visible tape is orange with black printing, and its placement across a walkway is unclear. People, readable lettering and a logo also conflict with the conce",
+                "source_url": "https://unsplash.com/photos/orange-caution-tape-with-black-markings-_L4iKdOqMsY?utm_source=uutistenlukija&utm_medium=referral"
+              },
               {
                 "approved": false,
                 "fit_score": 5,
-                "image_sha256": "5a79a892257b19455fce7747c7e288c29ea9338abd1d5887b9ffc8d7f93ff639",
-                "license": "Public domain",
-                "reason": "The scene has a broad connection to dancing, but appears to be a social gathering rather than an adult group dance lesson. It does not show the selected dance studio with a wooden floor or concretely illustrate the article's group studies. One or more required concept elements are not visible.",
-                "source_url": "https://commons.wikimedia.org/wiki/File:US%20Navy%20080129-N-2653B-051%20Boatswain%27s%20Mate%202nd%20Class%20Dale%20Marshall,%20assigned%20to%20the%20USS%20Blue%20Ridge,%20dances%20with%20a%20student%20of%20the%20Fu%20Hong%20Society%20adult%20training%20center.jpg"
+                "image_sha256": "1d36fb4598d2fac1ac37c67298e6e03acb9d9aec485ed07bad06a242ac4d35d8",
+                "license": "Unsplash License",
+                "reason": "The barrier tape provides general context for an outdoor police investigation, but it does not visibly establish the selected scene: striped tape across a paved walkway. The tape has prominent readable lettering, contrary to the concept's restrictions, and the image cannot document the reported incident. One or more required concept elements are no",
+                "source_url": "https://unsplash.com/photos/a-close-up-of-a-yellow-caution-tape-D7Fjd1-Jkbc?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
-                "fit_score": 6,
-                "image_sha256": "89c29f4e059cddd7602ced3601a6a8a68925ecb74edff64a21d9f07a35fbfa8e",
-                "license": "CC BY 2.0",
-                "reason": "The studio activity relates to adult dance education, but the main scene does not clearly show a group of adults dancing together, and the required wooden floor is absent. It provides only a partial fit to the selected concept. One or more required concept elements are not visible.",
-                "source_url": "https://commons.wikimedia.org/wiki/File:AXIS%20Dance%20Company%20(23763261364).jpg"
+                "fit_score": 1,
+                "image_sha256": "2d3da0ccdfd9e83eea27ca1862de1bd0b0ab53ad885ad54c5a184ffe4f7f0a43",
+                "license": "Unsplash License",
+                "reason": "The posed scene does not illustrate the reported homicide investigation or the selected outdoor cordon scene. People and body parts are prominently visible, and neither a barrier across a walkway nor a paved outdoor walkway is present. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/woman-wrapped-in-red-caution-tape-ddd0Ab36Nt0?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
-                "approved": true,
-                "fit_score": 8,
-                "image_sha256": "4b31c90bc7d1e980568af69aa0014932e83fe821bcc429ff7bc54decbf3efe93",
-                "license": "CC BY 2.0",
-                "reason": "The visible adult dance activity in a group setting and the wooden studio floor illustrate the selected concept and the article's adult dance studies. The photograph does not establish a connection to Oulu-opisto or its application period.",
-                "source_url": "https://commons.wikimedia.org/wiki/File:AXIS%20Dance%20Company%20(24308981351).jpg"
+                "approved": false,
+                "fit_score": 4,
+                "image_sha256": "b341a1a5268ed148eeec0eb02f6f8528485e56602e04d7942ebab2dc01921551",
+                "license": "Unsplash License",
+                "reason": "The visible excavation and construction fencing do not concretely illustrate the reported homicide investigation. The tape surrounds a dug-up area rather than clearly crossing a walkway, and nothing visible establishes a police cordon or a connection to the reported location. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/a-fence-that-has-some-red-and-white-tape-on-it-_uvaU3qrq90?utm_source=uutistenlukija&utm_medium=referral"
+              }
+            ],
+            "concept_rank": 1,
+            "outcome": "no_qualifying_candidate",
+            "provider": "unsplash",
+            "queries": [
+              "poliisin eristysnauha",
+              "police cordon tape",
+              "blue white barrier tape walkway"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 1,
+            "outcome": "no_qualifying_candidate",
+            "provider": "wikimedia",
+            "queries": [
+              "poliisin eristysnauha",
+              "police cordon tape",
+              "blue white barrier tape walkway"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 1,
+            "outcome": "no_qualifying_candidate",
+            "provider": "google",
+            "queries": [
+              "poliisin eristysnauha",
+              "police cordon tape",
+              "blue white barrier tape walkway"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 2,
+            "outcome": "no_qualifying_candidate",
+            "provider": "pexels",
+            "queries": [
+              "Havukoski Vantaa",
+              "Havukoski Vantaa apartment buildings",
+              "Havukosken kerrostalot"
+            ]
+          },
+          {
+            "candidates": [
+              {
+                "approved": false,
+                "fit_score": 2,
+                "image_sha256": "2453c0c936598e128827effa08c023a5a40b79f974e807f90f83e3243cb30adb",
+                "license": "Unsplash License",
+                "reason": "The rural residential landscape does not visibly establish Havukoski or a concrete connection to the reported homicide investigation. A public outdoor area between buildings is not clearly shown; the visible roads and green spaces do not establish the selected scene. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/residential-neighborhood-in-green-valley-eiXUhhhIx74?utm_source=uutistenlukija&utm_medium=referral"
               }
             ],
             "concept_rank": 2,
-            "outcome": "accepted",
-            "provider": "wikimedia",
+            "outcome": "no_qualifying_candidate",
+            "provider": "unsplash",
             "queries": [
-              "adult dance class",
-              "aikuisten tanssitunti",
-              "contemporary dance class studio"
+              "Havukoski Vantaa",
+              "Havukoski Vantaa apartment buildings",
+              "Havukosken kerrostalot"
             ]
           },
           {
             "candidates": [],
-            "concept_rank": 3,
+            "concept_rank": 2,
             "outcome": "no_qualifying_candidate",
-            "provider": "source-news",
+            "provider": "wikimedia",
             "queries": [
-              "cited source image"
+              "Havukoski Vantaa",
+              "Havukoski Vantaa apartment buildings",
+              "Havukosken kerrostalot"
             ]
           },
           {
             "candidates": [],
-            "concept_rank": 3,
+            "concept_rank": 2,
             "outcome": "no_qualifying_candidate",
-            "provider": "wikimedia",
+            "provider": "google",
             "queries": [
-              "empty dance studio",
-              "tyhjä tanssisali",
-              "ballet barre mirror wall"
+              "Havukoski Vantaa",
+              "Havukoski Vantaa apartment buildings",
+              "Havukosken kerrostalot"
             ]
           },
           {
@@ -6795,53 +6478,56 @@
             "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "empty dance studio",
-              "tyhjä tanssisali",
-              "ballet barre mirror wall"
+              "suomalainen poliisiauto",
+              "Finnish police car",
+              "Finland police officers patrol car"
             ]
           },
           {
             "candidates": [
               {
                 "approved": false,
-                "fit_score": 7,
-                "image_sha256": "c4428767e236aae6f9e682db46f563692aac5e5d7e0f5948d07027db1298af71",
+                "fit_score": 1,
+                "image_sha256": "1293ec0b4517c7563cf65e44874ede57ffbdd6a80595e08bf7ffa26a2b14ae3d",
                 "license": "Unsplash License",
-                "reason": "The wooden floor, mirrors and ballet barres clearly depict the selected dance studio concept and concretely illustrate the article's dance studies. The image does not establish the institution or document the application period. Readable text is visible in the pixels.",
-                "source_url": "https://unsplash.com/photos/dance-studio-with-wooden-floor-ccTaWU76IJk?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The visible car has no police markings, and no uniformed police officers are present. The scene does not illustrate the selected police patrol concept or any concrete subject of the homicide investigation article. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/a-blue-car-with-a-camera-on-top-of-it-Ic_3n-ufUpo?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
-                "fit_score": 6,
-                "image_sha256": "b32f1913dceb50af094945cfd79669c44c523a9a51a77631db7194111b8ee029",
+                "fit_score": 0,
+                "image_sha256": "3d14a2373d0691e71f4f9d819c7970ad92bded36bf1a91159471da4ecc65824e",
                 "license": "Unsplash License",
-                "reason": "The hall offers contextual relevance to dance studies, but the selected scene requires a mirror wall and a wooden ballet barre, both absent. Human figures and faces on wall panels also conflict with the concept's exclusions. The pixels do not establish a connection to the institution in the article. One or more required concept elements are not vis",
-                "source_url": "https://unsplash.com/photos/an-empty-studio-with-wooden-floor-and-colorful-art-banners-XoQs9im605s?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The rally car has no concrete relationship to the suspected homicide or police investigation described in the article. Neither a Finnish police car nor uniformed police officers are visible. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/a-white-car-driving-through-a-grass-covered-field-g4f8-nhyYOo?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
-                "fit_score": 2,
-                "image_sha256": "f62dff6219ca37b3af0495853bffa0ff576aeb68b10923f2e06ac8910bc5102c",
+                "fit_score": 1,
+                "image_sha256": "504664788ab39973717b2a8e9c42461c79143718dec30966c5a09c98a065193b",
                 "license": "Unsplash License",
-                "reason": "The scene appears to be a lobby rather than a dance studio. It has no mirror wall or visible wooden ballet barre, so it does not depict the selected concept or concretely illustrate the article's dance and craft studies. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/an-empty-room-with-a-large-wooden-floor-6WGFdUa4n6E?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 2,
-                "image_sha256": "57abe772322ba9236afd171b0ba22267cc6110434d08f96b5ca19788ca09fd38",
-                "license": "Unsplash License",
-                "reason": "The visible passage does not illustrate the selected dance studio scene or a concrete subject of the dance and craft application article. There is no wooden studio floor, mirror wall, or wooden ballet barre, and a person is clearly visible. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/a-person-sitting-on-the-floor-of-a-building-AkBfcW1DP5s?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The image shows neither a Finnish police car nor uniformed police officers. The vintage car and snowy urban setting have no concrete visible connection to the suspected homicide or police investigation described in the article. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/blue-car-on-road-during-daytime--a18iB2X0Dw?utm_source=uutistenlukija&utm_medium=referral"
               }
             ],
             "concept_rank": 3,
             "outcome": "no_qualifying_candidate",
             "provider": "unsplash",
             "queries": [
-              "empty dance studio",
-              "tyhjä tanssisali",
-              "ballet barre mirror wall"
+              "suomalainen poliisiauto",
+              "Finnish police car",
+              "Finland police officers patrol car"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 3,
+            "outcome": "no_qualifying_candidate",
+            "provider": "wikimedia",
+            "queries": [
+              "suomalainen poliisiauto",
+              "Finnish police car",
+              "Finland police officers patrol car"
             ]
           },
           {
@@ -6850,317 +6536,321 @@
             "outcome": "no_qualifying_candidate",
             "provider": "google",
             "queries": [
-              "empty dance studio",
-              "tyhjä tanssisali",
-              "ballet barre mirror wall"
+              "suomalainen poliisiauto",
+              "Finnish police car",
+              "Finland police officers patrol car"
             ]
           }
         ],
         "selected": {
           "concept_rank": 1,
           "fit_score": 8,
-          "image_sha256": "04ee12073b5489240470ff202937f1476b742a84b0a0ca5a3bc871d73d689295",
-          "kind": "real"
+          "image_sha256": "14eb9aaee2e18d9b7f85485c23045cf78a50bee64621f0c5d37c8bbef523b38c",
+          "kind": "generated"
         },
         "version": "article-first-v1"
       },
-      "source_url": "https://unsplash.com/photos/a-ball-of-yarn-and-knitting-needles-on-a-table-Y1CKQ3Phrwk?utm_source=uutistenlukija&utm_medium=referral",
-      "stock_provenance": {
-        "download_tracking": {
-          "successful": true,
-          "url": "https://api.unsplash.com/photos/Y1CKQ3Phrwk/download?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw5fHx5YXJuJTIwa25pdHRpbmclMjBuZWVkbGVzJTIwdGFibGV8ZW58MHwwfHx8MTc5ODgwNTYyMXww"
-        },
-        "image_url": "https://images.unsplash.com/photo-1715870342598-7b54d6832204?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw5fHx5YXJuJTIwa25pdHRpbmclMjBuZWVkbGVzJTIwdGFibGV8ZW58MHwwfHx8MTc5ODgwNTYyMXww&w=1536&q=80&fm=jpg&fit=crop",
-        "photo_id": "Y1CKQ3Phrwk",
-        "photo_url": "https://unsplash.com/photos/a-ball-of-yarn-and-knitting-needles-on-a-table-Y1CKQ3Phrwk?utm_source=uutistenlukija&utm_medium=referral",
-        "photographer": "Ksenia Pixelesse",
-        "photographer_url": "https://unsplash.com/@pixelesse?utm_source=uutistenlukija&utm_medium=referral",
-        "provider": "unsplash",
-        "query": "yarn knitting needles table",
-        "retrieved_at": "2027-01-01T12:13:41Z"
-      },
-      "stock_provenance_sha256": "7565e862545c73f0c0f5b5fd1b95332606aab6e045d72dd6dafef0f1e70d250f",
-      "url": "https://images.unsplash.com/photo-1715870342598-7b54d6832204?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw5fHx5YXJuJTIwa25pdHRpbmclMjBuZWVkbGVzJTIwdGFibGV8ZW58MHwwfHx8MTc5ODgwNTYyMXww&w=1536&q=80&fm=jpg&fit=crop"
+      "sha256": "14eb9aaee2e18d9b7f85485c23045cf78a50bee64621f0c5d37c8bbef523b38c",
+      "source_url": "https://uutistenlukija.fi/ai-kuvat/",
+      "subject": "Poliisin tutkinta ulkona yleisellä paikalla: eristysnauha kulkuväylän poikki",
+      "url": "https://uutistenlukija.fi/media/14eb9aaee2e18d9b7f85485c23045cf78a50bee64621f0c5d37c8bbef523b38c.jpg"
     },
     "publication_basis": {
       "policy": "official-text-v1",
       "policy_sha256": "e6e187c894b26bbafe14e2ba7f64b4f68d69be7673a929c4121d9b8e39e6e838",
-      "provider": "oulu",
+      "provider": "poliisi-ita-uusimaa",
       "related_sources": 0,
-      "source_fields_sha256": "138114f97576081a9d68eb5d89dc4cd5ea0beed5ad1373de235c783054f9800e",
-      "source_sha256": "cdf1e663c05915bae99659b6fe6a72350abe6b946c7beb39388c0ef8e14d253c"
+      "source_fields_sha256": "dda513ddcb5c8ea195c64f15944d31036b2d878f92bd3340ddb1aef3f571297c",
+      "source_sha256": "231af834ba35b0e61844bff46895751c3fabc73573028744a367d48ca72b1e80"
     },
     "sources": [
       {
         "id": "A",
-        "published_at": "2027-01-01T00:00:00+02:00",
-        "publisher": "Oulun kaupunki",
+        "published_at": "2026-12-31T18:20+0200",
+        "publisher": "Poliisi / Itä-Uudenmaan poliisilaitos",
         "reuse": {
           "changes": "Itsenäinen suomenkielinen uutisteksti; lähteen tietoja on tiivistetty.",
-          "license": "Oulun kaupungin käyttöehdot (avoin data): Nimeä-lisenssi (CC BY 4.0) — kopiointi, levittäminen, esittäminen ja muokkaaminen sallittu, myös kaupallisesti, kun lähde mainitaan.",
-          "license_url": "https://creativecommons.org/licenses/by/4.0/",
-          "url": "https://www.ouka.fi/avoin-data/kayttoehdot"
+          "license": "Poliisi.fi-sivuston käyttöehdot: tekstiaineiston käyttö ja linkitys sallittu hyvän tavan mukaisissa asiayhteyksissä lähde mainiten; kaupallinen, poliittinen ja uskonnollinen käyttö kielletty; kuvien käyttö edellyttää lupaa",
+          "license_url": "https://poliisi.fi/tietoa-sivustosta",
+          "notice": "Lähde: Poliisi. Vain tekstiaineistoa; poliisin kuvia ei käytetä.",
+          "url": "https://poliisi.fi/tietoa-sivustosta"
         },
-        "text": "Oulu-opiston taidekoulu UPIAn tanssin ja käsityön aikuisten taiteen perusopetuksen opiskelijahaku järjestetään 1.2.–30.4.2027. Monivuotiset opinnot tarjoavat mahdollisuuden kehittää omaa taiteellista ilmaisua, syventää osaamista ja oppia yhdessä muiden kanssa.\n01.01.2027\nAikuisten taiteen perusopetus on tavoitteellista ja pitkäjänteistä opiskelua, jossa korostuvat oman taiteellisen ilmaisun kehittäminen, monipuolinen oppiminen ja ryhmässä työskentely.\nOpintoihin haetaan aikuisia, jotka ovat kiinnostuneita kehittämään osaamistaan tanssissa tai käsityössä ja ovat valmiita sitoutumaan monivuotisiin opintoihin sekä ryhmän toimintaan.\nTutustu opintoihin ja hakemiseen\nHakuaika on 1.2.–30.4.2027.\n🔹 Tanssi: https://uusi.opistopalvelut.fi/oulu/fi/course/29161/\n🔹 Käsityö: https://uusi.opistopalvelut.fi/oulu/fi/course/29170/\nLisätietoja opinnoista ja valintakokeista:\nTanssi: niina.vartiainen@eduouka.fi, viivi.simila@eduouka.fi\nKäsityö: anu.junes-kahkola@eduouka.fi\nnuoret\nopiskelijat\nkoulutus ja opiskelu\nkulttuuri",
-        "title": "Oulu-opiston taidekoulu UPIAn aikuisten taiteen perusopetuksen opiskelijahaku alkaa helmikuussa",
-        "url": "https://www.ouka.fi/uutiset/oulu-opiston-taidekoulu-upian-aikuisten-taiteen-perusopetuksen-opiskelijahaku-alkaa"
+        "text": "Tapahtuneen mahdollisia silminnäkijöitä pyydetään olemaan yhteydessä Itä-Uudenmaan poliisiin.\nPoliisi on jatkanut Havukoskella 31. joulukuuta ulkotiloissa tapahtuneen epäillyn henkirikoksen tutkintaa.\nTeossa menehtyi vähän yli 20-vuotias mies. Epäilty tekijä on vähän yli 30-vuotias mies, joka otettiin kiinni Vantaalla noin tunti epäillyn teon jälkeen. Molemmat henkilöt ovat vantaalaisia. Poliisin tietojen mukaan uhri ja epäilty olivat olleet tapahtumat hetkellä samassa seurueessa.\nEsitutkintaa tullaan jatkamaan muun muassa epäillyn ja todistajien kuulusteluilla.\nTeon epäillään tapahtuneen yleisellä paikalla keskellä päivää, joten teolla epäillään olleen useita silminnäkijöitä.\nHeitä ja asiasta muuten mahdollisesti tietäviä pyydetään ottamaan yhteyttä\nItä-Uudenmaan poliisiin puhelimitse numeroon 050 3999026 tai sähköpostitse vakivalta.ita-uusimaa@poliisi.fi\nAiemmat tiedotteet tapauksesta:\nEpäilty väkivaltarikos Vantaan Havukoskella\nEpäilty henkirikos Vantaalla",
+        "title": "Poliisi on jatkanut Vantaan epäillyn tapon selvittämistä",
+        "url": "https://poliisi.fi/-/poliisi-on-jatkanut-vantaan-epaillyn-tapon-selvittamista"
       }
     ],
-    "story_key": "url:https://www.ouka.fi/uutiset/oulu-opiston-taidekoulu-upian-aikuisten-taiteen-perusopetuksen-opiskelijahaku-alkaa",
+    "story_key": "url:https://poliisi.fi/-/poliisi-on-jatkanut-vantaan-epaillyn-tapon-selvittamista",
     "supporting_documents": [
       {
         "id": "RIGHTS",
         "purpose": "text reuse permission; not news or image evidence",
-        "retrieved_at": "2027-01-01T12:12:58.382945+00:00",
-        "sha256": "20e2bf9fc8ee0eebf89bb2e19481f0c5d702d158e877135150a573f27fa09eaa",
-        "text": "Oulun kaupungin julkaiseman avoimen datan käyttö edellyttää Nimeä-lisenssin noudattamista. Lisenssi on tyyliltään salliva, ja sillä halutaan edistää tiedon hyödyntämistä, läpinäkyvyyttä ja innovaatioita.\nLisenssi mahdollistaa avoimen datan kopioimisen, levittämisen, näyttämisen ja esittämisen julkisesti. Aineistosta saa luoda johdannaisteoksia, kunhan aineiston tuottajan tai oikeuden omistajan nimi mainitaan asianmukaisesti. Alkuperäisen aineiston omistusoikeus säilyy aineiston tuottajalla. Lisenssi perustuu Creative Commons-lisenssiin (CC 4.0 BY, ByAttribution).\nLisenssi sallii\njakaa, kopioida ja levittää aineistoa edelleen missä tahansa välineessä ja muodossa.\nmuunnella, yhdistellä ja muokata aineistoa sekä luoda sen pohjalta uusia aineistoja.\nkäyttää aineistoa missä tahansa tarkoituksessa, myös kaupallisesti.\nLisenssinantaja ei voi peruuttaa näitä oikeuksia niin kauan kuin noudatat lisenssin ehtoja.\nLisenssin ehdot\nNimeä. Sinun on mainittava lähde asianmukaisesti, tarjottava linkki lisenssiin sekä merkittävä, mikäli olet tehnyt muutoksia. Voit tehdä yllä olevan millä tahansa kohtuullisella tavalla, mutta et siten, että annat ymmärtää lisenssinantajan suosittelevan sinua tai teoksen käyttöäsi. Lisenssin myöntäjällä on oikeus pyytää aineiston julkaisijaa poistamaan maininnan aineiston tuottajasta.\nEi muita rajoituksia. Et voi asettaa sellaisia oikeudellisia ehtoja tai teknisiä estoja, jotka estävät oikeudellisesti muita tekemästä mitään sellaista, minkä lisenssi sallii.\n",
-        "url": "https://www.ouka.fi/avoin-data/kayttoehdot"
+        "retrieved_at": "2027-01-01T13:39:37.119502+00:00",
+        "sha256": "a7f3cc67c34c90ab954271f342683b7e4d3c6e859dc67e9755b26e9adcb17a33",
+        "text": "Tekijänoikeudet tekstiin, kuviin ja muuhun sisältöön\nSivuston tekstiaineiston käyttö ja siihen linkitys on sallittu hyvän tavan mukaisissa asiayhteyksissä. Toivomme, että lähdetiedoksi merkitään Poliisi tai tarkemmin. Oikeudet sivustossa julkaistaviin teksti- ja kuva-aineistoihin ovat poliisilla. Sivuston kuvien käyttö edellyttää lupaa. Kuvia ei saa manipuloida tai muuttaa.\nAineiston tai kuvien käyttö on kielletty\nkaupalliseen, poliittiseen kuten vaalikampanja tai uskonnolliseen tarkoitukseen\nsopimattomalla tai hyvän tavan vastaisella tavalla.\nLisätietoja referenssioikeudesta poliisi.fi/referenssioikeus.\n",
+        "url": "https://poliisi.fi/tietoa-sivustosta"
       }
     ]
   },
   "draft": {
     "category": "Kotimaa",
     "image": {
-      "alt": "Kuvituskuva: Oranssi lankakerä, vihreää lankaa, neulepuikkoja ja monivärisiä neuloksia on puisella pöydällä.",
-      "caption": "Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.",
+      "alt": "AI-generoitu kuva: Sinivalkoraidallinen nauha kulkee kahden metallipylvään välissä päällystetyn kävelytien poikki puiden ja nurmikon keskellä.",
+      "attempts": 1,
+      "caption": "AI-generoitu kuva. Ei valokuva tapahtumasta.",
       "classifier_output": {
         "category": "Kotimaa",
         "concepts": [
           {
-            "depictable_scene": "Puisella työpöydällä on villalankakeriä, puiset neulepuikot ja keskeneräinen neulos sekä taiteltuja kankaita. Pehmeä päivänvalo tuo esiin langan ja kudoksen pinnan.",
+            "depictable_scene": "Sinivalkoraidallinen eristysnauha on pingotettu kahden metallisen valaisinpylvään väliin päällystetyn ulkokulkuväylän poikki. Nauha kulkee terävänä kuvan etualalla, ja sen takana kulkuväylä jatkuu tyhjänä pilvisen keskipäivän tasaisessa päivänvalossa.",
             "must_avoid": [
               "people, faces, hands or other body parts",
-              "readable text or logos",
-              "charts, graphs, bars and curves",
-              "children's toys or childish craft supplies"
+              "blood, weapons, body outlines or evidence of violence",
+              "readable text, logos or police insignia",
+              "identifiable real buildings or street signs",
+              "charts, graphs, bars and curves"
             ],
             "must_show": [
-              "balls of yarn with knitting needles",
-              "folded fabric on a wooden table"
+              "striped barrier tape stretched across a walkway",
+              "paved outdoor walkway in daylight"
             ],
             "rank": 1,
             "safe_to_generate": true,
             "search_queries": [
-              "yarn knitting needles table",
-              "lankakerät ja neulepuikot",
-              "textile craft materials",
-              "käsityö kankaat työpöytä"
+              "poliisin eristysnauha",
+              "police cordon tape",
+              "blue white barrier tape walkway",
+              "poliisi eristysnauha ulkona"
             ],
-            "subject": "Aikuisten taiteen perusopetus, jossa opiskellaan käsityötä: lankakerät ja kankaat työpöydällä"
+            "subject": "Poliisin tutkinta ulkona yleisellä paikalla: eristysnauha kulkuväylän poikki"
           },
           {
-            "depictable_scene": "Aikuisten ryhmä harjoittelee tanssiliikettä yhdessä valoisassa tanssisalissa, jossa on puulattia ja peiliseinä.",
+            "depictable_scene": "Todellinen valokuva Vantaan Havukosken kaupunginosasta päivänvalossa: alueen rakennuksia ja niiden välistä yleistä ulkotilaa katutasolta tai etäämpää kuvattuna.",
             "must_avoid": [
-              "children as the main subject",
-              "professional stage performance with elaborate costumes",
-              "nightclub or party dancing"
+              "claiming the pictured spot is the exact crime scene",
+              "identifiable bystanders in close-up",
+              "blood, weapons or violence",
+              "buildings from another city or district"
             ],
             "must_show": [
-              "group of adults dancing together",
-              "dance studio with wooden floor"
+              "residential buildings in Havukoski",
+              "public outdoor area between buildings"
             ],
             "rank": 2,
             "safe_to_generate": false,
             "search_queries": [
-              "adult dance class",
-              "aikuisten tanssitunti",
-              "contemporary dance class studio",
-              "adults dancing in dance studio"
+              "Havukoski Vantaa",
+              "Havukoski Vantaa apartment buildings",
+              "Havukosken kerrostalot",
+              "Koivukylä Havukoski Vantaa"
             ],
-            "subject": "Aikuiset opiskelevat tanssia ryhmässä"
+            "subject": "Vantaan Havukoski, jossa epäilty henkirikos tapahtui"
           },
           {
-            "depictable_scene": "Tyhjä tanssisali, jossa on vaalea puulattia, leveä peiliseinä ja seinän vieressä kulkeva puinen balettitanko. Päivänvalo lankeaa suurista ikkunoista lattialle.",
+            "depictable_scene": "Todellinen valokuva suomalaisesta poliisiautosta ulkona kadun varrella päivänvalossa, auton vieressä virkapukuisia poliiseja etäältä tai takaapäin kuvattuna.",
             "must_avoid": [
-              "people, faces, hands or other body parts",
-              "human reflections in the mirrors",
-              "readable text or logos",
-              "charts, graphs, bars and curves",
-              "gym equipment"
+              "identifiable suspects, victims or witnesses",
+              "arrest or violence in progress",
+              "foreign police vehicles or uniforms",
+              "blood or weapons in focus"
             ],
             "must_show": [
-              "empty wooden studio floor with mirror wall",
-              "wooden ballet barre"
+              "Finnish police car",
+              "uniformed police officers near the car"
             ],
             "rank": 3,
-            "safe_to_generate": true,
+            "safe_to_generate": false,
             "search_queries": [
-              "empty dance studio",
-              "tyhjä tanssisali",
-              "ballet barre mirror wall",
-              "dance studio wooden floor"
+              "suomalainen poliisiauto",
+              "Finnish police car",
+              "Finland police officers patrol car",
+              "poliisi partioauto Vantaa"
             ],
-            "subject": "Tyhjä tanssisali, jollaisessa voi opiskella tanssia"
+            "subject": "Poliisi tutkii epäiltyä henkirikosta: suomalainen poliisipartio ja poliisiauto"
           }
         ],
         "version": "article-first-v1"
       },
-      "credit": "Photo by Ksenia Pixelesse on Unsplash",
-      "depicted": null,
-      "generated": false,
-      "hotlink": true,
-      "license": "Unsplash License",
-      "license_url": "https://unsplash.com/license",
+      "credit": "AI-kuvitus",
+      "depicted": "Blue and white striped barrier tape stretches between two metal poles across an empty paved outdoor walkway in daylight, with grass, shrubs and leafless trees around it.",
+      "generated": true,
+      "license": "AI-generated image",
+      "license_url": "https://uutistenlukija.fi/ai-kuvat/",
+      "local_path": "media/14eb9aaee2e18d9b7f85485c23045cf78a50bee64621f0c5d37c8bbef523b38c.jpg",
+      "model": "codex-oauth:gpt-image-2",
       "pixel_review": {
-        "alt_fi": "Oranssi lankakerä, vihreää lankaa, neulepuikkoja ja monivärisiä neuloksia on puisella pöydällä.",
+        "alt_fi": "Sinivalkoraidallinen nauha kulkee kahden metallipylvään välissä päällystetyn kävelytien poikki puiden ja nurmikon keskellä.",
         "approved": true,
-        "article_text_sha256": "6c1c1680030b5e4482ba058b2299402b2f40432026361d715006857194f5d00d",
-        "concept_sha256": "68c0912fbb4ae363d92003499a89764be12a95802306e35e93161ad2ca7a73d8",
-        "description": "Orange and green yarn, metal knitting needles and multicoloured knitted fabric lie on a wooden table beside teal knitting.",
+        "article_text_sha256": "1242db69c2d182c5bb56da30d6fc0f4d81a248dcb44594069042f5228fda636f",
+        "concept_sha256": "0567f6782b9fb78d0e40fef93cee605ef2187085a0c4413dd0246df0330a41f1",
+        "description": "Blue and white striped barrier tape stretches between two metal poles across an empty paved outdoor walkway in daylight, with grass, shrubs and leafless trees around it.",
         "fit_score": 8,
-        "image_sha256": "04ee12073b5489240470ff202937f1476b742a84b0a0ca5a3bc871d73d689295",
+        "image_sha256": "14eb9aaee2e18d9b7f85485c23045cf78a50bee64621f0c5d37c8bbef523b38c",
         "model": "codex-oauth:gpt-6.1-sol",
         "must_show_visible": [
           true,
           true
         ],
         "no_people": true,
-        "reason": "The yarn, knitting needles and folded knitted fabric on a wooden table clearly depict the selected textile craft scene and illustrate the article's handicraft studies. The needles are metal rather than wooden, and the scene does not establish a connection to the named school.",
-        "reviewed_at": "2027-01-01T12:13:57.707013+00:00",
+        "reason": "The visible scene matches both required concept elements and appropriately illustrates an outdoor investigation through a cordoned walkway. It contains no people, violence, readable text or identifiable buildings, and does not establish the actual incident location.",
+        "reviewed_at": "2027-01-01T14:00:19.445363+00:00",
         "text_audit": {
           "examples": [],
           "readable_text_present": false
         }
       },
       "pixels": {
-        "height": 1020,
+        "height": 1024,
         "mode": "RGB",
-        "variance": 4509.6,
+        "variance": 5794.3,
         "width": 1536
       },
+      "prompt_sha256": "bb5d53d32107b772c9bf3bd61d942eedf8bda6eef2e32749d9601d98fada199a",
+      "prompt_version": "imagery-v4-article-first-exact-concept",
       "relevance_check": {
         "accepted": true,
-        "evidence": "Orange and green yarn, metal knitting needles and multicoloured knitted fabric lie on a wooden table beside teal knitting.",
+        "evidence": "Sinivalkoraidallinen eristysnauha on pingotettu kahden metallisen valaisinpylvään väliin päällystetyn ulkokulkuväylän poikki. Nauha kulkee terävänä kuvan etualalla, ja sen takana kulkuväylä jatkuu tyhjänä pilvisen keskipäivän tasaisessa päivänvalossa.",
         "matched": [
-          "fabric",
-          "knitting",
-          "needles",
-          "table",
-          "wooden",
-          "yarn"
+          "striped barrier tape stretched across a walkway",
+          "paved outdoor walkway in daylight"
         ],
-        "method": "vision",
-        "reason": "Exact-pixel full-article score meets the 8/10 threshold"
+        "method": "generation",
+        "reason": "generated from the accepted scene"
       },
+      "review_note": "Tekoälyn tuottama kuva vastaa valittua konkreettista aihetta. Artikkeli kertoo selvästi, ettei kuva ole valokuva tapahtumasta. Kuva ei esitä tunnistettavaa todellista henkilöä.",
       "selection_evidence": {
-        "article_text_sha256": "6c1c1680030b5e4482ba058b2299402b2f40432026361d715006857194f5d00d",
-        "decision_sha256": "1f9b37b3c4985474f3f859d4003ab71263d4476a442be8595696289764473766",
+        "article_text_sha256": "1242db69c2d182c5bb56da30d6fc0f4d81a248dcb44594069042f5228fda636f",
+        "decision_sha256": "32f533aeda15974137f4a295b1a34f8acb38f22c57d7725fa13b5b9da1d8a2e3",
         "minimum_real_fit": 8,
         "searches": [
           {
             "candidates": [],
             "concept_rank": 1,
             "outcome": "no_qualifying_candidate",
-            "provider": "source-news",
-            "queries": [
-              "cited source image"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 1,
-            "outcome": "no_qualifying_candidate",
-            "provider": "wikimedia",
-            "queries": [
-              "yarn knitting needles table",
-              "lankakerät ja neulepuikot",
-              "textile craft materials"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 1,
-            "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "yarn knitting needles table",
-              "lankakerät ja neulepuikot",
-              "textile craft materials"
+              "poliisin eristysnauha",
+              "police cordon tape",
+              "blue white barrier tape walkway"
             ]
           },
           {
             "candidates": [
               {
-                "approved": true,
-                "fit_score": 8,
-                "image_sha256": "04ee12073b5489240470ff202937f1476b742a84b0a0ca5a3bc871d73d689295",
+                "approved": false,
+                "fit_score": 6,
+                "image_sha256": "f532a495c5ea8d8782aba3ca944ec39d51e9c431b3c45cb39cdc81a765ace823",
                 "license": "Unsplash License",
-                "reason": "The yarn, knitting needles and folded knitted fabric on a wooden table clearly depict the selected textile craft scene and illustrate the article's handicraft studies. The needles are metal rather than wooden, and the scene does not establish a connection to the named school.",
-                "source_url": "https://unsplash.com/photos/a-ball-of-yarn-and-knitting-needles-on-a-table-Y1CKQ3Phrwk?utm_source=uutistenlukija&utm_medium=referral"
-              }
-            ],
-            "concept_rank": 1,
-            "outcome": "accepted",
-            "provider": "unsplash",
-            "queries": [
-              "yarn knitting needles table",
-              "lankakerät ja neulepuikot",
-              "textile craft materials"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 2,
-            "outcome": "no_qualifying_candidate",
-            "provider": "source-news",
-            "queries": [
-              "cited source image"
-            ]
-          },
-          {
-            "candidates": [
+                "reason": "The barrier tape provides context for an outdoor police investigation, but it does not visibly establish the reported incident. The selected concept requires striped tape across a walkway; the visible tape is orange with black printing, and its placement across a walkway is unclear. People, readable lettering and a logo also conflict with the conce",
+                "source_url": "https://unsplash.com/photos/orange-caution-tape-with-black-markings-_L4iKdOqMsY?utm_source=uutistenlukija&utm_medium=referral"
+              },
               {
                 "approved": false,
                 "fit_score": 5,
-                "image_sha256": "5a79a892257b19455fce7747c7e288c29ea9338abd1d5887b9ffc8d7f93ff639",
-                "license": "Public domain",
-                "reason": "The scene has a broad connection to dancing, but appears to be a social gathering rather than an adult group dance lesson. It does not show the selected dance studio with a wooden floor or concretely illustrate the article's group studies. One or more required concept elements are not visible.",
-                "source_url": "https://commons.wikimedia.org/wiki/File:US%20Navy%20080129-N-2653B-051%20Boatswain%27s%20Mate%202nd%20Class%20Dale%20Marshall,%20assigned%20to%20the%20USS%20Blue%20Ridge,%20dances%20with%20a%20student%20of%20the%20Fu%20Hong%20Society%20adult%20training%20center.jpg"
+                "image_sha256": "1d36fb4598d2fac1ac37c67298e6e03acb9d9aec485ed07bad06a242ac4d35d8",
+                "license": "Unsplash License",
+                "reason": "The barrier tape provides general context for an outdoor police investigation, but it does not visibly establish the selected scene: striped tape across a paved walkway. The tape has prominent readable lettering, contrary to the concept's restrictions, and the image cannot document the reported incident. One or more required concept elements are no",
+                "source_url": "https://unsplash.com/photos/a-close-up-of-a-yellow-caution-tape-D7Fjd1-Jkbc?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
-                "fit_score": 6,
-                "image_sha256": "89c29f4e059cddd7602ced3601a6a8a68925ecb74edff64a21d9f07a35fbfa8e",
-                "license": "CC BY 2.0",
-                "reason": "The studio activity relates to adult dance education, but the main scene does not clearly show a group of adults dancing together, and the required wooden floor is absent. It provides only a partial fit to the selected concept. One or more required concept elements are not visible.",
-                "source_url": "https://commons.wikimedia.org/wiki/File:AXIS%20Dance%20Company%20(23763261364).jpg"
+                "fit_score": 1,
+                "image_sha256": "2d3da0ccdfd9e83eea27ca1862de1bd0b0ab53ad885ad54c5a184ffe4f7f0a43",
+                "license": "Unsplash License",
+                "reason": "The posed scene does not illustrate the reported homicide investigation or the selected outdoor cordon scene. People and body parts are prominently visible, and neither a barrier across a walkway nor a paved outdoor walkway is present. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/woman-wrapped-in-red-caution-tape-ddd0Ab36Nt0?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
-                "approved": true,
-                "fit_score": 8,
-                "image_sha256": "4b31c90bc7d1e980568af69aa0014932e83fe821bcc429ff7bc54decbf3efe93",
-                "license": "CC BY 2.0",
-                "reason": "The visible adult dance activity in a group setting and the wooden studio floor illustrate the selected concept and the article's adult dance studies. The photograph does not establish a connection to Oulu-opisto or its application period.",
-                "source_url": "https://commons.wikimedia.org/wiki/File:AXIS%20Dance%20Company%20(24308981351).jpg"
+                "approved": false,
+                "fit_score": 4,
+                "image_sha256": "b341a1a5268ed148eeec0eb02f6f8528485e56602e04d7942ebab2dc01921551",
+                "license": "Unsplash License",
+                "reason": "The visible excavation and construction fencing do not concretely illustrate the reported homicide investigation. The tape surrounds a dug-up area rather than clearly crossing a walkway, and nothing visible establishes a police cordon or a connection to the reported location. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/a-fence-that-has-some-red-and-white-tape-on-it-_uvaU3qrq90?utm_source=uutistenlukija&utm_medium=referral"
+              }
+            ],
+            "concept_rank": 1,
+            "outcome": "no_qualifying_candidate",
+            "provider": "unsplash",
+            "queries": [
+              "poliisin eristysnauha",
+              "police cordon tape",
+              "blue white barrier tape walkway"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 1,
+            "outcome": "no_qualifying_candidate",
+            "provider": "wikimedia",
+            "queries": [
+              "poliisin eristysnauha",
+              "police cordon tape",
+              "blue white barrier tape walkway"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 1,
+            "outcome": "no_qualifying_candidate",
+            "provider": "google",
+            "queries": [
+              "poliisin eristysnauha",
+              "police cordon tape",
+              "blue white barrier tape walkway"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 2,
+            "outcome": "no_qualifying_candidate",
+            "provider": "pexels",
+            "queries": [
+              "Havukoski Vantaa",
+              "Havukoski Vantaa apartment buildings",
+              "Havukosken kerrostalot"
+            ]
+          },
+          {
+            "candidates": [
+              {
+                "approved": false,
+                "fit_score": 2,
+                "image_sha256": "2453c0c936598e128827effa08c023a5a40b79f974e807f90f83e3243cb30adb",
+                "license": "Unsplash License",
+                "reason": "The rural residential landscape does not visibly establish Havukoski or a concrete connection to the reported homicide investigation. A public outdoor area between buildings is not clearly shown; the visible roads and green spaces do not establish the selected scene. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/residential-neighborhood-in-green-valley-eiXUhhhIx74?utm_source=uutistenlukija&utm_medium=referral"
               }
             ],
             "concept_rank": 2,
-            "outcome": "accepted",
-            "provider": "wikimedia",
+            "outcome": "no_qualifying_candidate",
+            "provider": "unsplash",
             "queries": [
-              "adult dance class",
-              "aikuisten tanssitunti",
-              "contemporary dance class studio"
+              "Havukoski Vantaa",
+              "Havukoski Vantaa apartment buildings",
+              "Havukosken kerrostalot"
             ]
           },
           {
             "candidates": [],
-            "concept_rank": 3,
+            "concept_rank": 2,
             "outcome": "no_qualifying_candidate",
-            "provider": "source-news",
+            "provider": "wikimedia",
             "queries": [
-              "cited source image"
+              "Havukoski Vantaa",
+              "Havukoski Vantaa apartment buildings",
+              "Havukosken kerrostalot"
             ]
           },
           {
             "candidates": [],
-            "concept_rank": 3,
+            "concept_rank": 2,
             "outcome": "no_qualifying_candidate",
-            "provider": "wikimedia",
+            "provider": "google",
             "queries": [
-              "empty dance studio",
-              "tyhjä tanssisali",
-              "ballet barre mirror wall"
+              "Havukoski Vantaa",
+              "Havukoski Vantaa apartment buildings",
+              "Havukosken kerrostalot"
             ]
           },
           {
@@ -7169,53 +6859,56 @@
             "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "empty dance studio",
-              "tyhjä tanssisali",
-              "ballet barre mirror wall"
+              "suomalainen poliisiauto",
+              "Finnish police car",
+              "Finland police officers patrol car"
             ]
           },
           {
             "candidates": [
               {
                 "approved": false,
-                "fit_score": 7,
-                "image_sha256": "c4428767e236aae6f9e682db46f563692aac5e5d7e0f5948d07027db1298af71",
+                "fit_score": 1,
+                "image_sha256": "1293ec0b4517c7563cf65e44874ede57ffbdd6a80595e08bf7ffa26a2b14ae3d",
                 "license": "Unsplash License",
-                "reason": "The wooden floor, mirrors and ballet barres clearly depict the selected dance studio concept and concretely illustrate the article's dance studies. The image does not establish the institution or document the application period. Readable text is visible in the pixels.",
-                "source_url": "https://unsplash.com/photos/dance-studio-with-wooden-floor-ccTaWU76IJk?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The visible car has no police markings, and no uniformed police officers are present. The scene does not illustrate the selected police patrol concept or any concrete subject of the homicide investigation article. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/a-blue-car-with-a-camera-on-top-of-it-Ic_3n-ufUpo?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
-                "fit_score": 6,
-                "image_sha256": "b32f1913dceb50af094945cfd79669c44c523a9a51a77631db7194111b8ee029",
+                "fit_score": 0,
+                "image_sha256": "3d14a2373d0691e71f4f9d819c7970ad92bded36bf1a91159471da4ecc65824e",
                 "license": "Unsplash License",
-                "reason": "The hall offers contextual relevance to dance studies, but the selected scene requires a mirror wall and a wooden ballet barre, both absent. Human figures and faces on wall panels also conflict with the concept's exclusions. The pixels do not establish a connection to the institution in the article. One or more required concept elements are not vis",
-                "source_url": "https://unsplash.com/photos/an-empty-studio-with-wooden-floor-and-colorful-art-banners-XoQs9im605s?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The rally car has no concrete relationship to the suspected homicide or police investigation described in the article. Neither a Finnish police car nor uniformed police officers are visible. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/a-white-car-driving-through-a-grass-covered-field-g4f8-nhyYOo?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
-                "fit_score": 2,
-                "image_sha256": "f62dff6219ca37b3af0495853bffa0ff576aeb68b10923f2e06ac8910bc5102c",
+                "fit_score": 1,
+                "image_sha256": "504664788ab39973717b2a8e9c42461c79143718dec30966c5a09c98a065193b",
                 "license": "Unsplash License",
-                "reason": "The scene appears to be a lobby rather than a dance studio. It has no mirror wall or visible wooden ballet barre, so it does not depict the selected concept or concretely illustrate the article's dance and craft studies. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/an-empty-room-with-a-large-wooden-floor-6WGFdUa4n6E?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 2,
-                "image_sha256": "57abe772322ba9236afd171b0ba22267cc6110434d08f96b5ca19788ca09fd38",
-                "license": "Unsplash License",
-                "reason": "The visible passage does not illustrate the selected dance studio scene or a concrete subject of the dance and craft application article. There is no wooden studio floor, mirror wall, or wooden ballet barre, and a person is clearly visible. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/a-person-sitting-on-the-floor-of-a-building-AkBfcW1DP5s?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The image shows neither a Finnish police car nor uniformed police officers. The vintage car and snowy urban setting have no concrete visible connection to the suspected homicide or police investigation described in the article. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/blue-car-on-road-during-daytime--a18iB2X0Dw?utm_source=uutistenlukija&utm_medium=referral"
               }
             ],
             "concept_rank": 3,
             "outcome": "no_qualifying_candidate",
             "provider": "unsplash",
             "queries": [
-              "empty dance studio",
-              "tyhjä tanssisali",
-              "ballet barre mirror wall"
+              "suomalainen poliisiauto",
+              "Finnish police car",
+              "Finland police officers patrol car"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 3,
+            "outcome": "no_qualifying_candidate",
+            "provider": "wikimedia",
+            "queries": [
+              "suomalainen poliisiauto",
+              "Finnish police car",
+              "Finland police officers patrol car"
             ]
           },
           {
@@ -7224,83 +6917,71 @@
             "outcome": "no_qualifying_candidate",
             "provider": "google",
             "queries": [
-              "empty dance studio",
-              "tyhjä tanssisali",
-              "ballet barre mirror wall"
+              "suomalainen poliisiauto",
+              "Finnish police car",
+              "Finland police officers patrol car"
             ]
           }
         ],
         "selected": {
           "concept_rank": 1,
           "fit_score": 8,
-          "image_sha256": "04ee12073b5489240470ff202937f1476b742a84b0a0ca5a3bc871d73d689295",
-          "kind": "real"
+          "image_sha256": "14eb9aaee2e18d9b7f85485c23045cf78a50bee64621f0c5d37c8bbef523b38c",
+          "kind": "generated"
         },
         "version": "article-first-v1"
       },
-      "source_url": "https://unsplash.com/photos/a-ball-of-yarn-and-knitting-needles-on-a-table-Y1CKQ3Phrwk?utm_source=uutistenlukija&utm_medium=referral",
-      "stock_provenance": {
-        "download_tracking": {
-          "successful": true,
-          "url": "https://api.unsplash.com/photos/Y1CKQ3Phrwk/download?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw5fHx5YXJuJTIwa25pdHRpbmclMjBuZWVkbGVzJTIwdGFibGV8ZW58MHwwfHx8MTc5ODgwNTYyMXww"
-        },
-        "image_url": "https://images.unsplash.com/photo-1715870342598-7b54d6832204?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw5fHx5YXJuJTIwa25pdHRpbmclMjBuZWVkbGVzJTIwdGFibGV8ZW58MHwwfHx8MTc5ODgwNTYyMXww&w=1536&q=80&fm=jpg&fit=crop",
-        "photo_id": "Y1CKQ3Phrwk",
-        "photo_url": "https://unsplash.com/photos/a-ball-of-yarn-and-knitting-needles-on-a-table-Y1CKQ3Phrwk?utm_source=uutistenlukija&utm_medium=referral",
-        "photographer": "Ksenia Pixelesse",
-        "photographer_url": "https://unsplash.com/@pixelesse?utm_source=uutistenlukija&utm_medium=referral",
-        "provider": "unsplash",
-        "query": "yarn knitting needles table",
-        "retrieved_at": "2027-01-01T12:13:41Z"
-      },
-      "stock_provenance_sha256": "7565e862545c73f0c0f5b5fd1b95332606aab6e045d72dd6dafef0f1e70d250f",
-      "url": "https://images.unsplash.com/photo-1715870342598-7b54d6832204?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw5fHx5YXJuJTIwa25pdHRpbmclMjBuZWVkbGVzJTIwdGFibGV8ZW58MHwwfHx8MTc5ODgwNTYyMXww&w=1536&q=80&fm=jpg&fit=crop"
+      "sha256": "14eb9aaee2e18d9b7f85485c23045cf78a50bee64621f0c5d37c8bbef523b38c",
+      "source_url": "https://uutistenlukija.fi/ai-kuvat/",
+      "subject": "Poliisin tutkinta ulkona yleisellä paikalla: eristysnauha kulkuväylän poikki",
+      "url": "https://uutistenlukija.fi/media/14eb9aaee2e18d9b7f85485c23045cf78a50bee64621f0c5d37c8bbef523b38c.jpg"
     },
     "paragraphs": [
       {
         "source_ids": [
           "A"
         ],
-        "text": "Hakuaika alkaa maanantaina 1. helmikuuta ja päättyy perjantaina 30. huhtikuuta 2027. Uutistenlukijan laskelman mukaan hakemuksen ehtii jättää 89 päivän aikana, kun alku- ja päättymispäivä lasketaan mukaan."
+        "text": "Poliisi otti epäillyn kiinni Vantaalla noin tunti epäillyn teon jälkeen. Poliisin tietojen mukaan uhri ja epäilty olivat tapahtumahetkellä samassa seurueessa."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Haku koskee aikuisia, jotka haluavat kehittää taitojaan jommassakummassa lajissa. Oulun kaupungin mukaan hakijan pitää olla valmis sitoutumaan sekä monivuotisiin opintoihin että ryhmän toimintaan, joten kyse ei ole yksittäisestä lyhytkurssista."
+        "text": "Teon epäillään tapahtuneen ulkona yleisellä paikalla keskellä päivää. Siksi poliisi arvioi, että silminnäkijöitä on voinut olla useita."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Tanssilla ja käsityöllä on omat hakusivunsa Opistopalvelut-verkkopalvelussa. Sivuilla voi myös tutustua opintoihin ennen hakemista."
+        "text": "Havainnoista voi kertoa Itä-Uudenmaan poliisille puhelimitse numeroon 050 3999026 tai sähköpostitse osoitteeseen vakivalta.ita-uusimaa@poliisi.fi."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Opintoihin liittyy myös valintakokeita. Niistä saa tietoa kummankin lajin omilta yhteyshenkilöiltä, joiden sähköpostiosoitteet ovat kaupungin tiedotteessa."
+        "text": "Tutkinta on kesken. Poliisi aikoo seuraavaksi muun muassa kuulustella epäiltyä ja todistajia."
       }
     ],
-    "summary": "Oulu-opiston taidekoulu UPIA ottaa helmikuun alusta hakemuksia aikuisten taiteen perusopetukseen, jossa tanssia tai käsityötä opiskellaan ryhmässä useamman vuoden ajan.",
-    "title": "Oulu-opiston tanssi- ja käsityöhaku aikuisille 1.2.–30.4."
+    "summary": "Yksi ihminen kuoli epäillyssä henkirikoksessa Vantaan Havukoskella torstaina 31. joulukuuta. Itä-Uudenmaan poliisi pyytää teon nähneitä ja siitä muuten tietäviä ottamaan yhteyttä.",
+    "title": "Poliisi etsii silminnäkijöitä Vantaan henkirikosepäilyyn"
   },
   "review": {
     "approved": true,
-    "draft_sha256": "16c3e3725cb543013fe58f541fb04e19013196ba8ed07b17aa1c213f1d8914b8",
+    "draft_sha256": "7392d50a89acdcea4bf92f6fed4c497fd97dc2368a13915f2bbfb1daad757804",
     "fixable": false,
     "reasons": [
-      "Uutisen ydin on lähteessä A (Oulun kaupunki, 1.1.2027): Oulu-opiston taidekoulu UPIAn aikuisten taiteen perusopetuksen opiskelijahaku tanssiin ja käsityöhön on 1.2.–30.4.2027. Paketissa on vain tämä yksi uutislähde, joten juttu ei nojaa muuhun mediaan. Kyse on kaupungin omasta ilmoituksesta, ei riippumattomasta vahvistuksesta.",
-      "Otsikko on noin 57 merkkiä eli alle 60 merkin tavoitteen. Se alkaa konkreettisella toimijalla ja kertoo lajit, kohderyhmän ja täsmällisen hakuajan. Kaikki tiedot ovat lähteessä A.",
-      "Ingressi vastaa lähdettä A: haku alkaa helmikuun alussa, opinnot ovat monivuotisia ja niissä työskennellään ryhmässä. Ensimmäinen kappale ei toista ingressiä, vaan tuo tarkat päivämäärät ja hakuajan pituuden.",
-      "Päivämäärät ja laskelma pitävät: 1.2.2027 on maanantai ja 30.4.2027 perjantai, ja hakuaika on molemmat päivät mukaan lukien 89 päivää (28 + 31 + 30). Laskelma on merkitty Uutistenlukijan omaksi vain kerran.",
-      "Toinen kappale vastaa lähteen A vaatimusta, että hakijat ovat valmiita sitoutumaan monivuotisiin opintoihin ja ryhmän toimintaan. Ehto on attribuoitu Oulun kaupungille. Toteamus, ettei kyse ole yksittäisestä lyhytkurssista, seuraa suoraan opintojen monivuotisuudesta. Osittainen päällekkäisyys ingressin kanssa on hyväksyttävää, koska kappale lisää hakijaa koskevan ehdon.",
-      "Kolmas ja neljäs kappale perustuvat lähteeseen A: tanssilla ja käsityöllä on omat linkkinsä Opistopalvelut-palveluun, ja lisätietoja opinnoista ja valintakokeista antavat lajikohtaiset yhteyshenkilöt. Yhteyshenkilöiden nimiä, sähköpostiosoitteita tai raakoja verkko-osoitteita ei ole leipätekstissä.",
-      "Uusi vaikutus on aikuisille avautuva hakumahdollisuus. Käytännön apua ovat hakuajan rajat, sitoutumisen ehto, hakusivut ja tieto valintakokeista. Seuraava lähteen ilmoittama tarkistuspäivä on haun alkaminen 1.2.2027, ja haku päättyy 30.4.2027. Valintakokeiden ajankohtaa ei kerrota lähteessä, eikä juttu arvaa sitä.",
-      "Teksti on ajankohtainen, neutraali, tiivis ja omin sanoin muotoiltu. Se rajautuu Oulu-opiston hakuun eikä tee valtakunnallisia yleistyksiä tai toista tiedotteen esitekieltä. Kategoria Kotimaa sopii. Kaikki kappaleiden A-viitteet ovat oikein.",
-      "Tekstin käyttöoikeus on dokumentoitu: RIGHTS-asiakirjan mukaan Oulun kaupungin aineistoa saa muokata ja levittää CC BY 4.0 -ehdoin, kun lähde mainitaan. Lisenssilinkki ja tieto muutoksista ovat lähdetiedoissa.",
-      "Kuva on todellinen valokuva, joka vastaa ensimmäiseksi sijoitettua turvallista käsityökonseptia. Lankakerät, neulepuikot ja neulokset liittyvät konkreettisesti jutun käsityöopintoihin. Kuvatallenteen pikseliarvio on hyväksytty pistein 8/10, molemmat vaaditut elementit näkyvät, eikä kuvassa ole ihmisiä tai luettavaa tekstiä. Arvioin kuvan tallenteen perusteella, en itse pikseleistä.",
-      "Kuvan oikeustiedot ovat johdonmukaiset: Unsplash License, kuvaaja Ksenia Pixelesse, lähdesivu ja onnistunut latausseuranta. Kuvateksti kertoo, ettei kuva esitä uutisen tapahtumaa. Luonnoksen ja lähdepaketin kuvatietueet vastaavat toisiaan, ja haut on kirjattu kaikille kolmelle konseptille."
+      "Uutisarvo: lähde A on Itä-Uudenmaan poliisilaitoksen tiedote 31.12.2026 epäillystä henkirikoksesta, jossa kuoli ihminen. Viranomaisen kertoma vakava väkivallanteko on uutinen, ja silminnäkijäpyyntö on yhä ajankohtainen.",
+      "Otsikko: 'Poliisi etsii silminnäkijöitä Vantaan henkirikosepäilyyn' on noin 56 merkkiä eli alle 60 merkin tavoitteen. Se alkaa toimijalla, nimeää paikan, säilyttää epäilyn ja vastaa lähteen A silminnäkijäpyyntöä.",
+      "Ingressi: yhden ihmisen kuolema, Havukoski, 31. joulukuuta ja yhteydenottopyyntö teon nähneille ja asiasta muuten tietäville ovat lähteessä A. Viikonpäivä on oikein: 31.12.2026 oli torstai.",
+      "Kappale 1: kiinniotto Vantaalla noin tunti epäillyn teon jälkeen sekä uhrin ja epäillyn kuuluminen samaan seurueeseen ovat lähteessä A. Seuruetieto on esitetty poliisin tietona.",
+      "Kappale 2: ulkona yleisellä paikalla keskellä päivää tapahtunut epäilty teko ja päätelmä useista silminnäkijöistä ovat lähteessä A. Muotoilu 'on voinut olla useita' on hieman lähteen ilmausta 'epäillään olleen useita' varovaisempi, mutta ei muuta olennaista sisältöä.",
+      "Kappale 3: puhelinnumero 050 3999026 ja osoite vakivalta.ita-uusimaa@poliisi.fi vastaavat täsmälleen lähdettä A. Yhteystiedot ovat jutun käytännön apu lukijalle.",
+      "Kappale 4: tutkinnan keskeneräisyys ja epäillyn sekä todistajien kuulustelut perustuvat lähteen A kohtaan, jonka mukaan esitutkintaa jatketaan muun muassa kuulusteluilla. Lähde ei ilmoita seuraavaa tarkistuspäivää, eikä luonnos keksi sellaista.",
+      "Yksityisyys: luonnos jättää pois lähteessä A mainitut iät, sukupuolet ja kotipaikan ja kertoo vain uhrin ja epäillyn roolit. Se ei arvaile syytä, motiivia tai syyllisyyttä, ja epäily säilyy tekstissä.",
+      "Lähteet: paketissa on yksi uutislähde, A, ja kaikkien kappaleiden source_ids-merkinnät ovat oikein. Tiedot ovat poliisin omia, eikä luonnos väitä niille riippumatonta vahvistusta. RIGHTS-asiakirja koskee vain tekstin käyttölupaa: käyttö on sallittu hyvän tavan mukaisesti, mutta kaupallinen käyttö on kielletty.",
+      "Kieli ja rakenne: teksti on neutraali, tiivis ja itse muotoiltu. Ingressin tietoja ei kierrätetä kappaleissa ilman uutta tietoa, eikä leipätekstissä ole lähderiviä, verkko-osoitetta tai teknistä metadataa.",
+      "Kuva: tekoälykuva sinivalkoisesta eristysnauhasta kulkuväylän poikki vastaa korkeimmalle sijoitettua turvallista konseptia ja liittyy ulkona tapahtuneen epäillyn rikoksen tutkintaan. Merkintä on AI-kuvitus, ja kuvateksti kertoo, ettei kyse ole valokuvasta tapahtumasta. Kuvauksen mukaan kuvassa ei ole ihmisiä, väkivaltaa, luettavaa tekstiä tai tunnistettavaa paikkaa.",
+      "Kuvan todisteet: kaikille kolmelle konseptille on kirjattu haut, eikä yksikään todellinen kuva yltänyt vaadittuun arvioon 8/10. Erillinen pikselitarkistus on hyväksytty arviolla 8, ja sen kuva- ja artikkelitiivisteet vastaavat valintatietoja. Kuvatietue on sama luonnoksessa ja lähdepaketissa. Kuvan arvio perustuu toimitettuun tietueeseen, koska itse pikselit eivät olleet nähtävissä."
     ]
   },
   "hosting": {
@@ -7308,12 +6989,12 @@
       "usage": {
         "redirects": 1462,
         "dynamic_redirects": 0,
-        "files": 6187,
+        "files": 6192,
         "largest_file": 6430914,
         "header_rules": 4,
         "redirect_line_chars": 170,
         "header_line_chars": 52,
-        "total_size": 987644300
+        "total_size": 988469769
       },
       "limits": {
         "redirects": 2000,
