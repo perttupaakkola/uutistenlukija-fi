@@ -203,6 +203,7 @@ Sivu kertoo säännölliset maksupäivät. Oma maksupäiväsi voi poiketa, jos t
 - [Verokortti 2027](https://uutistenlukija.fi/oppaat/verokortti-2027/)
 - [Kunnallisvero 2027](https://uutistenlukija.fi/oppaat/kunnallisvero-2027/)
 - [Arkipyhät 2027](https://uutistenlukija.fi/oppaat/pyhapaivat-2027/)
+- [Loppiaisen tapahtumat 6.1.2027](https://uutistenlukija.fi/oppaat/joulu-2026/)
 - [Talousuutiset](https://uutistenlukija.fi/categories/talous/)
 - [Avoimet ovet 2027](https://uutistenlukija.fi/oppaat/avoimet-ovet-2027/)
 - [Joulukuusen keräys 2027](https://uutistenlukija.fi/oppaat/joulukuusen-kerays-2027/)

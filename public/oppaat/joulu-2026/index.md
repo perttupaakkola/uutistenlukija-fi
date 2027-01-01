@@ -543,44 +543,6 @@ Osassa kunnista kuusi haetaan pihasta, osassa se viedään itse. Pääkaupunkise
 | [Vaasa](https://uutistenlukija.fi/oppaat/joulukuusen-kerays-2027/#stormossen) | Vie itse hyötykäyttöasemalle | 0 € |
 | [Vantaa](https://uutistenlukija.fi/oppaat/joulukuusen-kerays-2027/#hsy-paakaupunkiseutu) | Haetaan pihasta 7.1. alkaen, ulos viimeistään 6.1. | 0 € |
 
-## In English: shops open on Christmas Day, Boxing Day and New Year’s Day 2026–2027
-
-- **Christmas Day, Friday 25 December:** the quietest day of the year. All Alko and Lidl stores are closed. Many supermarkets open for shorter hours: 335 of the 394 S-market stores we checked are open. Several cities have no buses at all. In Helsinki the metro, trams and buses start at about 11:00 and local trains at about 7:00.
-- **Boxing Day, Saturday 26 December:** most supermarkets are open. Alko opens only the stores that are normally open on Sundays.
-- **New Year’s Eve, Thursday 31 December:** many shops close early. All Alko stores are open at least until 18:00.
-- **New Year’s Day, Friday 1 January:** most supermarkets are open with Sunday hours. Alko opens only the stores that are normally open on Sundays. In Helsinki the Sokos department stores are closed.
-
-**Open 24 hours every day, also on Christmas Day and New Year’s Day:**
-
-- Helsinki: [Prisma Itäkeskus, Prisma Kaari, Prisma Tripla](https://hok-elanto.fi/artikkeli/joulun-ja-uuden-vuoden-aukioloajat-2026) and [K-Citymarket Ruoholahti](https://www.k-ruoka.fi/kauppa/k-citymarket-helsinki-ruoholahti/aukioloajat)
-- Espoo: [Prisma Olari](https://hok-elanto.fi/artikkeli/joulun-ja-uuden-vuoden-aukioloajat-2026)
-- Vantaa: [K-Citymarket Tammisto](https://www.k-ruoka.fi/kauppa/k-citymarket-vantaa-tammisto/aukioloajat)
-- Tampere: [Prisma Kaleva](https://www.s-kaupat.fi/myymala/prisma-kaleva/517609418)
-- Turku: [Prisma Tampereentie](https://www.s-kaupat.fi/myymala/prisma-tampereentie/512905688)
-
-**Other supermarkets in cities and Lapland resorts**
-
-| Place and shop | Opening hours |
-| --- | --- |
-| Vantaa: [Prisma Jumbo](https://www.s-kaupat.fi/myymala/prisma-jumbo/613761030) | 25 Dec 10–21, 26 Dec 6–24 31 Dec and 1 Jan: see the shop’s page |
-| Tampere: [Prisma Hämeenkatu, city centre](https://www.s-kaupat.fi/myymala/prisma-hameenkatu-tampere/726413330) | 25 Dec 10–22, 26 Dec 9–24 31 Dec 7–22, 1 Jan 9–24 |
-| Oulu: [K-Citymarket Kaakkuri](https://www.k-ruoka.fi/kauppa/k-citymarket-oulu-kaakkuri/aukioloajat) | 25 Dec 12–18, 26 Dec 10–21 31 Dec 7–21, 1 Jan 10–21 |
-| Oulu: [Prisma Raksila](https://www.s-kaupat.fi/myymala/prisma-raksila-oulu/516528759) | 25 Dec closed, 26 Dec 10–22 31 Dec 7–21, 1 Jan 10–22 |
-| Jyväskylä: [K-Citymarket Keljo](https://www.k-ruoka.fi/kauppa/k-citymarket-jyvaskyla-keljo/aukioloajat) | 25 Dec 10–21, 26 Dec 10–21 31 Dec 8–21, 1 Jan 10–20 |
-| Kuopio: [K-Citymarket Päiväranta](https://www.k-ruoka.fi/kauppa/k-citymarket-kuopio-paivaranta/aukioloajat) | 25 Dec 9–20, 26 Dec 7–22 31 Dec 7–22, 1 Jan 7–22 |
-| Rovaniemi: [S-market Talvitie](https://www.s-kaupat.fi/myymala/s-market-talvitie/726407211) | 25 Dec 9–22, 26 Dec 7–22 31 Dec and 1 Jan: see the shop’s page |
-| Rovaniemi: [S-market Saarenkylä](https://www.s-kaupat.fi/myymala/s-market-saarenkyla/720563139) | 25 Dec 11–21, 26 Dec 9–22 31 Dec 6:30–22, 1 Jan 9–22 |
-| Rovaniemi: [Prisma Rovaniemi](https://www.s-kaupat.fi/myymala/prisma-rovaniemi/552112880) | 25 Dec closed, 26 Dec 9–23 31 Dec 8–21, 1 Jan 10–21 |
-| Levi area: [S-market Kittilä, Kittilä village](https://www.s-kaupat.fi/myymala/s-market-kittila/613757699) | 25 Dec 11–19, 26 Dec 8–22 31 Dec 7–22, 1 Jan 9–22 |
-| Ylläs area: [S-market Kolari](https://www.s-kaupat.fi/myymala/s-market-kolari/644409864) | 25 Dec 11–19, 26 Dec 9–21 31 Dec 7–21, 1 Jan 9–21 |
-| Muonio: [S-market Muonio](https://www.s-kaupat.fi/myymala/s-market-muonio/726522643) | 25 Dec 11–19, 26 Dec 10–21 31 Dec 8–21, 1 Jan 10–21 |
-| Inari: [Sale Inari](https://www.s-kaupat.fi/myymala/sale-inari/725917623) | 25 Dec 11–19, 26 Dec 9–21 31 Dec 9–21, 1 Jan 9–21 |
-| Ivalo: [S-market Ivalo](https://www.s-kaupat.fi/myymala/s-market-ivalo/502098866) | 25 Dec 11–19, 26 Dec 9–21 31 Dec 7–21, 1 Jan 9–22 |
-| Ruka: [Sale Ruka](https://www.s-kaupat.fi/myymala/sale-ruka/517608261) | 25 Dec 12–18, 26 Dec 12–18 31 Dec and 1 Jan: see the shop’s page |
-| Sodankylä: [S-market Sodankylä](https://www.s-kaupat.fi/myymala/s-market-sodankyla/590782637) | 25 Dec 11–19, 26 Dec 9–22 31 Dec 6:30–21, 1 Jan 9–22 |
-
-Times are from the shops’ own pages, checked in December 2026; S-group shops (Prisma, S-market, Sale) on 24 December. More: [Alko](https://www.alko.fi/en/services/shopping-alko-store/opening-hours), [HOK-Elanto (Helsinki region, in Finnish)](https://hok-elanto.fi/artikkeli/joulun-ja-uuden-vuoden-aukioloajat-2026), hundreds of other shops by town (in Finnish) and [New Year’s Eve fireworks by town (in English)](https://uutistenlukija.fi/oppaat/uudenvuoden-ilotulitukset-2026/#in-english).
-
 ## Joukkoliikenne jouluna 2026 kaupungeittain
 
 Bussit, ratikat ja lähijunat kulkevat jouluna 2026 poikkeusaikatauluilla. Jouluaattona to 24.12. liikenne loppuu monessa kaupungissa jo iltapäivällä, ja joulupäivänä pe 25.12. useassa kaupungissa ei kulje busseja lainkaan. Tiedot ovat liikennöitsijöiden ja kaupunkien omilta sivuilta; tarkista oman linjasi lähtö reittioppaasta.

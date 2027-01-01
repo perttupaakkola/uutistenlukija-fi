@@ -4,7 +4,9 @@
 - Päivitetty: 2026-12-31
 - Ensisijainen lähde: [Kaupunkien ja järjestäjien ilmoitukset; lähde jokaisen kohdan lopussa](https://tapahtumat.hel.fi/fi/tapahtumat/helsinki:agqnqjjfku)
 
-Uudenvuoden ilotulitukset ovat ohi. Uudenvuodenpäivänä perjantaina 1.1.2027 on konsertteja, tansseja, luistelua ja muita tapahtumia: ajat ja paikat ovat heti alla paikkakunnittain. Useimmat ruokakaupat ovat auki, mutta moni kauppakeskus on kiinni.
+Oppaan viimeinen tapahtumapäivä oli 1.1.2027.
+
+Uudenvuoden 2026–2027 tapahtumat ovat päättyneet. Loppiainen on keskiviikkona 6.1.2027, ja koulut alkavat kunnasta riippuen 4.–11.1.2027.
 
 ## Tapahtumat lyhyesti
 
@@ -751,42 +753,6 @@ Vuodenvaihteen jälkeen kotiin pääsee joukkoliikenteellä ainakin Helsingin se
 
 Tiedot on luettu liikennöitsijöiden ja kaupunkien sivuilta 27.12.2026. Uudenvuodenpäivänä 1.1.2027 useimmissa kaupungeissa ajetaan sunnuntain vuorot.
 
-## Uudenvuodenpäivän tapahtumat pe 1.1.2027 paikkakunnittain
-
-Uudenvuodenpäivänä perjantaina 1.1.2027 on ainakin 21 yleisölle avointa tapahtumaa 18 paikkakunnalla. Päivä on yleinen vapaapäivä: useimmat ruokakaupat ovat auki, mutta moni museo ja kauppakeskus on kiinni. Tiedot on tarkistettu järjestäjien ja tapahtumapaikkojen sivuilta 23.–31.12.2026. Lista ei ole täydellinen, ja liput voivat loppua.
-
-### Konsertit uudenvuodenpäivänä
-
-- **Helsinki**, Musiikkitalo: klo 16–18 Uruilla uuteen vuoteen: urkuri Thomas Ospital, 12,50–59 €. ([Musiikkitalo](https://musiikkitalo.fi/konsertit-ja-tapahtumat/uruilla-uuteen-vuoteen-thomas-ospital-1-1-2027))
-- **Helsinki**, Temppeliaukion kirkko: klo 18–19.30 Uuden Vuoden Konsertti 2027. Maksuton, käsiohjelma 10 €. ([Kansan Sivistysrahasto](https://sivistysrahasto.fi/uuden-vuoden-konsertti-2027))
-- **Imatra**, Kulttuuritalo Virta: klo 18 Imatran Uudenvuoden Gaala: Angelika Klas, Maria Lund ja Tero Harjunniemi, alkaen 45,50 €. Toinen esitys la 2.1. ([Kulttuuritalo Virta](https://kulttuuritalovirta.fi/event/imatra-uudenvuoden-gaala-3))
-- **Imatra**, Valtionhotellin puisto: klo 17 SounDome-jääsoitinkonsertti, myös pe 1.1. ja la 2.1. klo 17. ([Imatran Valtionhotelli](https://imatranvaltionhotelli.fi/soundome))
-- **Kittilä**, Marian kappeli, Levi: klo 19 Hyvää uuttavuotta! -konsertti. Vapaa pääsy. ([Visit Levi](https://www.levi.fi/tapahtumat/hyvaa-uuttavuotta-konsertti/))
-- **Kolari**, Pyhän Laurin kappeli, Äkäslompolo: klo 20–21.15 Matalataajuuksia: Miikka Kallio ja Jakke Saarinen. Lisäkonserttikin on loppuunmyyty, eikä ovelta myydä lippuja. ([Biletti](https://biletti.fi/e/matalataajuuksia-miikka-kallio-jakke-saarinen-lisakonsertti-akaslompolo))
-- **Kuhmo**, Kuhmo-talo: klo 18–19.30 Carvalacciduon uudenvuodenpäivän konsertti, 15 €. ([Kuhmon kaupunki](https://www.kuhmo.fi/uusivuosi-kuhmossa-nain-vuosi-2027-otetaan-vastaan/), [Kainuun tapahtumakalenteri](https://www.tapahtumienkainuu.fi/fi-FI/page/6b06dfd0661ad3000734f9d0))
-- **Pori**, Fiini: klo 12.15 Wienin filharmonikkojen konsertti suorana salin isolta näytöltä. Maksuton, ei ennakkoilmoittautumista. ([Porin tapahtumakalenteri](https://tapahtumat.pori.fi/tapahtuma/systemsmqk3s7kfk))
-
-### Tanssit ja bileet uudenvuodenpäivänä
-
-- **Jyväskylä**, Keljon Tapiola: klo 13–16.30 uudenvuodenpäivän päivätanssit, Pepe Niilahti (Keljonkankaantie 10). 15 €, sisältää pullakahvit. ([Jyväskylän tapahtumakalenteri](https://kalenteri.jyvaskyla.fi/tapahtuma/49d22794-808e-4cb6-8a53-f5b7945b6ed0))
-- **Jämsä**, Himos Areena: kolme bileiltaa: to 31.12. Korelon, pe 1.1. Playa ja la 2.1. Dog Hustlers, yhteislippu 60 €. Tarkista kellonaika järjestäjältä. ([Himos ravintolat](https://himosravintolat.fi/himosareena/uusivuosi/))
-- **Kauhajoki**, Aronkeidas: klo 19.30–23.30 Saija Tuupanen & eXmiehet sekä Leif Mäntyniemi & Humppaveijot, 25 €. ([Tanssi.net](https://tanssi.net/cal/events/2027/01/01/), [MagnumLive, keikkakalenteri](https://magnumlive.fi/keikkakalenteri/))
-- **Kauhava**, Härmän Kylpylä: klo 20.30–00.30 Petri Forsman & Kari Kynnysmaa, 12 €. Ikäraja 18. ([Härmän Kylpylän lipunmyynti](https://harmankylpyla.seat4.me/tapahtuma/harman-kylpyla/petri-forsman-kari-kynnysmaa-2027))
-- **Lahti**, Ahtialan seurantalo: klo 13–16 päivätanssit, Timo Lahtimo & Väriloisto (Ahtialantie 137). 12 €, vain käteinen. ([Ahtialan nuorisoseura](https://www.ahtialannuorisoseura.fi/tapahtumat/))
-- **Lapinlahti**, Alapitkän nuorisoseurantalo: klo 15–19 Henri Jokinen & Desirée (Räsäläntie 3), 20 €, 15–20-vuotiaat 15 €. ([Lapinlahti.net, tapahtumat](https://lapinlahti.net/lapinlahti/tapahtumia.php))
-- **Nokia**, Kerhola: klo 17–22 uudenvuodenpäivän juhlapäivätanssit, Weranta. ([Tanssiin.fi](https://www.tanssiin.fi/tanssilavat/kerhola), [MagnumLive, keikkakalenteri](https://magnumlive.fi/keikkakalenteri/))
-- **Salo**, Halikon nuorisoseura: klo 18–20.45 Taina Laiho, Katriina Rainio ja Timo Rautala, 15 €. ([Tanssiin.fi](https://www.tanssiin.fi/tanssilavat/halikon-nuorisoseura/))
-- **Sastamala**, Häijään Krouvi: klo 20–24 Keiski & ENO, 25 €. ([Gramofoni](https://gramofoni.fi/tanssipaikat/haijaan-krouvi))
-- **Somero**, Teeriharju: klo 19 Energia, 20 €. ([Teeriharju](https://teeriharju.fi/))
-
-### Luistelua, ulkoilua ja muuta ohjelmaa
-
-- **Nokia**, Nokian jäähalli: klo 13–14.45 yleisöluistelu hallissa 1 ja klo 15–17 mailavuoro. ([Nokian Jäähalli](https://nokianjaahalli.fi/yleisoluistelut/))
-- **Raisio**, Kerttulan liikuntahalli: klo 13–15.30 uudenvuodenpäivän kävely Pähkinämäkeen. Yhteislähtö klo 13 hallin edestä (Kisakatu 4), majalla pientä tarjoilua. ([Suomen Latu, Raision Rinkka](https://www.suomenlatu.fi/tapahtumat/uudenvuodenkavely/))
-- **Turku**, arkkipiispantalo: klo 14–16 arkkipiispan uudenvuodenpäivän vastaanotto: musiikkia, kahvit ja tutustumista taloon (Piispankatu 9). Avoin kaikille. ([Turun arkkipiispa](https://www.arkkipiispa.fi/tapahtumat/arkkipiispan-uudenvuodenpaivan-vastaanotto/))
-
-[Kauppojen aukioloajat uudenvuodenpäivänä](https://uutistenlukija.fi/oppaat/joulu-2026/#aukioloajat)
-
 ## Uudenvuoden tanssit, konsertit ja lasten juhlat paikkakunnittain 2026–2027
 
 Tähän on koottu 157 yleisölle avointa uudenvuoden tapahtumaa 83 paikkakunnalta: lasten juhlia, tansseja, konsertteja ja hartauksia. Tapahtumat ovat torstaina 31.12.2026, ellei kohdassa ole muuta päivää. Tiedot on tarkistettu järjestäjien, kuntien, tapahtumapaikkojen ja esiintyjien sivuilta 23.–31.12.2026. Lista ei ole täydellinen, ja liput voivat loppua, joten tarkista tilanne järjestäjältä ennen lähtöä. Ilotulitusten ajat ovat yllä olevassa taulukossa.
@@ -1481,6 +1447,7 @@ Mämmen kylän suuri ilotulitusnäytös on maksullinen, ja järjestäjän mukaan
 
 ## Jatka lukemista
 
+- [Loppiaisen tapahtumat 6.1.2027](https://uutistenlukija.fi/oppaat/joulu-2026/)
 - [Arkipyhät 2027](https://uutistenlukija.fi/oppaat/pyhapaivat-2027/)
 - [Joulumarkkinat 2026](https://uutistenlukija.fi/oppaat/joulumarkkinat-2026/)
 - [Kauneimmat Joululaulut 2026](https://uutistenlukija.fi/oppaat/kauneimmat-joululaulut-2026/)
