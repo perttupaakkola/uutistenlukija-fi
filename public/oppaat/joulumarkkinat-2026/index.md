@@ -655,7 +655,6 @@ Päivät on koottu järjestäjien ja kaupunkien julkaisemista tiedoista lokakuus
 ## Jatka lukemista
 
 - [Kauneimmat Joululaulut 2026](https://uutistenlukija.fi/oppaat/kauneimmat-joululaulut-2026/)
-- [Kauppojen aukioloajat uutenavuotena](https://uutistenlukija.fi/oppaat/joulu-2026/)
 - [Kotimaan uutiset](https://uutistenlukija.fi/categories/kotimaa/)
 - [Avoimet ovet 2027](https://uutistenlukija.fi/oppaat/avoimet-ovet-2027/)
 - [Joulukuusen keräys 2027](https://uutistenlukija.fi/oppaat/joulukuusen-kerays-2027/)

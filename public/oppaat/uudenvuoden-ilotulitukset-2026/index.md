@@ -1481,7 +1481,6 @@ Mämmen kylän suuri ilotulitusnäytös on maksullinen, ja järjestäjän mukaan
 
 ## Jatka lukemista
 
-- [Kauppojen aukioloajat uutenavuotena](https://uutistenlukija.fi/oppaat/joulu-2026/)
 - [Arkipyhät 2027](https://uutistenlukija.fi/oppaat/pyhapaivat-2027/)
 - [Joulumarkkinat 2026](https://uutistenlukija.fi/oppaat/joulumarkkinat-2026/)
 - [Kauneimmat Joululaulut 2026](https://uutistenlukija.fi/oppaat/kauneimmat-joululaulut-2026/)
