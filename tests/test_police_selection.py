@@ -75,10 +75,10 @@ class PoliceSelectionTests(unittest.TestCase):
         def add(hours, value):
             db.execute('INSERT INTO jobs VALUES (?,?)', ((now - timedelta(hours=hours)).isoformat(), json.dumps(value)))
         add(30, story), add(5, story), add(2, packet(RELEASES['pick'][0], 'kuopio'))
-        self.assertTrue(selection.police_available(store, story, now.timestamp()))
+        self.assertTrue(selection.available_today(store, 'police', story, now.timestamp()))
         add(1, story)
-        self.assertFalse(selection.police_available(store, story, now.timestamp()))
-        self.assertTrue(selection.police_available(store, packet(RELEASES['pick'][0], 'kuopio'), now.timestamp()))
+        self.assertFalse(selection.available_today(store, 'police', story, now.timestamp()))
+        self.assertTrue(selection.available_today(store, 'police', packet(RELEASES['pick'][0], 'kuopio'), now.timestamp()))
 
 
 if __name__ == '__main__':

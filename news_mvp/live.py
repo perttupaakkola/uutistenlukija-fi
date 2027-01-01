@@ -379,10 +379,9 @@ def _live_tick(config_path):
                     candidates.append((None, packet, failure_key, job_id))
                     break
 
-            # 1 Jan 2027: Kela's breach scored 7, so the reader was not asked; then the breach limit refused
-            # Kela and the round ended empty. Only a story that can still be taken makes reading needless.
-            if unread and not any(row[0] and row[0].total >= 7 and not selection.spent_limit(store, row[1], time.time())
-                                  for row in candidates):
+            # Read also beside a strong story: what nobody has read was held 6 h as if judged, and missed the
+            # day's next place (Helsinki's invoice leak, 1 Jan 2027). Each text is read only once.
+            if unread:
                 now = time.time()
                 try:
                     reader = hermes_model(config)

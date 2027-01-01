@@ -92,14 +92,14 @@ class SportsSources(unittest.TestCase):
         db=sqlite3.connect(':memory:');self.addCleanup(db.close)
         db.execute('CREATE TABLE jobs (created_at TEXT,packet TEXT)');store=SimpleNamespace(db=db)
         packet=self.packet();now=NOW.timestamp()
-        self.assertTrue(selection.sports_available(store,packet,now))
+        self.assertTrue(selection.available_today(store, 'sports', packet,now))
         db.execute('INSERT INTO jobs VALUES (?,?)',('2026-12-22T23:59:00+00:00',json.dumps(packet)))
-        self.assertFalse(selection.sports_available(store,packet,now))
-        self.assertTrue(selection.sports_available(store,self.packet(provider='sttinfo'),now))
-        self.assertTrue(selection.sports_available(store,packet,now+86400))
+        self.assertFalse(selection.available_today(store, 'sports', packet,now))
+        self.assertTrue(selection.available_today(store, 'sports', self.packet(provider='sttinfo'),now))
+        self.assertTrue(selection.available_today(store, 'sports', packet,now+86400))
         db.execute('DELETE FROM jobs');packet['fixture']=True
         db.execute('INSERT INTO jobs VALUES (?,?)',(NOW.isoformat(),json.dumps(packet)))
-        self.assertTrue(selection.sports_available(store,self.packet(),now))
+        self.assertTrue(selection.available_today(store, 'sports', self.packet(),now))
 
     def test_controller_rechecks_the_sports_cap_and_idempotent_retry(self):
         from news_mvp.controller import ingest

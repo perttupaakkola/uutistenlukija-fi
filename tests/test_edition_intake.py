@@ -303,13 +303,37 @@ class Admission(LocalState):
              "language": "fi", "already_told": False, "quote": "valtuuttanut Puolustusvoimat hankkimaan uuden",
              "why": "Defence purchase"}]}
         _, ingest, model = self.read_round(reading, kela)
-        model.call.assert_not_called()  # the strong story can be taken: no need to read further
+        # The strong story wins, and the other one has still been read: it may take the day's next place.
         self.assertTrue(ingest.call_args.args[1]["story_key"].endswith("kela"))
+        model.call.assert_called_once()
+        radar = "https://example.invalid/radar"
+        self.assertEqual(self.store.db.execute(
+            "SELECT outcome FROM editorial_selection WHERE url=?", (radar,)).fetchone()[0], "candidate")
+        self.assertNotIn(radar, selection.recent_holds(self.store, BASE.timestamp() + 1))
         self.setUp()
         with patch.object(selection, "BREACH_PER_DAY", 0):
             _, ingest, model = self.read_round(reading, kela)
         model.call.assert_called_once()
         self.assertTrue(ingest.call_args.args[1]["story_key"].endswith("radar"))
+
+    def test_a_release_refused_by_a_daily_limit_returns_when_the_limit_has_room(self):
+        # 1 Jan 2027: two breach stories of 31 Dec 09:28 and 12:08 UTC refused Kela's at 06:48; the next place
+        # opened at 09:28, but the hold of 6 h would have kept Kela out of it.
+        for name, hours in (("first", 20), ("second", 18)):
+            self.store.admit(packet(name, "sttinfo", "Kelan sisäiseen tietojärjestelmään tehty tietomurto – henkilöstön "
+                                    "tietoja vaarantunut", "Kelan sisäiseen tietojärjestelmään on kohdistunut tietomurto, "
+                                    "jonka seurauksena henkilökunnan tietoja on vaarantunut ja tietoja on voinut vuotaa "
+                                    "ulkopuoliselle taholle."), (BASE - timedelta(hours=hours)).isoformat())
+        now = BASE.timestamp()
+        self.assertTrue(selection.limit_full(self.store, "breach", now))
+        selection.recent_holds(self.store, now)  # makes the table
+        selection.record(self.store, "kela", "https://example.invalid/kela", now, "held", reason="breach-daily-limit")
+        selection.record(self.store, "x", "https://example.invalid/new-limit", now, "held", reason="unknown-daily-limit")
+        selection.record(self.store, "y", "https://example.invalid/judged", now, "held", reason="below-threshold")
+        everything = {"https://example.invalid/" + n for n in ("kela", "new-limit", "judged")}
+        self.assertEqual(selection.recent_holds(self.store, now + 3.9 * 3600), everything)
+        self.assertEqual(selection.recent_holds(self.store, now + 4 * 3600 + 1),
+                         everything - {"https://example.invalid/kela"})
 
     def test_a_silent_reader_never_stops_the_round(self):
         for error in (ModelUnavailable("login"), subprocess.TimeoutExpired("hermes", 150), ValueError("bad JSON"),

@@ -76,6 +76,8 @@ def recent_holds(store, now):
     """Give alternate feed entries a turn. A hold is neither a failure nor a job.
 
     A release that nobody has read, because the reader failed, was not judged and comes back sooner.
+    So does one that only a daily limit refused, when the limit has room: on 1 Jan 2027 Kela's breach
+    would have slept over the day's next free place.
     """
     with store.db:
         store.db.execute("""CREATE TABLE IF NOT EXISTS editorial_selection (
@@ -83,7 +85,7 @@ def recent_holds(store, now):
             url TEXT NOT NULL, detail TEXT NOT NULL)""")
         store.db.execute("DELETE FROM editorial_selection WHERE outcome!='admitted' AND checked<?",
                          (now - 7 * 86400,))
-    held = set()
+    held, full = set(), {}
     for url, checked, raw in store.db.execute(
             "SELECT url,checked,detail FROM editorial_selection WHERE outcome='held' AND checked>?",
             (now - 6 * 3600,)):
@@ -91,6 +93,12 @@ def recent_holds(store, now):
         if (detail.get("reason") == "unread" and detail.get("unread_tries", 0) < story_reader.TRIES
                 and checked <= now - story_reader.RETRY):
             continue
+        name = detail.get("reason", "").removesuffix(LIMIT)
+        if name != detail.get("reason", "") and name in daily_limits():
+            if name not in full:
+                full[name] = limit_full(store, name, now)
+            if not full[name]:
+                continue
         held.add(url)
     return held
 
@@ -151,43 +159,8 @@ def headline_hold(recipe):
     return consequence.hold(title)
 
 
-POLICE_PER_DAY = 2
-
-
-def police_available(store, packet, now):
-    """At most two police stories in 24 h: the paper is a broad one, not a crime page."""
-    if not consequence.is_police((packet.get('publication_basis') or {}).get('provider')):
-        return True
-    current = datetime.fromtimestamp(now, timezone.utc)
-    since = current - timedelta(hours=24)
-    count = 0
-    for created_at, raw in store.db.execute(
-            'SELECT created_at,packet FROM jobs WHERE created_at>=?',
-            ((since.date() - timedelta(days=1)).isoformat(),)):
-        prior = json.loads(raw)
-        count += (prior.get('fixture') is not True and since < timestamp(created_at) <= current and
-                  consequence.is_police((prior.get('publication_basis') or {}).get('provider')))
-    return count < POLICE_PER_DAY
-
-
-BREACH_PER_DAY = 2
-
-
-def breach_available(store, packet, now):
-    """At most two breach stories in 24 h. In December 2026 one supplier's breach (Basware) was reported
-    by a dozen cities and welfare areas, each in a release of its own that is news where it lives."""
-    if not consequence.breach_story(packet):
-        return True
-    current = datetime.fromtimestamp(now, timezone.utc)
-    since = current - timedelta(hours=24)
-    count = 0
-    for created_at, raw in store.db.execute(
-            'SELECT created_at,packet FROM jobs WHERE created_at>=?',
-            ((since.date() - timedelta(days=1)).isoformat(),)):
-        prior = json.loads(raw)
-        count += (prior.get('fixture') is not True and since < timestamp(created_at) <= current and
-                  bool(consequence.breach_story(prior)))
-    return count < BREACH_PER_DAY
+def police_story(packet):
+    return consequence.is_police((packet.get('publication_basis') or {}).get('provider'))
 
 
 def routine_weather(packet):
@@ -195,23 +168,6 @@ def routine_weather(packet):
     if (packet.get('publication_basis') or {}).get('provider') != 'fmi-warnings':
         return False
     return not consequence.is_severe_fmi((packet.get('sources') or [{}])[0], packet)
-
-
-def weather_available(store, packet, now):
-    """At most one yellow notice in 24 h: on 27 Dec 2026 three of them, each for a later day, took
-    three of the five daily stories while a fatal crash waited. The day's forecast is on its own page."""
-    if not routine_weather(packet):
-        return True
-    current = datetime.fromtimestamp(now, timezone.utc)
-    since = current - timedelta(hours=24)
-    for created_at, raw in store.db.execute(
-            'SELECT created_at,packet FROM jobs WHERE created_at>=?',
-            ((since.date() - timedelta(days=1)).isoformat(),)):
-        prior = json.loads(raw)
-        if (prior.get('fixture') is not True and since < timestamp(created_at) <= current
-                and routine_weather(prior)):
-            return False
-    return True
 
 
 def sports_packet(packet):
@@ -222,29 +178,49 @@ def sports_packet(packet):
             sports_federation(sources[0].get('publisher', '').removesuffix(' / ePressi')))
 
 
-def sports_available(store, packet, now):
-    """Reserve at most one sports admission in 24 h, counting failed/retried slots."""
-    if not sports_packet(packet):
-        return True
+POLICE_PER_DAY = 2
+BREACH_PER_DAY = 2
+
+
+def daily_limits():
+    """Kinds of story that may take only so many places in 24 h, failed and retried ones included.
+
+    Police: the paper is a broad one, not a crime page. Breach: in December 2026 one supplier's breach
+    (Basware) was reported by a dozen cities and welfare areas, each in a release of its own that is news
+    where it lives. Weather: on 27 Dec 2026 three yellow notices, each for a later day, took three of the
+    five daily stories while a fatal crash waited. The day's forecast is on its own page.
+    """
+    return {'sports': (sports_packet, 1), 'weather': (routine_weather, 1),
+            'police': (police_story, POLICE_PER_DAY), 'breach': (consequence.breach_story, BREACH_PER_DAY)}
+
+
+def limit_full(store, name, now):
+    matches, cap = daily_limits()[name]
     current = datetime.fromtimestamp(now, timezone.utc)
     since = current - timedelta(hours=24)
+    count = 0
     for created_at, raw in store.db.execute(
             'SELECT created_at,packet FROM jobs WHERE created_at>=?',
             ((since.date() - timedelta(days=1)).isoformat(),)):
         prior = json.loads(raw)
-        if (prior.get('fixture') is not True and since < timestamp(created_at) <= current
-                and sports_packet(prior)):
-            return False
-    return True
+        count += (prior.get('fixture') is not True and since < timestamp(created_at) <= current
+                  and bool(matches(prior)))
+    return count >= cap
+
+
+def available_today(store, name, packet, now):
+    return not daily_limits()[name][0](packet) or not limit_full(store, name, now)
+
+
+LIMIT = '-daily-limit'
 
 
 def spent_limit(store, packet, now):
     """The daily limit that refuses this story now, or ''."""
-    for name, available in (("sports", sports_available), ("weather", weather_available),
-                            ("police", police_available), ("breach", breach_available)):
-        if not available(store, packet, now):
-            return name + "-daily-limit"
-    return ""
+    for name in daily_limits():
+        if not available_today(store, name, packet, now):
+            return name + LIMIT
+    return ''
 
 
 def rank(candidates):

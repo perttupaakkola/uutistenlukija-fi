@@ -88,10 +88,10 @@ class BreachAnyWordingTests(unittest.TestCase):
         def add(hours, value):
             db.execute('INSERT INTO jobs VALUES (?,?)', ((now - timedelta(hours=hours)).isoformat(), json.dumps(value)))
         add(30, story), add(5, story), add(2, other)
-        self.assertTrue(selection.breach_available(store, story, now.timestamp()))
+        self.assertTrue(selection.available_today(store, 'breach', story, now.timestamp()))
         add(1, story)
-        self.assertFalse(selection.breach_available(store, story, now.timestamp()))
-        self.assertTrue(selection.breach_available(store, other, now.timestamp()))
+        self.assertFalse(selection.available_today(store, 'breach', story, now.timestamp()))
+        self.assertTrue(selection.available_today(store, 'breach', other, now.timestamp()))
 
 
 if __name__ == '__main__':

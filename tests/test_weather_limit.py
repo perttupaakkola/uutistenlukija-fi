@@ -26,7 +26,7 @@ class WeatherLimit(unittest.TestCase):
         self.store.db.execute('INSERT INTO jobs VALUES (?,?)', ((NOW - timedelta(hours=hours)).isoformat(), json.dumps(value)))
 
     def free(self, value):
-        return selection.weather_available(self.store, value, NOW.timestamp())
+        return selection.available_today(self.store, 'weather', value, NOW.timestamp())
 
     def test_the_second_yellow_notice_of_the_day_waits(self):
         self.add(25, notice('2026-12-28'))
