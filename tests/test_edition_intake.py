@@ -298,6 +298,27 @@ class Admission(LocalState):
                 self.assertEqual([e["provider"] for e in result["errors"]], ["story-reader"])
                 ingest.assert_not_called()
 
+    def test_a_release_the_reader_failed_on_comes_back_but_not_for_ever(self):
+        # 1 Jan 2027: the reader was cut off and the release was held 6 h as if it had been judged.
+        late = subprocess.TimeoutExpired("hermes", 150)
+        url = "https://example.invalid/radar"
+        for tries in (1, 2, 3):
+            self.read_round(late)
+            detail, checked = self.store.db.execute("SELECT detail,checked FROM editorial_selection").fetchone()
+            self.assertEqual((json.loads(detail)["reason"], json.loads(detail)["unread_tries"]), ("unread", tries))
+            self.assertIn(url, selection.recent_holds(self.store, checked + 1700))
+            self.assertEqual(url in selection.recent_holds(self.store, checked + 1900), tries == 3)
+            self.assertNotIn(url, selection.recent_holds(self.store, checked + 6 * 3600 + 1))
+            with self.store.db:  # the clock of these rounds stands still: move the row into the past instead
+                self.store.db.execute("UPDATE editorial_selection SET checked=checked-?", (1900 if tries < 3 else 21700,))
+        result, ingest, _ = self.read_round(lambda role, request: {"readings": [
+            {"n": 1, "verdict": "not_news", "reach": 0, "urgency": 0, "usefulness": 0, "status": "new", "sensitive": [],
+             "language": "fi", "already_told": False, "quote": "", "why": "Reminder"}]})
+        ingest.assert_not_called()
+        detail, checked = self.store.db.execute("SELECT detail,checked FROM editorial_selection").fetchone()
+        self.assertEqual(json.loads(detail)["reason"], "below-threshold")
+        self.assertIn(url, selection.recent_holds(self.store, checked + 1900))
+
     def test_synthetic_official_collector_filters_before_web_and_preserves_receipt(self):
         from news_mvp import official
         url = "https://www.hel.fi/fi/uutiset/test-library"

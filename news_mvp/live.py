@@ -281,6 +281,7 @@ def _live_tick(config_path):
             collection_excluded=store.collection_failure_urls(time.time())
             if reviewed:
                 collection_excluded |= selection.recent_holds(store, time.time())
+                unread_tries = selection.unread_tries(store)
                 excluded, events = selection.inventory(store)
                 excluded.update(collection_excluded)
                 last=store.db.execute('SELECT packet FROM jobs ORDER BY created_at DESC,rowid DESC LIMIT 1').fetchone()
@@ -391,6 +392,11 @@ def _live_tick(config_path):
                     errors.append({'provider': 'story-reader', 'stage': 'selection',
                                    'url': 'held-releases', 'error': safe_error(error)})
                 for packet, failure_key, job_id in unread:
+                    if story_reader.reading(store, packet) is None:
+                        # Not judged, so not held for hours like a release that was.
+                        selection.record(store, job_id, failure_key, time.time(), 'held', reason='unread',
+                                         unread_tries=unread_tries.get(job_id, 0) + 1)
+                        continue
                     decision = decide(packet, time.time(), events)
                     if decision.eligible:
                         selection.record(store, job_id, failure_key, time.time(), 'candidate', decision)

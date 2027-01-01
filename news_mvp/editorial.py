@@ -320,12 +320,42 @@ class HermesModel:
     RETRY_PAUSE_SECONDS = 15
     MAX_DIAGNOSTIC_FILES = 50
 
+    # 1 Jan 2027: after each Hermes update the first command in a profile checks that profile's whole
+    # history file before it does anything else (168 s for 1.5 GB). The story reader's 150 s ran out
+    # before the model was asked, and a killed check starts over on the next command. So a command that
+    # asks no model goes first, on a clock of its own, whenever the installed version is new to us.
+    PREPARE_SECONDS = 900
+    _prepared = None
+
     def __init__(self, executable, timeout=300, diagnostics_dir=None):
         # 300s default: a real render measured 208s end to end on 2026-09-18, and the old
         # 180s cap killed the writer call on substantive articles ("TimeoutExpired").
         self.executable, self.timeout = executable, timeout
         self.diagnostics_dir = Path(diagnostics_dir) if diagnostics_dir else None
         self.receipts = []
+
+    def _installed_version(self):
+        root = Path(self.executable).parents
+        if len(root) < 3 or not (root[2] / ".git").exists():
+            return None
+        try:
+            done = subprocess.run(["git", "-C", str(root[2]), "rev-parse", "HEAD"],
+                                  text=True, capture_output=True, timeout=10)
+        except (OSError, subprocess.SubprocessError):
+            return None
+        return done.stdout.strip() or None if done.returncode == 0 else None
+
+    def _prepare(self, env):
+        """Let Hermes finish its after-update work outside the answer's time limit."""
+        version = self._installed_version()
+        if version is None or version == HermesModel._prepared:
+            return
+        try:
+            subprocess.run([self.executable, "--profile", "news-mvp", "sessions", "stats"], text=True,
+                           capture_output=True, timeout=self.PREPARE_SECONDS, cwd=ROOT, env=env)
+        except subprocess.TimeoutExpired:
+            raise ModelUnavailable("Hermes is still doing its after-update work; story kept for retry") from None
+        HermesModel._prepared = version
 
     def _record_failure(self, role, result, elapsed, retried):
         """Keep a private, redacted tail of the CLI's own words for a failed call.
@@ -383,10 +413,16 @@ class HermesModel:
         # Supported profile auth fallback reads the existing shared OAuth store.
         env = {k: os.environ[k] for k in ("HOME", "PATH", "LANG", "LC_ALL", "TZ", "TERM") if k in os.environ}
         env["PYTHONDONTWRITEBYTECODE"] = "1"
+        self._prepare(env)
         def run():
             started = time.monotonic()
-            done = subprocess.run(command, input=prompt, text=True, capture_output=True,
-                                  timeout=self.timeout, cwd=ROOT, env=env)
+            try:
+                done = subprocess.run(command, input=prompt, text=True, capture_output=True,
+                                      timeout=self.timeout, cwd=ROOT, env=env)
+            except subprocess.TimeoutExpired as late:
+                said = [x.decode(errors="replace") if isinstance(x, bytes) else x for x in (late.stdout, late.stderr)]
+                self._record_failure(role, subprocess.CompletedProcess(command, None, *said), self.timeout, False)
+                raise
             return done, time.monotonic() - started
         result, elapsed = run()
         if (result.returncode and elapsed < self.FAST_FAILURE_SECONDS

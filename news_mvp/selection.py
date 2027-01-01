@@ -3,7 +3,7 @@ import json
 from dataclasses import asdict
 from datetime import datetime, timedelta, timezone
 
-from . import consequence
+from . import consequence, story_reader
 from .editorial import timestamp
 
 
@@ -66,26 +66,44 @@ def available(store, config, now):
     return True
 
 
+def unread_tries(store):
+    """How many times in a row the story reader has failed on each release."""
+    return {row[0]: json.loads(row[1]).get("unread_tries", 0) for row in store.db.execute(
+        "SELECT identity,detail FROM editorial_selection WHERE outcome='held'")}
+
+
 def recent_holds(store, now):
-    """Give alternate feed entries a turn. A hold is neither a failure nor a job."""
+    """Give alternate feed entries a turn. A hold is neither a failure nor a job.
+
+    A release that nobody has read, because the reader failed, was not judged and comes back sooner.
+    """
     with store.db:
         store.db.execute("""CREATE TABLE IF NOT EXISTS editorial_selection (
             identity TEXT PRIMARY KEY, checked REAL NOT NULL, outcome TEXT NOT NULL,
             url TEXT NOT NULL, detail TEXT NOT NULL)""")
         store.db.execute("DELETE FROM editorial_selection WHERE outcome!='admitted' AND checked<?",
                          (now - 7 * 86400,))
-    return {row[0] for row in store.db.execute(
-        "SELECT url FROM editorial_selection WHERE outcome='held' AND checked>?",
-        (now - 6 * 3600,))}
+    held = set()
+    for url, checked, raw in store.db.execute(
+            "SELECT url,checked,detail FROM editorial_selection WHERE outcome='held' AND checked>?",
+            (now - 6 * 3600,)):
+        detail = json.loads(raw)
+        if (detail.get("reason") == "unread" and detail.get("unread_tries", 0) < story_reader.TRIES
+                and checked <= now - story_reader.RETRY):
+            continue
+        held.add(url)
+    return held
 
 
-def record(store, identity, url, now, outcome, decision=None, reason=""):
+def record(store, identity, url, now, outcome, decision=None, reason="", unread_tries=0):
     detail = {}
     if decision:
         detail = dict(asdict(decision), score=decision.total)
         reason = reason or decision.rejection or ("below-threshold" if not decision.eligible else "")
     if reason:
         detail["reason"] = reason
+    if unread_tries:
+        detail["unread_tries"] = unread_tries
     with store.db:
         store.db.execute("""INSERT OR REPLACE INTO editorial_selection
                          (identity,checked,outcome,url,detail) VALUES (?,?,?,?,?)""",
