@@ -4,159 +4,149 @@
   "origin": "https://uutistenlukija.fi",
   "ga4_id": "G-35XERS8V6J",
   "source_commit": "061b2da7c869ce935342425ad1c75fd8bccbbaab",
-  "job_id": "b6322beca5eebeea92c22c9355967f8c9455d3df702281107e4fc3b79f44cf90",
-  "packet_sha256": "40b67508f5470cc5b6a2e13a71f4dc7ae59df238922e8d9bda841c37ae7e995a",
-  "draft_sha256": "311988d7284439a36dfcd948ce0fcca88750738b2c7f3222756bdd952c222a85",
+  "job_id": "e12fb1d1064ee42d21691297bed9cf1065881a849d44fd4a2b6f0c16ffee8d33",
+  "packet_sha256": "fb35b7458d10ca19234905c26b979dc93a6050a1813ef96fadd898890a86d88e",
+  "draft_sha256": "16c3e3725cb543013fe58f541fb04e19013196ba8ed07b17aa1c213f1d8914b8",
   "image_sha256": null,
   "text_only": {
     "policy": "official-text-v1",
     "policy_sha256": "e6e187c894b26bbafe14e2ba7f64b4f68d69be7673a929c4121d9b8e39e6e838",
-    "provenance_sha256": "ab0ca29a25b3a9e854ab91cecfc9cdabb4ac48b1fcaafbc53592252769e540aa"
+    "provenance_sha256": "ca6a3c8a47ac5933e8abdc60f3ab3202dab2593b12a92625420618cf60eb8a5a"
   },
   "stock_image": {
-    "alt": "Kuvituskuva: Metallisessa laitekaapissa on riveittäin laitteisiin kytkettyjä verkkokaapeleita ja pieniä merkkivaloja vihreässä valaistuksessa.",
+    "alt": "Kuvituskuva: Oranssi lankakerä, vihreää lankaa, neulepuikkoja ja monivärisiä neuloksia on puisella pöydällä.",
     "caption": "Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.",
     "classifier_output": {
       "category": "Kotimaa",
       "concepts": [
         {
-          "depictable_scene": "Kelan pääkonttorin punatiilinen julkisivu ja ikkunarivit Helsingin Töölössä kadulta päivänvalossa kuvattuna.",
-          "must_avoid": [
-            "unrelated office building",
-            "identifiable people in focus",
-            "hooded hacker imagery"
-          ],
-          "must_show": [
-            "red brick office building facade"
-          ],
-          "rank": 1,
-          "safe_to_generate": false,
-          "search_queries": [
-            "Kelan pääkonttori Helsinki",
-            "Kela head office Helsinki",
-            "Kansaneläkelaitos Nordenskiöldinkatu",
-            "Kela building Alvar Aalto",
-            "red brick office building Helsinki Töölö"
-          ],
-          "subject": "Kelan pääkonttorirakennus Helsingissä"
-        },
-        {
-          "depictable_scene": "Lähikuva konesalin metallisesta palvelinkaapista, jonka laitteisiin on kytketty verkkokaapeleita ja jossa palaa pieniä merkkivaloja neutraalissa valaistuksessa.",
+          "depictable_scene": "Puisella työpöydällä on villalankakeriä, puiset neulepuikot ja keskeneräinen neulos sekä taiteltuja kankaita. Pehmeä päivänvalo tuo esiin langan ja kudoksen pinnan.",
           "must_avoid": [
             "people, faces, hands or other body parts",
             "readable text or logos",
-            "hooded hacker imagery",
-            "charts, graphs, bars and curves"
+            "charts, graphs, bars and curves",
+            "children's toys or childish craft supplies"
           ],
           "must_show": [
-            "server rack",
-            "network cables plugged into equipment"
+            "balls of yarn with knitting needles",
+            "folded fabric on a wooden table"
           ],
-          "rank": 2,
+          "rank": 1,
           "safe_to_generate": true,
           "search_queries": [
-            "server rack cables",
-            "data center server rack",
-            "network cables switch closeup",
-            "palvelinkaappi verkkokaapelit"
+            "yarn knitting needles table",
+            "lankakerät ja neulepuikot",
+            "textile craft materials",
+            "käsityö kankaat työpöytä"
           ],
-          "subject": "Palvelinlaitteisto kuvaamassa murtoa sisäiseen tietojärjestelmään"
+          "subject": "Aikuisten taiteen perusopetus, jossa opiskellaan käsityötä: lankakerät ja kankaat työpöydällä"
         },
         {
-          "depictable_scene": "Avattu kannettava tietokone, jonka näyttö on tumma, vaalealla työpöydällä tavallisessa toimistohuoneessa; pöydän ääressä on tyhjä työtuoli ja ikkunasta tulee pehmeää päivänvaloa.",
+          "depictable_scene": "Aikuisten ryhmä harjoittelee tanssiliikettä yhdessä valoisassa tanssisalissa, jossa on puulattia ja peiliseinä.",
           "must_avoid": [
-            "people, faces, hands or other body parts",
-            "readable text, logos or visible personal data",
-            "hooded hacker imagery",
-            "charts, graphs, bars and curves"
+            "children as the main subject",
+            "professional stage performance with elaborate costumes",
+            "nightclub or party dancing"
           ],
           "must_show": [
-            "open laptop with dark screen",
-            "empty office desk"
+            "group of adults dancing together",
+            "dance studio with wooden floor"
+          ],
+          "rank": 2,
+          "safe_to_generate": false,
+          "search_queries": [
+            "adult dance class",
+            "aikuisten tanssitunti",
+            "contemporary dance class studio",
+            "adults dancing in dance studio"
+          ],
+          "subject": "Aikuiset opiskelevat tanssia ryhmässä"
+        },
+        {
+          "depictable_scene": "Tyhjä tanssisali, jossa on vaalea puulattia, leveä peiliseinä ja seinän vieressä kulkeva puinen balettitanko. Päivänvalo lankeaa suurista ikkunoista lattialle.",
+          "must_avoid": [
+            "people, faces, hands or other body parts",
+            "human reflections in the mirrors",
+            "readable text or logos",
+            "charts, graphs, bars and curves",
+            "gym equipment"
+          ],
+          "must_show": [
+            "empty wooden studio floor with mirror wall",
+            "wooden ballet barre"
           ],
           "rank": 3,
           "safe_to_generate": true,
           "search_queries": [
-            "laptop office desk",
-            "empty office workstation",
-            "laptop dark screen desk",
-            "kannettava tietokone työpöytä"
+            "empty dance studio",
+            "tyhjä tanssisali",
+            "ballet barre mirror wall",
+            "dance studio wooden floor"
           ],
-          "subject": "Kelan työntekijöiden työvälineitä kuvaava toimistotyöpiste"
+          "subject": "Tyhjä tanssisali, jollaisessa voi opiskella tanssia"
         }
       ],
       "version": "article-first-v1"
     },
-    "credit": "Photo by Tyler on Unsplash",
+    "credit": "Photo by Ksenia Pixelesse on Unsplash",
     "depicted": null,
     "generated": false,
     "hotlink": true,
     "license": "Unsplash License",
     "license_url": "https://unsplash.com/license",
     "pixel_review": {
-      "alt_fi": "Metallisessa laitekaapissa on riveittäin laitteisiin kytkettyjä verkkokaapeleita ja pieniä merkkivaloja vihreässä valaistuksessa.",
+      "alt_fi": "Oranssi lankakerä, vihreää lankaa, neulepuikkoja ja monivärisiä neuloksia on puisella pöydällä.",
       "approved": true,
-      "article_text_sha256": "8a17d9c12433e188f1e43c74227b4bc9febb108b6d8b6d05e79faddbbf46b2fa",
-      "concept_sha256": "d9c9f0e050042639f7bec28a6f6a8981675fdd5a33527e3bad2e643ca3d37787",
-      "description": "A metal equipment rack contains rows of connected network cables and small indicator lights under strong green lighting. No people are visible.",
+      "article_text_sha256": "6c1c1680030b5e4482ba058b2299402b2f40432026361d715006857194f5d00d",
+      "concept_sha256": "68c0912fbb4ae363d92003499a89764be12a95802306e35e93161ad2ca7a73d8",
+      "description": "Orange and green yarn, metal knitting needles and multicoloured knitted fabric lie on a wooden table beside teal knitting.",
       "fit_score": 8,
-      "image_sha256": "7129331655da11ae904aac9dee2643c72d57311470dfbe46eab4e338127eedb9",
+      "image_sha256": "04ee12073b5489240470ff202937f1476b742a84b0a0ca5a3bc871d73d689295",
       "model": "codex-oauth:gpt-6.1-sol",
       "must_show_visible": [
         true,
         true
       ],
       "no_people": true,
-      "reason": "The rack and plugged-in network cables concretely illustrate the information-system infrastructure relevant to the breach story, without establishing that this is Kela's equipment or the affected system. Both required elements are visible, although the strong green lighting differs from the intended neutral lighting.",
-      "reviewed_at": "2027-01-01T09:42:06.321352+00:00",
+      "reason": "The yarn, knitting needles and folded knitted fabric on a wooden table clearly depict the selected textile craft scene and illustrate the article's handicraft studies. The needles are metal rather than wooden, and the scene does not establish a connection to the named school.",
+      "reviewed_at": "2027-01-01T12:13:57.707013+00:00",
       "text_audit": {
         "examples": [],
         "readable_text_present": false
       }
     },
     "pixels": {
-      "height": 864,
+      "height": 1020,
       "mode": "RGB",
-      "variance": 5072.8,
+      "variance": 4509.6,
       "width": 1536
     },
     "relevance_check": {
       "accepted": true,
-      "evidence": "A metal equipment rack contains rows of connected network cables and small indicator lights under strong green lighting. No people are visible.",
+      "evidence": "Orange and green yarn, metal knitting needles and multicoloured knitted fabric lie on a wooden table beside teal knitting.",
       "matched": [
-        "cables",
-        "equipment",
-        "network",
-        "rack"
+        "fabric",
+        "knitting",
+        "needles",
+        "table",
+        "wooden",
+        "yarn"
       ],
       "method": "vision",
       "reason": "Exact-pixel full-article score meets the 8/10 threshold"
     },
     "selection_evidence": {
-      "article_text_sha256": "8a17d9c12433e188f1e43c74227b4bc9febb108b6d8b6d05e79faddbbf46b2fa",
-      "decision_sha256": "53829e35b3d8d071f87b583134c66f774d5d4b72bb7aaa0a3f94093b60bef45a",
+      "article_text_sha256": "6c1c1680030b5e4482ba058b2299402b2f40432026361d715006857194f5d00d",
+      "decision_sha256": "1f9b37b3c4985474f3f859d4003ab71263d4476a442be8595696289764473766",
       "minimum_real_fit": 8,
       "searches": [
         {
           "candidates": [],
           "concept_rank": 1,
           "outcome": "no_qualifying_candidate",
-          "provider": "pexels",
+          "provider": "source-news",
           "queries": [
-            "Kelan pääkonttori Helsinki",
-            "Kela head office Helsinki",
-            "Kansaneläkelaitos Nordenskiöldinkatu"
-          ]
-        },
-        {
-          "candidates": [],
-          "concept_rank": 1,
-          "outcome": "no_qualifying_candidate",
-          "provider": "unsplash",
-          "queries": [
-            "Kelan pääkonttori Helsinki",
-            "Kela head office Helsinki",
-            "Kansaneläkelaitos Nordenskiöldinkatu"
+            "cited source image"
           ]
         },
         {
@@ -165,67 +155,105 @@
           "outcome": "no_qualifying_candidate",
           "provider": "wikimedia",
           "queries": [
-            "Kelan pääkonttori Helsinki",
-            "Kela head office Helsinki",
-            "Kansaneläkelaitos Nordenskiöldinkatu"
+            "yarn knitting needles table",
+            "lankakerät ja neulepuikot",
+            "textile craft materials"
           ]
         },
         {
           "candidates": [],
           "concept_rank": 1,
           "outcome": "no_qualifying_candidate",
-          "provider": "google",
+          "provider": "pexels",
           "queries": [
-            "Kelan pääkonttori Helsinki",
-            "Kela head office Helsinki",
-            "Kansaneläkelaitos Nordenskiöldinkatu"
+            "yarn knitting needles table",
+            "lankakerät ja neulepuikot",
+            "textile craft materials"
+          ]
+        },
+        {
+          "candidates": [
+            {
+              "approved": true,
+              "fit_score": 8,
+              "image_sha256": "04ee12073b5489240470ff202937f1476b742a84b0a0ca5a3bc871d73d689295",
+              "license": "Unsplash License",
+              "reason": "The yarn, knitting needles and folded knitted fabric on a wooden table clearly depict the selected textile craft scene and illustrate the article's handicraft studies. The needles are metal rather than wooden, and the scene does not establish a connection to the named school.",
+              "source_url": "https://unsplash.com/photos/a-ball-of-yarn-and-knitting-needles-on-a-table-Y1CKQ3Phrwk?utm_source=uutistenlukija&utm_medium=referral"
+            }
+          ],
+          "concept_rank": 1,
+          "outcome": "accepted",
+          "provider": "unsplash",
+          "queries": [
+            "yarn knitting needles table",
+            "lankakerät ja neulepuikot",
+            "textile craft materials"
           ]
         },
         {
           "candidates": [],
           "concept_rank": 2,
           "outcome": "no_qualifying_candidate",
-          "provider": "pexels",
+          "provider": "source-news",
           "queries": [
-            "server rack cables",
-            "data center server rack",
-            "network cables switch closeup"
+            "cited source image"
           ]
         },
         {
           "candidates": [
             {
               "approved": false,
-              "fit_score": 6,
-              "image_sha256": "b27b5f63d99c8dbd23f148da5e20a28f566e6c18c19da30e7813ac3aeee57e7d",
-              "license": "Unsplash License",
-              "reason": "The rack and connected cables match the selected equipment scene, but the visible fiber-optic hardware provides only general infrastructure context for the breach. Nothing visibly connects it to Kela or the affected internal system. Readable equipment labels also conflict with the concept's text avoidance requirement.",
-              "source_url": "https://unsplash.com/photos/fiber-optic-cables-in-network-switch-eVWWr6nmDf8?utm_source=uutistenlukija&utm_medium=referral"
+              "fit_score": 5,
+              "image_sha256": "5a79a892257b19455fce7747c7e288c29ea9338abd1d5887b9ffc8d7f93ff639",
+              "license": "Public domain",
+              "reason": "The scene has a broad connection to dancing, but appears to be a social gathering rather than an adult group dance lesson. It does not show the selected dance studio with a wooden floor or concretely illustrate the article's group studies. One or more required concept elements are not visible.",
+              "source_url": "https://commons.wikimedia.org/wiki/File:US%20Navy%20080129-N-2653B-051%20Boatswain%27s%20Mate%202nd%20Class%20Dale%20Marshall,%20assigned%20to%20the%20USS%20Blue%20Ridge,%20dances%20with%20a%20student%20of%20the%20Fu%20Hong%20Society%20adult%20training%20center.jpg"
             },
             {
               "approved": false,
-              "fit_score": 7,
-              "image_sha256": "81541c31a5fd76c37fd9dddefc11276bd5b2b736aa3689e8f0cfd4031701b66b",
-              "license": "Unsplash License",
-              "reason": "The racks and connected cables match the selected scene, but the photograph provides only general technical context for the breach. Nothing visible connects the equipment to Kela or the affected internal system. Visible labels and logos also conflict with the concept's exclusions.",
-              "source_url": "https://unsplash.com/photos/a-rack-of-servers-in-a-server-room-2JJ3wBHu4_0?utm_source=uutistenlukija&utm_medium=referral"
+              "fit_score": 6,
+              "image_sha256": "89c29f4e059cddd7602ced3601a6a8a68925ecb74edff64a21d9f07a35fbfa8e",
+              "license": "CC BY 2.0",
+              "reason": "The studio activity relates to adult dance education, but the main scene does not clearly show a group of adults dancing together, and the required wooden floor is absent. It provides only a partial fit to the selected concept. One or more required concept elements are not visible.",
+              "source_url": "https://commons.wikimedia.org/wiki/File:AXIS%20Dance%20Company%20(23763261364).jpg"
             },
             {
               "approved": true,
               "fit_score": 8,
-              "image_sha256": "7129331655da11ae904aac9dee2643c72d57311470dfbe46eab4e338127eedb9",
-              "license": "Unsplash License",
-              "reason": "The rack and plugged-in network cables concretely illustrate the information-system infrastructure relevant to the breach story, without establishing that this is Kela's equipment or the affected system. Both required elements are visible, although the strong green lighting differs from the intended neutral lighting.",
-              "source_url": "https://unsplash.com/photos/a-rack-of-electronic-equipment-in-a-dark-room-OnI_TNcIv9U?utm_source=uutistenlukija&utm_medium=referral"
+              "image_sha256": "4b31c90bc7d1e980568af69aa0014932e83fe821bcc429ff7bc54decbf3efe93",
+              "license": "CC BY 2.0",
+              "reason": "The visible adult dance activity in a group setting and the wooden studio floor illustrate the selected concept and the article's adult dance studies. The photograph does not establish a connection to Oulu-opisto or its application period.",
+              "source_url": "https://commons.wikimedia.org/wiki/File:AXIS%20Dance%20Company%20(24308981351).jpg"
             }
           ],
           "concept_rank": 2,
           "outcome": "accepted",
-          "provider": "unsplash",
+          "provider": "wikimedia",
           "queries": [
-            "server rack cables",
-            "data center server rack",
-            "network cables switch closeup"
+            "adult dance class",
+            "aikuisten tanssitunti",
+            "contemporary dance class studio"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 3,
+          "outcome": "no_qualifying_candidate",
+          "provider": "source-news",
+          "queries": [
+            "cited source image"
+          ]
+        },
+        {
+          "candidates": [],
+          "concept_rank": 3,
+          "outcome": "no_qualifying_candidate",
+          "provider": "wikimedia",
+          "queries": [
+            "empty dance studio",
+            "tyhjä tanssisali",
+            "ballet barre mirror wall"
           ]
         },
         {
@@ -234,97 +262,53 @@
           "outcome": "no_qualifying_candidate",
           "provider": "pexels",
           "queries": [
-            "laptop office desk",
-            "empty office workstation",
-            "laptop dark screen desk"
+            "empty dance studio",
+            "tyhjä tanssisali",
+            "ballet barre mirror wall"
           ]
         },
         {
           "candidates": [
             {
               "approved": false,
-              "fit_score": 5,
-              "image_sha256": "055dc4e2681e2a9e84aff47acf2066c4c8dcfbce08fd4d1b7716691c60f5f9be",
+              "fit_score": 7,
+              "image_sha256": "c4428767e236aae6f9e682db46f563692aac5e5d7e0f5948d07027db1298af71",
               "license": "Unsplash License",
-              "reason": "The laptop and unoccupied desk match the required visible elements, but this generic workspace provides only a broad office-computing connection to the breach of Kela's internal system. Nothing visible connects it to Kela, employee data or the affected service.",
-              "source_url": "https://unsplash.com/photos/laptop-mug-and-notebooks-on-a-dark-workspace-uxxGF7g754U?utm_source=uutistenlukija&utm_medium=referral"
-            },
-            {
-              "approved": false,
-              "fit_score": 5,
-              "image_sha256": "1663f7b82eeb583960596fcb48ae4790cb594dd18e63bfbca865f52efc465a1d",
-              "license": "Unsplash License",
-              "reason": "The laptop and unoccupied desk match the required visible elements, but the scene provides only generic computing context for the breach of Kela's employee information. Nothing visible connects it to Kela, an employee workstation or the affected system.",
-              "source_url": "https://unsplash.com/photos/a-laptop-computer-sitting-on-top-of-a-wooden-desk--Px5V6LDxCo?utm_source=uutistenlukija&utm_medium=referral"
+              "reason": "The wooden floor, mirrors and ballet barres clearly depict the selected dance studio concept and concretely illustrate the article's dance studies. The image does not establish the institution or document the application period. Readable text is visible in the pixels.",
+              "source_url": "https://unsplash.com/photos/dance-studio-with-wooden-floor-ccTaWU76IJk?utm_source=uutistenlukija&utm_medium=referral"
             },
             {
               "approved": false,
               "fit_score": 6,
-              "image_sha256": "655b77a5d12d3cbaec08237921f4705d12efc38bfd7c52805b39c7627a69fdf8",
+              "image_sha256": "b32f1913dceb50af094945cfd79669c44c523a9a51a77631db7194111b8ee029",
               "license": "Unsplash License",
-              "reason": "The image shows the selected workstation concept, but its generic desk scene provides only contextual relevance to the breach of Kela employee data. Nothing visible connects it to Kela or the affected system. Readable planner text and a visible cup logo also conflict with the concept's exclusions.",
-              "source_url": "https://unsplash.com/photos/gray-and-black-laptop-computer-on-white-table-RaYjMmmaSCA?utm_source=uutistenlukija&utm_medium=referral"
+              "reason": "The hall offers contextual relevance to dance studies, but the selected scene requires a mirror wall and a wooden ballet barre, both absent. Human figures and faces on wall panels also conflict with the concept's exclusions. The pixels do not establish a connection to the institution in the article. One or more required concept elements are not vis",
+              "source_url": "https://unsplash.com/photos/an-empty-studio-with-wooden-floor-and-colorful-art-banners-XoQs9im605s?utm_source=uutistenlukija&utm_medium=referral"
             },
             {
               "approved": false,
-              "fit_score": 5,
-              "image_sha256": "10dee573e8c2ef8d27f8bafbdfb531b018ecdcab2fc79442221fa4b2ae06afe3",
+              "fit_score": 2,
+              "image_sha256": "f62dff6219ca37b3af0495853bffa0ff576aeb68b10923f2e06ac8910bc5102c",
               "license": "Unsplash License",
-              "reason": "The workstation offers only generic context for the employee data breach and has no visible connection to Kela or the affected system. The selected concept requires a dark laptop screen, but the screen visibly displays colorful wallpaper. One or more required concept elements are not visible.",
-              "source_url": "https://unsplash.com/photos/silver-imac-on-brown-wooden-desk-3jjgUHIibPs?utm_source=uutistenlukija&utm_medium=referral"
+              "reason": "The scene appears to be a lobby rather than a dance studio. It has no mirror wall or visible wooden ballet barre, so it does not depict the selected concept or concretely illustrate the article's dance and craft studies. One or more required concept elements are not visible.",
+              "source_url": "https://unsplash.com/photos/an-empty-room-with-a-large-wooden-floor-6WGFdUa4n6E?utm_source=uutistenlukija&utm_medium=referral"
+            },
+            {
+              "approved": false,
+              "fit_score": 2,
+              "image_sha256": "57abe772322ba9236afd171b0ba22267cc6110434d08f96b5ca19788ca09fd38",
+              "license": "Unsplash License",
+              "reason": "The visible passage does not illustrate the selected dance studio scene or a concrete subject of the dance and craft application article. There is no wooden studio floor, mirror wall, or wooden ballet barre, and a person is clearly visible. One or more required concept elements are not visible.",
+              "source_url": "https://unsplash.com/photos/a-person-sitting-on-the-floor-of-a-building-AkBfcW1DP5s?utm_source=uutistenlukija&utm_medium=referral"
             }
           ],
           "concept_rank": 3,
           "outcome": "no_qualifying_candidate",
           "provider": "unsplash",
           "queries": [
-            "laptop office desk",
-            "empty office workstation",
-            "laptop dark screen desk"
-          ]
-        },
-        {
-          "candidates": [
-            {
-              "approved": false,
-              "fit_score": 4,
-              "image_sha256": "e8ba594819a24408bb0953ca41dd8cdf5fc144e62ea4ffd36705c7ea3265b7c2",
-              "license": "CC BY 2.0",
-              "reason": "The occupied workstation offers only a broad office connection to the employee data breach and shows no concrete connection to Kela. It fails the selected concept: the laptop screen is light rather than dark, the desk is occupied, and a person, face and hands are visible. One or more required concept elements are not visible.",
-              "source_url": "https://commons.wikimedia.org/wiki/File:Woman%20sits%20at%20desk%20working%20on%20laptop%20in%20home%20office.jpg"
-            },
-            {
-              "approved": false,
-              "fit_score": 4,
-              "image_sha256": "7b29f57ebc4600bb23608395bc9e2881407f2af3bcbcde393e4592e0fd474dbc",
-              "license": "CC BY 2.0",
-              "reason": "The domestic scene has only a broad connection to computer work and does not concretely illustrate the Kela employee data breach. A person occupies the workstation, contrary to the selected concept, and the laptop screen is facing away so a dark screen cannot be verified. One or more required concept elements are not visible.",
-              "source_url": "https://commons.wikimedia.org/wiki/File:Woman%20stretches%20at%20home%20office%20desk%20while%20working%20on%20laptop.jpg"
-            },
-            {
-              "approved": false,
-              "fit_score": 4,
-              "image_sha256": "ca782e13fea4a4aeeb06b2ee3ca584c49fc9b899ebc0797fb4a6387fa62397f0",
-              "license": "CC BY 2.0",
-              "reason": "The occupied workstation offers only a broad office connection to the employee data breach and shows no concrete connection to Kela or the affected system. A person, face and hands are prominent, contrary to the selected concept, and the desk is not empty. The laptop screen appears dark and reflective. One or more required concept elements are not ",
-              "source_url": "https://commons.wikimedia.org/wiki/File:Professional%20woman%20working%20at%20desk%20with%20laptop%20and%20documents%20in%20bright%20office%20setting.jpg"
-            },
-            {
-              "approved": false,
-              "fit_score": 4,
-              "image_sha256": "6a1f8c05e164a0b4352f442fd8be831fa7ba8009319b978b807c0725bcc758e1",
-              "license": "CC BY 2.0",
-              "reason": "The laptop provides only a broad connection to the employee data breach. The scene does not show the selected empty workstation or a dark laptop screen, and prominently includes a person and hands that the concept excludes. The coins and handcuffs do not establish any concrete connection to the reported breach. One or more required concept elements",
-              "source_url": "https://commons.wikimedia.org/wiki/File:Professional%20woman%20working%20at%20her%20desk%20with%20a%20laptop,%20coffee,%20and%20handcuffs%20in%20an%20office%20setting.jpg"
-            }
-          ],
-          "concept_rank": 3,
-          "outcome": "unavailable",
-          "provider": "wikimedia",
-          "queries": [
-            "laptop office desk",
-            "empty office workstation",
-            "laptop dark screen desk"
+            "empty dance studio",
+            "tyhjä tanssisali",
+            "ballet barre mirror wall"
           ]
         },
         {
@@ -333,48 +317,50 @@
           "outcome": "no_qualifying_candidate",
           "provider": "google",
           "queries": [
-            "laptop office desk",
-            "empty office workstation",
-            "laptop dark screen desk"
+            "empty dance studio",
+            "tyhjä tanssisali",
+            "ballet barre mirror wall"
           ]
         }
       ],
       "selected": {
-        "concept_rank": 2,
+        "concept_rank": 1,
         "fit_score": 8,
-        "image_sha256": "7129331655da11ae904aac9dee2643c72d57311470dfbe46eab4e338127eedb9",
+        "image_sha256": "04ee12073b5489240470ff202937f1476b742a84b0a0ca5a3bc871d73d689295",
         "kind": "real"
       },
       "version": "article-first-v1"
     },
-    "source_url": "https://unsplash.com/photos/a-rack-of-electronic-equipment-in-a-dark-room-OnI_TNcIv9U?utm_source=uutistenlukija&utm_medium=referral",
+    "source_url": "https://unsplash.com/photos/a-ball-of-yarn-and-knitting-needles-on-a-table-Y1CKQ3Phrwk?utm_source=uutistenlukija&utm_medium=referral",
     "stock_provenance": {
       "download_tracking": {
         "successful": true,
-        "url": "https://api.unsplash.com/photos/OnI_TNcIv9U/download?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw3fHxzZXJ2ZXIlMjByYWNrJTIwY2FibGVzfGVufDB8MHx8fDE3OTg3MTg5ODB8MA"
+        "url": "https://api.unsplash.com/photos/Y1CKQ3Phrwk/download?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw5fHx5YXJuJTIwa25pdHRpbmclMjBuZWVkbGVzJTIwdGFibGV8ZW58MHwwfHx8MTc5ODgwNTYyMXww"
       },
-      "image_url": "https://images.unsplash.com/photo-1680992046626-418f7e910589?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw3fHxzZXJ2ZXIlMjByYWNrJTIwY2FibGVzfGVufDB8MHx8fDE3OTg3MTg5ODB8MA&w=1536&q=80&fm=jpg&fit=crop",
-      "photo_id": "OnI_TNcIv9U",
-      "photo_url": "https://unsplash.com/photos/a-rack-of-electronic-equipment-in-a-dark-room-OnI_TNcIv9U?utm_source=uutistenlukija&utm_medium=referral",
-      "photographer": "Tyler",
-      "photographer_url": "https://unsplash.com/@tylergm?utm_source=uutistenlukija&utm_medium=referral",
+      "image_url": "https://images.unsplash.com/photo-1715870342598-7b54d6832204?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw5fHx5YXJuJTIwa25pdHRpbmclMjBuZWVkbGVzJTIwdGFibGV8ZW58MHwwfHx8MTc5ODgwNTYyMXww&w=1536&q=80&fm=jpg&fit=crop",
+      "photo_id": "Y1CKQ3Phrwk",
+      "photo_url": "https://unsplash.com/photos/a-ball-of-yarn-and-knitting-needles-on-a-table-Y1CKQ3Phrwk?utm_source=uutistenlukija&utm_medium=referral",
+      "photographer": "Ksenia Pixelesse",
+      "photographer_url": "https://unsplash.com/@pixelesse?utm_source=uutistenlukija&utm_medium=referral",
       "provider": "unsplash",
-      "query": "server rack cables",
-      "retrieved_at": "2027-01-01T09:41:54Z"
+      "query": "yarn knitting needles table",
+      "retrieved_at": "2027-01-01T12:13:41Z"
     },
-    "stock_provenance_sha256": "9b92e0db15a00a3af2ae5a4d2516cab793683654369010b92e537ff4ce431ac8",
-    "url": "https://images.unsplash.com/photo-1680992046626-418f7e910589?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw3fHxzZXJ2ZXIlMjByYWNrJTIwY2FibGVzfGVufDB8MHx8fDE3OTg3MTg5ODB8MA&w=1536&q=80&fm=jpg&fit=crop"
+    "stock_provenance_sha256": "7565e862545c73f0c0f5b5fd1b95332606aab6e045d72dd6dafef0f1e70d250f",
+    "url": "https://images.unsplash.com/photo-1715870342598-7b54d6832204?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw5fHx5YXJuJTIwa25pdHRpbmclMjBuZWVkbGVzJTIwdGFibGV8ZW58MHwwfHx8MTc5ODgwNTYyMXww&w=1536&q=80&fm=jpg&fit=crop"
   },
-  "new_article_files": [],
+  "new_article_files": [
+    "uutiset/oulu-opiston-tanssi-kasityohaku-aikuisille-1-2-30-e12fb1d1064e/index.html"
+  ],
   "files": {
     "0bce47347326f83e8507a46c6b0c3bdb.txt": "f1a2b584ad8690f8447736e1c18c93360e63182fd2e6fe49ec7359a97c9b40c5",
     "404.html": "c399e7e15b74202721d60ded089b04b1c00bc2e4710354255d9a78a1d78adc09",
     "_headers": "c65e248aebffe3b1e6da7873e604839612b4722ba24ba95c90bba8efeeadde90",
     "_redirects": "4c9a837fd00231e5d09e521569ecaed9399929b3c292e77a9eca12102f09cb23",
     "ai-kuvat/index.html": "0e74d083f326918ce4ad7693f8f33a301fd2b6e13b3bee32b25099d6a7f45993",
-    "assets/search-index.json": "ccd59e32933aa5af8505f7b4a0280e397bfbf23b270c5b1484e5006a7b145de6",
-    "categories/kotimaa/index.html": "27a606bc84975bb1f9a48cccec3e6fdab5375c66eb05a0d3cda9357c8e5d36af",
-    "categories/kotimaa/rss.xml": "433e15508bac5bed82091c0975dbe5cb52280265e98e203d593cdcede209bed3",
+    "assets/search-index.json": "ef57f9684e2b1dc429b326e4143eb36041290f0efde8cb6b91d7a3494d7cabd0",
+    "categories/kotimaa/index.html": "e72ea10ecfd07cc0fac0994bd47e367d5b1851850cbb7cad7b40b711a3e76764",
+    "categories/kotimaa/rss.xml": "f900cfb336a5cdc040f9f322d6c76478a6b33889d8e338652525be5d6dbd8c4c",
     "categories/kotimaa/sivu/10/index.html": "89bc47836d914415a50a4d3123de96dda1db596de094c14fae4f250e18f1a327",
     "categories/kotimaa/sivu/11/index.html": "4ffa4b1889e5629332fa185589035229d7abf5906d84984dae7341ccc98a3352",
     "categories/kotimaa/sivu/12/index.html": "47350722ea1354a86ef18847fc4b6afc2568312a46e8ffb1463159600f87d4e0",
@@ -430,11 +416,11 @@
     "categories/ulkomaat/sivu/4/index.html": "83c0d1588d9da9559261ec5e3c12cf79dc8fdb44250e204e0f57f7c93acc4425",
     "categories/urheilu/index.html": "fe2f0428d7d45d705b3df370f64b2b83c4069241b4efecd359f58fa2fa9a5412",
     "categories/urheilu/rss.xml": "0197d355e01b8d5f310a20daa6aebcfc9e05be67706457b7a6521004be5fc87f",
-    "data/current-facts.json": "1470c36237f38bb677de65dcae050dc46835b1be33ca8c5f05f541a7f42af5eb",
+    "data/current-facts.json": "05cb2d9b7f290fcd8cc5cd13b8240c6be5dd7b1ae148befbc7289da0f41a3336",
     "data/junavahti-history.json": "4b344ffeb57efefd775828af7141126be0685c830131d41b7a0d6232ecf1b7f5",
     "favicon.ico": "a3e9191f39ad1a254e6e26137eb27fc6d897c45aab4d70c57aa3bfd30848be9f",
     "haku/index.html": "d735cdcb05d3015671791c2f317fa8d7d532c6a431832bd77deaf41848b02e0d",
-    "index.html": "a71215161620cb86db2c2e28df84703deb329adb80d2eedef011a1254093cdd4",
+    "index.html": "de194a6f99c3bd832293082d5c1858ab5ecd4ff2fe0a22d4c6c19215e9426523",
     "junavahti/index.html": "54427c39725d6f3c433f61765d79556db3d5572773e81080266b37bbfe7465b9",
     "junavahti/junavahti.csv": "6d9d32f98c03681a448211ca3b23ecbee8eaf8c4cdbc7369d8e179e74ca74986",
     "kalenteri/kelan-maksupaivat-2027.ics": "507cf0c642d3a77f80e9c7bf5a1185e7515bdf2bb780451a2cc396804145a952",
@@ -2041,7 +2027,7 @@
     "mvp-assets/ffe1ad8b8cdf278f466f2f1d643cd6aea5028a774b62856acac2220d502d66da.jpg": "ffe1ad8b8cdf278f466f2f1d643cd6aea5028a774b62856acac2220d502d66da",
     "mvp-assets/fff5bba226ac75008c92d270c58cb9a1aa786cb9706b34fcea217b81add872c3.jpg": "fff5bba226ac75008c92d270c58cb9a1aa786cb9706b34fcea217b81add872c3",
     "mvp-assets/frontpage.js": "89ba3b8e4e0802afd4ef49ae2e7df4c461f7941279e2cb09a593d04bd165909e",
-    "mvp-assets/header-data.json": "07dced602e578d08cd17282f5f04604370961e7d1702e1be5129f4bcb1bf81f2",
+    "mvp-assets/header-data.json": "61c635c1991c2ac18247573f456c45b1e2dbcfb50af8bfb25f9b8168e12d2fcf",
     "mvp-assets/header.js": "fb06cc544a2ea64604fb921366cd4282ae9790ceccf61d3ddb61d4e31fa5981a",
     "mvp-assets/images/apple-touch-icon.png": "5fadb5f25ffc7825df52d47d65a79cba7e0d04f057a29c7e4d03262900aac2f7",
     "mvp-assets/images/categories/kotimaa.jpg": "b6c59392b7191645fe4686781c8ba119a308afba16fbae0980d9c49e5d02c623",
@@ -2066,9 +2052,9 @@
     "mvp-assets/images/og-ulkomaat.svg": "cf240120af161c2d7361c0fb6f2d8f6aaea6d59310965f345413d6a25f1f80cb",
     "mvp-assets/images/og-urheilu.svg": "797bb8b906724b791e08a0439c2cb6279a7689c69587ed249f87d5e6e9dfdb6f",
     "mvp-assets/images/publisher-logo.png": "d36ad588267df4482c916c646ea1ece5d2e29af5617660e246994dc0bdc46993",
-    "mvp-assets/latest-stories.json": "01934e50085aec228506beddf6deaad376faff1bbde1e96936d4c91790fc26a4",
+    "mvp-assets/latest-stories.json": "dd7318c3f86031476d648f3ac902359e0a8a0a86e38f2b730f26451d3712cae2",
     "mvp-assets/oma-kunta.js": "2cce2e85747f77f6988c15601464fe2a7767c9acb36af5ed198c2842ef8c6115",
-    "mvp-assets/oma-kunta.json": "b66542e474b5d78923974cf47c0f623c013d61c4dda112bca7ea8c899d9924c0",
+    "mvp-assets/oma-kunta.json": "aeea03ae708495822ae987d63032d296c2c777e9434f8a3fccfd2826bc4d3461",
     "mvp-assets/portal.js": "87410e5bdcbcfdb8197168966f30dece5b24ec0dd6d4c39a267160b0e97235cc",
     "mvp-assets/responsive/0056f6edce98b04ee98f3ea449a874d0604c847ecf782d63d2bbdcbc5711bedd-160-d980025da4b565ce57586706852916e4d19b40a625caf63fb391d2389dc73559.jpg": "d980025da4b565ce57586706852916e4d19b40a625caf63fb391d2389dc73559",
     "mvp-assets/responsive/0056f6edce98b04ee98f3ea449a874d0604c847ecf782d63d2bbdcbc5711bedd-320-df20b806d6b76327b448dd40d1a7cdfbcbc4a32ddc5c18205942ffec07643ec8.jpg": "df20b806d6b76327b448dd40d1a7cdfbcbc4a32ddc5c18205942ffec07643ec8",
@@ -4938,11 +4924,11 @@
     "mvp-assets/versioned/c9c2ed02b6b3/style-readability.css": "c9c2ed02b6b3c4594549af2e7937a4611e3987c5293f75233a4ef02bac881ada",
     "mvp-assets/versioned/f7926b828f93/style.css": "f7926b828f9315144e0ffec01387c94d53785859c537611e88a092bab41ad97d",
     "mvp-assets/versioned/fb06cc544a2e/header.js": "fb06cc544a2ea64604fb921366cd4282ae9790ceccf61d3ddb61d4e31fa5981a",
-    "oma-kunta/index.html": "e8a158c5d83edb3175b1eeb28341e9b6b19ad39c2eb5e395a0554ca5e52616cd",
+    "oma-kunta/index.html": "5d5226910109f3e2436cc71916c89308e00bfcd3cdfe675c811062f78dfea2ef",
     "oppaat/adventti-2026/index.html": "730942daf136fd92c3420d18452b358c315ebb8513ae915d0af17fd2601fd90d",
     "oppaat/adventti-2026/index.md": "7f0328aaff6485465fe7fc6738aa3ae1c7cd71528ab0eed627ae2fa7d5f64073",
     "oppaat/avoimet-ovet-2027/avoimet-ovet-2027.csv": "d00dd822ff5a629d25990c4875e2a2734271bfb04f1f05438ca48d02dbebbc13",
-    "oppaat/avoimet-ovet-2027/index.html": "7ad1397193555502142e65e2f87acc39d1f5c864bf640341c9e6b1a5397c25b9",
+    "oppaat/avoimet-ovet-2027/index.html": "792cb10b41cbbd741921609dbdef7959aeb3373c1e384b61adfa891f948eff33",
     "oppaat/avoimet-ovet-2027/index.md": "3f9a55feda094ec9734e50e3a34c1e66b6027df6b20542c710e017e9b15f4cf1",
     "oppaat/black-friday-2026/index.html": "0a2f0a3265c14db8c06855a327e2603486d0b86d6a4231e1b332fa1c01afd632",
     "oppaat/black-friday-2026/index.md": "cb58806af1375143c997fc88e608a73d2ea3f9228e26b8aee6f1619b7b52f8d8",
@@ -4962,18 +4948,18 @@
     "oppaat/isanpaiva-tervehdykset-2026/index.md": "634dae64aa5a39e2bd1e1340e3d74d1d878e0320fe3a5c5ab72e6824e55c9219",
     "oppaat/itsenaisyyspaiva-2026/index.html": "c1e269605ff1235f1cef32c139b0d2c9fb2a34dfebb1dd93ad24622f2863dd7a",
     "oppaat/itsenaisyyspaiva-2026/index.md": "c68c517938155e0e0f842b75d225627f9adc79b060e293ef67b18e7438078dc4",
-    "oppaat/joulu-2026/index.html": "c463da28f6bb23fb7397c7f587ffd8cc37f468d77de2818f1d64acb84b8c00ed",
+    "oppaat/joulu-2026/index.html": "87361e7d81d0c24c66ca0062e8e20ffeeab9634419431c03d7bae0856ef55b38",
     "oppaat/joulu-2026/index.md": "0fdfaede56233f9ef7a1afa2419f562749baea819bf9fee7c74b1f26b0ee469e",
-    "oppaat/joulukuusen-kerays-2027/index.html": "8b1e2a5c79c208b7fa5a0624195e7e6ccc47e658d1394d6479bae309c9542887",
+    "oppaat/joulukuusen-kerays-2027/index.html": "f050e7a221e09b0363bb4e057855282d38ac18556b1106061761272525709706",
     "oppaat/joulukuusen-kerays-2027/index.md": "e65f7c3b9eb6e6afa7ea0a25caf03651b6dc50e34660c11ca905570690db164f",
     "oppaat/joulukuusen-kerays-2027/joulukuusen-kerays-2027.csv": "f7e688d5f2f5c799e806ae339f066731e176b03d34e5394c5899e0a85d95c233",
-    "oppaat/joulumarkkinat-2026/index.html": "eee2d9f206bdb343d36ef8eb303ff172ce48fbfd100301398b9a420b23aff005",
+    "oppaat/joulumarkkinat-2026/index.html": "c4475b543fc830f16fab153348a07019e71f918a012081b05f95c6d48dcc0dc7",
     "oppaat/joulumarkkinat-2026/index.md": "e571f31b947fefd4f33e2bcd55a98c0dbd28ee76d8a5968337973cc7fd37e30d",
     "oppaat/joulupaketit-2026/index.html": "2b55621aa0a0d5e283e3e5a189cd8b59348d4222e1365d9801d81779c72f3a1e",
     "oppaat/joulupaketit-2026/index.md": "98ae45b4776368f2f44c9e6f26f390748a13b8804a905fa72fd16dd4bca67765",
     "oppaat/kaamos-2026/index.html": "3b8f29e79b9762980dc5d80b3b2f3ee64357aaab456ff931f0cbeca22ac77035",
     "oppaat/kaamos-2026/index.md": "f60e2a518eac15398c6c3f72b837d9e2ab06688b3ffde59db82dcf48d4d603a0",
-    "oppaat/kauneimmat-joululaulut-2026/index.html": "dd6389c968813b61ea0c7ea0ba56297c154886282d213b43a2d06aa0e25e7709",
+    "oppaat/kauneimmat-joululaulut-2026/index.html": "4150787275aa0c175c4049239e235ad0c1dea7b2b42916f83eeefa39837d6bd1",
     "oppaat/kauneimmat-joululaulut-2026/index.md": "67e9108d0bf0955a375dcd6054ebddcf2ca7789421f47b214bbee8139a32f7b5",
     "oppaat/kelan-maksupaivat-2026-2027/index.html": "109ae93ff068abc10c3072c9ab6be77c357e4cdd32bfb760237f3fafcf6d4ccd",
     "oppaat/kelan-maksupaivat-2026-2027/index.md": "569f23997272f05238b5ee6394f3bab195665ecaadcad6773d4523288b834a82",
@@ -4984,12 +4970,12 @@
     "oppaat/koronarokotus-2026/index.html": "14b958c1088c8d5a58f05e04dbdd0908ecac50d3947e61d29265621867faa8c7",
     "oppaat/koronarokotus-2026/index.md": "844f43fdf591bc39b4cc3c8c1fe0ffac03fbbc056c143a2f1764488a79986eef",
     "oppaat/koulujen-loma-ajat-2026-2027/hiihtoloma-2027.csv": "62a3f92cad4f811cf2491ab8847094ce9b6f8473628abf7e1a6e45f80db5a291",
-    "oppaat/koulujen-loma-ajat-2026-2027/index.html": "aaa2ab621d7cb778134cea3493c3f151730678ca269c07ed9523ae8b21eed5ff",
+    "oppaat/koulujen-loma-ajat-2026-2027/index.html": "720ba049a815b1751d2b4d7399fa402f04ec00b664a4ffbc677ba72d90e3f5c5",
     "oppaat/koulujen-loma-ajat-2026-2027/index.md": "009057219f60abc9802e92e27426a9e4f866c63fb9052838247648599a0dbc04",
     "oppaat/kunnallisvero-2027/index.html": "2d6cb1f44446a27252afa1f68f141987af6f40cecd33416e76e0da696a08fdf1",
     "oppaat/kunnallisvero-2027/index.md": "0a9090fa9aadae13a95d83bdfd7317c20927b23805896ec94fab927fac551c7c",
     "oppaat/kunnallisvero-2027/kunnallisvero-2027.csv": "a989f10dc4acb870c8ac4e3984dbfcaa32015f13f7dad8b66be8734cb0a78485",
-    "oppaat/laskettelukausi-2026-2027/index.html": "d434c6a5fafc0e8ca1e374a799056d32a33e53faf049246bf51248ee750c2ccc",
+    "oppaat/laskettelukausi-2026-2027/index.html": "49486e2a38f147fe2f8ffeab52a6970a4ee328d44fe4d0b1a032a6984589aeb8",
     "oppaat/laskettelukausi-2026-2027/index.md": "8824cbbb0d61951173c834db649517058dd2cad151392a610dcb56c010e0905b",
     "oppaat/liputuspaivat-2026/index.html": "02d3607a05c65f9f433c5f3c10889df96d31a63aa1b3201cefb78b7088a707b5",
     "oppaat/liputuspaivat-2026/index.md": "aa3e5f5b7009bc9762be263cec6bcb342c43773959bfe3476d34d0ed6e2371e0",
@@ -5022,16 +5008,16 @@
     "oppaat/veronpalautus-2026/index.html": "8adc0ee1a770baa4e02ad55773365360b71157fab1eeeb8f60f4b27d6dcf5350",
     "oppaat/veronpalautus-2026/index.md": "7cd96146ab9314a0f532303186cd26116fe21ac3d1e2ed3040bd6eb19f5bf004",
     "robots.txt": "6dc23d5568c5bc8604aa1f40cc531e4ba269d6434cad28e660c4d327f2527a13",
-    "rss.xml": "151a2e0523e5b6cd63373e1e6da710b8a25304b8d58f3bb65f84ff9c24f8f659",
+    "rss.xml": "d568617639751c962ebd794fb767ccfe9060666b38bb438a309dc661d2f3b441",
     "seuraa/index.html": "a451ba1aa257cabeddaebd426c11e3c1956d3eb5efce7950302784fa7b1be031",
     "sitemap-poistuvat.xml": "c1ba197b6d1a14df969ea73ad255bb40080c9fa122bb9afbda3ba0b6e081b121",
-    "sitemap.xml": "eeb476a26ca4e71c30e3d26644dbc566d6a309d04b6d8e7de7fed66361e91e2a",
+    "sitemap.xml": "8854dda0845b96dd2457bed3b50b4f4b7116baabeff1ccdc00e09d5da2e582fe",
     "syysloma-2026/index.html": "2174c0663acd3478b5f91870542de234104f29d5dd9c1e190fd98804f90e945b",
     "talous/menetelma/index.html": "197f06cb663e8d309c247a08d82d5c2617e6b7a2a96e82ace98e16f6ce825a81",
-    "tanaan/index.html": "618098ec1b34992a7eda48dd448dadb56f905fb1d9f4edde72f966110ccd52c2",
+    "tanaan/index.html": "df9ccc0f191fe65bdfc76334a32cca9019f6c0b31b26a13f8798a33679129fec",
     "tietoja/index.html": "c172e85b7452b8933a691ffa01a058b338359119f2d4b99ccea5a441f8a3303e",
     "tietosuoja/index.html": "b7af1cb8beb3e2ecec8916a14703f50983718facc54ad8e3441080af8d31617b",
-    "tuoreimmat/index.html": "2e2c2685a54031f9140c8b40e66981a7b39dd635f6c4554ed526fff6b6409b92",
+    "tuoreimmat/index.html": "4502be05917a95fd69b14350eef6034252c7923afbf734ec7c5130aab8acc76a",
     "tuoreimmat/sivu/10/index.html": "24949e4ce20fb7f5c9b6e2b0b5a957aaadfedba36741e8ac2c4287c899992de3",
     "tuoreimmat/sivu/11/index.html": "50cbbd4b416814dbca200bb49a382e0d893f49f5cb610fa06090b23ba027dcdf",
     "tuoreimmat/sivu/12/index.html": "8d40fcf4a8353be730899644037ebf87c58546ded53cd6a591907f88ae03aa80",
@@ -5906,6 +5892,7 @@
     "uutiset/oulu-opisto-keraa-muistoja-120-vuotisjuhlavuottaan-ce1202f60bb3/index.html": "67e8ba96af08989d4d90413420e8ea6489cc1e52995c3056a03188d4fa6e0707",
     "uutiset/oulu-opiston-kevatkurssien-ilmoittautuminen-alkaa-16-11-2e1294b7f5e0/index.html": "414646de7bb37b2e10f7538a6373f80994f30f49b78f1617171b98414b9faf9e",
     "uutiset/oulu-opiston-senioriteatteri-palaa-lavalle-marraskuussa-8c9c6c7d7ddd/index.html": "6ea39c81bf47b4fd78902c9131ce24f6a995e0f6e4464485748399792b8c099a",
+    "uutiset/oulu-opiston-tanssi-kasityohaku-aikuisille-1-2-30-e12fb1d1064e/index.html": "aec483e5121ac7bc1bd918cf164f7cc67b927663d3b10012af1776e5f656c723",
     "uutiset/oulu-osallistuu-oranssit-paivat-kampanjaan-345a1245c1da/index.html": "fcf9e4b33984ce367eedd4d5f0ae22006639126be779936bf057ea4211bf4126",
     "uutiset/oulu-palkitsi-yss-n-pohjois-suomen-alueosaston-9231d6745eb5/index.html": "63a2fbf43468d1993a82a1e2168b3e33535855d8ba9cfa8fa70d837a46205bf7",
     "uutiset/oulu-sai-hyvat-arviot-katuvalaistuksesta-talvihoidosta-fc37e26d3a19/index.html": "a77da6f62d1bfe466e2d853705c029d3e91addaea67eac9ed39ed071e49c2537",
@@ -6554,157 +6541,143 @@
     "uutiset/zelenskyin-vierailu-katkaisee-liikennetta-helsingissa-6d2e6fa949b4/index.html": "3b9ac03ab046e8930241bdbb5e8a6826906da5fde5bc4242baf7a5a48e029eba",
     "uutiset/zelenskyin-vierailu-paattyi-liikenne-palautuu-normaaliksi-6fab564c2db2/index.html": "acdc74111e5a17106aef8f4167987186420b0661aac668620abe10792c77d250"
   },
-  "schema_version": 4,
-  "release_kind": "site_refresh",
-  "anchor_job_id": "b6322beca5eebeea92c22c9355967f8c9455d3df702281107e4fc3b79f44cf90",
-  "anchor_article_file": "uutiset/kelan-tietomurto-koskee-noin-8-000-tyontekijaa-b6322beca5ee/index.html",
-  "style_sha256": "664f5449fc9cf42fe9dd482621fc33809385d2750fbf4262789ecc39bbf6e66b",
+  "schema_version": 2,
   "packet": {
     "fixture": false,
     "image": {
-      "alt": "Kuvituskuva: Metallisessa laitekaapissa on riveittäin laitteisiin kytkettyjä verkkokaapeleita ja pieniä merkkivaloja vihreässä valaistuksessa.",
+      "alt": "Kuvituskuva: Oranssi lankakerä, vihreää lankaa, neulepuikkoja ja monivärisiä neuloksia on puisella pöydällä.",
       "caption": "Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.",
       "classifier_output": {
         "category": "Kotimaa",
         "concepts": [
           {
-            "depictable_scene": "Kelan pääkonttorin punatiilinen julkisivu ja ikkunarivit Helsingin Töölössä kadulta päivänvalossa kuvattuna.",
-            "must_avoid": [
-              "unrelated office building",
-              "identifiable people in focus",
-              "hooded hacker imagery"
-            ],
-            "must_show": [
-              "red brick office building facade"
-            ],
-            "rank": 1,
-            "safe_to_generate": false,
-            "search_queries": [
-              "Kelan pääkonttori Helsinki",
-              "Kela head office Helsinki",
-              "Kansaneläkelaitos Nordenskiöldinkatu",
-              "Kela building Alvar Aalto",
-              "red brick office building Helsinki Töölö"
-            ],
-            "subject": "Kelan pääkonttorirakennus Helsingissä"
-          },
-          {
-            "depictable_scene": "Lähikuva konesalin metallisesta palvelinkaapista, jonka laitteisiin on kytketty verkkokaapeleita ja jossa palaa pieniä merkkivaloja neutraalissa valaistuksessa.",
+            "depictable_scene": "Puisella työpöydällä on villalankakeriä, puiset neulepuikot ja keskeneräinen neulos sekä taiteltuja kankaita. Pehmeä päivänvalo tuo esiin langan ja kudoksen pinnan.",
             "must_avoid": [
               "people, faces, hands or other body parts",
               "readable text or logos",
-              "hooded hacker imagery",
-              "charts, graphs, bars and curves"
+              "charts, graphs, bars and curves",
+              "children's toys or childish craft supplies"
             ],
             "must_show": [
-              "server rack",
-              "network cables plugged into equipment"
+              "balls of yarn with knitting needles",
+              "folded fabric on a wooden table"
             ],
-            "rank": 2,
+            "rank": 1,
             "safe_to_generate": true,
             "search_queries": [
-              "server rack cables",
-              "data center server rack",
-              "network cables switch closeup",
-              "palvelinkaappi verkkokaapelit"
+              "yarn knitting needles table",
+              "lankakerät ja neulepuikot",
+              "textile craft materials",
+              "käsityö kankaat työpöytä"
             ],
-            "subject": "Palvelinlaitteisto kuvaamassa murtoa sisäiseen tietojärjestelmään"
+            "subject": "Aikuisten taiteen perusopetus, jossa opiskellaan käsityötä: lankakerät ja kankaat työpöydällä"
           },
           {
-            "depictable_scene": "Avattu kannettava tietokone, jonka näyttö on tumma, vaalealla työpöydällä tavallisessa toimistohuoneessa; pöydän ääressä on tyhjä työtuoli ja ikkunasta tulee pehmeää päivänvaloa.",
+            "depictable_scene": "Aikuisten ryhmä harjoittelee tanssiliikettä yhdessä valoisassa tanssisalissa, jossa on puulattia ja peiliseinä.",
             "must_avoid": [
-              "people, faces, hands or other body parts",
-              "readable text, logos or visible personal data",
-              "hooded hacker imagery",
-              "charts, graphs, bars and curves"
+              "children as the main subject",
+              "professional stage performance with elaborate costumes",
+              "nightclub or party dancing"
             ],
             "must_show": [
-              "open laptop with dark screen",
-              "empty office desk"
+              "group of adults dancing together",
+              "dance studio with wooden floor"
+            ],
+            "rank": 2,
+            "safe_to_generate": false,
+            "search_queries": [
+              "adult dance class",
+              "aikuisten tanssitunti",
+              "contemporary dance class studio",
+              "adults dancing in dance studio"
+            ],
+            "subject": "Aikuiset opiskelevat tanssia ryhmässä"
+          },
+          {
+            "depictable_scene": "Tyhjä tanssisali, jossa on vaalea puulattia, leveä peiliseinä ja seinän vieressä kulkeva puinen balettitanko. Päivänvalo lankeaa suurista ikkunoista lattialle.",
+            "must_avoid": [
+              "people, faces, hands or other body parts",
+              "human reflections in the mirrors",
+              "readable text or logos",
+              "charts, graphs, bars and curves",
+              "gym equipment"
+            ],
+            "must_show": [
+              "empty wooden studio floor with mirror wall",
+              "wooden ballet barre"
             ],
             "rank": 3,
             "safe_to_generate": true,
             "search_queries": [
-              "laptop office desk",
-              "empty office workstation",
-              "laptop dark screen desk",
-              "kannettava tietokone työpöytä"
+              "empty dance studio",
+              "tyhjä tanssisali",
+              "ballet barre mirror wall",
+              "dance studio wooden floor"
             ],
-            "subject": "Kelan työntekijöiden työvälineitä kuvaava toimistotyöpiste"
+            "subject": "Tyhjä tanssisali, jollaisessa voi opiskella tanssia"
           }
         ],
         "version": "article-first-v1"
       },
-      "credit": "Photo by Tyler on Unsplash",
+      "credit": "Photo by Ksenia Pixelesse on Unsplash",
       "depicted": null,
       "generated": false,
       "hotlink": true,
       "license": "Unsplash License",
       "license_url": "https://unsplash.com/license",
       "pixel_review": {
-        "alt_fi": "Metallisessa laitekaapissa on riveittäin laitteisiin kytkettyjä verkkokaapeleita ja pieniä merkkivaloja vihreässä valaistuksessa.",
+        "alt_fi": "Oranssi lankakerä, vihreää lankaa, neulepuikkoja ja monivärisiä neuloksia on puisella pöydällä.",
         "approved": true,
-        "article_text_sha256": "8a17d9c12433e188f1e43c74227b4bc9febb108b6d8b6d05e79faddbbf46b2fa",
-        "concept_sha256": "d9c9f0e050042639f7bec28a6f6a8981675fdd5a33527e3bad2e643ca3d37787",
-        "description": "A metal equipment rack contains rows of connected network cables and small indicator lights under strong green lighting. No people are visible.",
+        "article_text_sha256": "6c1c1680030b5e4482ba058b2299402b2f40432026361d715006857194f5d00d",
+        "concept_sha256": "68c0912fbb4ae363d92003499a89764be12a95802306e35e93161ad2ca7a73d8",
+        "description": "Orange and green yarn, metal knitting needles and multicoloured knitted fabric lie on a wooden table beside teal knitting.",
         "fit_score": 8,
-        "image_sha256": "7129331655da11ae904aac9dee2643c72d57311470dfbe46eab4e338127eedb9",
+        "image_sha256": "04ee12073b5489240470ff202937f1476b742a84b0a0ca5a3bc871d73d689295",
         "model": "codex-oauth:gpt-6.1-sol",
         "must_show_visible": [
           true,
           true
         ],
         "no_people": true,
-        "reason": "The rack and plugged-in network cables concretely illustrate the information-system infrastructure relevant to the breach story, without establishing that this is Kela's equipment or the affected system. Both required elements are visible, although the strong green lighting differs from the intended neutral lighting.",
-        "reviewed_at": "2027-01-01T09:42:06.321352+00:00",
+        "reason": "The yarn, knitting needles and folded knitted fabric on a wooden table clearly depict the selected textile craft scene and illustrate the article's handicraft studies. The needles are metal rather than wooden, and the scene does not establish a connection to the named school.",
+        "reviewed_at": "2027-01-01T12:13:57.707013+00:00",
         "text_audit": {
           "examples": [],
           "readable_text_present": false
         }
       },
       "pixels": {
-        "height": 864,
+        "height": 1020,
         "mode": "RGB",
-        "variance": 5072.8,
+        "variance": 4509.6,
         "width": 1536
       },
       "relevance_check": {
         "accepted": true,
-        "evidence": "A metal equipment rack contains rows of connected network cables and small indicator lights under strong green lighting. No people are visible.",
+        "evidence": "Orange and green yarn, metal knitting needles and multicoloured knitted fabric lie on a wooden table beside teal knitting.",
         "matched": [
-          "cables",
-          "equipment",
-          "network",
-          "rack"
+          "fabric",
+          "knitting",
+          "needles",
+          "table",
+          "wooden",
+          "yarn"
         ],
         "method": "vision",
         "reason": "Exact-pixel full-article score meets the 8/10 threshold"
       },
       "selection_evidence": {
-        "article_text_sha256": "8a17d9c12433e188f1e43c74227b4bc9febb108b6d8b6d05e79faddbbf46b2fa",
-        "decision_sha256": "53829e35b3d8d071f87b583134c66f774d5d4b72bb7aaa0a3f94093b60bef45a",
+        "article_text_sha256": "6c1c1680030b5e4482ba058b2299402b2f40432026361d715006857194f5d00d",
+        "decision_sha256": "1f9b37b3c4985474f3f859d4003ab71263d4476a442be8595696289764473766",
         "minimum_real_fit": 8,
         "searches": [
           {
             "candidates": [],
             "concept_rank": 1,
             "outcome": "no_qualifying_candidate",
-            "provider": "pexels",
+            "provider": "source-news",
             "queries": [
-              "Kelan pääkonttori Helsinki",
-              "Kela head office Helsinki",
-              "Kansaneläkelaitos Nordenskiöldinkatu"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 1,
-            "outcome": "no_qualifying_candidate",
-            "provider": "unsplash",
-            "queries": [
-              "Kelan pääkonttori Helsinki",
-              "Kela head office Helsinki",
-              "Kansaneläkelaitos Nordenskiöldinkatu"
+              "cited source image"
             ]
           },
           {
@@ -6713,67 +6686,105 @@
             "outcome": "no_qualifying_candidate",
             "provider": "wikimedia",
             "queries": [
-              "Kelan pääkonttori Helsinki",
-              "Kela head office Helsinki",
-              "Kansaneläkelaitos Nordenskiöldinkatu"
+              "yarn knitting needles table",
+              "lankakerät ja neulepuikot",
+              "textile craft materials"
             ]
           },
           {
             "candidates": [],
             "concept_rank": 1,
             "outcome": "no_qualifying_candidate",
-            "provider": "google",
+            "provider": "pexels",
             "queries": [
-              "Kelan pääkonttori Helsinki",
-              "Kela head office Helsinki",
-              "Kansaneläkelaitos Nordenskiöldinkatu"
+              "yarn knitting needles table",
+              "lankakerät ja neulepuikot",
+              "textile craft materials"
+            ]
+          },
+          {
+            "candidates": [
+              {
+                "approved": true,
+                "fit_score": 8,
+                "image_sha256": "04ee12073b5489240470ff202937f1476b742a84b0a0ca5a3bc871d73d689295",
+                "license": "Unsplash License",
+                "reason": "The yarn, knitting needles and folded knitted fabric on a wooden table clearly depict the selected textile craft scene and illustrate the article's handicraft studies. The needles are metal rather than wooden, and the scene does not establish a connection to the named school.",
+                "source_url": "https://unsplash.com/photos/a-ball-of-yarn-and-knitting-needles-on-a-table-Y1CKQ3Phrwk?utm_source=uutistenlukija&utm_medium=referral"
+              }
+            ],
+            "concept_rank": 1,
+            "outcome": "accepted",
+            "provider": "unsplash",
+            "queries": [
+              "yarn knitting needles table",
+              "lankakerät ja neulepuikot",
+              "textile craft materials"
             ]
           },
           {
             "candidates": [],
             "concept_rank": 2,
             "outcome": "no_qualifying_candidate",
-            "provider": "pexels",
+            "provider": "source-news",
             "queries": [
-              "server rack cables",
-              "data center server rack",
-              "network cables switch closeup"
+              "cited source image"
             ]
           },
           {
             "candidates": [
               {
                 "approved": false,
-                "fit_score": 6,
-                "image_sha256": "b27b5f63d99c8dbd23f148da5e20a28f566e6c18c19da30e7813ac3aeee57e7d",
-                "license": "Unsplash License",
-                "reason": "The rack and connected cables match the selected equipment scene, but the visible fiber-optic hardware provides only general infrastructure context for the breach. Nothing visibly connects it to Kela or the affected internal system. Readable equipment labels also conflict with the concept's text avoidance requirement.",
-                "source_url": "https://unsplash.com/photos/fiber-optic-cables-in-network-switch-eVWWr6nmDf8?utm_source=uutistenlukija&utm_medium=referral"
+                "fit_score": 5,
+                "image_sha256": "5a79a892257b19455fce7747c7e288c29ea9338abd1d5887b9ffc8d7f93ff639",
+                "license": "Public domain",
+                "reason": "The scene has a broad connection to dancing, but appears to be a social gathering rather than an adult group dance lesson. It does not show the selected dance studio with a wooden floor or concretely illustrate the article's group studies. One or more required concept elements are not visible.",
+                "source_url": "https://commons.wikimedia.org/wiki/File:US%20Navy%20080129-N-2653B-051%20Boatswain%27s%20Mate%202nd%20Class%20Dale%20Marshall,%20assigned%20to%20the%20USS%20Blue%20Ridge,%20dances%20with%20a%20student%20of%20the%20Fu%20Hong%20Society%20adult%20training%20center.jpg"
               },
               {
                 "approved": false,
-                "fit_score": 7,
-                "image_sha256": "81541c31a5fd76c37fd9dddefc11276bd5b2b736aa3689e8f0cfd4031701b66b",
-                "license": "Unsplash License",
-                "reason": "The racks and connected cables match the selected scene, but the photograph provides only general technical context for the breach. Nothing visible connects the equipment to Kela or the affected internal system. Visible labels and logos also conflict with the concept's exclusions.",
-                "source_url": "https://unsplash.com/photos/a-rack-of-servers-in-a-server-room-2JJ3wBHu4_0?utm_source=uutistenlukija&utm_medium=referral"
+                "fit_score": 6,
+                "image_sha256": "89c29f4e059cddd7602ced3601a6a8a68925ecb74edff64a21d9f07a35fbfa8e",
+                "license": "CC BY 2.0",
+                "reason": "The studio activity relates to adult dance education, but the main scene does not clearly show a group of adults dancing together, and the required wooden floor is absent. It provides only a partial fit to the selected concept. One or more required concept elements are not visible.",
+                "source_url": "https://commons.wikimedia.org/wiki/File:AXIS%20Dance%20Company%20(23763261364).jpg"
               },
               {
                 "approved": true,
                 "fit_score": 8,
-                "image_sha256": "7129331655da11ae904aac9dee2643c72d57311470dfbe46eab4e338127eedb9",
-                "license": "Unsplash License",
-                "reason": "The rack and plugged-in network cables concretely illustrate the information-system infrastructure relevant to the breach story, without establishing that this is Kela's equipment or the affected system. Both required elements are visible, although the strong green lighting differs from the intended neutral lighting.",
-                "source_url": "https://unsplash.com/photos/a-rack-of-electronic-equipment-in-a-dark-room-OnI_TNcIv9U?utm_source=uutistenlukija&utm_medium=referral"
+                "image_sha256": "4b31c90bc7d1e980568af69aa0014932e83fe821bcc429ff7bc54decbf3efe93",
+                "license": "CC BY 2.0",
+                "reason": "The visible adult dance activity in a group setting and the wooden studio floor illustrate the selected concept and the article's adult dance studies. The photograph does not establish a connection to Oulu-opisto or its application period.",
+                "source_url": "https://commons.wikimedia.org/wiki/File:AXIS%20Dance%20Company%20(24308981351).jpg"
               }
             ],
             "concept_rank": 2,
             "outcome": "accepted",
-            "provider": "unsplash",
+            "provider": "wikimedia",
             "queries": [
-              "server rack cables",
-              "data center server rack",
-              "network cables switch closeup"
+              "adult dance class",
+              "aikuisten tanssitunti",
+              "contemporary dance class studio"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 3,
+            "outcome": "no_qualifying_candidate",
+            "provider": "source-news",
+            "queries": [
+              "cited source image"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 3,
+            "outcome": "no_qualifying_candidate",
+            "provider": "wikimedia",
+            "queries": [
+              "empty dance studio",
+              "tyhjä tanssisali",
+              "ballet barre mirror wall"
             ]
           },
           {
@@ -6782,97 +6793,53 @@
             "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "laptop office desk",
-              "empty office workstation",
-              "laptop dark screen desk"
+              "empty dance studio",
+              "tyhjä tanssisali",
+              "ballet barre mirror wall"
             ]
           },
           {
             "candidates": [
               {
                 "approved": false,
-                "fit_score": 5,
-                "image_sha256": "055dc4e2681e2a9e84aff47acf2066c4c8dcfbce08fd4d1b7716691c60f5f9be",
+                "fit_score": 7,
+                "image_sha256": "c4428767e236aae6f9e682db46f563692aac5e5d7e0f5948d07027db1298af71",
                 "license": "Unsplash License",
-                "reason": "The laptop and unoccupied desk match the required visible elements, but this generic workspace provides only a broad office-computing connection to the breach of Kela's internal system. Nothing visible connects it to Kela, employee data or the affected service.",
-                "source_url": "https://unsplash.com/photos/laptop-mug-and-notebooks-on-a-dark-workspace-uxxGF7g754U?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 5,
-                "image_sha256": "1663f7b82eeb583960596fcb48ae4790cb594dd18e63bfbca865f52efc465a1d",
-                "license": "Unsplash License",
-                "reason": "The laptop and unoccupied desk match the required visible elements, but the scene provides only generic computing context for the breach of Kela's employee information. Nothing visible connects it to Kela, an employee workstation or the affected system.",
-                "source_url": "https://unsplash.com/photos/a-laptop-computer-sitting-on-top-of-a-wooden-desk--Px5V6LDxCo?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The wooden floor, mirrors and ballet barres clearly depict the selected dance studio concept and concretely illustrate the article's dance studies. The image does not establish the institution or document the application period. Readable text is visible in the pixels.",
+                "source_url": "https://unsplash.com/photos/dance-studio-with-wooden-floor-ccTaWU76IJk?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
                 "fit_score": 6,
-                "image_sha256": "655b77a5d12d3cbaec08237921f4705d12efc38bfd7c52805b39c7627a69fdf8",
+                "image_sha256": "b32f1913dceb50af094945cfd79669c44c523a9a51a77631db7194111b8ee029",
                 "license": "Unsplash License",
-                "reason": "The image shows the selected workstation concept, but its generic desk scene provides only contextual relevance to the breach of Kela employee data. Nothing visible connects it to Kela or the affected system. Readable planner text and a visible cup logo also conflict with the concept's exclusions.",
-                "source_url": "https://unsplash.com/photos/gray-and-black-laptop-computer-on-white-table-RaYjMmmaSCA?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The hall offers contextual relevance to dance studies, but the selected scene requires a mirror wall and a wooden ballet barre, both absent. Human figures and faces on wall panels also conflict with the concept's exclusions. The pixels do not establish a connection to the institution in the article. One or more required concept elements are not vis",
+                "source_url": "https://unsplash.com/photos/an-empty-studio-with-wooden-floor-and-colorful-art-banners-XoQs9im605s?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
-                "fit_score": 5,
-                "image_sha256": "10dee573e8c2ef8d27f8bafbdfb531b018ecdcab2fc79442221fa4b2ae06afe3",
+                "fit_score": 2,
+                "image_sha256": "f62dff6219ca37b3af0495853bffa0ff576aeb68b10923f2e06ac8910bc5102c",
                 "license": "Unsplash License",
-                "reason": "The workstation offers only generic context for the employee data breach and has no visible connection to Kela or the affected system. The selected concept requires a dark laptop screen, but the screen visibly displays colorful wallpaper. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/silver-imac-on-brown-wooden-desk-3jjgUHIibPs?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The scene appears to be a lobby rather than a dance studio. It has no mirror wall or visible wooden ballet barre, so it does not depict the selected concept or concretely illustrate the article's dance and craft studies. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/an-empty-room-with-a-large-wooden-floor-6WGFdUa4n6E?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 2,
+                "image_sha256": "57abe772322ba9236afd171b0ba22267cc6110434d08f96b5ca19788ca09fd38",
+                "license": "Unsplash License",
+                "reason": "The visible passage does not illustrate the selected dance studio scene or a concrete subject of the dance and craft application article. There is no wooden studio floor, mirror wall, or wooden ballet barre, and a person is clearly visible. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/a-person-sitting-on-the-floor-of-a-building-AkBfcW1DP5s?utm_source=uutistenlukija&utm_medium=referral"
               }
             ],
             "concept_rank": 3,
             "outcome": "no_qualifying_candidate",
             "provider": "unsplash",
             "queries": [
-              "laptop office desk",
-              "empty office workstation",
-              "laptop dark screen desk"
-            ]
-          },
-          {
-            "candidates": [
-              {
-                "approved": false,
-                "fit_score": 4,
-                "image_sha256": "e8ba594819a24408bb0953ca41dd8cdf5fc144e62ea4ffd36705c7ea3265b7c2",
-                "license": "CC BY 2.0",
-                "reason": "The occupied workstation offers only a broad office connection to the employee data breach and shows no concrete connection to Kela. It fails the selected concept: the laptop screen is light rather than dark, the desk is occupied, and a person, face and hands are visible. One or more required concept elements are not visible.",
-                "source_url": "https://commons.wikimedia.org/wiki/File:Woman%20sits%20at%20desk%20working%20on%20laptop%20in%20home%20office.jpg"
-              },
-              {
-                "approved": false,
-                "fit_score": 4,
-                "image_sha256": "7b29f57ebc4600bb23608395bc9e2881407f2af3bcbcde393e4592e0fd474dbc",
-                "license": "CC BY 2.0",
-                "reason": "The domestic scene has only a broad connection to computer work and does not concretely illustrate the Kela employee data breach. A person occupies the workstation, contrary to the selected concept, and the laptop screen is facing away so a dark screen cannot be verified. One or more required concept elements are not visible.",
-                "source_url": "https://commons.wikimedia.org/wiki/File:Woman%20stretches%20at%20home%20office%20desk%20while%20working%20on%20laptop.jpg"
-              },
-              {
-                "approved": false,
-                "fit_score": 4,
-                "image_sha256": "ca782e13fea4a4aeeb06b2ee3ca584c49fc9b899ebc0797fb4a6387fa62397f0",
-                "license": "CC BY 2.0",
-                "reason": "The occupied workstation offers only a broad office connection to the employee data breach and shows no concrete connection to Kela or the affected system. A person, face and hands are prominent, contrary to the selected concept, and the desk is not empty. The laptop screen appears dark and reflective. One or more required concept elements are not ",
-                "source_url": "https://commons.wikimedia.org/wiki/File:Professional%20woman%20working%20at%20desk%20with%20laptop%20and%20documents%20in%20bright%20office%20setting.jpg"
-              },
-              {
-                "approved": false,
-                "fit_score": 4,
-                "image_sha256": "6a1f8c05e164a0b4352f442fd8be831fa7ba8009319b978b807c0725bcc758e1",
-                "license": "CC BY 2.0",
-                "reason": "The laptop provides only a broad connection to the employee data breach. The scene does not show the selected empty workstation or a dark laptop screen, and prominently includes a person and hands that the concept excludes. The coins and handcuffs do not establish any concrete connection to the reported breach. One or more required concept elements",
-                "source_url": "https://commons.wikimedia.org/wiki/File:Professional%20woman%20working%20at%20her%20desk%20with%20a%20laptop,%20coffee,%20and%20handcuffs%20in%20an%20office%20setting.jpg"
-              }
-            ],
-            "concept_rank": 3,
-            "outcome": "unavailable",
-            "provider": "wikimedia",
-            "queries": [
-              "laptop office desk",
-              "empty office workstation",
-              "laptop dark screen desk"
+              "empty dance studio",
+              "tyhjä tanssisali",
+              "ballet barre mirror wall"
             ]
           },
           {
@@ -6881,221 +6848,210 @@
             "outcome": "no_qualifying_candidate",
             "provider": "google",
             "queries": [
-              "laptop office desk",
-              "empty office workstation",
-              "laptop dark screen desk"
+              "empty dance studio",
+              "tyhjä tanssisali",
+              "ballet barre mirror wall"
             ]
           }
         ],
         "selected": {
-          "concept_rank": 2,
+          "concept_rank": 1,
           "fit_score": 8,
-          "image_sha256": "7129331655da11ae904aac9dee2643c72d57311470dfbe46eab4e338127eedb9",
+          "image_sha256": "04ee12073b5489240470ff202937f1476b742a84b0a0ca5a3bc871d73d689295",
           "kind": "real"
         },
         "version": "article-first-v1"
       },
-      "source_url": "https://unsplash.com/photos/a-rack-of-electronic-equipment-in-a-dark-room-OnI_TNcIv9U?utm_source=uutistenlukija&utm_medium=referral",
+      "source_url": "https://unsplash.com/photos/a-ball-of-yarn-and-knitting-needles-on-a-table-Y1CKQ3Phrwk?utm_source=uutistenlukija&utm_medium=referral",
       "stock_provenance": {
         "download_tracking": {
           "successful": true,
-          "url": "https://api.unsplash.com/photos/OnI_TNcIv9U/download?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw3fHxzZXJ2ZXIlMjByYWNrJTIwY2FibGVzfGVufDB8MHx8fDE3OTg3MTg5ODB8MA"
+          "url": "https://api.unsplash.com/photos/Y1CKQ3Phrwk/download?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw5fHx5YXJuJTIwa25pdHRpbmclMjBuZWVkbGVzJTIwdGFibGV8ZW58MHwwfHx8MTc5ODgwNTYyMXww"
         },
-        "image_url": "https://images.unsplash.com/photo-1680992046626-418f7e910589?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw3fHxzZXJ2ZXIlMjByYWNrJTIwY2FibGVzfGVufDB8MHx8fDE3OTg3MTg5ODB8MA&w=1536&q=80&fm=jpg&fit=crop",
-        "photo_id": "OnI_TNcIv9U",
-        "photo_url": "https://unsplash.com/photos/a-rack-of-electronic-equipment-in-a-dark-room-OnI_TNcIv9U?utm_source=uutistenlukija&utm_medium=referral",
-        "photographer": "Tyler",
-        "photographer_url": "https://unsplash.com/@tylergm?utm_source=uutistenlukija&utm_medium=referral",
+        "image_url": "https://images.unsplash.com/photo-1715870342598-7b54d6832204?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw5fHx5YXJuJTIwa25pdHRpbmclMjBuZWVkbGVzJTIwdGFibGV8ZW58MHwwfHx8MTc5ODgwNTYyMXww&w=1536&q=80&fm=jpg&fit=crop",
+        "photo_id": "Y1CKQ3Phrwk",
+        "photo_url": "https://unsplash.com/photos/a-ball-of-yarn-and-knitting-needles-on-a-table-Y1CKQ3Phrwk?utm_source=uutistenlukija&utm_medium=referral",
+        "photographer": "Ksenia Pixelesse",
+        "photographer_url": "https://unsplash.com/@pixelesse?utm_source=uutistenlukija&utm_medium=referral",
         "provider": "unsplash",
-        "query": "server rack cables",
-        "retrieved_at": "2027-01-01T09:41:54Z"
+        "query": "yarn knitting needles table",
+        "retrieved_at": "2027-01-01T12:13:41Z"
       },
-      "stock_provenance_sha256": "9b92e0db15a00a3af2ae5a4d2516cab793683654369010b92e537ff4ce431ac8",
-      "url": "https://images.unsplash.com/photo-1680992046626-418f7e910589?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw3fHxzZXJ2ZXIlMjByYWNrJTIwY2FibGVzfGVufDB8MHx8fDE3OTg3MTg5ODB8MA&w=1536&q=80&fm=jpg&fit=crop"
+      "stock_provenance_sha256": "7565e862545c73f0c0f5b5fd1b95332606aab6e045d72dd6dafef0f1e70d250f",
+      "url": "https://images.unsplash.com/photo-1715870342598-7b54d6832204?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw5fHx5YXJuJTIwa25pdHRpbmclMjBuZWVkbGVzJTIwdGFibGV8ZW58MHwwfHx8MTc5ODgwNTYyMXww&w=1536&q=80&fm=jpg&fit=crop"
     },
     "publication_basis": {
       "policy": "official-text-v1",
       "policy_sha256": "e6e187c894b26bbafe14e2ba7f64b4f68d69be7673a929c4121d9b8e39e6e838",
-      "provider": "sttinfo",
+      "provider": "oulu",
       "related_sources": 0,
-      "source_fields_sha256": "d80c2943709cfe5c7cc47ea8f0fdf0c407afdbaf8899abddb8d111f70ab04473",
-      "source_sha256": "d3777fb001bfdaa59f83c2697eef0a80fad382d71d493aa4d3b6542ee3b2aaab"
+      "source_fields_sha256": "138114f97576081a9d68eb5d89dc4cd5ea0beed5ad1373de235c783054f9800e",
+      "source_sha256": "cdf1e663c05915bae99659b6fe6a72350abe6b946c7beb39388c0ef8e14d253c"
     },
     "sources": [
       {
         "id": "A",
-        "published_at": "2026-12-31T17:10:13+02:00",
-        "publisher": "Kela/FPA / STT Info",
+        "published_at": "2027-01-01T00:00:00+02:00",
+        "publisher": "Oulun kaupunki",
         "reuse": {
           "changes": "Itsenäinen suomenkielinen uutisteksti; lähteen tietoja on tiivistetty.",
-          "license": "STT Info: julkaistu materiaali on vapaasti julkaistavissa, ellei toisin mainita; tiedotekohtaiset rajoitukset tarkistetaan ja kuvia ei käytetä",
-          "notice": "Lähde: <julkaisija> / STT Info",
-          "url": "https://www.sttinfo.fi/tiedote/48745333/tilaa-tiedotteita-stt-infosta?publisherId=42020162"
+          "license": "Oulun kaupungin käyttöehdot (avoin data): Nimeä-lisenssi (CC BY 4.0) — kopiointi, levittäminen, esittäminen ja muokkaaminen sallittu, myös kaupallisesti, kun lähde mainitaan.",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "url": "https://www.ouka.fi/avoin-data/kayttoehdot"
         },
-        "sttinfo_publisher_id": "69820426",
-        "text": "Kelan sisäiseen tietojärjestelmään on kohdistunut tietomurto, jonka seurauksena henkilökunnan tietoja on vaarantunut ja tietoja on voinut vuotaa ulkopuoliselle taholle. Tietomurron kohteena olevassa palvelussa ei ole Kelan asiakkaiden tietoja.\nKelan sisäiseen tietojärjestelmään kohdistunut tietomurto koskee kaikkiaan noin 8 000 kelalaista. Murron kohteena olevassa palvelussa ei ole Kelan asiakkaiden tietoja.\nTietomurrossa vaarantuneita tietoja ovat muun muassa henkilöstön nimet ja työsähköpostiosoitteet. Henkilöstön muut henkilötiedot, työsuhteisiin liittyvät tiedot tai salasanat eivät ole vaarantuneet.\n– Tilanne on hyvin valitettava. Poistimme tietomurron kohteena olleen palvelun käytöstä välittömästi tietomurron havaittuamme. Tietomurron kohteeksi joutuneilta kelalaisilta ei edellytetä tässä vaiheessa erityisiä toimenpiteitä, sanoo Kelan turvallisuusjohtaja Sami Niinikorpi.\nKelan tietojen mukaan tietomurrolla ei ole yhteyttä yleistuen ja yleisen asumistuen hakemuksissa havaittuihin häiriöihin, joista Kela tiedotti 21.– 22.12.2026.\nKela suhtautuu asiaan vakavasti ja on tehnyt asiasta rikosilmoituksen sekä ilmoituksen tietosuojavaltuutetulle. Kela jatkaa tilanteen selvittämistä yhdessä viranomaisten ja tietoturva-asiantuntijoiden kanssa.",
-        "title": "Kelan sisäiseen tietojärjestelmään tehty tietomurto – henkilöstön tietoja vaarantunut",
-        "url": "https://www.sttinfo.fi/tiedote/72623823/kelan-sisaiseen-tietojarjestelmaan-tehty-tietomurto-henkiloston-tietoja-vaarantunut?lang=fi"
+        "text": "Oulu-opiston taidekoulu UPIAn tanssin ja käsityön aikuisten taiteen perusopetuksen opiskelijahaku järjestetään 1.2.–30.4.2027. Monivuotiset opinnot tarjoavat mahdollisuuden kehittää omaa taiteellista ilmaisua, syventää osaamista ja oppia yhdessä muiden kanssa.\n01.01.2027\nAikuisten taiteen perusopetus on tavoitteellista ja pitkäjänteistä opiskelua, jossa korostuvat oman taiteellisen ilmaisun kehittäminen, monipuolinen oppiminen ja ryhmässä työskentely.\nOpintoihin haetaan aikuisia, jotka ovat kiinnostuneita kehittämään osaamistaan tanssissa tai käsityössä ja ovat valmiita sitoutumaan monivuotisiin opintoihin sekä ryhmän toimintaan.\nTutustu opintoihin ja hakemiseen\nHakuaika on 1.2.–30.4.2027.\n🔹 Tanssi: https://uusi.opistopalvelut.fi/oulu/fi/course/29161/\n🔹 Käsityö: https://uusi.opistopalvelut.fi/oulu/fi/course/29170/\nLisätietoja opinnoista ja valintakokeista:\nTanssi: niina.vartiainen@eduouka.fi, viivi.simila@eduouka.fi\nKäsityö: anu.junes-kahkola@eduouka.fi\nnuoret\nopiskelijat\nkoulutus ja opiskelu\nkulttuuri",
+        "title": "Oulu-opiston taidekoulu UPIAn aikuisten taiteen perusopetuksen opiskelijahaku alkaa helmikuussa",
+        "url": "https://www.ouka.fi/uutiset/oulu-opiston-taidekoulu-upian-aikuisten-taiteen-perusopetuksen-opiskelijahaku-alkaa"
       }
     ],
-    "story_key": "url:https://www.sttinfo.fi/tiedote/72623823/kelan-sisaiseen-tietojarjestelmaan-tehty-tietomurto-henkiloston-tietoja-vaarantunut?lang=fi",
+    "story_key": "url:https://www.ouka.fi/uutiset/oulu-opiston-taidekoulu-upian-aikuisten-taiteen-perusopetuksen-opiskelijahaku-alkaa",
     "supporting_documents": [
       {
         "id": "RIGHTS",
         "purpose": "text reuse permission; not news or image evidence",
-        "retrieved_at": "2027-01-01T09:40:39.249093+00:00",
-        "sha256": "e2cd90b05def14980d604b8cfbd94b4a06f4929bcd8c487e2ed7a6b50d90e881",
-        "text": "STT Infossa julkaistu materiaali on vapaasti julkaistavissa, ellei toisin mainita.",
-        "url": "https://www.sttinfo.fi/tiedote/48745333/tilaa-tiedotteita-stt-infosta?publisherId=42020162"
+        "retrieved_at": "2027-01-01T12:12:58.382945+00:00",
+        "sha256": "20e2bf9fc8ee0eebf89bb2e19481f0c5d702d158e877135150a573f27fa09eaa",
+        "text": "Oulun kaupungin julkaiseman avoimen datan käyttö edellyttää Nimeä-lisenssin noudattamista. Lisenssi on tyyliltään salliva, ja sillä halutaan edistää tiedon hyödyntämistä, läpinäkyvyyttä ja innovaatioita.\nLisenssi mahdollistaa avoimen datan kopioimisen, levittämisen, näyttämisen ja esittämisen julkisesti. Aineistosta saa luoda johdannaisteoksia, kunhan aineiston tuottajan tai oikeuden omistajan nimi mainitaan asianmukaisesti. Alkuperäisen aineiston omistusoikeus säilyy aineiston tuottajalla. Lisenssi perustuu Creative Commons-lisenssiin (CC 4.0 BY, ByAttribution).\nLisenssi sallii\njakaa, kopioida ja levittää aineistoa edelleen missä tahansa välineessä ja muodossa.\nmuunnella, yhdistellä ja muokata aineistoa sekä luoda sen pohjalta uusia aineistoja.\nkäyttää aineistoa missä tahansa tarkoituksessa, myös kaupallisesti.\nLisenssinantaja ei voi peruuttaa näitä oikeuksia niin kauan kuin noudatat lisenssin ehtoja.\nLisenssin ehdot\nNimeä. Sinun on mainittava lähde asianmukaisesti, tarjottava linkki lisenssiin sekä merkittävä, mikäli olet tehnyt muutoksia. Voit tehdä yllä olevan millä tahansa kohtuullisella tavalla, mutta et siten, että annat ymmärtää lisenssinantajan suosittelevan sinua tai teoksen käyttöäsi. Lisenssin myöntäjällä on oikeus pyytää aineiston julkaisijaa poistamaan maininnan aineiston tuottajasta.\nEi muita rajoituksia. Et voi asettaa sellaisia oikeudellisia ehtoja tai teknisiä estoja, jotka estävät oikeudellisesti muita tekemästä mitään sellaista, minkä lisenssi sallii.\n",
+        "url": "https://www.ouka.fi/avoin-data/kayttoehdot"
       }
     ]
   },
   "draft": {
     "category": "Kotimaa",
     "image": {
-      "alt": "Kuvituskuva: Metallisessa laitekaapissa on riveittäin laitteisiin kytkettyjä verkkokaapeleita ja pieniä merkkivaloja vihreässä valaistuksessa.",
+      "alt": "Kuvituskuva: Oranssi lankakerä, vihreää lankaa, neulepuikkoja ja monivärisiä neuloksia on puisella pöydällä.",
       "caption": "Kuvituskuva. Kuva ei esitä uutisen tapahtumaa.",
       "classifier_output": {
         "category": "Kotimaa",
         "concepts": [
           {
-            "depictable_scene": "Kelan pääkonttorin punatiilinen julkisivu ja ikkunarivit Helsingin Töölössä kadulta päivänvalossa kuvattuna.",
-            "must_avoid": [
-              "unrelated office building",
-              "identifiable people in focus",
-              "hooded hacker imagery"
-            ],
-            "must_show": [
-              "red brick office building facade"
-            ],
-            "rank": 1,
-            "safe_to_generate": false,
-            "search_queries": [
-              "Kelan pääkonttori Helsinki",
-              "Kela head office Helsinki",
-              "Kansaneläkelaitos Nordenskiöldinkatu",
-              "Kela building Alvar Aalto",
-              "red brick office building Helsinki Töölö"
-            ],
-            "subject": "Kelan pääkonttorirakennus Helsingissä"
-          },
-          {
-            "depictable_scene": "Lähikuva konesalin metallisesta palvelinkaapista, jonka laitteisiin on kytketty verkkokaapeleita ja jossa palaa pieniä merkkivaloja neutraalissa valaistuksessa.",
+            "depictable_scene": "Puisella työpöydällä on villalankakeriä, puiset neulepuikot ja keskeneräinen neulos sekä taiteltuja kankaita. Pehmeä päivänvalo tuo esiin langan ja kudoksen pinnan.",
             "must_avoid": [
               "people, faces, hands or other body parts",
               "readable text or logos",
-              "hooded hacker imagery",
-              "charts, graphs, bars and curves"
+              "charts, graphs, bars and curves",
+              "children's toys or childish craft supplies"
             ],
             "must_show": [
-              "server rack",
-              "network cables plugged into equipment"
+              "balls of yarn with knitting needles",
+              "folded fabric on a wooden table"
             ],
-            "rank": 2,
+            "rank": 1,
             "safe_to_generate": true,
             "search_queries": [
-              "server rack cables",
-              "data center server rack",
-              "network cables switch closeup",
-              "palvelinkaappi verkkokaapelit"
+              "yarn knitting needles table",
+              "lankakerät ja neulepuikot",
+              "textile craft materials",
+              "käsityö kankaat työpöytä"
             ],
-            "subject": "Palvelinlaitteisto kuvaamassa murtoa sisäiseen tietojärjestelmään"
+            "subject": "Aikuisten taiteen perusopetus, jossa opiskellaan käsityötä: lankakerät ja kankaat työpöydällä"
           },
           {
-            "depictable_scene": "Avattu kannettava tietokone, jonka näyttö on tumma, vaalealla työpöydällä tavallisessa toimistohuoneessa; pöydän ääressä on tyhjä työtuoli ja ikkunasta tulee pehmeää päivänvaloa.",
+            "depictable_scene": "Aikuisten ryhmä harjoittelee tanssiliikettä yhdessä valoisassa tanssisalissa, jossa on puulattia ja peiliseinä.",
             "must_avoid": [
-              "people, faces, hands or other body parts",
-              "readable text, logos or visible personal data",
-              "hooded hacker imagery",
-              "charts, graphs, bars and curves"
+              "children as the main subject",
+              "professional stage performance with elaborate costumes",
+              "nightclub or party dancing"
             ],
             "must_show": [
-              "open laptop with dark screen",
-              "empty office desk"
+              "group of adults dancing together",
+              "dance studio with wooden floor"
+            ],
+            "rank": 2,
+            "safe_to_generate": false,
+            "search_queries": [
+              "adult dance class",
+              "aikuisten tanssitunti",
+              "contemporary dance class studio",
+              "adults dancing in dance studio"
+            ],
+            "subject": "Aikuiset opiskelevat tanssia ryhmässä"
+          },
+          {
+            "depictable_scene": "Tyhjä tanssisali, jossa on vaalea puulattia, leveä peiliseinä ja seinän vieressä kulkeva puinen balettitanko. Päivänvalo lankeaa suurista ikkunoista lattialle.",
+            "must_avoid": [
+              "people, faces, hands or other body parts",
+              "human reflections in the mirrors",
+              "readable text or logos",
+              "charts, graphs, bars and curves",
+              "gym equipment"
+            ],
+            "must_show": [
+              "empty wooden studio floor with mirror wall",
+              "wooden ballet barre"
             ],
             "rank": 3,
             "safe_to_generate": true,
             "search_queries": [
-              "laptop office desk",
-              "empty office workstation",
-              "laptop dark screen desk",
-              "kannettava tietokone työpöytä"
+              "empty dance studio",
+              "tyhjä tanssisali",
+              "ballet barre mirror wall",
+              "dance studio wooden floor"
             ],
-            "subject": "Kelan työntekijöiden työvälineitä kuvaava toimistotyöpiste"
+            "subject": "Tyhjä tanssisali, jollaisessa voi opiskella tanssia"
           }
         ],
         "version": "article-first-v1"
       },
-      "credit": "Photo by Tyler on Unsplash",
+      "credit": "Photo by Ksenia Pixelesse on Unsplash",
       "depicted": null,
       "generated": false,
       "hotlink": true,
       "license": "Unsplash License",
       "license_url": "https://unsplash.com/license",
       "pixel_review": {
-        "alt_fi": "Metallisessa laitekaapissa on riveittäin laitteisiin kytkettyjä verkkokaapeleita ja pieniä merkkivaloja vihreässä valaistuksessa.",
+        "alt_fi": "Oranssi lankakerä, vihreää lankaa, neulepuikkoja ja monivärisiä neuloksia on puisella pöydällä.",
         "approved": true,
-        "article_text_sha256": "8a17d9c12433e188f1e43c74227b4bc9febb108b6d8b6d05e79faddbbf46b2fa",
-        "concept_sha256": "d9c9f0e050042639f7bec28a6f6a8981675fdd5a33527e3bad2e643ca3d37787",
-        "description": "A metal equipment rack contains rows of connected network cables and small indicator lights under strong green lighting. No people are visible.",
+        "article_text_sha256": "6c1c1680030b5e4482ba058b2299402b2f40432026361d715006857194f5d00d",
+        "concept_sha256": "68c0912fbb4ae363d92003499a89764be12a95802306e35e93161ad2ca7a73d8",
+        "description": "Orange and green yarn, metal knitting needles and multicoloured knitted fabric lie on a wooden table beside teal knitting.",
         "fit_score": 8,
-        "image_sha256": "7129331655da11ae904aac9dee2643c72d57311470dfbe46eab4e338127eedb9",
+        "image_sha256": "04ee12073b5489240470ff202937f1476b742a84b0a0ca5a3bc871d73d689295",
         "model": "codex-oauth:gpt-6.1-sol",
         "must_show_visible": [
           true,
           true
         ],
         "no_people": true,
-        "reason": "The rack and plugged-in network cables concretely illustrate the information-system infrastructure relevant to the breach story, without establishing that this is Kela's equipment or the affected system. Both required elements are visible, although the strong green lighting differs from the intended neutral lighting.",
-        "reviewed_at": "2027-01-01T09:42:06.321352+00:00",
+        "reason": "The yarn, knitting needles and folded knitted fabric on a wooden table clearly depict the selected textile craft scene and illustrate the article's handicraft studies. The needles are metal rather than wooden, and the scene does not establish a connection to the named school.",
+        "reviewed_at": "2027-01-01T12:13:57.707013+00:00",
         "text_audit": {
           "examples": [],
           "readable_text_present": false
         }
       },
       "pixels": {
-        "height": 864,
+        "height": 1020,
         "mode": "RGB",
-        "variance": 5072.8,
+        "variance": 4509.6,
         "width": 1536
       },
       "relevance_check": {
         "accepted": true,
-        "evidence": "A metal equipment rack contains rows of connected network cables and small indicator lights under strong green lighting. No people are visible.",
+        "evidence": "Orange and green yarn, metal knitting needles and multicoloured knitted fabric lie on a wooden table beside teal knitting.",
         "matched": [
-          "cables",
-          "equipment",
-          "network",
-          "rack"
+          "fabric",
+          "knitting",
+          "needles",
+          "table",
+          "wooden",
+          "yarn"
         ],
         "method": "vision",
         "reason": "Exact-pixel full-article score meets the 8/10 threshold"
       },
       "selection_evidence": {
-        "article_text_sha256": "8a17d9c12433e188f1e43c74227b4bc9febb108b6d8b6d05e79faddbbf46b2fa",
-        "decision_sha256": "53829e35b3d8d071f87b583134c66f774d5d4b72bb7aaa0a3f94093b60bef45a",
+        "article_text_sha256": "6c1c1680030b5e4482ba058b2299402b2f40432026361d715006857194f5d00d",
+        "decision_sha256": "1f9b37b3c4985474f3f859d4003ab71263d4476a442be8595696289764473766",
         "minimum_real_fit": 8,
         "searches": [
           {
             "candidates": [],
             "concept_rank": 1,
             "outcome": "no_qualifying_candidate",
-            "provider": "pexels",
+            "provider": "source-news",
             "queries": [
-              "Kelan pääkonttori Helsinki",
-              "Kela head office Helsinki",
-              "Kansaneläkelaitos Nordenskiöldinkatu"
-            ]
-          },
-          {
-            "candidates": [],
-            "concept_rank": 1,
-            "outcome": "no_qualifying_candidate",
-            "provider": "unsplash",
-            "queries": [
-              "Kelan pääkonttori Helsinki",
-              "Kela head office Helsinki",
-              "Kansaneläkelaitos Nordenskiöldinkatu"
+              "cited source image"
             ]
           },
           {
@@ -7104,67 +7060,105 @@
             "outcome": "no_qualifying_candidate",
             "provider": "wikimedia",
             "queries": [
-              "Kelan pääkonttori Helsinki",
-              "Kela head office Helsinki",
-              "Kansaneläkelaitos Nordenskiöldinkatu"
+              "yarn knitting needles table",
+              "lankakerät ja neulepuikot",
+              "textile craft materials"
             ]
           },
           {
             "candidates": [],
             "concept_rank": 1,
             "outcome": "no_qualifying_candidate",
-            "provider": "google",
+            "provider": "pexels",
             "queries": [
-              "Kelan pääkonttori Helsinki",
-              "Kela head office Helsinki",
-              "Kansaneläkelaitos Nordenskiöldinkatu"
+              "yarn knitting needles table",
+              "lankakerät ja neulepuikot",
+              "textile craft materials"
+            ]
+          },
+          {
+            "candidates": [
+              {
+                "approved": true,
+                "fit_score": 8,
+                "image_sha256": "04ee12073b5489240470ff202937f1476b742a84b0a0ca5a3bc871d73d689295",
+                "license": "Unsplash License",
+                "reason": "The yarn, knitting needles and folded knitted fabric on a wooden table clearly depict the selected textile craft scene and illustrate the article's handicraft studies. The needles are metal rather than wooden, and the scene does not establish a connection to the named school.",
+                "source_url": "https://unsplash.com/photos/a-ball-of-yarn-and-knitting-needles-on-a-table-Y1CKQ3Phrwk?utm_source=uutistenlukija&utm_medium=referral"
+              }
+            ],
+            "concept_rank": 1,
+            "outcome": "accepted",
+            "provider": "unsplash",
+            "queries": [
+              "yarn knitting needles table",
+              "lankakerät ja neulepuikot",
+              "textile craft materials"
             ]
           },
           {
             "candidates": [],
             "concept_rank": 2,
             "outcome": "no_qualifying_candidate",
-            "provider": "pexels",
+            "provider": "source-news",
             "queries": [
-              "server rack cables",
-              "data center server rack",
-              "network cables switch closeup"
+              "cited source image"
             ]
           },
           {
             "candidates": [
               {
                 "approved": false,
-                "fit_score": 6,
-                "image_sha256": "b27b5f63d99c8dbd23f148da5e20a28f566e6c18c19da30e7813ac3aeee57e7d",
-                "license": "Unsplash License",
-                "reason": "The rack and connected cables match the selected equipment scene, but the visible fiber-optic hardware provides only general infrastructure context for the breach. Nothing visibly connects it to Kela or the affected internal system. Readable equipment labels also conflict with the concept's text avoidance requirement.",
-                "source_url": "https://unsplash.com/photos/fiber-optic-cables-in-network-switch-eVWWr6nmDf8?utm_source=uutistenlukija&utm_medium=referral"
+                "fit_score": 5,
+                "image_sha256": "5a79a892257b19455fce7747c7e288c29ea9338abd1d5887b9ffc8d7f93ff639",
+                "license": "Public domain",
+                "reason": "The scene has a broad connection to dancing, but appears to be a social gathering rather than an adult group dance lesson. It does not show the selected dance studio with a wooden floor or concretely illustrate the article's group studies. One or more required concept elements are not visible.",
+                "source_url": "https://commons.wikimedia.org/wiki/File:US%20Navy%20080129-N-2653B-051%20Boatswain%27s%20Mate%202nd%20Class%20Dale%20Marshall,%20assigned%20to%20the%20USS%20Blue%20Ridge,%20dances%20with%20a%20student%20of%20the%20Fu%20Hong%20Society%20adult%20training%20center.jpg"
               },
               {
                 "approved": false,
-                "fit_score": 7,
-                "image_sha256": "81541c31a5fd76c37fd9dddefc11276bd5b2b736aa3689e8f0cfd4031701b66b",
-                "license": "Unsplash License",
-                "reason": "The racks and connected cables match the selected scene, but the photograph provides only general technical context for the breach. Nothing visible connects the equipment to Kela or the affected internal system. Visible labels and logos also conflict with the concept's exclusions.",
-                "source_url": "https://unsplash.com/photos/a-rack-of-servers-in-a-server-room-2JJ3wBHu4_0?utm_source=uutistenlukija&utm_medium=referral"
+                "fit_score": 6,
+                "image_sha256": "89c29f4e059cddd7602ced3601a6a8a68925ecb74edff64a21d9f07a35fbfa8e",
+                "license": "CC BY 2.0",
+                "reason": "The studio activity relates to adult dance education, but the main scene does not clearly show a group of adults dancing together, and the required wooden floor is absent. It provides only a partial fit to the selected concept. One or more required concept elements are not visible.",
+                "source_url": "https://commons.wikimedia.org/wiki/File:AXIS%20Dance%20Company%20(23763261364).jpg"
               },
               {
                 "approved": true,
                 "fit_score": 8,
-                "image_sha256": "7129331655da11ae904aac9dee2643c72d57311470dfbe46eab4e338127eedb9",
-                "license": "Unsplash License",
-                "reason": "The rack and plugged-in network cables concretely illustrate the information-system infrastructure relevant to the breach story, without establishing that this is Kela's equipment or the affected system. Both required elements are visible, although the strong green lighting differs from the intended neutral lighting.",
-                "source_url": "https://unsplash.com/photos/a-rack-of-electronic-equipment-in-a-dark-room-OnI_TNcIv9U?utm_source=uutistenlukija&utm_medium=referral"
+                "image_sha256": "4b31c90bc7d1e980568af69aa0014932e83fe821bcc429ff7bc54decbf3efe93",
+                "license": "CC BY 2.0",
+                "reason": "The visible adult dance activity in a group setting and the wooden studio floor illustrate the selected concept and the article's adult dance studies. The photograph does not establish a connection to Oulu-opisto or its application period.",
+                "source_url": "https://commons.wikimedia.org/wiki/File:AXIS%20Dance%20Company%20(24308981351).jpg"
               }
             ],
             "concept_rank": 2,
             "outcome": "accepted",
-            "provider": "unsplash",
+            "provider": "wikimedia",
             "queries": [
-              "server rack cables",
-              "data center server rack",
-              "network cables switch closeup"
+              "adult dance class",
+              "aikuisten tanssitunti",
+              "contemporary dance class studio"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 3,
+            "outcome": "no_qualifying_candidate",
+            "provider": "source-news",
+            "queries": [
+              "cited source image"
+            ]
+          },
+          {
+            "candidates": [],
+            "concept_rank": 3,
+            "outcome": "no_qualifying_candidate",
+            "provider": "wikimedia",
+            "queries": [
+              "empty dance studio",
+              "tyhjä tanssisali",
+              "ballet barre mirror wall"
             ]
           },
           {
@@ -7173,97 +7167,53 @@
             "outcome": "no_qualifying_candidate",
             "provider": "pexels",
             "queries": [
-              "laptop office desk",
-              "empty office workstation",
-              "laptop dark screen desk"
+              "empty dance studio",
+              "tyhjä tanssisali",
+              "ballet barre mirror wall"
             ]
           },
           {
             "candidates": [
               {
                 "approved": false,
-                "fit_score": 5,
-                "image_sha256": "055dc4e2681e2a9e84aff47acf2066c4c8dcfbce08fd4d1b7716691c60f5f9be",
+                "fit_score": 7,
+                "image_sha256": "c4428767e236aae6f9e682db46f563692aac5e5d7e0f5948d07027db1298af71",
                 "license": "Unsplash License",
-                "reason": "The laptop and unoccupied desk match the required visible elements, but this generic workspace provides only a broad office-computing connection to the breach of Kela's internal system. Nothing visible connects it to Kela, employee data or the affected service.",
-                "source_url": "https://unsplash.com/photos/laptop-mug-and-notebooks-on-a-dark-workspace-uxxGF7g754U?utm_source=uutistenlukija&utm_medium=referral"
-              },
-              {
-                "approved": false,
-                "fit_score": 5,
-                "image_sha256": "1663f7b82eeb583960596fcb48ae4790cb594dd18e63bfbca865f52efc465a1d",
-                "license": "Unsplash License",
-                "reason": "The laptop and unoccupied desk match the required visible elements, but the scene provides only generic computing context for the breach of Kela's employee information. Nothing visible connects it to Kela, an employee workstation or the affected system.",
-                "source_url": "https://unsplash.com/photos/a-laptop-computer-sitting-on-top-of-a-wooden-desk--Px5V6LDxCo?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The wooden floor, mirrors and ballet barres clearly depict the selected dance studio concept and concretely illustrate the article's dance studies. The image does not establish the institution or document the application period. Readable text is visible in the pixels.",
+                "source_url": "https://unsplash.com/photos/dance-studio-with-wooden-floor-ccTaWU76IJk?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
                 "fit_score": 6,
-                "image_sha256": "655b77a5d12d3cbaec08237921f4705d12efc38bfd7c52805b39c7627a69fdf8",
+                "image_sha256": "b32f1913dceb50af094945cfd79669c44c523a9a51a77631db7194111b8ee029",
                 "license": "Unsplash License",
-                "reason": "The image shows the selected workstation concept, but its generic desk scene provides only contextual relevance to the breach of Kela employee data. Nothing visible connects it to Kela or the affected system. Readable planner text and a visible cup logo also conflict with the concept's exclusions.",
-                "source_url": "https://unsplash.com/photos/gray-and-black-laptop-computer-on-white-table-RaYjMmmaSCA?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The hall offers contextual relevance to dance studies, but the selected scene requires a mirror wall and a wooden ballet barre, both absent. Human figures and faces on wall panels also conflict with the concept's exclusions. The pixels do not establish a connection to the institution in the article. One or more required concept elements are not vis",
+                "source_url": "https://unsplash.com/photos/an-empty-studio-with-wooden-floor-and-colorful-art-banners-XoQs9im605s?utm_source=uutistenlukija&utm_medium=referral"
               },
               {
                 "approved": false,
-                "fit_score": 5,
-                "image_sha256": "10dee573e8c2ef8d27f8bafbdfb531b018ecdcab2fc79442221fa4b2ae06afe3",
+                "fit_score": 2,
+                "image_sha256": "f62dff6219ca37b3af0495853bffa0ff576aeb68b10923f2e06ac8910bc5102c",
                 "license": "Unsplash License",
-                "reason": "The workstation offers only generic context for the employee data breach and has no visible connection to Kela or the affected system. The selected concept requires a dark laptop screen, but the screen visibly displays colorful wallpaper. One or more required concept elements are not visible.",
-                "source_url": "https://unsplash.com/photos/silver-imac-on-brown-wooden-desk-3jjgUHIibPs?utm_source=uutistenlukija&utm_medium=referral"
+                "reason": "The scene appears to be a lobby rather than a dance studio. It has no mirror wall or visible wooden ballet barre, so it does not depict the selected concept or concretely illustrate the article's dance and craft studies. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/an-empty-room-with-a-large-wooden-floor-6WGFdUa4n6E?utm_source=uutistenlukija&utm_medium=referral"
+              },
+              {
+                "approved": false,
+                "fit_score": 2,
+                "image_sha256": "57abe772322ba9236afd171b0ba22267cc6110434d08f96b5ca19788ca09fd38",
+                "license": "Unsplash License",
+                "reason": "The visible passage does not illustrate the selected dance studio scene or a concrete subject of the dance and craft application article. There is no wooden studio floor, mirror wall, or wooden ballet barre, and a person is clearly visible. One or more required concept elements are not visible.",
+                "source_url": "https://unsplash.com/photos/a-person-sitting-on-the-floor-of-a-building-AkBfcW1DP5s?utm_source=uutistenlukija&utm_medium=referral"
               }
             ],
             "concept_rank": 3,
             "outcome": "no_qualifying_candidate",
             "provider": "unsplash",
             "queries": [
-              "laptop office desk",
-              "empty office workstation",
-              "laptop dark screen desk"
-            ]
-          },
-          {
-            "candidates": [
-              {
-                "approved": false,
-                "fit_score": 4,
-                "image_sha256": "e8ba594819a24408bb0953ca41dd8cdf5fc144e62ea4ffd36705c7ea3265b7c2",
-                "license": "CC BY 2.0",
-                "reason": "The occupied workstation offers only a broad office connection to the employee data breach and shows no concrete connection to Kela. It fails the selected concept: the laptop screen is light rather than dark, the desk is occupied, and a person, face and hands are visible. One or more required concept elements are not visible.",
-                "source_url": "https://commons.wikimedia.org/wiki/File:Woman%20sits%20at%20desk%20working%20on%20laptop%20in%20home%20office.jpg"
-              },
-              {
-                "approved": false,
-                "fit_score": 4,
-                "image_sha256": "7b29f57ebc4600bb23608395bc9e2881407f2af3bcbcde393e4592e0fd474dbc",
-                "license": "CC BY 2.0",
-                "reason": "The domestic scene has only a broad connection to computer work and does not concretely illustrate the Kela employee data breach. A person occupies the workstation, contrary to the selected concept, and the laptop screen is facing away so a dark screen cannot be verified. One or more required concept elements are not visible.",
-                "source_url": "https://commons.wikimedia.org/wiki/File:Woman%20stretches%20at%20home%20office%20desk%20while%20working%20on%20laptop.jpg"
-              },
-              {
-                "approved": false,
-                "fit_score": 4,
-                "image_sha256": "ca782e13fea4a4aeeb06b2ee3ca584c49fc9b899ebc0797fb4a6387fa62397f0",
-                "license": "CC BY 2.0",
-                "reason": "The occupied workstation offers only a broad office connection to the employee data breach and shows no concrete connection to Kela or the affected system. A person, face and hands are prominent, contrary to the selected concept, and the desk is not empty. The laptop screen appears dark and reflective. One or more required concept elements are not ",
-                "source_url": "https://commons.wikimedia.org/wiki/File:Professional%20woman%20working%20at%20desk%20with%20laptop%20and%20documents%20in%20bright%20office%20setting.jpg"
-              },
-              {
-                "approved": false,
-                "fit_score": 4,
-                "image_sha256": "6a1f8c05e164a0b4352f442fd8be831fa7ba8009319b978b807c0725bcc758e1",
-                "license": "CC BY 2.0",
-                "reason": "The laptop provides only a broad connection to the employee data breach. The scene does not show the selected empty workstation or a dark laptop screen, and prominently includes a person and hands that the concept excludes. The coins and handcuffs do not establish any concrete connection to the reported breach. One or more required concept elements",
-                "source_url": "https://commons.wikimedia.org/wiki/File:Professional%20woman%20working%20at%20her%20desk%20with%20a%20laptop,%20coffee,%20and%20handcuffs%20in%20an%20office%20setting.jpg"
-              }
-            ],
-            "concept_rank": 3,
-            "outcome": "unavailable",
-            "provider": "wikimedia",
-            "queries": [
-              "laptop office desk",
-              "empty office workstation",
-              "laptop dark screen desk"
+              "empty dance studio",
+              "tyhjä tanssisali",
+              "ballet barre mirror wall"
             ]
           },
           {
@@ -7272,90 +7222,83 @@
             "outcome": "no_qualifying_candidate",
             "provider": "google",
             "queries": [
-              "laptop office desk",
-              "empty office workstation",
-              "laptop dark screen desk"
+              "empty dance studio",
+              "tyhjä tanssisali",
+              "ballet barre mirror wall"
             ]
           }
         ],
         "selected": {
-          "concept_rank": 2,
+          "concept_rank": 1,
           "fit_score": 8,
-          "image_sha256": "7129331655da11ae904aac9dee2643c72d57311470dfbe46eab4e338127eedb9",
+          "image_sha256": "04ee12073b5489240470ff202937f1476b742a84b0a0ca5a3bc871d73d689295",
           "kind": "real"
         },
         "version": "article-first-v1"
       },
-      "source_url": "https://unsplash.com/photos/a-rack-of-electronic-equipment-in-a-dark-room-OnI_TNcIv9U?utm_source=uutistenlukija&utm_medium=referral",
+      "source_url": "https://unsplash.com/photos/a-ball-of-yarn-and-knitting-needles-on-a-table-Y1CKQ3Phrwk?utm_source=uutistenlukija&utm_medium=referral",
       "stock_provenance": {
         "download_tracking": {
           "successful": true,
-          "url": "https://api.unsplash.com/photos/OnI_TNcIv9U/download?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw3fHxzZXJ2ZXIlMjByYWNrJTIwY2FibGVzfGVufDB8MHx8fDE3OTg3MTg5ODB8MA"
+          "url": "https://api.unsplash.com/photos/Y1CKQ3Phrwk/download?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw5fHx5YXJuJTIwa25pdHRpbmclMjBuZWVkbGVzJTIwdGFibGV8ZW58MHwwfHx8MTc5ODgwNTYyMXww"
         },
-        "image_url": "https://images.unsplash.com/photo-1680992046626-418f7e910589?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw3fHxzZXJ2ZXIlMjByYWNrJTIwY2FibGVzfGVufDB8MHx8fDE3OTg3MTg5ODB8MA&w=1536&q=80&fm=jpg&fit=crop",
-        "photo_id": "OnI_TNcIv9U",
-        "photo_url": "https://unsplash.com/photos/a-rack-of-electronic-equipment-in-a-dark-room-OnI_TNcIv9U?utm_source=uutistenlukija&utm_medium=referral",
-        "photographer": "Tyler",
-        "photographer_url": "https://unsplash.com/@tylergm?utm_source=uutistenlukija&utm_medium=referral",
+        "image_url": "https://images.unsplash.com/photo-1715870342598-7b54d6832204?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw5fHx5YXJuJTIwa25pdHRpbmclMjBuZWVkbGVzJTIwdGFibGV8ZW58MHwwfHx8MTc5ODgwNTYyMXww&w=1536&q=80&fm=jpg&fit=crop",
+        "photo_id": "Y1CKQ3Phrwk",
+        "photo_url": "https://unsplash.com/photos/a-ball-of-yarn-and-knitting-needles-on-a-table-Y1CKQ3Phrwk?utm_source=uutistenlukija&utm_medium=referral",
+        "photographer": "Ksenia Pixelesse",
+        "photographer_url": "https://unsplash.com/@pixelesse?utm_source=uutistenlukija&utm_medium=referral",
         "provider": "unsplash",
-        "query": "server rack cables",
-        "retrieved_at": "2027-01-01T09:41:54Z"
+        "query": "yarn knitting needles table",
+        "retrieved_at": "2027-01-01T12:13:41Z"
       },
-      "stock_provenance_sha256": "9b92e0db15a00a3af2ae5a4d2516cab793683654369010b92e537ff4ce431ac8",
-      "url": "https://images.unsplash.com/photo-1680992046626-418f7e910589?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw3fHxzZXJ2ZXIlMjByYWNrJTIwY2FibGVzfGVufDB8MHx8fDE3OTg3MTg5ODB8MA&w=1536&q=80&fm=jpg&fit=crop"
+      "stock_provenance_sha256": "7565e862545c73f0c0f5b5fd1b95332606aab6e045d72dd6dafef0f1e70d250f",
+      "url": "https://images.unsplash.com/photo-1715870342598-7b54d6832204?ixid=M3w5MDAzMjV8MHwxfHNlYXJjaHw5fHx5YXJuJTIwa25pdHRpbmclMjBuZWVkbGVzJTIwdGFibGV8ZW58MHwwfHx8MTc5ODgwNTYyMXww&w=1536&q=80&fm=jpg&fit=crop"
     },
     "paragraphs": [
       {
         "source_ids": [
           "A"
         ],
-        "text": "Vaarantuneiden tietojen joukossa ovat ainakin työntekijöiden nimet ja työsähköpostiosoitteet. Kela kertoi asiasta torstaina 31. joulukuuta 2026."
+        "text": "Hakuaika alkaa maanantaina 1. helmikuuta ja päättyy perjantaina 30. huhtikuuta 2027. Uutistenlukijan laskelman mukaan hakemuksen ehtii jättää 89 päivän aikana, kun alku- ja päättymispäivä lasketaan mukaan."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Salasanat, työsuhteisiin liittyvät tiedot ja henkilökunnan muut henkilötiedot eivät Kelan mukaan ole vaarantuneet."
+        "text": "Haku koskee aikuisia, jotka haluavat kehittää taitojaan jommassakummassa lajissa. Oulun kaupungin mukaan hakijan pitää olla valmis sitoutumaan sekä monivuotisiin opintoihin että ryhmän toimintaan, joten kyse ei ole yksittäisestä lyhytkurssista."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Kela poisti palvelun käytöstä heti, kun murto havaittiin. Turvallisuusjohtaja Sami Niinikorven mukaan työntekijöiltä ei vaadita tässä vaiheessa erityisiä toimia."
+        "text": "Tanssilla ja käsityöllä on omat hakusivunsa Opistopalvelut-verkkopalvelussa. Sivuilla voi myös tutustua opintoihin ennen hakemista."
       },
       {
         "source_ids": [
           "A"
         ],
-        "text": "Kela tiedotti 21.–22. joulukuuta häiriöistä yleistuen ja yleisen asumistuen hakemuksissa. Sen tietojen mukaan tietomurto ei liity niihin."
-      },
-      {
-        "source_ids": [
-          "A"
-        ],
-        "text": "Kela on tehnyt murrosta rikosilmoituksen ja ilmoittanut siitä tietosuojavaltuutetulle. Selvitys jatkuu viranomaisten ja tietoturva-asiantuntijoiden kanssa."
+        "text": "Opintoihin liittyy myös valintakokeita. Niistä saa tietoa kummankin lajin omilta yhteyshenkilöiltä, joiden sähköpostiosoitteet ovat kaupungin tiedotteessa."
       }
     ],
-    "summary": "Kelan sisäiseen tietojärjestelmään on murtauduttu, ja henkilökunnan tietoja on voinut päätyä ulkopuolisille. Kelan mukaan murron kohteena olleessa palvelussa ei ole asiakkaiden tietoja.",
-    "title": "Kelan tietomurto koskee noin 8 000 työntekijää"
+    "summary": "Oulu-opiston taidekoulu UPIA ottaa helmikuun alusta hakemuksia aikuisten taiteen perusopetukseen, jossa tanssia tai käsityötä opiskellaan ryhmässä useamman vuoden ajan.",
+    "title": "Oulu-opiston tanssi- ja käsityöhaku aikuisille 1.2.–30.4."
   },
   "review": {
     "approved": true,
-    "draft_sha256": "311988d7284439a36dfcd948ce0fcca88750738b2c7f3222756bdd952c222a85",
+    "draft_sha256": "16c3e3725cb543013fe58f541fb04e19013196ba8ed07b17aa1c213f1d8914b8",
     "fixable": false,
     "reasons": [
-      "Otsikko: \"Kelan tietomurto koskee noin 8 000 työntekijää\" on 46 merkkiä ja alkaa toimijalla. Lähde A tukee lukua: tietomurto \"koskee kaikkiaan noin 8 000 kelalaista\". Likimääräisyys (\"noin\") on säilytetty. Luku on vain otsikossa, mikä ei ole virhe, koska se on lähteessä yksiselitteinen.",
-      "Ingressi: lähde A tukee murtoa sisäiseen tietojärjestelmään, tietojen mahdollista päätymistä ulkopuolisille ja sitä, ettei palvelussa ole asiakkaiden tietoja. Epävarmuus (\"on voinut päätyä\") vastaa lähteen muotoa \"on voinut vuotaa\", ja asiakastietoja koskeva väite on merkitty Kelan väitteeksi.",
-      "Kappale 1: nimet ja työsähköpostiosoitteet ovat lähteessä A. \"Ainakin\" vastaa lähteen ilmausta \"muun muassa\" eikä esitä luetteloa täydellisenä. Päivä torstai 31.12.2026 vastaa lähteen julkaisuaikaa 2026-12-31.",
-      "Kappale 2: lähde A kertoo, etteivät salasanat, työsuhteisiin liittyvät tiedot tai henkilöstön muut henkilötiedot ole vaarantuneet. Väite on attribuoitu Kelalle, eikä sitä esitetä riippumattomasti vahvistettuna.",
-      "Kappale 3: palvelun poistaminen käytöstä heti murron havaitsemisen jälkeen ja se, ettei työntekijöiltä edellytetä tässä vaiheessa erityisiä toimia, perustuvat lähteen A sitaattiin. Turvallisuusjohtaja Sami Niinikorven nimi, tehtävä ja taivutus ovat oikein. Hän esiintyy virkatehtävässään, eikä jutussa ole yksityishenkilöiden tietoja.",
-      "Kappale 4: lähde A tukee päiviä 21.–22. joulukuuta sekä yleistuen ja yleisen asumistuen hakemusten häiriöitä. Yhteyden puuttuminen on rajattu Kelan tietoihin, eikä syy-seuraussuhdetta ole keksitty. Tieto on olennainen, koska se erottaa murron äskettäisistä asiakkaita koskeneista häiriöistä.",
-      "Kappale 5: rikosilmoitus, ilmoitus tietosuojavaltuutetulle ja selvityksen jatkuminen viranomaisten ja tietoturva-asiantuntijoiden kanssa ovat lähteessä A. Teksti ei arvaile tekijää, tekotapaa tai syytä.",
-      "Uutisarvo ja lukijahyöty: uusi vaikutus on noin 8 000 työntekijän tietojen vaarantuminen valtakunnallisessa julkisessa laitoksessa. Käytännön apuna juttu kertoo, ettei palvelussa ole asiakastietoja ja ettei työntekijöiltä vaadita nyt toimia. Omaa vertailua ei ole. Lähde ei ilmoita seuraavaa tarkistuspäivää, eikä luonnos keksi sellaista. Selvitys on kesken, joten kyse ei ole pelkästä päättyneestä häiriöstä.",
-      "Lähteet ja ajankohtaisuus: ainoa uutislähde A on Kelan oma STT Info -tiedote edelliseltä päivältä, ja se riittää Kelan omaa tietomurtoa koskevien, Kelan ilmoittamien tietojen lähteeksi. Kaikkien kappaleiden source_ids-merkintä A on oikea. Related-lähteitä ei ole. RIGHTS-asiakirja tukee tekstin käyttölupaa, eikä sitä käytetä uutisväitteen näyttönä.",
-      "Kieli ja rakenne: suomi on neutraalia ja ymmärrettävää, ja tiedot on tiivistetty ja järjestetty uudelleen omin sanoin. Ensimmäinen kappale tuo ingressiin nähden uutta tietoa. Viisi lyhyttä kappaletta pysyy aiheessa ilman teknistä metadataa, raakoja verkko-osoitteita tai erillistä lähderiviä. Kategoria Kotimaa sopii aiheeseen.",
-      "Kuva: toimitetun tarkistusnäytön mukaan kuvassa on laitekaappi ja kytkettyjä verkkokaapeleita, mikä liittyy konkreettisesti tietojärjestelmään kohdistuneeseen murtoon. Koko artikkeliin sidottu pikseliarvio on 8/10, molemmat vaaditut kohteet näkyvät, eikä kuvassa ole ihmisiä tai luettavaa tekstiä. Vihreä valaistus poikkeaa ehdotetusta sommittelusta, mutta se ei poista relevanssia. Kuvateksti kertoo selvästi, ettei kuva esitä uutisen tapahtumaa.",
-      "Kuvan oikeudet ja alkuperä: tietueessa ovat Unsplash License, tekijämerkintä \"Photo by Tyler on Unsplash\", kuvasivu ja onnistunut latausseuranta. Kolme konseptia on asetettu järjestykseen ja jokaiselle on tehty hakuja. Ykköskonseptille ei löytynyt kelpaavaa ehdokasta, joten kakkoskonseptin valinta on perusteltu. Kuvatietue on luonnoksessa ja lähdepaketissa sama, ja kuvan ja artikkelitekstin tiivisteet täsmäävät pikseliarvion ja valintanäytön välillä. Tiivisteitä ei ole laskettu tässä uudelleen."
+      "Uutisen ydin on lähteessä A (Oulun kaupunki, 1.1.2027): Oulu-opiston taidekoulu UPIAn aikuisten taiteen perusopetuksen opiskelijahaku tanssiin ja käsityöhön on 1.2.–30.4.2027. Paketissa on vain tämä yksi uutislähde, joten juttu ei nojaa muuhun mediaan. Kyse on kaupungin omasta ilmoituksesta, ei riippumattomasta vahvistuksesta.",
+      "Otsikko on noin 57 merkkiä eli alle 60 merkin tavoitteen. Se alkaa konkreettisella toimijalla ja kertoo lajit, kohderyhmän ja täsmällisen hakuajan. Kaikki tiedot ovat lähteessä A.",
+      "Ingressi vastaa lähdettä A: haku alkaa helmikuun alussa, opinnot ovat monivuotisia ja niissä työskennellään ryhmässä. Ensimmäinen kappale ei toista ingressiä, vaan tuo tarkat päivämäärät ja hakuajan pituuden.",
+      "Päivämäärät ja laskelma pitävät: 1.2.2027 on maanantai ja 30.4.2027 perjantai, ja hakuaika on molemmat päivät mukaan lukien 89 päivää (28 + 31 + 30). Laskelma on merkitty Uutistenlukijan omaksi vain kerran.",
+      "Toinen kappale vastaa lähteen A vaatimusta, että hakijat ovat valmiita sitoutumaan monivuotisiin opintoihin ja ryhmän toimintaan. Ehto on attribuoitu Oulun kaupungille. Toteamus, ettei kyse ole yksittäisestä lyhytkurssista, seuraa suoraan opintojen monivuotisuudesta. Osittainen päällekkäisyys ingressin kanssa on hyväksyttävää, koska kappale lisää hakijaa koskevan ehdon.",
+      "Kolmas ja neljäs kappale perustuvat lähteeseen A: tanssilla ja käsityöllä on omat linkkinsä Opistopalvelut-palveluun, ja lisätietoja opinnoista ja valintakokeista antavat lajikohtaiset yhteyshenkilöt. Yhteyshenkilöiden nimiä, sähköpostiosoitteita tai raakoja verkko-osoitteita ei ole leipätekstissä.",
+      "Uusi vaikutus on aikuisille avautuva hakumahdollisuus. Käytännön apua ovat hakuajan rajat, sitoutumisen ehto, hakusivut ja tieto valintakokeista. Seuraava lähteen ilmoittama tarkistuspäivä on haun alkaminen 1.2.2027, ja haku päättyy 30.4.2027. Valintakokeiden ajankohtaa ei kerrota lähteessä, eikä juttu arvaa sitä.",
+      "Teksti on ajankohtainen, neutraali, tiivis ja omin sanoin muotoiltu. Se rajautuu Oulu-opiston hakuun eikä tee valtakunnallisia yleistyksiä tai toista tiedotteen esitekieltä. Kategoria Kotimaa sopii. Kaikki kappaleiden A-viitteet ovat oikein.",
+      "Tekstin käyttöoikeus on dokumentoitu: RIGHTS-asiakirjan mukaan Oulun kaupungin aineistoa saa muokata ja levittää CC BY 4.0 -ehdoin, kun lähde mainitaan. Lisenssilinkki ja tieto muutoksista ovat lähdetiedoissa.",
+      "Kuva on todellinen valokuva, joka vastaa ensimmäiseksi sijoitettua turvallista käsityökonseptia. Lankakerät, neulepuikot ja neulokset liittyvät konkreettisesti jutun käsityöopintoihin. Kuvatallenteen pikseliarvio on hyväksytty pistein 8/10, molemmat vaaditut elementit näkyvät, eikä kuvassa ole ihmisiä tai luettavaa tekstiä. Arvioin kuvan tallenteen perusteella, en itse pikseleistä.",
+      "Kuvan oikeustiedot ovat johdonmukaiset: Unsplash License, kuvaaja Ksenia Pixelesse, lähdesivu ja onnistunut latausseuranta. Kuvateksti kertoo, ettei kuva esitä uutisen tapahtumaa. Luonnoksen ja lähdepaketin kuvatietueet vastaavat toisiaan, ja haut on kirjattu kaikille kolmelle konseptille."
     ]
   },
   "hosting": {
@@ -7363,12 +7306,12 @@
       "usage": {
         "redirects": 1462,
         "dynamic_redirects": 0,
-        "files": 6186,
+        "files": 6187,
         "largest_file": 6430914,
         "header_rules": 4,
         "redirect_line_chars": 170,
         "header_line_chars": 52,
-        "total_size": 987610854
+        "total_size": 987644291
       },
       "limits": {
         "redirects": 2000,
