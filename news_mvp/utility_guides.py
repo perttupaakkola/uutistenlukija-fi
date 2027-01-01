@@ -13,7 +13,7 @@ from html.parser import HTMLParser
 from zoneinfo import ZoneInfo
 
 from .seo import meta_description
-from . import avoimet_ovet, boxing_day, calendar_feed, christmas_english, firework_bans, hiihtoloma, joulukuusi, kunnallisvero, loppiainen, new_year, new_year_events, new_year_hours, new_year_languages, new_year_transport, new_year_weather, terveysmaksut, vaestonsuojat, vauvaraha, verokortti
+from . import avoimet_ovet, boxing_day, calendar_feed, christmas_english, firework_bans, hiihtoloma, joulukuusi, kunnallisvero, loppiainen, markkinat, new_year, new_year_events, new_year_hours, new_year_languages, new_year_transport, new_year_weather, terveysmaksut, vaestonsuojat, vauvaraha, verokortti
 from .christmas_lidl import LIDL_CHECKED, LIDL_ROWS
 from .christmas_smarket import SMARKET_CHECKED, SMARKET_ROWS
 from .christmas_sale_alepa import SALE_ALEPA_CHECKED, SALE_ALEPA_ROWS
@@ -67,7 +67,7 @@ GUIDE_UPDATED = (
     '2026-10-14', vaestonsuojat.UPDATED, '2026-10-27', '2026-11-06', '2026-10-13',
     hiihtoloma.UPDATED, '2026-10-15', '2026-10-15', '2026-10-20', '2026-10-15',
     '2026-10-14', terveysmaksut.UPDATED, '2026-10-15', '2026-12-22', KELA_UPDATED,
-    '2026-12-22', '2026-12-31', '2026-11-19', '2026-12-11', '2026-11-01',
+    '2026-12-22', '2026-12-31', '2026-11-19', markkinat.UPDATED, '2026-11-01',
     '2026-12-18', '2026-12-22', '2026-11-17', '2026-11-02', '2026-12-14', '2026-11-18',
     None, kunnallisvero.UPDATED, verokortti.UPDATED, joulukuusi.UPDATED, avoimet_ovet.UPDATED,  # New Year carries its own reviewed revision.
 )
@@ -1055,6 +1055,14 @@ def guides(now) -> tuple[dict, ...]:
             guide['event_topic'], guide['event_sections'] = EVENT_GUIDES[guide['path']]
         if guide['path'] in (GUIDE_PATHS[23], GUIDE_PATHS[29]):
             guide['lookup_at'] = now.astimezone(ZoneInfo('Europe/Helsinki'))
+        if guide['path'] == GUIDE_PATHS[23] and (
+                datetime.fromisoformat(markkinat.SHOWN_FROM) <= guide['lookup_at']
+                and guide['lookup_at'].date() <= markkinat.LAST_DAY):
+            # The Christmas markets are over: next year's market days lead the page people already know.
+            guide['answer'] = markkinat.answer(guide['lookup_at'].date()) + guide['answer']
+            guide['title'] = markkinat.PAGE_TITLE  # the page is named after what it opens with
+            guide['description'] = markkinat.description()
+            guide['sections'] += ((markkinat.TITLE, markkinat.section(guide['lookup_at'])),)
         if guide['path'] == GUIDE_PATHS[29] and guide['lookup_at'] >= datetime(
                 2026, 12, 13, 19, tzinfo=ZoneInfo('Europe/Helsinki')):
             guide['answer'] = ('Helsingin Lucia-kulkue 13.12.2026 on päättynyt. '
@@ -1576,6 +1584,10 @@ def _event_guide_html(g, events):
                                    ' programme-table'))
         else:
             table, remaining = _session_summary(g, events)
+            year = dict(g['sections']).get(markkinat.TITLE)
+            if year:
+                # Above the town picker, which leads to the Christmas markets of 2026.
+                jump = f'<section id="{markkinat.ANCHOR}"><h2>{e(markkinat.TITLE)}</h2>{year}</section>' + jump
         summary = ('<section aria-labelledby="tapahtumat-lyhyesti"><h2 id="tapahtumat-lyhyesti">'
                    'Tapahtumat lyhyesti</h2>' + table + '</section>')
     else:
@@ -1792,7 +1804,8 @@ def render_guide(g, page, public, snapshot=None, *, events=None):
     contents = []
     for index, (title, text) in enumerate(g['sections']):
         if index in g.get('event_sections', ()) or title in (
-                new_year_events.TITLE, new_year_events.DAY_TITLE, new_year_transport.TITLE, new_year_weather.TITLE, firework_bans.TITLE, *new_year_languages.TITLES.values()):
+                new_year_events.TITLE, new_year_events.DAY_TITLE, new_year_transport.TITLE, new_year_weather.TITLE, firework_bans.TITLE, markkinat.TITLE,
+                *new_year_languages.TITLES.values()):
             continue
         anchor = ('aukioloajat' if hours and title == STORE_HOURS_TITLE else
                   new_year_anchor if title == new_year_hours.TITLE else

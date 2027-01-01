@@ -1,10 +1,10 @@
-# Joulumarkkinat 2026: Tuomaan Markkinat 27.11.–22.12. ja joulutorit Tampere, Turku, Espoo, Kuopio, Oulu, Joensuu, Lahti
+# Markkinat 2027 paikkakunnittain: markkinapäivät kuukausittain, lisäksi joulumarkkinat 2026
 
 - Kanoninen sivu: https://uutistenlukija.fi/oppaat/joulumarkkinat-2026/
-- Päivitetty: 2026-12-11
+- Päivitetty: 2027-01-01
 - Ensisijainen lähde: [MyHelsinki (Helsingin kaupunki): Tuomaan Markkinat 2026; muiden kaupunkien lähteet kunkin tapahtuman kohdalla](https://www.myhelsinki.fi/fi/events/tuomaan-markkinat-2026)
 
-Helsingin suurin joulutori, Tuomaan Markkinat, oli Senaatintorilla perjantaista 27.11. tiistaihin 22.12.2026 (ma–to ja su klo 11–19, pe–la klo 11–20). Tampereen Joulutorin päivät Keskustorilla olivat 21.11.–22.12.2026, Turun Vanhan Suurtorin joulu neljänä adventtiviikonloppuna 28.11.–20.12. ja Kuopion Joulutori kauppatorilla 11.–23.12.2026. Helsingin ja Tampereen joulunavaukset olivat lauantaina 21.11.2026.
+Seuraavat markkinat vuonna 2027: Mikkeli la 2.1., Helsinki su 3.1., Pieksämäki ma 11.1. ja Kuopio pe–la 29.–30.1. Koko vuoden markkinapäivät ovat alla kuukausittain. Helsingin suurin joulutori, Tuomaan Markkinat, oli Senaatintorilla perjantaista 27.11. tiistaihin 22.12.2026 (ma–to ja su klo 11–19, pe–la klo 11–20). Tampereen Joulutorin päivät Keskustorilla olivat 21.11.–22.12.2026, Turun Vanhan Suurtorin joulu neljänä adventtiviikonloppuna 28.11.–20.12. ja Kuopion Joulutori kauppatorilla 11.–23.12.2026. Helsingin ja Tampereen joulunavaukset olivat lauantaina 21.11.2026.
 
 ## Joulumarkkinat 2026 kaupungeittain
 
@@ -651,6 +651,353 @@ Joulunavaus on yleensä viikkoa ennen suurimpien joulutorien avautumista. Ensimm
 ## Mitä tästä ei voi päätellä?
 
 Päivät on koottu järjestäjien ja kaupunkien julkaisemista tiedoista lokakuussa 2026. Aukioloajat voivat muuttua, ja tarkemmat ohjelmat julkaistaan lähempänä joulua; tarkista ne aina järjestäjältä ennen lähtöä. Oulun Tiernatorin ja monen muun kaupungin joulutapahtumien ajat eivät olleet vielä kokonaan julki 20.10.2026. Opas ei suosittele yksittäisiä myyjiä.
+
+## Markkinat 2027 paikkakunnittain: päivät ja kellonajat
+
+**Seuraavaksi: Mikkeli la 2.1., Helsinki su 3.1., Pieksämäki ma 11.1. ja Kuopio pe–la 29.–30.1.**
+
+Listassa on 46 kunnan markkinat. Päivät on luettu järjestäjien, kaupunkien ja kuntien omilta sivuilta 1.1.2027, ja markkinoiden nimestä pääsee lähteeseen. Kellonaika ja paikka ovat mukana, jos ne on kerrottu. Tarkista aika järjestäjältä ennen lähtöä.
+
+### Markkinat tammikuussa 2027
+
+- **Mikkeli** la 2.1.
+[Kuukausimarkkinat](https://www.mikkelintori.fi/tapahtumat), tori, klo 7–15
+- **Helsinki** su 3.1.
+[Hakaniemen maalaismarkkinat](https://www.markkina.net/wp-content/uploads/2026/11/Perustieto-Hakaniemi-2027.pdf), Hakaniementori, klo 10–16
+- **Pieksämäki** ma 11.1.
+[Kuukausimarkkinat](https://www.pieksamaki.fi/toimipaikka/kauppatori/), kauppatori, klo 8–16
+- **Kuopio** pe–la 29.–30.1.
+[Tammimarkkinat](https://www.ilovekuopio.fi/fi/tapahtumat/kuopion-tammimarkkinat-29.-30.1.2027), kauppatori, pe klo 9–16, la klo 9–15
+
+### Markkinat helmikuussa 2027
+
+- **Pieksämäki** ma 1.2.
+[Kuukausimarkkinat](https://www.pieksamaki.fi/toimipaikka/kauppatori/), kauppatori, klo 8–16
+- **Hämeenlinna** ti 2.2.
+[Kuukausimarkkinat](https://www.hameenlinna.fi/tapahtumat/kuukausimarkkkinat/), tori, klo 8–15
+- **Mikkeli** la 6.2.
+[Kuukausimarkkinat](https://www.mikkelintori.fi/tapahtumat), tori, klo 7–15
+- **Helsinki** su 7.2.
+[Hakaniemen maalaismarkkinat](https://www.markkina.net/wp-content/uploads/2026/11/Perustieto-Hakaniemi-2027.pdf), Hakaniementori, klo 10–16
+- **Kajaani** pe–la 12.–13.2.
+[Helmimarkkinat](https://kajaani.fi/kulttuuri-ja-liikunta/tapahtumat/kaupunkitapahtumat/markkinat/), kauppatori, pe klo 8–18, la klo 8–14
+- **Kemi** to–la 25.–27.2.
+[Kevätmarkkinat](https://www.kemi.fi/tapahtumat/kevatmarkkinat2027/), Täiköntori, to–pe klo 10–17, la klo 10–14
+
+### Markkinat maaliskuussa 2027
+
+- **Pieksämäki** ma 1.3.
+[Kuukausimarkkinat](https://www.pieksamaki.fi/toimipaikka/kauppatori/), kauppatori, klo 8–16
+- **Hämeenlinna** ti 2.3.
+[Kuukausimarkkinat](https://www.hameenlinna.fi/tapahtumat/kuukausimarkkkinat/), tori, klo 8–15
+- **Tampere** pe–la 5.–6.3.
+[Keskustorin Suurmarkkinat](https://www.markkina.net/tapahtumatiedot/?tId=38135), Keskustori
+- **Helsinki** su 7.3.
+[Hakaniemen maalaismarkkinat](https://www.markkina.net/wp-content/uploads/2026/11/Perustieto-Hakaniemi-2027.pdf), Hakaniementori, klo 10–16
+- **Turku** pe–su 12.–14.3.
+[Kauppatorin Suurmarkkinat](https://tati.tapahtumaviesti.fi/tapahtumatiedostot/97YzbZ9PP6r61e8620l65ZPEWs9ty5B6P4OoswQX.pdf), kauppatori, pe–la klo 9–18, su klo 10–16
+- **Mikkeli** ke–to 17.–18.3.
+[Maalismarkkinat](https://www.mikkelintori.fi/kaikki-tapahtumat/maalismarkkinat-2027), tori, ke klo 7–18, to klo 7–17
+- **Vantaa** la–su 20.–21.3.
+[Vantaan Suurmarkkinat](https://www.markkina.net/tapahtumatiedot/?tId=38137), Korso
+- **Hyvinkää** la 27.3.
+[Hyvinkään Suurmarkkinat](https://www.markkina.net/tapahtumatiedot/?tId=38138)
+- **Savukoski** la 27.3.
+[Kuivalihamarkkinat](https://korvatunturi.fi/tapahtuma-artikkeli/kuivalihamarkkinat), Hotelli Samperin Savotta, liput 5 €, klo 10–15
+- **Kerava** su 28.3.
+[Keravan Suurmarkkinat](https://www.markkina.net/tapahtumatiedot/?tId=38139)
+
+### Markkinat huhtikuussa 2027
+
+- **Espoo** la 3.4.
+[Leppävaaran Suurmarkkinat](https://www.markkina.net/tapahtumatiedot/?tId=38152), Leppävaara
+- **Mikkeli** la 3.4.
+[Kuukausimarkkinat](https://www.mikkelintori.fi/tapahtumat), tori, klo 7–15
+- **Helsinki** su 4.4.
+[Hakaniemen maalaismarkkinat](https://www.markkina.net/wp-content/uploads/2026/11/Perustieto-Hakaniemi-2027.pdf), Hakaniementori, klo 10–16
+- **Hämeenlinna** ti 6.4.
+[Kuukausimarkkinat](https://www.hameenlinna.fi/tapahtumat/kuukausimarkkkinat/), tori, klo 8–15
+- **Pieksämäki** ti–ke 6.–7.4.
+[Kevätmarkkinat](https://www.pieksamaki.fi/toimipaikka/kauppatori/), kauppatori, klo 8–18
+- **Joensuu** pe–la 9.–10.4.
+[Huhtimarkkinat](https://www.joensuunvirta.fi/tapahtuma/huhtimarkkinat-5/), tori, pe klo 8–18, la klo 8–16
+- **Lohja** la–su 10.–11.4.
+[Länsi-Uudenmaan Suurmarkkinat](https://www.markkina.net/tapahtumatiedot/?tId=38153)
+- **Turku** pe–su 16.–18.4.
+[Saaristolaismarkkinat](https://www.kalatalouskeskus.fi/turun-kalamarkkinat/)
+- **Kristiinankaupunki** la–su 17.–18.4.
+[Kevätmarkkinat](https://www.vaasa.fi/tapahtumat/kristiinankaupungin-kevatmarkkinat-17-4-18-04-2027/), kauppatori, la klo 9–17, su klo 10–16
+- **Tampere** pe–su 23.–25.4.
+[Kalamarkkinat](https://kalatalo.fi/tampereen-kalamarkkinat/), pe klo 10–18, la klo 9–17, su klo 10–17
+- **Joensuu** la–su 24.–25.4.
+[Suuret Satamamarkkinat](https://www.markkina.net/tapahtumatiedot/?tId=38155)
+
+### Markkinat toukokuussa 2027
+
+- **Helsinki** su 2.5.
+[Hakaniemen maalaismarkkinat](https://www.markkina.net/wp-content/uploads/2026/11/Perustieto-Hakaniemi-2027.pdf), Hakaniementori, klo 10–16
+- **Pieksämäki** ma 3.5.
+[Kuukausimarkkinat](https://www.pieksamaki.fi/toimipaikka/kauppatori/), kauppatori, klo 8–16
+- **Hämeenlinna** ti 4.5.
+[Kuukausimarkkinat](https://www.hameenlinna.fi/tapahtumat/kuukausimarkkkinat/), tori, klo 8–15
+- **Kerava** to–su 6.–9.5.
+[Kansainväliset Suurmarkkinat](https://www.eurooppamarkkinat.fi/wp-content/uploads/2026/09/Perustieto_KV_2027_eng.pdf), Kauppakaari, to–la klo 10–20, su klo 10–18
+- **Kajaani** pe–la 7.–8.5.
+[Pietari Brahen markkinat](https://kajaani.fi/kulttuuri-ja-liikunta/tapahtumat/kaupunkitapahtumat/markkinat/), kauppatori, pe klo 8–18, la klo 8–14
+- **Mikkeli** la 8.5.
+[Kuukausimarkkinat](https://www.mikkelintori.fi/tapahtumat), tori, klo 7–15
+- **Turku** to–su 13.–16.5.
+[Kansainväliset Suurmarkkinat](https://www.eurooppamarkkinat.fi/wp-content/uploads/2026/09/Perustieto_KV_2027_eng.pdf), Aurajoen ranta, to–la klo 10–20, su klo 10–18
+- **Tampere** to–su 20.–23.5.
+[Kansainväliset Suurmarkkinat](https://www.eurooppamarkkinat.fi/wp-content/uploads/2026/09/Perustieto_KV_2027_eng.pdf), Hämeenpuisto, to–la klo 10–20, su klo 10–18
+- **Pori** to–su 27.–30.5.
+[Kansainväliset Suurmarkkinat](https://www.eurooppamarkkinat.fi/wp-content/uploads/2026/09/Perustieto_KV_2027_eng.pdf), Eteläranta, to–la klo 10–20, su klo 10–18
+
+### Markkinat kesäkuussa 2027
+
+- **Hämeenlinna** ti 1.6.
+[Kuukausimarkkinat](https://www.hameenlinna.fi/tapahtumat/kuukausimarkkkinat/), tori, klo 8–15
+- **Seinäjoki** to–su 3.–6.6.
+[Kansainväliset Suurmarkkinat](https://www.eurooppamarkkinat.fi/wp-content/uploads/2026/09/Perustieto_KV_2027_eng.pdf), Kirkkokatu, to–la klo 10–20, su klo 10–18
+- **Mikkeli** la 5.6.
+[Kuukausimarkkinat](https://www.mikkelintori.fi/tapahtumat), tori, klo 7–15
+- **Helsinki** su 6.6.
+[Hakaniemen maalaismarkkinat](https://www.markkina.net/wp-content/uploads/2026/11/Perustieto-Hakaniemi-2027.pdf), Hakaniementori, klo 10–16
+- **Pieksämäki** ma 7.6.
+[Kuukausimarkkinat](https://www.pieksamaki.fi/toimipaikka/kauppatori/), kauppatori, klo 8–16
+- **Kouvola** to 10.6.
+[Kesämarkkinat](https://kouvolanydinkeskusta.com/wp-content/uploads/2026/12/KAUPPATORIN-SAANNOT-2027.pdf), kauppatori, klo 8–13
+- **Jyväskylä** to–su 10.–13.6.
+[Kansainväliset Suurmarkkinat](https://www.eurooppamarkkinat.fi/wp-content/uploads/2026/09/Perustieto_KV_2027_eng.pdf), Lutakonaukio, to–la klo 10–20, su klo 10–18
+- **Teuva** la 12.6.
+[Kesämarkkinat](https://teuva.fi/tapahtumat/teuvan-kesamarkkinat-49-kerran/), Mikkiläntie, klo 10–17
+- **Lahti** to–su 17.–20.6.
+[Kansainväliset Suurmarkkinat](https://www.eurooppamarkkinat.fi/wp-content/uploads/2026/09/Perustieto_KV_2027_eng.pdf), teatterin edusta ja Kirkkokatu, to–la klo 10–20, su klo 10–18
+- **Säkylä** pe 18.6.
+[Säkylän Kuhinat](https://www.markkina.net/tapahtumatiedot/?tId=38157)
+- **Laitila** la–su 19.–20.6.
+[Munamarkkinat](https://www.laitila.fi/kulttuuri-ja-vapaa-aika/kulttuuri/vuotuisia-tapahtumia/laitilan-munamarkkinat), keskusta, la klo 8–04, su klo 9–16
+- **Mikkeli** to–su 24.–27.6.
+[Kansainväliset Suurmarkkinat](https://www.eurooppamarkkinat.fi/wp-content/uploads/2026/09/Perustieto_KV_2027_eng.pdf), satama, to–la klo 10–20, su klo 10–18
+
+### Markkinat heinäkuussa 2027
+
+- **Lappeenranta** to–su 1.–4.7.
+[Kansainväliset Suurmarkkinat](https://www.eurooppamarkkinat.fi/wp-content/uploads/2026/09/Perustieto_KV_2027_eng.pdf), Satamatori ja Kasinonpuisto, to–la klo 10–20, su klo 10–18
+- **Turku** to–su 1.–4.7.
+[Keskiaikaiset markkinat](https://www.keskiaikaisetmarkkinat.fi/), keskusta, to–pe klo 12–20, la–su klo 12–18
+- **Juva** la 3.7.
+[Kesämarkkinat](https://www.juva.fi/kesamarkkinat), klo 10–15
+- **Mikkeli** la 3.7.
+[Kuukausimarkkinat](https://www.mikkelintori.fi/tapahtumat), tori, klo 7–15
+- **Ähtäri** la 3.7.
+[Riikun markkinat](https://www.yrittajat.fi/tapahtumat/riikun-markkinat-ahtarissa-3-7-2027/), tori, klo 9–15
+- **Helsinki** su 4.7.
+[Hakaniemen maalaismarkkinat](https://www.markkina.net/wp-content/uploads/2026/11/Perustieto-Hakaniemi-2027.pdf), Hakaniementori, klo 10–16
+- **Pieksämäki** ma 5.7.
+[Kuukausimarkkinat](https://www.pieksamaki.fi/toimipaikka/kauppatori/), kauppatori, klo 8–16
+- **Hämeenlinna** ti 6.7.
+[Kuukausimarkkinat](https://www.hameenlinna.fi/tapahtumat/kuukausimarkkkinat/), tori, klo 8–15
+- **Kajaani** ke–la 7.–10.7.
+[Kajaanin Markkinakatu](https://kajaani.fi/kulttuuri-ja-liikunta/tapahtumat/kaupunkitapahtumat/kajaanin-markkinakatu/), keskusta, ke klo 11–19, to–pe klo 9–18, la klo 9–16
+- **Raasepori** to–su 8.–11.7.
+[Kansainväliset Suurmarkkinat](https://www.eurooppamarkkinat.fi/wp-content/uploads/2026/09/Perustieto_KV_2027_eng.pdf), Fleminginkatu, Tammisaari, to–la klo 10–20, su klo 10–18
+- **Sulkava** to–su 8.–11.7.
+[Soutumarkkinat](https://www.suursoudut.fi/viihtyminen/soutumarkkinat), Soutustadion
+- **Posio** pe–la 9.–10.7.
+[Muikkumarkkinat](https://www.posio.fi/esiintyjahaku2027/)
+- **Pudasjärvi** pe–la 9.–10.7.
+[Pudasjärven markkinat](https://www.yrittajat.fi/tapahtumat/pudasjarven-44-markkinat-2027/), tori, pe klo 10–18, la klo 9–16
+- **Kristiinankaupunki** to–su 15.–18.7.
+[Kansainväliset Suurmarkkinat](https://www.eurooppamarkkinat.fi/wp-content/uploads/2026/09/Perustieto_KV_2027_eng.pdf), keskusta, to–la klo 9–18, su klo 10–16
+- **Lappajärvi** pe–la 16.–17.7.
+[Lappajärven markkinat](https://www.facebook.com/lappajarvenmarkkinat)
+- **Rauma** ke–la 21.–24.7.
+[Kansainväliset Suurmarkkinat](https://www.eurooppamarkkinat.fi/wp-content/uploads/2026/09/Perustieto_KV_2027_eng.pdf), Kanalinranta ja Kauppakatu, ke–to klo 10–21, pe klo 10–24, la klo 10–18
+- **Kotka** ke–la 28.–31.7.
+[Meripäivien Merimarkkinat](https://kotkankauppatie.fi/wp-content/uploads/2026/12/Merimarkkinainfo-2027.pdf), Kantasatama, ke klo 18–03, to–la klo 11–03
+- **Joensuu** to–su 29.7.–1.8.
+[Kansainväliset Suurmarkkinat](https://www.eurooppamarkkinat.fi/wp-content/uploads/2026/09/Perustieto_KV_2027_eng.pdf), Kauppakatu ja tori, to–la klo 10–20, su klo 10–18
+
+### Markkinat elokuussa 2027
+
+- **Helsinki** su 1.8.
+[Hakaniemen maalaismarkkinat](https://www.markkina.net/wp-content/uploads/2026/11/Perustieto-Hakaniemi-2027.pdf), Hakaniementori, klo 10–16
+- **Pieksämäki** ma 2.8.
+[Kuukausimarkkinat](https://www.pieksamaki.fi/toimipaikka/kauppatori/), kauppatori, klo 8–16
+- **Hämeenlinna** ti 3.8.
+[Kuukausimarkkinat](https://www.hameenlinna.fi/tapahtumat/kuukausimarkkkinat/), tori, klo 8–15
+- **Kajaani** to–su 5.–8.8.
+[Kansainväliset Suurmarkkinat](https://www.eurooppamarkkinat.fi/wp-content/uploads/2026/09/Perustieto_KV_2027_eng.pdf), Kauppakatu ja Raatihuoneentori, to–la klo 10–20, su klo 10–18
+- **Kangasniemi** la 7.8.
+[Toukolan markkinat ja pihakirppis](https://www.kangasniemi.fi/tapahtumat/toukolan-markkinat-ja-pihakirppis/), Toukolan kylätalo, klo 11–17
+- **Kustavi** la 7.8.
+[Lohimarkkinat](https://lohimarkkinat.fi/), Kivimaan koulu, klo 9–15
+- **Mikkeli** la 7.8.
+[Kuukausimarkkinat](https://www.mikkelintori.fi/tapahtumat), tori, klo 7–15
+- **Salo** la 7.8.
+[Perniön Laurin markkinat](https://pernionlaurinmarkkinat.fi/myyjaksi/), Perniö, klo 9–15
+- **Viitasaari** la–su 7.–8.8.
+[Wiitatuvan keskiajan markkinat](https://www.wiitatupa.fi/keskiajanmarkkinat-2026), Wiitatupa
+- **Kouvola** to 12.8.
+[Elomarkkinat](https://kouvolanydinkeskusta.com/wp-content/uploads/2026/12/KAUPPATORIN-SAANNOT-2027.pdf), kauppatori, klo 8–13
+- **Kuopio** to–su 12.–15.8.
+[Kansainväliset Suurmarkkinat](https://www.eurooppamarkkinat.fi/wp-content/uploads/2026/09/Perustieto_KV_2027_eng.pdf), Satamatori, to–la klo 10–20, su klo 10–18
+- **Lumijoki** la 14.8.
+[Lumijoki-päivien markkinat](https://www.lumijoki.fi/event/lumijoki-paivien-markkinat-2027/)
+- **Seinäjoki** la 14.8.
+[Peräseinäjoen markkinat](https://pjoenmarkkinat.fi/osta-myyntipaikka), Peräseinäjoki
+- **Oulu** to–su 19.–22.8.
+[Kansainväliset Suurmarkkinat](https://www.eurooppamarkkinat.fi/wp-content/uploads/2026/09/Perustieto_KV_2027_eng.pdf), Pakkahuoneenkatu, Rantakatu ja Toriranta, to–la klo 10–21, su klo 10–18
+- **Hämeenlinna** pe–su 20.–22.8.
+[Hämeen Keskiaikafestivaali](https://www.keskiaikafestivaali.fi/), Linnanpuisto, pääsylippu, pe klo 12–01, la klo 10–01, su klo 10–17
+- **Rovaniemi** pe–su 20.–22.8.
+[Rovaniemen Wanhat Markkinat](https://www.rovaniemenwanhatmarkkinat.fi/)
+- **Pieksämäki** la 21.8.
+[Pehtoorin maaseutumarkkinat](https://www.pieksamaki.fi/toimipaikka/kauppatori/), kauppatori, klo 8–16
+- **Tornio** to–su 26.–29.8.
+[Kansainväliset Suurmarkkinat](https://www.eurooppamarkkinat.fi/wp-content/uploads/2026/09/Perustieto_KV_2027_eng.pdf), Hallituskatu ja Länsiranta, to–la klo 10–20, su klo 10–18
+
+### Markkinat syyskuussa 2027
+
+- **Rovaniemi** to–su 2.–5.9.
+[Kansainväliset Suurmarkkinat](https://www.eurooppamarkkinat.fi/wp-content/uploads/2026/09/Perustieto_KV_2027_eng.pdf), Rovakatu ja kävelykatu, to–la klo 10–20, su klo 10–18
+- **Kajaani** pe–la 3.–4.9.
+[Syysmarkkinat](https://kajaani.fi/kulttuuri-ja-liikunta/tapahtumat/kaupunkitapahtumat/markkinat/), kauppatori, pe klo 8–18, la klo 8–14
+- **Kristiinankaupunki** la 4.9.
+[Vanhanajan markkinat](https://www.kristinestad.fi/vapaa-aika/tapahtumia)
+- **Mikkeli** la 4.9.
+[Kuukausimarkkinat](https://www.mikkelintori.fi/tapahtumat), tori, klo 7–15
+- **Helsinki** su 5.9.
+[Hakaniemen maalaismarkkinat](https://www.markkina.net/wp-content/uploads/2026/11/Perustieto-Hakaniemi-2027.pdf), Hakaniementori, klo 10–16
+- **Hämeenlinna** ti 7.9.
+[Kuukausimarkkinat](https://www.hameenlinna.fi/tapahtumat/kuukausimarkkkinat/), tori, klo 8–15
+- **Pieksämäki** ti–ke 7.–8.9.
+[Syysmarkkinat](https://www.pieksamaki.fi/toimipaikka/kauppatori/), kauppatori, klo 8–18
+- **Kemi** to–la 9.–11.9.
+[Syysmarkkinat](https://www.kemi.fi/tapahtumat/syysmarkkinat2027/), Täiköntori, to–pe klo 10–17, la klo 10–14
+- **Kokkola** to–su 9.–12.9.
+[Kansainväliset Suurmarkkinat](https://www.eurooppamarkkinat.fi/wp-content/uploads/2026/09/Perustieto_KV_2027_eng.pdf), Markkinakenttä, to–la klo 10–20, su klo 10–18
+- **Joensuu** pe–la 10.–11.9.
+[Syysmarkkinat](https://www.joensuunvirta.fi/tapahtuma/syysmarkkinat-5/), tori, pe klo 8–18, la klo 8–16
+- **Rautalampi** la–su 11.–12.9.
+[Pestuumarkkinat](https://www.rautalampi.fi/koe-ja-nae/tapahtumat/pestuumarkkinat/)
+- **Turku** to–su 16.–19.9.
+[Kansainväliset Suurmarkkinat](https://www.eurooppamarkkinat.fi/wp-content/uploads/2026/09/Perustieto_KV_2027_eng.pdf), Aurajoen ranta, to–la klo 10–20, su klo 10–18
+- **Jyväskylä** la–su 18.–19.9.
+[Wemmi-sadonkorjuumarkkinat](https://www.wemmi.fi/), Paviljonki
+- **Mustasaari** su 19.9.
+[Stundarsin syysmarkkinat](https://www.vaasa.fi/tapahtumat/syysmarkkinat-2027/), Stundarsin ulkomuseo, Sulva, klo 10–15
+- **Raasepori** to–pe 23.–24.9.
+[Tammisaaren syysmarkkinat](https://www.raseborg.fi/fi/kulttuuri-ja-vapaa-aika/tapahtumat/torit-markkinat/tammisaaren-syysmarkkinat), Markkinakenttä, Tammisaari
+- **Helsinki** to–su 23.9.–3.10.
+[Kansainväliset Suurmarkkinat](https://www.eurooppamarkkinat.fi/wp-content/uploads/2026/09/Perustieto_KV_2027_eng.pdf), Senaatintori, ma–la klo 10–20, su klo 10–18
+
+### Markkinat lokakuussa 2027
+
+- **Kangasniemi** la 2.10.
+[Hokan syysmarkkinat](https://www.kangasniemi.fi/tapahtumat/hokan-syysmarkkinat-7/), Hokan kylätori, klo 11–13
+- **Helsinki** su 3.10.
+[Hakaniemen maalaismarkkinat](https://www.markkina.net/wp-content/uploads/2026/11/Perustieto-Hakaniemi-2027.pdf), Hakaniementori, klo 10–16
+- **Pieksämäki** ma 4.10.
+[Kuukausimarkkinat](https://www.pieksamaki.fi/toimipaikka/kauppatori/), kauppatori, klo 8–16
+- **Hämeenlinna** ti 5.10.
+[Kuukausimarkkinat](https://www.hameenlinna.fi/tapahtumat/kuukausimarkkkinat/), tori, klo 8–15
+- **Mikkeli** ti–ke 12.–13.10.
+[Mikkomarkkinat](https://www.mikkelintori.fi/kaikki-tapahtumat/mikkomarkkinat-2027), tori, klo 7–17
+- **Turku** to–su 21.–24.10.
+[Silakkamarkkinat](https://www.kalatalouskeskus.fi/turun-kalamarkkinat/)
+
+### Markkinat marraskuussa 2027
+
+- **Pieksämäki** ma 1.11.
+[Kuukausimarkkinat](https://www.pieksamaki.fi/toimipaikka/kauppatori/), kauppatori, klo 8–16
+- **Hämeenlinna** ti 2.11.
+[Kuukausimarkkinat](https://www.hameenlinna.fi/tapahtumat/kuukausimarkkkinat/), tori, klo 8–15
+- **Helsinki** su 7.11.
+[Hakaniemen maalaismarkkinat](https://www.markkina.net/wp-content/uploads/2026/11/Perustieto-Hakaniemi-2027.pdf), Hakaniementori, klo 10–16
+- **Kouvola** to 11.11.
+[Marrasmarkkinat (varmistuu syksyllä)](https://kouvolanydinkeskusta.com/wp-content/uploads/2026/12/KAUPPATORIN-SAANNOT-2027.pdf), kauppatori, klo 8–13
+- **Joensuu** pe–la 12.–13.11.
+[Marrasmarkkinat](https://www.joensuunvirta.fi/tapahtuma/marrasmarkkinat-4/), tori, pe klo 8–18, la klo 8–16
+
+### Markkinat joulukuussa 2027
+
+- **Helsinki** su 5.12.
+[Hakaniemen maalaismarkkinat](https://www.markkina.net/wp-content/uploads/2026/11/Perustieto-Hakaniemi-2027.pdf), Hakaniementori, klo 10–16
+- **Hämeenlinna** ti 7.12.
+[Kuukausimarkkinat](https://www.hameenlinna.fi/tapahtumat/kuukausimarkkkinat/), tori, klo 8–15
+- **Kouvola** to 9.12.
+[Joulumarkkinat (varmistuu syksyllä)](https://kouvolanydinkeskusta.com/wp-content/uploads/2026/12/KAUPPATORIN-SAANNOT-2027.pdf), kauppatori, klo 8–13
+- **Kajaani** pe–la 10.–11.12.
+[Joulumarkkinat](https://kajaani.fi/kulttuuri-ja-liikunta/tapahtumat/kaupunkitapahtumat/markkinat/), kauppatori, pe klo 8–18, la klo 8–14
+- **Pieksämäki** ma 13.12.
+[Joulumarkkinat](https://www.pieksamaki.fi/toimipaikka/kauppatori/), kauppatori, klo 8–18
+
+### Kansainväliset Suurmarkkinat 2027: kiertueen aikataulu
+
+Kerava to–su 6.–9.5., Turku to–su 13.–16.5., Tampere to–su 20.–23.5., Pori to–su 27.–30.5., Seinäjoki to–su 3.–6.6., Jyväskylä to–su 10.–13.6., Lahti to–su 17.–20.6., Mikkeli to–su 24.–27.6., Lappeenranta to–su 1.–4.7., Raasepori to–su 8.–11.7., Kristiinankaupunki to–su 15.–18.7., Rauma ke–la 21.–24.7., Joensuu to–su 29.7.–1.8., Kajaani to–su 5.–8.8., Kuopio to–su 12.–15.8., Oulu to–su 19.–22.8., Tornio to–su 26.–29.8., Rovaniemi to–su 2.–5.9., Kokkola to–su 9.–12.9., Turku to–su 16.–19.9., Helsinki to–su 23.9.–3.10.
+
+Kojut ovat auki yleensä torstaista lauantaihin klo 10–20 ja sunnuntaina klo 10–18. Poikkeukset ovat kuukausilistoissa. Järjestäjä pidättää oikeuden muutoksiin.
+
+### Kuukausimarkkinat 2027
+
+Lähes joka kuukausi markkinat pidetään ainakin neljässä kaupungissa: Helsingin Hakaniemessä kuun ensimmäisenä sunnuntaina, Hämeenlinnassa helmikuusta alkaen kuun ensimmäisenä tiistaina, Mikkelissä syyskuuhun asti yleensä ensimmäisenä lauantaina ja Pieksämäellä useimmiten ensimmäisenä maanantaina.
+
+### Näiden päiviä ei ole vielä kerrottu
+
+Porvoon ja Uudenkaupungin kevät- ja syysmarkkinoiden, Kaavin syysmarkkinoiden ja Tornion Peräpohjolan markkinoiden sivuilla oli 1.1.2027 vasta vuoden 2026 päivät. Haminan kaupunki kertoo, ettei Heikinmarkkinoita järjestetä vuonna 2027.
+
+### Markkinat kunnittain (A–Ö)
+
+### Näytä kaikki 46 kuntaa
+
+- **Espoo**: Leppävaaran Suurmarkkinat la 3.4.
+- **Helsinki**: Hakaniemen maalaismarkkinat su 3.1., 7.2., 7.3., 4.4., 2.5., 6.6., 4.7., 1.8., 5.9., 3.10., 7.11. ja 5.12.; Kansainväliset Suurmarkkinat to–su 23.9.–3.10.
+- **Hyvinkää**: Hyvinkään Suurmarkkinat la 27.3.
+- **Hämeenlinna**: kuukausimarkkinat ti 2.2., 2.3., 6.4., 4.5., 1.6., 6.7., 3.8., 7.9., 5.10., 2.11. ja 7.12.; Hämeen Keskiaikafestivaali pe–su 20.–22.8.
+- **Joensuu**: Huhtimarkkinat pe–la 9.–10.4.; Suuret Satamamarkkinat la–su 24.–25.4.; Kansainväliset Suurmarkkinat to–su 29.7.–1.8.; Syysmarkkinat pe–la 10.–11.9.; Marrasmarkkinat pe–la 12.–13.11.
+- **Juva**: Kesämarkkinat la 3.7.
+- **Jyväskylä**: Kansainväliset Suurmarkkinat to–su 10.–13.6.; Wemmi-sadonkorjuumarkkinat la–su 18.–19.9.
+- **Kajaani**: Helmimarkkinat pe–la 12.–13.2.; Pietari Brahen markkinat pe–la 7.–8.5.; Kajaanin Markkinakatu ke–la 7.–10.7.; Kansainväliset Suurmarkkinat to–su 5.–8.8.; Syysmarkkinat pe–la 3.–4.9.; Joulumarkkinat pe–la 10.–11.12.
+- **Kangasniemi**: Toukolan markkinat ja pihakirppis la 7.8.; Hokan syysmarkkinat la 2.10.
+- **Kemi**: Kevätmarkkinat to–la 25.–27.2.; Syysmarkkinat to–la 9.–11.9.
+- **Kerava**: Keravan Suurmarkkinat su 28.3.; Kansainväliset Suurmarkkinat to–su 6.–9.5.
+- **Kokkola**: Kansainväliset Suurmarkkinat to–su 9.–12.9.
+- **Kotka**: Meripäivien Merimarkkinat ke–la 28.–31.7.
+- **Kouvola**: Kesämarkkinat to 10.6.; Elomarkkinat to 12.8.; Marrasmarkkinat (varmistuu syksyllä) to 11.11.; Joulumarkkinat (varmistuu syksyllä) to 9.12.
+- **Kristiinankaupunki**: Kevätmarkkinat la–su 17.–18.4.; Kansainväliset Suurmarkkinat to–su 15.–18.7.; Vanhanajan markkinat la 4.9.
+- **Kuopio**: Tammimarkkinat pe–la 29.–30.1.; Kansainväliset Suurmarkkinat to–su 12.–15.8.
+- **Kustavi**: Lohimarkkinat la 7.8.
+- **Lahti**: Kansainväliset Suurmarkkinat to–su 17.–20.6.
+- **Laitila**: Munamarkkinat la–su 19.–20.6.
+- **Lappajärvi**: Lappajärven markkinat pe–la 16.–17.7.
+- **Lappeenranta**: Kansainväliset Suurmarkkinat to–su 1.–4.7.
+- **Lohja**: Länsi-Uudenmaan Suurmarkkinat la–su 10.–11.4.
+- **Lumijoki**: Lumijoki-päivien markkinat la 14.8.
+- **Mikkeli**: kuukausimarkkinat la 2.1., 6.2., 3.4., 8.5., 5.6., 3.7., 7.8. ja 4.9.; Maalismarkkinat ke–to 17.–18.3.; Kansainväliset Suurmarkkinat to–su 24.–27.6.; Mikkomarkkinat ti–ke 12.–13.10.
+- **Mustasaari**: Stundarsin syysmarkkinat su 19.9.
+- **Oulu**: Kansainväliset Suurmarkkinat to–su 19.–22.8.
+- **Pieksämäki**: kuukausimarkkinat ma 11.1., 1.2., 1.3., 3.5., 7.6., 5.7., 2.8., 4.10. ja 1.11.; Kevätmarkkinat ti–ke 6.–7.4.; Pehtoorin maaseutumarkkinat la 21.8.; Syysmarkkinat ti–ke 7.–8.9.; Joulumarkkinat ma 13.12.
+- **Pori**: Kansainväliset Suurmarkkinat to–su 27.–30.5.
+- **Posio**: Muikkumarkkinat pe–la 9.–10.7.
+- **Pudasjärvi**: Pudasjärven markkinat pe–la 9.–10.7.
+- **Raasepori**: Kansainväliset Suurmarkkinat to–su 8.–11.7.; Tammisaaren syysmarkkinat to–pe 23.–24.9.
+- **Rauma**: Kansainväliset Suurmarkkinat ke–la 21.–24.7.
+- **Rautalampi**: Pestuumarkkinat la–su 11.–12.9.
+- **Rovaniemi**: Rovaniemen Wanhat Markkinat pe–su 20.–22.8.; Kansainväliset Suurmarkkinat to–su 2.–5.9.
+- **Salo**: Perniön Laurin markkinat la 7.8.
+- **Savukoski**: Kuivalihamarkkinat la 27.3.
+- **Seinäjoki**: Kansainväliset Suurmarkkinat to–su 3.–6.6.; Peräseinäjoen markkinat la 14.8.
+- **Sulkava**: Soutumarkkinat to–su 8.–11.7.
+- **Säkylä**: Säkylän Kuhinat pe 18.6.
+- **Tampere**: Keskustorin Suurmarkkinat pe–la 5.–6.3.; Kalamarkkinat pe–su 23.–25.4.; Kansainväliset Suurmarkkinat to–su 20.–23.5.
+- **Teuva**: Kesämarkkinat la 12.6.
+- **Tornio**: Kansainväliset Suurmarkkinat to–su 26.–29.8.
+- **Turku**: Kauppatorin Suurmarkkinat pe–su 12.–14.3.; Saaristolaismarkkinat pe–su 16.–18.4.; Kansainväliset Suurmarkkinat to–su 13.–16.5. ja 16.–19.9.; Keskiaikaiset markkinat to–su 1.–4.7.; Silakkamarkkinat to–su 21.–24.10.
+- **Vantaa**: Vantaan Suurmarkkinat la–su 20.–21.3.
+- **Viitasaari**: Wiitatuvan keskiajan markkinat la–su 7.–8.8.
+- **Ähtäri**: Riikun markkinat la 3.7.
 
 ## Jatka lukemista
 

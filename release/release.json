@@ -3,7 +3,7 @@
   "hermes_step": 5,
   "origin": "https://uutistenlukija.fi",
   "ga4_id": "G-35XERS8V6J",
-  "source_commit": "061b2da7c869ce935342425ad1c75fd8bccbbaab",
+  "source_commit": "3530bfc7a8804e53d12af8b569722746fd89c3de",
   "job_id": "b235859f392598419a0b08799d59557d5f118fd7ca446d25630f19d2d8c42014",
   "packet_sha256": "cf7cf1c0b2dcaba688615d38aa8d33fbe9187af3d7c0ded3ac4c2c414bcd9066",
   "draft_sha256": "3d9dc4e545b367f013204c5a466088e009469ea01f37a49be701e08bc5935e53",
@@ -78,7 +78,7 @@
     "categories/ulkomaat/sivu/4/index.html": "83c0d1588d9da9559261ec5e3c12cf79dc8fdb44250e204e0f57f7c93acc4425",
     "categories/urheilu/index.html": "fe2f0428d7d45d705b3df370f64b2b83c4069241b4efecd359f58fa2fa9a5412",
     "categories/urheilu/rss.xml": "0197d355e01b8d5f310a20daa6aebcfc9e05be67706457b7a6521004be5fc87f",
-    "data/current-facts.json": "ecfe7bd8344a2ac1457fd0d6105ee526291902dd236856c7deecc885547efa5c",
+    "data/current-facts.json": "4d834be41acf071911fe8e143b4c17a0ddd72e06049b1b1c9a59a0f3f0e94543",
     "data/junavahti-history.json": "4b344ffeb57efefd775828af7141126be0685c830131d41b7a0d6232ecf1b7f5",
     "favicon.ico": "a3e9191f39ad1a254e6e26137eb27fc6d897c45aab4d70c57aa3bfd30848be9f",
     "haku/index.html": "5199ecd873d0a4dc19f532060321b0d82c4ef3e35b8c2c40108795916bc09d3f",
@@ -89,8 +89,8 @@
     "kalenteri/suomen-pyhapaivat.ics": "0803427a5940df9382879da2b95b2d09b36ac54912fbe172060ea00aa0fb19e9",
     "korjaukset/index.html": "c92d25ab1be0018866d1b36f1ee246291c6d578b750264cc0e8a706a9cd9b3d0",
     "lahteet/index.html": "6210a3e25d1c9f9383fedef2fbf6ac2046a3f997a0c897943da40eb495f9ca03",
-    "llms-full.txt": "eed5d0af005f1ab7b07e511a2fc7460df7f5027eeddbbf20eca6bc741406a610",
-    "llms.txt": "86a5237a20122a45a5903e56ba15855d1f994ef9d5a0f05daac695f5ad33a232",
+    "llms-full.txt": "cdae76813103e3e36f87a34171f9c875fc978aed2681cc22b9acb045618f8660",
+    "llms.txt": "c8ed8afb11645a067a74950be9b9e5d74966a8329cca15b3936313b6a155db54",
     "mvp-assets/00152da767d8b40862efa61a96ca94d9efb92a39b03261711e2314863bfc31ee.jpg": "00152da767d8b40862efa61a96ca94d9efb92a39b03261711e2314863bfc31ee",
     "mvp-assets/0056f6edce98b04ee98f3ea449a874d0604c847ecf782d63d2bbdcbc5711bedd.jpg": "0056f6edce98b04ee98f3ea449a874d0604c847ecf782d63d2bbdcbc5711bedd",
     "mvp-assets/0057c940188b0c6269301b7b4a7b19e9d486f6659ea0d0c4e9291f430675f2af.jpg": "0057c940188b0c6269301b7b4a7b19e9d486f6659ea0d0c4e9291f430675f2af",
@@ -1691,7 +1691,7 @@
     "mvp-assets/ffe1ad8b8cdf278f466f2f1d643cd6aea5028a774b62856acac2220d502d66da.jpg": "ffe1ad8b8cdf278f466f2f1d643cd6aea5028a774b62856acac2220d502d66da",
     "mvp-assets/fff5bba226ac75008c92d270c58cb9a1aa786cb9706b34fcea217b81add872c3.jpg": "fff5bba226ac75008c92d270c58cb9a1aa786cb9706b34fcea217b81add872c3",
     "mvp-assets/frontpage.js": "89ba3b8e4e0802afd4ef49ae2e7df4c461f7941279e2cb09a593d04bd165909e",
-    "mvp-assets/header-data.json": "550270d55de11f4ac1f4dfe3be051e597fda341253ee9228291c3a1b6aab4899",
+    "mvp-assets/header-data.json": "e31bbd6da183c297b97766f5f6a156558e7f7d6425d066578588498872f08089",
     "mvp-assets/header.js": "fb06cc544a2ea64604fb921366cd4282ae9790ceccf61d3ddb61d4e31fa5981a",
     "mvp-assets/images/apple-touch-icon.png": "5fadb5f25ffc7825df52d47d65a79cba7e0d04f057a29c7e4d03262900aac2f7",
     "mvp-assets/images/categories/kotimaa.jpg": "b6c59392b7191645fe4686781c8ba119a308afba16fbae0980d9c49e5d02c623",
@@ -4623,8 +4623,8 @@
     "oppaat/joulukuusen-kerays-2027/index.html": "3d6f06ddab9f9f79ba1fd340a505dbe214409f88de8e270e580c789ef2fe430f",
     "oppaat/joulukuusen-kerays-2027/index.md": "d6ef6ecf42596d5c35acefb07a4f1fa06b76bcabd44a96adf1731b7402ff1884",
     "oppaat/joulukuusen-kerays-2027/joulukuusen-kerays-2027.csv": "f7e688d5f2f5c799e806ae339f066731e176b03d34e5394c5899e0a85d95c233",
-    "oppaat/joulumarkkinat-2026/index.html": "7c8c5087f162fc4441851a09708afc82abb42900dab2f928e4cf4b689d68a30d",
-    "oppaat/joulumarkkinat-2026/index.md": "b4ced1ec1678bf09fcbc793bfe229a3f75fd45130e5fd482b7d5d0a2e00f9714",
+    "oppaat/joulumarkkinat-2026/index.html": "159b308a0e21d002b7b31edb69d14f6b321f0d6da05b1627b73d16fa60e859ab",
+    "oppaat/joulumarkkinat-2026/index.md": "ee0bf9929c31048e1cf2f3f244302eec6ecd4dcf12b4ef2463a69f4fc1b85948",
     "oppaat/joulupaketit-2026/index.html": "835990ab0047ec42832356e20bd5df0e3c919fe4fae5fa6d49aaf728d0353c4a",
     "oppaat/joulupaketit-2026/index.md": "74484b93b86205b2413ede02005c3f7cfc61a2f76f203dfb28c1be9924838652",
     "oppaat/kaamos-2026/index.html": "5690ab98bb9a4abba557caffd66181f29ecec50ff5c13df09ad7bba34293760b",
@@ -4681,7 +4681,7 @@
     "rss.xml": "999272f0f4b386f77ccd5f0c2564529806b8c1dac1e9d9bd937c18b085c6a176",
     "seuraa/index.html": "a451ba1aa257cabeddaebd426c11e3c1956d3eb5efce7950302784fa7b1be031",
     "sitemap-poistuvat.xml": "c1ba197b6d1a14df969ea73ad255bb40080c9fa122bb9afbda3ba0b6e081b121",
-    "sitemap.xml": "210ee2d32dec0e017dd327095ae20cee0dca337fb1cab9b5c2245a5e307434c4",
+    "sitemap.xml": "09317be9ddc28ee1d63f71ec7f449ddeb4f93f5bf79128dae4b8b8c5487aa5a5",
     "syysloma-2026/index.html": "2174c0663acd3478b5f91870542de234104f29d5dd9c1e190fd98804f90e945b",
     "talous/menetelma/index.html": "197f06cb663e8d309c247a08d82d5c2617e6b7a2a96e82ace98e16f6ce825a81",
     "tanaan/index.html": "c8aa0557311459739d12d18d409d4b5bd310622b7c64f359125d8ece71f135af",
@@ -6883,7 +6883,7 @@
         "header_rules": 4,
         "redirect_line_chars": 170,
         "header_line_chars": 52,
-        "total_size": 988706195
+        "total_size": 988763428
       },
       "limits": {
         "redirects": 2000,
@@ -6903,5 +6903,6 @@
     },
     "omitted_aliases": [],
     "missing_previous_assets": []
-  }
+  },
+  "refresh_request": "c83ec321d8cda6d5ac19d4e428239d5610fa4d468c87bf328b22e329a9b0563f"
 }

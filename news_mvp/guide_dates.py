@@ -26,7 +26,7 @@ EVENT_ENDS = {
     'lucian-paiva-2026': ('2026-12-13', 'Lucian päivä oli'),
     'joulupaketit-2026': ('2026-12-22', 'Oppaan viimeinen lähetyspäivä oli'),
     'joulu-2026': ('2026-12-26', 'Joulupyhät päättyivät'),
-    'joulumarkkinat-2026': ('2027-01-10', 'Oppaan viimeinen markkinapäivä oli'),
+    'joulumarkkinat-2026': ('2027-01-10', 'Oppaan viimeinen joulumarkkinapäivä oli'),
     'kauneimmat-joululaulut-2026': ('2027-01-06', 'Oppaan viimeinen laulutilaisuus oli'),
     'uudenvuoden-ilotulitukset-2026': ('2027-01-01', 'Oppaan viimeinen tapahtumapäivä oli'),
     'paasiainen-2027': ('2027-03-29', 'Pääsiäispyhät päättyivät'),
