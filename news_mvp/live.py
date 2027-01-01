@@ -373,13 +373,16 @@ def _live_tick(config_path):
                             unread.append((packet, failure_key, job_id))
                         continue
                     candidates.append((decision, packet, failure_key, job_id))
-                    if decision.total == 8:
+                    if decision.total == 8 and not selection.spent_limit(store, packet, time.time()):
                         break
                 else:
                     candidates.append((None, packet, failure_key, job_id))
                     break
 
-            if unread and not any(row[0] and row[0].total >= 7 for row in candidates):
+            # 1 Jan 2027: Kela's breach scored 7, so the reader was not asked; then the breach limit refused
+            # Kela and the round ended empty. Only a story that can still be taken makes reading needless.
+            if unread and not any(row[0] and row[0].total >= 7 and not selection.spent_limit(store, row[1], time.time())
+                                  for row in candidates):
                 now = time.time()
                 try:
                     reader = hermes_model(config)
@@ -443,17 +446,9 @@ def _live_tick(config_path):
                         if reviewed:
                             selection.record(store, job_id, failure_key, now, 'held', decision)
                         continue
-                if not selection.sports_available(store, packet, now):
-                    selection.record(store, job_id, failure_key, now, 'held', reason='sports-daily-limit')
-                    continue
-                if not selection.weather_available(store, packet, now):
-                    selection.record(store, job_id, failure_key, now, 'held', reason='weather-daily-limit')
-                    continue
-                if not selection.police_available(store, packet, now):
-                    selection.record(store, job_id, failure_key, now, 'held', reason='police-daily-limit')
-                    continue
-                if not selection.breach_available(store, packet, now):
-                    selection.record(store, job_id, failure_key, now, 'held', reason='breach-daily-limit')
+                limit = selection.spent_limit(store, packet, now)
+                if limit:
+                    selection.record(store, job_id, failure_key, now, 'held', reason=limit)
                     continue
                 provider = (packet.get('publication_basis') or {}).get('provider', 'explicit')
                 try:

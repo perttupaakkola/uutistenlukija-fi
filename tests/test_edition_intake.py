@@ -254,16 +254,17 @@ class Admission(LocalState):
         self.assertTrue(decision["consequence"])
         self.assertEqual(self.store.db.execute("SELECT count(*) FROM collection_failures").fetchone()[0], 0)
 
-    def read_round(self, model_call):
+    def read_round(self, model_call, *others):
         """One round in which no word rule finds a story."""
         self.config['story_reader'] = {'enabled': True}
         replace = self.stub_tick()
         radar = packet("radar", "valtioneuvosto", "Suomi hankkii droonintorjuntatutkia",
                        "Puolustusministeri on valtuuttanut Puolustusvoimat hankkimaan uuden tutkajärjestelmän.")
         replace("news_mvp.live.discover", return_value=[
-            {"family": "finnish-official", "url": radar["sources"][0]["url"], "provider": "valtioneuvosto",
-             "_headline": radar["sources"][0]["title"], "story_key": radar["story_key"]}])
-        replace("news_mvp.live.collect", side_effect=lambda r, state: (radar, {}))
+            {"family": "finnish-official", "url": p["sources"][0]["url"], "provider": "valtioneuvosto",
+             "_headline": p["sources"][0]["title"], "story_key": p["story_key"]} for p in (*others, radar)])
+        by_key = {p["story_key"]: p for p in (*others, radar)}
+        replace("news_mvp.live.collect", side_effect=lambda r, state: (by_key[r["story_key"]], {}))
         def admit(config, p, now):
             ident, added = self.store.admit(p, now.isoformat())
             return {"id": ident, "admitted": added}
@@ -287,6 +288,28 @@ class Admission(LocalState):
         detail = json.loads(self.store.db.execute(
             "SELECT detail FROM editorial_selection WHERE outcome='admitted'").fetchone()[0])
         self.assertEqual(detail["consequence"], "Story reader: Defence purchase")
+
+    def test_a_strong_story_its_daily_limit_refuses_does_not_silence_the_reader(self):
+        # 1 Jan 2027, 06:47 UTC: Kela's breach kept the reader out, then lost to the breach limit itself.
+        kela = packet("kela", "valtioneuvosto",
+                      "Kelan sisäiseen tietojärjestelmään tehty tietomurto – henkilöstön tietoja vaarantunut",
+                      "Kelan sisäiseen tietojärjestelmään on kohdistunut tietomurto, jonka seurauksena henkilökunnan "
+                      "tietoja on vaarantunut ja tietoja on voinut vuotaa ulkopuoliselle taholle. Murto koskee noin "
+                      "8 000 kelalaista. Kela on tehnyt asiasta rikosilmoituksen ja ilmoituksen tietosuojavaltuutetulle.")
+        decision = consequence.assess(kela, BASE)
+        self.assertGreaterEqual(decision.total, 7)
+        reading = lambda role, request: {"readings": [
+            {"n": 1, "verdict": "news", "reach": 2, "urgency": 1, "usefulness": 1, "status": "new", "sensitive": [],
+             "language": "fi", "already_told": False, "quote": "valtuuttanut Puolustusvoimat hankkimaan uuden",
+             "why": "Defence purchase"}]}
+        _, ingest, model = self.read_round(reading, kela)
+        model.call.assert_not_called()  # the strong story can be taken: no need to read further
+        self.assertTrue(ingest.call_args.args[1]["story_key"].endswith("kela"))
+        self.setUp()
+        with patch.object(selection, "BREACH_PER_DAY", 0):
+            _, ingest, model = self.read_round(reading, kela)
+        model.call.assert_called_once()
+        self.assertTrue(ingest.call_args.args[1]["story_key"].endswith("radar"))
 
     def test_a_silent_reader_never_stops_the_round(self):
         for error in (ModelUnavailable("login"), subprocess.TimeoutExpired("hermes", 150), ValueError("bad JSON"),

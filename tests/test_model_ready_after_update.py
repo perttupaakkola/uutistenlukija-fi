@@ -66,6 +66,16 @@ class AfterUpdateTest(unittest.TestCase):
             self.model().call("writer", {"fixture": False, "kind": "news"})
         self.assertIsNone(HermesModel._prepared)
 
+    def test_a_call_that_only_waited_for_an_update_costs_no_story_an_attempt(self):
+        # The words of the real call of 1 Jan 2027, 07:01 UTC, which ended without a word from the model.
+        (self.bin / "hermes").write_text(
+            "#!/bin/sh\necho 'hermes: source-update completion failed: an update is still running; wait for it to "
+            "exit, then relaunch Hermes; running with the previous dependencies' >&2\n"
+            "echo 'Hermes is restarting to finish an update or restart; waiting for it to come back' >&2\nexec sleep 5\n")
+        with mock.patch.object(HermesModel, "_prepare"), self.assertRaises(ModelUnavailable):
+            self.model().call("writer", {"fixture": False, "kind": "news"})
+        self.assertEqual(len(list((self.home / "failures").glob("*.json"))), 1)
+
     def test_a_call_that_runs_out_of_time_leaves_a_record(self):
         with mock.patch.object(HermesModel, "_prepare"), self.assertRaises(subprocess.TimeoutExpired):
             self.model().call("story_reader", {"releases": []})

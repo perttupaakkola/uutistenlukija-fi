@@ -300,7 +300,9 @@ def model_login_unavailable(diagnostics):
 # transport fault that says nothing about the story. Match only Hermes's own transport wording.
 _MODEL_TRANSPORT_PATTERNS = re.compile(
     r"Gateway disconnected|Gateway connection failed|Gateway connection/read failed|"
-    r"Gateway inaccessible|keepalive ping timeout", re.I)
+    r"Gateway inaccessible|keepalive ping timeout|"
+    # 1 Jan 2027: Hermes was putting in its own updates and the call waited for it until time ran out.
+    r"an update is still running|Hermes is restarting to finish an update", re.I)
 
 
 def model_transport_lost(diagnostics):
@@ -422,6 +424,8 @@ class HermesModel:
             except subprocess.TimeoutExpired as late:
                 said = [x.decode(errors="replace") if isinstance(x, bytes) else x for x in (late.stdout, late.stderr)]
                 self._record_failure(role, subprocess.CompletedProcess(command, None, *said), self.timeout, False)
+                if model_transport_lost("\n".join(x or "" for x in said)):
+                    raise ModelUnavailable("Hermes is updating itself; story kept for retry") from None
                 raise
             return done, time.monotonic() - started
         result, elapsed = run()

@@ -238,6 +238,15 @@ def sports_available(store, packet, now):
     return True
 
 
+def spent_limit(store, packet, now):
+    """The daily limit that refuses this story now, or ''."""
+    for name, available in (("sports", sports_available), ("weather", weather_available),
+                            ("police", police_available), ("breach", breach_available)):
+        if not available(store, packet, now):
+            return name + "-daily-limit"
+    return ""
+
+
 def rank(candidates):
     # Equal scores go to the story with more time pressure: on 30 Dec 2026 a breach that had closed a
     # town's service (2) lost to a finished search (1) only because of the feed order. Stable ties
