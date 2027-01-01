@@ -21,13 +21,10 @@ Päivät koskevat peruskouluja. Lukion, ammattioppilaitoksen tai esiopetuksen al
 
 ## Kansalaisopistojen kevät 2027: milloin ilmoittautuminen alkaa?
 
-Kansalaisopistojen ja työväenopistojen kevään 2027 kursseille **voi jo ilmoittautua 150 opistossa**. **15 opistossa ilmoittautuminen alkaa vasta tammikuussa**, seuraavaksi pe 1.1.: Kotkan opisto. Paikat täytetään yleensä ilmoittautumisjärjestyksessä.
+Kansalaisopistojen ja työväenopistojen kevään 2027 kursseille **voi jo ilmoittautua 151 opistossa**. **14 opistossa ilmoittautuminen alkaa vasta tammikuussa**, seuraavaksi la 2.1.: Nykarleby Arbis. Paikat täytetään yleensä ilmoittautumisjärjestyksessä.
 
 ### Ilmoittautuminen alkaa tammikuussa: päivät ja kellonajat
 
-- **Pe 1.1.**
-  - **klo 12** Kotka, 86 kurssia (28 muuta on jo auki)
-[Kotkan opisto](https://uusi.opistopalvelut.fi/kotka/fi/)
 - **La 2.1.**
   - **klo 9** Uusikaarlepyy. Puhelimitse to 7.1. klo 9 alkaen
 [Nykarleby Arbis](https://www.nykarleby.fi/arbis)
@@ -283,7 +280,7 @@ Tiedot on luettu 31.12.2026 opistojen omista kurssikaupoista ja verkkosivuilta. 
 [Maalahden–Korsnäsin kansalaisopisto](https://mi.malax.fi/etusivu/)
 - **Koski Tl**: ilmoittautuminen on auki, 38 kevätkurssia
 [Somero-opisto](https://uusi.opistopalvelut.fi/somero/fi/)
-- **Kotka**: ilmoittautuminen alkaa pe 1.1. klo 12
+- **Kotka**: ilmoittautuminen on auki, 114 kevätkurssia
 [Kotkan opisto](https://uusi.opistopalvelut.fi/kotka/fi/)
 - **Kouvola**
   - ilmoittautuminen on auki, 155 kevätkurssia
