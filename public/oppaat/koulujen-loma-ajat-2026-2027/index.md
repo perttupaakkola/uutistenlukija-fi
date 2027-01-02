@@ -21,13 +21,10 @@ Päivät koskevat peruskouluja. Lukion, ammattioppilaitoksen tai esiopetuksen al
 
 ## Kansalaisopistojen kevät 2027: milloin ilmoittautuminen alkaa?
 
-Kansalaisopistojen ja työväenopistojen kevään 2027 kursseille **voi jo ilmoittautua 151 opistossa**. **14 opistossa ilmoittautuminen alkaa vasta tammikuussa**, seuraavaksi la 2.1.: Nykarleby Arbis. Paikat täytetään yleensä ilmoittautumisjärjestyksessä.
+Kansalaisopistojen ja työväenopistojen kevään 2027 kursseille **voi jo ilmoittautua 152 opistossa**. **13 opistossa ilmoittautuminen alkaa vasta tammikuussa**, seuraavaksi ma 4.1.: Linnalan opisto, Pedersöre medborgarinstitut, Äänekosken kansalaisopisto, Tuusulan Opisto ja Kokkolan seudun opisto. Paikat täytetään yleensä ilmoittautumisjärjestyksessä.
 
 ### Ilmoittautuminen alkaa tammikuussa: päivät ja kellonajat
 
-- **La 2.1.**
-  - **klo 9** Uusikaarlepyy. Puhelimitse to 7.1. klo 9 alkaen
-[Nykarleby Arbis](https://www.nykarleby.fi/arbis)
 - **Ma 4.1.**
   - **klo 9** Savonlinna ja Enonkoski, 189 kurssia
 [Linnalan opisto](https://uusi.opistopalvelut.fi/linnala/fi/)
@@ -646,7 +643,7 @@ Tiedot on luettu 31.12.2026 opistojen omista kurssikaupoista ja verkkosivuilta. 
 [Oulujoki-opisto](https://uusi.opistopalvelut.fi/oulujoki/fi/)
 - **Uurainen**: ilmoittautuminen on auki, 239 kevätkurssia
 [Jyväskylän kansalaisopisto](https://uusi.opistopalvelut.fi/jyvaskyla/fi/)
-- **Uusikaarlepyy**: ilmoittautuminen alkaa la 2.1. klo 9
+- **Uusikaarlepyy**: ilmoittautuminen on auki
 [Nykarleby Arbis](https://www.nykarleby.fi/arbis)
 - **Uusikaupunki**: ilmoittautuminen on auki, 145 kevätkurssia
 [Vakka-Suomen kansalaisopisto](https://uusi.opistopalvelut.fi/vakkaopisto/fi/)
