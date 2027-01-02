@@ -121,7 +121,7 @@ class Editions(unittest.TestCase):
             self.assertIn(f'id="front-lead-title"><a href="{links[2]}">', home)
             self.assertIn('portal-front-grid--image-free-lead', home)
             self.assertNotIn("Uusin juttu", home)
-            self.assertIn("Määräpäivä <time datetime=\"2026-12-31\">31.12.2026", home)
+            self.assertIn("Määräpäivä&nbsp;<time datetime=\"2026-12-31\">31.12.2026", home)
             self.assertIn('href="/junavahti/">Junavahti: junien täsmällisyys 14.12.2026', home)
             latest = (root / "tuoreimmat/index.html").read_text()
             feed = (root / "rss.xml").read_text()

@@ -84,3 +84,44 @@ class PrintedPage(unittest.TestCase):
         self.assertEqual(self.cdp.evaluate(shown), 'none')
         self.page('<main><p>Uutinen</p></main>', 718, 'screen')
         self.assertEqual(self.cdp.evaluate(shown), 'block')
+
+
+class FrontPageDateLine(unittest.TestCase):
+    """The real front page with every form of the date label (2.1.2027: the lead's deadline ran off the phone).
+
+    The release check sees only the label that is live that day, and a deadline leads the page rarely."""
+    setUpClass = classmethod(fixtures.RenderedFixtures.setUpClass.__func__)
+    tearDownClass = classmethod(fixtures.RenderedFixtures.tearDownClass.__func__)
+    LINE = """(()=>{const a=document.querySelector('.portal-lead__time'),b=a.getBoundingClientRect(),
+      h=document.querySelector('#front-lead-title').getBoundingClientRect();
+      const r=document.createRange();r.selectNodeContents(a);const text=[...r.getClientRects()].filter(x=>x.width>0);
+      return {text:a.textContent,left:Math.min(...text.map(x=>x.left)),right:Math.max(...text.map(x=>x.right)),
+        height:b.height,below:h.top-Math.max(...text.map(x=>x.bottom)),width:innerWidth}})()"""
+
+    def test_a_date_label_of_any_length_stays_on_the_phone(self):
+        import test_editions
+        from news_mvp import site
+        jobs = test_editions.articles()
+        deadline = '<time datetime="2027-04-30">30.4.2027</time>'
+        stamp = '<time datetime="2027-01-01T12:13:08Z">31.12. klo 14.13</time>'
+        labels = {
+            'plain': f'Pääuutinen · julkaistu {stamp}',
+            'deadline': f'Pääuutinen · julkaistu {stamp} · Määräpäivä&nbsp;{deadline}',
+            'corrected': f'Korjattu {stamp}',
+            # A label nobody has written yet.
+            'longer': f'Pääuutinen · julkaistu {stamp} · päivitetty {stamp} · Määräpäivä&nbsp;{deadline}',
+        }
+        for name, label in labels.items():
+            with patch.object(site, 'edition_time_html', lambda job, edition, *, lead=False: label):
+                test_editions.build(self.root, jobs, test_editions.MORNING, test_editions.MORNING.date())
+            for width in (320, 351, 360, 390, 430, 718, 900):
+                with self.subTest(label=name, width=width):
+                    reader.navigate(self.cdp, self.base+'/', width, 'light')
+                    line = self.cdp.evaluate(self.LINE)
+                    self.assertGreaterEqual(line['left'], 0)
+                    self.assertLessEqual(line['right'], line['width'])
+                    self.assertGreaterEqual(line['height'], 44)
+                    self.assertGreater(line['below'], 0)
+                    faults = [f for f in self.cdp.evaluate(reader.RULES)['findings']
+                              if f['rule'] in ('offscreen-text', 'sideways-overflow', 'clipped-text', 'overlapping-text')]
+                    self.assertEqual([(f['rule'], f['component'], f['samples'][0].get('text')) for f in faults], [])

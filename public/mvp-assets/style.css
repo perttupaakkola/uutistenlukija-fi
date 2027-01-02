@@ -419,7 +419,7 @@ html[data-menu-open="true"]{overflow:hidden}
 @media (max-width: 900px){.portal-lead .portal-kicker{background:transparent;color:var(--portal-blue);padding:0;margin:0 0 var(--space-8px)}}
 @media (max-width: 900px){.portal-lead__time,.portal-meta-row{color:var(--ink-strong)}}
 .portal-lead__time time{white-space:nowrap}
-@media (min-width: 351px) and (max-width: 900px){.portal-lead__time{display:inline-block;margin-block:-8px;line-height:44px;white-space:nowrap}}
+@media (max-width: 900px){.portal-lead__time{display:inline-block;margin-block:-8px;padding-block:12px;line-height:20px}}
 @media (max-width: 900px){.portal-meta-row{gap:var(--space-16px);font-size:var(--type-13px)}}
 @media (max-width: 900px){.portal-lead h2{margin:var(--space-8px) 0 var(--space-9px);font-size:clamp(26px, 7.1vw, var(--type-30px));line-height:1.14;letter-spacing:-.018em}}
 @media (max-width: 900px){.portal-lead h2,.portal-lead p,.portal-meta-row{text-shadow:none}}

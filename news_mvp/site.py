@@ -1262,7 +1262,7 @@ def edition_time_html(job, edition, *, lead=False):
     if lead:
         stamp = "Pääuutinen · julkaistu " + stamp
     if edition and edition.deadline and edition.deadline[0] == job.get("id"):
-        stamp += " · Määräpäivä " + calendar_day_html(edition.deadline[1])
+        stamp += " · Määräpäivä&nbsp;" + calendar_day_html(edition.deadline[1])
     return stamp
 
 
