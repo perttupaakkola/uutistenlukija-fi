@@ -14,9 +14,7 @@
     "provenance_sha256": "06e577c43f791a28c9476643d7634ded241a4c2210ad16a645f170d2d47efaad"
   },
   "text_only_review_sha256": "90c48cd6470b8c88bc52bc35f3d7f000f81dbf9e75bd87955aa7d60e26a2899e",
-  "new_article_files": [
-    "uutiset/ajokeli-voi-huonontua-keskiviikkona-neljassa-maakunnassa-bc85f33b4cfa/index.html"
-  ],
+  "new_article_files": [],
   "files": {
     "0bce47347326f83e8507a46c6b0c3bdb.txt": "f1a2b584ad8690f8447736e1c18c93360e63182fd2e6fe49ec7359a97c9b40c5",
     "404.html": "b4813161e0048a93cdc660baafb71241680598ffe11f5b6eadf497bd20dfea84",
@@ -81,7 +79,7 @@
     "categories/ulkomaat/sivu/4/index.html": "0257ce2bc965753c0ef296b87855998f439ae8e228eb8f1de79a7b8e6c44f18d",
     "categories/urheilu/index.html": "52675959f31f2268962b07e00d12944eb02ca95e0fcd78eec04991306ea9447f",
     "categories/urheilu/rss.xml": "0197d355e01b8d5f310a20daa6aebcfc9e05be67706457b7a6521004be5fc87f",
-    "data/current-facts.json": "9624db774ba5160d576ec4968184bc7ed07e15a76f1ff5c40a6f35e78f698051",
+    "data/current-facts.json": "78dd5ead5c6014dc8856e99a36a1b898a9246d02e1df223a8ef58597c3c15d14",
     "data/junavahti-history.json": "d843320aacb25e079774ba9298da32f14ae3d6dd1cd8fd81d7b3ec65324a60ac",
     "favicon.ico": "a3e9191f39ad1a254e6e26137eb27fc6d897c45aab4d70c57aa3bfd30848be9f",
     "haku/index.html": "4cd3aa32986fa312ebf80c6eb82aab6217345cb593a47ef7c517624be3361dcc",
@@ -1695,7 +1693,7 @@
     "mvp-assets/ffe1ad8b8cdf278f466f2f1d643cd6aea5028a774b62856acac2220d502d66da.jpg": "ffe1ad8b8cdf278f466f2f1d643cd6aea5028a774b62856acac2220d502d66da",
     "mvp-assets/fff5bba226ac75008c92d270c58cb9a1aa786cb9706b34fcea217b81add872c3.jpg": "fff5bba226ac75008c92d270c58cb9a1aa786cb9706b34fcea217b81add872c3",
     "mvp-assets/frontpage.js": "89ba3b8e4e0802afd4ef49ae2e7df4c461f7941279e2cb09a593d04bd165909e",
-    "mvp-assets/header-data.json": "f48b11a8ff1fe9fdf9a0a8ef4a5a18c9536b04ef2b9e1269d6363b71ea9a7c0b",
+    "mvp-assets/header-data.json": "422a31705d52b392867e00f77e954a4f66a125f418e3394249eb28e604bd0dfc",
     "mvp-assets/header.js": "fb06cc544a2ea64604fb921366cd4282ae9790ceccf61d3ddb61d4e31fa5981a",
     "mvp-assets/images/apple-touch-icon.png": "5fadb5f25ffc7825df52d47d65a79cba7e0d04f057a29c7e4d03262900aac2f7",
     "mvp-assets/images/categories/kotimaa.jpg": "b6c59392b7191645fe4686781c8ba119a308afba16fbae0980d9c49e5d02c623",
@@ -6225,7 +6223,11 @@
     "uutiset/zelenskyin-vierailu-katkaisee-liikennetta-helsingissa-6d2e6fa949b4/index.html": "0149600c45986a8d2f515f75e88f8979e9d1bc33c76a3bfe2e4f8097a389b0e6",
     "uutiset/zelenskyin-vierailu-paattyi-liikenne-palautuu-normaaliksi-6fab564c2db2/index.html": "f1e64d43f808ce40037e4b0d9bb6cb1aecaa66556e418092e3e2814206226c3c"
   },
-  "schema_version": 5,
+  "schema_version": 4,
+  "release_kind": "site_refresh",
+  "anchor_job_id": "bc85f33b4cfa616ef369feedd352a9743ba307162d8dec6b97f02acb4eaec86e",
+  "anchor_article_file": "uutiset/ajokeli-voi-huonontua-keskiviikkona-neljassa-maakunnassa-bc85f33b4cfa/index.html",
+  "style_sha256": "477a700b8c03cf133e130524964ce78774135db8f1481e8399904f1d93f2a3bd",
   "packet": {
     "fixture": false,
     "image": null,
@@ -6332,7 +6334,7 @@
         "header_rules": 4,
         "redirect_line_chars": 170,
         "header_line_chars": 52,
-        "total_size": 989618822
+        "total_size": 989618805
       },
       "limits": {
         "redirects": 2000,
