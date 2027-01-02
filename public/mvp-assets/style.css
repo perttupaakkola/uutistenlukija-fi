@@ -857,10 +857,11 @@ section.portal-feed-item a{color:var(--portal-blue,var(--action-navy));text-deco
 .single-article .content .municipal-tax :is(th,td):first-child{min-width:0;width:8rem}
 .guide-page :is(h1,h2,h3),.guide-page :is(th,td){overflow-wrap:normal;hyphens:manual}
 .guide-page [id],.guide-page[id],.guide-town-jump [id]{scroll-margin-top:10rem}
-.guide-page .guide-contents a,.guide-page .content nav a,.guide-page .guide-town-jump a,.guide-page .guide-share a,.guide-page .guide-more a,.guide-page .guide-lookup summary,.guide-page .guide-shop-hours>summary{display:inline-flex;align-items:center;min-height:44px;padding-block:var(--space-_4rem)}
-.guide-page .guide-lookup summary::before,.guide-page .guide-shop-hours>summary::before{content:"";flex:none;width:.5rem;height:.5rem;margin-right:.65rem;border-right:2px solid;border-bottom:2px solid;transform:rotate(-45deg)}
-.guide-page .guide-lookup[open]>summary::before,.guide-page .guide-lookup details[open]>summary::before,.guide-page .guide-shop-hours[open]>summary::before{transform:rotate(45deg)}
+.guide-page .guide-contents a,.guide-page .content nav a,.guide-page .guide-town-jump a,.guide-page .guide-share a,.guide-page .guide-more a,.guide-page .guide-lookup summary,.guide-page .guide-contents summary,.guide-page .guide-shop-hours>summary{display:inline-flex;align-items:center;min-height:44px;padding-block:var(--space-_4rem)}
+.guide-page .guide-lookup summary::before,.guide-page .guide-contents summary::before,.guide-page .guide-shop-hours>summary::before{content:"";flex:none;width:.5rem;height:.5rem;margin-right:.65rem;border-right:2px solid;border-bottom:2px solid;transform:rotate(-45deg)}
+.guide-page .guide-lookup[open]>summary::before,.guide-page .guide-lookup details[open]>summary::before,.guide-page .guide-contents details[open]>summary::before,.guide-page .guide-shop-hours[open]>summary::before{transform:rotate(45deg)}
 .single-article.guide-page a,.guide-index-content a,.guide-directory a{color:var(--portal-blue,var(--action-navy));text-decoration:underline;text-underline-offset:3px}
+.guide-page .guide-contents{margin:1rem 0}
 .guide-page .guide-contents ul{display:block;list-style:disc;padding-left:var(--space-1_3rem)}
 .guide-shop-hours>summary{cursor:pointer;font-weight:700;text-decoration:underline}
 .guide-shop-hours:not([open])>section{display:none}

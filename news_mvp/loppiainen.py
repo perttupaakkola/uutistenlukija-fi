@@ -15,9 +15,10 @@ from pathlib import Path
 
 from .boxing_day import _key
 
+PAGE_TITLE = 'Loppiainen 6.1.2027: tapahtumat paikkakunnittain, kaupat auki ja bussit'
 TITLE = 'Loppiaisen tapahtumat 6.1.2027 paikkakunnittain'
 HOURS_TITLE = 'Kaupat auki loppiaisena 6.1.2027'
-UPDATED = '2026-12-31'
+UPDATED = '2027-01-01'
 ANCHOR = 'loppiainen'
 SHOWN_FROM = '2026-12-27T00:00:00+02:00'
 # New Year is over: this list leads the guide until the evening of the day itself.
@@ -25,6 +26,10 @@ LEAD_FROM = '2027-01-01T23:00:00+02:00'
 OVER_FROM = '2027-01-06T23:00:00+02:00'
 CHECKED = '31.12.2026'
 HOURS = json.loads((Path(__file__).resolve().parent.parent / 'data/loppiainen_aukiolo_2027.json').read_text(encoding='utf-8'))
+LEISURE = json.loads((Path(__file__).resolve().parent.parent / 'data/loppiainen_vapaa_2027.json').read_text(encoding='utf-8'))
+POOLS_TITLE = 'Uimahallit auki loppiaisena 6.1.2027'
+MUSEUMS_TITLE = 'Museot auki loppiaisena 6.1.2027'
+ENGLISH_TITLE = 'In English: Epiphany in Finland, 6 January 2027'
 ALKO = 'https://www.alko.fi/fi/palvelut/asiointi-myymalassa/aukioloajat'
 HOK = 'https://hok-elanto.fi/artikkeli/joulun-ja-uuden-vuoden-aukioloajat-2026'
 POSTI = 'https://www.posti.fi/ajankohtaista-postilla/postin-aukioloajat-jouluna-ja-loppuvuoden-pyhina-2026'
@@ -45,6 +50,7 @@ ROWS = [
 (V, 'Helsinki', 'keskusta', 'klo 17–22 Lux Helsingin viimeinen ilta. Teokset ovat Rautatientorin, Kaisaniemenpuiston, Senaatintorin ja Kauppatorin välillä, vapaa pääsy.', [('https://luxhelsinki.fi/info/', 'Lux Helsinki')]),
 (V, 'Helsinki', 'Havis Amandan aukio', 'klo 11–19 Mantan joulutorin ja luistinradan viimeinen päivä, vapaa pääsy.', [('https://mantanjoulutori.fi/', 'Mantan joulutori')]),
 (V, 'Espoo', 'Tapiola', 'klo 16–22 Tapiolan valot -valopolun viimeinen ilta.', [('https://www.espoo.fi/fi/uutiset/2026/12/espoossa-juhlitaan-uuttavuotta-windows95manin-esityksella-ja-valoteoksilla', 'Espoon kaupunki')]),
+(V, 'Vantaa', 'Myyrmäen kirkko', 'klo 16–22 valaistun joulumetsän viimeinen ilta, vapaa pääsy. Kerhopäädyn ikkunoissa on lasten jouluikkunat (Uomatie 1).', [('https://tapahtumat.vantaa.fi/fi-FI/page/6b1bef713f5cb004a6fea2a4', 'Vantaankosken seurakunta, Vantaan tapahtumakalenteri')]),
 (V, 'Pori', 'keskusta', 'klo 18–22 VALON Porin viimeinen ilta: mm. Raatihuoneenpuisto, Keski-Porin kirkko ja Pohjoispuisto.', [('https://www.pori.fi/uutinen/valon-pori-kutsuu-keskustaan-uudenvuodenaatosta-loppiaiseen/21/12/2026/', 'Porin kaupunki')]),
 (V, 'Tampere', 'keskusta', 'Valoviikkojen viimeinen päivä: valaistuja kohteita voi katsella loppiaiseen asti.', [('https://valoviikot.tampere.fi/', 'Tampereen kaupunki')]),
 (V, 'Mynämäki', 'Asmandian laavu', 'klo 16 Hyvästit joululle: lauletaan pois jouluvalot, tarjoilua, ilmainen.', [('https://tapahtumat.mynamaki.fi/fi-FI/page/6ae9c750f172774729cec943', 'Mynämäen tapahtumakalenteri')]),
@@ -62,6 +68,7 @@ ROWS = [
 (U, 'Heinola', 'Aschanin talo', 'klo 12–15 loppiaiskahvit 1700-luvun tapaan, vapaa pääsy, kahvista kerätään maksu.', [('https://www.heinola.fi/tapahtumat/loppiaiskahvit-kivalterin-talolla/', 'Heinolan kaupunki')]),
 (U, 'Rauma', 'Lönnströmin kotimuseo', 'klo 12–16 joulukattaus vielä esillä.', [('https://museot.fi/tapahtumat?museokortti=0&amp;topic_90=1', 'Museot.fi')]),
 (U, 'Espoo', 'Museo Leikki, WeeGee', 'klo 11–12.30 Kuueläin-työpaja, klo 13.30–14.30 kurkkumopon ajokoulu ja klo 14.30–16 heijastinpaja. Pääsymaksu.', [('https://museoleikki.fi/fi/joululoma', 'Museo Leikki')]),
+(U, 'Vantaa', 'Håkansbölen kartanomuseo', 'klo 11–18 kartanon joulun viimeinen päivä, opastus klo 17. Liput 16/8 €, alle 18-vuotiaat maksutta (Kartanontie 1).', [('https://tapahtumat.vantaa.fi/fi-FI/page/6ac506f6f2e7ba04a39d9138', 'Vantaan kaupunginmuseo')]),
 (U, 'Helsinki', 'StepUp, Kaikukatu', 'klo 11–15 lasten loppiaisrieha: ilmaisia tanssin kokeilutunteja.', [('https://www.stepupschool.fi/', 'StepUp')]),
 (U, 'Oulu', 'Tanssikeskus Citydance', 'klo 13 alkaen avoimet ovet: maksuttomia tanssitunteja lapsille, nuorille ja aikuisille (Tyrnäväntie 16 D).', [('https://citydance.fi/tapahtuma/avoimet-ovet-6-1-2027', 'Citydance')]),
 (U, 'Lempäälä', 'Ideapark, Ilopark', 'klo 12–14 lasten disco, 5 €.', [('https://lempaala.ideapark.fi/tapahtumat/iloparkin-jouluohjelma-4/', 'Ideapark')]),
@@ -259,26 +266,76 @@ def event_section(anchor=None):
     return '<ul>' + ''.join(items) + '</ul>'
 
 
-def section(anchor=None):
+def section(anchor=None, lookup=''):
     count = f'{len(ROWS)} tapahtumaa {len(towns())} paikkakunnalta'
     return (f'<p>Loppiainen on keskiviikkona 6.1.2027, ja se on yleinen vapaapäivä. Listalla on {count}: loppiaistulia, '
             f'valoajeluja, luistelua, tansseja ja konsertteja. Tiedot on luettu järjestäjien sivuilta {CHECKED}. Tarkista '
-            'ulkotapahtuma järjestäjältä ennen lähtöä, koska sää voi perua sen.</p><p>Samassa oppaassa: <a href="#loppiainen-kaupat">kaupat auki loppiaisena</a> ja '
-            '<a href="#loppiainen-bussit">bussit ja junat loppiaisena</a>.</p>' + event_section(anchor)
+            'ulkotapahtuma järjestäjältä ennen lähtöä, koska sää voi perua sen.</p>'
+            # While the list leads the page, the links under the headline already say this.
+            + (lookup or '<p>Samassa oppaassa: <a href="#loppiainen-uimahallit">uimahallit</a>, <a href="#loppiainen-museot">museot</a>, <a href="#loppiainen-kaupat">kaupat auki loppiaisena</a> ja '
+                         '<a href="#loppiainen-bussit">bussit ja junat loppiaisena</a>.</p>') + event_section(anchor)
+            + f'<h3 id="loppiainen-uimahallit">{POOLS_TITLE}</h3>' + pools_section()
+            + f'<h3 id="loppiainen-museot">{MUSEUMS_TITLE}</h3>' + museums_section()
             + f'<h3 id="loppiainen-bussit">{BUSES}</h3>' + buses_section()
-            + f'<h3 id="loppiainen-kaupat">{HOURS_TITLE}</h3>' + hours_section())
+            + f'<h3 id="loppiainen-kaupat">{HOURS_TITLE}</h3>' + hours_section()
+            + f'<div lang="en"><h3 id="loppiainen-english">{ENGLISH_TITLE}</h3>' + english_section() + '</div>')
 
 
 def answer():
     return ('Loppiainen on keskiviikkona 6.1.2027, ja se on yleinen vapaapäivä. Aurajoen matkailutiellä on valoajelu klo 17–20, '
             'Härkätiellä palavat loppiaistulet klo 16 alkaen, Helsingissä on Lux Helsingin viimeinen ilta klo 17–22 ja '
             'Seinäjoella maksuton Jääjuhla klo 14–16. Useimmat ruokakaupat ja kauppakeskukset ovat auki, ja bussit ajavat useimmissa '
-            'kaupungeissa sunnuntain aikataululla.')
+            'kaupungeissa sunnuntain aikataululla. Uimahalli on auki monessa kaupungissa, mutta esimerkiksi Lahdessa, '
+            'Seinäjoella ja Vaasassa kiinni.')
 
 
 def description():
     return (f'Loppiaisen 6.1.2027 tapahtumat {len(towns())} paikkakunnalla: loppiaistulet, valoajelut, luistelut, tanssit ja '
-            'konsertit. Lisäksi kauppojen ja Alkon aukioloajat, bussit ja joulukuusen keräys.')
+            'konsertit. Lisäksi uimahallien, museoiden ja kauppojen aukioloajat ja bussit.')
+
+
+def _by_town(rows):
+    """Towns with most places first (the capital region leads), then A-Ö; one line per town."""
+    towns_ = {}
+    for town, name, url, hours in rows:
+        towns_.setdefault(town, []).append(f'{_link(url, name)} {html.escape(hours)}')
+    big = ('Helsinki', 'Espoo', 'Vantaa', 'Tampere', 'Turku', 'Oulu')
+    order = [town for town in big if town in towns_] + sorted((t for t in towns_ if t not in big), key=lambda n: _key((None, n, '')))
+    return '<ul>' + ''.join(
+        # A town with several places gets one per line, so that a phone never splits an opening time.
+        f'<li><strong>{html.escape(town)}:</strong>{"<br>" if len(towns_[town]) > 1 else " "}{"<br>".join(towns_[town])}</li>' for town in order) + '</ul>'
+
+
+def pools_section():
+    closed = ', '.join(_link(url, town) for town, url in LEISURE['closed'])
+    return ('<p>Moni uimahalli on loppiaisena auki sunnuntain tapaan, mutta osassa kaupungeista halli on kiinni. Kassa ja altaat '
+            'sulkeutuvat yleensä puolesta tunnista tuntiin ennen hallia. Ajat on luettu hallien ja kaupunkien omilta sivuilta '
+            f'{LEISURE["checked"]}.</p>' + _by_town(LEISURE['pools']) +
+            f'<p><strong>Uimahalli kiinni loppiaisena:</strong> {closed}.</p>'
+            '<p><strong>Huomaa:</strong> Vantaan Myyrmäen ja Turun Impivaaran altaat ovat poissa käytöstä remontin vuoksi, vaikka '
+            'hallien sivuilla on loppiaisen aukioloaika. Espoon Leppävaara ja Keski-Espoo sekä Helsingin Pirkkola eivät ole '
+            'ilmoittaneet loppiaisesta erikseen, joten tarkista niiden ajat ennen lähtöä.</p>')
+
+
+def museums_section():
+    return (f'<p>Ajat on luettu museoiden omilta sivuilta {LEISURE["checked"]}. Lipunmyynti päättyy yleensä puoli tuntia ennen '
+            'sulkemista. Helsingin kaupunginmuseoon on vapaa pääsy. Arkkitehtuuri- ja designmuseossa loppiainen on Pako '
+            'Muumilaaksoon -näyttelyn viimeinen päivä. Kotkan Merikeskus Vellamo on huoltotauolla 4.–18.1.</p>' + _by_town(LEISURE['museums']))
+
+
+def english_section():
+    return ('<p>Epiphany (loppiainen) is a public holiday in Finland. In 2027 it is on Wednesday 6 January.</p><ul>'
+            '<li><strong>Shops:</strong> most supermarkets and shopping centres are open, many with Sunday hours. '
+            '<a href="#loppiainen-kaupat">Hours by town</a>. Alko shops are open only if they also open on Sundays. Banks and '
+            'Posti’s own shops are closed.</li>'
+            '<li><strong>Public transport:</strong> HSL in the Helsinki region and most other cities run a Sunday timetable. There are '
+            'no city buses in Seinäjoki, Salo or Kajaani.</li>'
+            '<li><strong>Swimming halls:</strong> you can swim in Helsinki, Espoo, Vantaa, Tampere, Turku and Oulu, though some halls are shut. All are closed in '
+            'Lahti, Seinäjoki and Vaasa, among others. <a href="#loppiainen-uimahallit">Hours by town</a>.</li>'
+            '<li><strong>Museums:</strong> Ateneum, Kiasma, Amos Rex, HAM and the free Helsinki City Museum are open, as is the Heureka '
+            'science centre in Vantaa. <a href="#loppiainen-museot">Hours by museum</a>.</li>'
+            '<li><strong>Free in the evening:</strong> the last night of the Lux Helsinki light festival, 17–22, between the Central '
+            'Railway Station square, Senate Square and the Market Square. In Espoo, the Tapiola light path is open 16–22.</li></ul>')
 
 
 def _centres():

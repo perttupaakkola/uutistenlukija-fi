@@ -8,6 +8,7 @@ from pathlib import Path
 DATA = Path(__file__).resolve().parents[1] / 'data/vauvaraha_2027.json'
 CSV_NAME = 'vauvaraha-2027.csv'
 SECTION = 'Vauvaraha 2027: mitkä kunnat maksavat ja paljonko?'
+ANCHOR = 'vauvaraha-kunnittain'
 SURVEY = 'https://www.kuntaliitto.fi/tiedotteet/2025/vauvarahaa-maksavien-kuntien-maara-kasvussa'
 TAX_CARD = 'https://kittila.fi/odotus-ja-vauva-aika'
 

@@ -213,12 +213,8 @@ FACTS = {
     'kelan-maksupaivat-2026-2027': (
         until('takuueläke maksetaan tiistaina 22.12.', '2026-12-24T00:00',
               'takuueläke maksettiin tiistaina 22.12.'),
-        until('siirtää kuukauden alun maksut maanantaille 4.1.2027, jolloin maksetaan', '2027-01-05T00:00',
-              'siirsi kuukauden alun maksut maanantaille 4.1.2027, jolloin maksettiin'),
         until('Tammikuun maksu tulee maanantaina 4.1.2027, koska 1.1. on uudenvuodenpäivä', '2027-01-05T00:00',
               'Tammikuun maksu tuli maanantaina 4.1.2027, koska 1.1. oli uudenvuodenpäivä'),
-        until('Kelan kansaneläke tulee loppiaisen (ke 6.1.) jälkeen torstaina 7.1., elatustuki etukäteen perjantaina 8.1. (10.1. on sunnuntai), takuueläke perjantaina 22.1. ja lapsilisä tiistaina 26.1.2027.', '2027-01-27T00:00',
-              'Kelan kansaneläke tuli loppiaisen (ke 6.1.) jälkeen torstaina 7.1., elatustuki etukäteen perjantaina 8.1. (10.1. oli sunnuntai), takuueläke perjantaina 22.1. ja lapsilisä tiistaina 26.1.2027. Kaikki vuoden 2027 maksupäivät ovat tämän sivun taulukossa.'),
         until('Kunnan vauvaraha haetaan monessa kunnassa tammikuussa.', '2027-02-01T00:00',
               'Kunnan vauvaraha haetaan monessa kunnassa heti vuoden alussa.'),
         until('raha haetaan heti vuoden alussa:', '2027-02-01T00:00', 'raha haettiin heti vuoden alussa:'),
@@ -297,7 +293,7 @@ def apply_dates(guide, now):
         value, text = EVENT_ENDS[slug]
         end = date.fromisoformat(value)
         guide['event_end'] = value
-        if local.date() > end:
+        if local.date() > end and not guide.get('coming_day_leads'):
             guide['past_notice'] = f'{text} {label(end)}.'
     past_leads = {
         'liputuspaivat-2026': (('liputuspäivät ovat', 'liputuspäivät olivat'),

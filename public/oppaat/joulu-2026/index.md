@@ -1,18 +1,14 @@
-# Joulu 2026: jouluaatto to 24.12. – välipäivät, arkipyhät ja uusivuosi pe 1.1.2027
+# Loppiainen 6.1.2027: tapahtumat paikkakunnittain, kaupat auki ja bussit
 
 - Kanoninen sivu: https://uutistenlukija.fi/oppaat/joulu-2026/
-- Päivitetty: 2026-12-31
+- Päivitetty: 2027-01-01
 - Ensisijainen lähde: [Helsingin yliopiston almanakkatoimisto: almanakka, pyhä- ja liputuspäivät](https://almanakka.helsinki.fi/)
 
-Joulupyhät päättyivät 26.12.2026.
-
-Loppiainen on keskiviikkona 6.1.2027, ja se on yleinen vapaapäivä. Aurajoen matkailutiellä on valoajelu klo 17–20, Härkätiellä palavat loppiaistulet klo 16 alkaen, Helsingissä on Lux Helsingin viimeinen ilta klo 17–22 ja Seinäjoella maksuton Jääjuhla klo 14–16. Useimmat ruokakaupat ja kauppakeskukset ovat auki, ja bussit ajavat useimmissa kaupungeissa sunnuntain aikataululla.
+Loppiainen on keskiviikkona 6.1.2027, ja se on yleinen vapaapäivä. Aurajoen matkailutiellä on valoajelu klo 17–20, Härkätiellä palavat loppiaistulet klo 16 alkaen, Helsingissä on Lux Helsingin viimeinen ilta klo 17–22 ja Seinäjoella maksuton Jääjuhla klo 14–16. Useimmat ruokakaupat ja kauppakeskukset ovat auki, ja bussit ajavat useimmissa kaupungeissa sunnuntain aikataululla. Uimahalli on auki monessa kaupungissa, mutta esimerkiksi Lahdessa, Seinäjoella ja Vaasassa kiinni.
 
 ## Loppiaisen tapahtumat 6.1.2027 paikkakunnittain
 
-Loppiainen on keskiviikkona 6.1.2027, ja se on yleinen vapaapäivä. Listalla on 139 tapahtumaa 88 paikkakunnalta: loppiaistulia, valoajeluja, luistelua, tansseja ja konsertteja. Tiedot on luettu järjestäjien sivuilta 31.12.2026. Tarkista ulkotapahtuma järjestäjältä ennen lähtöä, koska sää voi perua sen.
-
-Samassa oppaassa: kaupat auki loppiaisena ja bussit ja junat loppiaisena.
+Loppiainen on keskiviikkona 6.1.2027, ja se on yleinen vapaapäivä. Listalla on 141 tapahtumaa 88 paikkakunnalta: loppiaistulia, valoajeluja, luistelua, tansseja ja konsertteja. Tiedot on luettu järjestäjien sivuilta 31.12.2026. Tarkista ulkotapahtuma järjestäjältä ennen lähtöä, koska sää voi perua sen.
 
 - **Akaa, Kylmäkosken seurakuntatalo** (ke 6.1.2027): klo 14 Kauneimmat Joululaulut vielä kerran, kirkkokuoro mukana (Lehtitie 3).
 Lähde: [Akaan kaupunki](https://akaa.fi/tapahtumat/kauneimmat-joululaulut-viela-kerran-2)
@@ -284,6 +280,10 @@ Lähde: [Vaasan kaupunki](https://www.vaasa.fi/tapahtumat/joulukuuset-kututuroik
 Lähde: [Vaasan kaupunki](https://www.vaasa.fi/tapahtumat/loppiaisen-tanssimaraton/)
 - **Valkeakoski, urheilutalo** (ke 6.1.2027): klo 16 naisten Futsal-Liigan ottelu Mad Max–FC Seinäjoki (Apiankatu 7).
 Lähde: [Valkeakosken kaupunki](https://www.valkeakoski.fi/tapahtumat/naisten-futsal-liigan-ottelu-mad-max-fc-seinajoki/)
+- **Vantaa, Håkansbölen kartanomuseo** (ke 6.1.2027): klo 11–18 kartanon joulun viimeinen päivä, opastus klo 17. Liput 16/8 €, alle 18-vuotiaat maksutta (Kartanontie 1).
+Lähde: [Vantaan kaupunginmuseo](https://tapahtumat.vantaa.fi/fi-FI/page/6ac506f6f2e7ba04a39d9138)
+- **Vantaa, Myyrmäen kirkko** (ke 6.1.2027): klo 16–22 valaistun joulumetsän viimeinen ilta, vapaa pääsy. Kerhopäädyn ikkunoissa on lasten jouluikkunat (Uomatie 1).
+Lähde: [Vantaankosken seurakunta, Vantaan tapahtumakalenteri](https://tapahtumat.vantaa.fi/fi-FI/page/6b1bef713f5cb004a6fea2a4)
 - **Vantaa, Puistokulma** (ke 6.1.2027): musiikki klo 16–20.30, Ari Lavu & Wire, tanssikurssi klo 15. Lippu 20 €.
 Lähde: [Puistokulma](https://puistokulma.fi/sunnuntaitanssit)
 - **Vesilahti, kirkko** (ke 6.1.2027): klo 17–18.30 Kolmen kuninkaan näytelmä, vapaa pääsy.
@@ -292,6 +292,111 @@ Lähde: [Vesilahden kunta](https://vesilahti.fi/tapahtumat/kolmen-kuninkaan-nayt
 Lähde: [Selin kyläyhdistys](https://www.selki.fi/)
 - **Ylivieska, Huhmari** (ke 6.1.2027): klo 11–15 Keski-Pohjanmaan hiihdon maakuntaviesti, joka hiihdetään jo 74. kerran (Huhmarintie 165).
 Lähde: [Pohjois-Pohjanmaan hyvinvointialue](https://pohde.fi/tapahtumat/maakuntaviesti-2027)
+
+### Uimahallit auki loppiaisena 6.1.2027
+
+Moni uimahalli on loppiaisena auki sunnuntain tapaan, mutta osassa kaupungeista halli on kiinni. Kassa ja altaat sulkeutuvat yleensä puolesta tunnista tuntiin ennen hallia. Ajat on luettu hallien ja kaupunkien omilta sivuilta 1.1.2027.
+
+- **Helsinki:**
+[Kallio](https://www.urheiluhallit.fi/aukioloajat/kallio) 8–21
+[Kontula](https://www.urheiluhallit.fi/aukioloajat/kontula) 7–21
+[Malmi](https://www.urheiluhallit.fi/aukioloajat/malmi) 7–21
+[Mäkelänrinne](https://www.urheiluhallit.fi/aukioloajat/makelanrinne) 8–21
+[Siltamäki](https://www.urheiluhallit.fi/aukioloajat/siltamaki) 13–21
+[Töölö](https://www.urheiluhallit.fi/aukioloajat/toolo) 8–21
+[Vuosaari](https://www.urheiluhallit.fi/aukioloajat/vuosaari) 10–21
+[Itäkeskus](https://palvelukartta.hel.fi/fi/unit/41835) 8–20.30
+[Jakomäki](https://palvelukartta.hel.fi/fi/unit/40838) 14–19.30
+[Yrjönkatu, naiset](https://palvelukartta.hel.fi/fi/unit/41102) 6.30–20
+- **Espoo:**
+[Matinkylä](https://www.espoo.fi/fi/liikunta-ja-luonto/sisaliikuntatilat/uimahallit/matinkylan-uimahalli) 10–20
+[Espoonlahti](https://www.espoo.fi/fi/liikunta-ja-luonto/sisaliikuntatilat/uimahallit/espoonlahden-uimahalli) 10–20
+[vesipuisto Serena](https://serena.fi/vesipuisto/vesipuiston-aukioloajat) 11–19
+- **Vantaa:**
+[Tikkurila](https://palvelukartta.hel.fi/fi/unit/42450) 10–17
+[Hakunila](https://palvelukartta.hel.fi/fi/unit/42884) 10–17
+[vesipuisto Flamingo](https://www.flamingospa.fi/info/aukiolo) 9–21
+[Martinlaakso](https://www.vantaa.fi/fi/palveluhakemisto/toimipiste/martinlaakson-uimahalli) suljettu
+[Korso](https://palvelukartta.hel.fi/fi/unit/42894) suljettu
+- **Tampere:**
+[Uintikeskus](https://www.tampere.fi/liikunta/liikuntapaikat/uimahallit-ja-maauimala) 10–18
+[Tesoma](https://www.tampere.fi/liikunta/liikuntapaikat/uimahallit-ja-maauimala) 10–18
+[Pyynikki](https://www.tampere.fi/liikunta/liikuntapaikat/uimahallit-ja-maauimala) 10–18
+[Hervanta](https://www.tampere.fi/liikunta/liikuntapaikat/uimahallit-ja-maauimala) 10–18
+- **Turku:** [Petrelius](https://turku.fi/petreliuksen-uimahalli) 6–17
+- **Oulu:**
+[Linnanmaa](https://www.ouka.fi/liikuntapaikkojenjoulu) 8–15.15
+[Raatti](https://www.ouka.fi/liikuntapaikkojenjoulu) 8–15.30
+[Vesi-Jatuli, Haukipudas](https://www.ouka.fi/uimahallit/uimahalli-vesi-jatuli) 9–17
+- **Hamina:** [Linnoituksen uimahalli](https://www.hamina.fi/hyvinvointi-vapaa-aika/liikkuva-hamina/liikuntapaikat-ja-tilat/linnoituksen-uimahalli) 11–19
+- **Heinola:** [uimahalli](https://www.heinola.fi/hyvinvointi-ja-vapaa-aika/liikunta-ja-ulkoilu/uimahalli) 10–16
+- **Hollola:** [uimahalli](https://hollola.fi/vapaa-aika/liikunta/uimahalli) 11–17
+- **Hyvinkää:** [Sveitsin uimala](https://www.hyvinkaa.fi/kulttuuri-ja-vapaa-aika/liikunta/liikuntapaikat/sveitsin-uimala) 10.30–19
+- **Hämeenlinna:**
+[uimahalli](https://www.liikuntahallit.fi/hameenlinnan-uimahallin-erikoispaivat) 10–17
+[Lammi](https://www.liikuntahallit.fi/hameenlinnan-uimahallin-erikoispaivat) 13–20
+- **Iisalmi:** [Saukko](https://iisalmi.fi/vapaa-aika/liikunta/saukkouimahalli) 11–18
+- **Jyväskylä:**
+[AaltoAlvari](https://www.jyvaskyla.fi/liikunta/liikuntapaikat/uimahallit/aaltoalvari) 10–18.30
+[Wellamo](https://www.jyvaskyla.fi/liikunta/liikuntapaikat/uimahallit/aaltoalvari) suljettu
+- **Kajaani:** [Kaukavesi](https://kajaani.fi/kulttuuri-ja-liikunta/vesiliikuntakeskus-kaukavesi/aukioloajat) 6–20.30
+- **Kempele:** [Zimmari](https://kempele.fi/virkistysuimala-zimmari) 9–17
+- **Kerava:** [uimahalli](https://www.kerava.fi/kulttuuri-ja-vapaa-aika/liikunta/uimahalli) 11–18
+- **Kirkkonummi:** [uimahalli](https://kirkkonummi.fi/uimahalli) 10–18
+- **Kokkola:** [VesiVeijari](https://www.kokkola.fi/vapaa-aika/liikunta/uintikeskus-vesiveijari/aukioloajat) 10–18
+- **Kuopio:**
+[Kuntolaakso](https://www.kuopio.fi/vapaa-aika-ja-hyvinvointi/liikkuva-kuopio/liikuntapaikkojen-liput-ja-hinnat/liikuntapaikkojen-poikkeusaikataulut) 9–19
+[Lippumäki](https://www.kuopio.fi/vapaa-aika-ja-hyvinvointi/liikkuva-kuopio/liikuntapaikkojen-liput-ja-hinnat/liikuntapaikkojen-poikkeusaikataulut) 13–21
+- **Lappeenranta:**
+[keskusta](https://www.lappeenranta.fi/fi/palvelupaikat/lappeenrannan-uimahallin-kuntosali) 10–18
+[Lauritsala](https://www.lappeenranta.fi/en/service-locations/lauritsala-swimming-hall) 10–18
+- **Lohja:** [Neidonkeidas](http://www.neidonkeidas.fi) 10–18
+- **Nokia:** [uimahalli](https://www.nokiankaupunki.fi/tiedotteet/joulunajan-ja-vuodenvaihteen-2026-2027-poikkeukselliset-aukioloajat-2) 12–20
+- **Pori:**
+[keskusta](https://www.pori.fi/vapaa-aika/liikunta/liikuntapaikat/poikkeavat-aukioloajat) 10–17
+[Meri-Pori](https://www.pori.fi/vapaa-aika/liikunta/liikuntapaikat/poikkeavat-aukioloajat) suljettu
+- **Porvoo:** [uimahalli](https://www.porvoo.fi/uimahalli) 10.30–18
+- **Rauma:** [uimahalli](https://www.rauma.fi/kulttuuri-ja-vapaa-aika/liikunta/karin-kampuksen-uimahalli) 10–18
+- **Riihimäki:** [uimahalli](https://www.riihimaki.fi/uimahalli) 10–18
+- **Savonlinna:** [PikkuSaimaa](https://www.savonlinna.fi/uimahalli) 11–17
+- **Siilinjärvi:** [Fontanella](https://fontanella.fi) 12–18
+- **Varkaus:** [uimahalli](https://varkaus.fi/en/node/3581) 10–16
+- **Vihti:** [uimahalli](https://www.vihti.fi/kulttuuri-ja-vapaa-aika/liikunta/uimahalli) 10–17
+- **Ylöjärvi:** [uimahalli](https://www.ylojarvi.fi/urheilutalo-uimahalli) 10–17
+
+**Uimahalli kiinni loppiaisena:** [Lahti](https://www.lahti.fi/vapaa-aika/liikunta-ja-ulkoilu/uimahallit-ja-maauimala/lahden-uimahalli), [Seinäjoki](https://www.seinajoki.fi/kulttuuri-ja-liikunta/liikunta/liikunta-ja-ulkoilupaikat/liikuntahallit-ja-uimahalli/uimahalli-urheilutalo), [Vaasa](https://www.vaasa.fi/asu-ja-ela/vapaa-aika/liikunta-ja-ulkoilu/uimahalli/aukioloajat), [Salo](https://salo.fi/vapaa-aika-ja-matkailu/liikunta/sisaliikuntapaikat/uimahalli), [Somero](https://www.somero.fi/vapaa-aika-ja-matkailu/someron-uimahalli-loiske), [Imatra](https://www.imatra.fi/kulttuuri-ja-liikunta/liikunta/sisaliikuntapaikat/uimahalli-ja-urheilutalo), [Kemi](http://www.kemi.fi/uimahalli), [Kankaanpää](https://www.kankaanpaa.fi/kulttuuri-liikunta-ja-nuoriso/liikunta/poikkeusaukioloajat), [Kauhajoki](https://kauhajoki.fi/hyvinvointi-ja-vapaa-aika/liikuntapalvelut/virkistysuimala-urheilutalo-virkku), [Lapua](https://lapua.fi/kulttuuri-vapaa-aika-ja-matkailu/liikuntapalvelut/virkistysuimala-sateenkaari), [Outokumpu](https://www.outokummunkaupunki.fi/kulttuuri-ja-vapaa-aika/liikuntapalvelut/uimahalli), [Pietarsaari](https://jakobstad.fi/kultur-och-fritid/motion-och-idrott/simhallen), [Uusikaupunki](https://uusikaupunki.fi/fi/yhteystiedot/uudenkaupungin-uimahalli), [Valkeakoski](https://www.valkeakoski.fi/kulttuuri-ja-liikunta/liikunta/liikuntapaikat/uimahalli).
+
+**Huomaa:** Vantaan Myyrmäen ja Turun Impivaaran altaat ovat poissa käytöstä remontin vuoksi, vaikka hallien sivuilla on loppiaisen aukioloaika. Espoon Leppävaara ja Keski-Espoo sekä Helsingin Pirkkola eivät ole ilmoittaneet loppiaisesta erikseen, joten tarkista niiden ajat ennen lähtöä.
+
+### Museot auki loppiaisena 6.1.2027
+
+Ajat on luettu museoiden omilta sivuilta 1.1.2027. Lipunmyynti päättyy yleensä puoli tuntia ennen sulkemista. Helsingin kaupunginmuseoon on vapaa pääsy. Arkkitehtuuri- ja designmuseossa loppiainen on Pako Muumilaaksoon -näyttelyn viimeinen päivä. Kotkan Merikeskus Vellamo on huoltotauolla 4.–18.1.
+
+- **Helsinki:**
+[Amos Rex](https://amosrex.fi/tule-meille) 11–18
+[Ateneum](https://ateneum.fi/aukioloajat-ja-liput) 10–17
+[Kiasma](https://www.kiasma.fi/liput-aukiolo-ja-saapuminen) 10–17
+[Designmuseo](https://admuseo.fi/tule-meille) 11–18
+[HAM](https://www.hamhelsinki.fi/aukioloajat) 11–19
+[kaupunginmuseo](https://www.helsinginkaupunginmuseo.fi/aukioloajat) 11–17
+[Luonnontieteellinen](https://www.helsinki.fi/fi/luomus/tietoa-meista/uutiset/joulun-ja-vuodenvaihteen-aukioloajat-luonnontieteellisessa-museossa) 10–17
+[Didrichsen](https://didrichsenmuseum.fi/) 10–18
+[Tekniikan museo](https://www.tekniikanmuseo.fi/aukioloajat-ja-liput/) 12–18
+- **Espoo:** [EMMA](https://emmamuseum.fi) 11–17
+- **Vantaa:**
+[Heureka](https://www.heureka.fi/blogs/tietoa/aukioloajat) 10–18
+[Artsi](https://www.artsimuseo.com/tule-meille) suljettu
+- **Tampere:** [Vapriikki](https://www.vapriikki.fi/vieraile/aukioloajat-ja-paasymaksut/) 10–18
+- **Turku:**
+[Turun taidemuseo](https://turuntaidemuseo.fi?p=249) 11–17
+[Forum Marinum](https://www.forum-marinum.fi/fi/tule-meille/aukioloajat-ja-paasyliput/) 10–17
+- **Oulu:**
+[Tietomaa](https://tietomaa.fi/info) 11–19
+[Oulun taidemuseo](https://ouluntaidemuseo.fi/info) 11–18
+- **Kangasala:** [Kimmo Pyykkö -taidemuseo](https://kangasala-talo.fi/tule-meille/aukioloajat) 11–17
+- **Kotka:** [Vellamo](https://www.merikeskusvellamo.fi/) suljettu
+- **Kuopio:** [Kuopion museo](https://kuopionmuseo.fi/tule-museoon/tietoa-museosta) suljettu
+- **Pori:** [Porin taidemuseo](https://www.poriartmuseum.fi) 11–18
 
 ### Kulkevatko bussit ja junat loppiaisena 6.1.2027?
 
@@ -505,6 +610,16 @@ Mukana ovat vain kaupat, jotka ovat itse merkinneet loppiaisen ajan. Muun kaupan
 - **Ylöjärvi**: [Lidl Mastontie 6](https://www.lidl.fi/s/fi-FI/myymaelaet/yloejaervi/mastontie-6/) 7–22, [Prisma Ylöjärvi](https://www.s-kaupat.fi/myymala/prisma-ylojarvi/726308750) 9–22, [Sale Asemantie](https://www.s-kaupat.fi/myymala/sale-asemantie/506837053) 8–22, [Sale Kaurasmäki](https://www.s-kaupat.fi/myymala/sale-kaurasmaki/506264340) 8–22, [Sale Kuru](https://www.s-kaupat.fi/myymala/sale-kuru/501271175) 8–22, [Sale Metsäkylä](https://www.s-kaupat.fi/myymala/sale-metsakyla/685835555) 8–22
 - **Ypäjä**: [Sale Ypäjä](https://www.s-kaupat.fi/myymala/sale-ypaja/649122363) 9–21
 - **Äänekoski**: [Lidl Kuhnamontie 5a](https://www.lidl.fi/s/fi-FI/myymaelaet/aeaenekoski/kuhnamontie-5a/) 9–21
+
+### In English: Epiphany in Finland, 6 January 2027
+
+Epiphany (loppiainen) is a public holiday in Finland. In 2027 it is on Wednesday 6 January.
+
+- **Shops:** most supermarkets and shopping centres are open, many with Sunday hours. Hours by town. Alko shops are open only if they also open on Sundays. Banks and Posti’s own shops are closed.
+- **Public transport:** HSL in the Helsinki region and most other cities run a Sunday timetable. There are no city buses in Seinäjoki, Salo or Kajaani.
+- **Swimming halls:** you can swim in Helsinki, Espoo, Vantaa, Tampere, Turku and Oulu, though some halls are shut. All are closed in Lahti, Seinäjoki and Vaasa, among others. Hours by town.
+- **Museums:** Ateneum, Kiasma, Amos Rex, HAM and the free Helsinki City Museum are open, as is the Heureka science centre in Vantaa. Hours by museum.
+- **Free in the evening:** the last night of the Lux Helsinki light festival, 17–22, between the Central Railway Station square, Senate Square and the Market Square. In Espoo, the Tapiola light path is open 16–22.
 
 ## Mihin joulukuusi joulun jälkeen? Keräys tammikuussa 2027
 

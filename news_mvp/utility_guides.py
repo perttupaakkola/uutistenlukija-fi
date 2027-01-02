@@ -20,6 +20,7 @@ from .christmas_sale_alepa import SALE_ALEPA_CHECKED, SALE_ALEPA_ROWS
 from .christmas_ksupermarket import KSUPERMARKET_CHECKED, KSUPERMARKET_ROWS
 from .christmas_tokmanni import TOKMANNI_CHECKED, TOKMANNI_ROWS
 from .local_links import bookmark
+from . import kuntalisa
 
 ORIGIN = 'https://uutistenlukija.fi'
 CLOCK_SOURCE = 'https://www.finlex.fi/fi/lainsaadanto/2001/753'
@@ -42,7 +43,7 @@ STM_PENSION_INDEX_SOURCE = 'https://valtioneuvosto.fi/-/1271139/tyoelakeindeksi-
 STM_LIFE_EXPECTANCY_SOURCE = 'https://valtioneuvosto.fi/-/1271139/stm-vahvisti-tyoelakkeiden-elinaikakertoimen-vuodelle-2027-seka-elakeiat-1965-syntyneille'
 KAAMOS_SOURCE = 'https://www.ilmatieteenlaitos.fi/tahtitieteelliset-vuodenajat'
 KELA_PAY_SOURCE = 'https://www.kela.fi/maksupaivat'
-KELA_UPDATED = '2026-12-29'
+KELA_UPDATED = '2027-01-01'
 KELA_CSV_NAME = 'kelan-maksupaivat-2027.csv'
 _FINNISH_WEEKDAYS = (
     'maanantai', 'tiistai', 'keskiviikko', 'torstai', 'perjantai', 'lauantai', 'sunnuntai',
@@ -67,7 +68,7 @@ GUIDE_UPDATED = (
     '2026-10-14', vaestonsuojat.UPDATED, '2026-10-27', '2026-11-06', '2026-10-13',
     hiihtoloma.UPDATED, '2026-10-15', '2026-10-15', '2026-10-20', '2026-10-15',
     '2026-10-14', terveysmaksut.UPDATED, '2026-10-15', '2026-12-22', KELA_UPDATED,
-    '2026-12-22', '2026-12-31', '2026-11-19', markkinat.UPDATED, '2026-11-01',
+    '2026-12-22', loppiainen.UPDATED, '2026-11-19', markkinat.UPDATED, '2026-11-01',
     '2026-12-18', '2026-12-22', '2026-11-17', '2026-11-02', '2026-12-14', '2026-11-18',
     None, kunnallisvero.UPDATED, verokortti.UPDATED, joulukuusi.UPDATED, avoimet_ovet.UPDATED,  # New Year carries its own reviewed revision.
 )
@@ -92,7 +93,29 @@ def kela_payments_csv():
     return output.getvalue()
 
 
-def _kela_payments_guide():
+KELA_RULE = ('Jos maksupäivä osuu viikonloppuun tai pyhään, Kela maksaa asumistuen ja opintorahan seuraavana pankkipäivänä, '
+             'mutta eläkkeet, elatustuen ja lapsilisän edeltävänä pankkipäivänä.')
+KELA_MONTHS = ('tammikuussa', 'helmikuussa', 'maaliskuussa', 'huhtikuussa', 'toukokuussa', 'kesäkuussa', 'heinäkuussa',
+               'elokuussa', 'syyskuussa', 'lokakuussa', 'marraskuussa', 'joulukuussa')
+
+
+def kela_month(today):
+    """(month, text) of the month whose payments are still coming, from the same rows as the table and the calendar."""
+    coming = [day for day, _, _ in calendar_feed.KELA_EVENTS if day >= today]
+    if not coming:
+        return None
+    month, days = min(coming).replace(day=1), {}
+    for day, label, _ in calendar_feed.KELA_EVENTS:
+        if day.replace(day=1) == month:
+            name = label.split(' (')[0].replace('työeläke', 'useimmat työeläkkeet')
+            days.setdefault(day, []).extend(re.split(', | ja ', name[0].lower() + name[1:]))
+    parts = [f'{_FINNISH_WEEKDAYS[day.weekday()][:2]} {day.day}.{day.month}. '
+             + (', '.join(names[:-1]) + ' ja ' + names[-1] if len(names) > 1 else names[0])
+             for day, names in sorted(days.items())]
+    return f'{KELA_MONTHS[month.month - 1]} {month.year}', '; '.join(parts)
+
+
+def _kela_payments_guide(today=None):
     path = GUIDE_PATHS[19]
     title = 'Kelan maksupäivät 2026–2027: joulukuun loppu, tammikuu 2027 ja koko vuoden taulukko'
     description = (
@@ -111,6 +134,14 @@ def _kela_payments_guide():
         'Kela maksaa asumistuen ja opintorahan seuraavana pankkipäivänä, mutta eläkkeet, elatustuen ja '
         'lapsilisän edeltävänä pankkipäivänä.'
     )
+    if today and today.year >= 2027:
+        # The page opens with the month whose payments are still coming, all year, without anyone editing it.
+        title = 'Kelan maksupäivät 2027: lapsilisä, asumistuki, opintoraha ja eläkkeet kuukausittain'
+        month = kela_month(today)
+        answer = ((f'Kelan ja eläkkeiden maksupäivät {month[0]}: {month[1]}. ' if month else '')
+                  + 'Vuoden 2027 kaikkien kuukausien päivät ovat alla taulukossa. ' + KELA_RULE)
+        description = ((f'Maksupäivät {month[0]}: {month[1]}. ' if month else '')
+                       + 'Kaikki vuoden 2027 maksupäivät, CSV-taulukko ja kalenterisyöte.')
     article = {
         '@context': 'https://schema.org', '@type': 'Article',
         'headline': title, 'description': description,
@@ -142,7 +173,8 @@ def _kela_payments_guide():
         answer=answer,
         source=KELA_PAY_SOURCE,
         source_label='Kela: maksupäivät (tukien maksusäännöt)',
-        downloads={KELA_CSV_NAME: kela_payments_csv(), vauvaraha.CSV_NAME: vauvaraha.csv_data()},
+        downloads={KELA_CSV_NAME: kela_payments_csv(), vauvaraha.CSV_NAME: vauvaraha.csv_data(),
+                   kuntalisa.CSV_NAME: kuntalisa.csv_data()},
         structured_data=(article, dataset),
         sections=(
             ('Tammikuu 2027: mitkä maksut muuttuvat pyhien ja indeksien vuoksi?',
@@ -158,6 +190,7 @@ def _kela_payments_guide():
              '<li><strong>Ti 26.1.2027</strong>: lapsilisä.</li>'
              '</ul>'
              '<p><strong>Kunnan vauvaraha haetaan monessa kunnassa tammikuussa.</strong> Summat ja hakuajat kunnittain ovat tällä sivulla lapsilisän jälkeen.</p>'
+             '<p><strong>Osa kunnista maksaa kotihoidon tukeen kuntalisää.</strong> Summat ja vuoden 2027 muutokset kunnittain ovat vauvarahan jälkeen.</p>'
              '<p>Tammikuun 2027 maksuissa näkyvät myös vuodenvaihteen indeksitarkistukset ja uusi verokortti:</p>'
              '<ul>'
              '<li><strong>Kansaneläkeindeksin +2,3 % korotus 1.1.2027</strong>: täysi takuueläke nousee <strong>1 013,39 €/kk</strong>, '
@@ -204,6 +237,7 @@ def _kela_payments_guide():
              '<p><strong>2027:</strong> ti 26.1., pe 26.2., to 25.3., pe 23.4., ke 26.5., pe 25.6., pe 23.7., to 26.8., pe 24.9., ti 26.10., pe 26.11., to 23.12.</p>'
              '<p>Lapsilisä ei nouse vuonna 2027, koska indeksijäädytys jatkuu. Ensimmäisestä vähintään 3-vuotiaasta lapsesta maksetaan 94,88 euroa kuukaudessa. Maksu alkaa lapsen syntymää seuraavan kuukauden alusta.</p>'),
             (vauvaraha.SECTION, vauvaraha.section()),
+            (kuntalisa.SECTION, kuntalisa.section()),
             ('Eläkkeen maksupäivät 2027',
              '<p><strong>Työeläke</strong> (Elo, Varma, Ilmarinen, Veritas ja muut yksityiset eläkelaitokset, kuun 1. pankkipäivä): ma 4.1., ma 1.2., ma 1.3., to 1.4., ma 3.5., ti 1.6., to 1.7., ma 2.8., ke 1.9., pe 1.10., ma 1.11., ke 1.12.</p>'
              '<p><strong>Kelan kansaneläke</strong>: to 7.1., pe 5.2., pe 5.3., ke 7.4., pe 7.5., ma 7.6., ke 7.7., pe 6.8., ti 7.9., to 7.10., pe 5.11., ti 7.12.</p>'
@@ -780,7 +814,7 @@ def guides(now) -> tuple[dict, ...]:
                  ('Mitä tästä ei voi päätellä?', '<p>Kellonajat ovat laskelmia paikkakunnan keskustasta ja tasaisesta horisontista. Todellinen auringonnousu voi näkyä myöhemmin mäkien, rakennusten tai metsän takia. Pilvisellä säällä valoisuus on pienempi kuin auringon asema antaa ymmärtää.</p>')),
              related=(('/oppaat/kellojen-siirto-2026/', 'Kellojen siirto 25.10.2026'), ('/oppaat/talvirenkaat-2026/', 'Talvirenkaat 2026'), ('/oppaat/pyhapaivat-2027/', 'Kalenteri 2027'), ('/oppaat/koulujen-loma-ajat-2026-2027/', 'Hiihtoloma 2027 kaupungeittain'), ('/categories/kotimaa/', 'Kotimaan uutiset'))),
         dict(path=GUIDE_PATHS[18], title='Täysikuu 2026–2027: milloin on seuraava täysikuu? Kuukalenteri kuun vaiheineen', description='Seuraava täysikuu on ma 26.10.2026 klo 6.11. Kaikki täysikuut 2026–2027 Suomen aikaan, jouluaaton täysikuu 24.12. ja kuukalenteri: uusikuu ja neljännekset loka–maaliskuussa.', answer='Seuraava täysikuu on maanantaina 26. lokakuuta 2026 kello 6.11 Suomen aikaa. Sen jälkeen täysikuu on tiistaina 24.11.2026 klo 16.53 ja jouluaattona torstaina 24.12.2026 klo 3.28. Kuu näyttää paljaalle silmälle täydeltä noin vuorokauden ennen ja jälkeen tarkan hetken, joten paras katseluilta on täysikuuta edeltävä tai seuraava ilta.', source='https://almanakka.helsinki.fi/', source_label='Helsingin yliopiston almanakkatoimisto (laskelmien vertailu: kuun vaiheet)', sections=(('Täysikuu 2026–2027: kaikki päivät', '<p>Täysikuun tarkat hetket Suomen aikaa lokakuusta 2026 vuoden 2027 loppuun. Ajat ovat kesäaikaa 28.3.–31.10.2027 ja muulloin normaaliaikaa.</p><ul><li><strong>Lokakuu 2026</strong>: ma 26.10.2026 klo 6.11</li><li><strong>Marraskuu 2026</strong>: ti 24.11.2026 klo 16.53</li><li><strong>Joulukuu 2026</strong>: to 24.12.2026 klo 3.28</li><li><strong>Tammikuu 2027</strong>: pe 22.1.2027 klo 14.17</li><li><strong>Helmikuu 2027</strong>: su 21.2.2027 klo 1.23</li><li><strong>Maaliskuu 2027</strong>: ma 22.3.2027 klo 12.43</li><li><strong>Huhtikuu 2027</strong>: ke 21.4.2027 klo 1.27</li><li><strong>Toukokuu 2027</strong>: to 20.5.2027 klo 13.58</li><li><strong>Kesäkuu 2027</strong>: la 19.6.2027 klo 3.44</li><li><strong>Heinäkuu 2027</strong>: su 18.7.2027 klo 18.44</li><li><strong>Elokuu 2027</strong>: ti 17.8.2027 klo 10.28</li><li><strong>Syyskuu 2027</strong>: to 16.9.2027 klo 2.03</li></ul><p>Vuoden 2027 kesä- ja heinäkuun täysikuut osuvat valoisaan aikaan, jolloin kuu näkyy Etelä-Suomessakin matalalla ja kalpeana. Lapissa kesän täysikuu jää yöttömän yön valoon lähes näkymättömiin.</p>'), ('Kuukalenteri: kuun vaiheet loka–maaliskuussa', '<p>Kuun neljä päävaihetta kuukausittain (uusikuu, ensimmäinen neljännes, täysikuu ja viimeinen neljännes) Suomen aikaa:</p><ul><li><strong>Lokakuu 2026</strong>: viimeinen neljännes la 3.10. klo 16.25 · uusikuu la 10.10. klo 18.50 · ensimmäinen neljännes su 18.10. klo 19.12 · täysikuu ma 26.10. klo 6.11</li><li><strong>Marraskuu 2026</strong>: viimeinen neljännes su 1.11. klo 22.28 · uusikuu ma 9.11. klo 9.02 · ensimmäinen neljännes ti 17.11. klo 13.47 · täysikuu ti 24.11. klo 16.53</li><li><strong>Joulukuu 2026</strong>: viimeinen neljännes ti 1.12. klo 8.08 · uusikuu ke 9.12. klo 2.51 · ensimmäinen neljännes to 17.12. klo 7.42 · täysikuu to 24.12. klo 3.28 · viimeinen neljännes ke 30.12. klo 20.59</li><li><strong>Tammikuu 2027</strong>: uusikuu to 7.1. klo 22.24 · ensimmäinen neljännes pe 15.1. klo 22.34 · täysikuu pe 22.1. klo 14.17 · viimeinen neljännes pe 29.1. klo 12.55</li><li><strong>Helmikuu 2027</strong>: uusikuu la 6.2. klo 17.56 · ensimmäinen neljännes su 14.2. klo 9.58 · täysikuu su 21.2. klo 1.23 · viimeinen neljännes su 28.2. klo 7.16</li><li><strong>Maaliskuu 2027</strong>: uusikuu ma 8.3. klo 11.29 · ensimmäinen neljännes ma 15.3. klo 18.25 · täysikuu ma 22.3. klo 12.43 · viimeinen neljännes ti 30.3. klo 3.53</li></ul><p>Kasvava kuu näkyy illalla etelän ja lännen suunnalla, vähenevä kuu aamuyöllä ja aamulla. Uudenkuun aikaan kuu ei näy lainkaan, joten silloin taivas on pimein tähtien ja revontulten katseluun.</p>'), ('Jouluaaton täysikuu 24.12.2026', '<p>Vuonna 2026 täysikuu osuu jouluaatolle: tarkka hetki on torstaina 24.12. kello 3.28 aamuyöllä. Talvella täysikuu kiertää taivaalla korkealla ja on näkyvissä lähes koko pimeän ajan, joten jouluaaton ja joulupäivän illat ovat kuun puolesta valoisia, jos taivas on selkeä. Lumen kanssa täysikuu valaisee maiseman niin, että metsässä näkee kulkea ilman lamppua.</p>'), ('Milloin täysikuu kannattaa katsoa?', '<ol><li>Valitse ilta, joka on lähinnä täysikuun hetkeä. Jos täysikuu on aamuyöllä, edellinen ilta on yleensä paras.</li><li>Katso kuunnousua itäisellä taivaalla pian auringonlaskun jälkeen. Matalalla horisontin lähellä kuu näyttää suuremmalta ja oranssimmalta; ilmiö on näköharha, ei kuun koon muutos.</li><li>Tarkista pilvisyys Ilmatieteen laitoksen ennusteesta. Pilvipeite ratkaisee näkyvyyden enemmän kuin tarkka kellonaika.</li><li>Valokuvaa jalustalta ja lyhyellä valotusajalla, sillä täysikuu on niin kirkas, että automatiikka ylivalottaa sen helposti.</li></ol>'), ('Täysikuu ja revontulet', '<p>Kirkas täysikuu vaalentaa taivasta ja peittää heikoimmat revontulet, mutta voimakkaat revontulet näkyvät myös täysikuun aikaan. Jos haluat nähdä himmeitäkin revontulia tai Linnunradan, valitse ilta uudenkuun molemmin puolin. Revontulten todennäköisyys riippuu auringon aktiivisuudesta, ei kuun vaiheesta.</p>'), ('Miten ajat on laskettu?', '<p>Kuun vaiheiden hetket on laskettu tähtitieteellisellä algoritmilla (Jean Meeus: Astronomical Algorithms), jonka tarkkuus on noin minuutin luokkaa, ja muunnettu Suomen aikaan kesäaikasiirrot huomioiden. Lokakuun 2026 täysikuun hetki täsmää kansainvälisesti julkaistuun aikaan 26.10.2026 kello 4.12 UTC. Virallisen suomalaisen kalenterin kuun vaiheet julkaisee Helsingin yliopiston almanakkatoimisto.</p>'), ('Mitä tästä ei voi päätellä?', '<p>Täysikuun hetki on sama koko maapallolla, mutta kuunnousun ja -laskun kellonajat vaihtelevat paikkakunnittain eivätkä ole tässä listassa. Kuu ei myöskään vaikuta todistetusti nukkumiseen, säähän tai syntyvyyteen niin kuin kansanperinne usein väittää; tämä sivu kertoo vain vaiheiden ajankohdat.</p>')), related=(('/oppaat/kaamos-2026/', 'Kaamos 2026 ja päivän pituus'), ('/oppaat/kellojen-siirto-2026/', 'Kellojen siirto 25.10.2026'), ('/oppaat/pyhapaivat-2027/', 'Kalenteri 2027'), ('/oppaat/adventti-2026/', 'Adventti 2026'), ('/categories/kotimaa/', 'Kotimaan uutiset'))),
-        _kela_payments_guide(),
+        _kela_payments_guide(now.astimezone(ZoneInfo('Europe/Helsinki')).date()),
         dict(path=GUIDE_PATHS[20], title='Pääsiäinen 2027: milloin on pääsiäinen? Pitkäperjantai 26.3.–2. pääsiäispäivä 29.3.',
              description='Pääsiäinen 2027 on poikkeuksellisen aikaisin: pitkäperjantai pe 26.3., pääsiäispäivä su 28.3. ja 2. pääsiäispäivä ma 29.3.2027 (viikot 12–13). Lisäksi palmusunnuntai, laskiainen, helatorstai, helluntai ja pääsiäiset 2028–2031.',
              answer='Pääsiäinen 2027 on maaliskuussa: pitkäperjantai perjantaina 26.3., pääsiäislauantai 27.3., pääsiäispäivä sunnuntaina 28.3. ja 2. pääsiäispäivä maanantaina 29.3.2027. Pitkäperjantai ja 2. pääsiäispäivä ovat arkipyhiä, joten pääsiäisestä tulee neljän päivän vapaa. Pääsiäinen on viikkojen 12 ja 13 vaihteessa, kalenterissa kahdeksan päivää aiemmin kuin vuonna 2026.',
@@ -1110,7 +1144,9 @@ def guides(now) -> tuple[dict, ...]:
                 lead = datetime.fromisoformat(loppiainen.LEAD_FROM) <= local
                 if lead:
                     guide['answer'], guide['description'] = loppiainen.answer(), loppiainen.description()
-                guide['sections'] += ((loppiainen.TITLE, loppiainen.section(_anchor if lead else None)),)
+                    guide['title'] = loppiainen.PAGE_TITLE  # the page opens with this list until it leaves
+                    guide['coming_day_leads'] = True  # no 'Christmas has ended' note above a coming day
+                guide['sections'] += ((loppiainen.TITLE, loppiainen.section(_anchor if lead else None, _town_lookup(loppiainen.towns()) if lead else '')),)
                 first.insert(0 if lead else len(first), loppiainen.TITLE)
             guide['sections'] = tuple(sorted(
                 guide['sections'], key=lambda part: first.index(part[0]) if part[0] in first else len(first)))
@@ -1783,23 +1819,24 @@ def render_guide(g, page, public, snapshot=None, *, events=None):
     peace = PEACE_TITLE
     christmas_hours = any(t == STORE_HOURS_TITLE for t, _ in g['sections'])
     new_year_anchor = new_year_hours.ANCHOR if christmas_hours else 'aukioloajat'
-    jump = ('<p>' + ' · '.join(
-                (['<a href="#aukioloajat">Kauppojen aukioloajat 24.–26.12.</a>'] if christmas_hours else [])
-                + ([f'<a href="#{new_year_anchor}">Kauppojen aukioloajat 31.12. ja 1.1.</a>']
-                   if any(t == new_year_hours.TITLE for t, _ in g['sections']) else []))
-            + (' · <a href="#joulurauha">Joulurauhan julistukset kaupungeittain 24.12.</a>'
-               if christmas_hours and any(t == peace for t, _ in g['sections']) else '')
-            + (' · <a href="#tapaninpaiva">Tapaninpäivän tapahtumat 26.12.</a>'
-               if christmas_hours and any(t == boxing_day.TITLE for t, _ in g['sections']) else '')
-            + (f' · <a href="#{new_year.TIMETABLE_ANCHOR}">Uudenvuoden ilotulitukset kunnittain</a>'
-               if any(t == new_year.TIMETABLE for t, _ in g['sections']) else '')
-            + (f' · <a href="#{loppiainen.ANCHOR}">Loppiaisen tapahtumat 6.1.</a>'
-               if any(t == loppiainen.TITLE for t, _ in g['sections']) else '')
-            + (f' · <a href="#{joulukuusi.SECTION_ANCHOR}">Joulukuusen keräys tammikuussa</a>'
-               if any(t == joulukuusi.SECTION for t, _ in g['sections']) else '')
-            + (f' · <a href="#{christmas_english.ANCHOR}" lang="en">{christmas_english.JUMP}</a>'
-               if any(t == christmas_english.TITLE for t, _ in g['sections']) else '')
-            + '</p>') if hours else ''
+    titles = {title for title, _ in g['sections']}
+    epiphany_leads = bool(g.get('coming_day_leads'))
+    quick = [link for shown, link in (
+        (christmas_hours, '<a href="#aukioloajat">Kauppojen aukioloajat 24.–26.12.</a>'),
+        (new_year_hours.TITLE in titles, f'<a href="#{new_year_anchor}">Kauppojen aukioloajat 31.12. ja 1.1.</a>'),
+        (christmas_hours and peace in titles, '<a href="#joulurauha">Joulurauhan julistukset kaupungeittain 24.12.</a>'),
+        (christmas_hours and boxing_day.TITLE in titles, '<a href="#tapaninpaiva">Tapaninpäivän tapahtumat 26.12.</a>'),
+        (new_year.TIMETABLE in titles, f'<a href="#{new_year.TIMETABLE_ANCHOR}">Uudenvuoden ilotulitukset kunnittain</a>'),
+        (loppiainen.TITLE in titles, f'<a href="#{loppiainen.ANCHOR}">Loppiaisen tapahtumat 6.1.</a>'),
+        (epiphany_leads, '<a href="#loppiainen-uimahallit">Uimahallit</a>'),
+        (epiphany_leads, '<a href="#loppiainen-museot">Museot</a>'),
+        (epiphany_leads, '<a href="#loppiainen-kaupat">Kaupat auki loppiaisena</a>'),
+        (epiphany_leads, '<a href="#loppiainen-bussit">Bussit ja junat loppiaisena</a>'),
+        (joulukuusi.SECTION in titles, f'<a href="#{joulukuusi.SECTION_ANCHOR}">Joulukuusen keräys tammikuussa</a>'),
+        (epiphany_leads, '<a href="#loppiainen-english" lang="en">In English</a>'),
+        (christmas_english.TITLE in titles, f'<a href="#{christmas_english.ANCHOR}" lang="en">{christmas_english.JUMP}</a>'),
+    ) if shown]
+    jump = '<p>' + ' · '.join(quick) + '</p>' if hours and quick else ''
     editorial_parts = []
     contents = []
     for index, (title, text) in enumerate(g['sections']):
@@ -1815,14 +1852,23 @@ def render_guide(g, page, public, snapshot=None, *, events=None):
                   joulukuusi.SECTION_ANCHOR if title == joulukuusi.SECTION else
                   loppiainen.ANCHOR if title == loppiainen.TITLE else
                   new_year.TIMETABLE_ANCHOR if title == new_year.TIMETABLE else
+                  vauvaraha.ANCHOR if title == vauvaraha.SECTION else
+                  kuntalisa.ANCHOR if title == kuntalisa.SECTION else
                   'maakunnittain' if title == new_year.REGION_HEADING else 'ohje-' + str(index + 1))
         lang = ' lang="en"' if title == christmas_english.TITLE else ''
         contents.append(f'<li><a href="#{anchor}"{lang}>{e(title)}</a></li>')
         editorial_parts.append(f'<section id="{anchor}"{lang}><h2>{e(title)}</h2>{text}</section>')
     editorial_sections = ''.join(editorial_parts)
+    # People sent here for these two lists land on the payment dates, far above the lists.
+    municipal = [f'<a href="#{module.ANCHOR}">{label}</a>' for module, label in (
+        (vauvaraha, 'Vauvaraha 2027 kunnittain'), (kuntalisa, 'Kotihoidon tuen kuntalisä 2027 kunnittain')) if module.SECTION in titles]
+    if municipal:
+        jump += '<p>' + ' · '.join(municipal) + '</p>'
+    toc = ''
     if hours:
-        jump += ('<nav class="guide-contents" aria-label="Oppaan sisältö"><h2>Sisältö</h2><ul>' +
-                 ''.join(contents) + '</ul></nav>')
+        # Folded and after the answer: open above it, the list filled two and a half phone screens.
+        toc = ('<nav class="guide-contents" aria-label="Oppaan sisältö"><details><summary>Oppaan sisältö</summary><ul>' +
+               ''.join(contents) + '</ul></details></nav>')
     updated_year, updated_month, updated_day = g['updated'].split('-')
     updated_display = f'{int(updated_day)}.{int(updated_month)}.{updated_year}'
     kela_calendar = (
@@ -1838,7 +1884,7 @@ def render_guide(g, page, public, snapshot=None, *, events=None):
             f'<h1>{e(g["title"])}</h1><div class="guide-updated">Päivitetty '
             f'<time datetime="{e(g["updated"])}">{e(updated_display)}</time></div>'
             f'{jump}' + (f'<p class="guide-expired">{e(g["past_notice"])}</p>' if g.get('past_notice') else '') +
-            f'<p class="lead">{e(g["answer"])}</p></header>'
+            f'<p class="lead">{e(g["answer"])}</p>{toc}</header>'
             f'<div class="article-reading-grid"><div class="article-reading-main"><div class="content article-body"><p><a href="{e(g["source"])}" rel="noopener noreferrer">{e(g["source_label"])}</a></p>' +
             event_html + editorial_sections + news_html(g.get('news')) +
             '<nav aria-label="Aiheeseen liittyvät ohjeet"><h2>Jatka lukemista</h2><ul>' +

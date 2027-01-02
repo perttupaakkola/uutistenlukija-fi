@@ -29,6 +29,26 @@ class Epiphany(unittest.TestCase):
         self.assertGreater(len(epiphany.HOURS['shops']), 300)
         self.assertTrue(all(len(row) == 4 and all(row) for row in epiphany.HOURS['centres']))
 
+    def test_pools_and_museums_say_open_hours_or_closed(self):
+        data = epiphany.LEISURE
+        for town, name, url, value in data['pools'] + data['museums']:
+            self.assertTrue(url.startswith('http'))
+            self.assertRegex(value, r'^(\d{1,2}(\.\d\d)?–\d{1,2}(\.\d\d)?|suljettu)$', (town, name))
+        closed, listed = {town for town, _ in data['closed']}, {row[0] for row in data['pools']}
+        self.assertFalse(closed & listed)
+        self.assertGreaterEqual(len(listed), 30)
+        body = epiphany.section()
+        for town in ('Lahdessa', 'Seinäjoella', 'Vaasassa'):  # the answer names closed halls
+            self.assertIn(town, epiphany.answer())
+        for town in ('Lahti', 'Seinäjoki', 'Vaasa'):
+            self.assertIn(town, closed)
+        # Both pages list an Epiphany time although the pools are shut for repairs (read 1.1.2027).
+        self.assertNotIn('Myyrmäki', [row[1] for row in data['pools']])
+        self.assertNotIn('Impivaara', [row[1] for row in data['pools']])
+        self.assertIn('Impivaaran altaat ovat poissa käytöstä', body)
+        self.assertIn('<div lang="en">', body)
+        self.assertLess(body.index('id="loppiainen-uimahallit"'), body.index('id="loppiainen-kaupat"'))
+
     def test_buses_and_both_grocery_chains_are_answered(self):
         body = epiphany.section()
         self.assertIn(f'{epiphany.BUSES}</h3>', body)
@@ -50,6 +70,32 @@ class Epiphany(unittest.TestCase):
         self.assertNotIn(epiphany.TITLE, self.titles('2027-01-07T00:30:00+02:00'))
         self.assertIn('valoajelu', self.guide('2027-01-03T08:00:00+02:00')['answer'])
         self.assertNotIn('valoajelu', self.guide('2027-01-07T00:30:00+02:00')['answer'])
+
+    def test_the_page_is_named_after_the_list_it_opens_with(self):
+        for value, named in (('2027-01-01T22:00:00+02:00', False), ('2027-01-02T04:00:00+02:00', True),
+                             ('2027-01-06T20:00:00+02:00', True), ('2027-01-07T08:00:00+02:00', False)):
+            guide = self.guide(value)
+            self.assertEqual(guide['title'].startswith('Loppiainen 6.1.2027'), named, value)
+            self.assertEqual(guide['sections'][0][0] == epiphany.TITLE, named, value)
+
+    def test_a_phone_reader_meets_the_answer_and_the_town_picker_first(self):
+        page = utility_guides.render_guide(self.guide('2027-01-03T12:00:00+02:00'), lambda _t, body, *_a, **_k: body, False)
+        lead, contents = page.index('<p class="lead">'), page.index('class="guide-contents"')
+        picker, first = page.index('id="guide-picker"'), page.index(epiphany._item(epiphany.ROWS[0]))
+        self.assertLess(lead, contents)
+        self.assertLess(contents, picker)
+        self.assertLess(picker, first)
+        self.assertIn('<details><summary>Oppaan sisältö</summary>', page)
+        self.assertNotIn('Joulupyhät päättyivät', page)  # a coming day is not introduced by a passed one
+        for town in epiphany.towns():
+            self.assertIn(f'<option value="{utility_guides._anchor(town)}">{town}</option>', page)
+        for value in ('2026-12-24T09:00:00+02:00', '2027-01-01T09:00:00+02:00', '2027-01-03T12:00:00+02:00',
+                      '2027-01-08T12:00:00+02:00'):
+            page = utility_guides.render_guide(self.guide(value), lambda _t, body, *_a, **_k: body, False)
+            self.assertNotIn('<p> ·', page, value)
+            self.assertNotIn('<p></p>', page, value)
+            self.assertLessEqual(page.count('id="guide-picker"'), 1, value)
+        self.assertIn('Joulupyhät päättyivät', page)
 
     def test_every_row_is_on_the_page_once_and_links_work(self):
         for value in ('2026-12-27T08:00:00+02:00', '2027-01-04T08:00:00+02:00'):

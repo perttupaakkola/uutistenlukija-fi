@@ -260,14 +260,14 @@
   scroll-margin-top: 10rem;
 }
 
-.guide-page .guide-contents a,.guide-page .content nav a,.guide-page .guide-town-jump a,.guide-page .guide-share a,.guide-page .guide-more a,.guide-page .guide-lookup summary,.guide-page .guide-shop-hours>summary {
+.guide-page .guide-contents a,.guide-page .content nav a,.guide-page .guide-town-jump a,.guide-page .guide-share a,.guide-page .guide-more a,.guide-page .guide-lookup summary,.guide-page .guide-contents summary,.guide-page .guide-shop-hours>summary {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
   padding-block: var(--space-_4rem);
 }
 /* inline-flex above removes the browser's own arrow: without one a folded list looks like plain text. */
-.guide-page .guide-lookup summary::before,.guide-page .guide-shop-hours>summary::before {
+.guide-page .guide-lookup summary::before,.guide-page .guide-contents summary::before,.guide-page .guide-shop-hours>summary::before {
   content: "";
   flex: none;
   width: .5rem;
@@ -277,7 +277,7 @@
   border-bottom: 2px solid;
   transform: rotate(-45deg);
 }
-.guide-page .guide-lookup[open]>summary::before,.guide-page .guide-lookup details[open]>summary::before,.guide-page .guide-shop-hours[open]>summary::before {
+.guide-page .guide-lookup[open]>summary::before,.guide-page .guide-lookup details[open]>summary::before,.guide-page .guide-contents details[open]>summary::before,.guide-page .guide-shop-hours[open]>summary::before {
   transform: rotate(45deg);
 }
 
@@ -285,6 +285,10 @@
   color: var(--portal-blue,var(--action-navy));
   text-decoration: underline;
   text-underline-offset: 3px;
+}
+
+.guide-page .guide-contents {
+  margin: 1rem 0;
 }
 
 .guide-page .guide-contents ul {

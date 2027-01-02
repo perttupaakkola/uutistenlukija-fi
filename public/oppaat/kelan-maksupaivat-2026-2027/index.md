@@ -1,10 +1,10 @@
-# Kelan maksupäivät 2026–2027: joulukuun loppu, tammikuu 2027 ja koko vuoden taulukko
+# Kelan maksupäivät 2027: lapsilisä, asumistuki, opintoraha ja eläkkeet kuukausittain
 
 - Kanoninen sivu: https://uutistenlukija.fi/oppaat/kelan-maksupaivat-2026-2027/
-- Päivitetty: 2026-12-29
+- Päivitetty: 2027-01-01
 - Ensisijainen lähde: [Kela: maksupäivät (tukien maksusäännöt)](https://www.kela.fi/maksupaivat)
 
-Joulukuun 2026 lopun maksupäivät: takuueläke maksettiin tiistaina 22.12. ja lapsilisä pyhien vuoksi etukäteen keskiviikkona 23.12. Tammikuussa 2027 uudenvuodenpäivä (pe 1.1.) siirtää kuukauden alun maksut maanantaille 4.1.2027, jolloin maksetaan yleinen asumistuki, opintoraha, toimeentulotuki, useimmat työeläkkeet sekä eläkkeensaajan asumistuki. Kelan kansaneläke tulee loppiaisen (ke 6.1.) jälkeen torstaina 7.1., elatustuki etukäteen perjantaina 8.1. (10.1. on sunnuntai), takuueläke perjantaina 22.1. ja lapsilisä tiistaina 26.1.2027. Jos maksupäivä osuu viikonloppuun tai pyhään, Kela maksaa asumistuen ja opintorahan seuraavana pankkipäivänä, mutta eläkkeet, elatustuen ja lapsilisän edeltävänä pankkipäivänä.
+Kelan ja eläkkeiden maksupäivät tammikuussa 2027: ma 4.1. yleinen asumistuki, opintoraha, useimmat työeläkkeet ja eläkkeensaajan asumistuki; to 7.1. kansaneläke; pe 8.1. elatustuki; pe 22.1. takuueläke; ti 26.1. lapsilisä. Vuoden 2027 kaikkien kuukausien päivät ovat alla taulukossa. Jos maksupäivä osuu viikonloppuun tai pyhään, Kela maksaa asumistuen ja opintorahan seuraavana pankkipäivänä, mutta eläkkeet, elatustuen ja lapsilisän edeltävänä pankkipäivänä.
 
 ## Tammikuu 2027: mitkä maksut muuttuvat pyhien ja indeksien vuoksi?
 
@@ -17,6 +17,8 @@ Vuodenvaihteen arkipyhät muuttavat heti vuoden 2027 ensimmäisiä maksupäiviä
 - **Ti 26.1.2027**: lapsilisä.
 
 **Kunnan vauvaraha haetaan monessa kunnassa tammikuussa.** Summat ja hakuajat kunnittain ovat tällä sivulla lapsilisän jälkeen.
+
+**Osa kunnista maksaa kotihoidon tukeen kuntalisää.** Summat ja vuoden 2027 muutokset kunnittain ovat vauvarahan jälkeen.
 
 Tammikuun 2027 maksuissa näkyvät myös vuodenvaihteen indeksitarkistukset ja uusi verokortti:
 
@@ -159,6 +161,92 @@ Summat on luettu kuntien omilta sivuilta, päätöksistä ja talousarvioista 28.
 
 **Verotus:** useimmat kunnat ilmoittavat vauvarahan veronalaiseksi tuloksi, ja hakemukseen tarvitaan usein [etuusverokortti](https://uutistenlukija.fi/oppaat/verokortti-2027/) OmaVerosta ([Kittilän ohje](https://kittila.fi/odotus-ja-vauva-aika)). Miehikkälän lahjaraha ei ole kunnan mukaan veronalaista tuloa ([Miehikkälä](https://www.miehikkala.fi/asuminen/lainat-ja-avustukset/lahja-lapselle/)).
 
+## Kotihoidon tuen kuntalisä 2027: mitkä kunnat maksavat ja paljonko?
+
+Löysimme **49 kuntaa**, jotka maksavat kotihoidon tuen kuntalisää. Eniten maksavat **Pyhäjoki ja Toivakka, 500 euroa kuukaudessa**. Lestijärvellä ja Somerolla lisä on 400 euroa ja Luhangassa 350 euroa. Helsingissä saa 264 euroa, mutta vain alle 1-vuotiaasta. Espoossa ja Keravalla lisä on 160 euroa.
+
+Kuntalisä tulee Kelan kotihoidon tuen päälle, kun alle 3-vuotias lapsi hoidetaan kotona. Useimmissa kunnissa Kela maksaa sen ilman eri hakemusta. Kuntalisä on veronalaista tuloa.
+
+### Mikä muuttuu vuonna 2027?
+
+- **[Siikajoki](https://www.siikajoki.fi/kotihoidon-tuki-ja-kuntalisa)** maksaa 300 euroa 1.1.2027 alkaen. Lisä on uusi.
+- **[Lestijärvi](https://dynastyjulkaisu.kase.fi/D10_Lestijarvi/cgi/DREQUEST.PHP?page=meetingitem&id=2026146-11)** maksaa 400 euroa 1.1.2027 alkaen. Lisä on uusi.
+- **[Pyhäjoki](https://poytakirjat.pyhajoki.fi/D10_Pyhajoki/cgi/DREQUEST.PHP?page=meetingitem&id=2026479-7)** maksaa nyt 500 euroa myös 2 vuotta täyttäneestä. Aiemmin summa oli 200 euroa.
+- **[Sipoo](https://www.sipoo.fi/fi/uutiset/kotihoidon-tuen-kuntalisa-pienenee-sipoossa-vuoden-vaihteessa/)** laski lisän 200 eurosta 175 euroon ja sisaruslisän 40 eurosta 30 euroon.
+- **[Helsinki](https://www.hel.fi/fi/kasvatus-ja-koulutus/varhaiskasvatus/tuet-lapsen-hoitamiseen-kotona)** suunnitteli lisän lopettamista, mutta kaupungin sivulla lisä on yhä 264 euroa.
+- **Kauhava** pitää 300 euron lisän. [Valtuusto hylkäsi puolituksen 14.12.2026](https://kauhava-d10.oncloudos.com/dyninternet/cgi/DREQUEST.PHP?page=meetingitem&id=2026640-4).
+- **Tuusula** pitää 150 euron lisän. [Valtuusto hylkäsi leikkauksen 9.11.2026](https://tuusula.fi/2026/11/10/tuusulan-valtuuston-paatoksia-9-11-2026/).
+
+Jatko on auki kahdessa kunnassa: [Sauvo](https://www.sauvo.fi/varhaiskasvatus-ja-opetus/varhaiskasvatus/lapsi-kotona/kotihoidon-tuen-kuntalisa/) ja [Kruunupyy](https://www.kronoby.fi/fi/lapset-and-opetus/varhaiskasvatus-ja-esiopetus/kotihoidon-tuki). Kuntien sivuilla maksukausi päättyi 31.12.2026, eikä uutta päätöstä löytynyt. Kysy kunnasta.
+
+### Näytä kaikki 49 kuntaa (A–Ö)
+
+**Kotihoidon tuen kuntalisä kunnittain, euroa kuukaudessa**
+
+| Kunta | Summa kuukaudessa ja ehdot |
+| --- | --- |
+| [Alajärvi](https://alajarvi.fi/ajankohtaista/kotihoidontuen-kuntalisa-1-1-2026-alkaen/) | 250 €. Ensimmäisestä alle 3-vuotiaasta, seuraavista 200 €. Vuoden 2026 päätös. |
+| [Askola](https://askola.fi/varhaiskasvatus-ja-opetus/varhaiskasvatus/pienten-lasten-hoidon-tukijarjestelma/) | 100 €. Alle 3-vuotiaasta. |
+| [Enontekiö](https://www.enontekio.fi/fi/varhaiskasvatus-ja-koulutus/varhaiskasvatus/kotihoidontuen-kuntalisa) | 150 €. Ensimmäisestä alle 3-vuotiaasta, toisesta 50 €. Kaikki lapset kotihoidossa. |
+| [Espoo](https://www.espoo.fi/fi/kasvatus-ja-opetus/varhaiskasvatus/lapsen-kotihoidon-tuet) | 160 €. Perheen nuorimmasta, kunnes lapsi täyttää 1 vuotta 6 kuukautta. Sisarukset saavat olla päiväkodissa. |
+| [Helsinki](https://www.hel.fi/fi/kasvatus-ja-koulutus/varhaiskasvatus/tuet-lapsen-hoitamiseen-kotona) | 264 €. Perheen nuorimmasta, kunnes lapsi täyttää vuoden. |
+| [Hirvensalmi](https://www.hirvensalmi.fi/hirvensalmi-info/sivistyspalvelut/varhaiskasvatus/lastenhoidon-tuet-ja-kuntalisa/) | 200 €. Perheen nuorimmasta. Haetaan erikseen kunnalta. |
+| [Humppila](https://www.humppila.fi/ajankohtaista?newsid=743&newstitle=Kotihoidon+tuen+kuntalis%C3%A4+eli+Humppila-lis%C3%A4+1.3.2024+alkaen) | 150 €. Jokaisesta alle 3-vuotiaasta. Kaikki alle kouluikäiset kotihoidossa. |
+| [Kannus](https://kannus.fi/kasvatus-ja-opetus/varhaiskasvatus/kannus-lisa/) | 170 €. Perheen nuorimmasta, muista 100 €. Ei varhaiskasvatusta. |
+| [Karstula](https://karstula.fi/kasvatus-ja-koulutus/varhaiskasvatus/karstulan-kuntalisa/) | 100 €. Enintään 12 kuukauden ajan viimeistään 31.12.2026 syntyneestä, alle 3-vuotiaasta lapsesta. |
+| [Kauhava](https://kauhava.fi/kasvatus-ja-opetus/varhaiskasvatus-ja-esiopetus/kotihoidontuen-kuntalisa-kauhavalla/) | 300 €. Yhdestä alle 3-vuotiaasta, sisaruksista 100 €. |
+| [Kaustinen](https://kaustinen.fi/kasvatusjakoulutus/varhaiskasvatusjaesiopetus/) | 150 €. Perhettä kohden, kun lapsi on alle 3-vuotias. Sisarukset eivät saa olla päivähoidossa. |
+| [Keitele](https://keitele.fi/kasvatus-ja-opetus/varhaiskasvatus/kotihoidontuki/) | 120 €. Jokaisesta alle 2-vuotiaasta. |
+| [Kempele](https://kempele.fi/paivahoito-ja-esiopetus/kotihoidon-tuki-ja-kuntalisa/) | 73 €. Perheen nuorimmasta alle 2-vuotiaasta. |
+| [Kerava](https://www.kerava.fi/kasvatus-ja-opetus/varhaiskasvatus/lapsen-hoitaminen-kotona) | 160 €. Kunnes lapsi täyttää 1 vuotta 9 kuukautta, sisaruksesta 50 €. Haetaan kaupungilta vähintään 4 kuukaudeksi. |
+| [Kittilä](https://www.kittila.fi/varhaiskasvatus-ja-koulutus/varhaiskasvatus/lasten-hoidon-tuet) | 300 €. Perheen nuorimmasta, seuraavista 70 €. |
+| [Koski Tl](https://koski.fi/kasvatus-ja-koulutus/kuntalisa) | 150 €. Alle 3-vuotiaasta. Kaikki alle kouluikäiset kotona. Haetaan kunnalta. |
+| [Kuhmoinen](https://www.suomi.fi/palvelut/kotihoidontuen-kuntalisa-kuhmoisten-kunta/2cbf680e-ecfd-41ac-aa73-b306196c046f) | 180 €. Perhettä kohden, kun lapsi on alle 3-vuotias. |
+| [Kurikka](https://kurikka.fi/kasvatus-ja-opetus/varhaiskasvatus/varhaiskasvatuksen-maksut-tuet-ja-palveluseteli/) | 150 €. Alle 2-vuotiaasta. |
+| [Lapua](https://lapua.fi/varhaiskasvatus-ja-koulutus/varhaiskasvatus/kotihoidontuki-ja-kuntalisa/) | 300 €. Yhdestä alle 3-vuotiaasta, muista lapsista 100 €. |
+| [Lestijärvi](https://dynastyjulkaisu.kase.fi/D10_Lestijarvi/cgi/DREQUEST.PHP?page=meetingitem&id=2026146-11) | 400 €. Uusi 1.1.2027. Perheen nuorimmasta alle 3-vuotiaasta, muista alle 3-vuotiaista 100 €. |
+| [Loppi](https://www.loppi.fi/varhaiskasvatus-ja-opetus/varhaiskasvatus/lastenhoidon-tuet/) | 100 €. Perheen nuorimmasta alle 3-vuotiaasta. |
+| [Luhanka](https://www.luhanka.fi/varhaiskasvatus/) | 350 €. Alle 3-vuotiaasta. |
+| [Lumijoki](https://www.lumijoki.fi/varhaiskasvatus-ja-perusopetus/varhaiskasvatus/kotihoidon-ja-yksityisen-hoidon-tuki/) | 250 €. Perheen nuorimmasta alle 2-vuotiaasta. |
+| [Muonio](https://www.muonio.fi/kasvatus-ja-koulutus/varhaiskasvatus/kotihoidontuki.html) | 150 €. Perheen nuorimmasta, seuraavista 50 €. |
+| [Mäntsälä](https://www.mantsala.fi/kasvatus-ja-opetus/varhaiskasvatus-ja-esiopetus/lapsen-hoitaminen-kotona) | 150 €. Yhdestä alle 3-vuotiaasta. Sisarukset saavat olla päiväkodissa. |
+| [Mäntyharju](https://www.mantyharju.fi/sivut/varhaiskasvatus-opetus/varhaiskasvatus/kotihoidon-tuki-ja-kuntalisa/) | 200 €. Perheen nuorimmasta alle 3-vuotiaasta. Kaikki alle kouluikäiset kotona. |
+| [Naantali](https://www.naantali.fi/fi/kasvatus-ja-koulutus/varhaiskasvatus/maksut-ja-tuet) | 200 €. Nuorimmasta alle 3-vuotiaasta, toisesta 90 €, kolmannesta ja seuraavista 70 €. Kaikki alle kouluikäiset kotona. |
+| [Nivala](https://www.nivala.fi/ajankohtaista/varhaiskasvatus-tiedottaa-kotihoidontuen-kuntalisa) | 80 €. Alle 2-vuotiaasta. Vuonna 2025 lisä oli 100 €. |
+| [Nurmijärvi](https://www.nurmijarvi.fi/kuntalaisen-palvelut/lasten-nuorten-ja-perheiden-palvelut/varhaiskasvatuspalvelut/varhaiskasvatuksen-asiakasmaksut-ja-tuet/kotihoidontuki-ja-muut-varhaiskasvatuksen-tuet/kotihoidon-tuki-ja-sen-kuntalisa/) | 200 €. Kunnes lapsi täyttää 2 vuotta. |
+| [Pello](https://www.pello.fi/kasvatus-ja-opetus/varhaiskasvatus/pellon-paivakoti-ja-perhepaivahoito.html) | 200 €. Kotihoidon tuen ehtojen mukaan. |
+| [Puumala](https://puumala.fi/varhaiskasvatus-ja-koulutus/varhaiskasvatus/kotihoidontuen-kuntalisa/) | 150 €. Yhdestä alle 3-vuotiaasta, muista alle 3-vuotiaista 100 € ja 3–5-vuotiaista 50 €. |
+| [Pyhäjoki](https://poytakirjat.pyhajoki.fi/D10_Pyhajoki/cgi/DREQUEST.PHP?page=meetingitem&id=2026479-7) | 500 €. Alle 3-vuotiaan kotihoidosta 1.1.2027 alkaen. Aiemmin 2 vuotta täyttäneestä maksettiin 200 €. |
+| [Pyhäjärvi](https://www.pyhajarvi.fi/fi/lapsen-hoidontukij%C3%A4rjestelm%C3%A4) | 200 €. Perheen nuorimmasta alle 3-vuotiaasta. |
+| [Pyhäntä](https://www.pyhanta.fi/lastenhoidon-tuet) | 200 €. Alle 3-vuotiaasta, alle esiopetusikäisistä sisaruksista 50 €. Kokeilu jatkuu vuoden 2027. |
+| [Seinäjoki](https://www.seinajoki.fi/kasvatus-ja-opetus/varhaiskasvatus-ja-esiopetus/tietoa-varhaiskasvatuksesta/lasten-hoidon-tuet/) | hoitolisän verran + 10 %. Vain, jos alle kouluikäisiä lapsia on vähintään kaksi, toinen alle 3-vuotias. Muista lapsista 50 €. Vuoden 2026 ehdot. |
+| [Siikajoki](https://www.siikajoki.fi/kotihoidon-tuki-ja-kuntalisa) | 300 €. Uusi 1.1.2027. Perheen nuorimmasta alle 3-vuotiaasta. |
+| [Simo](https://www.simo.fi/sivistyspalvelut/varhaiskasvatus/) | 300 €. Jokaisesta alle 3-vuotiaasta, muista alle kouluikäisistä 70 €. |
+| [Sipoo](https://www.sipoo.fi/fi/uutiset/kotihoidon-tuen-kuntalisa-pienenee-sipoossa-vuoden-vaihteessa/) | 175 €. Alle 3-vuotiaasta, sisaruksesta 30 €. Vuonna 2026 summat olivat 200 € ja 40 €. |
+| [Somero](https://www.somero.fi/kasvatus-ja-koulutus/varhaiskasvatus/kuntalisa/) | 400 €. Yhdestä alle 3-vuotiaasta perhettä kohden. Haetaan kaupungilta vähintään 3 kuukaudeksi. |
+| [Sonkajärvi](https://www.sonkajarvi.fi/media/sonkajarven-kotihoidontuen-kuntalisan-ehdot-2026.pdf) | 300 €. Perheen alle 2-vuotiaasta, 2–12 kuukaudelta. Uusi hakemus joka vuosi. Vuoden 2026 ehdot. |
+| [Sulkava](https://sulkava.fi/varhaiskasvatus-ja-opetus/lapsiperheiden-avustukset/kotihoidontuki-ja-kuntalisa/) | 300 €. Jokaisesta alle 3-vuotiaasta, sisaruksista 200 €. Kaikki alle kouluikäiset kotona. |
+| [Tervola](https://tervola.fi/varhaiskasvatus-ja-koulutus/kuntalisa/) | 200 €. Perheen nuorimmasta alle 2-vuotiaasta, sisaruksista 70 €. |
+| [Toivakka](https://www.toivakka.fi/lapset-ja-nuoret/varhaiskasvatus/) | 500 €. Alle 2-vuotiaasta, kun muutkin alle kouluikäiset hoidetaan kotona. Vuoden 2026 ehdot. |
+| [Tuusula](https://tuusula.fi/etusivu/varhaiskasvatus-ja-oppiminen/varhaiskasvatus-ja-esiopetus/lapsen-hoitaminen-kotona/) | 150 €. Alle 2-vuotiaasta. |
+| [Utajärvi](https://www.utajarvi.fi/sivu/fi/hallinto_ja_asiointi/miksi_utajarvi) | 300 €. Perheen nuorimmasta alle 2-vuotiaasta. |
+| [Uurainen](https://uurainen.fi/kasvatus-ja-koulutus/varhaiskasvatus-ja-esiopetus/kotihoidon-tuki-ja-kuntalisa/) | 300 €. Ensimmäisestä alle 3-vuotiaasta, muista alle 3-vuotiaista 100 €. |
+| [Viitasaari](https://viitasaari.fi/varhaiskasvatus-ja-koulutus/varhaiskasvatus/kotihoidon-tuen-kuntalisa/) | 150 €. Jokaisesta alle 3-vuotiaasta, kun kaikki lapset hoidetaan kotona. |
+| [Virrat](https://www.virrat.fi/varhaiskasvatus-ja-koulutus/varhaiskasvatus/varhaiskasvatuspalveluihin-hakeminen/kotihoidon-tuen-kuntalisa/) | 300 €. Perheen nuorimmasta, muista alle 3-vuotiaista 100 €. |
+| [Ylitornio](https://ylitornio.fi/kasvatus-ja-opetus/varhaiskasvatus/) | 200 €. Yhdestä alle 3-vuotiaasta, muista alle kouluikäisistä 50 €. |
+
+**Kuntalisä on loppunut:** [Kuhmo](https://www.kuhmo.fi/varhaiskasvatus-ja-koulutus/varhaiskasvatus/vaihtoehdot/) (päättyi 1.8.2026), [Kauniainen](https://www.kauniainen.fi/varhaiskasvatus-ja-koulutus/avoin-perhetoiminta-ja-lapsen-kotihoito/) (päättyi keväällä 2026), [Hartola](https://hartola.fi/kunta-ja-paatoksenteko/avustukset/kuntalisa/) (päättyi 31.7.2025), [Lempäälä](https://www.lempaala.fi/kasvatus-ja-opetus/muut-palvelut-perheille/kotihoidon-tuen-kuntalisapilotti/) (kokeilu päättyi 31.5.2025), [Kokkola](https://www.kokkola.fi/hallinto-ja-paatoksenteko/talous/talousohjelma-2024-2026) (päättyi 1.3.2025).
+
+**Ei kuntalisää** [Kuntaliiton kevään 2026 kyselyn](https://www.kuntaliitto.fi/julkaisut/2026/2387-selvitys-kotihoidontuen-ja-yksityisen-hoidon-tuen-kuntalisista-ja-niiden) mukaan: muun muassa Vantaa, Tampere, Turku, Jyväskylä, Lahti, Pori, Kouvola, Lappeenranta, Hämeenlinna, Vaasa, Rovaniemi, Mikkeli, Kotka ja Porvoo. Kyselyssä lisää kertoivat maksavansa myös Eurajoki, Hamina, Hyrynsalmi, Inari, Kivijärvi, Kolari, Lapinjärvi, Luoto, Merikarvia, Perho ja Puolanka, mutta summaa emme löytäneet niiden sivuilta.
+
+### Paljonko kotihoidon tuki on yhteensä?
+
+Kela maksaa hoitorahaa 377,68 euroa kuukaudessa yhdestä alle 3-vuotiaasta. Muista alle 3-vuotiaista tulee 113,07 euroa ja yli 3-vuotiaista alle kouluikäisistä 72,66 euroa. Tuloista riippuva hoitolisä on enintään 202,12 euroa. Jos kunta maksaa 300 euron lisän, yhden lapsen tuki on siis 677,68–879,80 euroa kuukaudessa ennen veroja.
+
+**Uusi ehto 1.1.2027:** Suomeen vuodenvaihteen jälkeen muuttaneen hoitajan pitää olla asunut vähintään 3 vuotta Suomessa, EU- tai Eta-maassa tai Sveitsissä. Ehto ei koske ennen 1.1.2027 muuttaneita. Lähde: [Kela](https://www.kela.fi/kotihoidontuki).
+
+Summat on luettu kuntien omilta sivuilta ja päätöksistä 1.1.2027; kunnan nimestä pääsee lähteeseen. Jos rivillä lukee vuosi 2026, kunta ei ollut vielä julkaissut uuden vuoden ehtoja. [Lataa taulukko (CSV)](https://uutistenlukija.fi/oppaat/kelan-maksupaivat-2026-2027/kotihoidon-tuen-kuntalisa-2027.csv)
+
 ## Eläkkeen maksupäivät 2027
 
 **Työeläke** (Elo, Varma, Ilmarinen, Veritas ja muut yksityiset eläkelaitokset, kuun 1. pankkipäivä): ma 4.1., ma 1.2., ma 1.3., to 1.4., ma 3.5., ti 1.6., to 1.7., ma 2.8., ke 1.9., pe 1.10., ma 1.11., ke 1.12.
@@ -194,6 +282,7 @@ Sivu kertoo säännölliset maksupäivät. Oma maksupäiväsi voi poiketa, jos t
 ## Ladattavat tiedostot
 
 - [Lataa CSV (kelan-maksupaivat-2027.csv)](https://uutistenlukija.fi/oppaat/kelan-maksupaivat-2026-2027/kelan-maksupaivat-2027.csv)
+- [Lataa CSV (kotihoidon-tuen-kuntalisa-2027.csv)](https://uutistenlukija.fi/oppaat/kelan-maksupaivat-2026-2027/kotihoidon-tuen-kuntalisa-2027.csv)
 - [Lataa CSV (vauvaraha-2027.csv)](https://uutistenlukija.fi/oppaat/kelan-maksupaivat-2026-2027/vauvaraha-2027.csv)
 - [Kelan maksupäivät 2027 (iCalendar)](https://uutistenlukija.fi/kalenteri/kelan-maksupaivat-2027.ics)
 
